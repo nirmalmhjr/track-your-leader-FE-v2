@@ -1,39 +1,23 @@
 import type { MetadataRoute } from "next";
 
+import { META_THEME_COLORS, siteConfig } from "@/lib/config";
+
+const SITE_NAME = "Track Your Leader";
+
 /**
  * The `manifest` function is used for Progessive Web App (PWA) metadata
  * @returns The metadata object
  */
 export default function manifest(): MetadataRoute.Manifest {
     return {
-        background_color: "#fff",
-        description: "Next.js frontend template",
+        background_color: META_THEME_COLORS.dark,
+        description: siteConfig.description,
         display: "standalone",
-        icons: [
-            {
-                sizes: "96x96",
-                src: "/android-chrome-96x96.png",
-                type: "image/png",
-            },
-            {
-                sizes: "144x144",
-                src: "/android-chrome-144x144.png",
-                type: "image/png",
-            },
-            {
-                sizes: "192x192",
-                src: "/android-chrome-192x192.png",
-                type: "image/png",
-            },
-            {
-                sizes: "120x120",
-                src: "/apple-touch-icon.png",
-                type: "image/png",
-            },
-        ],
-        name: "nextjs-frontend-template",
-        short_name: "nextjs-frontend-template",
+        // Only the favicon ships today; add PNG icons (192 and 512 px) here once they exist.
+        icons: [{ sizes: "256x256", src: "/favicon.ico", type: "image/x-icon" }],
+        name: SITE_NAME,
+        short_name: SITE_NAME,
         start_url: "/",
-        theme_color: "#fff",
+        theme_color: META_THEME_COLORS.dark,
     };
 }
