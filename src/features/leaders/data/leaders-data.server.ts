@@ -44,9 +44,14 @@ export interface LeadersDataSource {
     getCountryList: (locale: string) => Promise<CountryListItem[]>;
     getOfficialProfile: (code: CountryCode, officialId: string) => Promise<OfficialProfile | null>;
     getOverview: () => Promise<DirectoryOverview>;
+    /** Country and id of every official in the index, for the sitemap. */
+    getProfileRefs: () => Promise<ProfileRef[]>;
     /** Whether the official (or person) is on record for the country. */
     hasOfficial: (code: CountryCode, officialId: string) => Promise<boolean>;
 }
+
+/** Enough to build a profile URL. */
+export type ProfileRef = Pick<Official, "countryCode" | "id">;
 
 const DATA_DIRECTORY = path.join(process.cwd(), "public", "data");
 /** Country files kept parsed in memory; the largest are a few megabytes each. */
@@ -225,6 +230,11 @@ const getCountryList = cache(async (locale: string) =>
 
 const getOverview = cache(async () => (await getBase()).overview);
 
+const getProfileRefs = cache(
+    async (): Promise<ProfileRef[]> =>
+        (await getBase()).loaded.base.officials.map(({ countryCode, id }) => ({ countryCode, id }))
+);
+
 const getCountryDirectory = cache(async (code: CountryCode) => {
     const derived = await getBase();
     const { base } = derived.loaded;
@@ -295,5 +305,6 @@ export const leadersData: LeadersDataSource = {
     getCountryList,
     getOfficialProfile,
     getOverview,
+    getProfileRefs,
     hasOfficial,
 };
