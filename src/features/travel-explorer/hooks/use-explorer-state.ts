@@ -22,8 +22,11 @@ import type {
     ExplorerSelection,
 } from "@/features/travel-explorer/types/explorer.types";
 import {
+    DATE_PRESETS,
     type DatePreset,
-    getPresetRange,
+    fixedRangeParams,
+    presetParams,
+    resolveDateRange,
 } from "@/features/travel-explorer/utils/date-presets.utils";
 import { EMPTY_FILTERS } from "@/features/travel-explorer/utils/filters.utils";
 import { isIsoDate, toIsoDate } from "@/lib/travel/date.utils";
@@ -38,12 +41,6 @@ import type { CountryCode } from "@/types/geo.types";
 import type { IsoDate, Official, TravelRecord } from "@/types/travel.types";
 
 const TEXT_INPUT_DEBOUNCE_MS = 300;
-
-/**
- * Date range applied when drilling into a country from the world view with no range set:
- * the past and next 30 days, so planned trips show alongside recent ones.
- */
-export const COUNTRY_DEFAULT_DATE_PRESET: DatePreset = "around30";
 
 const parseAsIsoDateString = createParser<IsoDate>({
     parse: (value) => (isIsoDate(value) ? value : null),
@@ -70,6 +67,8 @@ const filterParsers = {
         .withOptions({ limitUrlUpdates: debounce(TEXT_INPUT_DEBOUNCE_MS) }),
     party: parseAsString,
     portfolios: parseAsArrayOf(parseAsStringLiteral(PORTFOLIOS)).withDefault([]),
+    /** A relative preset such as `past30`; resolved against today so shared links stay current. */
+    range: parseAsStringLiteral(DATE_PRESETS),
     regions: parseAsArrayOf(parseAsStringLiteral(DESTINATION_REGIONS)).withDefault([]),
     roles: parseAsArrayOf(parseAsStringLiteral(ROLE_CATEGORIES)).withDefault([]),
     statuses: parseAsArrayOf(parseAsStringLiteral(TRAVEL_STATUSES)).withDefault([]),
@@ -99,6 +98,18 @@ const explorerParsers = { ...selectionParsers, ...filterParsers };
  */
 export function useExplorerState() {
     const [state, setState] = useQueryStates(explorerParsers, { urlKeys: URL_KEYS });
+    const isCountryLevel = state.country !== null;
+    const dateRange = useMemo(
+        () =>
+            resolveDateRange({
+                from: state.from,
+                isCountryLevel,
+                range: state.range,
+                to: state.to,
+                today: toIsoDate(new Date()),
+            }),
+        [isCountryLevel, state.from, state.range, state.to]
+    );
 
     const selection: ExplorerSelection = useMemo(
         () => ({
@@ -114,7 +125,7 @@ export function useExplorerState() {
         () => ({
             city: state.city,
             destinations: state.destinations,
-            from: state.from,
+            from: dateRange.from,
             includePreviousPositions: state.includePreviousPositions,
             name: state.name,
             party: state.party,
@@ -123,13 +134,13 @@ export function useExplorerState() {
             roles: state.roles,
             statuses: state.statuses,
             tenure: state.tenure,
-            to: state.to,
+            to: dateRange.to,
             types: state.types,
         }),
         [
+            dateRange,
             state.city,
             state.destinations,
-            state.from,
             state.includePreviousPositions,
             state.name,
             state.party,
@@ -138,7 +149,6 @@ export function useExplorerState() {
             state.roles,
             state.statuses,
             state.tenure,
-            state.to,
             state.types,
         ]
     );
@@ -152,18 +162,11 @@ export function useExplorerState() {
         level = "country";
     }
 
+    // A country with no dates in the URL opens on the default range (see `resolveDateRange`);
+    // a range the user chose is kept.
     const selectCountry = useCallback(
         (country: CountryCode | null, view: CountryView = "officials") =>
-            setState((current) => {
-                const isEnteringCountry = current.country === null && country !== null;
-                const hasDateRange = current.from !== null || current.to !== null;
-                // Opening a country starts on recent travel; a range the user chose is kept.
-                const dateRange =
-                    isEnteringCountry && !hasDateRange
-                        ? getPresetRange(COUNTRY_DEFAULT_DATE_PRESET, toIsoDate(new Date()))
-                        : {};
-                return { country, official: null, trip: null, view, ...dateRange };
-            }),
+            setState({ country, official: null, trip: null, view }),
         [setState]
     );
 
@@ -214,16 +217,61 @@ export function useExplorerState() {
 
     const setView = useCallback((view: CountryView) => setState({ view }), [setState]);
 
+    /** Fixed dates in a patch (custom fields, calendar pickers, chip removal) replace any preset. */
     const setFilters = useCallback(
-        (patch: Partial<ExplorerFilters>) => setState(patch),
+        (patch: Partial<ExplorerFilters>) => {
+            const { from, to, ...rest } = patch;
+            if (from === undefined && to === undefined) {
+                return setState(rest);
+            }
+            return setState((current) => {
+                const isCountry = current.country !== null;
+                const active = resolveDateRange({
+                    from: current.from,
+                    isCountryLevel: isCountry,
+                    range: current.range,
+                    to: current.to,
+                    today: toIsoDate(new Date()),
+                });
+                // A bound left out of the patch keeps its current value; `null` clears it.
+                const next = {
+                    from: from === undefined ? active.from : from,
+                    to: to === undefined ? active.to : to,
+                };
+                return { ...rest, ...fixedRangeParams(next, isCountry) };
+            });
+        },
         [setState]
     );
 
-    const resetFilters = useCallback(() => setState(EMPTY_FILTERS), [setState]);
+    /** Chooses a relative preset, kept relative in the URL. */
+    const setDatePreset = useCallback(
+        (preset: DatePreset) =>
+            setState((current) => presetParams(preset, current.country !== null)),
+        [setState]
+    );
+
+    /** Clears every filter; inside a country that means all dates, not the default range. */
+    const resetFilters = useCallback(
+        () =>
+            setState((current) => ({
+                ...EMPTY_FILTERS,
+                ...presetParams("all", current.country !== null),
+            })),
+        [setState]
+    );
 
     /** Back to the opening state: world view, no selection and no filters. */
     const resetExplorer = useCallback(
-        () => setState({ ...EMPTY_FILTERS, country: null, official: null, trip: null, view: null }),
+        () =>
+            setState({
+                ...EMPTY_FILTERS,
+                country: null,
+                official: null,
+                range: null,
+                trip: null,
+                view: null,
+            }),
         [setState]
     );
 
@@ -238,6 +286,7 @@ export function useExplorerState() {
         selection,
         selectOfficial,
         selectTrip,
+        setDatePreset,
         setFilters,
         setView,
     };

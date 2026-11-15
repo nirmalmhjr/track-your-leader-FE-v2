@@ -20,7 +20,6 @@ import {
     DATE_PRESETS,
     type DatePreset,
     findMatchingPreset,
-    getPresetRange,
 } from "@/features/travel-explorer/utils/date-presets.utils";
 import { useTravelFormat } from "@/hooks/use-travel-format";
 import { getCalendarRange, isIsoDate } from "@/lib/travel/date.utils";
@@ -72,16 +71,16 @@ function DatePresetButton({
 /** Preset rows for quick relative ranges, with the active preset checked. */
 export function DatePresetList({ onSelect }: { onSelect?: () => void }) {
     const t = useTranslations("Explorer.dates");
-    const { filters, setFilters } = useExplorerState();
+    const { filters, setDatePreset } = useExplorerState();
     const { today } = useExplorerData();
     const activePreset = findMatchingPreset({ from: filters.from, to: filters.to }, today);
 
     const choosePreset = useCallback(
         (preset: DatePreset) => {
-            setFilters(getPresetRange(preset, today));
+            setDatePreset(preset);
             onSelect?.();
         },
-        [onSelect, setFilters, today]
+        [onSelect, setDatePreset]
     );
 
     return (

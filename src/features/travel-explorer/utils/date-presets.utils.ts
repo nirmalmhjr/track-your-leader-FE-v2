@@ -15,7 +15,7 @@ export const DATE_PRESETS = [
 
 export type DatePreset = (typeof DATE_PRESETS)[number];
 
-interface DateRange {
+export interface DateRange {
     from: IsoDate | null;
     to: IsoDate | null;
 }
@@ -70,3 +70,75 @@ export const findMatchingPreset = (range: DateRange, today: IsoDate): DatePreset
         const candidate = getPresetRange(preset, today);
         return candidate.from === range.from && candidate.to === range.to;
     }) ?? null;
+
+/**
+ * Range applied when a country is open and the URL names no dates: the past and next 30 days,
+ * so planned trips show alongside recent ones.
+ */
+export const COUNTRY_DEFAULT_DATE_PRESET: DatePreset = "around30";
+
+/** How the date range is written to the URL: a relative preset, or fixed dates. */
+export interface DateParams {
+    from: IsoDate | null;
+    range: DatePreset | null;
+    to: IsoDate | null;
+}
+
+interface ResolveDateRangeInput extends DateParams {
+    /** A country (or one of its officials) is open. */
+    isCountryLevel: boolean;
+    today: IsoDate;
+}
+
+/**
+ * The date range in effect. A preset is resolved against today, so a shared link keeps meaning
+ * "the past 30 days" whenever it is opened; fixed dates are used as they are; with neither, a
+ * country opens on `COUNTRY_DEFAULT_DATE_PRESET` and the world view on all dates.
+ *
+ * @param input - URL date parameters, the level and today's date.
+ * @returns Inclusive date range; `null` bounds are open-ended.
+ */
+export const resolveDateRange = ({
+    from,
+    isCountryLevel,
+    range,
+    to,
+    today,
+}: ResolveDateRangeInput): DateRange => {
+    if (range) {
+        return getPresetRange(range, today);
+    }
+    if (from !== null || to !== null) {
+        return { from, to };
+    }
+    return isCountryLevel
+        ? getPresetRange(COUNTRY_DEFAULT_DATE_PRESET, today)
+        : { from: null, to: null };
+};
+
+/**
+ * URL parameters for a preset. "All dates" is written out inside a country, where leaving it
+ * unset would mean the default range instead.
+ *
+ * @param preset - Chosen preset.
+ * @param isCountryLevel - A country is open.
+ * @returns The parameters to store.
+ */
+export const presetParams = (preset: DatePreset, isCountryLevel: boolean): DateParams => ({
+    from: null,
+    range: preset === "all" && !isCountryLevel ? null : preset,
+    to: null,
+});
+
+/**
+ * URL parameters for fixed dates, such as a custom range or a calendar year. An empty range
+ * means all dates.
+ *
+ * @param range - Chosen range.
+ * @param isCountryLevel - A country is open.
+ * @returns The parameters to store.
+ */
+export const fixedRangeParams = (range: DateRange, isCountryLevel: boolean): DateParams =>
+    range.from === null && range.to === null
+        ? presetParams("all", isCountryLevel)
+        : { from: range.from, range: null, to: range.to };

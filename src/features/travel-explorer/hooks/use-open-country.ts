@@ -9,7 +9,7 @@ import type { CountryCode } from "@/types/geo.types";
 
 /**
  * Opens a country from anywhere (map, list, search, filters). From the world view a country
- * starts on recent and upcoming travel (`COUNTRY_DEFAULT_DATE_PRESET`); a range the user already chose is kept.
+ * starts on recent and upcoming travel (`COUNTRY_DEFAULT_DATE_PRESET` in `date-presets.utils`); a range the user already chose is kept.
  * A hidden panel slides back in, since that is where the country's details live.
  *
  * @returns `openCountry(code, view)`; `null` returns to the world view.
