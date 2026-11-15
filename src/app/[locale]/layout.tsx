@@ -5,6 +5,7 @@ import { Providers } from "@/components/layout/providers";
 import { fontVariables } from "@/components/themes/font.config";
 import { DEFAULT_THEME, THEMES } from "@/components/themes/theme.config";
 import { STORAGE_KEYS } from "@/configs/storage";
+import { getBaseUrl } from "@/lib/base-url";
 import { META_THEME_COLORS, siteConfig } from "@/lib/config";
 import { cn } from "@/lib/utils";
 
@@ -16,9 +17,23 @@ import { getMessages } from "next-intl/server";
 
 import { routing, type TLocales } from "@/i18n/routing";
 
+const SITE_NAME = "Track Your Leader";
+
 export const metadata: Metadata = {
+    applicationName: SITE_NAME,
     description: siteConfig.description,
-    title: siteConfig.title,
+    metadataBase: new URL(getBaseUrl()),
+    openGraph: {
+        description: siteConfig.description,
+        siteName: SITE_NAME,
+        title: siteConfig.title,
+        type: "website",
+    },
+    title: {
+        default: siteConfig.title,
+        template: `%s | ${SITE_NAME}`,
+    },
+    twitter: { card: "summary_large_image" },
 };
 
 export const viewport: Viewport = {

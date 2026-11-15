@@ -364,5 +364,10 @@
     "today": "Today",
     "inDays": "{count, plural, one {in {countLabel} day} other {in {countLabel} days}}",
     "daysAgo": "{count, plural, one {{countLabel} day ago} other {{countLabel} days ago}}"
+  },
+  "meta": {
+    "title": "Track Your Leader — Official Travel Explorer",
+    "heading": "Travel history and upcoming trips of world leaders",
+    "description": "Explore the international travel history and upcoming trips of heads of state, ministers and senior government officials on an interactive world map."
   }
 }

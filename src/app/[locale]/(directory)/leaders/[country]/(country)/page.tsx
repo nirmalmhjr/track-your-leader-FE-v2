@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getLocale, getTranslations } from "next-intl/server";
 
+import { ROUTES } from "@/configs/routes";
 import { CountryDirectoryView } from "@/features/leaders/components/country-directory-view";
 import { CountryHero } from "@/features/leaders/components/country-hero";
 import { CountryRail } from "@/features/leaders/components/country-rail";
@@ -9,6 +10,7 @@ import { DirectoryColumns } from "@/features/leaders/components/directory-column
 import { DirectoryFooter } from "@/features/leaders/components/directory-footer";
 import { leadersData } from "@/features/leaders/data/leaders-data.server";
 import { parseCountryParam } from "@/features/leaders/utils/leaders.utils";
+import { buildAlternates } from "@/lib/seo";
 import { buildCountryNames } from "@/lib/travel/country-names.server";
 
 interface CountryPageProps {
@@ -27,9 +29,14 @@ export async function generateMetadata({ params }: CountryPageProps): Promise<Me
     }
     const [t, locale] = await Promise.all([getTranslations("Leaders.meta"), getLocale()]);
     const country = buildCountryNames(locale)[directory.country.code] ?? directory.country.name;
+    const alternates = buildAlternates(ROUTES.leadersCountry(directory.country.code), locale);
+    const description = t("countryDescription", { country });
+    const title = t("countryTitle", { country });
     return {
-        description: t("countryDescription", { country }),
-        title: t("countryTitle", { country }),
+        alternates,
+        description,
+        openGraph: { description, title, type: "website", url: alternates.canonical },
+        title,
     };
 }
 

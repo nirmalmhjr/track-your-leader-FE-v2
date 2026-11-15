@@ -9,7 +9,8 @@
     "directoryDescription": "{countLabel} देशका वर्तमान र पूर्व राष्ट्र प्रमुख, सरकार प्रमुख र मन्त्रीहरू, उनीहरूको कार्यकाल र आधिकारिक भ्रमणसहित।",
     "countryTitle": "{country}का नेताहरू",
     "countryDescription": "{country}मा अहिले को पदमा छन्, पहिले को थिए, र उनीहरूले कहाँ भ्रमण गरे।",
-    "profileDescription": "{title}, {country}। कार्यकाल, परिचय र {count, plural, =0 {आधिकारिक भ्रमण} other {{countLabel} आधिकारिक भ्रमण}}।"
+    "profileDescription": "{title}, {country}। कार्यकाल, परिचय र {count, plural, =0 {आधिकारिक भ्रमण} other {{countLabel} आधिकारिक भ्रमण}}।",
+    "profileTitle": "{name}: आधिकारिक भ्रमण र भ्रमण इतिहास"
   },
   "rail": {
     "label": "देशहरू",

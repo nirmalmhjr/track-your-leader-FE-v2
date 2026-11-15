@@ -9,7 +9,8 @@
     "directoryDescription": "Current and former heads of state, heads of government and ministers of {countLabel} countries, with their careers and official travel.",
     "countryTitle": "Leaders of {country}",
     "countryDescription": "Who holds office in {country} today, who held it before, and where they travelled.",
-    "profileDescription": "{title}, {country}. Career, biography and {count, plural, =0 {official travel} one {{countLabel} recorded official trip} other {{countLabel} recorded official trips}}."
+    "profileDescription": "{title}, {country}. Career, biography and {count, plural, =0 {official travel} one {{countLabel} recorded official trip} other {{countLabel} recorded official trips}}.",
+    "profileTitle": "{name}: official trips and travel history"
   },
   "rail": {
     "label": "Countries",
