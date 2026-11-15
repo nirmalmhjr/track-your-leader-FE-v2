@@ -39,8 +39,11 @@ import type { IsoDate, Official, TravelRecord } from "@/types/travel.types";
 
 const TEXT_INPUT_DEBOUNCE_MS = 300;
 
-/** Date range applied when drilling into a country from the world view with no range set. */
-export const COUNTRY_DEFAULT_DATE_PRESET: DatePreset = "past30";
+/**
+ * Date range applied when drilling into a country from the world view with no range set:
+ * the past and next 30 days, so planned trips show alongside recent ones.
+ */
+export const COUNTRY_DEFAULT_DATE_PRESET: DatePreset = "around30";
 
 const parseAsIsoDateString = createParser<IsoDate>({
     parse: (value) => (isIsoDate(value) ? value : null),

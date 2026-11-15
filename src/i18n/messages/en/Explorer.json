@@ -97,6 +97,7 @@
     "presetsLabel": "Date presets",
     "presets": {
       "all": "All dates",
+      "around30": "Past & next 30 days",
       "past30": "Past 30 days",
       "past6m": "Past 6 months",
       "past12m": "Past 12 months",

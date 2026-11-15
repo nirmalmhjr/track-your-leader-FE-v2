@@ -3,6 +3,7 @@ import type { IsoDate } from "@/types/travel.types";
 
 export const DATE_PRESETS = [
     "all",
+    "around30",
     "past30",
     "past6m",
     "past12m",
@@ -33,6 +34,11 @@ export const getPresetRange = (preset: DatePreset, today: IsoDate): DateRange =>
     const year = Number(today.slice(0, 4));
 
     switch (preset) {
+        case "around30":
+            return {
+                from: addDays(today, -DAYS_IN_MONTH_WINDOW),
+                to: addDays(today, DAYS_IN_MONTH_WINDOW),
+            };
         case "past30":
             return { from: addDays(today, -DAYS_IN_MONTH_WINDOW), to: today };
         case "past6m":
