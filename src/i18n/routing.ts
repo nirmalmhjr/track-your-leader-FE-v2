@@ -9,8 +9,8 @@ export const routing = defineRouting({
 
     // The prefix strategy to use for the generated routes. "as-needed" means that the default locale won't have a prefix, while all other locales will.
     localePrefix: "as-needed",
-    // A list of all locales that are supported
-    locales: ["en", "ne", "es", "fr"],
+    // Only locales with message files: an untranslated locale would serve English duplicates
+    locales: ["en", "ne"],
 });
 
 export type TLocales = (typeof routing)["locales"][number];
