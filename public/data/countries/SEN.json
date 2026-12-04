@@ -135,7 +135,7 @@
       ],
       "countryCode": "SEN",
       "fullName": "Léopold Sédar Senghor",
-      "id": "leopold-sedar-senghor",
+      "id": "leopold-sedar-senghor-fra",
       "party": "French Section of the Workers' International",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/L%C3%A9opold_S%C3%A9dar_Senghor.jpg?width=160",
       "positions": [
@@ -145,7 +145,7 @@
             "head_of_government"
           ],
           "endDate": "1980-12-31",
-          "id": "leopold-sedar-senghor-p1",
+          "id": "leopold-sedar-senghor-fra-p1",
           "ministry": null,
           "portfolio": null,
           "startDate": "1960-09-06",
@@ -156,7 +156,7 @@
             "minister"
           ],
           "endDate": "1970-09-14",
-          "id": "leopold-sedar-senghor-p2",
+          "id": "leopold-sedar-senghor-fra-p2",
           "ministry": "Ministry of the Armed Forces of Senegal",
           "portfolio": "defence",
           "startDate": "1968-06-25",
@@ -166,20 +166,81 @@
           "categories": [
             "legislator"
           ],
-          "endDate": null,
-          "id": "leopold-sedar-senghor-p3",
+          "countryCode": "FRA",
+          "endDate": "1959-07-15",
+          "id": "leopold-sedar-senghor-fra-p3",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
-          "title": "Member of the French National Assembly",
-          "undated": true
+          "startDate": "1958-12-09",
+          "title": "Member of the French National Assembly"
         },
         {
           "categories": [
             "legislator"
           ],
+          "countryCode": "FRA",
+          "endDate": "1958-12-08",
+          "id": "leopold-sedar-senghor-fra-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1956-01-02",
+          "title": "Member of the French National Assembly"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "countryCode": "FRA",
+          "endDate": "1955-12-01",
+          "id": "leopold-sedar-senghor-fra-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1951-06-17",
+          "title": "Member of the French National Assembly"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "countryCode": "FRA",
+          "endDate": "1951-07-04",
+          "id": "leopold-sedar-senghor-fra-p6",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1946-11-10",
+          "title": "Member of the French National Assembly"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "countryCode": "FRA",
+          "endDate": "1946-11-27",
+          "id": "leopold-sedar-senghor-fra-p7",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1946-06-02",
+          "title": "Member of the French National Assembly"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "countryCode": "FRA",
+          "endDate": "1946-06-10",
+          "id": "leopold-sedar-senghor-fra-p8",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1945-10-21",
+          "title": "Member of the French National Assembly"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "countryCode": "FRA",
           "endDate": null,
-          "id": "leopold-sedar-senghor-p4",
+          "id": "leopold-sedar-senghor-fra-p9",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -2882,7 +2943,7 @@
           "url": "https://en.wikipedia.org/wiki/Daniel_Cabou"
         }
       ],
-      "summary": "Daniel Cabou (July 6, 1929 – December 17, 2018) was a Senegalese politician, minister, and former Secretary General of the Central Bank of West African States (BCEAO).",
+      "summary": "Daniel Cabou (June 16, 1929 – December 17, 2018) was a Senegalese politician, minister, and former Secretary General of the Central Bank of West African States (BCEAO).",
       "wikidataId": "Q3013813"
     },
     {
@@ -3984,7 +4045,7 @@
       "aliases": [],
       "countryCode": "SEN",
       "fullName": "Mamadou Dia",
-      "id": "mamadou-dia",
+      "id": "mamadou-dia-fra",
       "party": "Socialist Party of Senegal",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mamadou_Dia_1962.jpg?width=160",
       "positions": [
@@ -3993,7 +4054,7 @@
             "minister"
           ],
           "endDate": "1962-12-19",
-          "id": "mamadou-dia-p1",
+          "id": "mamadou-dia-fra-p1",
           "ministry": "Ministry of the Armed Forces of Senegal",
           "portfolio": "defence",
           "startDate": "1961-05-13",
@@ -4004,7 +4065,7 @@
             "head_of_government"
           ],
           "endDate": "1962-12-18",
-          "id": "mamadou-dia-p2",
+          "id": "mamadou-dia-fra-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "1957-05-18",
@@ -4014,20 +4075,32 @@
           "categories": [
             "legislator"
           ],
-          "endDate": null,
-          "id": "mamadou-dia-p3",
+          "countryCode": "FRA",
+          "endDate": "1959-07-15",
+          "id": "mamadou-dia-fra-p3",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
-          "title": "Member of the French National Assembly",
-          "undated": true
+          "startDate": "1958-12-09",
+          "title": "Member of the French National Assembly"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "countryCode": "FRA",
+          "endDate": "1958-12-08",
+          "id": "mamadou-dia-fra-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1956-01-02",
+          "title": "Member of the French National Assembly"
         },
         {
           "categories": [
             "legislator"
           ],
           "endDate": null,
-          "id": "mamadou-dia-p4",
+          "id": "mamadou-dia-fra-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -4038,8 +4111,9 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "FRA",
           "endDate": null,
-          "id": "mamadou-dia-p5",
+          "id": "mamadou-dia-fra-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -5825,7 +5899,7 @@
           "url": "https://en.wikipedia.org/wiki/Seydina_Oumar_Sy"
         }
       ],
-      "summary": "Seydina Oumar Sy (born October 10, 1937 in Kayes) is a Senegalese politician. He served as Foreign Minister of Senegal from 1990 to 1991.",
+      "summary": "Seydina Oumar Sy (born October 10, 1937, in Kayes) is a Senegalese politician. He served as Foreign Minister of Senegal from 1990 to 1991.",
       "wikidataId": "Q3481004"
     },
     {
@@ -6324,6 +6398,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "AUS",
           "endDate": "2017-09-07",
           "id": "mansour-elimane-kane-p3",
           "ministry": "Ministry of Infrastructure and Transport",
@@ -8095,8 +8170,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -9277,8 +9352,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -10682,8 +10757,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -10794,8 +10869,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -11169,8 +11244,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -11524,8 +11599,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -12522,8 +12597,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -12819,8 +12894,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -13480,8 +13555,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -13566,8 +13641,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -17748,8 +17823,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -18175,8 +18250,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -19140,8 +19215,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -20076,8 +20151,8 @@
       "endDate": "1961-11-03",
       "engagements": [],
       "eventName": null,
-      "id": "leopold-sedar-senghor--1961-11-03--USA",
-      "officialId": "leopold-sedar-senghor",
+      "id": "leopold-sedar-senghor-fra--1961-11-03--USA",
+      "officialId": "leopold-sedar-senghor-fra",
       "purpose": "Official visit. In U.S. October 30–November 4. Also visited New York City.",
       "sources": [
         {
@@ -20108,8 +20183,8 @@
       "endDate": "1966-12-31",
       "engagements": [],
       "eventName": null,
-      "id": "leopold-sedar-senghor--1966-01-01--CAN",
-      "officialId": "leopold-sedar-senghor",
+      "id": "leopold-sedar-senghor-fra--1966-01-01--CAN",
+      "officialId": "leopold-sedar-senghor-fra",
       "purpose": "Visit to Canada",
       "sources": [
         {
@@ -20136,8 +20211,8 @@
       "endDate": "1966-09-28",
       "engagements": [],
       "eventName": null,
-      "id": "leopold-sedar-senghor--1966-09-28--USA",
-      "officialId": "leopold-sedar-senghor",
+      "id": "leopold-sedar-senghor-fra--1966-09-28--USA",
+      "officialId": "leopold-sedar-senghor-fra",
       "purpose": "State Visit.",
       "sources": [
         {
@@ -20168,8 +20243,8 @@
       "endDate": "1971-06-18",
       "engagements": [],
       "eventName": null,
-      "id": "leopold-sedar-senghor--1971-06-18--USA",
-      "officialId": "leopold-sedar-senghor",
+      "id": "leopold-sedar-senghor-fra--1971-06-18--USA",
+      "officialId": "leopold-sedar-senghor-fra",
       "purpose": "Private visit. In the U.S. June 12–18. Also visited Cambridge, Mass.",
       "sources": [
         {
@@ -20200,8 +20275,8 @@
       "endDate": "1971-10-16",
       "engagements": [],
       "eventName": null,
-      "id": "leopold-sedar-senghor--1971-10-12--IRN",
-      "officialId": "leopold-sedar-senghor",
+      "id": "leopold-sedar-senghor-fra--1971-10-12--IRN",
+      "officialId": "leopold-sedar-senghor-fra",
       "purpose": "Visit to Iran",
       "sources": [
         {
@@ -20228,8 +20303,8 @@
       "endDate": "1975-12-31",
       "engagements": [],
       "eventName": null,
-      "id": "leopold-sedar-senghor--1975-01-01--MEX",
-      "officialId": "leopold-sedar-senghor",
+      "id": "leopold-sedar-senghor-fra--1975-01-01--MEX",
+      "officialId": "leopold-sedar-senghor-fra",
       "purpose": "Visit to Mexico",
       "sources": [
         {
@@ -20256,8 +20331,8 @@
       "endDate": "1975-05-22",
       "engagements": [],
       "eventName": null,
-      "id": "leopold-sedar-senghor--1975-05-22--USA",
-      "officialId": "leopold-sedar-senghor",
+      "id": "leopold-sedar-senghor-fra--1975-05-22--USA",
+      "officialId": "leopold-sedar-senghor-fra",
       "purpose": "Private visit.",
       "sources": [
         {
@@ -20288,8 +20363,8 @@
       "endDate": "1978-06-08",
       "engagements": [],
       "eventName": null,
-      "id": "leopold-sedar-senghor--1978-06-08--USA",
-      "officialId": "leopold-sedar-senghor",
+      "id": "leopold-sedar-senghor-fra--1978-06-08--USA",
+      "officialId": "leopold-sedar-senghor-fra",
       "purpose": "Private visit.",
       "sources": [
         {
@@ -20320,8 +20395,8 @@
       "endDate": "1979-04-22",
       "engagements": [],
       "eventName": null,
-      "id": "leopold-sedar-senghor--1979-04-16--JPN",
-      "officialId": "leopold-sedar-senghor",
+      "id": "leopold-sedar-senghor-fra--1979-04-16--JPN",
+      "officialId": "leopold-sedar-senghor-fra",
       "purpose": "Visit to Japan",
       "sources": [
         {
@@ -20348,8 +20423,8 @@
       "endDate": "1980-04-08",
       "engagements": [],
       "eventName": null,
-      "id": "leopold-sedar-senghor--1980-04-05--USA",
-      "officialId": "leopold-sedar-senghor",
+      "id": "leopold-sedar-senghor-fra--1980-04-05--USA",
+      "officialId": "leopold-sedar-senghor-fra",
       "purpose": "Private visit. Met with President Carter April 8.",
       "sources": [
         {
@@ -20462,8 +20537,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -20636,8 +20711,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -22075,8 +22150,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -22662,8 +22737,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -22918,8 +22993,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -23181,8 +23256,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -23709,8 +23784,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -24773,8 +24848,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -25942,8 +26017,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -28152,8 +28227,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -28180,8 +28255,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -28603,8 +28678,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -28722,8 +28797,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -29141,8 +29216,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -29859,8 +29934,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",

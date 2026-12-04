@@ -1145,17 +1145,6 @@
           "portfolio": null,
           "startDate": "2025-02-08",
           "title": "Prime Minister of Lebanon"
-        },
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": "2017-12-15",
-          "id": "nawaf-salam-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2007-07-13",
-          "title": "Permanent Representative of Lebanon to the United Nations"
         }
       ],
       "sources": [
@@ -1283,7 +1272,7 @@
           "url": "https://en.wikipedia.org/wiki/Omar_Karami"
         }
       ],
-      "summary": "Omar Abdul Hamid Karami (last name also spelled Karamé and Karameh) was the 39th prime minister of Lebanon for two non-consecutive terms. He was Prime Minister for the first time from 24 December 1990, when Selim al-Hoss gave up power, until May 1992, when he resigned due to economic instability.",
+      "summary": "Omar Abdul Hamid Karami (last name also spelled Karamé and Karameh) was a Lebanese lawyer and politician who served as 39th prime minister of Lebanon for two non-consecutive terms. He was Prime Minister for the first time from 24 December 1990, when Salim Al-Huss gave up power, until May 1992, when he resigned due to economic instability.",
       "wikidataId": "Q396606"
     },
     {
@@ -3753,18 +3742,6 @@
           "portfolio": "foreign_affairs",
           "startDate": "1964-04-01",
           "title": "Minister of Foreign Affairs of Lebanon"
-        },
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": null,
-          "id": "fouad-ammoun-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Permanent Representative of Lebanon to the United Nations",
-          "undated": true
         }
       ],
       "sources": [
@@ -4169,7 +4146,7 @@
           "url": "https://en.wikipedia.org/wiki/Hector_Hajjar"
         }
       ],
-      "summary": "Hector Hajjar is a Lebanese politician and doctor. He served as Minister of Social Affairs at a caretaker capacity in the Third Najib Mikati cabinet from 10 September 2021 to 8 February 2025.",
+      "summary": "Hector Hajjar is a Lebanese dentist, social activist and politician. The founder of Message de Paix, a charity for adults with intellectual disabilities, he served as Minister of Social Affairs in the Third Najib Mikati cabinet from 10 September 2021 to 8 February 2025, in a caretaker capacity from May 2022.",
       "wikidataId": "Q108524708"
     },
     {
@@ -5631,7 +5608,7 @@
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/lebanon/"
         }
       ],
-      "summary": "Agricultural engineer, Lebanon.",
+      "summary": "",
       "wikidataId": "Q132342004"
     },
     {
@@ -6057,7 +6034,7 @@
           "url": "https://en.wikipedia.org/wiki/Salim_Al-Huss"
         }
       ],
-      "summary": "Salim Ahmad al-Huss, also spelled Selim El-Hoss, was a Lebanese politician who served as the prime minister of Lebanon and a longtime Member of Parliament representing his hometown, Beirut. He was known as a technocrat.",
+      "summary": "Salim Ahmad al-Huss, also spelled Selim El-Hoss, was a Lebanese economist and politician who served as the prime minister of Lebanon and a longtime Member of Parliament representing his hometown, Beirut. He was known as a technocrat.",
       "wikidataId": "Q2094707"
     },
     {
@@ -7980,6 +7957,52 @@
       ],
       "summary": "Saad El-Din Rafik Al-Hariri is a Lebanese businessman and politician who served as the prime minister of Lebanon from 2009 to 2011 and 2016 to 2020. The son of Rafic Hariri, he founded and has been leading the Future Movement party since 2007.",
       "wikidataId": "Q296771"
+    },
+    {
+      "aliases": [
+        "Ṣubḥī Maḥmaṣānī"
+      ],
+      "countryCode": "LBN",
+      "fullName": "Sobhi Mahmassani",
+      "id": "sobhi-mahmassani",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1986-09-10",
+          "id": "sobhi-mahmassani-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1964-01-01",
+          "title": "Member of the Parliament of Lebanon"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1968-01-01",
+          "id": "sobhi-mahmassani-p2",
+          "ministry": "Ministry of Economy and Trade",
+          "portfolio": "trade",
+          "startDate": "1966-01-01",
+          "title": "Minister of Economy and Trade"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q15257863"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sobhi_Mahmassani"
+        }
+      ],
+      "summary": "Sobhi R. Mahmassani (Arabic: صبحي محمصاني, January 29, 1909 – September 10, 1986) was a Lebanese legal scholar, practising lawyer, judge, and political figure helped to build the legal and civic foundations of the then-nascent country of Lebanon, and whose writings on Islamic jurisprudence remain authoritative works on this topic for legal scholars and researchers.",
+      "wikidataId": "Q15257863"
     }
   ],
   "trips": [
@@ -8334,8 +8357,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -8894,8 +8917,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -10131,8 +10154,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -11547,8 +11570,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -12607,8 +12630,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -13717,8 +13740,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -14319,8 +14342,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -14896,8 +14919,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -15710,8 +15733,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -16114,8 +16137,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -16300,8 +16323,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -16483,8 +16506,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -16997,8 +17020,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",

@@ -158,7 +158,7 @@
           "url": "https://en.wikipedia.org/wiki/D._B._Wijetunga"
         }
       ],
-      "summary": "Sri Lankabhimanya Dingiri Banda Wijetunga was a Sri Lankan politician who served as the fourth president of Sri Lanka from 7 May 1993 to 12 November 1994, Prime Minister of Sri Lanka from 3 March 1989 to 7 May 1993, and Governor of North Western Province from 1988 to 1989. He was awarded Sri Lankabhimanya, Sri Lanka's highest civilian award in 1993 by president Ranasinghe Premadasa.",
+      "summary": "Sri Lankabhimanya Dingiri Banda Wijetunga was a Sri Lankan politician who served as the fourth president of Sri Lanka from 7 May 1993 to 12 November 1994, Prime Minister of Sri Lanka from 3 March 1989 to 7 May 1993, and Governor of North Western Province from 1988 to 1989. He was awarded Sri Lankabhimanya, Sri Lanka's highest civilian award, in 1993 by President Ranasinghe Premadasa.",
       "wikidataId": "Q469036"
     },
     {
@@ -338,7 +338,7 @@
           "url": "https://en.wikipedia.org/wiki/Ranasinghe_Premadasa"
         }
       ],
-      "summary": "Sri Lankabhimanya Ranasinghe Premadasa was a Sri Lankan politician who served as the third president of Sri Lanka from 1989 until his assassination in 1993. He previously served as Prime Minister of Sri Lanka from 1978 to 1989, with his tenure making him the longest-serving uninterrupted Prime Minister of Sri Lanka.",
+      "summary": "Sri Lankabhimanya Ranasinghe Premadasa was a Sri Lankan politician who served as the third president of Sri Lanka from 1989 until his assassination in 1993. A longtime member of the United National Party, he previously served as Prime Minister of Sri Lanka from 1978 to 1989, with his tenure making him the longest-serving uninterrupted Prime Minister of Sri Lanka.",
       "wikidataId": "Q472323"
     },
     {
@@ -372,7 +372,7 @@
           "url": "https://en.wikipedia.org/wiki/William_Gopallawa"
         }
       ],
-      "summary": "William Gopallawa was a Sri Lankan politician and statesman who served as the last Governor-General of Ceylon from 1962 to 1972. That year, Ceylon became a republic, and changed its name to Sri Lanka; he would serve as the first and only non-executive President of Sri Lanka until 1978.",
+      "summary": "William Gopallawa was a Sri Lankan statesman who served as the last Governor-General of Ceylon from 1962 to 1972. That year, Ceylon became a republic, and changed its name to Sri Lanka; he would serve as the first and only non-executive President of Sri Lanka until 1978.",
       "wikidataId": "Q205993"
     },
     {
@@ -537,7 +537,7 @@
           "url": "https://en.wikipedia.org/wiki/John_Kotelawala"
         }
       ],
-      "summary": "General Sir John Lionel Kotelawala was a Sri Lankan statesman, who served as the third Prime Minister of Ceylon (Sri Lanka) from 1953 to 1956. Born to a wealthy landholding and mining family, Kotelawala had a difficult childhood with the suicide of his father and the financial difficulties that followed.",
+      "summary": "General Sir John Lionel Kotelawala was a Sri Lankan statesman, who served as the third Prime Minister of Ceylon (Sri Lanka) from 1953 to 1956. A longtime member of the United National Party (UNP), he held various cabinet positions under previous governments.",
       "wikidataId": "Q4271789"
     },
     {
@@ -702,7 +702,7 @@
           "url": "https://en.wikipedia.org/wiki/S._W._R._D._Bandaranaike"
         }
       ],
-      "summary": "Solomon West Ridgeway Dias Bandaranaike (8 January 1899 – 26 September 1959), also known as \"The Silver Bell of Asia\" (ආසියාවේ රිදී සීනුව), was a Ceylonese statesman who served as the fourth Prime Minister of the Dominion of Ceylon (now Sri Lanka), from 1956 until his assassination in 1959. The founder of the left-wing and Sinhalese nationalist Sri Lanka Freedom Party (SLFP), he was elected the fourth Prime Minister of Ceylon after creating a powerful coalition called the Mahajana Eksath Peramuna and contesting on the lines of Sinhalese nationalism and democratic socialism.",
+      "summary": "Solomon West Ridgeway Dias Bandaranaike (8 January 1899 – 26 September 1959), also known as \"The Silver Bell of Asia\", was a Ceylonese statesman who served as the fourth Prime Minister of the Dominion of Ceylon from 1956 until his assassination in 1959. The founder of the left-wing and Sinhalese nationalist Sri Lanka Freedom Party (SLFP), he was elected as Prime Minister after creating a powerful coalition called the Mahajana Eksath Peramuna and contesting on the lines of Sinhalese nationalism and democratic socialism.",
       "wikidataId": "Q313997"
     },
     {
@@ -841,7 +841,7 @@
           "url": "https://en.wikipedia.org/wiki/Ali_Sabry_(Sri_Lankan_politician)"
         }
       ],
-      "summary": "Mohamed Uvais Mohamed Ali Sabry, PC, MP, also known as Ali Sabry, is a Sri Lankan lawyer and politician. He was the Minister of Foreign Affairs from 22 July 2022 to 23 September 2024.",
+      "summary": "Mohamed Uvais Mohamed Ali Sabry, PC, MP, commonly known as Ali Sabry, is a Sri Lankan lawyer and politician. He was the Minister of Foreign Affairs from 22 July 2022 to 23 September 2024.",
       "wikidataId": "Q98293656"
     },
     {
@@ -2203,7 +2203,8 @@
     },
     {
       "aliases": [
-        "Nandasena Gotabaya Rajapaksa"
+        "Nandasena Gotabaya Rajapaksa",
+        "Rajapakse"
       ],
       "countryCode": "LKA",
       "fullName": "Gotabaya Rajapaksa",
@@ -4146,196 +4147,6 @@
       "wikidataId": "Q7289433"
     },
     {
-      "aliases": [
-        "Ranil Wickramasinghe"
-      ],
-      "countryCode": "LKA",
-      "fullName": "Ranil Wickremesinghe",
-      "id": "ranil-wickremesinghe",
-      "party": "United National Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Prime_Minister_of_the_Democratic_Socialist_Republic_of_Sri_Lanka%2C_Mr._Ranil_Wickremesinghe%2C_at_Hyderabad_House%2C_in_New_Delhi_on_November_23%2C_2017.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2024-09-23",
-          "id": "ranil-wickremesinghe-p1",
-          "ministry": "Ministry of Defence",
-          "portfolio": "defence",
-          "startDate": "2022-07-21",
-          "title": "Minister of Defence"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2024-09-23",
-          "id": "ranil-wickremesinghe-p2",
-          "ministry": "Ministry of Finance of Sri Lanka",
-          "portfolio": "finance",
-          "startDate": "2022-05-26",
-          "title": "Minister of Finance of Sri Lanka"
-        },
-        {
-          "categories": [
-            "head_of_state",
-            "head_of_government"
-          ],
-          "endDate": "2024-09-23",
-          "id": "ranil-wickremesinghe-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2022-07-15",
-          "title": "President of Sri Lanka"
-        },
-        {
-          "categories": [
-            "head_of_government"
-          ],
-          "endDate": "2022-07-21",
-          "id": "ranil-wickremesinghe-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2022-05-12",
-          "title": "Prime Minister of Sri Lanka"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2022-07-20",
-          "id": "ranil-wickremesinghe-p5",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2021-06-23",
-          "title": "Member of the Parliament of Sri Lanka"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2021-06-23",
-          "id": "ranil-wickremesinghe-p6",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1994-06-24",
-          "title": "Member of the Parliament of Sri Lanka"
-        },
-        {
-          "categories": [
-            "head_of_government"
-          ],
-          "endDate": "2019-11-21",
-          "id": "ranil-wickremesinghe-p7",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2018-12-15",
-          "title": "Prime Minister of Sri Lanka"
-        },
-        {
-          "categories": [
-            "head_of_government"
-          ],
-          "endDate": "2018-10-26",
-          "id": "ranil-wickremesinghe-p8",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2015-01-09",
-          "title": "Prime Minister of Sri Lanka"
-        },
-        {
-          "categories": [
-            "party_leader"
-          ],
-          "endDate": "2015-01-09",
-          "id": "ranil-wickremesinghe-p9",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2004-04-22",
-          "title": "Leader of the Opposition"
-        },
-        {
-          "categories": [
-            "head_of_government"
-          ],
-          "endDate": "2004-04-06",
-          "id": "ranil-wickremesinghe-p10",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2001-12-09",
-          "title": "Prime Minister of Sri Lanka"
-        },
-        {
-          "categories": [
-            "party_leader"
-          ],
-          "endDate": "2001-10-10",
-          "id": "ranil-wickremesinghe-p11",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1994-10-28",
-          "title": "Leader of the Opposition"
-        },
-        {
-          "categories": [
-            "head_of_government"
-          ],
-          "endDate": "1994-08-18",
-          "id": "ranil-wickremesinghe-p12",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1993-05-07",
-          "title": "Prime Minister of Sri Lanka"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1994-06-24",
-          "id": "ranil-wickremesinghe-p13",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1989-03-09",
-          "title": "Member of the Parliament of Sri Lanka"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1989-03-09",
-          "id": "ranil-wickremesinghe-p14",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1977-07-22",
-          "title": "Member of the Parliament of Sri Lanka"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1989-01-02",
-          "id": "ranil-wickremesinghe-p15",
-          "ministry": "Ministry of Education",
-          "portfolio": "education",
-          "startDate": "1980-02-14",
-          "title": "Minister of Education"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q983402"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Ranil_Wickremesinghe"
-        }
-      ],
-      "summary": "Ranil Wickremesinghe is a Sri Lankan politician who served as the ninth president of Sri Lanka from 2022 to 2024. He has also served as Prime Minister of Sri Lanka from 1993–1994, 2001–2004, 2015–2018, 2018-2019 and in 2022.",
-      "wikidataId": "Q983402"
-    },
-    {
       "aliases": [],
       "countryCode": "LKA",
       "fullName": "Richard Pathirana",
@@ -4993,7 +4804,7 @@
           "url": "https://en.wikipedia.org/wiki/Udaya_Gammanpila"
         }
       ],
-      "summary": "Udaya Prabath Gammanpila (born 6 February 1970) is a Sri Lankan nationalist politician. By profession, he is a computer engineer, a lawyer and a politician.",
+      "summary": "Udaya Prabath Gammanpila (born 6 February 1970) is a Sri Lankan nationalist politician. By profession, he is a lawyer and a politician.",
       "wikidataId": "Q7876981"
     },
     {
@@ -5578,6 +5389,207 @@
     },
     {
       "aliases": [
+        "Ranil Wickramasinghe"
+      ],
+      "countryCode": "LKA",
+      "fullName": "Ranil Wickremesinghe",
+      "id": "ranil-wickremesinghe",
+      "party": "United National Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Prime_Minister_of_the_Democratic_Socialist_Republic_of_Sri_Lanka%2C_Mr._Ranil_Wickremesinghe%2C_at_Hyderabad_House%2C_in_New_Delhi_on_November_23%2C_2017.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": null,
+          "id": "ranil-wickremesinghe-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1994-01-01",
+          "title": "List of leaders of the United National Party"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2024-09-23",
+          "id": "ranil-wickremesinghe-p2",
+          "ministry": "Ministry of Defence",
+          "portfolio": "defence",
+          "startDate": "2022-07-21",
+          "title": "Minister of Defence"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2024-09-23",
+          "id": "ranil-wickremesinghe-p3",
+          "ministry": "Ministry of Finance of Sri Lanka",
+          "portfolio": "finance",
+          "startDate": "2022-05-26",
+          "title": "Minister of Finance of Sri Lanka"
+        },
+        {
+          "categories": [
+            "head_of_state",
+            "head_of_government"
+          ],
+          "endDate": "2024-09-23",
+          "id": "ranil-wickremesinghe-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-07-15",
+          "title": "President of Sri Lanka"
+        },
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "2022-07-21",
+          "id": "ranil-wickremesinghe-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-05-12",
+          "title": "Prime Minister of Sri Lanka"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2022-07-20",
+          "id": "ranil-wickremesinghe-p6",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2021-06-23",
+          "title": "Member of the Parliament of Sri Lanka"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2021-06-23",
+          "id": "ranil-wickremesinghe-p7",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1994-06-24",
+          "title": "Member of the Parliament of Sri Lanka"
+        },
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "2019-11-21",
+          "id": "ranil-wickremesinghe-p8",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2018-12-15",
+          "title": "Prime Minister of Sri Lanka"
+        },
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "2018-10-26",
+          "id": "ranil-wickremesinghe-p9",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2015-01-09",
+          "title": "Prime Minister of Sri Lanka"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "2015-01-09",
+          "id": "ranil-wickremesinghe-p10",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2004-04-22",
+          "title": "Leader of the Opposition"
+        },
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "2004-04-06",
+          "id": "ranil-wickremesinghe-p11",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2001-12-09",
+          "title": "Prime Minister of Sri Lanka"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "2001-10-10",
+          "id": "ranil-wickremesinghe-p12",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1994-10-28",
+          "title": "Leader of the Opposition"
+        },
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "1994-08-18",
+          "id": "ranil-wickremesinghe-p13",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1993-05-07",
+          "title": "Prime Minister of Sri Lanka"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1994-06-24",
+          "id": "ranil-wickremesinghe-p14",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1989-03-09",
+          "title": "Member of the Parliament of Sri Lanka"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1989-03-09",
+          "id": "ranil-wickremesinghe-p15",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1977-07-22",
+          "title": "Member of the Parliament of Sri Lanka"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1989-01-02",
+          "id": "ranil-wickremesinghe-p16",
+          "ministry": "Ministry of Education",
+          "portfolio": "education",
+          "startDate": "1980-02-14",
+          "title": "Minister of Education"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q983402"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ranil_Wickremesinghe"
+        }
+      ],
+      "summary": "Ranil Wickremesinghe is a Sri Lankan politician who served as the ninth president of Sri Lanka from 2022 to 2024. He has also served as Prime Minister of Sri Lanka from 1993–1994, 2001–2004, 2015–2018, 2018-2019 and in 2022.",
+      "wikidataId": "Q983402"
+    },
+    {
+      "aliases": [
         "Abdul Hameed Mohamed Fowzie"
       ],
       "countryCode": "LKA",
@@ -5689,7 +5701,7 @@
           "url": "https://en.wikipedia.org/wiki/Basil_Rajapaksa"
         }
       ],
-      "summary": "Basil Rajapaksa (හොර වේසිගෙ පුතා) (born 27 April 1951) is a Sri Lankan politician. He is a former Minister of Finance and Member of Parliament for the national list.",
+      "summary": "Basil Rajapaksa (born 27 April 1951) is a Sri Lankan politician. He is a former Minister of Finance and Member of Parliament for the national list.",
       "wikidataId": "Q3179975"
     },
     {
@@ -5953,7 +5965,7 @@
           "url": "https://en.wikipedia.org/wiki/Gitanjana_Gunawardena"
         }
       ],
-      "summary": "Gitanjana Gunawardena is a Sri Lankan politician, former member of Parliament of Sri Lanka and former minister. He is a Chartered Engineer by profession.",
+      "summary": "Gitanjana Gunawardena (born 24 February 1952) is a Sri Lankan politician, former member of Parliament of Sri Lanka and former minister. He is a Chartered Engineer by profession.",
       "wikidataId": "Q3529274"
     },
     {
@@ -7434,13 +7446,13 @@
       },
       "endDate": "2024-12-17",
       "engagements": [
-        "First overseas visit by President Disanayake after being elected president.",
-        "Met with Indian Prime Minister Narendra Modi, Indian President Droupadi Murmu, Indian External Affairs Minister S."
+        "Met with Indian Prime Minister Narendra Modi, Indian President Droupadi Murmu, Indian External Affairs Minister S.",
+        "Jaishankar and several other Indian diplomats."
       ],
       "eventName": null,
       "id": "anura-kurankan-dissanayake--2024-12-15--IND",
       "officialId": "anura-kurankan-dissanayake",
-      "purpose": "State Visit",
+      "purpose": "State visit",
       "sources": [
         {
           "label": "Ministry of External Affairs, India",
@@ -7448,7 +7460,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_India"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Anura_Kumara_Dissanayake"
         },
         {
           "label": "COLT dataset",
@@ -7710,17 +7722,17 @@
       },
       "endDate": "2026-02-20",
       "engagements": [
-        "EU represented by executive VP of the European Commission Henna Virkkunen.",
-        "UK represented by Deputy PM David Lammy."
+        "Represented Sri Lanka and addressed the summit.",
+        "Conducted bilateral meetings with Prime Minister Narendra Modi, Ambassador Sergio Gor and other dignitaries."
       ],
-      "eventName": "AI Impact Summit",
+      "eventName": "India AI Impact Summit 2026",
       "id": "anura-kurankan-dissanayake--2026-02-17--IND",
       "officialId": "anura-kurankan-dissanayake",
-      "purpose": "AI Impact Summit",
+      "purpose": "India AI Impact Summit 2026",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_India"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Anura_Kumara_Dissanayake"
         }
       ],
       "startDate": "2026-02-17",
@@ -10538,6 +10550,36 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "St. John's",
+        "coordinates": [
+          -61.844722222,
+          17.121111111
+        ],
+        "countryCode": "ATG",
+        "region": "Americas"
+      },
+      "endDate": "2026-11-06",
+      "engagements": [
+        "Represented Sri Lanka at the meeting.",
+        "Held bilateral meetings with leaders and representatives of several Commonwealth member states."
+      ],
+      "eventName": "2026 Commonwealth Heads of Government Meeting",
+      "id": "harini-amarasuriya--2026-10-31--ATG",
+      "officialId": "harini-amarasuriya",
+      "purpose": "2026 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Harini_Amarasuriya"
+        }
+      ],
+      "startDate": "2026-10-31",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Washington",
         "coordinates": [
           -77.0369,
@@ -10795,8 +10837,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -10926,7 +10968,7 @@
       "type": "other"
     },
     {
-      "datePrecision": "month",
+      "datePrecision": "day",
       "destination": {
         "city": "New Delhi",
         "coordinates": [
@@ -10936,19 +10978,19 @@
         "countryCode": "IND",
         "region": "Asia"
       },
-      "endDate": "1983-11-30",
+      "endDate": "1983-11-29",
       "engagements": [],
       "eventName": "1983 Commonwealth Heads of Government Meeting",
-      "id": "junius-richard-jayewardene--1983-11-01--IND",
+      "id": "junius-richard-jayewardene--1983-11-23--IND",
       "officialId": "junius-richard-jayewardene",
-      "purpose": "1983 Commonwealth Heads of Government Meeting",
+      "purpose": "Attended the 1983 Commonwealth Heads of Government Meeting",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_J._R._Jayewardene"
+          "url": "https://en.wikipedia.org/wiki/1983_Commonwealth_Heads_of_Government_Meeting"
         }
       ],
-      "startDate": "1983-11-01",
+      "startDate": "1983-11-23",
       "statusHint": null,
       "type": "summit"
     },
@@ -11491,6 +11533,33 @@
       "startDate": "2010-02-08",
       "statusHint": null,
       "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Thimphu",
+        "coordinates": [
+          89.63367,
+          27.47135
+        ],
+        "countryCode": "BTN",
+        "region": "Asia"
+      },
+      "endDate": "2010-04-29",
+      "engagements": [],
+      "eventName": "16th SAARC summit",
+      "id": "mahinda-rajapaksa--2010-04-28--BTN",
+      "officialId": "mahinda-rajapaksa",
+      "purpose": "Attended the 16th SAARC summit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/16th_SAARC_summit"
+        }
+      ],
+      "startDate": "2010-04-28",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -14252,33 +14321,6 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Kathmandu",
-        "coordinates": [
-          85.32,
-          27.71
-        ],
-        "countryCode": "NPL",
-        "region": "Asia"
-      },
-      "endDate": "2014-11-27",
-      "engagements": [],
-      "eventName": "18th SAARC summit",
-      "id": "maithripala-sirisena--2014-11-26--NPL",
-      "officialId": "maithripala-sirisena",
-      "purpose": "Attended the 18th SAARC summit",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/18th_SAARC_summit"
-        }
-      ],
-      "startDate": "2014-11-26",
-      "statusHint": null,
-      "type": "summit"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
         "city": "New Delhi",
         "coordinates": [
           77.208888888,
@@ -16170,6 +16212,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Melbourne",
+        "coordinates": [
+          144.963055555,
+          -37.814166666
+        ],
+        "countryCode": "AUS",
+        "region": "Oceania"
+      },
+      "endDate": "1981-10-07",
+      "engagements": [],
+      "eventName": "1981 Commonwealth Heads of Government Meeting",
+      "id": "ranasinghe-premadasa--1981-09-30--AUS",
+      "officialId": "ranasinghe-premadasa",
+      "purpose": "Attended the 1981 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1981_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1981-09-30",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Washington",
         "coordinates": [
           -77.0369,
@@ -17421,8 +17490,8 @@
       "destination": {
         "city": "Sharm El Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"

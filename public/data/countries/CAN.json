@@ -321,7 +321,7 @@
       "fullName": "Jules Léger",
       "id": "jules-leger",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jules_Leger_Jan_1974_(3-4_cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -1436,6 +1436,83 @@
     {
       "aliases": [],
       "countryCode": "CAN",
+      "fullName": "Alain Therrien",
+      "id": "alain-therrien",
+      "party": "Parti Québécois",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "alain-therrien-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-10-21",
+          "title": "President of the Treasury Board"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2025-04-27",
+          "id": "alain-therrien-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2021-09-20",
+          "title": "Member of the House of Commons of Canada"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2021-09-19",
+          "id": "alain-therrien-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2019-10-21",
+          "title": "Member of the House of Commons of Canada"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2018-10-01",
+          "id": "alain-therrien-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2014-04-07",
+          "title": "Member of the National Assembly of Quebec"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2014-04-01",
+          "id": "alain-therrien-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2012-09-04",
+          "title": "Member of the National Assembly of Quebec"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q2830317"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alain_Therrien"
+        }
+      ],
+      "summary": "Alain Therrien is a Canadian politician who was elected to represent the riding of La Prairie in the 2019 federal election as a member of the Bloc Québécois. Prior to entering federal politics, he served as a member of the National Assembly of Quebec for the riding of Sanguinet from 2012 to 2018 as a member of the Parti Québécois.",
+      "wikidataId": "Q2830317"
+    },
+    {
+      "aliases": [],
+      "countryCode": "CAN",
       "fullName": "Alcide Courcy",
       "id": "alcide-courcy",
       "party": "Quebec Liberal Party",
@@ -1488,6 +1565,44 @@
       ],
       "summary": "Alcide Courcy (November 3, 1914 – May 22, 2000) was a Canadian politician, cabinet minister and a four-term Member of the National Assembly of Quebec.",
       "wikidataId": "Q2832157"
+    },
+    {
+      "aliases": [
+        "A.G.L. McNaughton",
+        "Andrew G.L. McNaughton",
+        "Andrew George Latta McNaughton",
+        "McNaughton, A. G. L."
+      ],
+      "countryCode": "CAN",
+      "fullName": "Andrew McNaughton",
+      "id": "andrew-mcnaughton",
+      "party": "Liberal Party of Canada",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/LGen_Andrew_McNaughton%2C_1942_cropped.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1945-08-20",
+          "id": "andrew-mcnaughton-p1",
+          "ministry": "Ministry of National Defence",
+          "portfolio": "defence",
+          "startDate": "1944-11-02",
+          "title": "Minister of National Defence"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q2846687"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Andrew_McNaughton"
+        }
+      ],
+      "summary": "General Andrew George Latta McNaughton (25 February 1887 – 11 July 1966) was a Canadian electrical engineer, scientist, army officer, cabinet minister, and diplomat. Before the First World War, McNaughton was a professor of engineering at McGill University.",
+      "wikidataId": "Q2846687"
     },
     {
       "aliases": [
@@ -1589,41 +1704,6 @@
       ],
       "summary": "Andrew Mitchell, (born April 21, 1953) is a Canadian politician. He served in the House of Commons of Canada from 1993 to 2006, representing Parry Sound-Muskoka as a member of the Liberal Party.",
       "wikidataId": "Q2849149"
-    },
-    {
-      "aliases": [
-        "Angellah Jasmine Mbelwa Kairuki"
-      ],
-      "countryCode": "CAN",
-      "fullName": "Angellah Kairuki",
-      "id": "angellah-kairuki-can",
-      "party": "Party of the Revolution",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Angellah_Kairuki.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "angellah-kairuki-can-p1",
-          "ministry": "Ministry of Crown Investments",
-          "portfolio": null,
-          "startDate": "2019-01-08",
-          "title": "Minister of Crown Investments"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q16215848"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Angellah_Kairuki"
-        }
-      ],
-      "summary": "Angellah Jasmine Mbelwa Kairuki (born 10 September 1976) is a Tanzanian CCM politician and cabinet Minister. On 1 September 2023, she began her post as the Minister of Natural Resources and Tourism of Tanzania.",
-      "wikidataId": "Q16215848"
     },
     {
       "aliases": [
@@ -2230,7 +2310,7 @@
           "url": "https://en.wikipedia.org/wiki/Bernard_Drainville"
         }
       ],
-      "summary": "Bernard Drainville is a Canadian politician, broadcaster and journalist. A member of the Coalition Avenir Québec (CAQ), he has served as a member of the National Assembly of Quebec (MNA) for the riding of Lévis since 2022.",
+      "summary": "Bernard Drainville is a Canadian politician, broadcaster and journalist. A member of the Coalition Avenir Québec (CAQ), he served as a member of the National Assembly of Quebec (MNA) for the riding of Lévis from 2022 to 2026.",
       "wikidataId": "Q2897818"
     },
     {
@@ -2385,6 +2465,83 @@
       ],
       "summary": "Brad Duguid (born July 9, 1962) is a former politician in Ontario, Canada. He was a Liberal member of the Legislative Assembly of Ontario from 2003 to 2018 who represented the riding of Scarborough Centre in Toronto.",
       "wikidataId": "Q4953900"
+    },
+    {
+      "aliases": [],
+      "countryCode": "CAN",
+      "fullName": "Camille Pellerin-Forget",
+      "id": "camille-pellerin-forget",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "camille-pellerin-forget-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-10-21",
+          "title": "Minister responsible for the Outaouais"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141653504"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Camille_Pellerin-Forget"
+        }
+      ],
+      "summary": "Camille Pellerin-Forget is a Quebec politician who was the elected to the National Assembly of Quebec for Iberville in the 2026 Quebec general election as a member of the Parti Québécois. From 2022 to 2025, she was president of the political commission and co-spokesperson for health, seniors and family of the Parti Québécois.",
+      "wikidataId": "Q141653504"
+    },
+    {
+      "aliases": [],
+      "countryCode": "CAN",
+      "fullName": "Catherine Gentilcore",
+      "id": "catherine-gentilcore",
+      "party": "Parti Québécois",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Catherine_Gentilcore_portrait.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "catherine-gentilcore-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-10-21",
+          "title": "Deputy Premier of Quebec"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "catherine-gentilcore-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2025-03-17",
+          "title": "Member of the National Assembly of Quebec"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q126909096"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Catherine_Gentilcore"
+        }
+      ],
+      "summary": "Catherine Gentilcore (born October 19, 1985) is a Canadian politician, activist, and manager, who served as deputy premier of Quebec since 2026. A member of the Parti Québécois (PQ), She was elected to the National Assembly of Quebec in a 2025 provincial by-election representing the electoral district of Terrebonne.",
+      "wikidataId": "Q126909096"
     },
     {
       "aliases": [
@@ -3098,6 +3255,18 @@
           ],
           "endDate": null,
           "id": "dave-chomiak-p2",
+          "ministry": "Ministry of Innovation, Energy and Mines",
+          "portfolio": "energy",
+          "startDate": null,
+          "title": "Minister of Innovation, Energy and Mines",
+          "undated": true
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "dave-chomiak-p3",
           "ministry": "Ministry of Justice and Attorney General",
           "portfolio": "justice",
           "startDate": null,
@@ -3701,6 +3870,42 @@
       "wikidataId": "Q3022786"
     },
     {
+      "aliases": [
+        "Diane Ethel McGifford"
+      ],
+      "countryCode": "CAN",
+      "fullName": "Diane McGifford",
+      "id": "diane-mcgifford",
+      "party": "New Democratic Party of Manitoba",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "diane-mcgifford-p1",
+          "ministry": "Ministry of Advanced Education and Literacy",
+          "portfolio": "education",
+          "startDate": null,
+          "title": "Minister of Advanced Education and Literacy",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q5271521"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Diane_McGifford"
+        }
+      ],
+      "summary": "Diane Ethel McGifford (born March 26, 1945) is a former Manitoba politician, and was a member of cabinet under Premiers Gary Doer and Greg Selinger. McGifford was born in Manchester, England, and moved to Manitoba at a young age.",
+      "wikidataId": "Q5271521"
+    },
+    {
       "aliases": [],
       "countryCode": "CAN",
       "fullName": "Dominic LeBlanc",
@@ -3995,7 +4200,7 @@
           "id": "dominique-vien-p5",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2003-04-14",
+          "startDate": "2008-12-08",
           "title": "Member of the National Assembly of Quebec"
         },
         {
@@ -4006,7 +4211,7 @@
           "id": "dominique-vien-p6",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2008-12-08",
+          "startDate": "2003-04-14",
           "title": "Member of the National Assembly of Quebec"
         },
         {
@@ -4037,6 +4242,8 @@
     },
     {
       "aliases": [
+        "Douglas Young",
+        "M. Douglas Young",
         "Meredith Douglas Young"
       ],
       "countryCode": "CAN",
@@ -4325,46 +4532,46 @@
     {
       "aliases": [],
       "countryCode": "CAN",
-      "fullName": "Eric Girard",
-      "id": "eric-girard",
-      "party": "Coalition Avenir Québec",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eric_Girard_29_f%C3%A9vrier_2024_(cropped).png?width=160",
+      "fullName": "Elsie Lefebvre",
+      "id": "elsie-lefebvre",
+      "party": "Parti Québécois",
+      "photoUrl": null,
       "positions": [
         {
           "categories": [
             "minister"
           ],
           "endDate": null,
-          "id": "eric-girard-p1",
-          "ministry": "Ministry of Finance",
-          "portfolio": "finance",
-          "startDate": "2018-10-18",
-          "title": "Minister of Finance"
+          "id": "elsie-lefebvre-p1",
+          "ministry": "Ministry of Higher Education",
+          "portfolio": "education",
+          "startDate": "2026-10-21",
+          "title": "Minister of Higher Education"
         },
         {
           "categories": [
             "legislator"
           ],
-          "endDate": null,
-          "id": "eric-girard-p2",
+          "endDate": "2007-03-26",
+          "id": "elsie-lefebvre-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2018-10-01",
+          "startDate": "2004-09-20",
           "title": "Member of the National Assembly of Quebec"
         }
       ],
       "sources": [
         {
           "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q57178957"
+          "url": "https://www.wikidata.org/wiki/Q3051758"
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Eric_Girard_(Groulx_MNA)"
+          "url": "https://en.wikipedia.org/wiki/Elsie_Lefebvre"
         }
       ],
-      "summary": "Eric Girard is a Canadian politician who was first elected to the National Assembly of Quebec in the 2018 provincial election. He represented the electoral district of Groulx as a member of the Coalition Avenir Québec and as served as the Minister of Finance from 2018 to 2026.",
-      "wikidataId": "Q57178957"
+      "summary": "Elsie Lefebvre (born May 5, 1979, in Montreal, Quebec) is a Quebec politician. She was the Member of the National Assembly for the Laurier-Dorion riding from 2004 to 2007, and later served on Montreal City Council.",
+      "wikidataId": "Q3051758"
     },
     {
       "aliases": [],
@@ -4576,6 +4783,51 @@
       ],
       "summary": "Filomena Tassi is a Canadian politician who served as the Minister responsible for the Federal Economic Development Agency for Southern Ontario from 2022 to 2024. A member of the Liberal Party, Tassi represented the riding of Hamilton West—Ancaster—Dundas in the House of Commons, taking office following the 2015 federal election.",
       "wikidataId": "Q22770985"
+    },
+    {
+      "aliases": [],
+      "countryCode": "CAN",
+      "fullName": "France-Élaine Duranceau",
+      "id": "france-elaine-duranceau",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/France-%C3%89laine_Duranceau_22_mai_2024.png?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-10-21",
+          "id": "france-elaine-duranceau-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "President of the Treasury Board"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "france-elaine-duranceau-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the National Assembly of Quebec",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q114413861"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/France-%C3%89laine_Duranceau"
+        }
+      ],
+      "summary": "France-Élaine Duranceau is a Canadian politician and real-estate agent who served as a member of the National Assembly of Quebec from 2022 to 2026. A member of the Coalition Avenir Québec, she served in cabinet under premiers François Legault and Christine Fréchette from 2022 to 2026.",
+      "wikidataId": "Q114413861"
     },
     {
       "aliases": [],
@@ -4889,7 +5141,7 @@
           "id": "gary-anandasangaree-p1",
           "ministry": "Ministry of Public Safety",
           "portfolio": null,
-          "startDate": null,
+          "startDate": "2025-05-13",
           "title": "Minister of Public Safety"
         },
         {
@@ -4905,10 +5157,21 @@
         },
         {
           "categories": [
+            "minister"
+          ],
+          "endDate": "2025-05-13",
+          "id": "gary-anandasangaree-p3",
+          "ministry": "Ministry of Crown-Indigenous Relations",
+          "portfolio": null,
+          "startDate": "2024-12-20",
+          "title": "Minister of Crown-Indigenous Relations"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": "2025-04-27",
-          "id": "gary-anandasangaree-p3",
+          "id": "gary-anandasangaree-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2021-09-20",
@@ -4916,10 +5179,32 @@
         },
         {
           "categories": [
+            "minister"
+          ],
+          "endDate": "2025-03-14",
+          "id": "gary-anandasangaree-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2024-12-20",
+          "title": "Minister Responsible for the Canadian Northern Economic Development Agency"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2024-12-20",
+          "id": "gary-anandasangaree-p6",
+          "ministry": "Ministry of Crown-Indigenous Relations",
+          "portfolio": null,
+          "startDate": "2023-07-26",
+          "title": "Minister of Crown-Indigenous Relations"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": "2021-09-19",
-          "id": "gary-anandasangaree-p4",
+          "id": "gary-anandasangaree-p7",
           "ministry": null,
           "portfolio": null,
           "startDate": "2019-10-21",
@@ -4930,7 +5215,7 @@
             "legislator"
           ],
           "endDate": "2019-10-19",
-          "id": "gary-anandasangaree-p5",
+          "id": "gary-anandasangaree-p8",
           "ministry": null,
           "portfolio": null,
           "startDate": "2015-10-19",
@@ -4949,63 +5234,6 @@
       ],
       "summary": "Sathiyasangaree \"Gary\" Anandasangaree is a Canadian politician and lawyer who has been Canada's Minister of Public Safety since 2025. A member of the Liberal Party, Anandasangaree was elected to the House of Commons in 2015 and currently serves as the member of Parliament (MP) for Scarborough—Guildwood—Rouge Park.",
       "wikidataId": "Q21160212"
-    },
-    {
-      "aliases": [
-        "Genevieve Guibault"
-      ],
-      "countryCode": "CAN",
-      "fullName": "Geneviève Guilbault",
-      "id": "genevieve-guilbault",
-      "party": "Coalition Avenir Québec",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/R%C3%A9seau_Express_M%C3%A9tropolitain_(inauguration)_11.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "genevieve-guilbault-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2018-10-18",
-          "title": "Deputy Premier of Quebec"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "genevieve-guilbault-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2017-10-02",
-          "title": "Member of the National Assembly of Quebec"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2022-10-20",
-          "id": "genevieve-guilbault-p3",
-          "ministry": "Ministry of Public Security",
-          "portfolio": "home_affairs",
-          "startDate": "2018-10-18",
-          "title": "Minister of Public Security"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q41545405"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Genevi%C3%A8ve_Guilbault"
-        }
-      ],
-      "summary": "Geneviève Guilbault is a Canadian politician who served as deputy premier of Quebec from 2018 to 2025. A member of the Coalition Avenir Québec, she was elected to the National Assembly of Quebec in a by-election held in the electoral district Louis-Hébert in 2017.",
-      "wikidataId": "Q41545405"
     },
     {
       "aliases": [],
@@ -5671,6 +5899,42 @@
       "wikidataId": "Q3121885"
     },
     {
+      "aliases": [
+        "Guy Jr Lapointe",
+        "Guy Lapointe Jr."
+      ],
+      "countryCode": "CAN",
+      "fullName": "Guy Lapointe",
+      "id": "guy-lapointe",
+      "party": "Parti Québécois",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Guy_Jr_Lapointe_lors_de_la_pr%C3%A9sentation_du_livre_bleu%2C_Mouton_Village%2C_2026-07-15_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "guy-lapointe-p1",
+          "ministry": "Ministry of Public Security",
+          "portfolio": "home_affairs",
+          "startDate": "2026-10-21",
+          "title": "Minister of Public Security"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141783578"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Guy_Lapointe_Jr."
+        }
+      ],
+      "summary": "Guy Lapointe Jr. is a Quebec politician who was the elected to the National Assembly of Quebec for Verchères in the 2026 Quebec general election as a member of the Parti Québécois.",
+      "wikidataId": "Q141783578"
+    },
+    {
       "aliases": [],
       "countryCode": "CAN",
       "fullName": "Hajit Sajjan",
@@ -5707,7 +5971,7 @@
       "fullName": "Heath MacDonald",
       "id": "heath-macdonald",
       "party": "Prince Edward Island Liberal Party",
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Heath_MacDonald_in_2026_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -5771,6 +6035,51 @@
     {
       "aliases": [],
       "countryCode": "CAN",
+      "fullName": "Ian Lafrenière",
+      "id": "ian-lafreniere",
+      "party": "Coalition Avenir Québec",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ian_Lafreni%C3%A8re.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-10-21",
+          "id": "ian-lafreniere-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-04-21",
+          "title": "Deputy Premier of Quebec"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "ian-lafreniere-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the National Assembly of Quebec",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q56877021"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ian_Lafreni%C3%A8re"
+        }
+      ],
+      "summary": "Ian Lafrenière is a Canadian politician who was elected to the National Assembly of Quebec in the 2018 provincial election. He represents the electoral district of Vachon as a member of the Coalition Avenir Québec.",
+      "wikidataId": "Q56877021"
+    },
+    {
+      "aliases": [],
+      "countryCode": "CAN",
       "fullName": "Irene Jai Narayan",
       "id": "irene-jai-narayan",
       "party": "National Federation Party",
@@ -5786,6 +6095,19 @@
           "portfolio": null,
           "startDate": "1987-01-01",
           "title": "Minister of Crown-Indigenous Relations"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "countryCode": "FJI",
+          "endDate": null,
+          "id": "irene-jai-narayan-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the House of Representatives of Fiji",
+          "undated": true
         }
       ],
       "sources": [
@@ -6476,6 +6798,40 @@
     {
       "aliases": [],
       "countryCode": "CAN",
+      "fullName": "Jim Rondeau",
+      "id": "jim-rondeau",
+      "party": "New Democratic Party of Manitoba",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "jim-rondeau-p1",
+          "ministry": "Ministry of Innovation, Energy and Mines",
+          "portfolio": "energy",
+          "startDate": null,
+          "title": "Minister of Innovation, Energy and Mines",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q6197847"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jim_Rondeau"
+        }
+      ],
+      "summary": "Jim Rondeau (born April 6, 1959) is a former politician in Manitoba, Canada. He served as a member of the Legislative Assembly of Manitoba from 1999 to 2016, and served as cabinet minister in the provincial governments of Gary Doer and Greg Selinger from 2003 to 2013.",
+      "wikidataId": "Q6197847"
+    },
+    {
+      "aliases": [],
+      "countryCode": "CAN",
       "fullName": "Joanne Thompson",
       "id": "joanne-thompson",
       "party": "Liberal Party of Canada",
@@ -7113,7 +7469,7 @@
           "id": "julie-dabrusin-p3",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2025-04-28",
+          "startDate": "2025-05-13",
           "title": "Member of the House of Commons of Canada"
         },
         {
@@ -7124,7 +7480,7 @@
           "id": "julie-dabrusin-p4",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2025-05-13",
+          "startDate": "2025-04-28",
           "title": "Member of the House of Commons of Canada"
         },
         {
@@ -8314,6 +8670,39 @@
     {
       "aliases": [],
       "countryCode": "CAN",
+      "fullName": "Marie-Claude Sarrazin",
+      "id": "marie-claude-sarrazin",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "marie-claude-sarrazin-p1",
+          "ministry": "Ministry of Justice",
+          "portfolio": "justice",
+          "startDate": "2026-10-21",
+          "title": "Minister of Justice"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141653498"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Marie-Claude_Sarrazin"
+        }
+      ],
+      "summary": "Marie-Claude Sarrazin is a Quebec politician who was the elected to the National Assembly of Quebec for Groulx in the 2026 Quebec general election as a member of the Parti Québécois. She is a graduate of the University of Montreal's law degree and a member of the Quebec Bar since 2002.",
+      "wikidataId": "Q141653498"
+    },
+    {
+      "aliases": [],
+      "countryCode": "CAN",
       "fullName": "Marjorie Michel",
       "id": "marjorie-michel",
       "party": "Liberal Party of Canada",
@@ -8369,6 +8758,17 @@
           ],
           "endDate": null,
           "id": "martine-biron-p1",
+          "ministry": "Ministry of Culture and Communications",
+          "portfolio": "culture",
+          "startDate": "2026-10-09",
+          "title": "Minister of Culture and Communications"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "martine-biron-p2",
           "ministry": "Ministry of International Relations and la Francophonie",
           "portfolio": "foreign_affairs",
           "startDate": "2022-10-20",
@@ -8379,7 +8779,7 @@
             "legislator"
           ],
           "endDate": null,
-          "id": "martine-biron-p2",
+          "id": "martine-biron-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2022-10-01",
@@ -8396,7 +8796,7 @@
           "url": "https://en.wikipedia.org/wiki/Martine_Biron"
         }
       ],
-      "summary": "Martine Biron is a Canadian politician who was elected to the National Assembly of Quebec in the 2022 Quebec general election. She represented the riding of Chutes-de-la-Chaudière as a member of the Coalition Avenir Québec.",
+      "summary": "Martine Biron is a Canadian politician who was elected to the National Assembly of Quebec in the 2022 Quebec general election. She represents the riding of Chutes-de-la-Chaudière as a member of the Coalition Avenir Québec.",
       "wikidataId": "Q114410530"
     },
     {
@@ -8565,6 +8965,83 @@
       "wikidataId": "Q21162694"
     },
     {
+      "aliases": [],
+      "countryCode": "CAN",
+      "fullName": "Mathieu Lacombe",
+      "id": "mathieu-lacombe",
+      "party": "Coalition Avenir Québec",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mathieu_Lacombe_(2024).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-10-09",
+          "id": "mathieu-lacombe-p1",
+          "ministry": "Ministry of Culture and Communications",
+          "portfolio": "culture",
+          "startDate": "2022-10-20",
+          "title": "Minister of Culture and Communications"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2026-10-05",
+          "id": "mathieu-lacombe-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2018-10-01",
+          "title": "Member of the National Assembly of Quebec"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q56877067"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mathieu_Lacombe"
+        }
+      ],
+      "summary": "Mathieu Lacombe is a Canadian politician who was elected to the National Assembly of Quebec in the 2018 provincial election. He represented the electoral district of Papineau as a member of the Coalition Avenir Québec and was the former Minister of Families.",
+      "wikidataId": "Q56877067"
+    },
+    {
+      "aliases": [],
+      "countryCode": "CAN",
+      "fullName": "Mathieu Lebrun",
+      "id": "mathieu-lebrun",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "mathieu-lebrun-p1",
+          "ministry": "Ministry of Labour, Employment and Social Solidarity",
+          "portfolio": "labour",
+          "startDate": "2026-10-21",
+          "title": "Minister of Labour, Employment and Social Solidarity"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141794705"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mathieu_Lebrun"
+        }
+      ],
+      "summary": "Mathieu Lebrun is a Canadian politician who is a candidate for the National Assembly of Quebec for Rousseau in the 2026 Quebec general election as a member of the Parti Québécois. Lebrun is a graduate of the University of Montreal and the University of Sherbrooke.",
+      "wikidataId": "Q141794705"
+    },
+    {
       "aliases": [
         "Matthew \"Matt\" Wiebe",
         "Matthew Robert Rudolph Wiebe",
@@ -8620,7 +9097,7 @@
           "url": "https://en.wikipedia.org/wiki/Matt_Wiebe"
         }
       ],
-      "summary": "Matthew Robert Rudolph \"Matt\" Wiebe (born 1979), is a Canadian politician who is the current Minister of Justice and Attorney General and Minister for Manitoba Public Insurance Corporation Act for Manitoba since October 18, 2023. A member of the New Democratic Party of Manitoba (NDP), he represents the electoral district of Concordia.",
+      "summary": "Matthew Robert Rudolph \"Matt\" Wiebe (born February 14, 1979), is a Canadian politician who is the current Minister of Justice and Attorney General and Minister for Manitoba Public Insurance Corporation Act for Manitoba since October 18, 2023. A member of the New Democratic Party of Manitoba (NDP), he represents the electoral district of Concordia.",
       "wikidataId": "Q16244749"
     },
     {
@@ -9378,6 +9855,116 @@
     {
       "aliases": [],
       "countryCode": "CAN",
+      "fullName": "Nicolas Girard",
+      "id": "nicolas-girard",
+      "party": "Parti Québécois",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "nicolas-girard-p1",
+          "ministry": "Ministry of Transportation",
+          "portfolio": "transport",
+          "startDate": "2026-10-21",
+          "title": "Minister of Transportation"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "nicolas-girard-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-10-21",
+          "title": "Ministre responsable de la région de la Capitale-Nationale"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2012-01-01",
+          "id": "nicolas-girard-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2004-01-01",
+          "title": "Member of the National Assembly of Quebec"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q3340357"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nicolas_Girard"
+        }
+      ],
+      "summary": "Nicolas Girard (born June 5, 1972 in Montreal, Quebec) is a politician in Quebec, Canada, and former member of the National Assembly of Quebec. He was elected to the National Assembly in a by-election as a Parti Québécois member on September 20, 2004 in riding of Gouin in the Montreal region.",
+      "wikidataId": "Q3340357"
+    },
+    {
+      "aliases": [],
+      "countryCode": "CAN",
+      "fullName": "Nicolas Marceau",
+      "id": "nicolas-marceau",
+      "party": "Parti Québécois",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicolas_Marceau_au_SLM_2022.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "nicolas-marceau-p1",
+          "ministry": "Ministry of Finance",
+          "portfolio": "finance",
+          "startDate": "2026-10-21",
+          "title": "Minister of Finance"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2018-10-01",
+          "id": "nicolas-marceau-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2009-09-21",
+          "title": "Member of the National Assembly of Quebec"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2014-04-23",
+          "id": "nicolas-marceau-p3",
+          "ministry": "Ministry of Finance",
+          "portfolio": "finance",
+          "startDate": "2012-09-19",
+          "title": "Minister of Finance"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q3340559"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nicolas_Marceau"
+        }
+      ],
+      "summary": "Nicolas Marceau is a Canadian politician and economist who was elected to the National Assembly of Quebec in a by-election on September 21, 2009, representing the electoral district of Rousseau as a member of the Parti Québécois. He was previously a professor of economics at the Université du Québec à Montréal.",
+      "wikidataId": "Q3340559"
+    },
+    {
+      "aliases": [],
+      "countryCode": "CAN",
       "fullName": "Noël Dorion",
       "id": "noel-dorion",
       "party": "Progressive Conservative Party of Canada",
@@ -9596,6 +10183,41 @@
       ],
       "summary": "Pablo Rodriguez (born June 21, 1967) is an Argentine-Canadian politician who served as the leader of the Quebec Liberal Party from June to December 2025. He previously served as the member of Parliament (MP) for Honoré-Mercier from 2015 to 2025, and before from 2004 to 2011, serving in various cabinet roles.",
       "wikidataId": "Q3359999"
+    },
+    {
+      "aliases": [
+        "Pascale Dery"
+      ],
+      "countryCode": "CAN",
+      "fullName": "Pascale Déry",
+      "id": "pascale-dery",
+      "party": "Coalition Avenir Québec",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pascale_D%C3%A9ry_-_2024_(P064113-777396)_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "pascale-dery-p1",
+          "ministry": "Ministry of Higher Education",
+          "portfolio": "education",
+          "startDate": "2022-10-20",
+          "title": "Minister of Higher Education"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q3367667"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pascale_D%C3%A9ry"
+        }
+      ],
+      "summary": "Pascale Déry (born 1976) is a Canadian politician. She sought the Conservative Party of Canada nomination for Mount Royal in the 2015 Canadian federal election, losing to Robert Libman.",
+      "wikidataId": "Q3367667"
     },
     {
       "aliases": [],
@@ -10773,7 +11395,7 @@
       "fullName": "Rechie Valdez",
       "id": "rechie-valdez",
       "party": "Liberal Party of Canada",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rechie_Valdez_crop.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rechie_Valdez_(261026).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -11467,7 +12089,7 @@
           "url": "https://en.wikipedia.org/wiki/Selina_Robinson"
         }
       ],
-      "summary": "Selina Mae Robinson is a Canadian politician who was first elected to the Legislative Assembly of British Columbia in the 2013 provincial election and remained in the legislature until 2024. She represented the electoral district of Coquitlam-Maillardville, first as a British Columbia New Democratic Party (BC NDP) MLA and then as an independent.",
+      "summary": "Selina Mae Robinson is a Canadian politician who served as a member of the Legislative Assembly of British Columbia (MLA) representing the electoral district of Coquitlam-Maillardville from 2013 to 2024. She served in cabinets of both premiers John Horgan and David Eby from 2017 to 2024.",
       "wikidataId": "Q16244512"
     },
     {
@@ -11475,7 +12097,7 @@
       "countryCode": "CAN",
       "fullName": "Shirley Bond",
       "id": "shirley-bond",
-      "party": "BC United",
+      "party": "British Columbia Liberal Party",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/ShirleyBond.jpg?width=160",
       "positions": [
         {
@@ -11674,7 +12296,7 @@
           "id": "steven-guilbeault-p3",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2025-05-27",
+          "startDate": "2025-04-28",
           "title": "Member of the House of Commons of Canada"
         },
         {
@@ -11685,7 +12307,7 @@
           "id": "steven-guilbeault-p4",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2025-04-28",
+          "startDate": "2025-05-27",
           "title": "Member of the House of Commons of Canada"
         },
         {
@@ -12632,7 +13254,7 @@
           "url": "https://en.wikipedia.org/wiki/Walter_Edward_Harris"
         }
       ],
-      "summary": "Walter Edward Harris (14 January 1904 – 10 January 1999) was a Canadian politician and lawyer. Harris was first elected to the House of Commons of Canada as the Liberal Member of Parliament (MP) for the Ontario riding of Grey-Bruce in the 1940 election by defeating Agnes MacPhail.",
+      "summary": "Walter Edward Harris (14 January 1904 – 10 January 1999) was a Canadian politician and lawyer.",
       "wikidataId": "Q7964747"
     },
     {
@@ -12938,7 +13560,7 @@
       "fullName": "Jody Thomas",
       "id": "jody-thomas",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jody_Thomas_in_2018.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -13738,55 +14360,6 @@
       ],
       "summary": "",
       "wikidataId": null
-    },
-    {
-      "aliases": [
-        "A.G.L. McNaughton",
-        "Andrew G.L. McNaughton",
-        "Andrew George Latta McNaughton",
-        "McNaughton, A. G. L."
-      ],
-      "countryCode": "CAN",
-      "fullName": "Andrew McNaughton",
-      "id": "andrew-mcnaughton",
-      "party": "Liberal Party of Canada",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/LGen_Andrew_McNaughton%2C_1942_cropped.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": "1949-12-01",
-          "id": "andrew-mcnaughton-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1948-01-01",
-          "title": "Permanent Representative of Canada to the United Nations"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1945-08-20",
-          "id": "andrew-mcnaughton-p2",
-          "ministry": "Ministry of National Defence",
-          "portfolio": "defence",
-          "startDate": "1944-11-02",
-          "title": "Minister of National Defence"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q2846687"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Andrew_McNaughton"
-        }
-      ],
-      "summary": "General Andrew George Latta McNaughton (25 February 1887 – 11 July 1966) was a Canadian electrical engineer, scientist, army officer, cabinet minister, and diplomat. Before the First World War, McNaughton was a professor of engineering at McGill University.",
-      "wikidataId": "Q2846687"
     },
     {
       "aliases": [
@@ -16582,10 +17155,21 @@
         },
         {
           "categories": [
+            "minister"
+          ],
+          "endDate": "2019-11-20",
+          "id": "bill-blair-p8",
+          "ministry": "Ministry of Border Security and Organized Crime Reduction",
+          "portfolio": null,
+          "startDate": "2018-07-18",
+          "title": "Minister of Border Security and Organized Crime Reduction"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": "2019-10-19",
-          "id": "bill-blair-p8",
+          "id": "bill-blair-p9",
           "ministry": null,
           "portfolio": null,
           "startDate": "2015-10-19",
@@ -19225,6 +19809,140 @@
     },
     {
       "aliases": [
+        "Daniel Phillip Hays"
+      ],
+      "countryCode": "CAN",
+      "fullName": "Dan Hays",
+      "id": "dan-hays",
+      "party": "Liberal Party of Canada",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2007-06-30",
+          "id": "dan-hays-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2006-01-23",
+          "title": "Member of the Senate of Canada"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2007-01-17",
+          "id": "dan-hays-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2006-02-01",
+          "title": "Leader of the Opposition in the Senate"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2006-02-07",
+          "id": "dan-hays-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2001-01-26",
+          "title": "Speaker of the Senate"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2006-01-22",
+          "id": "dan-hays-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2004-06-28",
+          "title": "Member of the Senate of Canada"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2004-06-27",
+          "id": "dan-hays-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2000-11-27",
+          "title": "Member of the Senate of Canada"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2000-11-26",
+          "id": "dan-hays-p6",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1997-06-02",
+          "title": "Member of the Senate of Canada"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1997-06-01",
+          "id": "dan-hays-p7",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1993-10-25",
+          "title": "Member of the Senate of Canada"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1993-10-24",
+          "id": "dan-hays-p8",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1988-11-21",
+          "title": "Member of the Senate of Canada"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1988-11-20",
+          "id": "dan-hays-p9",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1984-09-04",
+          "title": "Member of the Senate of Canada"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1984-09-03",
+          "id": "dan-hays-p10",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1984-06-29",
+          "title": "Member of the Senate of Canada"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q3014159"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dan_Hays"
+        }
+      ],
+      "summary": "Daniel Phillip Hays (April 24, 1939) is a Canadian politician born in Calgary, Alberta. He was Speaker of the Senate of Canada from 2001 to 2006, when he became Leader of the Government (Liberal) in the Senate.",
+      "wikidataId": "Q3014159"
+    },
+    {
+      "aliases": [
         "Arthur Daniel Miller"
       ],
       "countryCode": "CAN",
@@ -19838,7 +20556,7 @@
           "url": "https://en.wikipedia.org/wiki/David_Eby"
         }
       ],
-      "summary": "David Robert Patrick Eby is a Canadian politician and lawyer who has served as the 37th premier of British Columbia since November 18, 2022. Eby is a member of the British Columbia New Democratic Party (NDP) and has served as party leader since October 21, 2022.",
+      "summary": "David Robert Patrick Eby is a Canadian politician and lawyer who served as the 37th premier of British Columbia and leader of the New Democratic Party from 2022 to 2026. He has represented the electoral district of Vancouver-Point Grey in the Legislative Assembly since 2013.",
       "wikidataId": "Q5233252"
     },
     {
@@ -21979,6 +22697,50 @@
       "wikidataId": "Q5366617"
     },
     {
+      "aliases": [],
+      "countryCode": "CAN",
+      "fullName": "Eric Girard",
+      "id": "eric-girard",
+      "party": "Coalition Avenir Québec",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eric_Girard_29_f%C3%A9vrier_2024_(cropped).png?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "eric-girard-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2018-10-01",
+          "title": "Member of the National Assembly of Quebec"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-10-21",
+          "id": "eric-girard-p2",
+          "ministry": "Ministry of Finance",
+          "portfolio": "finance",
+          "startDate": "2018-10-18",
+          "title": "Minister of Finance"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q57178957"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Eric_Girard_(Groulx_MNA)"
+        }
+      ],
+      "summary": "Eric Girard is a Canadian politician who was elected to the National Assembly of Quebec in the 2018 provincial election. He represents the electoral district of Groulx as a member of the Coalition Avenir Québec and has served as the Minister of Finance since 2018.",
+      "wikidataId": "Q57178957"
+    },
+    {
       "aliases": [
         "Eric William Kierans"
       ],
@@ -23227,6 +23989,63 @@
       ],
       "summary": "Gary Vincent Lunn (born May 8, 1957) is a retired Canadian member of Parliament for the British Columbia riding of Saanich—Gulf Islands. He served in the House of Commons from 1997 to 2011, first as a member of the Reform Party of Canada and subsequently as a member of the Canadian Alliance and the Conservative Party of Canada.",
       "wikidataId": "Q3098581"
+    },
+    {
+      "aliases": [
+        "Genevieve Guibault"
+      ],
+      "countryCode": "CAN",
+      "fullName": "Geneviève Guilbault",
+      "id": "genevieve-guilbault",
+      "party": "Coalition Avenir Québec",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/R%C3%A9seau_Express_M%C3%A9tropolitain_(inauguration)_11.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "genevieve-guilbault-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2017-10-02",
+          "title": "Member of the National Assembly of Quebec"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2025-09-10",
+          "id": "genevieve-guilbault-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2018-10-18",
+          "title": "Deputy Premier of Quebec"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2022-10-20",
+          "id": "genevieve-guilbault-p3",
+          "ministry": "Ministry of Public Security",
+          "portfolio": "home_affairs",
+          "startDate": "2018-10-18",
+          "title": "Minister of Public Security"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q41545405"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Genevi%C3%A8ve_Guilbault"
+        }
+      ],
+      "summary": "Geneviève Guilbault is a Canadian politician who served as deputy premier of Quebec from 2018 to 2025. A member of the Coalition Avenir Québec, she was elected to the National Assembly of Quebec in a by-election held in the electoral district Louis-Hébert in 2017.",
+      "wikidataId": "Q41545405"
     },
     {
       "aliases": [
@@ -26052,7 +26871,7 @@
           "id": "jason-kenney-p6",
           "ministry": "Ministry of Multiculturalism and Citizenship",
           "portfolio": null,
-          "startDate": "2013-08-16",
+          "startDate": "2013-08-06",
           "title": "Minister of Multiculturalism and Citizenship"
         },
         {
@@ -26063,7 +26882,7 @@
           "id": "jason-kenney-p7",
           "ministry": "Ministry of Multiculturalism and Citizenship",
           "portfolio": null,
-          "startDate": "2013-08-06",
+          "startDate": "2013-08-16",
           "title": "Minister of Multiculturalism and Citizenship"
         },
         {
@@ -28064,7 +28883,7 @@
           "url": "https://en.wikipedia.org/wiki/Joe_Clark"
         }
       ],
-      "summary": "Charles Joseph Clark (born June 5, 1939) is a Canadian businessman, writer, and retired politician who served as the 16th prime minister of Canada from 1979 to 1980. He served as leader of the Official Opposition from 1976 to 1979 and from 1980 to 1983 and led the Progressive Conservative Party of Canada from 1976 to 1983, and again from 1998 to 2003.",
+      "summary": "Charles Joseph Clark (born June 5, 1939) is a Canadian businessman, writer, and retired politician who served as the 16th prime minister of Canada from 1979 to 1980. He served as leader of the Official Opposition from 1976 to 1979 and from 1980 to 1983 and led the Progressive Conservative Party of Canada from 1976 to 1983 and again from 1998 to 2003.",
       "wikidataId": "Q128574"
     },
     {
@@ -30548,7 +31367,7 @@
           "url": "https://en.wikipedia.org/wiki/Kerry-Lynne_Findlay"
         }
       ],
-      "summary": "Kerry-Lynne Donna Findlay (born January 12, 1955) is a Canadian politician and lawyer who served as leader of the Conservative Party of British Columbia from May to September 2026. She had served as a member of Parliament (MP) for South Surrey—White Rock from 2019 to 2025 and Delta—Richmond East from 2011 to 2015 with the federal Conservative Party.",
+      "summary": "Kerry-Lynne Donna Findlay (born January 12, 1955), commonly known by her initials KLF, is a Canadian politician and lawyer who served as leader of the Conservative Party of British Columbia from May to September 2026. She had served as a member of Parliament (MP) for South Surrey—White Rock from 2019 to 2025 and Delta—Richmond East from 2011 to 2015 with the federal Conservative Party.",
       "wikidataId": "Q3195494"
     },
     {
@@ -33717,17 +34536,6 @@
           "portfolio": null,
           "startDate": "1993-11-04",
           "title": "Minister of Multiculturalism and Citizenship"
-        },
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": "1981-05-01",
-          "id": "michel-dupuy-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1980-05-06",
-          "title": "Permanent Representative of Canada to the United Nations"
         }
       ],
       "sources": [
@@ -34414,7 +35222,7 @@
           "categories": [
             "minister"
           ],
-          "endDate": "2022-01-01",
+          "endDate": "2022-10-20",
           "id": "nathalie-roy-p2",
           "ministry": "Ministry of Culture and Communications",
           "portfolio": "culture",
@@ -34522,52 +35330,8 @@
           "url": "https://en.wikipedia.org/wiki/Navdeep_Bains"
         }
       ],
-      "summary": "Navdeep Singh Bains (born June 16, 1977) is a Canadian politician and business executive who was the minister of innovation, science and industry from 2015 to 2021. A member of the Liberal Party, Bains was the member of Parliament (MP) for Mississauga—Brampton South from 2004 to 2011, and MP for Mississauga—Malton from 2015 to 2021.",
+      "summary": "Navdeep Singh Bains (born June 16, 1977) is a Canadian politician and business executive who has served as leader of the Ontario Liberal Party since November 2026. Bains was the federal minister of innovation, science and industry from 2015 to 2021 under Prime Minister Justin Trudeau and served as a member of Parliament (MP) from 2004 to 2011 and 2015 to 2021 with the federal Liberal Party.",
       "wikidataId": "Q3337237"
-    },
-    {
-      "aliases": [],
-      "countryCode": "CAN",
-      "fullName": "Nicolas Marceau",
-      "id": "nicolas-marceau",
-      "party": "Parti Québécois",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicolas_Marceau_au_SLM_2022.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2018-10-01",
-          "id": "nicolas-marceau-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2009-09-21",
-          "title": "Member of the National Assembly of Quebec"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2014-04-23",
-          "id": "nicolas-marceau-p2",
-          "ministry": "Ministry of Finance",
-          "portfolio": "finance",
-          "startDate": "2012-09-19",
-          "title": "Minister of Finance"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q3340559"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Nicolas_Marceau"
-        }
-      ],
-      "summary": "Nicolas Marceau is a Canadian economist, university professor, politician and former Minister of Finance of Quebec. He was previously a professor of economics at the Université du Québec à Montréal.",
-      "wikidataId": "Q3340559"
     },
     {
       "aliases": [],
@@ -35315,7 +36079,7 @@
           "url": "https://en.wikipedia.org/wiki/Paul_Martin"
         }
       ],
-      "summary": "Paul Edgar Philippe Martin, also known as Paul Martin Jr., is a Canadian lawyer and retired politician who served as the 21st prime minister of Canada and the leader of the Liberal Party of Canada from 2003 to 2006. The son of former senator and secretary of state for external affairs Paul Martin Sr., Martin was born in Windsor, Ontario and was a lawyer from Ontario before he became president and the chief executive officer of Canada Steamship Lines in 1973.",
+      "summary": "Paul Edgar Philippe Martin, also known as Paul Martin Jr., is a Canadian lawyer, businessman, author, and retired politician who served as the 21st prime minister of Canada and the Leader of the Liberal Party from 2003 to 2006. The son of former senator and secretary of state for external affairs Paul Martin Sr., Martin was born in Windsor, Ontario and was a lawyer from Ontario before he became president and chief executive officer of Canada Steamship Lines in 1973.",
       "wikidataId": "Q128529"
     },
     {
@@ -35956,6 +36720,54 @@
       ],
       "summary": "Peter Leo Van Loan (born April 18, 1963) is a former Canadian politician who served as the member of Parliament (MP) for the electoral district of York—Simcoe from 2004 to 2018. A Conservative, he was the Leader of the Government in the House of Commons from 2007 to 2008 and again from 2011 to 2015.",
       "wikidataId": "Q3376938"
+    },
+    {
+      "aliases": [
+        "Philip Arthur Gaglardi"
+      ],
+      "countryCode": "CAN",
+      "fullName": "Phil Gaglardi",
+      "id": "phil-gaglardi",
+      "party": "British Columbia Social Credit Party",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1972-08-30",
+          "id": "phil-gaglardi-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1952-06-12",
+          "title": "Member of the Legislative Assembly of British Columbia"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "countryCode": "CMR",
+          "endDate": null,
+          "id": "phil-gaglardi-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Public works minister",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q7183587"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Phil_Gaglardi"
+        }
+      ],
+      "summary": "Philip Arthur \"Flying Phil\" Gaglardi (January 13, 1913 – September 23, 1995), was a Canadian politician and Pentecostal minister who served in the cabinet of British Columbia Premier W. A. C. Bennett from 1952 to 1972. A member of the Social Credit Party, he served as Minister of Highways from 1952 to 1968, overseeing a major expansion of British Columbia's highway network and transportation infrastructure.",
+      "wikidataId": "Q7183587"
     },
     {
       "aliases": [],
@@ -36754,7 +37566,7 @@
       "fullName": "Rita Johnston",
       "id": "rita-johnston",
       "party": "British Columbia Social Credit Party",
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/RitaJohnston.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -39114,6 +39926,17 @@
           "portfolio": null,
           "startDate": "2000-11-27",
           "title": "Member of the House of Commons of Canada"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "1992-01-01",
+          "id": "stephen-owen-p7",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1986-01-01",
+          "title": "British Columbia Ombudsperson"
         }
       ],
       "sources": [
@@ -39452,10 +40275,21 @@
         },
         {
           "categories": [
+            "minister"
+          ],
+          "endDate": "2025-03-14",
+          "id": "terry-duguid-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2024-12-20",
+          "title": "Minister responsible for Prairies Economic Development Canada"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": "2021-09-19",
-          "id": "terry-duguid-p5",
+          "id": "terry-duguid-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": "2019-10-21",
@@ -39466,7 +40300,7 @@
             "legislator"
           ],
           "endDate": "2019-10-19",
-          "id": "terry-duguid-p6",
+          "id": "terry-duguid-p7",
           "ministry": null,
           "portfolio": null,
           "startDate": "2015-10-19",
@@ -40745,6 +41579,96 @@
       ],
       "summary": "Douglas Charles Abbott (May 29, 1899 – March 15, 1987) was a Canadian Member of Parliament, federal Cabinet Minister, and justice of the Supreme Court of Canada. Abbott's appointment directly from the Cabinet of Canada as Finance Minister to the Supreme Court was one of the most controversial in the Supreme Court's history.",
       "wikidataId": "Q290808"
+    },
+    {
+      "aliases": [
+        "Leo Denis Barry"
+      ],
+      "countryCode": "CAN",
+      "fullName": "Leo Barry",
+      "id": "leo-barry",
+      "party": "Liberal Party of Canada",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "judiciary"
+          ],
+          "endDate": "2018-08-07",
+          "id": "leo-barry-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2007-04-02",
+          "title": "Justice of the Court of Appeal of Newfoundland and Labrador"
+        },
+        {
+          "categories": [
+            "judiciary"
+          ],
+          "endDate": "2007-04-02",
+          "id": "leo-barry-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1989-06-30",
+          "title": "Justice of the Supreme Court of Newfoundland and Labrador"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1989-04-20",
+          "id": "leo-barry-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1979-06-18",
+          "title": "Member of the Newfoundland and Labrador House of Assembly"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "1987-03-23",
+          "id": "leo-barry-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1984-10-13",
+          "title": "Leader of the Opposition"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1975-09-16",
+          "id": "leo-barry-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1972-03-24",
+          "title": "Member of the Newfoundland and Labrador House of Assembly"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1973-04-02",
+          "id": "leo-barry-p6",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1973-01-01",
+          "title": "Minister without portfolio"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q6523547"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Leo_Barry_(jurist)"
+        }
+      ],
+      "summary": "Leo Denis Barry (August 7, 1943 – October 24, 2026) was a Canadian jurist and politician. He was the provincial Leader of the Opposition from 1984 to 1987 as the leader of the Liberal Party.",
+      "wikidataId": "Q6523547"
     },
     {
       "aliases": [],
@@ -42204,6 +43128,34 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Georgetown",
+        "coordinates": [
+          -58.150833333,
+          6.805833333
+        ],
+        "countryCode": "GUY",
+        "precision": "country",
+        "region": "Americas"
+      },
+      "endDate": "2024-02-27",
+      "engagements": [],
+      "eventName": null,
+      "id": "ahmed-hussen--2024-02-18--GUY",
+      "officialId": "ahmed-hussen",
+      "purpose": "To join the Caricom Heads of State Meeting in Guyana and to engage with counterparts on the current needs in the Middle East.",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2024-02-18",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Amman",
         "coordinates": [
           35.926084,
@@ -42511,6 +43463,34 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "London",
+        "coordinates": [
+          -0.1276,
+          51.5072
+        ],
+        "countryCode": "GBR",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2024-08-23",
+      "engagements": [],
+      "eventName": null,
+      "id": "ahmed-hussen--2024-08-18--GBR",
+      "officialId": "ahmed-hussen",
+      "purpose": "To engage on Canada’s International Development priorities and commitments in the region.",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2024-08-18",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Warsaw",
         "coordinates": [
           21.011111111,
@@ -42561,6 +43541,62 @@
         }
       ],
       "startDate": "2024-08-18",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Abu Dhabi",
+        "coordinates": [
+          54.396944444,
+          24.451111111
+        ],
+        "countryCode": "ARE",
+        "precision": "country",
+        "region": "Asia"
+      },
+      "endDate": "2024-10-19",
+      "engagements": [],
+      "eventName": null,
+      "id": "ahmed-hussen--2024-10-16--ARE",
+      "officialId": "ahmed-hussen",
+      "purpose": "To engage on Canada’s International Development priorities and commitments in the region in response to the current situation in the Middle…",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2024-10-16",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Ankara",
+        "coordinates": [
+          32.8597,
+          39.9334
+        ],
+        "countryCode": "TUR",
+        "precision": "country",
+        "region": "Asia"
+      },
+      "endDate": "2024-10-19",
+      "engagements": [],
+      "eventName": null,
+      "id": "ahmed-hussen--2024-10-16--TUR",
+      "officialId": "ahmed-hussen",
+      "purpose": "To engage on Canada’s International Development priorities and commitments in the region in response to the current situation in the Middle…",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2024-10-16",
       "statusHint": null,
       "type": "other"
     },
@@ -42624,8 +43660,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -42678,6 +43714,62 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Dhaka",
+        "coordinates": [
+          90.4125,
+          23.8103
+        ],
+        "countryCode": "BGD",
+        "precision": "country",
+        "region": "Asia"
+      },
+      "endDate": "2025-02-15",
+      "engagements": [],
+      "eventName": null,
+      "id": "ahmed-hussen--2025-02-08--BGD",
+      "officialId": "ahmed-hussen",
+      "purpose": "To engage with his counterparts and regional stakeholders on shared priorities in the region.",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2025-02-08",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Jakarta",
+        "coordinates": [
+          106.8456,
+          -6.2088
+        ],
+        "countryCode": "IDN",
+        "precision": "country",
+        "region": "Asia"
+      },
+      "endDate": "2025-02-15",
+      "engagements": [],
+      "eventName": null,
+      "id": "ahmed-hussen--2025-02-08--IDN",
+      "officialId": "ahmed-hussen",
+      "purpose": "To engage with his counterparts and regional stakeholders on shared priorities in the region.",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2025-02-08",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Bridgetown",
         "coordinates": [
           -59.616666666,
@@ -42702,6 +43794,34 @@
       "startDate": "2025-02-18",
       "statusHint": null,
       "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Abu Dhabi",
+        "coordinates": [
+          54.396944444,
+          24.451111111
+        ],
+        "countryCode": "ARE",
+        "precision": "country",
+        "region": "Asia"
+      },
+      "endDate": "2025-02-28",
+      "engagements": [],
+      "eventName": null,
+      "id": "ahmed-hussen--2025-02-21--ARE",
+      "officialId": "ahmed-hussen",
+      "purpose": "To meet with his Ministerial counterparts to discuss shared priorities in the region. (trip cancelled)",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2025-02-21",
+      "statusHint": null,
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
@@ -44611,8 +45731,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -44803,29 +45923,171 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "New York City",
+        "city": "Cotonou",
         "coordinates": [
-          -74.006111111,
-          40.712777777
+          2.416666666,
+          6.366666666
+        ],
+        "countryCode": "BEN",
+        "precision": "country",
+        "region": "Africa"
+      },
+      "endDate": "2026-08-07",
+      "engagements": [],
+      "eventName": null,
+      "id": "anita-anand--2026-08-03--BEN",
+      "officialId": "anita-anand",
+      "purpose": "Bilateral visits",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2026-08-03",
+      "statusHint": null,
+      "type": "bilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Yamoussoukro",
+        "coordinates": [
+          -5.274166666,
+          6.816111111
+        ],
+        "countryCode": "CIV",
+        "precision": "country",
+        "region": "Africa"
+      },
+      "endDate": "2026-08-07",
+      "engagements": [],
+      "eventName": null,
+      "id": "anita-anand--2026-08-03--CIV",
+      "officialId": "anita-anand",
+      "purpose": "Bilateral visits",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2026-08-03",
+      "statusHint": null,
+      "type": "bilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Washington",
+        "coordinates": [
+          -120.5,
+          47.5
         ],
         "countryCode": "USA",
         "region": "Americas"
       },
-      "endDate": "2026-09-26",
+      "endDate": "2026-08-20",
       "engagements": [],
-      "eventName": "UN General Assembly general debate",
-      "id": "anita-anand--2026-09-26--USA",
+      "eventName": null,
+      "id": "anita-anand--2026-08-19--USA",
       "officialId": "anita-anand",
-      "purpose": "Addressed the general debate of the eighty-first session of the UN General Assembly",
+      "purpose": "Bilateral visit",
       "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2026-08-19",
+      "statusHint": null,
+      "type": "bilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Dublin",
+        "coordinates": [
+          -6.260277777,
+          53.349722222
+        ],
+        "countryCode": "IRL",
+        "region": "Europe"
+      },
+      "endDate": "2026-09-02",
+      "engagements": [],
+      "eventName": null,
+      "id": "anita-anand--2026-08-31--IRL",
+      "officialId": "anita-anand",
+      "purpose": "Bilateral visit",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2026-08-31",
+      "statusHint": null,
+      "type": "bilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "New York",
+        "coordinates": [
+          -75,
+          43
+        ],
+        "countryCode": "USA",
+        "region": "Americas"
+      },
+      "endDate": "2026-09-27",
+      "engagements": [],
+      "eventName": "United Nations General Assembly",
+      "id": "anita-anand--2026-09-19--USA",
+      "officialId": "anita-anand",
+      "purpose": "United Nations General Assembly",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        },
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/General_debate_of_the_eighty-first_session_of_the_United_Nations_General_Assembly"
         }
       ],
-      "startDate": "2026-09-26",
+      "startDate": "2026-09-19",
       "statusHint": null,
-      "type": "multilateral_meeting"
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "New Delhi",
+        "coordinates": [
+          77.209,
+          28.6139
+        ],
+        "countryCode": "IND",
+        "precision": "country",
+        "region": "Asia"
+      },
+      "endDate": "2026-10-15",
+      "engagements": [],
+      "eventName": null,
+      "id": "anita-anand--2026-10-13--IND",
+      "officialId": "anita-anand",
+      "purpose": "Visit to India",
+      "sources": [
+        {
+          "label": "Ministry of External Affairs, India",
+          "url": "https://www.mea.gov.in/incoming-visit-info?1/1611/Working_Visit_of_HE_Ms_Anita_Anand_Minister_of_Foreign_Affairs_of_Canada_October_1315_2026"
+        }
+      ],
+      "startDate": "2026-10-13",
+      "statusHint": null,
+      "type": "official_visit"
     },
     {
       "datePrecision": "month",
@@ -46869,6 +48131,34 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Kyiv",
+        "coordinates": [
+          30.5234,
+          50.4501
+        ],
+        "countryCode": "UKR",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2025-02-19",
+      "engagements": [],
+      "eventName": null,
+      "id": "bill-blair--2025-02-11--UKR",
+      "officialId": "bill-blair",
+      "purpose": "UDCG & DMM in Brussels and MSC in Munich",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2025-02-11",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Guatemala City",
         "coordinates": [
           -90.513333333,
@@ -46925,6 +48215,33 @@
       "startDate": "2004-01-10",
       "statusHint": null,
       "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Geneva",
+        "coordinates": [
+          6.15,
+          46.2
+        ],
+        "countryCode": "CHE",
+        "region": "Europe"
+      },
+      "endDate": "2004-03-16",
+      "engagements": [],
+      "eventName": "Attend U.N.Commission on Human Rights and Conference on Disarmament",
+      "id": "bill-graham--2004-03-14--CHE",
+      "officialId": "bill-graham",
+      "purpose": "Attend U.N.Commission on Human Rights and Conference on Disarmament",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2004-03-14",
+      "statusHint": null,
+      "type": "conference"
     },
     {
       "datePrecision": "day",
@@ -48025,6 +49342,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Nassau",
+        "coordinates": [
+          -77.338611111,
+          25.078055555
+        ],
+        "countryCode": "BHS",
+        "region": "Americas"
+      },
+      "endDate": "1985-10-22",
+      "engagements": [],
+      "eventName": "1985 Commonwealth Heads of Government Meeting",
+      "id": "brian-mulroney--1985-10-16--BHS",
+      "officialId": "brian-mulroney",
+      "purpose": "Attended the 1985 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1985-10-16",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Washington",
         "coordinates": [
           -77.0369,
@@ -48327,7 +49671,7 @@
       "eventName": "15th G7 summit",
       "id": "brian-mulroney--1989-07-14--FRA",
       "officialId": "brian-mulroney",
-      "purpose": "Attended the 15th G7 summit.",
+      "purpose": "Attended Bastille Day celebrations and the 15th G7 summit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -50551,7 +51895,7 @@
       },
       "endDate": "2016-10-15",
       "engagements": [],
-      "eventName": "Attend the 62nd session of the United Nations Commission on the Status of Women",
+      "eventName": null,
       "id": "carolyn-bennett--2016-10-14--USA",
       "officialId": "carolyn-bennett",
       "purpose": "Attend the North American working group on violence against indigenous women and girls meeting at the White House",
@@ -50592,6 +51936,114 @@
       "startDate": "2017-10-12",
       "statusHint": null,
       "type": "bilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "New York City",
+        "coordinates": [
+          -74.006111111,
+          40.712777777
+        ],
+        "countryCode": "USA",
+        "region": "Americas"
+      },
+      "endDate": "2018-03-13",
+      "engagements": [],
+      "eventName": "Attend the 62nd session of the United Nations Commission on the Status of Women",
+      "id": "carolyn-bennett--2018-03-12--USA",
+      "officialId": "carolyn-bennett",
+      "purpose": "Attend the 62nd session of the United Nations Commission on the Status of Women",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2018-03-12",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "New York City",
+        "coordinates": [
+          -74.006111111,
+          40.712777777
+        ],
+        "countryCode": "USA",
+        "region": "Americas"
+      },
+      "endDate": "2018-04-18",
+      "engagements": [],
+      "eventName": "Attend the United Nations Permanent Forum on Indigenous Issues",
+      "id": "carolyn-bennett--2018-04-15--USA",
+      "officialId": "carolyn-bennett",
+      "purpose": "Attend the United Nations Permanent Forum on Indigenous Issues",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2018-04-15",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Barrow",
+        "coordinates": [
+          -156.788611111,
+          71.290555555
+        ],
+        "countryCode": "USA",
+        "region": "Americas"
+      },
+      "endDate": "2018-07-18",
+      "engagements": [],
+      "eventName": "13th Inuit Circumpolar Council General Assembly",
+      "id": "carolyn-bennett--2018-07-15--USA",
+      "officialId": "carolyn-bennett",
+      "purpose": "13th Inuit Circumpolar Council General Assembly",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2018-07-15",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "New York City",
+        "coordinates": [
+          -74.006111111,
+          40.712777777
+        ],
+        "countryCode": "USA",
+        "region": "Americas"
+      },
+      "endDate": "2019-04-24",
+      "engagements": [],
+      "eventName": null,
+      "id": "carolyn-bennett--2019-04-19--USA",
+      "officialId": "carolyn-bennett",
+      "purpose": "18th Session of the permanent forum at the UN.",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2019-04-19",
+      "statusHint": null,
+      "type": "conference"
     },
     {
       "datePrecision": "day",
@@ -53691,6 +55143,34 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Guatemala City",
+        "coordinates": [
+          -90.513333333,
+          14.641666666
+        ],
+        "countryCode": "GTM",
+        "precision": "country",
+        "region": "Americas"
+      },
+      "endDate": "2019-06-07",
+      "engagements": [],
+      "eventName": null,
+      "id": "chrystia-freeland--2019-06-05--GTM",
+      "officialId": "chrystia-freeland",
+      "purpose": "The Minister was attending the LIMA Group meeting in her capacity as Minister of Foreign Affairs.",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2019-06-05",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Tokyo",
         "coordinates": [
           139.6917,
@@ -55239,6 +56719,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Valletta",
+        "coordinates": [
+          14.5125,
+          35.897777777
+        ],
+        "countryCode": "MLT",
+        "region": "Europe"
+      },
+      "endDate": "2005-11-27",
+      "engagements": [],
+      "eventName": "2005 Commonwealth Heads of Government Meeting",
+      "id": "dan-hays--2005-11-25--MLT",
+      "officialId": "dan-hays",
+      "purpose": "Attended the 2005 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2005_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2005-11-25",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "New York City",
         "coordinates": [
           -74.006111111,
@@ -55913,7 +57420,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://sv.wikipedia.org/wiki/Lista_%C3%B6ver_statsbes%C3%B6k_av_Carl_XVI_Gustaf_av_Sverige"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Carl_XVI_Gustaf"
         }
       ],
       "startDate": "2017-02-20",
@@ -56670,6 +58177,34 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Abu Dhabi",
+        "coordinates": [
+          54.396944444,
+          24.451111111
+        ],
+        "countryCode": "ARE",
+        "precision": "country",
+        "region": "Asia"
+      },
+      "endDate": "2026-05-15",
+      "engagements": [],
+      "eventName": null,
+      "id": "david-mcguinty--2026-05-11--ARE",
+      "officialId": "david-mcguinty",
+      "purpose": "Bilaterial engagement",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2026-05-11",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Doha",
         "coordinates": [
           51.529444444,
@@ -56784,8 +58319,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -56793,10 +58328,10 @@
       },
       "endDate": "2026-07-10",
       "engagements": [],
-      "eventName": null,
+      "eventName": "Subs Announcement, NATO Leaders Summit, KSA",
       "id": "david-mcguinty--2026-07-06--SAU",
       "officialId": "david-mcguinty",
-      "purpose": "Announcement",
+      "purpose": "Subs Announcement, NATO Leaders Summit, KSA",
       "sources": [
         {
           "label": "Government of Canada open data",
@@ -56805,7 +58340,7 @@
       ],
       "startDate": "2026-07-06",
       "statusHint": null,
-      "type": "other"
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -56821,10 +58356,10 @@
       },
       "endDate": "2026-07-10",
       "engagements": [],
-      "eventName": null,
+      "eventName": "Subs Announcement, NATO Leaders Summit, KSA",
       "id": "david-mcguinty--2026-07-06--TUR",
       "officialId": "david-mcguinty",
-      "purpose": "Announcement",
+      "purpose": "Subs Announcement, NATO Leaders Summit, KSA",
       "sources": [
         {
           "label": "Government of Canada open data",
@@ -56833,7 +58368,7 @@
       ],
       "startDate": "2026-07-06",
       "statusHint": null,
-      "type": "other"
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -56859,6 +58394,60 @@
         }
       ],
       "startDate": "2026-07-18",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Warsaw",
+        "coordinates": [
+          21.011111111,
+          52.23
+        ],
+        "countryCode": "POL",
+        "region": "Europe"
+      },
+      "endDate": "2026-09-08",
+      "engagements": [],
+      "eventName": null,
+      "id": "david-mcguinty--2026-09-06--POL",
+      "officialId": "david-mcguinty",
+      "purpose": "MSPO Trade Show – Canada was the lead country",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2026-09-06",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Reykjavik",
+        "coordinates": [
+          -21.935,
+          64.1475
+        ],
+        "countryCode": "ISL",
+        "region": "Europe"
+      },
+      "endDate": "2026-10-03",
+      "engagements": [],
+      "eventName": "Joint Expeditionary Force (JEF) Meeting",
+      "id": "david-mcguinty--2026-09-29--ISL",
+      "officialId": "david-mcguinty",
+      "purpose": "Joint Expeditionary Force (JEF) Meeting",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2026-09-29",
       "statusHint": null,
       "type": "other"
     },
@@ -57609,16 +59198,45 @@
       "destination": {
         "city": "London",
         "coordinates": [
-          -0.1275,
-          51.507222222
+          -0.1276,
+          51.5072
         ],
         "countryCode": "GBR",
+        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2017-10-06",
       "engagements": [],
       "eventName": null,
       "id": "dominic-leblanc--2017-10-02--GBR",
+      "officialId": "dominic-leblanc",
+      "purpose": "Attend meetings with stakeholders",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2017-10-02",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Valletta",
+        "coordinates": [
+          14.5125,
+          35.897777777
+        ],
+        "countryCode": "MLT",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2017-10-06",
+      "engagements": [],
+      "eventName": null,
+      "id": "dominic-leblanc--2017-10-02--MLT",
       "officialId": "dominic-leblanc",
       "purpose": "Attend meetings with stakeholders",
       "sources": [
@@ -59158,8 +60776,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -59625,6 +61243,90 @@
       "startDate": "2013-06-10",
       "statusHint": null,
       "type": "bilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Kuwait City",
+        "coordinates": [
+          47.98,
+          29.375
+        ],
+        "countryCode": "KWT",
+        "precision": "country",
+        "region": "Asia"
+      },
+      "endDate": "2013-08-29",
+      "engagements": [],
+      "eventName": null,
+      "id": "ed-fast--2013-08-18--KWT",
+      "officialId": "ed-fast",
+      "purpose": "Trade missions, Association of Southeast Asian Nations (ASEAN) and Trans-Pacific Partnership (TPP)",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2013-08-18",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Riyadh",
+        "coordinates": [
+          46.715,
+          24.638333333
+        ],
+        "countryCode": "SAU",
+        "precision": "country",
+        "region": "Asia"
+      },
+      "endDate": "2013-08-29",
+      "engagements": [],
+      "eventName": null,
+      "id": "ed-fast--2013-08-18--SAU",
+      "officialId": "ed-fast",
+      "purpose": "Trade missions, Association of Southeast Asian Nations (ASEAN) and Trans-Pacific Partnership (TPP)",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2013-08-18",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Ankara",
+        "coordinates": [
+          32.8597,
+          39.9334
+        ],
+        "countryCode": "TUR",
+        "precision": "country",
+        "region": "Asia"
+      },
+      "endDate": "2013-08-29",
+      "engagements": [],
+      "eventName": null,
+      "id": "ed-fast--2013-08-18--TUR",
+      "officialId": "ed-fast",
+      "purpose": "Trade missions, Association of Southeast Asian Nations (ASEAN) and Trans-Pacific Partnership (TPP)",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2013-08-18",
+      "statusHint": null,
+      "type": "other"
     },
     {
       "datePrecision": "day",
@@ -60732,7 +62434,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://sv.wikipedia.org/wiki/Lista_%C3%B6ver_statsbes%C3%B6k_av_Carl_XVI_Gustaf_av_Sverige"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Carl_XVI_Gustaf"
         }
       ],
       "startDate": "1981-05-18",
@@ -60965,8 +62667,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -61039,6 +62741,33 @@
         }
       ],
       "startDate": "2026-05-27",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Rome",
+        "coordinates": [
+          12.482777777,
+          41.893055555
+        ],
+        "countryCode": "ITA",
+        "region": "Europe"
+      },
+      "endDate": "2026-07-17",
+      "engagements": [],
+      "eventName": null,
+      "id": "evan-solomon--2026-07-12--ITA",
+      "officialId": "evan-solomon",
+      "purpose": "Make announcements and meet with stakeholders",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2026-07-12",
       "statusHint": null,
       "type": "diplomatic_visit"
     },
@@ -64282,6 +66011,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Asheville",
+        "coordinates": [
+          -82.551944444,
+          35.595555555
+        ],
+        "countryCode": "USA",
+        "region": "Americas"
+      },
+      "endDate": "2026-09-01",
+      "engagements": [],
+      "eventName": null,
+      "id": "francois-philippe-champagne--2026-08-30--USA",
+      "officialId": "francois-philippe-champagne",
+      "purpose": "To attend ministerial meetings and events",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2026-08-30",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Guatemala City",
         "coordinates": [
           -90.513333333,
@@ -65053,6 +66809,60 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "New York",
+        "coordinates": [
+          -75,
+          43
+        ],
+        "countryCode": "USA",
+        "region": "Americas"
+      },
+      "endDate": "2026-07-16",
+      "engagements": [],
+      "eventName": "Travelled to New York (NY) to participate in a conference.",
+      "id": "gregor-robertson--2026-07-10--USA",
+      "officialId": "gregor-robertson",
+      "purpose": "Travelled to New York (NY) to participate in a conference.",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2026-07-10",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Windsor",
+        "coordinates": [
+          -122.805277777,
+          38.546111111
+        ],
+        "countryCode": "USA",
+        "region": "Americas"
+      },
+      "endDate": "2026-07-24",
+      "engagements": [],
+      "eventName": null,
+      "id": "gregor-robertson--2026-07-22--USA",
+      "officialId": "gregor-robertson",
+      "purpose": "Travelled to Windsor (ON) and Detroit (MI) to participate in meetings and an event.",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2026-07-22",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Dublin",
         "coordinates": [
           -6.260277777,
@@ -65519,6 +67329,34 @@
         }
       ],
       "startDate": "2018-11-08",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Abu Dhabi",
+        "coordinates": [
+          54.396944444,
+          24.451111111
+        ],
+        "countryCode": "ARE",
+        "precision": "country",
+        "region": "Asia"
+      },
+      "endDate": "2019-04-25",
+      "engagements": [],
+      "eventName": null,
+      "id": "harjit-sajjan--2019-04-18--ARE",
+      "officialId": "harjit-sajjan",
+      "purpose": "Middle East Trip to Visit Troops",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2019-04-18",
       "statusHint": null,
       "type": "other"
     },
@@ -66631,6 +68469,33 @@
         }
       ],
       "startDate": "2026-03-14",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Des Moines",
+        "coordinates": [
+          -93.620833333,
+          41.590833333
+        ],
+        "countryCode": "USA",
+        "region": "Americas"
+      },
+      "endDate": "2026-08-16",
+      "engagements": [],
+      "eventName": null,
+      "id": "heath-macdonald--2026-08-13--USA",
+      "officialId": "heath-macdonald",
+      "purpose": "To conduct outreach activities and attend the Iowa State Fair",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2026-08-13",
       "statusHint": null,
       "type": "other"
     },
@@ -68877,7 +70742,7 @@
       "eventName": "Asia-Pacific Economic Cooperation (APEC) Summit",
       "id": "jean-chretien--1994-11-15--IDN",
       "officialId": "jean-chretien",
-      "purpose": "Attended the APEC summit.",
+      "purpose": "Attended the APEC Indonesia 1994 summit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -71548,8 +73413,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -74104,6 +75969,62 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Paris",
+        "coordinates": [
+          2.3522,
+          48.8566
+        ],
+        "countryCode": "FRA",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2026-07-08",
+      "engagements": [],
+      "eventName": null,
+      "id": "jill-mcknight--2026-06-28--FRA",
+      "officialId": "jill-mcknight",
+      "purpose": "To represent the Government of Canada at commemorative events in France, Belgium and the United Kingdom",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2026-06-28",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "London",
+        "coordinates": [
+          -0.1276,
+          51.5072
+        ],
+        "countryCode": "GBR",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2026-07-08",
+      "engagements": [],
+      "eventName": null,
+      "id": "jill-mcknight--2026-06-28--GBR",
+      "officialId": "jill-mcknight",
+      "purpose": "To represent the Government of Canada at commemorative events in France, Belgium and the United Kingdom",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2026-06-28",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Dublin",
         "coordinates": [
           -6.260277777,
@@ -76275,6 +78196,60 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Arras",
+        "coordinates": [
+          2.78,
+          50.289166666
+        ],
+        "countryCode": "FRA",
+        "region": "Europe"
+      },
+      "endDate": "2026-07-08",
+      "engagements": [],
+      "eventName": null,
+      "id": "joanne-thompson--2026-06-28--FRA",
+      "officialId": "joanne-thompson",
+      "purpose": "To represent Department of Fisheries and Oceans at Beaumont Hamel event",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2026-06-28",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Saint-Pierre",
+        "coordinates": [
+          -56.177777777,
+          46.777777777
+        ],
+        "countryCode": "FRA",
+        "region": "Europe"
+      },
+      "endDate": "2026-08-01",
+      "engagements": [],
+      "eventName": null,
+      "id": "joanne-thompson--2026-07-28--FRA",
+      "officialId": "joanne-thompson",
+      "purpose": "Attend events and meetings with stakeholders",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2026-07-28",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Cambridge",
         "coordinates": [
           0.1225,
@@ -77656,8 +79631,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -78085,6 +80060,34 @@
       "engagements": [],
       "eventName": null,
       "id": "john-baird--2012-10-05--AUT",
+      "officialId": "john-baird",
+      "purpose": "Travel to London for High Commission meetings; in Abuja, tour of the National Church, National Mosque, tour construction of Chancellery, me…",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2012-10-05",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Abuja",
+        "coordinates": [
+          7.3986,
+          9.0765
+        ],
+        "countryCode": "NGA",
+        "precision": "country",
+        "region": "Africa"
+      },
+      "endDate": "2012-10-12",
+      "engagements": [],
+      "eventName": null,
+      "id": "john-baird--2012-10-05--NGA",
       "officialId": "john-baird",
       "purpose": "Travel to London for High Commission meetings; in Abuja, tour of the National Church, National Mosque, tour construction of Chancellery, me…",
       "sources": [
@@ -78999,6 +81002,34 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Abu Dhabi",
+        "coordinates": [
+          54.396944444,
+          24.451111111
+        ],
+        "countryCode": "ARE",
+        "precision": "country",
+        "region": "Asia"
+      },
+      "endDate": "2013-11-18",
+      "engagements": [],
+      "eventName": null,
+      "id": "john-baird--2013-11-11--ARE",
+      "officialId": "john-baird",
+      "purpose": "Kazakhstan – Meeting with HE Nursultan Nazarbayev, President of Kazakhstan; meeting with HE Erlan Idrissov, Foreign Minister of Kazakhstan;…",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2013-11-11",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Astana",
         "coordinates": [
           71.433333333,
@@ -79869,8 +81900,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -79981,8 +82012,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -82612,7 +84643,7 @@
         "Trudeau met with Maltese prime minister Joseph Muscat and Australian prime minister Malcolm Turnbull.",
         "Gave toast as newest Commonwealth leader at dinner with Queen Elizabeth II and all other Commonwealth leaders."
       ],
-      "eventName": "Commonwealth Heads of Government Meeting (CHOGM)",
+      "eventName": "2015 Commonwealth Heads of Government Meeting",
       "id": "justin-trudeau--2015-11-26--MLT",
       "officialId": "justin-trudeau",
       "purpose": "Trudeau travelled to Valletta to attend the 2015 Commonwealth Heads of Government Meeting.",
@@ -83734,11 +85765,11 @@
       "eventName": null,
       "id": "justin-trudeau--2017-05-29--VAT",
       "officialId": "justin-trudeau",
-      "purpose": "Trudeau travelled to Vatican City to meet with Pope Francis.",
+      "purpose": "Pope Francis met Canadian PM Justin Trudeau to discuss strong Holy See–Canada ties, the Church’s social role, reconciliation, religious fre…",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Justin_Trudeau"
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_Holy_See_under_Pope_Francis"
         },
         {
           "label": "COLT dataset",
@@ -85827,7 +87858,7 @@
       "eventName": "Seventeenth East Asia Summit",
       "id": "justin-trudeau--2022-11-11--KHM",
       "officialId": "justin-trudeau",
-      "purpose": "Trudeau travelled to Phnom Penh to attend a leaders' meeting at the Association of South East Asian Nations summit.",
+      "purpose": "Trudeau travelled to Phnom Penh to attend a leaders' meeting at the ASEAN Summit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -88623,8 +90654,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -88828,6 +90859,34 @@
       "engagements": [],
       "eventName": null,
       "id": "lawrence-cannon--2010-07-15--AFG",
+      "officialId": "lawrence-cannon",
+      "purpose": "Ministerial visits",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2010-07-15",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Abu Dhabi",
+        "coordinates": [
+          54.396944444,
+          24.451111111
+        ],
+        "countryCode": "ARE",
+        "precision": "country",
+        "region": "Asia"
+      },
+      "endDate": "2010-07-25",
+      "engagements": [],
+      "eventName": null,
+      "id": "lawrence-cannon--2010-07-15--ARE",
       "officialId": "lawrence-cannon",
       "purpose": "Ministerial visits",
       "sources": [
@@ -91603,6 +93662,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Warsaw",
+        "coordinates": [
+          21.011111111,
+          52.23
+        ],
+        "countryCode": "POL",
+        "region": "Europe"
+      },
+      "endDate": "2026-09-09",
+      "engagements": [],
+      "eventName": "To attend the MSPO Conference in Kielce, Poland.",
+      "id": "maninder-sidhu--2026-09-06--POL",
+      "officialId": "maninder-sidhu",
+      "purpose": "To attend the MSPO Conference in Kielce, Poland.",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2026-09-06",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Berlin",
         "coordinates": [
           13.405,
@@ -92388,6 +94474,33 @@
       "startDate": "2026-05-23",
       "statusHint": null,
       "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Dublin",
+        "coordinates": [
+          -6.260277777,
+          53.349722222
+        ],
+        "countryCode": "IRL",
+        "region": "Europe"
+      },
+      "endDate": "2026-07-25",
+      "engagements": [],
+      "eventName": null,
+      "id": "marc-miller--2026-07-18--IRL",
+      "officialId": "marc-miller",
+      "purpose": "Attend an event.",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2026-07-18",
+      "statusHint": null,
+      "type": "other"
     },
     {
       "datePrecision": "day",
@@ -93242,6 +95355,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Juba",
+        "coordinates": [
+          31.5825,
+          4.853888888
+        ],
+        "countryCode": "SSD",
+        "region": "Africa"
+      },
+      "endDate": "2017-06-20",
+      "engagements": [],
+      "eventName": null,
+      "id": "marie-claude-bibeau--2017-06-15--SSD",
+      "officialId": "marie-claude-bibeau",
+      "purpose": "To attend ministerial visit to Juba, Republic of South Sudan",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2017-06-15",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Kinshasa",
         "coordinates": [
           15.311944444,
@@ -93826,7 +95966,7 @@
       },
       "endDate": "2025-05-18",
       "engagements": [
-        "He also met with Italian Prime Minister Giorgia Meloni, German Chancellor Friedrich Merz, President of the European Commission Ursula von der Leyen, and Ukrainian President Volody…",
+        "He also met with Italian Prime Minister Giorgia Meloni, German Chancellor Friedrich Merz, President of the European Commission Ursula von der Leyen and Ukrainian President Volodym…",
         "Met Prime Minister Giorgia Meloni"
       ],
       "eventName": null,
@@ -94252,14 +96392,15 @@
       "destination": {
         "city": "Sharm El-Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
       },
       "endDate": "2025-10-14",
       "engagements": [
+        "A Bombardier Global Express was chartered to ferry him to the last-minute organized summit, due to a lack of available Royal Canadian Air Force VIP aircraft and crew on standby.",
         "Signed agreements"
       ],
       "eventName": "Sharm El-Sheikh Summit for Peace",
@@ -94299,7 +96440,7 @@
       "eventName": "Association of Southeast Asian Nations (ASEAN) Summit",
       "id": "mark-carney--2025-10-25--MYS",
       "officialId": "mark-carney",
-      "purpose": "Carney participated in the 47th ASEAN summit.",
+      "purpose": "Carney participated in the 20th East Asia Summit and the 47th ASEAN summit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -94332,7 +96473,7 @@
       "eventName": null,
       "id": "mark-carney--2025-10-28--SGP",
       "officialId": "mark-carney",
-      "purpose": "Carney met with Prime Minister Lawrence Wong and celebrated 60 years of Canada-Singapore relations.",
+      "purpose": "Carney met with Prime Minister Lawrence Wong and celebrated 60 years of Canada–Singapore relations.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -94434,7 +96575,7 @@
       "eventName": "2025 G20 Johannesburg summit",
       "id": "mark-carney--2025-11-22--ZAF",
       "officialId": "mark-carney",
-      "purpose": "Carney attended the G20 summit.",
+      "purpose": "Carney attended the 2025 G20 summit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -94548,7 +96689,7 @@
         "countryCode": "QAT",
         "region": "Asia"
       },
-      "endDate": "2026-01-18",
+      "endDate": "2026-01-19",
       "engagements": [
         "First sitting Canadian Prime Minister to visit the country."
       ],
@@ -94580,7 +96721,7 @@
       "endDate": "2026-01-21",
       "engagements": [],
       "eventName": null,
-      "id": "mark-carney--2026-01-18--CHE",
+      "id": "mark-carney--2026-01-19--CHE",
       "officialId": "mark-carney",
       "purpose": "Carney attended the annual World Economic Forum and delivered his Davos speech.",
       "sources": [
@@ -94589,7 +96730,7 @@
           "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Mark_Carney"
         }
       ],
-      "startDate": "2026-01-18",
+      "startDate": "2026-01-19",
       "statusHint": null,
       "type": "conference"
     },
@@ -94638,11 +96779,13 @@
         "region": "Oceania"
       },
       "endDate": "2026-03-06",
-      "engagements": [],
+      "engagements": [
+        "He also took part in a conversation with the Lowy Institute."
+      ],
       "eventName": null,
       "id": "mark-carney--2026-03-03--AUS",
       "officialId": "mark-carney",
-      "purpose": "Carney met with Prime Anthony Albanese and addressed the Australian parliament.",
+      "purpose": "Carney met with Prime Minister Anthony Albanese and addressed the Australian parliament.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -94693,7 +96836,7 @@
       },
       "endDate": "2026-03-15",
       "engagements": [
-        "He then traveled onto Oslo to meet with Prime Minister Jonas Gahr Store to advance Canada-Norway trade relation and mutual Arctic security defence."
+        "He then traveled onto Oslo to meet with Prime Minister Jonas Gahr Støre to advance Canada-Norway trade relation and mutual Arctic security defence."
       ],
       "eventName": null,
       "id": "mark-carney--2026-03-13--NOR",
@@ -94727,7 +96870,7 @@
       "eventName": null,
       "id": "mark-carney--2026-03-15--GBR",
       "officialId": "mark-carney",
-      "purpose": "Carney met with Prime Minister Keir Starmer to discuss a range of issues, including collective defence, global economic shifts, and the ong…",
+      "purpose": "Carney met with Prime Minister Keir Starmer to discuss a range of issues, including collective defence, global economic shifts and the ongo…",
       "sources": [
         {
           "label": "Wikipedia",
@@ -94781,7 +96924,7 @@
       "eventName": null,
       "id": "mark-carney--2026-05-03--ARM",
       "officialId": "mark-carney",
-      "purpose": "Carney participated in the European Political Community Summit, marking the first time a non-European leader joined the event.",
+      "purpose": "Carney participated in the 8th European Political Community Summit, marking the first time a non-European leader joined the event.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -94789,6 +96932,33 @@
         }
       ],
       "startDate": "2026-05-03",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Lapu-Lapu City",
+        "coordinates": [
+          123.9488,
+          10.3127
+        ],
+        "countryCode": "PHL",
+        "region": "Asia"
+      },
+      "endDate": "2026-05-08",
+      "engagements": [],
+      "eventName": "2026 ASEAN Summits",
+      "id": "mark-carney--2026-05-06--PHL",
+      "officialId": "mark-carney",
+      "purpose": "Attended the 2026 ASEAN Summits",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_ASEAN_Summits"
+        }
+      ],
+      "startDate": "2026-05-06",
       "statusHint": null,
       "type": "summit"
     },
@@ -94808,7 +96978,7 @@
       "eventName": null,
       "id": "mark-carney--2026-05-27--USA",
       "officialId": "mark-carney",
-      "purpose": "Carney delivered remarks and participated in a featured conversation with the Economic Club of New York.",
+      "purpose": "Carney delivered remarks and took part in a featured conversation with the Economic Club of New York.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -94859,7 +97029,8 @@
       },
       "endDate": "2026-06-15",
       "engagements": [
-        "Carney met with the Taoiseach of Ireland, Micheál Martin, in Dublin; as well as with the President of Ireland, Catherine Connolly, in County Mayo."
+        "Carney met with the Taoiseach of Ireland, Micheál Martin, in Dublin; as well as with the President of Ireland, Catherine Connolly, in County Mayo.",
+        "He also visited his ancestral home in Aghagower."
       ],
       "eventName": null,
       "id": "mark-carney--2026-06-13--IRL",
@@ -94891,7 +97062,7 @@
       "eventName": "52nd G7 summit",
       "id": "mark-carney--2026-06-15--FRA",
       "officialId": "mark-carney",
-      "purpose": "Arriving via Geneva Airport, Carney attended the 52nd G7 summit.",
+      "purpose": "Arriving and departing via Geneva Airport, Carney attended the 52nd G7 summit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -94968,7 +97139,9 @@
         "region": "Americas"
       },
       "endDate": "2026-07-19",
-      "engagements": [],
+      "engagements": [
+        "Other notable foreign dignitaries included Spanish Prime Minister Pedro Sánchez, as well as the entire Spanish Royal Family."
+      ],
       "eventName": null,
       "id": "mark-carney--2026-07-19--USA",
       "officialId": "mark-carney",
@@ -95055,7 +97228,7 @@
       "eventName": null,
       "id": "mark-carney--2026-09-16--GBR",
       "officialId": "mark-carney",
-      "purpose": "Carney attended a match between Wolverhampton Wanderers F.C. and Everton F.C., together with newly appointed British Prime Minister Andy Bu…",
+      "purpose": "Carney attended a match between Wolverhampton Wanderers F.C. and Everton F.C., together with newly appointed Prime Minister Andy Burnham, a…",
       "sources": [
         {
           "label": "Wikipedia",
@@ -95085,7 +97258,7 @@
       "eventName": null,
       "id": "mark-carney--2026-09-20--FRA",
       "officialId": "mark-carney",
-      "purpose": "Carney met with French President Emmanuel Macron for a bilateral meeting.",
+      "purpose": "Carney met with President Emmanuel Macron for a bilateral meeting.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -95108,7 +97281,9 @@
         "region": "Americas"
       },
       "endDate": "2026-09-23",
-      "engagements": [],
+      "engagements": [
+        "He also launched the OceanEye International Alliance for the Global Ocean Observing System during the trip, alongside European Commission President Ursula von der Leyen."
+      ],
       "eventName": null,
       "id": "mark-carney--2026-09-21--USA",
       "officialId": "mark-carney",
@@ -95126,20 +97301,22 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Budapest",
+        "city": "Ankara",
         "coordinates": [
-          19.040833333,
-          47.498333333
+          32.83869,
+          39.93576
         ],
-        "countryCode": "HUN",
-        "region": "Europe"
+        "countryCode": "TUR",
+        "region": "Asia"
       },
-      "endDate": "2026-10-23",
-      "engagements": [],
+      "endDate": "2026-10-24",
+      "engagements": [
+        "First bilateral visit by an incumbent Canadian prime minister to the country."
+      ],
       "eventName": null,
-      "id": "mark-carney--2026-10-22--HUN",
+      "id": "mark-carney--2026-10-22--TUR",
       "officialId": "mark-carney",
-      "purpose": "Carney is expected to attend the 70th Anniversary Commemoration Ceremony Hungarian Revolution of 1956.",
+      "purpose": "Carney met with President Recep Tayyip Erdoğan.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -95147,8 +97324,8 @@
         }
       ],
       "startDate": "2026-10-22",
-      "statusHint": "planned",
-      "type": "other"
+      "statusHint": null,
+      "type": "bilateral_meeting"
     },
     {
       "datePrecision": "day",
@@ -95161,48 +97338,21 @@
         "countryCode": "ATG",
         "region": "Americas"
       },
-      "endDate": "2026-11-04",
+      "endDate": "2026-11-03",
       "engagements": [],
-      "eventName": null,
-      "id": "mark-carney--2026-11-01--ATG",
+      "eventName": "2026 Commonwealth Heads of Government Meeting",
+      "id": "mark-carney--2026-11-02--ATG",
       "officialId": "mark-carney",
-      "purpose": "Carney is scheduled to attend the 2026 Commonwealth Heads of Government Meeting.",
+      "purpose": "Carney attended the 2026 Commonwealth Heads of Government Meeting.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Mark_Carney"
         }
       ],
-      "startDate": "2026-11-01",
-      "statusHint": "planned",
+      "startDate": "2026-11-02",
+      "statusHint": null,
       "type": "summit"
-    },
-    {
-      "datePrecision": "month",
-      "destination": {
-        "city": "Antalya",
-        "coordinates": [
-          30.69556,
-          36.90812
-        ],
-        "countryCode": "TUR",
-        "region": "Asia"
-      },
-      "endDate": "2026-11-30",
-      "engagements": [],
-      "eventName": null,
-      "id": "mark-carney--2026-11-01--TUR",
-      "officialId": "mark-carney",
-      "purpose": "Carney is expected to attend the 2026 United Nations Climate Change Conference.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Mark_Carney"
-        }
-      ],
-      "startDate": "2026-11-01",
-      "statusHint": "planned",
-      "type": "conference"
     },
     {
       "datePrecision": "day",
@@ -95220,7 +97370,7 @@
       "eventName": null,
       "id": "mark-carney--2026-11-12--IRL",
       "officialId": "mark-carney",
-      "purpose": "Carney is scheduled to attend the 9th European Political Community Summit.",
+      "purpose": "Carney participated in the 9th European Political Community Summit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -95228,7 +97378,37 @@
         }
       ],
       "startDate": "2026-11-12",
-      "statusHint": "planned",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Metro Manila",
+        "coordinates": [
+          121,
+          14.583333333
+        ],
+        "countryCode": "PHL",
+        "region": "Asia"
+      },
+      "endDate": "2026-11-15",
+      "engagements": [
+        "On the summit's sidelines, he met with President Bongbong Marcos as Canada and the Philippines concluded their own negotiations on another free trade agreement; both are expected…",
+        "He also met with Brazilian President Luiz Inácio Lula da Silva."
+      ],
+      "eventName": null,
+      "id": "mark-carney--2026-11-14--PHL",
+      "officialId": "mark-carney",
+      "purpose": "Carney took part in the 49th ASEAN Summit and Related Summits and wrapped up negotiations for a free trade agreement with ASEAN.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Mark_Carney"
+        }
+      ],
+      "startDate": "2026-11-14",
+      "statusHint": null,
       "type": "summit"
     },
     {
@@ -95247,7 +97427,7 @@
       "eventName": null,
       "id": "mark-carney--2026-11-15--KHM",
       "officialId": "mark-carney",
-      "purpose": "Carney is scheduled to attend the 20th Organisation internationale de la Francophonie summit.",
+      "purpose": "Carney attended the 20th Organisation internationale de la Francophonie summit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -95255,34 +97435,7 @@
         }
       ],
       "startDate": "2026-11-15",
-      "statusHint": "planned",
-      "type": "summit"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
-        "city": "Manila",
-        "coordinates": [
-          120.977222222,
-          14.595833333
-        ],
-        "countryCode": "PHL",
-        "region": "Asia"
-      },
-      "endDate": "2026-11-18",
-      "engagements": [],
-      "eventName": null,
-      "id": "mark-carney--2026-11-16--PHL",
-      "officialId": "mark-carney",
-      "purpose": "Carney is scheduled to attend the 21st East Asia summit and Canada-ASEAN summit.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Mark_Carney"
-        }
-      ],
-      "startDate": "2026-11-16",
-      "statusHint": "planned",
+      "statusHint": null,
       "type": "summit"
     },
     {
@@ -95299,26 +97452,26 @@
       "endDate": "2026-11-19",
       "engagements": [],
       "eventName": "APEC China 2026",
-      "id": "mark-carney--2026-11-18--CHN",
+      "id": "mark-carney--2026-11-16--CHN",
       "officialId": "mark-carney",
-      "purpose": "Carney plans to attend the APEC China 2026.",
+      "purpose": "Carney attended the APEC China 2026.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Mark_Carney"
         }
       ],
-      "startDate": "2026-11-18",
-      "statusHint": "planned",
+      "startDate": "2026-11-16",
+      "statusHint": null,
       "type": "summit"
     },
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Miami",
+        "city": "Doral",
         "coordinates": [
-          -80.193611111,
-          25.774166666
+          -80.353322222,
+          25.808144444
         ],
         "countryCode": "USA",
         "region": "Americas"
@@ -95365,6 +97518,34 @@
       "startDate": "2027-01-01",
       "statusHint": "planned",
       "type": "summit"
+    },
+    {
+      "datePrecision": "year",
+      "destination": {
+        "city": "Brasília",
+        "coordinates": [
+          -47.8825,
+          -15.7942
+        ],
+        "countryCode": "BRA",
+        "precision": "country",
+        "region": "Americas"
+      },
+      "endDate": "2027-12-31",
+      "engagements": [],
+      "eventName": null,
+      "id": "mark-carney--2027-01-01--BRA",
+      "officialId": "mark-carney",
+      "purpose": "The Governments of Brazil and Canada have agreed to exchange bilateral visits at the highest level, with both visits slated to happen withi…",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Mark_Carney"
+        }
+      ],
+      "startDate": "2027-01-01",
+      "statusHint": "planned",
+      "type": "bilateral_meeting"
     },
     {
       "datePrecision": "day",
@@ -96149,6 +98330,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Davos",
+        "coordinates": [
+          9.839833333,
+          46.809055555
+        ],
+        "countryCode": "CHE",
+        "region": "Europe"
+      },
+      "endDate": "2023-01-21",
+      "engagements": [],
+      "eventName": null,
+      "id": "mary-ng--2023-01-18--CHE",
+      "officialId": "mary-ng",
+      "purpose": "To represent Canada at the World Economic Forum host an Ottawa Group Meeting and attend a Mini-Ministerial in Davos, Switzerland.",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2023-01-18",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Singapore",
         "coordinates": [
           103.8,
@@ -96789,6 +98997,62 @@
       "startDate": "2024-11-30",
       "statusHint": null,
       "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.351666666,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2025-02-09",
+      "engagements": [],
+      "eventName": null,
+      "id": "mary-ng--2025-02-06--BEL",
+      "officialId": "mary-ng",
+      "purpose": "To meet with key WTO ambassadors and counterpart ministers in Geneva and Brussels as a representative of the Government of Canada.",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2025-02-06",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Bern",
+        "coordinates": [
+          7.44743,
+          46.94798
+        ],
+        "countryCode": "CHE",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2025-02-09",
+      "engagements": [],
+      "eventName": null,
+      "id": "mary-ng--2025-02-06--CHE",
+      "officialId": "mary-ng",
+      "purpose": "To meet with key WTO ambassadors and counterpart ministers in Geneva and Brussels as a representative of the Government of Canada.",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2025-02-06",
+      "statusHint": null,
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
@@ -98397,6 +100661,34 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Abu Dhabi",
+        "coordinates": [
+          54.396944444,
+          24.451111111
+        ],
+        "countryCode": "ARE",
+        "precision": "country",
+        "region": "Asia"
+      },
+      "endDate": "2023-10-26",
+      "engagements": [],
+      "eventName": "Attend Cairo Peach Summit in Egypt, Bilateral meetings in UAE and Armenia.",
+      "id": "melanie-joly--2023-10-20--ARE",
+      "officialId": "melanie-joly",
+      "purpose": "Attend Cairo Peach Summit in Egypt, Bilateral meetings in UAE and Armenia.",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2023-10-20",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Yerevan",
         "coordinates": [
           44.514444444,
@@ -98589,6 +100881,34 @@
       "startDate": "2024-02-15",
       "statusHint": null,
       "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Abu Dhabi",
+        "coordinates": [
+          54.396944444,
+          24.451111111
+        ],
+        "countryCode": "ARE",
+        "precision": "country",
+        "region": "Asia"
+      },
+      "endDate": "2024-03-13",
+      "engagements": [],
+      "eventName": null,
+      "id": "melanie-joly--2024-03-04--ARE",
+      "officialId": "melanie-joly",
+      "purpose": "Bilateral Visits to foster and strengthen relationships in the Middle East",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2024-03-04",
+      "statusHint": null,
+      "type": "bilateral_meeting"
     },
     {
       "datePrecision": "day",
@@ -98925,6 +101245,34 @@
       "startDate": "2024-07-16",
       "statusHint": null,
       "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Yamoussoukro",
+        "coordinates": [
+          -5.274166666,
+          6.816111111
+        ],
+        "countryCode": "CIV",
+        "precision": "country",
+        "region": "Africa"
+      },
+      "endDate": "2024-08-23",
+      "engagements": [],
+      "eventName": null,
+      "id": "melanie-joly--2024-08-17--CIV",
+      "officialId": "melanie-joly",
+      "purpose": "To attend bilateral meetings in Côte d'Ivoire and South Africa.",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2024-08-17",
+      "statusHint": null,
+      "type": "bilateral_meeting"
     },
     {
       "datePrecision": "day",
@@ -99398,6 +101746,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Orlando",
+        "coordinates": [
+          -81.386666666,
+          28.533611111
+        ],
+        "countryCode": "USA",
+        "region": "Americas"
+      },
+      "endDate": "2026-02-12",
+      "engagements": [],
+      "eventName": null,
+      "id": "melanie-joly--2026-02-12--USA",
+      "officialId": "melanie-joly",
+      "purpose": "Make announcements and meet with stakeholders",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2026-02-12",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Berlin",
         "coordinates": [
           13.405,
@@ -99504,6 +101879,33 @@
         }
       ],
       "startDate": "2026-06-14",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Boston",
+        "coordinates": [
+          -71.057777777,
+          42.360277777
+        ],
+        "countryCode": "USA",
+        "region": "Americas"
+      },
+      "endDate": "2026-07-16",
+      "engagements": [],
+      "eventName": null,
+      "id": "melanie-joly--2026-07-14--USA",
+      "officialId": "melanie-joly",
+      "purpose": "Make announcements and meet with stakeholders",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2026-07-14",
       "statusHint": null,
       "type": "diplomatic_visit"
     },
@@ -100226,6 +102628,34 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Abu Dhabi",
+        "coordinates": [
+          54.396944444,
+          24.451111111
+        ],
+        "countryCode": "ARE",
+        "precision": "country",
+        "region": "Asia"
+      },
+      "endDate": "2022-12-26",
+      "engagements": [],
+      "eventName": null,
+      "id": "omar-alghabra--2022-12-16--ARE",
+      "officialId": "omar-alghabra",
+      "purpose": "The minister was in Doha for the Closing Ceremony and Handover of the FIFA World Cup Hosting Duties.",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2022-12-16",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Cairo",
         "coordinates": [
           31.2357,
@@ -100303,6 +102733,60 @@
         }
       ],
       "startDate": "2023-06-13",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Berlin",
+        "coordinates": [
+          13.383333333,
+          52.516666666
+        ],
+        "countryCode": "DEU",
+        "region": "Europe"
+      },
+      "endDate": "2022-05-07",
+      "engagements": [],
+      "eventName": null,
+      "id": "pablo-rodriguez--2022-05-04--DEU",
+      "officialId": "pablo-rodriguez",
+      "purpose": "Attend the Europe Trade Mission",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2022-05-04",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Bonn",
+        "coordinates": [
+          7.102222222,
+          50.735277777
+        ],
+        "countryCode": "DEU",
+        "region": "Europe"
+      },
+      "endDate": "2022-06-20",
+      "engagements": [],
+      "eventName": "G7 Summit",
+      "id": "pablo-rodriguez--2022-06-17--DEU",
+      "officialId": "pablo-rodriguez",
+      "purpose": "G7 Summit",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2022-06-17",
       "statusHint": null,
       "type": "summit"
     },
@@ -102831,6 +105315,34 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.351666666,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2006-03-01",
+      "engagements": [],
+      "eventName": null,
+      "id": "peter-mackay--2006-02-21--BEL",
+      "officialId": "peter-mackay",
+      "purpose": "Meetings with European counterparts, secretaries-general of the Commonwealth and North Atlantic Treaty Organisation",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2006-02-21",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Rome",
         "coordinates": [
           12.4964,
@@ -102941,6 +105453,114 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Moscow",
+        "coordinates": [
+          37.6175,
+          55.750555555
+        ],
+        "countryCode": "RUS",
+        "region": "Europe"
+      },
+      "endDate": "2006-06-30",
+      "engagements": [],
+      "eventName": "G8 Foreign Ministers' Meeting",
+      "id": "peter-mackay--2006-06-27--RUS",
+      "officialId": "peter-mackay",
+      "purpose": "G8 Foreign Ministers' Meeting",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2006-06-27",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "New York",
+        "coordinates": [
+          -75,
+          43
+        ],
+        "countryCode": "USA",
+        "region": "Americas"
+      },
+      "endDate": "2006-09-23",
+      "engagements": [],
+      "eventName": "Attend the 61st session of the United Nations General Assembly",
+      "id": "peter-mackay--2006-09-19--USA",
+      "officialId": "peter-mackay",
+      "purpose": "Attend the 61st session of the United Nations General Assembly",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2006-09-19",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Hanoi",
+        "coordinates": [
+          105.84117,
+          21.0245
+        ],
+        "countryCode": "VNM",
+        "region": "Asia"
+      },
+      "endDate": "2006-11-16",
+      "engagements": [],
+      "eventName": "Attend the 18th APEC Ministerial Meeting",
+      "id": "peter-mackay--2006-11-12--VNM",
+      "officialId": "peter-mackay",
+      "purpose": "Attend the 18th APEC Ministerial Meeting",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2006-11-12",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Riga",
+        "coordinates": [
+          24.106944444,
+          56.9475
+        ],
+        "countryCode": "LVA",
+        "region": "Europe"
+      },
+      "endDate": "2006-11-29",
+      "engagements": [],
+      "eventName": "Attend the NATO Summit",
+      "id": "peter-mackay--2006-11-27--LVA",
+      "officialId": "peter-mackay",
+      "purpose": "Attend the NATO Summit",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2006-11-27",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Amman",
         "coordinates": [
           35.926084,
@@ -103019,6 +105639,61 @@
       "startDate": "2010-01-26",
       "statusHint": null,
       "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Pretoria",
+        "coordinates": [
+          28.2293,
+          -25.7479
+        ],
+        "countryCode": "ZAF",
+        "precision": "country",
+        "region": "Africa"
+      },
+      "endDate": "2010-03-17",
+      "engagements": [],
+      "eventName": null,
+      "id": "peter-van-loan--2010-03-11--ZAF",
+      "officialId": "peter-van-loan",
+      "purpose": "Raised awareness of Canada’s competitive advantages during meetings with members of the South African and Kenyan Governments, officials, bu…",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2010-03-11",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Nairobi",
+        "coordinates": [
+          36.817222222,
+          -1.286388888
+        ],
+        "countryCode": "KEN",
+        "region": "Africa"
+      },
+      "endDate": "2010-03-21",
+      "engagements": [],
+      "eventName": null,
+      "id": "peter-van-loan--2010-03-17--KEN",
+      "officialId": "peter-van-loan",
+      "purpose": "Raised awareness of Canada’s competitive advantages during meetings with members of the South African and Kenyan Governments, officials, bu…",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2010-03-17",
+      "statusHint": null,
+      "type": "other"
     },
     {
       "datePrecision": "day",
@@ -103185,6 +105860,60 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Tallinn",
+        "coordinates": [
+          24.745,
+          59.437222222
+        ],
+        "countryCode": "EST",
+        "region": "Europe"
+      },
+      "endDate": "2010-07-13",
+      "engagements": [],
+      "eventName": null,
+      "id": "peter-van-loan--2010-07-09--EST",
+      "officialId": "peter-van-loan",
+      "purpose": "Promoted negotiations of the Canada-European Union Comprehensive Economic and Trade Agreement, relayed outcomes of the G8/G20 Summits and m…",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2010-07-09",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Sofia",
+        "coordinates": [
+          23.321726,
+          42.697886
+        ],
+        "countryCode": "BGR",
+        "region": "Europe"
+      },
+      "endDate": "2010-07-15",
+      "engagements": [],
+      "eventName": null,
+      "id": "peter-van-loan--2010-07-13--BGR",
+      "officialId": "peter-van-loan",
+      "purpose": "Promoted negotiations of the Canada-European Union Comprehensive Economic and Trade Agreement, relayed outcomes of the G8/G20 Summits and m…",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2010-07-13",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Bucharest",
         "coordinates": [
           26.097777777,
@@ -103206,6 +105935,61 @@
         }
       ],
       "startDate": "2010-07-15",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Ljubljana",
+        "coordinates": [
+          14.506111111,
+          46.051388888
+        ],
+        "countryCode": "SVN",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2010-07-19",
+      "engagements": [],
+      "eventName": null,
+      "id": "peter-van-loan--2010-07-16--SVN",
+      "officialId": "peter-van-loan",
+      "purpose": "Promoted negotiations of the Canada-European Union Comprehensive Economic and Trade Agreement, relayed outcomes of the G8/G20 Summits and m…",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2010-07-16",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Bratislava",
+        "coordinates": [
+          17.1093063,
+          48.1516988
+        ],
+        "countryCode": "SVK",
+        "region": "Europe"
+      },
+      "endDate": "2010-07-21",
+      "engagements": [],
+      "eventName": null,
+      "id": "peter-van-loan--2010-07-19--SVK",
+      "officialId": "peter-van-loan",
+      "purpose": "Promoted negotiations of the Canada-European Union Comprehensive Economic and Trade Agreement, relayed outcomes of the G8/G20 Summits and m…",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2010-07-19",
       "statusHint": null,
       "type": "summit"
     },
@@ -103350,8 +106134,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -104547,6 +107331,33 @@
       "type": "other"
     },
     {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Melbourne",
+        "coordinates": [
+          144.963055555,
+          -37.814166666
+        ],
+        "countryCode": "AUS",
+        "region": "Oceania"
+      },
+      "endDate": "1981-10-07",
+      "engagements": [],
+      "eventName": "1981 Commonwealth Heads of Government Meeting",
+      "id": "pierre-trudeau--1981-09-30--AUS",
+      "officialId": "pierre-trudeau",
+      "purpose": "Attended the 1981 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1981_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1981-09-30",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
       "datePrecision": "year",
       "destination": {
         "city": "Madrid",
@@ -104689,6 +107500,33 @@
         }
       ],
       "startDate": "1983-05-28",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "New Delhi",
+        "coordinates": [
+          77.208888888,
+          28.613888888
+        ],
+        "countryCode": "IND",
+        "region": "Asia"
+      },
+      "endDate": "1983-11-29",
+      "engagements": [],
+      "eventName": "1983 Commonwealth Heads of Government Meeting",
+      "id": "pierre-trudeau--1983-11-23--IND",
+      "officialId": "pierre-trudeau",
+      "purpose": "Attended the 1983 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1983_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1983-11-23",
       "statusHint": null,
       "type": "summit"
     },
@@ -105486,6 +108324,34 @@
       "startDate": "2026-07-05",
       "statusHint": null,
       "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Warsaw",
+        "coordinates": [
+          21.011111111,
+          52.23
+        ],
+        "countryCode": "POL",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2026-07-10",
+      "engagements": [],
+      "eventName": null,
+      "id": "rechie-valdez--2026-07-09--POL",
+      "officialId": "rechie-valdez",
+      "purpose": "Trip cancelled",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2026-07-09",
+      "statusHint": null,
+      "type": "other"
     },
     {
       "datePrecision": "day",
@@ -107090,8 +109956,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -109754,6 +112620,34 @@
       "startDate": "2010-05-09",
       "statusHint": null,
       "type": "official_visit"
+    },
+    {
+      "datePrecision": "month",
+      "destination": {
+        "city": "Ottawa",
+        "coordinates": [
+          -75.6972,
+          45.4215
+        ],
+        "countryCode": "CAN",
+        "precision": "country",
+        "region": "Americas"
+      },
+      "endDate": "2010-06-30",
+      "engagements": [],
+      "eventName": null,
+      "id": "stephen-harper--2010-06-01--CAN",
+      "officialId": "stephen-harper",
+      "purpose": "Visit to Canada",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Canada%E2%80%93Ethiopia_relations"
+        }
+      ],
+      "startDate": "2010-06-01",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -113687,8 +116581,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -114678,6 +117572,33 @@
       "startDate": "2026-07-09",
       "statusHint": null,
       "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "San Francisco",
+        "coordinates": [
+          -122.419444444,
+          37.775
+        ],
+        "countryCode": "USA",
+        "region": "Americas"
+      },
+      "endDate": "2026-09-14",
+      "engagements": [],
+      "eventName": "To tour a clean technology manufacturing facility and meeting with the executive team",
+      "id": "tim-hodgson--2026-09-12--USA",
+      "officialId": "tim-hodgson",
+      "purpose": "To tour a clean technology manufacturing facility and meeting with the executive team",
+      "sources": [
+        {
+          "label": "Government of Canada open data",
+          "url": "https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce"
+        }
+      ],
+      "startDate": "2026-09-12",
+      "statusHint": null,
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",

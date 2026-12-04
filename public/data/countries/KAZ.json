@@ -413,6 +413,17 @@
           "portfolio": null,
           "startDate": "2024-02-06",
           "title": "Prime Minister of Kazakhstan"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2024-02-06",
+          "id": "olzhas-bektenov-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2023-04-03",
+          "title": "Head of the Presidential Administration of Kazakhstan"
         }
       ],
       "sources": [
@@ -463,6 +474,63 @@
       ],
       "summary": "Sergey Alexandrovich Tereshchenko was a Soviet and Kazakh politician. He served as the Prime Minister of Kazakhstan from 1991 to 1994 and later as the acting chairman of Otan from 1999 to 2002.",
       "wikidataId": "Q1963481"
+    },
+    {
+      "aliases": [
+        "Aida Galymqyzy Balaeva"
+      ],
+      "countryCode": "KAZ",
+      "fullName": "Aida Balaeva",
+      "id": "aida-balaeva",
+      "party": "Nur Otan",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Aida_Balaeva_(2026-04-23)_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2026-08-28",
+          "id": "aida-balaeva-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2025-12-01",
+          "title": "Deputy Prime Minister of Kazakhstan"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-08-28",
+          "id": "aida-balaeva-p2",
+          "ministry": "Ministry of Culture and Information of Kazakhstan",
+          "portfolio": "culture",
+          "startDate": "2023-09-02",
+          "title": "Minister of Culture and Information of Kazakhstan"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2022-01-05",
+          "id": "aida-balaeva-p3",
+          "ministry": "Ministry of Information and Social Development",
+          "portfolio": "social_affairs",
+          "startDate": "2020-05-04",
+          "title": "Minister of Information and Social Development"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q97206977"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Aida_Balaeva"
+        }
+      ],
+      "summary": "Aida Ğalymqyzy Balaeva (born 4 July 1974) is a Kazakh politician serving as the Deputy Chairwoman of the Security Council of Kassym-Jomart Tokayev. Previously, she was Minister of Culture and Information from 2023 to 2026 and Deputy Prime Minister from 2025 to 2026.",
+      "wikidataId": "Q97206977"
     },
     {
       "aliases": [],
@@ -567,6 +635,53 @@
     },
     {
       "aliases": [
+        "Assel Zhanasova",
+        "Äsel Janasova"
+      ],
+      "countryCode": "KAZ",
+      "fullName": "Assel Janassova",
+      "id": "assel-janassova",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D3%98%D1%81%D0%B5%D0%BB_%D0%96%D0%B0%D0%BD%D0%B0%D1%81%D0%BE%D0%B2%D0%B0_primeminister.kz.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": null,
+          "id": "assel-janassova-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-11-03",
+          "title": "Deputy Prime Minister of Kazakhstan"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "assel-janassova-p2",
+          "ministry": "Ministry of Transport of the Republic of Kazakhstan",
+          "portfolio": "transport",
+          "startDate": "2026-11-03",
+          "title": "Minister of Transport of the Republic of Kazakhstan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142069537"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Assel_Janassova"
+        }
+      ],
+      "summary": "Assel Jubanyşqyzy Janassova is a Kazakh IT manager and politician serving as the Deputy Prime Minister and Minister of Transport since 2026. Previously, she was an advisor to the President of Kazakhstan and Deputy Aqorda Chief of Staff under Kassym-Jomart Tokayev.",
+      "wikidataId": "Q142069537"
+    },
+    {
+      "aliases": [
         "Bakhyt Turlykhanuly Sultanov"
       ],
       "countryCode": "KAZ",
@@ -607,6 +722,17 @@
           "portfolio": "finance",
           "startDate": "2013-11-06",
           "title": "Minister of Finance"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2014-08-06",
+          "id": "bakhyt-sultanov-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2013-11-06",
+          "title": "Deputy Prime Minister of Kazakhstan"
         }
       ],
       "sources": [
@@ -743,6 +869,17 @@
           "portfolio": null,
           "startDate": "2022-01-05",
           "title": "State Counsellor of Kazakhstan"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2026-08-31",
+          "id": "erlan-qarin-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-06-30",
+          "title": "First Deputy Head of the Presidential Administration"
         }
       ],
       "sources": [
@@ -789,6 +926,85 @@
     },
     {
       "aliases": [
+        "Imanghali Nūrghaūly Tasmaghambetov"
+      ],
+      "countryCode": "KAZ",
+      "fullName": "Imanghali Tasmaghambetov",
+      "id": "imanghali-tasmaghambetov",
+      "party": "Nur Otan",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Imangali_Tasmagambetov_(2023-12-19).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2017-02-03",
+          "id": "imanghali-tasmaghambetov-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2016-09-12",
+          "title": "Deputy Prime Minister of Kazakhstan"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2016-09-13",
+          "id": "imanghali-tasmaghambetov-p2",
+          "ministry": "Ministry of Defence of Kazakhstan",
+          "portfolio": "defence",
+          "startDate": "2014-10-22",
+          "title": "Minister of Defence of Kazakhstan"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2004-12-07",
+          "id": "imanghali-tasmaghambetov-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2004-03-10",
+          "title": "Head of the Presidential Administration of Kazakhstan"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2004-03-09",
+          "id": "imanghali-tasmaghambetov-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2003-06-13",
+          "title": "State Counsellor of Kazakhstan"
+        },
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "2003-06-11",
+          "id": "imanghali-tasmaghambetov-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2002-01-22",
+          "title": "Prime Minister of Kazakhstan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1377525"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Imangali_Tasmagambetov"
+        }
+      ],
+      "summary": "İmanğali Nūrğaliūly Тasmağambetov is a Kazakh politician and diplomat, who was the Secretary-General of the Collective Security Treaty Organization from 2023 to 2025. He was the Kazakh Ambassador to Russia from 2017 to 2019.",
+      "wikidataId": "Q1377525"
+    },
+    {
+      "aliases": [
         "Jaslan Madiev",
         "Zhaslan Madiyev"
       ],
@@ -806,7 +1022,7 @@
           "id": "zhaslan-madiyev-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
+          "startDate": "2025-09-29",
           "title": "Deputy Prime Minister"
         },
         {
@@ -817,15 +1033,26 @@
           "id": "zhaslan-madiyev-p2",
           "ministry": "Ministry of Artificial Intelligence and Digital Development",
           "portfolio": "science",
-          "startDate": "2024-05-06",
+          "startDate": null,
           "title": "Minister of Artificial Intelligence and Digital Development"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2025-12-01",
+          "id": "zhaslan-madiyev-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2025-09-29",
+          "title": "Deputy Prime Minister of Kazakhstan"
         },
         {
           "categories": [
             "minister"
           ],
-          "endDate": null,
-          "id": "zhaslan-madiyev-p3",
+          "endDate": "2025-09-18",
+          "id": "zhaslan-madiyev-p4",
           "ministry": "Ministry of Digital Development, Innovation and Aerospace Industry",
           "portfolio": "trade",
           "startDate": "2024-05-06",
@@ -833,6 +1060,10 @@
         }
       ],
       "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q125809389"
+        },
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/kazakhstan/"
@@ -875,52 +1106,59 @@
       "wikidataId": null
     },
     {
-      "aliases": [
-        "Mukhtar Beskenuly Tileuberdi",
-        "Mukhtar Tileuberdi",
-        "Mūhtar Beskenūly Tıleuberdı"
-      ],
+      "aliases": [],
       "countryCode": "KAZ",
-      "fullName": "Mukhtar Tleuberdi",
-      "id": "mukhtar-tleuberdi",
+      "fullName": "Murat Nurtleu",
+      "id": "murat-nurtleu",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mukhtar_Tleuberdi_2019_(cropped).jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Murat_Nurtleu_(P061051-486119)_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
             "deputy_leader"
           ],
-          "endDate": "2023-03-29",
-          "id": "mukhtar-tleuberdi-p1",
+          "endDate": "2025-09-26",
+          "id": "murat-nurtleu-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2019-09-08",
+          "startDate": "2023-04-03",
           "title": "Deputy Prime Minister of Kazakhstan"
         },
         {
           "categories": [
             "minister"
           ],
-          "endDate": "2023-03-29",
-          "id": "mukhtar-tleuberdi-p2",
+          "endDate": "2025-09-26",
+          "id": "murat-nurtleu-p2",
           "ministry": "Ministry of Foreign Affairs of Kazakhstan",
           "portfolio": "foreign_affairs",
-          "startDate": "2019-09-08",
+          "startDate": "2023-04-03",
           "title": "Minister of Foreign Affairs of Kazakhstan"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2023-04-03",
+          "id": "murat-nurtleu-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-02-01",
+          "title": "Head of the Presidential Administration of Kazakhstan"
         }
       ],
       "sources": [
         {
           "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q70254110"
+          "url": "https://www.wikidata.org/wiki/Q66648657"
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Mukhtar_Tleuberdi"
+          "url": "https://en.wikipedia.org/wiki/Murat_Nurtileu"
         }
       ],
-      "summary": "Mūhtar Beskenūly Tıleuberdı is a Kazakh politician and diplomat serving as the Minister of Foreign Affairs of Kazakhstan twice, since 2026 and from 2019 to 2023. Previously, he was ambassador to Austria, Switzerland, Malaysia, Indonesia, Philippines and deputy prime minister from 2021 to 2023.",
-      "wikidataId": "Q70254110"
+      "summary": "Mūrat Äbuğaliūly Nūrtıleu is a Kazakh politician and diplomat, who is currently serving as assistant to the President for International Investment and Trade Cooperation since 2025. He served as the Deputy Prime Minister and concurrently Minister of Foreign Affairs from 2023 to 2025.",
+      "wikidataId": "Q66648657"
     },
     {
       "aliases": [
@@ -986,11 +1224,37 @@
           "id": "nurlybek-nalibayev-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
+          "startDate": "2026-05-06",
           "title": "First Deputy Prime Minister"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": null,
+          "id": "nurlybek-nalibayev-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-05-06",
+          "title": "First Deputy Prime Minister of Kazakhstan"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2026-05-06",
+          "id": "nurlybek-nalibayev-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-04-07",
+          "title": "Äkim of Kyzylorda Region"
         }
       ],
       "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q12556735"
+        },
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/kazakhstan/"
@@ -1005,71 +1269,118 @@
     },
     {
       "aliases": [
-        "Roman Vasilievich Sklyar"
+        "Qanat Aldabergenuly Bozymbaev"
       ],
       "countryCode": "KAZ",
-      "fullName": "Roman Sklyar",
-      "id": "roman-sklyar",
+      "fullName": "Qanat Bozymbaev",
+      "id": "qanat-bozymbaev",
       "party": "Nur Otan",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A0%D0%BE%D0%BC%D0%B0%D0%BD_%D0%A1%D0%BA%D0%BB%D1%8F%D1%80_(38181)_(cropped).jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Qanat_Boz%C4%B1mbaev_(2024-03-31).jpg?width=160",
       "positions": [
         {
           "categories": [
             "deputy_leader"
           ],
-          "endDate": null,
-          "id": "roman-sklyar-p1",
+          "endDate": "2025-02-14",
+          "id": "qanat-bozymbaev-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2022-01-11",
-          "title": "First Deputy Prime Minister of Kazakhstan"
-        },
-        {
-          "categories": [
-            "deputy_leader"
-          ],
-          "endDate": "2022-01-05",
-          "id": "roman-sklyar-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2019-09-18",
+          "startDate": "2024-03-31",
           "title": "Deputy Prime Minister of Kazakhstan"
         },
         {
           "categories": [
             "minister"
           ],
-          "endDate": "2019-09-18",
-          "id": "roman-sklyar-p3",
-          "ministry": "Ministry of Industry and Infrastructure Development",
-          "portfolio": "trade",
-          "startDate": "2019-02-25",
-          "title": "Minister of Industry and Infrastructure Development"
+          "endDate": "2019-12-18",
+          "id": "qanat-bozymbaev-p2",
+          "ministry": "Ministry of Energy",
+          "portfolio": "energy",
+          "startDate": "2016-03-25",
+          "title": "Minister of Energy"
         },
         {
           "categories": [
-            "legislator"
+            "senior_official"
           ],
-          "endDate": "2016-05-17",
-          "id": "roman-sklyar-p4",
+          "endDate": "2013-12-20",
+          "id": "qanat-bozymbaev-p3",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2016-03-25",
-          "title": "Member of the Mäjilis"
+          "startDate": "2009-11-30",
+          "title": "Äkim of Jambyl Region"
         }
       ],
       "sources": [
         {
           "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q16436743"
+          "url": "https://www.wikidata.org/wiki/Q3088780"
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Roman_Sklyar"
+          "url": "https://en.wikipedia.org/wiki/Qanat_Bozymbaev"
         }
       ],
-      "summary": "Roman Vasilievich Sklyar is a Kazakh politician and economist who's currently serving as the Aqorda Chief of Staff since 2026. From 2022 to 2026 he served as First Deputy Prime Minister.",
-      "wikidataId": "Q16436743"
+      "summary": "Qanat Aldabergenūly Bozymbaev is a Kazakh politician, who has been serving as Deputy Prime Minister of Kazakhstan since 2024. Prior to this role, Bozymbaev held several important positions in both local government and national administration.",
+      "wikidataId": "Q3088780"
+    },
+    {
+      "aliases": [
+        "Sauat M. Mynbayev",
+        "Sauat Mukhametbayuly Mynbayev"
+      ],
+      "countryCode": "KAZ",
+      "fullName": "Sauat Mynbayev",
+      "id": "sauat-mynbayev",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A1%D0%B0%D1%83%D0%B0%D1%82_%D0%9C%D1%8B%D2%A3%D0%B1%D0%B0%D0%B5%D0%B2_(2003-12-19).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2006-01-01",
+          "id": "sauat-mynbayev-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2003-01-01",
+          "title": "Deputy Prime Minister of Kazakhstan"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2001-05-18",
+          "id": "sauat-mynbayev-p2",
+          "ministry": "Ministry of Agriculture",
+          "portfolio": "agriculture",
+          "startDate": "1999-07-26",
+          "title": "Minister of Agriculture"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1999-01-01",
+          "id": "sauat-mynbayev-p3",
+          "ministry": "Ministry of Finance",
+          "portfolio": "finance",
+          "startDate": "1998-02-01",
+          "title": "Minister of Finance"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q2226968"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sauat_Mynbayev"
+        }
+      ],
+      "summary": "Sauat Mūhametbaiūly Myñbaev (Kazakh: Сауат Мұхаметбайұлы Мыңбаев) is a Kazakh politician who served as the Minister of Oil and Gas of Kazakhstan from 2010 to 2013. Until 2021 he was also the CEO of Kazakhstan Temir zholy.",
+      "wikidataId": "Q2226968"
     },
     {
       "aliases": [
@@ -1101,7 +1412,7 @@
           "id": "serik-jumangarin-p2",
           "ministry": "Ministry of National Economy",
           "portfolio": "trade",
-          "startDate": null,
+          "startDate": "2024-12-21",
           "title": "Minister of National Economy"
         },
         {
@@ -1146,6 +1457,140 @@
     },
     {
       "aliases": [
+        "Tamara Kasymqyzy Duisenova"
+      ],
+      "countryCode": "KAZ",
+      "fullName": "Tamara Duisenova",
+      "id": "tamara-duisenova",
+      "party": "Amanat",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tamara_D%C3%BCisenova_(2022-04-11)_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2025-02-14",
+          "id": "tamara-duisenova-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2023-06-08",
+          "title": "Deputy Prime Minister of Kazakhstan"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2023-09-02",
+          "id": "tamara-duisenova-p2",
+          "ministry": "Ministry of Labor and Social Protection of the Population",
+          "portfolio": "labour",
+          "startDate": "2022-04-11",
+          "title": "Minister of Labor and Social Protection of the Population"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2018-02-09",
+          "id": "tamara-duisenova-p3",
+          "ministry": "Ministry of Labor and Social Protection of the Population",
+          "portfolio": "labour",
+          "startDate": "2017-01-25",
+          "title": "Minister of Labor and Social Protection of the Population"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2017-01-25",
+          "id": "tamara-duisenova-p4",
+          "ministry": "Ministry of Healthcare of Kazakhstan",
+          "portfolio": "health",
+          "startDate": "2014-08-06",
+          "title": "Minister of Healthcare of Kazakhstan"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2014-08-06",
+          "id": "tamara-duisenova-p5",
+          "ministry": "Ministry of Labor and Social Protection of the Population",
+          "portfolio": "labour",
+          "startDate": "2013-06-10",
+          "title": "Minister of Labor and Social Protection of the Population"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q16436474"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tamara_Duisenova"
+        }
+      ],
+      "summary": "Tamara Bosymbekqyzy Düisenova (born January 11, 1965) is a Kazakh politician and economist, who's served as Assistant to the President from 14 February 2025 to 25 September 2025. A member of the ruling Amanat party and a candidate of Economic Sciences, Düisenova has previously served as Deputy Prime Minister from 2023 to 2025, as Minister of Labour and Social Protection of the Population three different times, and as Minister of Health and Social Development from 2013 to 2014.",
+      "wikidataId": "Q16436474"
+    },
+    {
+      "aliases": [],
+      "countryCode": "KAZ",
+      "fullName": "Yerbol Orynbayev",
+      "id": "yerbol-orynbayev",
+      "party": "Amanat",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Flickr_-_World_Economic_Forum_-_Yerbol_Orynbayev_-_World_Economic_Forum_Turkey_2008.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2013-01-01",
+          "id": "yerbol-orynbayev-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2007-01-01",
+          "title": "Deputy Prime Minister of Kazakhstan"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2008-01-01",
+          "id": "yerbol-orynbayev-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2007-01-01",
+          "title": "Head of the Office of the Prime Minister"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2007-10-29",
+          "id": "yerbol-orynbayev-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2007-01-11",
+          "title": "Head of the Office of the Prime Minister"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4337290"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Yerbol_Orynbayev"
+        }
+      ],
+      "summary": "Yerbol Orynbayev (Kazakh: Ербол Тұрмаханұлы Орынбаев, Erbol Tūrmahanūly Orynbaev, born 29 June 1971 in Shymkent, South Kazakhstan) is an independent consultant for leading financial and technology companies. He is the former Deputy Prime Minister of Kazakhstan (2007-2013).",
+      "wikidataId": "Q4337290"
+    },
+    {
+      "aliases": [
         "Erik Magzumuly Asanbayev",
         "Yerik Magzumovich Asanbayev"
       ],
@@ -1181,50 +1626,33 @@
       "wikidataId": "Q3793553"
     },
     {
-      "aliases": [
-        "Aida Galymqyzy Balaeva"
-      ],
+      "aliases": [],
       "countryCode": "KAZ",
-      "fullName": "Aida Balaeva",
-      "id": "aida-balaeva",
-      "party": "Nur Otan",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Aida_Balaeva_(2026-04-23)_(cropped).jpg?width=160",
+      "fullName": "Yerlan Karin",
+      "id": "yerlan-karin",
+      "party": null,
+      "photoUrl": null,
       "positions": [
         {
           "categories": [
-            "minister"
+            "deputy_leader"
           ],
           "endDate": null,
-          "id": "aida-balaeva-p1",
-          "ministry": "Ministry of Culture and Information of Kazakhstan",
-          "portfolio": "culture",
-          "startDate": "2023-09-02",
-          "title": "Minister of Culture and Information of Kazakhstan"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2022-01-05",
-          "id": "aida-balaeva-p2",
-          "ministry": "Ministry of Information and Social Development",
-          "portfolio": "social_affairs",
-          "startDate": "2020-05-04",
-          "title": "Minister of Information and Social Development"
+          "id": "yerlan-karin-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-12-01",
+          "title": "Vice President"
         }
       ],
       "sources": [
         {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q97206977"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Aida_Balaeva"
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/kazakhstan/"
         }
       ],
-      "summary": "Aida Ğalymqyzy Balaeva is a Kazakh politician serving as Minister of Culture and Information from 2023 to 2026 and concurrently Deputy Prime Minister from 2025 to 2026.",
-      "wikidataId": "Q97206977"
+      "summary": "",
+      "wikidataId": null
     },
     {
       "aliases": [
@@ -1248,12 +1676,27 @@
           "portfolio": "defence",
           "startDate": "2026-09-27",
           "title": "Minister of Defence of Kazakhstan"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "aidos-myrzahmetov-p2",
+          "ministry": "Ministry of Defense",
+          "portfolio": "defence",
+          "startDate": "2026-12-01",
+          "title": "Minister of Defense"
         }
       ],
       "sources": [
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q141573391"
+        },
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/kazakhstan/"
         },
         {
           "label": "Wikipedia",
@@ -1300,90 +1743,6 @@
       ],
       "summary": "Ajar Giniyatovna Giniyat (Tulegaliyeva) is a Kazakhstani politician, who served as the Minister of Health of Kazakhstan from January 11, 2022 to February 5, 2024. Giniyat is a member of the Board of the Kazakh Badge of Honor Research Institute of Eye Diseases, The Academician Jarbusynov Scientific Center for Urology and The National Scientific Center for Cardiac Surgery.",
       "wikidataId": "Q110556854"
-    },
-    {
-      "aliases": [
-        "Ahmedjan Smagululy Yessimov",
-        "Akhmetzhan Esimov",
-        "Akhmetzhan Smaghululy Esimov",
-        "Akhmetzhan Smaghululy Yesimov",
-        "Akhmetzhan Smaghululy Yessimov",
-        "Akhmetzhan Smagulovich Esimov",
-        "Akhmetzhan Smagulovich Yesimov",
-        "Akhmetzhan Smagulovich Yessimov",
-        "Akhmetzhan Smagululy Yessimov",
-        "Akhmetzhan Yesimov"
-      ],
-      "countryCode": "KAZ",
-      "fullName": "Akhmetzhan Yessimov",
-      "id": "akhmetzhan-yessimov",
-      "party": "Amanat",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/AEsimov2013.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2008-04-04",
-          "id": "akhmetzhan-yessimov-p1",
-          "ministry": "Ministry of Agriculture",
-          "portfolio": "agriculture",
-          "startDate": "2006-01-19",
-          "title": "Minister of Agriculture"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2004-05-15",
-          "id": "akhmetzhan-yessimov-p2",
-          "ministry": "Ministry of Agriculture",
-          "portfolio": "agriculture",
-          "startDate": "2001-05-18",
-          "title": "Minister of Agriculture"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q340561"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Akhmedjan_Essimov"
-        }
-      ],
-      "summary": "Ahmedjan Smağūlūly Esımov (Kazakh: Ахмеджан Смағұлұлы Есімов, IPA: [ɑχmʲetˈʒɑn (ə)smɑˌʁʊɫʊˈɫə jeˈsɘməf]; born 15 December 1960) is a Kazakh politician who served as the chairman of Samruk-Kazyna from 2017 to 2021. Prior to that, he was the director of Expo 2017 from 2015 to 2017, akim of Almaty from 2008 to 2015, Minister of Agriculture twice from 2006 to 2008 and 2001 to 2004, Deputy Prime Minister of Kazakhstan from 2002 to 2006 and 1994 to 1996, First Deputy Prime Minister of Kazakhstan from 1996 to 1998, Acting Head of the Presidential Administration of Kazakhstan and State Secretary of Kazakhstan in 1996.",
-      "wikidataId": "Q340561"
-    },
-    {
-      "aliases": [],
-      "countryCode": "KAZ",
-      "fullName": "Akmaral Alnazarova",
-      "id": "akmaral-alnazarova",
-      "party": null,
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "akmaral-alnazarova-p1",
-          "ministry": "Ministry of Health",
-          "portfolio": "health",
-          "startDate": null,
-          "title": "Minister of Health"
-        }
-      ],
-      "sources": [
-        {
-          "label": "CIA World Leaders",
-          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/kazakhstan/"
-        }
-      ],
-      "summary": "",
-      "wikidataId": null
     },
     {
       "aliases": [
@@ -1479,8 +1838,19 @@
           "categories": [
             "minister"
           ],
-          "endDate": "2024-02-06",
+          "endDate": null,
           "id": "alibek-kuantyrov-p1",
+          "ministry": "Ministry of Ecology and Natural Resources",
+          "portfolio": "environment",
+          "startDate": "2026-09-03",
+          "title": "Minister of Ecology and Natural Resources"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2024-02-06",
+          "id": "alibek-kuantyrov-p2",
           "ministry": "Ministry of National Economy",
           "portfolio": "trade",
           "startDate": "2022-01-11",
@@ -1535,41 +1905,6 @@
     },
     {
       "aliases": [
-        "Alikhan Muhamediauly Baimenov"
-      ],
-      "countryCode": "KAZ",
-      "fullName": "Alikhan Baimenov",
-      "id": "alikhan-baimenov",
-      "party": "Democratic Party of Kazakhstan Ak Zhol",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Baimenov_Alikhan.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2001-11-01",
-          "id": "alikhan-baimenov-p1",
-          "ministry": "Ministry of Labor and Social Protection of the Population",
-          "portfolio": "labour",
-          "startDate": "2000-08-01",
-          "title": "Minister of Labor and Social Protection of the Population"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q4075631"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Alikhan_Baimenov"
-        }
-      ],
-      "summary": "Älihan Mūhamediiaūly Bäimenov is a Kazakh politician who served as a member of the Mäjilis from October 2006 to June 2007, chairman of Aq Jol Democratic Party from March 2005 to July 2011 to which he was a nominee of in the 2005 Kazakh presidential election. Prior to that, Baimenov also served as a Minister of Labour and Social Protection of the Population from August 2000 to November 2001, Head of the Presidential Administration of Kazakhstan from August 1998 to February 1999 and the head of Prime Minister's Office from November 1997 to August 1998.",
-      "wikidataId": "Q4075631"
-    },
-    {
-      "aliases": [
         "Almasadam Sätqaliev",
         "Almassadam Maidanovich Satkaliyev"
       ],
@@ -1583,7 +1918,7 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2025-03-18",
           "id": "almassadam-satkaliyev-p1",
           "ministry": "Ministry of Energy",
           "portfolio": "energy",
@@ -1656,6 +1991,17 @@
           ],
           "endDate": null,
           "id": "aqmaral-alnazarova-p1",
+          "ministry": "Ministry of Health",
+          "portfolio": "health",
+          "startDate": null,
+          "title": "Minister of Health"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "aqmaral-alnazarova-p2",
           "ministry": "Ministry of Healthcare of Kazakhstan",
           "portfolio": "health",
           "startDate": "2024-02-06",
@@ -1664,8 +2010,8 @@
       ],
       "sources": [
         {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q109484884"
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/kazakhstan/"
         },
         {
           "label": "Wikipedia",
@@ -1708,7 +2054,7 @@
           "url": "https://en.wikipedia.org/wiki/Aqtoty_Raiymqulova"
         }
       ],
-      "summary": "Aqtoty Rahmetollaqyzy Raiymqūlova is a Kazakh politician who's serving as a Minister of Culture and Sports (17 June 2019 – 11 January 2022), Director of the Roza Baglanova Kazakhconcert (6 April 2022).",
+      "summary": "Aqtoty Rahmetollaqyzy Raiymqūlova is a Kazakh politician who is serving as a Minister of Culture and Sports (17 June 2019 – 11 January 2022), Director of the Roza Baglanova Kazakhconcert (6 April 2022).",
       "wikidataId": "Q12532220"
     },
     {
@@ -1903,52 +2249,6 @@
     },
     {
       "aliases": [
-        "Askar Mırzakhmetov"
-      ],
-      "countryCode": "KAZ",
-      "fullName": "Askar Myrzakhmetov",
-      "id": "askar-myrzakhmetov",
-      "party": "Nur Otan",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Asqar_Myrzahmetov_(cropped).jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2017-12-15",
-          "id": "askar-myrzakhmetov-p1",
-          "ministry": "Ministry of Agriculture",
-          "portfolio": "agriculture",
-          "startDate": "2016-05-06",
-          "title": "Minister of Agriculture"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2006-01-19",
-          "id": "askar-myrzakhmetov-p2",
-          "ministry": "Ministry of Agriculture",
-          "portfolio": "agriculture",
-          "startDate": "2005-08-25",
-          "title": "Minister of Agriculture"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q4309432"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Askar_Myrzakhmetov"
-        }
-      ],
-      "summary": "Asqar İsabekūly Myrzahmetov is a Kazakh politician who served as Counsellor of the Prime Minister of Kazakhstan and First Vice Minister of Agriculture from 1997 to 2006. He was the Ambassador to Uzbekistan in 2006 and 2007.",
-      "wikidataId": "Q4309432"
-    },
-    {
-      "aliases": [
         "Askhat Razdyquly Oralov"
       ],
       "countryCode": "KAZ",
@@ -2112,10 +2412,6 @@
       ],
       "sources": [
         {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q12527395"
-        },
-        {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/kazakhstan/"
         },
@@ -2142,7 +2438,7 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2025-01-09",
           "id": "azamat-esqaraev-p1",
           "ministry": "Ministry of Justice",
           "portfolio": "justice",
@@ -2195,39 +2491,6 @@
       ],
       "summary": "Bağdat Batyrbekūly Musin is a Kazakh politician who has been CEO of Kazakhtelecom since 2024. Previously, he was Minister of Digital Development, Innovation and Aerospace Industry from 2020 to 2024.",
       "wikidataId": "Q98103179"
-    },
-    {
-      "aliases": [],
-      "countryCode": "KAZ",
-      "fullName": "Baurzhan Mukhamedzhanov",
-      "id": "baurzhan-mukhamedzhanov",
-      "party": "Amanat",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bauyrzhan_Mukhamedzhanov.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2009-04-02",
-          "id": "baurzhan-mukhamedzhanov-p1",
-          "ministry": "Ministry of Internal Affairs",
-          "portfolio": "home_affairs",
-          "startDate": "2005-10-14",
-          "title": "Minister of Internal Affairs"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q1045973"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Baurzhan_Mukhamejanov"
-        }
-      ],
-      "summary": "Bauyrjan Älımūly Mūhamedjanov is a Kazakh politician and Doctor of Law who served as Kazakhstan's ambassador to Georgia from May 30, 2018 to December 9, 2022. Prior to that, Mukhamejanov was the ambassador to Lithuania and Latvia, äkim of Mangystau Region from 22 December 2011 to 18 January 2013, Minister of Internal Affairs from 14 October 2005 to 2 April 2009, Deputy Prime Minister of Kazakhstan from 29 January 2002 to 13 June 2003, and Minister of Justice from 13 October 1997 to 13 September 2000.",
-      "wikidataId": "Q1045973"
     },
     {
       "aliases": [
@@ -2300,49 +2563,38 @@
     },
     {
       "aliases": [
-        "Berdibek Mashbekuly Saparbayev"
+        "Berik Mazhituly Imashev"
       ],
       "countryCode": "KAZ",
-      "fullName": "Berdibek Saparbayev",
-      "id": "berdibek-saparbayev",
-      "party": "Nur Otan",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Berdibek_Saparbayev_(29262)_(cropped).jpg?width=160",
+      "fullName": "Berik Imashev",
+      "id": "berik-imashev",
+      "party": "Amanat",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Berik_Imashev_(12.2013).jpg?width=160",
       "positions": [
         {
           "categories": [
             "minister"
           ],
-          "endDate": "2019-08-20",
-          "id": "berdibek-saparbayev-p1",
-          "ministry": "Ministry of Labor and Social Protection of the Population",
-          "portfolio": "labour",
-          "startDate": "2019-02-25",
-          "title": "Minister of Labor and Social Protection of the Population"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2009-03-04",
-          "id": "berdibek-saparbayev-p2",
-          "ministry": "Ministry of Labor and Social Protection of the Population",
-          "portfolio": "labour",
-          "startDate": "2007-08-01",
-          "title": "Minister of Labor and Social Protection of the Population"
+          "endDate": "2016-09-13",
+          "id": "berik-imashev-p1",
+          "ministry": "Ministry of Justice",
+          "portfolio": "justice",
+          "startDate": "2012-01-20",
+          "title": "Minister of Justice"
         }
       ],
       "sources": [
         {
           "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q4408033"
+          "url": "https://www.wikidata.org/wiki/Q1046003"
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Berdibek_Saparbayev"
+          "url": "https://en.wikipedia.org/wiki/Berik_Imashev"
         }
       ],
-      "summary": "Berdibek Mashbekuly Saparbayev was a Kazakh politician who was the Minister of Labor and Social Protection of Population in the Government of Kazakhstan from 2005 to 2007 and in 2019, governor of Aktobe Region, Deputy Prime Minister from 2019 to 2020. From 10 February 2020 to 7 April 2022, he was the akim of Zhambyl region.",
-      "wikidataId": "Q4408033"
+      "summary": "Berık Mäjitūly İmaşev is a Kazakh politician, who's currently serving as the Security Council Secretary of Kazakhstan. He previously served as a Minister of Justice between 2012 and 2016.",
+      "wikidataId": "Q1046003"
     },
     {
       "aliases": [
@@ -2587,41 +2839,6 @@
     },
     {
       "aliases": [
-        "Danial Kenjetaiūly Ahmetov"
-      ],
-      "countryCode": "KAZ",
-      "fullName": "Danial Ahmetov",
-      "id": "danial-ahmetov",
-      "party": "Nur Otan",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Daniyal_Akhmetov_in_2020_(cropped).jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2009-06-17",
-          "id": "danial-ahmetov-p1",
-          "ministry": "Ministry of Defence of Kazakhstan",
-          "portfolio": "defence",
-          "startDate": "2007-01-10",
-          "title": "Minister of Defence of Kazakhstan"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q324950"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Daniyal_Akhmetov"
-        }
-      ],
-      "summary": "Danial Kenjetaiūly Ahmetov is a Kazakh politician who was the 6th Prime Minister of Kazakhstan from 13 June 2003 to 9 January 2007. Critics refer to him as \"The Terminator\", a nickname he gained as the akim of Pavlodar Region for his actions in suppressing supporters of Galymzhan Zhakiyanov, the previous äkim.",
-      "wikidataId": "Q324950"
-    },
-    {
-      "aliases": [
         "Darhan Kidirali",
         "Darhan Kydyrali",
         "Darkhan Kydyrali",
@@ -2659,6 +2876,51 @@
       "wikidataId": "Q12540008"
     },
     {
+      "aliases": [
+        "Mynbay, Darkhan Kamzabekuly",
+        "Дархан Қамзабекұлы Мыңбай",
+        "Мынбай, Дархан Камзабекулы"
+      ],
+      "countryCode": "KAZ",
+      "fullName": "Darkhan Qamzabekuly Myngbay",
+      "id": "q12540007",
+      "party": "Nur Otan",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%94%D0%B0%D1%80%D1%85%D0%B0%D0%BD_%D0%9C%D1%8B%D0%BD%D0%B1%D0%B0%D0%B9.jpeg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2013-01-16",
+          "id": "q12540007-p1",
+          "ministry": "Ministry of Culture and Information of Kazakhstan",
+          "portfolio": "culture",
+          "startDate": "2012-01-23",
+          "title": "Minister of Culture and Information of Kazakhstan"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "q12540007-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the Mäjilis",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q12540007"
+        }
+      ],
+      "summary": "",
+      "wikidataId": "Q12540007"
+    },
+    {
       "aliases": [],
       "countryCode": "KAZ",
       "fullName": "Dauren Kosanov",
@@ -2670,7 +2932,7 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2026-12-01",
           "id": "dauren-kosanov-p1",
           "ministry": "Ministry of Defense",
           "portfolio": "defence",
@@ -2887,42 +3149,6 @@
     },
     {
       "aliases": [
-        "Yerbol Karashukeev",
-        "Yerbol Karashukeyev"
-      ],
-      "countryCode": "KAZ",
-      "fullName": "Erbol Qaraşökeev",
-      "id": "erbol-qarasokeev",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Erbol_Qara%C5%9F%C3%B6keev_(2023-04-04).png?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2023-09-02",
-          "id": "erbol-qarasokeev-p1",
-          "ministry": "Ministry of Agriculture",
-          "portfolio": "agriculture",
-          "startDate": "2021-07-01",
-          "title": "Minister of Agriculture"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q108391615"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Erbol_Qara%C5%9F%C3%B6keev"
-        }
-      ],
-      "summary": "Erbol Şyraqbaiūly Qaraşökeev is a Kazakh politician, who's currently serving as akim of Jambyl Region. Before that, he was Deputy Minister of Finance of Kazakhstan and Minister of Agriculture of Kazakhstan from 2021 until 2023.",
-      "wikidataId": "Q108391615"
-    },
-    {
-      "aliases": [
         "Erjan Sadenov",
         "Yerzhan Sadenov"
       ],
@@ -2956,6 +3182,41 @@
       ],
       "summary": "Erjan Saparbekūly Sädenov is a Kazakh politician and former police officer, who's currently serving as the Minister of Internal Affairs since September 2023. Before his tenure as Minister, Sädenov served as the Deputy Minister of Internal Affairs from January 2022, and, before that, as Head of the Astana City Police Department from April 2019.",
       "wikidataId": "Q12556515"
+    },
+    {
+      "aliases": [
+        "Yerlan Akkenzhenov"
+      ],
+      "countryCode": "KAZ",
+      "fullName": "Erlan Aqkenjenov",
+      "id": "yerlan-akkenzhenov",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Yerlan_Akkenzhenov_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "yerlan-akkenzhenov-p1",
+          "ministry": "Ministry of Energy",
+          "portfolio": "energy",
+          "startDate": "2025-03-19",
+          "title": "Minister of Energy"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/kazakhstan/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Erlan_Aqkenjenov"
+        }
+      ],
+      "summary": "Erlan Qūdaibergenūly Aqkenjenov is a Kazakh politician who has served as the Minister of Energy of the Republic of Kazakhstan since 19 March 2025.",
+      "wikidataId": "Q133808229"
     },
     {
       "aliases": [
@@ -3059,7 +3320,7 @@
           "id": "yerlan-sarsembayev-p1",
           "ministry": "Ministry of Justice",
           "portfolio": "justice",
-          "startDate": null,
+          "startDate": "2025-01-09",
           "title": "Minister of Justice"
         }
       ],
@@ -3073,7 +3334,7 @@
           "url": "https://en.wikipedia.org/wiki/Erlan_S%C3%A4rsembaev"
         }
       ],
-      "summary": "Erlan Zhaqsylyquly Särsembaev is a Kazakh jurist and politician who is serving as the minister of justice of the Republic of Kazakhstan since 2023. Previously he was a judge of the Constitutional Court of Kazakhstan from 2023 to 2025.",
+      "summary": "Erlan Jaqsylyqūly Särsembaev is a Kazakh jurist and politician who is serving as the minister of justice of the Republic of Kazakhstan since 2023. Previously he was a judge of the Constitutional Court of Kazakhstan from 2023 to 2025.",
       "wikidataId": "Q131839480"
     },
     {
@@ -3115,6 +3376,63 @@
     },
     {
       "aliases": [
+        "Ermek Bedelbaiuly Kösherbaev"
+      ],
+      "countryCode": "KAZ",
+      "fullName": "Ermek Kösherbaev",
+      "id": "ermek-kosherbaev",
+      "party": "Nur Otan",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ermek_Kosherbaev_(February_2020)_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-09-02",
+          "id": "ermek-kosherbaev-p1",
+          "ministry": "Ministry of Foreign Affairs of Kazakhstan",
+          "portfolio": "foreign_affairs",
+          "startDate": "2025-09-26",
+          "title": "Minister of Foreign Affairs of Kazakhstan"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2025-09-26",
+          "id": "ermek-kosherbaev-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2025-02-14",
+          "title": "Deputy Prime Minister of Kazakhstan"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2025-02-14",
+          "id": "ermek-kosherbaev-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2023-06-16",
+          "title": "Äkim of East Kazakhstan Region"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q109492605"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ermek_K%C3%B6%C5%9Ferbaev"
+        }
+      ],
+      "summary": "Ermek Bedelbaiūly Köşerbaev is a Kazakh politician and diplomat who served as Minister of Foreign Affairs of the Republic of Kazakhstan from 2025 to 2026. Previously, he was Deputy Prime Minister of Kazakhstan from 14 February to 26 September 2025 and akim of the East Kazakhstan Region from 2023 to 2025, and Kazakh ambassador to Russia from 2020 to 2023.",
+      "wikidataId": "Q109492605"
+    },
+    {
+      "aliases": [
         "Yermek Marzhikpayev"
       ],
       "countryCode": "KAZ",
@@ -3133,6 +3451,17 @@
           "portfolio": "tourism",
           "startDate": "2023-09-02",
           "title": "Minister of Tourism and Sports of the Republic of Kazakhstan"
+        },
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": "2023-09-02",
+          "id": "ermek-marjyqpaev-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2019-03-19",
+          "title": "Äkim of Akmola Region"
         }
       ],
       "sources": [
@@ -3233,6 +3562,39 @@
     },
     {
       "aliases": [
+        "Gabidulla Abdirahimov",
+        "Gabidulla Abdirahymov",
+        "Gabidulla Abdrakhimov"
+      ],
+      "countryCode": "KAZ",
+      "fullName": "Ğabidulla Äbdirahymov",
+      "id": "gabidulla-abdirahymov",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gabidulla_Abdrakhimov.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2012-02-02",
+          "id": "gabidulla-abdirahymov-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2008-10-13",
+          "title": "Head of the Office of the Prime Minister"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q29358487"
+        }
+      ],
+      "summary": "Kazakh politician.",
+      "wikidataId": "Q29358487"
+    },
+    {
+      "aliases": [
         "Galymzhan Koishybayev",
         "Ghalymzhan Koishybayev"
       ],
@@ -3266,6 +3628,43 @@
       ],
       "summary": "Galymzhan Telmanovich Koishybayev is a Kazakh diplomat and politician, who is serving as the Deputy Prime Minister of Kazakhstan and Chief of Staff of the Government since 2023. Previously, he was the Head of the Office of the Prime Minister from 2019 to 2023.",
       "wikidataId": "Q1521334"
+    },
+    {
+      "aliases": [
+        "Gani Beisembaev",
+        "Gani Beisembayev",
+        "Gani Beysembayev"
+      ],
+      "countryCode": "KAZ",
+      "fullName": "Ğani Beisembaev",
+      "id": "gani-beisembaev",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%C4%9Eani_Beysembayev_(49383).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2025-09-29",
+          "id": "gani-beisembaev-p1",
+          "ministry": "Ministry of Education of Kazakhstan",
+          "portfolio": "education",
+          "startDate": "2023-01-04",
+          "title": "Minister of Education of Kazakhstan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q118637494"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/%C4%9Eani_Beisembaev"
+        }
+      ],
+      "summary": "Ğani Bektaiūly Beisembaev is a Kazakh politician who served as the minister of education from 4 January 2023 to 29 September 2025.",
+      "wikidataId": "Q118637494"
     },
     {
       "aliases": [],
@@ -3342,72 +3741,49 @@
       "wikidataId": "Q4213731"
     },
     {
-      "aliases": [
-        "Imanghali Nūrghaūly Tasmaghambetov"
-      ],
+      "aliases": [],
       "countryCode": "KAZ",
-      "fullName": "Imanghali Tasmaghambetov",
-      "id": "imanghali-tasmaghambetov",
-      "party": "Nur Otan",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Imangali_Tasmagambetov_(2023-12-19).jpg?width=160",
+      "fullName": "Juldyz Süleimenova",
+      "id": "juldyz-suleimenova",
+      "party": "Amanat",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Juldyz_S%C3%BCleimenova_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
             "minister"
           ],
-          "endDate": "2016-09-13",
-          "id": "imanghali-tasmaghambetov-p1",
-          "ministry": "Ministry of Defence of Kazakhstan",
-          "portfolio": "defence",
-          "startDate": "2014-10-22",
-          "title": "Minister of Defence of Kazakhstan"
+          "endDate": null,
+          "id": "juldyz-suleimenova-p1",
+          "ministry": "Ministry of Education of Kazakhstan",
+          "portfolio": "education",
+          "startDate": "2025-09-29",
+          "title": "Minister of Education of Kazakhstan"
         },
         {
           "categories": [
-            "senior_official"
+            "legislator"
           ],
-          "endDate": "2004-12-07",
-          "id": "imanghali-tasmaghambetov-p2",
+          "endDate": null,
+          "id": "juldyz-suleimenova-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2004-03-10",
-          "title": "Head of the Presidential Administration of Kazakhstan"
-        },
-        {
-          "categories": [
-            "senior_official"
-          ],
-          "endDate": "2004-03-09",
-          "id": "imanghali-tasmaghambetov-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2003-06-13",
-          "title": "State Counsellor of Kazakhstan"
-        },
-        {
-          "categories": [
-            "head_of_government"
-          ],
-          "endDate": "2003-06-11",
-          "id": "imanghali-tasmaghambetov-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2002-01-22",
-          "title": "Prime Minister of Kazakhstan"
+          "startDate": null,
+          "title": "Member of the Mäjilis",
+          "undated": true
         }
       ],
       "sources": [
         {
           "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q1377525"
+          "url": "https://www.wikidata.org/wiki/Q109493950"
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Imangali_Tasmagambetov"
+          "url": "https://en.wikipedia.org/wiki/Juldyz_S%C3%BCleimenova"
         }
       ],
-      "summary": "İmanğali Nūrğaliūly Тasmağambetov is a Kazakh politician and diplomat, who was the Secretary-General of the Collective Security Treaty Organization from 2023 to 2025. He was the Kazakh Ambassador to Russia from 2017 to 2019.",
-      "wikidataId": "Q1377525"
+      "summary": "Juldyz Dosbergenqyzy Süleimenova is a Kazakh historian, philosopher, and politician. She has served as Minister of Education of the Republic of Kazakhstan since 29 September 2025.",
+      "wikidataId": "Q109493950"
     },
     {
       "aliases": [
@@ -3448,54 +3824,10 @@
     {
       "aliases": [],
       "countryCode": "KAZ",
-      "fullName": "Kairbek Suleimenov",
-      "id": "kairbek-suleimenov",
-      "party": "Nur Otan",
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2003-09-12",
-          "id": "kairbek-suleimenov-p1",
-          "ministry": "Ministry of Internal Affairs",
-          "portfolio": "home_affairs",
-          "startDate": "2002-01-01",
-          "title": "Minister of Internal Affairs"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2000-12-01",
-          "id": "kairbek-suleimenov-p2",
-          "ministry": "Ministry of Internal Affairs",
-          "portfolio": "home_affairs",
-          "startDate": "1995-10-01",
-          "title": "Minister of Internal Affairs"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q4740849"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Kairbek_Suleimenov"
-        }
-      ],
-      "summary": "Qaiyrbek Şoşanūly Süleimenov is a Kazakhstani politician and a public figure. He has held positions of the Minister of Internal Affairs, Secretary of the Security Council, Assistant to the President of the Republic of Kazakhstan.",
-      "wikidataId": "Q4740849"
-    },
-    {
-      "aliases": [],
-      "countryCode": "KAZ",
       "fullName": "Kairbek Uskenbayev",
       "id": "kairbek-uskenbayev",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D2%9A%D0%B0%D0%B9%D1%8B%D1%80%D0%B1%D0%B5%D0%BA_%D3%A8%D1%81%D0%BA%D0%B5%D0%BD%D0%B1%D0%B0%D0%B5%D0%B2_(cropped).jpg?width=160",
+      "photoUrl": null,
       "positions": [
         {
           "categories": [
@@ -3581,6 +3913,37 @@
       ],
       "summary": "Kalmukhambet Nurmukhanbetuly Kassymov is a Kazakh politician who served as the head of the State Security Service from January 2020 until his dismissal in July 2021, likely due to the scandals revolving the Pegasus Project. Prior to that, Kassymov was the secretary of Security Council of Kazakhstan from February 2019 to January 2020 and the Minister of Internal Affairs from 2011 to 2019.",
       "wikidataId": "Q1722547"
+    },
+    {
+      "aliases": [
+        "Камалиев, Берик Сайлауович"
+      ],
+      "countryCode": "KAZ",
+      "fullName": "Kamaliev, Berik Saylauovich",
+      "id": "kamaliev-berik-saylauovich",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Berik_Kamaliyev.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2012-01-20",
+          "id": "kamaliev-berik-saylauovich-p1",
+          "ministry": "Ministry of Transport and Communications of Kazakhstan",
+          "portfolio": "transport",
+          "startDate": "2011-04-12",
+          "title": "Minister of Transport and Communications of Kazakhstan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4210708"
+        }
+      ],
+      "summary": "",
+      "wikidataId": "Q4210708"
     },
     {
       "aliases": [],
@@ -3702,8 +4065,8 @@
       ],
       "sources": [
         {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q124468075"
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/kazakhstan/"
         },
         {
           "label": "Wikipedia",
@@ -3712,35 +4075,6 @@
       ],
       "summary": "Mädi Tökeşuly Takiev is a Kazakh politician and lawyer who is serving as Minister of Finance of the Republic of Kazakhstan since 6 February 2024.",
       "wikidataId": "Q124468075"
-    },
-    {
-      "aliases": [],
-      "countryCode": "KAZ",
-      "fullName": "Madi Takiyev",
-      "id": "madi-takiyev",
-      "party": null,
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "madi-takiyev-p1",
-          "ministry": "Ministry of Finance",
-          "portfolio": "finance",
-          "startDate": null,
-          "title": "Minister of Finance"
-        }
-      ],
-      "sources": [
-        {
-          "label": "CIA World Leaders",
-          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/kazakhstan/"
-        }
-      ],
-      "summary": "",
-      "wikidataId": null
     },
     {
       "aliases": [
@@ -3936,6 +4270,72 @@
       "wikidataId": "Q116196763"
     },
     {
+      "aliases": [
+        "Marat Karabaev",
+        "Marat Karabayev",
+        "Marat Qarabayev"
+      ],
+      "countryCode": "KAZ",
+      "fullName": "Marat Qarabaev",
+      "id": "marat-qarabaev",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Marat_Qarabaev_01_(2023-04-04)_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2023-09-02",
+          "id": "marat-qarabaev-p1",
+          "ministry": "Ministry of Industry and Infrastructure Development",
+          "portfolio": "trade",
+          "startDate": "2023-01-04",
+          "title": "Minister of Industry and Infrastructure Development"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q123421138"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Marat_Qarabaev"
+        }
+      ],
+      "summary": "Marat Kärimjanūly Qarabaev is a Kazakh politician who served as Minister of Transport of Kazakhstan from 2023 to 2025. Previously, he was the minister of industry and infrastructure development from 2023 to 2025 before its reorganization.",
+      "wikidataId": "Q123421138"
+    },
+    {
+      "aliases": [],
+      "countryCode": "KAZ",
+      "fullName": "Margulan Amanbayev",
+      "id": "margulan-amanbayev",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "margulan-amanbayev-p1",
+          "ministry": "Ministry of Emergency Situations",
+          "portfolio": null,
+          "startDate": "2026-12-01",
+          "title": "Minister for Emergency Situations"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/kazakhstan/"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
+    },
+    {
       "aliases": [],
       "countryCode": "KAZ",
       "fullName": "Mäschit Jessenbajew",
@@ -3963,112 +4363,6 @@
       ],
       "summary": "Kazakhstani economist.",
       "wikidataId": "Q4177075"
-    },
-    {
-      "aliases": [
-        "Muhambet Jumanazaruly Kopeev",
-        "Muhammet Jumanazaruly Kopeev"
-      ],
-      "countryCode": "KAZ",
-      "fullName": "Muhambet Kopeev",
-      "id": "muhambet-kopeev",
-      "party": null,
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2005-08-11",
-          "id": "muhambet-kopeev-p1",
-          "ministry": "Ministry of Emergency Situations of the Republic of Kazakhstan",
-          "portfolio": null,
-          "startDate": "2004-09-30",
-          "title": "Minister for Emergency Situations of the Republic of Kazakhstan"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "muhambet-kopeev-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the Senate of Kazakhstan",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q4232268"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Muhambet_Kopeev"
-        }
-      ],
-      "summary": "Mūhambet Jūmanazarūly Köpeev is a Kazakh politician who served as a member of the Senate of Kazakhstan from 29 November 2005 to 24 November 2011 and was its Deputy Chairman. Prior to that, he was Minister of Emergency Situations from 30 September 2004 to 11 August 2005 and was a member of the Mäjilis from 1996 to 2004 where he was Mäjilis Deputy Chairman from 1 December 1999 until 2004.",
-      "wikidataId": "Q4232268"
-    },
-    {
-      "aliases": [
-        "Mukhtar Qapashuly Altynbayev"
-      ],
-      "countryCode": "KAZ",
-      "fullName": "Mukhtar Altynbayev",
-      "id": "mukhtar-altynbayev",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mukhtar_Altynbayev_detail%2C_040225-F-6655M-376.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2007-01-08",
-          "id": "mukhtar-altynbayev-p1",
-          "ministry": "Ministry of Defence of Kazakhstan",
-          "portfolio": "defence",
-          "startDate": "2001-12-08",
-          "title": "Minister of Defence of Kazakhstan"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1999-08-09",
-          "id": "mukhtar-altynbayev-p2",
-          "ministry": "Ministry of Defence of Kazakhstan",
-          "portfolio": "defence",
-          "startDate": "1996-10-30",
-          "title": "Minister of Defence of Kazakhstan"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "mukhtar-altynbayev-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the Senate of Kazakhstan",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q1045853"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Mukhtar_Altynbayev"
-        }
-      ],
-      "summary": "Mūhtar Qapaşūly Altynbaev is a Kazakh military officer and politician who holds the rank of General of the Army. He served as the Minister of Defense of Kazakhstan twice, most recently from December 2001 to 10 January 2007.",
-      "wikidataId": "Q1045853"
     },
     {
       "aliases": [
@@ -4150,6 +4444,65 @@
       "wikidataId": "Q4245925"
     },
     {
+      "aliases": [
+        "Mukhtar Beskenuly Tileuberdi",
+        "Mukhtar Tileuberdi",
+        "Mūhtar Beskenūly Tıleuberdı"
+      ],
+      "countryCode": "KAZ",
+      "fullName": "Mukhtar Tleuberdi",
+      "id": "mukhtar-tleuberdi",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mukhtar_Tleuberdi_2019_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "mukhtar-tleuberdi-p1",
+          "ministry": "Ministry of Foreign Affairs of Kazakhstan",
+          "portfolio": "foreign_affairs",
+          "startDate": "2026-09-02",
+          "title": "Minister of Foreign Affairs of Kazakhstan"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2023-03-29",
+          "id": "mukhtar-tleuberdi-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2019-09-08",
+          "title": "Deputy Prime Minister of Kazakhstan"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2023-03-29",
+          "id": "mukhtar-tleuberdi-p3",
+          "ministry": "Ministry of Foreign Affairs of Kazakhstan",
+          "portfolio": "foreign_affairs",
+          "startDate": "2019-09-08",
+          "title": "Minister of Foreign Affairs of Kazakhstan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q70254110"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mukhtar_Tileuberdi"
+        }
+      ],
+      "summary": "Mukhtar Beskenuly Tileuberdi (born 30 June 1968) is a Kazakh politician and diplomat serving as the Minister of Foreign Affairs of Kazakhstan twice, since 2026 and from 2019 to 2023. Previously, he was ambassador to Austria, Switzerland, Malaysia, Indonesia, Philippines and deputy prime minister from 2021 to 2023.",
+      "wikidataId": "Q70254110"
+    },
+    {
       "aliases": [],
       "countryCode": "KAZ",
       "fullName": "Murat Bektanov",
@@ -4205,48 +4558,40 @@
       "wikidataId": "Q28496487"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Murat Muchanow",
+        "Murat Mukhanov"
+      ],
       "countryCode": "KAZ",
-      "fullName": "Murat Nurtleu",
-      "id": "murat-nurtleu",
+      "fullName": "Murat Muhanov",
+      "id": "murat-muchanow",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Murat_Nurtleu_(P061051-486119)_(cropped).jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9C%D2%B1%D1%80%D0%B0%D1%82_%D0%9C%D2%B1%D1%85%D0%B0%D0%BD%D0%BE%D0%B2_primeminister.kz.jpg?width=160",
       "positions": [
         {
           "categories": [
             "minister"
           ],
           "endDate": null,
-          "id": "murat-nurtleu-p1",
-          "ministry": "Ministry of Foreign Affairs of Kazakhstan",
-          "portfolio": "foreign_affairs",
-          "startDate": "2023-04-03",
-          "title": "Minister of Foreign Affairs of Kazakhstan"
-        },
-        {
-          "categories": [
-            "senior_official"
-          ],
-          "endDate": "2023-04-03",
-          "id": "murat-nurtleu-p2",
-          "ministry": null,
+          "id": "murat-muchanow-p1",
+          "ministry": "Ministry of Emergency Situations of the Republic of Kazakhstan",
           "portfolio": null,
-          "startDate": "2022-02-01",
-          "title": "Head of the Presidential Administration of Kazakhstan"
+          "startDate": "2026-09-03",
+          "title": "Minister for Emergency Situations of the Republic of Kazakhstan"
         }
       ],
       "sources": [
         {
           "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q66648657"
+          "url": "https://www.wikidata.org/wiki/Q141263631"
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Murat_Nurtileu"
+          "url": "https://en.wikipedia.org/wiki/Murat_Muhanov"
         }
       ],
-      "summary": "Mūrat Äbuğaliūly Nūrtıleu is a Kazakh politician and diplomat, who is currently serving as assistant to the President for International Investment and Trade Cooperation since 2025. He served as the Deputy Prime Minister and concurrently Minister of Foreign Affairs from 2023 to 2025.",
-      "wikidataId": "Q66648657"
+      "summary": "Murat Seiıtmoldaūly Muhanov is a Kazakh politician and colonel who has served as the minister for emergency situations since 2026.",
+      "wikidataId": "Q141263631"
     },
     {
       "aliases": [],
@@ -4320,7 +4665,7 @@
           "url": "https://www.wikidata.org/wiki/Q51668312"
         }
       ],
-      "summary": "Civil servant, Soviet Union.",
+      "summary": "",
       "wikidataId": "Q51668312"
     },
     {
@@ -4368,16 +4713,38 @@
           ],
           "endDate": null,
           "id": "nurjan-nurj-g-tov-p1",
+          "ministry": "Ministry of Water Resources and Irrigation",
+          "portfolio": null,
+          "startDate": "2023-09-04",
+          "title": "Minister of Water Resources and Irrigation"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "nurjan-nurj-g-tov-p2",
           "ministry": "Ministry of Water Resources and Irrigation of the Republic of Kazakhstan",
           "portfolio": null,
           "startDate": "2023-09-04",
           "title": "Minister of Water Resources and Irrigation of the Republic of Kazakhstan"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2023-09-04",
+          "id": "nurjan-nurj-g-tov-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-04-07",
+          "title": "Äkim of Jambyl Region"
         }
       ],
       "sources": [
         {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q112993286"
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/kazakhstan/"
         },
         {
           "label": "Wikipedia",
@@ -4389,47 +4756,21 @@
     },
     {
       "aliases": [
-        "Nurlan Asqaruly Nogaev",
-        "Nurlan Asqaryly Nogaev"
+        "Nurlan Ermekovich Sauranbaev",
+        "Nurlan Ermekovich Sauranbayev",
+        "Nurlan Ermekuly Sauranbaev",
+        "Nurlan Ermekuly Sauranbayev",
+        "Nurlan Sauranbayev",
+        "Nurlan Yermekovich Sauranbaev",
+        "Nurlan Yermekovich Sauranbayev",
+        "Nurlan Yermekuly Sauranbaev",
+        "Nurlan Yermekuly Sauranbayev"
       ],
       "countryCode": "KAZ",
-      "fullName": "Nurlan Nogaev",
-      "id": "nurlan-nogaev",
-      "party": "Nur Otan",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nurlan_Nogayev_at_Atyrau_Petrochemical_Day_2016.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2021-09-07",
-          "id": "nurlan-nogaev-p1",
-          "ministry": "Ministry of Energy",
-          "portfolio": "energy",
-          "startDate": "2019-12-18",
-          "title": "Minister of Energy"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q4326941"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Nurlan_Nogaev"
-        }
-      ],
-      "summary": "Nūrlan Asqarūly Noğaev is a Kazakh politician who has served as the Ambassador of Kazakhstan to Turkmenistan since 2024. Nogaev previously served as the Äkim of Mangystau Region from 2021 to 2024, Minister of Energy from 2019 until 2021 and prior to that, he was the äkım of West Kazakhstan and Atyrau regions from 2012 to 2019.",
-      "wikidataId": "Q4326941"
-    },
-    {
-      "aliases": [],
-      "countryCode": "KAZ",
-      "fullName": "Nurlan Sauranbayev",
+      "fullName": "Nurlan Sauranbaev",
       "id": "nurlan-sauranbayev",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9D%D2%B1%D1%80%D0%BB%D0%B0%D0%BD_%D0%A1%D0%B0%D1%83%D1%80%D0%B0%D0%BD%D0%B1%D0%B0%D0%B5%D0%B2_2025_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -4447,10 +4788,14 @@
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/kazakhstan/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nurlan_Sauranbaev"
         }
       ],
-      "summary": "",
-      "wikidataId": null
+      "summary": "Nūrlan Ermekūly Sauranbaev is a Kazakh politician who is served as Minister of Transport of Kazakhstan from 2025 to 2026. Previously, he was chairman of the Management Board of Kazakhstan Temir Joly (KTJ) from 2021 to 2025, and äkim of Shymkent from 2017 to 2018.",
+      "wikidataId": "Q51667886"
     },
     {
       "aliases": [
@@ -4486,35 +4831,6 @@
       ],
       "summary": "Nurlan Baiuzakuly Yermekbayev (Kazakh: Нұрлан Байұзақұлы Ермекбаев, romanized: Nūrlan Baiūzaqūly Ermekbaev) is a Kazakh politician, diplomat and Lieutenant General in the Ground Forces who had been the Minister of Defense of Kazakhstan from 7 August 2018 to 31 August 2021. Ermekbaev's diplomatic rank is of Ambassador Extraordinary and Plenipotentiary.",
       "wikidataId": "Q1775487"
-    },
-    {
-      "aliases": [],
-      "countryCode": "KAZ",
-      "fullName": "Nurzhan Nurzhigitov",
-      "id": "nurzhan-nurzhigitov",
-      "party": null,
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "nurzhan-nurzhigitov-p1",
-          "ministry": "Ministry of Water Resources and Irrigation",
-          "portfolio": null,
-          "startDate": null,
-          "title": "Minister of Water Resources and Irrigation"
-        }
-      ],
-      "sources": [
-        {
-          "label": "CIA World Leaders",
-          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/kazakhstan/"
-        }
-      ],
-      "summary": "",
-      "wikidataId": null
     },
     {
       "aliases": [
@@ -4563,39 +4879,85 @@
       "wikidataId": "Q4178101"
     },
     {
-      "aliases": [
-        "Qanat Aldabergenuly Bozymbaev"
-      ],
+      "aliases": [],
       "countryCode": "KAZ",
-      "fullName": "Qanat Bozymbaev",
-      "id": "qanat-bozymbaev",
-      "party": "Nur Otan",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Qanat_Boz%C4%B1mbaev_(2024-03-31).jpg?width=160",
+      "fullName": "Qaiyrbek Öskenbaev",
+      "id": "qaiyrbek-oskenbaev",
+      "party": null,
+      "photoUrl": null,
       "positions": [
         {
           "categories": [
             "minister"
           ],
-          "endDate": "2019-12-18",
-          "id": "qanat-bozymbaev-p1",
-          "ministry": "Ministry of Energy",
-          "portfolio": "energy",
-          "startDate": "2016-03-25",
-          "title": "Minister of Energy"
+          "endDate": "2023-01-04",
+          "id": "qaiyrbek-oskenbaev-p1",
+          "ministry": "Ministry of Industry and Infrastructure Development",
+          "portfolio": "trade",
+          "startDate": "2022-01-11",
+          "title": "Minister of Industry and Infrastructure Development"
         }
       ],
       "sources": [
         {
           "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q3088780"
+          "url": "https://www.wikidata.org/wiki/Q137274136"
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Qanat_Bozymbaev"
+          "url": "https://en.wikipedia.org/wiki/Qaiyrbek_%C3%96skenbaev"
         }
       ],
-      "summary": "Qanat Aldabergenūly Bozymbaev is a Kazakh politician, who has been serving as Deputy Prime Minister of Kazakhstan since 2024. Prior to this role, Bozymbaev held several important positions in both local government and national administration.",
-      "wikidataId": "Q3088780"
+      "summary": "Qaiyrbek Aitbaiuly Öskenbaev is a Kazakh politician who served as Minister of Industry and Infrastructure Development from 2022 to 2023.",
+      "wikidataId": "Q137274136"
+    },
+    {
+      "aliases": [
+        "Kanat Musin",
+        "Kanat Mussin"
+      ],
+      "countryCode": "KAZ",
+      "fullName": "Qanat Musin",
+      "id": "qanat-musin",
+      "party": "Amanat",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Qanat_Musin_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2022-12-30",
+          "id": "qanat-musin-p1",
+          "ministry": "Ministry of Justice",
+          "portfolio": "justice",
+          "startDate": "2022-01-11",
+          "title": "Minister of Justice"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "qanat-musin-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the Mäjilis",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q110692444"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Qanat_Musin"
+        }
+      ],
+      "summary": "Qanat Sergeiūly Musin is a Kazakh politician and jurist who is serving as a judge of the Constitutional Court of Kazakhstan since 2023. He previously served as Minister of Justice of the Republic of Kazakhstan from 11 January to 30 December 2022.",
+      "wikidataId": "Q110692444"
     },
     {
       "aliases": [
@@ -4635,6 +4997,42 @@
     },
     {
       "aliases": [
+        "Kuandyk Bishimbayev",
+        "Quandyq Ualihanuly Bishimbaev"
+      ],
+      "countryCode": "KAZ",
+      "fullName": "Quandyq Bishymbaev",
+      "id": "quandyq-bishymbaev",
+      "party": "Amanat",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Quandyq_Bishimbaev_(2016-09-13).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2016-12-28",
+          "id": "quandyq-bishymbaev-p1",
+          "ministry": "Ministry of National Economy",
+          "portfolio": "trade",
+          "startDate": "2016-05-06",
+          "title": "Minister of National Economy"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q24350769"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kuandyk_Bishimbayev"
+        }
+      ],
+      "summary": "Kuandyk Bishimbayev is a former Kazakh politician who served as Minister of National Economy of Kazakhstan from 6 May 2016 to 28 December 2016. In November 2023, he was charged with the murder of his wife Saltanat Nukenova and a widely publicized televised trial started in March 2024.",
+      "wikidataId": "Q24350769"
+    },
+    {
+      "aliases": [
         "Радостовец, Николай Владимирович"
       ],
       "countryCode": "KAZ",
@@ -4663,6 +5061,76 @@
       ],
       "summary": "",
       "wikidataId": "Q15088591"
+    },
+    {
+      "aliases": [
+        "Rashid Toleutaiuly Tusupbekov"
+      ],
+      "countryCode": "KAZ",
+      "fullName": "Rashid Tusupbekov",
+      "id": "rashid-tusupbekov",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2012-01-20",
+          "id": "rashid-tusupbekov-p1",
+          "ministry": "Ministry of Justice",
+          "portfolio": "justice",
+          "startDate": "2009-04-02",
+          "title": "Minister of Justice"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4466589"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Rashid_Tusupbekov"
+        }
+      ],
+      "summary": "Rashid Toleutaiuly Tusupbekov is a Kazakh politician who was the Prosecutor General of Kazakhstan.",
+      "wikidataId": "Q4466589"
+    },
+    {
+      "aliases": [
+        "Ruslan Dalenov"
+      ],
+      "countryCode": "KAZ",
+      "fullName": "Ruslan Dälenov",
+      "id": "ruslan-dalenov",
+      "party": "Amanat",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ruslan_Dalenov_(22689)_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2021-01-18",
+          "id": "ruslan-dalenov-p1",
+          "ministry": "Ministry of National Economy",
+          "portfolio": "trade",
+          "startDate": "2019-02-25",
+          "title": "Minister of National Economy"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q62714099"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ruslan_D%C3%A4lenov"
+        }
+      ],
+      "summary": "Ruslan Erbolatuly Dälenov is a Kazakh politician who served as a Minister of National Economy from 25 February 2019 to 18 January 2021.",
+      "wikidataId": "Q62714099"
     },
     {
       "aliases": [
@@ -4931,53 +5399,6 @@
       "wikidataId": "Q4459616"
     },
     {
-      "aliases": [
-        "Sauat M. Mynbayev",
-        "Sauat Mukhametbayuly Mynbayev"
-      ],
-      "countryCode": "KAZ",
-      "fullName": "Sauat Mynbayev",
-      "id": "sauat-mynbayev",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A1%D0%B0%D1%83%D0%B0%D1%82_%D0%9C%D1%8B%D2%A3%D0%B1%D0%B0%D0%B5%D0%B2_(2003-12-19).jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2001-05-18",
-          "id": "sauat-mynbayev-p1",
-          "ministry": "Ministry of Agriculture",
-          "portfolio": "agriculture",
-          "startDate": "1999-07-26",
-          "title": "Minister of Agriculture"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1999-01-01",
-          "id": "sauat-mynbayev-p2",
-          "ministry": "Ministry of Finance",
-          "portfolio": "finance",
-          "startDate": "1998-02-01",
-          "title": "Minister of Finance"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q2226968"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Sauat_Mynbayev"
-        }
-      ],
-      "summary": "Sauat Mūhametbaiūly Myñbaev (Kazakh: Сауат Мұхаметбайұлы Мыңбаев) is a Kazakh politician who served as the Minister of Oil and Gas of Kazakhstan from 2010 to 2013. Until 2021 he was also the CEO of Kazakhstan Temir zholy.",
-      "wikidataId": "Q2226968"
-    },
-    {
       "aliases": [],
       "countryCode": "KAZ",
       "fullName": "Sayasat Nurbek",
@@ -5109,10 +5530,21 @@
         },
         {
           "categories": [
+            "senior_official"
+          ],
+          "endDate": "2012-01-20",
+          "id": "serik-akhmetov-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2009-11-19",
+          "title": "Äkim of Karaganda Region"
+        },
+        {
+          "categories": [
             "deputy_leader"
           ],
           "endDate": "2009-11-16",
-          "id": "serik-akhmetov-p4",
+          "id": "serik-akhmetov-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "2009-03-03",
@@ -5123,7 +5555,7 @@
             "minister"
           ],
           "endDate": "2009-03-03",
-          "id": "serik-akhmetov-p5",
+          "id": "serik-akhmetov-p6",
           "ministry": "Ministry of Transport and Communications of Kazakhstan",
           "portfolio": "transport",
           "startDate": "2006-09-25",
@@ -5163,6 +5595,17 @@
           "portfolio": "home_affairs",
           "startDate": "2009-04-02",
           "title": "Minister of Internal Affairs"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2009-04-02",
+          "id": "serik-nurtajewitsch-bajmaganbetow-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2007-08-27",
+          "title": "Member of the Mäjilis"
         }
       ],
       "sources": [
@@ -5348,7 +5791,7 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2026-12-01",
           "id": "chingis-arinov-p1",
           "ministry": "Ministry of Emergency Situations",
           "portfolio": null,
@@ -5382,71 +5825,38 @@
     },
     {
       "aliases": [
-        "Tamara Kasymqyzy Duisenova"
+        "Syrym Şäriphanov"
       ],
       "countryCode": "KAZ",
-      "fullName": "Tamara Duisenova",
-      "id": "tamara-duisenova",
-      "party": "Amanat",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tamara_D%C3%BCisenova_(2022-04-11)_(cropped).jpg?width=160",
+      "fullName": "Syrym Sharipkhanov",
+      "id": "syrym-sharipkhanov",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/S%C4%B1r%C4%B1m_%C5%9E%C3%A4riphanov_(2023-06-10).jpg?width=160",
       "positions": [
         {
           "categories": [
             "minister"
           ],
-          "endDate": "2023-09-02",
-          "id": "tamara-duisenova-p1",
-          "ministry": "Ministry of Labor and Social Protection of the Population",
-          "portfolio": "labour",
-          "startDate": "2022-04-11",
-          "title": "Minister of Labor and Social Protection of the Population"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2018-02-09",
-          "id": "tamara-duisenova-p2",
-          "ministry": "Ministry of Labor and Social Protection of the Population",
-          "portfolio": "labour",
-          "startDate": "2017-01-25",
-          "title": "Minister of Labor and Social Protection of the Population"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2017-01-25",
-          "id": "tamara-duisenova-p3",
-          "ministry": "Ministry of Healthcare of Kazakhstan",
-          "portfolio": "health",
-          "startDate": "2014-08-06",
-          "title": "Minister of Healthcare of Kazakhstan"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2014-08-06",
-          "id": "tamara-duisenova-p4",
-          "ministry": "Ministry of Labor and Social Protection of the Population",
-          "portfolio": "labour",
-          "startDate": "2013-06-10",
-          "title": "Minister of Labor and Social Protection of the Population"
+          "endDate": "2024-02-06",
+          "id": "syrym-sharipkhanov-p1",
+          "ministry": "Ministry of Emergency Situations of the Republic of Kazakhstan",
+          "portfolio": null,
+          "startDate": "2023-06-10",
+          "title": "Minister for Emergency Situations of the Republic of Kazakhstan"
         }
       ],
       "sources": [
         {
           "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q16436474"
+          "url": "https://www.wikidata.org/wiki/Q122227552"
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Tamara_Duisenova"
+          "url": "https://en.wikipedia.org/wiki/Syrym_%C5%9E%C3%A4riphanov"
         }
       ],
-      "summary": "Tamara Bosymbekqyzy Düisenova (born January 11, 1965) is a Kazakh politician and economist, who's served as Assistant to the President from 14 February 2025 to 25 September 2025. A member of the ruling Amanat party and a candidate of Economic Sciences, Düisenova has previously served as Deputy Prime Minister from 2023 to 2025, as Minister of Labour and Social Protection of the Population three different times, and as Minister of Health and Social Development from 2013 to 2014.",
-      "wikidataId": "Q16436474"
+      "summary": "Syrym Düisenğazyuly Şäriphanov is a Kazakh politician, major general, and Doctor of Technical Sciences who served as Minister of Emergency Situations of the Republic of Kazakhstan from 10 June 2023 to 6 February 2024. He is vice president of the Academy of Military Sciences and a leading specialist in civil protection and emergency management.",
+      "wikidataId": "Q122227552"
     },
     {
       "aliases": [
@@ -5497,6 +5907,28 @@
           "portfolio": "agriculture",
           "startDate": "2017-12-15",
           "title": "Minister of Agriculture"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2011-12-26",
+          "id": "umirzak-shukeyev-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2009-03-03",
+          "title": "First Deputy Prime Minister of Kazakhstan"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2009-03-03",
+          "id": "umirzak-shukeyev-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2007-08-27",
+          "title": "Deputy Prime Minister of Kazakhstan"
         }
       ],
       "sources": [
@@ -5509,7 +5941,7 @@
           "url": "https://en.wikipedia.org/wiki/Umirzak_Shukeyev"
         }
       ],
-      "summary": "Umirzak Shukeyev is a Kazakh politician who's serving as the akim of Turkistan Region since 2019. Prior to that, he served as the Minister of Agriculture from 2017 to 2019, chairman of Samruk-Kazyna, Kazakhstan's sovereign wealth fund from 2011 to 2017, First Deputy Prime Minister from 2009 to 2011, and prior to that, Deputy Prime Minister from 2007, akim of South Kazakhstan from 2006 to 2007, akim of Astana from 2004 to 2006, akim of Kostanay Region from 1998 to 2004, Minister of Economy and Trade from 1995 to 1997 while serving as Deputy Prime Minister.",
+      "summary": "Umirzak Shukeyev is a Kazakh politician who has served as the akim of Turkistan Region since 2019. Prior to that, he served as the Minister of Agriculture from 2017 to 2019, chairman of Samruk-Kazyna, Kazakhstan's sovereign wealth fund from 2011 to 2017, First Deputy Prime Minister from 2009 to 2011, and prior to that, Deputy Prime Minister from 2007, akim of South Kazakhstan from 2006 to 2007, akim of Astana from 2004 to 2006, akim of Kostanay Region from 1998 to 2004, Minister of Economy and Trade from 1995 to 1997 while serving as Deputy Prime Minister.",
       "wikidataId": "Q4527445"
     },
     {
@@ -5535,10 +5967,21 @@
         },
         {
           "categories": [
+            "senior_official"
+          ],
+          "endDate": "2007-01-11",
+          "id": "victor-khrapunov-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2004-12-08",
+          "title": "Äkim of East Kazakhstan Region"
+        },
+        {
+          "categories": [
             "local_leader"
           ],
           "endDate": "2004-12-08",
-          "id": "victor-khrapunov-p2",
+          "id": "victor-khrapunov-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "1997-06-15",
@@ -5549,7 +5992,7 @@
             "minister"
           ],
           "endDate": "1997-06-16",
-          "id": "victor-khrapunov-p3",
+          "id": "victor-khrapunov-p4",
           "ministry": "Ministry of Energy",
           "portfolio": "energy",
           "startDate": "1995-03-15",
@@ -5701,35 +6144,6 @@
       ],
       "summary": "Politician (1941–2020).",
       "wikidataId": "Q4527815"
-    },
-    {
-      "aliases": [],
-      "countryCode": "KAZ",
-      "fullName": "Yerlan Akkenzhenov",
-      "id": "yerlan-akkenzhenov",
-      "party": null,
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "yerlan-akkenzhenov-p1",
-          "ministry": "Ministry of Energy",
-          "portfolio": "energy",
-          "startDate": null,
-          "title": "Minister of Energy"
-        }
-      ],
-      "sources": [
-        {
-          "label": "CIA World Leaders",
-          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/kazakhstan/"
-        }
-      ],
-      "summary": "",
-      "wikidataId": null
     },
     {
       "aliases": [],
@@ -6141,6 +6555,17 @@
           "portfolio": "defence",
           "startDate": "2009-06-24",
           "title": "Minister of Defence of Kazakhstan"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2008-01-23",
+          "id": "adilbek-zhaqsybekov-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2004-12-19",
+          "title": "Head of the Presidential Administration of Kazakhstan"
         }
       ],
       "sources": [
@@ -6190,10 +6615,32 @@
         },
         {
           "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2014-08-06",
+          "id": "aset-isekeshev-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2012-09-25",
+          "title": "Deputy Prime Minister of Kazakhstan"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2012-01-20",
+          "id": "aset-isekeshev-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2010-03-12",
+          "title": "Deputy Prime Minister of Kazakhstan"
+        },
+        {
+          "categories": [
             "minister"
           ],
           "endDate": "2010-03-12",
-          "id": "aset-isekeshev-p3",
+          "id": "aset-isekeshev-p5",
           "ministry": "Ministry of Industry and Infrastructure Development",
           "portfolio": "trade",
           "startDate": "2009-05-21",
@@ -6212,6 +6659,325 @@
       ],
       "summary": "Äset Örentaiūly İsekeşev is a Kazakh politician and public figure, currently the Chairman of the higher council of the Alliance of technological companies \"Qaztech\" since 2024. He previously served as an aide to the President of Kazakhstan and the Secretary of the Security Council since January 2020.",
       "wikidataId": "Q461014"
+    },
+    {
+      "aliases": [
+        "Askar Mırzakhmetov"
+      ],
+      "countryCode": "KAZ",
+      "fullName": "Askar Myrzakhmetov",
+      "id": "askar-myrzakhmetov",
+      "party": "Nur Otan",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Asqar_Myrzahmetov_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2020-02-10",
+          "id": "askar-myrzakhmetov-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2018-01-10",
+          "title": "Äkim of Jambyl Region"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2017-12-15",
+          "id": "askar-myrzakhmetov-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2016-06-14",
+          "title": "Deputy Prime Minister of Kazakhstan"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2017-12-15",
+          "id": "askar-myrzakhmetov-p3",
+          "ministry": "Ministry of Agriculture",
+          "portfolio": "agriculture",
+          "startDate": "2016-05-06",
+          "title": "Minister of Agriculture"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2006-01-19",
+          "id": "askar-myrzakhmetov-p4",
+          "ministry": "Ministry of Agriculture",
+          "portfolio": "agriculture",
+          "startDate": "2005-08-25",
+          "title": "Minister of Agriculture"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4309432"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Askar_Myrzakhmetov"
+        }
+      ],
+      "summary": "Asqar İsabekūly Myrzahmetov is a Kazakh politician who served as Counsellor of the Prime Minister of Kazakhstan and First Vice Minister of Agriculture from 1997 to 2006. He was the Ambassador to Uzbekistan in 2006 and 2007.",
+      "wikidataId": "Q4309432"
+    },
+    {
+      "aliases": [
+        "Aslan Esbolaiuly Musin"
+      ],
+      "countryCode": "KAZ",
+      "fullName": "Aslan Musin",
+      "id": "aslan-musin",
+      "party": "Nur Otan",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Aslan_Musin.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2012-09-21",
+          "id": "aslan-musin-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2008-10-13",
+          "title": "Head of the Presidential Administration of Kazakhstan"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2008-10-13",
+          "id": "aslan-musin-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2007-08-18",
+          "title": "Member of the Mäjilis"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2007-08-27",
+          "id": "aslan-musin-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2007-01-10",
+          "title": "Deputy Prime Minister of Kazakhstan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4740658"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Aslan_Musin"
+        }
+      ],
+      "summary": "Aslan Esbolaiuly Musin is a retired Kazakh politician who is the former Chair of Majilis of the Parliament of Kazakhstan. He has served as the Deputy Prime Minister of Kazakhstan since 10 January 2007.",
+      "wikidataId": "Q4740658"
+    },
+    {
+      "aliases": [
+        "Berdibek Mashbekuly Saparbayev"
+      ],
+      "countryCode": "KAZ",
+      "fullName": "Berdibek Saparbayev",
+      "id": "berdibek-saparbayev",
+      "party": "Nur Otan",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Berdibek_Saparbayev_(29262)_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2022-04-07",
+          "id": "berdibek-saparbayev-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2020-02-10",
+          "title": "Äkim of Jambyl Region"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2020-02-10",
+          "id": "berdibek-saparbayev-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2019-08-20",
+          "title": "Deputy Prime Minister of Kazakhstan"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2019-08-20",
+          "id": "berdibek-saparbayev-p3",
+          "ministry": "Ministry of Labor and Social Protection of the Population",
+          "portfolio": "labour",
+          "startDate": "2019-02-25",
+          "title": "Minister of Labor and Social Protection of the Population"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2015-09-11",
+          "id": "berdibek-saparbayev-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2014-11-11",
+          "title": "Deputy Prime Minister of Kazakhstan"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2014-11-11",
+          "id": "berdibek-saparbayev-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2009-03-04",
+          "title": "Äkim of East Kazakhstan Region"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2009-03-04",
+          "id": "berdibek-saparbayev-p6",
+          "ministry": "Ministry of Labor and Social Protection of the Population",
+          "portfolio": "labour",
+          "startDate": "2007-08-01",
+          "title": "Minister of Labor and Social Protection of the Population"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4408033"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Berdibek_Saparbayev"
+        }
+      ],
+      "summary": "Berdibek Mashbekuly Saparbayev was a Kazakh politician who was the Minister of Labor and Social Protection of Population in the Government of Kazakhstan from 2005 to 2007 and in 2019, governor of Aktobe Region, Deputy Prime Minister from 2019 to 2020. From 10 February 2020 to 7 April 2022, he was the akim of Zhambyl region.",
+      "wikidataId": "Q4408033"
+    },
+    {
+      "aliases": [
+        "Danial Kenjetaiūly Ahmetov"
+      ],
+      "countryCode": "KAZ",
+      "fullName": "Danial Ahmetov",
+      "id": "danial-ahmetov",
+      "party": "Nur Otan",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Daniyal_Akhmetov_in_2020_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2023-06-16",
+          "id": "danial-ahmetov-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2014-11-11",
+          "title": "Äkim of East Kazakhstan Region"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2009-06-17",
+          "id": "danial-ahmetov-p2",
+          "ministry": "Ministry of Defence of Kazakhstan",
+          "portfolio": "defence",
+          "startDate": "2007-01-10",
+          "title": "Minister of Defence of Kazakhstan"
+        },
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "2007-01-08",
+          "id": "danial-ahmetov-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2003-06-13",
+          "title": "Prime Minister of Kazakhstan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q324950"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Daniyal_Akhmetov"
+        }
+      ],
+      "summary": "Danial Kenjetaiūly Ahmetov is a Kazakh politician who was the 6th Prime Minister of Kazakhstan from 13 June 2003 to 9 January 2007. Critics refer to him as \"The Terminator\", a nickname he gained as the akim of Pavlodar Region for his actions in suppressing supporters of Galymzhan Zhakiyanov, the previous äkim.",
+      "wikidataId": "Q324950"
+    },
+    {
+      "aliases": [
+        "Yerbol Karashukeev",
+        "Yerbol Karashukeyev"
+      ],
+      "countryCode": "KAZ",
+      "fullName": "Erbol Qaraşökeev",
+      "id": "erbol-qarasokeev",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Erbol_Qara%C5%9F%C3%B6keev_(2023-04-04).png?width=160",
+      "positions": [
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": null,
+          "id": "erbol-qarasokeev-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2023-09-05",
+          "title": "Äkim of Jambyl Region"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2023-09-02",
+          "id": "erbol-qarasokeev-p2",
+          "ministry": "Ministry of Agriculture",
+          "portfolio": "agriculture",
+          "startDate": "2021-07-01",
+          "title": "Minister of Agriculture"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q108391615"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Erbol_Qara%C5%9F%C3%B6keev"
+        }
+      ],
+      "summary": "Erbol Şyraqbaiūly Qaraşökeev is a Kazakh politician, who's currently serving as akim of Jambyl Region. Before that, he was Deputy Minister of Finance of Kazakhstan and Minister of Agriculture of Kazakhstan from 2021 until 2023.",
+      "wikidataId": "Q108391615"
     },
     {
       "aliases": [
@@ -6248,10 +7014,21 @@
         },
         {
           "categories": [
+            "senior_official"
+          ],
+          "endDate": "2019-09-18",
+          "id": "erlan-qoshanov-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2017-03-14",
+          "title": "Äkim of Karaganda Region"
+        },
+        {
+          "categories": [
             "minister"
           ],
           "endDate": "2017-03-14",
-          "id": "erlan-qoshanov-p3",
+          "id": "erlan-qoshanov-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2012-02-02",
@@ -6262,7 +7039,7 @@
             "legislator"
           ],
           "endDate": "1999-02-01",
-          "id": "erlan-qoshanov-p4",
+          "id": "erlan-qoshanov-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "1995-12-05",
@@ -6273,10 +7050,10 @@
             "legislator"
           ],
           "endDate": null,
-          "id": "erlan-qoshanov-p5",
+          "id": "erlan-qoshanov-p6",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2022-02-01",
+          "startDate": null,
           "title": "Member of the Mäjilis",
           "undated": true
         }
@@ -6313,7 +7090,7 @@
           "id": "yermek-sagimbayev-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2022-01-05",
+          "startDate": null,
           "title": "Chairman, Ctte. for National Security (KNB)"
         }
       ],
@@ -6327,8 +7104,105 @@
           "url": "https://en.wikipedia.org/wiki/Ermek_Sa%C4%9Fymbaev"
         }
       ],
-      "summary": "Ermek Aldabergenūly Sağymbaev (Kazakh: Ермек Алдабергенұлы Сағымбаев, born 11 October 1967) is a Kazakh lawyer, security and intelligence officer who currently serves as the Chairman of the National Security Committee since 2022. He previously served as Head of the State Security Service from 2021 to 2022.",
+      "summary": "Ermek Aldabergenūly Sağymbaev (Kazakh: Ермек Алдабергенұлы Сағымбаев, born 11 October 1967) is a Kazakh lawyer, security and intelligence officer who is served as the Chairman of the National Security Committee from 2022 to 2026. He previously served as Head of the State Security Service from 2021 to 2022.",
       "wikidataId": "Q110434889"
+    },
+    {
+      "aliases": [],
+      "countryCode": "KAZ",
+      "fullName": "Gizat Nurdauletov",
+      "id": "gizat-nurdauletov-kaz",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": null,
+          "id": "gizat-nurdauletov-kaz-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Secretary, Security Council"
+        },
+        {
+          "categories": [
+            "judiciary"
+          ],
+          "endDate": "2022-02-25",
+          "id": "gizat-nurdauletov-kaz-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2019-03-01",
+          "title": "Prosecutor General of Kazakhstan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/kazakhstan/"
+        }
+      ],
+      "summary": "Prosecutor General of Kazkhstan.",
+      "wikidataId": "Q109497308"
+    },
+    {
+      "aliases": [
+        "Kairat Nematuly Kelimbetov"
+      ],
+      "countryCode": "KAZ",
+      "fullName": "Kairat Kelimbetov",
+      "id": "kairat-kelimbetov",
+      "party": "Nur Otan",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kairat_Kelimbetov_at_the_World_Economic_Forum_on_Europe_2011_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "central_banker"
+          ],
+          "endDate": "2015-11-02",
+          "id": "kairat-kelimbetov-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2013-10-01",
+          "title": "Governor of the National Bank of Kazakhstan"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2013-10-01",
+          "id": "kairat-kelimbetov-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2012-01-20",
+          "title": "Deputy Prime Minister of Kazakhstan"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2008-10-13",
+          "id": "kairat-kelimbetov-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2008-01-23",
+          "title": "Head of the Presidential Administration of Kazakhstan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4219098"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kairat_Kelimbetov"
+        }
+      ],
+      "summary": "Kairat Kelimbetov is a Kazakh politician, from 2015 to 2022, he held the position of the Governor of the Astana International Financial Centre. He served as a Governor of the National Bank of Kazakhstan from October 1 of 2013 until November 2 of 2015.",
+      "wikidataId": "Q4219098"
     },
     {
       "aliases": [
@@ -6355,8 +7229,19 @@
           "categories": [
             "senior_official"
           ],
-          "endDate": "2014-01-21",
+          "endDate": "2019-03-24",
           "id": "marat-tazhin-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2017-01-12",
+          "title": "First Deputy Head of the Presidential Administration"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2014-01-21",
+          "id": "marat-tazhin-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2013-01-16",
@@ -6367,11 +7252,22 @@
             "minister"
           ],
           "endDate": "2009-09-04",
-          "id": "marat-tazhin-p3",
+          "id": "marat-tazhin-p4",
           "ministry": "Ministry of Foreign Affairs of Kazakhstan",
           "portfolio": "foreign_affairs",
           "startDate": "2007-01-11",
           "title": "Minister of Foreign Affairs of Kazakhstan"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2006-04-13",
+          "id": "marat-tazhin-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2002-08-29",
+          "title": "First Deputy Head of the Presidential Administration"
         }
       ],
       "sources": [
@@ -6386,6 +7282,134 @@
       ],
       "summary": "Marat Mukhanbetqazyuly Täzhin is a Kazakh politician. He served as the Foreign Minister in the Government of Kazakhstan from 2007 to 2009.",
       "wikidataId": "Q1377798"
+    },
+    {
+      "aliases": [
+        "Muhambet Jumanazaruly Kopeev",
+        "Muhammet Jumanazaruly Kopeev"
+      ],
+      "countryCode": "KAZ",
+      "fullName": "Muhambet Kopeev",
+      "id": "muhambet-kopeev",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2011-11-24",
+          "id": "muhambet-kopeev-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2005-12-01",
+          "title": "Deputy Chair of the Senate of Kazakhstan"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2005-08-11",
+          "id": "muhambet-kopeev-p2",
+          "ministry": "Ministry of Emergency Situations of the Republic of Kazakhstan",
+          "portfolio": null,
+          "startDate": "2004-09-30",
+          "title": "Minister for Emergency Situations of the Republic of Kazakhstan"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "muhambet-kopeev-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the Senate of Kazakhstan",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4232268"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Muhambet_Kopeev"
+        }
+      ],
+      "summary": "Mūhambet Jūmanazarūly Köpeev is a Kazakh politician who served as a member of the Senate of Kazakhstan from 29 November 2005 to 24 November 2011 and was its Deputy Chairman. Prior to that, he was Minister of Emergency Situations from 30 September 2004 to 11 August 2005 and was a member of the Mäjilis from 1996 to 2004 where he was Mäjilis Deputy Chairman from 1 December 1999 until 2004.",
+      "wikidataId": "Q4232268"
+    },
+    {
+      "aliases": [
+        "Mukhtar Qapashuly Altynbayev"
+      ],
+      "countryCode": "KAZ",
+      "fullName": "Mukhtar Altynbayev",
+      "id": "mukhtar-altynbayev",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mukhtar_Altynbayev_detail%2C_040225-F-6655M-376.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "military_leader"
+          ],
+          "endDate": "2010-03-11",
+          "id": "mukhtar-altynbayev-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2007-01-10",
+          "title": "Chief of the General Staff"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2007-01-08",
+          "id": "mukhtar-altynbayev-p2",
+          "ministry": "Ministry of Defence of Kazakhstan",
+          "portfolio": "defence",
+          "startDate": "2001-12-08",
+          "title": "Minister of Defence of Kazakhstan"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1999-08-09",
+          "id": "mukhtar-altynbayev-p3",
+          "ministry": "Ministry of Defence of Kazakhstan",
+          "portfolio": "defence",
+          "startDate": "1996-10-30",
+          "title": "Minister of Defence of Kazakhstan"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "mukhtar-altynbayev-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the Senate of Kazakhstan",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1045853"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mukhtar_Altynbayev"
+        }
+      ],
+      "summary": "Mūhtar Qapaşūly Altynbaev is a Kazakh military officer and politician who holds the rank of General of the Army. He served as the Minister of Defense of Kazakhstan twice, most recently from December 2001 to 10 January 2007.",
+      "wikidataId": "Q1045853"
     },
     {
       "aliases": [],
@@ -6421,10 +7445,11 @@
         "Nursultan A. Nazarbayev",
         "Nursultan Abishevich Nazarbayev",
         "Nursultan Abishuly Nazarbayev",
+        "Nūrsūltan Nazarbaev",
         "Nūrsūltan Äbışūly Nazarbaev"
       ],
       "countryCode": "KAZ",
-      "fullName": "Nūrsūltan Nazarbaev",
+      "fullName": "Nursultan Nazarbayev",
       "id": "nursultan-nazarbaev",
       "party": "Nur Otan",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nursultan_Nazarbayev_(2020-03-10)_(cropped).jpg?width=160",
@@ -6467,63 +7492,6 @@
     },
     {
       "aliases": [
-        "Qanat Bekmyrzauly Sawdabaev"
-      ],
-      "countryCode": "KAZ",
-      "fullName": "Qanat Sawdabaev",
-      "id": "qanat-sawdabaev",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kanat_Saudabayev_2010_(cropped).jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "senior_official"
-          ],
-          "endDate": "2012-01-23",
-          "id": "qanat-sawdabaev-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2007-05-15",
-          "title": "State Counsellor of Kazakhstan"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2011-04-11",
-          "id": "qanat-sawdabaev-p2",
-          "ministry": "Ministry of Foreign Affairs of Kazakhstan",
-          "portfolio": "foreign_affairs",
-          "startDate": "2009-09-04",
-          "title": "Minister of Foreign Affairs of Kazakhstan"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1994-01-01",
-          "id": "qanat-sawdabaev-p3",
-          "ministry": "Ministry of Foreign Affairs of Kazakhstan",
-          "portfolio": "foreign_affairs",
-          "startDate": "1994-01-01",
-          "title": "Minister of Foreign Affairs of Kazakhstan"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q1856100"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Kanat_Saudabayev"
-        }
-      ],
-      "summary": "Kanat Bekmyrzauly Saudabayev is a Kazakh politician who served as the State Secretary of Kazakhstan from 2007 to 2012. Prior to that, he served as the Minister of Foreign Affairs from 2009 to 2011 and in 1994, Ambassador of Kazakhstan to the United States from 2000 to 2007, Ambassador to the United Kingdom from 1996 to 1999 and Ambassador to Turkey from 1994 to 1996.",
-      "wikidataId": "Q1856100"
-    },
-    {
-      "aliases": [
         "Qyrymbek Eleuūly Kösherbaev"
       ],
       "countryCode": "KAZ",
@@ -6556,10 +7524,21 @@
         },
         {
           "categories": [
+            "senior_official"
+          ],
+          "endDate": "2019-06-28",
+          "id": "qyrymbek-kosherbaev-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2013-01-17",
+          "title": "Äkim of Kyzylorda Region"
+        },
+        {
+          "categories": [
             "deputy_leader"
           ],
           "endDate": "2013-01-16",
-          "id": "qyrymbek-kosherbaev-p3",
+          "id": "qyrymbek-kosherbaev-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2012-09-26",
@@ -6567,10 +7546,21 @@
         },
         {
           "categories": [
+            "regional_leader"
+          ],
+          "endDate": "2011-12-22",
+          "id": "qyrymbek-kosherbaev-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2006-01-24",
+          "title": "Äkim of Mangystau"
+        },
+        {
+          "categories": [
             "minister"
           ],
           "endDate": "2000-12-18",
-          "id": "qyrymbek-kosherbaev-p4",
+          "id": "qyrymbek-kosherbaev-p6",
           "ministry": "Ministry of Education and Science",
           "portfolio": "education",
           "startDate": "1997-10-17",
@@ -6589,6 +7579,85 @@
       ],
       "summary": "Qyrymbek Elewuly Kösherbaev is a Kazakh politician who's serving as the State Secretary of Kazakhstan since 2019. Prior to that, Kösherbaev served as the head of the Presidential Administration, äkim of Qyzylorda Region from 2013 to 2019, First Deputy Prime Minister of Kazakhstan from 2012 to 2013, äkim of Manghystaw Region from 2006 to 2011, Ambassador of Kazakhstan to Russia, Finland and Armenia from 2003 to 2006, äkim of West Kazakhstan Region from 2000 to 2003, and the Minister of Education and Science from 1997 to 2000.",
       "wikidataId": "Q4250192"
+    },
+    {
+      "aliases": [
+        "Roman Vasilievich Sklyar"
+      ],
+      "countryCode": "KAZ",
+      "fullName": "Roman Sklyar",
+      "id": "roman-sklyar",
+      "party": "Nur Otan",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A0%D0%BE%D0%BC%D0%B0%D0%BD_%D0%A1%D0%BA%D0%BB%D1%8F%D1%80_(38181)_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": null,
+          "id": "roman-sklyar-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-05-05",
+          "title": "Head of the Presidential Administration of Kazakhstan"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2026-05-05",
+          "id": "roman-sklyar-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-01-11",
+          "title": "First Deputy Prime Minister of Kazakhstan"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2022-01-05",
+          "id": "roman-sklyar-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2019-09-18",
+          "title": "Deputy Prime Minister of Kazakhstan"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2019-09-18",
+          "id": "roman-sklyar-p4",
+          "ministry": "Ministry of Industry and Infrastructure Development",
+          "portfolio": "trade",
+          "startDate": "2019-02-25",
+          "title": "Minister of Industry and Infrastructure Development"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2016-05-17",
+          "id": "roman-sklyar-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2016-03-25",
+          "title": "Member of the Mäjilis"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q16436743"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Roman_Sklyar"
+        }
+      ],
+      "summary": "Roman Vasilievich Sklyar is a Kazakh politician and economist who's currently serving as the Aqorda Chief of Staff since 2026. From 2022 to 2026 he served as First Deputy Prime Minister.",
+      "wikidataId": "Q16436743"
     },
     {
       "aliases": [
@@ -6625,10 +7694,21 @@
         },
         {
           "categories": [
+            "central_banker"
+          ],
+          "endDate": null,
+          "id": "timur-suleymenov-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2023-09-04",
+          "title": "Governor of the National Bank of Kazakhstan"
+        },
+        {
+          "categories": [
             "minister"
           ],
           "endDate": "2019-02-25",
-          "id": "timur-suleymenov-p3",
+          "id": "timur-suleymenov-p4",
           "ministry": "Ministry of National Economy",
           "portfolio": "trade",
           "startDate": "2016-12-28",
@@ -6806,6 +7886,136 @@
       ],
       "summary": "",
       "wikidataId": null
+    },
+    {
+      "aliases": [
+        "Alikhan Muhamediauly Baimenov"
+      ],
+      "countryCode": "KAZ",
+      "fullName": "Alikhan Baimenov",
+      "id": "alikhan-baimenov",
+      "party": "Democratic Party of Kazakhstan Ak Zhol",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Baimenov_Alikhan.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2007-06-20",
+          "id": "alikhan-baimenov-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2006-10-03",
+          "title": "Member of the Mäjilis"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2001-11-01",
+          "id": "alikhan-baimenov-p2",
+          "ministry": "Ministry of Labor and Social Protection of the Population",
+          "portfolio": "labour",
+          "startDate": "2000-08-01",
+          "title": "Minister of Labor and Social Protection of the Population"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4075631"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alikhan_Baimenov"
+        }
+      ],
+      "summary": "Älihan Mūhamediiaūly Bäimenov is a Kazakh politician who served as a member of the Mäjilis from October 2006 to June 2007, chairman of Aq Jol Democratic Party from March 2005 to July 2011 to which he was a nominee of in the 2005 Kazakh presidential election. Prior to that, Baimenov also served as a Minister of Labour and Social Protection of the Population from August 2000 to November 2001, Head of the Presidential Administration of Kazakhstan from August 1998 to February 1999 and the head of Prime Minister's Office from November 1997 to August 1998.",
+      "wikidataId": "Q4075631"
+    },
+    {
+      "aliases": [],
+      "countryCode": "KAZ",
+      "fullName": "Altai Tileuberdin",
+      "id": "altai-tileuberdin",
+      "party": "Communist Party of the Soviet Union",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2011-11-16",
+          "id": "altai-tileuberdin-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2007-08-27",
+          "title": "Member of the Mäjilis"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2007-01-10",
+          "id": "altai-tileuberdin-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2000-12-13",
+          "title": "Head of the Office of the Prime Minister"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q12528602"
+        }
+      ],
+      "summary": "",
+      "wikidataId": "Q12528602"
+    },
+    {
+      "aliases": [],
+      "countryCode": "KAZ",
+      "fullName": "Baurzhan Mukhamedzhanov",
+      "id": "baurzhan-mukhamedzhanov",
+      "party": "Amanat",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bauyrzhan_Mukhamedzhanov.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": "2013-01-18",
+          "id": "baurzhan-mukhamedzhanov-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2011-12-22",
+          "title": "Äkim of Mangystau"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2009-04-02",
+          "id": "baurzhan-mukhamedzhanov-p2",
+          "ministry": "Ministry of Internal Affairs",
+          "portfolio": "home_affairs",
+          "startDate": "2005-10-14",
+          "title": "Minister of Internal Affairs"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1045973"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Baurzhan_Mukhamejanov"
+        }
+      ],
+      "summary": "Bauyrjan Älımūly Mūhamedjanov is a Kazakh politician and Doctor of Law who served as Kazakhstan's ambassador to Georgia from May 30, 2018 to December 9, 2022. Prior to that, Mukhamejanov was the ambassador to Lithuania and Latvia, äkim of Mangystau Region from 22 December 2011 to 18 January 2013, Minister of Internal Affairs from 14 October 2005 to 2 April 2009, Deputy Prime Minister of Kazakhstan from 29 January 2002 to 13 June 2003, and Minister of Justice from 13 October 1997 to 13 September 2000.",
+      "wikidataId": "Q1045973"
     },
     {
       "aliases": [
@@ -7037,10 +8247,229 @@
     {
       "aliases": [],
       "countryCode": "KAZ",
-      "fullName": "Berik Asylov",
+      "fullName": "Kairbek Suleimenov",
+      "id": "kairbek-suleimenov",
+      "party": "Nur Otan",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2016-01-20",
+          "id": "kairbek-suleimenov-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2012-01-18",
+          "title": "Member of the Mäjilis"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2003-09-12",
+          "id": "kairbek-suleimenov-p2",
+          "ministry": "Ministry of Internal Affairs",
+          "portfolio": "home_affairs",
+          "startDate": "2002-01-01",
+          "title": "Minister of Internal Affairs"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2000-12-01",
+          "id": "kairbek-suleimenov-p3",
+          "ministry": "Ministry of Internal Affairs",
+          "portfolio": "home_affairs",
+          "startDate": "1995-10-01",
+          "title": "Minister of Internal Affairs"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4740849"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kairbek_Suleimenov"
+        }
+      ],
+      "summary": "Qaiyrbek Şoşanūly Süleimenov is a Kazakhstani politician and a public figure. He has held positions of the Minister of Internal Affairs, Secretary of the Security Council, Assistant to the President of the Republic of Kazakhstan.",
+      "wikidataId": "Q4740849"
+    },
+    {
+      "aliases": [
+        "Nurlan Asqaruly Nogaev",
+        "Nurlan Asqaryly Nogaev"
+      ],
+      "countryCode": "KAZ",
+      "fullName": "Nurlan Nogaev",
+      "id": "nurlan-nogaev",
+      "party": "Nur Otan",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nurlan_Nogayev_at_Atyrau_Petrochemical_Day_2016.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": "2024-05-16",
+          "id": "nurlan-nogaev-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2021-09-07",
+          "title": "Äkim of Mangystau"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2021-09-07",
+          "id": "nurlan-nogaev-p2",
+          "ministry": "Ministry of Energy",
+          "portfolio": "energy",
+          "startDate": "2019-12-18",
+          "title": "Minister of Energy"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4326941"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nurlan_Nogaev"
+        }
+      ],
+      "summary": "Nūrlan Asqarūly Noğaev is a Kazakh politician who has served as the Ambassador of Kazakhstan to Turkmenistan since 2024. Nogaev previously served as the Äkim of Mangystau Region from 2021 to 2024, Minister of Energy from 2019 until 2021 and prior to that, he was the äkım of West Kazakhstan and Atyrau regions from 2012 to 2019.",
+      "wikidataId": "Q4326941"
+    },
+    {
+      "aliases": [
+        "Qanat Bekmyrzauly Sawdabaev"
+      ],
+      "countryCode": "KAZ",
+      "fullName": "Qanat Sawdabaev",
+      "id": "qanat-sawdabaev",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kanat_Saudabayev_2010_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2016-01-20",
+          "id": "qanat-sawdabaev-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2015-08-26",
+          "title": "Member of the Mäjilis"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2012-01-23",
+          "id": "qanat-sawdabaev-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2007-05-15",
+          "title": "State Counsellor of Kazakhstan"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2011-04-11",
+          "id": "qanat-sawdabaev-p3",
+          "ministry": "Ministry of Foreign Affairs of Kazakhstan",
+          "portfolio": "foreign_affairs",
+          "startDate": "2009-09-04",
+          "title": "Minister of Foreign Affairs of Kazakhstan"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1994-01-01",
+          "id": "qanat-sawdabaev-p4",
+          "ministry": "Ministry of Foreign Affairs of Kazakhstan",
+          "portfolio": "foreign_affairs",
+          "startDate": "1994-01-01",
+          "title": "Minister of Foreign Affairs of Kazakhstan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1856100"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kanat_Saudabayev"
+        }
+      ],
+      "summary": "Kanat Bekmyrzauly Saudabayev is a Kazakh politician who served as the State Secretary of Kazakhstan from 2007 to 2012. Prior to that, he served as the Minister of Foreign Affairs from 2009 to 2011 and in 1994, Ambassador of Kazakhstan to the United States from 2000 to 2007, Ambassador to the United Kingdom from 1996 to 1999 and Ambassador to Turkey from 1994 to 1996.",
+      "wikidataId": "Q1856100"
+    },
+    {
+      "aliases": [
+        "Temirkhan Myngaydaruly Dosmukhanbetov"
+      ],
+      "countryCode": "KAZ",
+      "fullName": "Temirkhan Dosmukhanbetov",
+      "id": "temirkhan-dosmukhanbetov",
+      "party": "Nur Otan",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kakenuly_Nazarbaev_(Dosmukhanbetov_cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2015-07-01",
+          "id": "temirkhan-dosmukhanbetov-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2012-01-18",
+          "title": "Member of the Mäjilis"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2011-04-08",
+          "id": "temirkhan-dosmukhanbetov-p2",
+          "ministry": "Ministry of Tourism and Sports of the Republic of Kazakhstan",
+          "portfolio": "tourism",
+          "startDate": "2006-03-28",
+          "title": "Minister of Tourism and Sports of the Republic of Kazakhstan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4167199"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Temirkhan_Dosmukhanbetov"
+        }
+      ],
+      "summary": "Temirkhan Myngaydaruly Dosmukhanbetov was a Kazakhstani politician, who served as the Minister of Tourism and Sports in the Government of Kazakhstan since Kazakh President Nursultan Nazarbayev appointed him on 27 March 2006. Prior to that he served as the mayor of Astana.",
+      "wikidataId": "Q4167199"
+    },
+    {
+      "aliases": [
+        "Berik Asylov",
+        "Berik Asılov"
+      ],
+      "countryCode": "KAZ",
+      "fullName": "Berik Assylov",
       "id": "berik-asylov",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Berik_As%C4%B1lov_(2026-01-28)_(cropped_1).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -7050,18 +8479,110 @@
           "id": "berik-asylov-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
+          "startDate": "2022-03-03",
           "title": "Prosecutor General"
+        },
+        {
+          "categories": [
+            "judiciary"
+          ],
+          "endDate": null,
+          "id": "berik-asylov-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-03-03",
+          "title": "Prosecutor General of Kazakhstan"
         }
       ],
       "sources": [
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/kazakhstan/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Berik_Assylov"
         }
       ],
-      "summary": "",
-      "wikidataId": null
+      "summary": "Berik Noğaiūly Assylov (Kazakh: Берік Ноғайұлы Асылов, born 28 February 1964) is a Kazakh lawyer and statesman who currently serves as the Prosecutor General of Kazakhstan since 2022.",
+      "wikidataId": "Q124769081"
+    },
+    {
+      "aliases": [
+        "Ahmedjan Smagululy Yessimov",
+        "Akhmetzhan Esimov",
+        "Akhmetzhan Smaghululy Esimov",
+        "Akhmetzhan Smaghululy Yesimov",
+        "Akhmetzhan Smaghululy Yessimov",
+        "Akhmetzhan Smagulovich Esimov",
+        "Akhmetzhan Smagulovich Yesimov",
+        "Akhmetzhan Smagulovich Yessimov",
+        "Akhmetzhan Smagululy Yessimov",
+        "Akhmetzhan Yesimov"
+      ],
+      "countryCode": "KAZ",
+      "fullName": "Akhmetzhan Yessimov",
+      "id": "akhmetzhan-yessimov",
+      "party": "Amanat",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/AEsimov2013.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "local_leader"
+          ],
+          "endDate": "2015-08-09",
+          "id": "akhmetzhan-yessimov-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2008-04-14",
+          "title": "Mayor of Almaty"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2008-04-04",
+          "id": "akhmetzhan-yessimov-p2",
+          "ministry": "Ministry of Agriculture",
+          "portfolio": "agriculture",
+          "startDate": "2006-01-19",
+          "title": "Minister of Agriculture"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2006-01-19",
+          "id": "akhmetzhan-yessimov-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2002-05-28",
+          "title": "Deputy Prime Minister of Kazakhstan"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2004-05-15",
+          "id": "akhmetzhan-yessimov-p4",
+          "ministry": "Ministry of Agriculture",
+          "portfolio": "agriculture",
+          "startDate": "2001-05-18",
+          "title": "Minister of Agriculture"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q340561"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Akhmedjan_Essimov"
+        }
+      ],
+      "summary": "Ahmedjan Smağūlūly Esımov (Kazakh: Ахмеджан Смағұлұлы Есімов, IPA: [ɑχmʲetˈʒɑn (ə)smɑˌʁʊɫʊˈɫə jeˈsɘməf]; born 15 December 1960) is a Kazakh politician who served as the chairman of Samruk-Kazyna from 2017 to 2021. Prior to that, he was the director of Expo 2017 from 2015 to 2017, akim of Almaty from 2008 to 2015, Minister of Agriculture twice from 2006 to 2008 and 2001 to 2004, Deputy Prime Minister of Kazakhstan from 2002 to 2006 and 1994 to 1996, First Deputy Prime Minister of Kazakhstan from 1996 to 1998, Acting Head of the Presidential Administration of Kazakhstan and State Secretary of Kazakhstan in 1996.",
+      "wikidataId": "Q340561"
     },
     {
       "aliases": [
@@ -7161,7 +8682,7 @@
           "url": "https://en.wikipedia.org/wiki/Bakhytjan_Sagintayev"
         }
       ],
-      "summary": "Baqytzhan Äbdirūly Saghyntaev ( BAH-kət-ZHAHN SAG-in-TY-ef, born 13 October 1963) is a Kazakh politician who was a Prime Minister of Kazakhstan, from 9 September 2016 until his resignation on 21 February 2019. He served as the Äkim of Almaty from 28 June 2019 until he was replaced by Erbolat Dosaev on 31 January 2022 following the 2022 Kazakh unrest which greatly affected the city.",
+      "summary": "Baqytjan Äbdırūly Sağyntaev ( BAH-kət-ZHAHN SAG-in-TY-ef, born 13 October 1963) is a Kazakh politician who was a Prime Minister of Kazakhstan, from 9 September 2016 until his resignation on 21 February 2019. He served as the Äkim of Almaty from 28 June 2019 until he was replaced by Erbolat Dosaev on 31 January 2022 following the 2022 Kazakh unrest which greatly affected the city.",
       "wikidataId": "Q4404442"
     },
     {
@@ -7258,33 +8779,6 @@
   ],
   "trips": [
     {
-      "datePrecision": "month",
-      "destination": {
-        "city": "Geneva",
-        "coordinates": [
-          6.15,
-          46.2
-        ],
-        "countryCode": "CHE",
-        "region": "Europe"
-      },
-      "endDate": "2026-05-31",
-      "engagements": [],
-      "eventName": "World Health Assembly",
-      "id": "akmaral-alnazarova--2026-05-01--CHE",
-      "officialId": "akmaral-alnazarova",
-      "purpose": "Led or joined their country's delegation to the World Health Assembly (WHA79)",
-      "sources": [
-        {
-          "label": "World Health Organization",
-          "url": "https://apps.who.int/gb/ebwha/pdf_files/WHA79/A79_DIV1-en.pdf"
-        }
-      ],
-      "startDate": "2026-05-01",
-      "statusHint": null,
-      "type": "multilateral_meeting"
-    },
-    {
       "datePrecision": "day",
       "destination": {
         "city": "Tehran",
@@ -7364,6 +8858,33 @@
         }
       ],
       "startDate": "2024-05-01",
+      "statusHint": null,
+      "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "month",
+      "destination": {
+        "city": "Geneva",
+        "coordinates": [
+          6.15,
+          46.2
+        ],
+        "countryCode": "CHE",
+        "region": "Europe"
+      },
+      "endDate": "2026-05-31",
+      "engagements": [],
+      "eventName": "World Health Assembly",
+      "id": "aqmaral-alnazarova--2026-05-01--CHE",
+      "officialId": "aqmaral-alnazarova",
+      "purpose": "Led or joined their country's delegation to the World Health Assembly (WHA79)",
+      "sources": [
+        {
+          "label": "World Health Organization",
+          "url": "https://apps.who.int/gb/ebwha/pdf_files/WHA79/A79_DIV1-en.pdf"
+        }
+      ],
+      "startDate": "2026-05-01",
       "statusHint": null,
       "type": "multilateral_meeting"
     },
@@ -7823,7 +9344,7 @@
         "Signed agreements"
       ],
       "eventName": null,
-      "id": "kassym-jomart-tokayev--2019-04-04--RUS",
+      "id": "kassym-jomart-tokayev--2019-04-03--RUS",
       "officialId": "kassym-jomart-tokayev",
       "purpose": "State visit",
       "sources": [
@@ -7836,7 +9357,7 @@
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2019-04-04",
+      "startDate": "2019-04-03",
       "statusHint": null,
       "type": "state_visit"
     },
@@ -7851,7 +9372,7 @@
         "countryCode": "UZB",
         "region": "Asia"
       },
-      "endDate": "2019-04-14",
+      "endDate": "2019-04-15",
       "engagements": [
         "Met President Shavkat Mirziyoyev",
         "Signed agreements"
@@ -7891,7 +9412,7 @@
         "Signed agreements"
       ],
       "eventName": "Shanghai Cooperation Organization (SCO) Summit",
-      "id": "kassym-jomart-tokayev--2019-06-14--KGZ",
+      "id": "kassym-jomart-tokayev--2019-06-13--KGZ",
       "officialId": "kassym-jomart-tokayev",
       "purpose": "Working visit",
       "sources": [
@@ -7904,7 +9425,7 @@
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2019-06-14",
+      "startDate": "2019-06-13",
       "statusHint": null,
       "type": "official_visit"
     },
@@ -7925,7 +9446,7 @@
         "Gave a public address"
       ],
       "eventName": "Conference on Interaction and Confidence-Building Measures in Asia (CICA)",
-      "id": "kassym-jomart-tokayev--2019-06-15--TJK",
+      "id": "kassym-jomart-tokayev--2019-06-14--TJK",
       "officialId": "kassym-jomart-tokayev",
       "purpose": "Working visit",
       "sources": [
@@ -7938,7 +9459,7 @@
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2019-06-15",
+      "startDate": "2019-06-14",
       "statusHint": null,
       "type": "official_visit"
     },
@@ -7953,7 +9474,7 @@
         "countryCode": "CHN",
         "region": "Asia"
       },
-      "endDate": "2019-09-11",
+      "endDate": "2019-09-12",
       "engagements": [
         "Met General Secretary Xi Jinping",
         "Signed agreements"
@@ -7987,7 +9508,7 @@
         "countryCode": "USA",
         "region": "Americas"
       },
-      "endDate": "2019-09-23",
+      "endDate": "2019-09-25",
       "engagements": [
         "Met President Donald Trump",
         "Gave a public address"
@@ -8027,7 +9548,7 @@
         "Signed agreements"
       ],
       "eventName": "Eurasian Economic Council (EEC) Summit",
-      "id": "kassym-jomart-tokayev--2019-10-01--ARM",
+      "id": "kassym-jomart-tokayev--2019-09-30--ARM",
       "officialId": "kassym-jomart-tokayev",
       "purpose": "Working visit",
       "sources": [
@@ -8040,7 +9561,7 @@
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2019-10-01",
+      "startDate": "2019-09-30",
       "statusHint": null,
       "type": "official_visit"
     },
@@ -8265,12 +9786,12 @@
         "countryCode": "DEU",
         "region": "Europe"
       },
-      "endDate": "2020-02-15",
+      "endDate": "2020-02-16",
       "engagements": [
         "Gave a public address"
       ],
       "eventName": "Munich Security Conference",
-      "id": "kassym-jomart-tokayev--2020-02-15--DEU",
+      "id": "kassym-jomart-tokayev--2020-02-14--DEU",
       "officialId": "kassym-jomart-tokayev",
       "purpose": "Working visit",
       "sources": [
@@ -8283,7 +9804,7 @@
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2020-02-15",
+      "startDate": "2020-02-14",
       "statusHint": null,
       "type": "official_visit"
     },
@@ -8303,7 +9824,7 @@
         "Met President Vladimir Putin"
       ],
       "eventName": null,
-      "id": "kassym-jomart-tokayev--2020-06-24--RUS",
+      "id": "kassym-jomart-tokayev--2020-06-23--RUS",
       "officialId": "kassym-jomart-tokayev",
       "purpose": "Working visit",
       "sources": [
@@ -8316,7 +9837,7 @@
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2020-06-24",
+      "startDate": "2020-06-23",
       "statusHint": null,
       "type": "official_visit"
     },
@@ -8339,7 +9860,7 @@
       "eventName": "World Summit on Sustainable Development",
       "id": "kassym-jomart-tokayev--2021-05-19--TJK",
       "officialId": "kassym-jomart-tokayev",
-      "purpose": "Working visit",
+      "purpose": "State visit",
       "sources": [
         {
           "label": "Wikipedia",
@@ -8352,7 +9873,7 @@
       ],
       "startDate": "2021-05-19",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
@@ -9051,7 +10572,7 @@
         "Signed agreements"
       ],
       "eventName": "Central Asian Consultative Meeting",
-      "id": "kassym-jomart-tokayev--2022-07-21--KGZ",
+      "id": "kassym-jomart-tokayev--2022-07-20--KGZ",
       "officialId": "kassym-jomart-tokayev",
       "purpose": "Working visit",
       "sources": [
@@ -9064,7 +10585,7 @@
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2022-07-21",
+      "startDate": "2022-07-20",
       "statusHint": null,
       "type": "official_visit"
     },
@@ -9084,7 +10605,7 @@
         "Signed agreements"
       ],
       "eventName": null,
-      "id": "kassym-jomart-tokayev--2022-07-24--SAU",
+      "id": "kassym-jomart-tokayev--2022-07-23--SAU",
       "officialId": "kassym-jomart-tokayev",
       "purpose": "State visit",
       "sources": [
@@ -9097,7 +10618,7 @@
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2022-07-24",
+      "startDate": "2022-07-23",
       "statusHint": null,
       "type": "state_visit"
     },
@@ -9352,7 +10873,7 @@
         "Signed agreements"
       ],
       "eventName": null,
-      "id": "kassym-jomart-tokayev--2022-11-28--RUS",
+      "id": "kassym-jomart-tokayev--2022-11-27--RUS",
       "officialId": "kassym-jomart-tokayev",
       "purpose": "Working visit",
       "sources": [
@@ -9365,7 +10886,7 @@
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2022-11-28",
+      "startDate": "2022-11-27",
       "statusHint": null,
       "type": "official_visit"
     },
@@ -9380,7 +10901,7 @@
         "countryCode": "FRA",
         "region": "Europe"
       },
-      "endDate": "2022-11-29",
+      "endDate": "2022-11-30",
       "engagements": [
         "Met President Emmanuel Macron",
         "Signed agreements"
@@ -9453,20 +10974,20 @@
         "Signed agreements"
       ],
       "eventName": null,
-      "id": "kassym-jomart-tokayev--2022-12-22--UZB",
+      "id": "kassym-jomart-tokayev--2022-12-21--UZB",
       "officialId": "kassym-jomart-tokayev",
       "purpose": "State visit",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Shavkat_Mirziyoyev"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Kassym-Jomart_Tokayev"
         },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2022-12-22",
+      "startDate": "2022-12-21",
       "statusHint": null,
       "type": "state_visit"
     },
@@ -9578,7 +11099,7 @@
         "Met President Vladimir Putin"
       ],
       "eventName": null,
-      "id": "kassym-jomart-tokayev--2023-05-09--RUS",
+      "id": "kassym-jomart-tokayev--2023-05-08--RUS",
       "officialId": "kassym-jomart-tokayev",
       "purpose": "Working visit.",
       "sources": [
@@ -9591,7 +11112,7 @@
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2023-05-09",
+      "startDate": "2023-05-08",
       "statusHint": null,
       "type": "official_visit"
     },
@@ -9722,8 +11243,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -9896,7 +11417,7 @@
       "eventName": "Berlin Global Dialogue",
       "id": "kassym-jomart-tokayev--2023-09-28--DEU",
       "officialId": "kassym-jomart-tokayev",
-      "purpose": "Working visit",
+      "purpose": "State visit",
       "sources": [
         {
           "label": "Wikipedia",
@@ -9909,7 +11430,7 @@
       ],
       "startDate": "2023-09-28",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
@@ -10117,7 +11638,7 @@
         "Signed agreements"
       ],
       "eventName": null,
-      "id": "kassym-jomart-tokayev--2024-01-19--ITA",
+      "id": "kassym-jomart-tokayev--2024-01-17--ITA",
       "officialId": "kassym-jomart-tokayev",
       "purpose": "State visit.",
       "sources": [
@@ -10130,7 +11651,7 @@
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2024-01-19",
+      "startDate": "2024-01-17",
       "statusHint": null,
       "type": "state_visit"
     },
@@ -10151,7 +11672,7 @@
         "Met Pope Francis"
       ],
       "eventName": null,
-      "id": "kassym-jomart-tokayev--2024-01-19--VAT",
+      "id": "kassym-jomart-tokayev--2024-01-17--VAT",
       "officialId": "kassym-jomart-tokayev",
       "purpose": "State visit.",
       "sources": [
@@ -10164,7 +11685,7 @@
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2024-01-19",
+      "startDate": "2024-01-17",
       "statusHint": null,
       "type": "state_visit"
     },
@@ -10402,7 +11923,7 @@
       "endDate": "2024-05-09",
       "engagements": [],
       "eventName": "Supreme Eurasian Economic Council (SEEC) Summit",
-      "id": "kassym-jomart-tokayev--2024-05-09--RUS",
+      "id": "kassym-jomart-tokayev--2024-05-08--RUS",
       "officialId": "kassym-jomart-tokayev",
       "purpose": "Working visit.",
       "sources": [
@@ -10415,7 +11936,7 @@
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2024-05-09",
+      "startDate": "2024-05-08",
       "statusHint": null,
       "type": "official_visit"
     },
@@ -10647,6 +12168,7 @@
           42.866666666
         ],
         "countryCode": "KGZ",
+        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2024-11-06",
@@ -10654,15 +12176,11 @@
         "Met President Sadyr Japarov",
         "Signed agreements"
       ],
-      "eventName": "2024 Organization of Turkic States summit",
+      "eventName": "Summit of The Organization of Turkic States",
       "id": "kassym-jomart-tokayev--2024-11-06--KGZ",
       "officialId": "kassym-jomart-tokayev",
-      "purpose": "Attended the 2024 Organization of Turkic States summit",
+      "purpose": "Attended Summit of The Organization of Turkic States",
       "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/2024_Organization_of_Turkic_States_summit"
-        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -10745,7 +12263,7 @@
         "countryCode": "HUN",
         "region": "Europe"
       },
-      "endDate": "2024-11-20",
+      "endDate": "2024-11-21",
       "engagements": [
         "Met Prime Minister Viktor Orban"
       ],
@@ -10772,8 +12290,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -10880,9 +12398,9 @@
         "Signed agreements"
       ],
       "eventName": null,
-      "id": "kassym-jomart-tokayev--2025-02-19--JOR",
+      "id": "kassym-jomart-tokayev--2025-02-18--JOR",
       "officialId": "kassym-jomart-tokayev",
-      "purpose": "State visit to Hashemite Kingdom of Jordan by invitation of King Abdullah II.",
+      "purpose": "State visit by invitation of King Abdullah II.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -10893,7 +12411,7 @@
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2025-02-19",
+      "startDate": "2025-02-18",
       "statusHint": null,
       "type": "state_visit"
     },
@@ -10948,7 +12466,7 @@
         "Signed agreements"
       ],
       "eventName": null,
-      "id": "kassym-jomart-tokayev--2025-05-09--RUS",
+      "id": "kassym-jomart-tokayev--2025-05-08--RUS",
       "officialId": "kassym-jomart-tokayev",
       "purpose": "Working visit for participation in 80th Moscow victory day parade.",
       "sources": [
@@ -10961,7 +12479,7 @@
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2025-05-09",
+      "startDate": "2025-05-08",
       "statusHint": null,
       "type": "official_visit"
     },
@@ -10982,7 +12500,7 @@
         "Gave a public address"
       ],
       "eventName": "Cooperation Council of Turkic-Speaking States (CCTS) Summit",
-      "id": "kassym-jomart-tokayev--2025-05-21--HUN",
+      "id": "kassym-jomart-tokayev--2025-05-20--HUN",
       "officialId": "kassym-jomart-tokayev",
       "purpose": "Working visit for unofficial summit of organization of Turkic states.",
       "sources": [
@@ -10995,7 +12513,7 @@
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2025-05-21",
+      "startDate": "2025-05-20",
       "statusHint": null,
       "type": "summit"
     },
@@ -11013,7 +12531,7 @@
       "endDate": "2025-06-27",
       "engagements": [],
       "eventName": null,
-      "id": "kassym-jomart-tokayev--2025-06-27--BLR",
+      "id": "kassym-jomart-tokayev--2025-06-26--BLR",
       "officialId": "kassym-jomart-tokayev",
       "purpose": "Working visit for participation in summit of Eurasian Economic Union.",
       "sources": [
@@ -11022,7 +12540,7 @@
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Kassym-Jomart_Tokayev"
         }
       ],
-      "startDate": "2025-06-27",
+      "startDate": "2025-06-26",
       "statusHint": null,
       "type": "summit"
     },
@@ -11042,9 +12560,9 @@
         "Met President Recep Tayyip Erdogan"
       ],
       "eventName": null,
-      "id": "kassym-jomart-tokayev--2025-07-29--TUR",
+      "id": "kassym-jomart-tokayev--2025-07-28--TUR",
       "officialId": "kassym-jomart-tokayev",
-      "purpose": "State visit by invitation of president Recep Tayyip Erdogan.",
+      "purpose": "State visit by invitation of president Recep Tayyip Erdoğan.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -11055,7 +12573,7 @@
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2025-07-29",
+      "startDate": "2025-07-28",
       "statusHint": null,
       "type": "state_visit"
     },
@@ -11076,7 +12594,7 @@
         "Gave a public address"
       ],
       "eventName": "United Nations (UN) Conference on Landlocked Developing Countries",
-      "id": "kassym-jomart-tokayev--2025-08-05--TKM",
+      "id": "kassym-jomart-tokayev--2025-08-04--TKM",
       "officialId": "kassym-jomart-tokayev",
       "purpose": "Working visit.",
       "sources": [
@@ -11089,7 +12607,7 @@
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2025-08-05",
+      "startDate": "2025-08-04",
       "statusHint": null,
       "type": "official_visit"
     },
@@ -11143,7 +12661,7 @@
         "Gave a public address"
       ],
       "eventName": "Tianjin Shanghai Cooperation Organization summit",
-      "id": "kassym-jomart-tokayev--2025-08-31--CHN",
+      "id": "kassym-jomart-tokayev--2025-08-30--CHN",
       "officialId": "kassym-jomart-tokayev",
       "purpose": "Working visit for participation in Tianjin Shanghai Cooperation Organization summit and participation in Beijing 80th victory day parade.",
       "sources": [
@@ -11156,7 +12674,7 @@
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2025-08-31",
+      "startDate": "2025-08-30",
       "statusHint": null,
       "type": "summit"
     },
@@ -11176,10 +12694,10 @@
         "Met President Donald Trump",
         "Signed agreements"
       ],
-      "eventName": "Participation in 80th United Nations General Assembly",
+      "eventName": "80th United Nations General Assembly",
       "id": "kassym-jomart-tokayev--2025-09-22--USA",
       "officialId": "kassym-jomart-tokayev",
-      "purpose": "Participation in 80th United Nations General Assembly",
+      "purpose": "Participation in 80th United Nations General Assembly.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -11209,10 +12727,10 @@
       "engagements": [
         "Gave a public address"
       ],
-      "eventName": "Participation in the summit of Organization of Turkic States in Qabala",
-      "id": "kassym-jomart-tokayev--2025-10-07--AZE",
+      "eventName": "Participation in the summit of Organization of Turkic States in Qabala.",
+      "id": "kassym-jomart-tokayev--2025-10-06--AZE",
       "officialId": "kassym-jomart-tokayev",
-      "purpose": "Participation in the summit of Organization of Turkic States in Qabala",
+      "purpose": "Participation in the summit of Organization of Turkic States in Qabala.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -11223,7 +12741,7 @@
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2025-10-07",
+      "startDate": "2025-10-06",
       "statusHint": null,
       "type": "summit"
     },
@@ -11313,7 +12831,7 @@
       "eventName": "Participated in C5+1 Presidential Summit Meeting with President Trump at the White House.",
       "id": "kassym-jomart-tokayev--2025-11-06--USA",
       "officialId": "kassym-jomart-tokayev",
-      "purpose": "Working visit",
+      "purpose": "Working visit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -11634,6 +13152,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Bukhara",
+        "coordinates": [
+          64.428611111,
+          39.774722222
+        ],
+        "countryCode": "UZB",
+        "region": "Asia"
+      },
+      "endDate": "2026-04-11",
+      "engagements": [],
+      "eventName": null,
+      "id": "kassym-jomart-tokayev--2026-04-11--UZB",
+      "officialId": "kassym-jomart-tokayev",
+      "purpose": "Working visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Kassym-Jomart_Tokayev"
+        }
+      ],
+      "startDate": "2026-04-11",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Antalya",
         "coordinates": [
           30.69556,
@@ -11692,13 +13237,93 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Moscow",
+        "city": "Brussels",
         "coordinates": [
-          37.6175,
-          55.750555555
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2026-06-23",
+      "engagements": [],
+      "eventName": null,
+      "id": "kassym-jomart-tokayev--2026-06-22--BEL",
+      "officialId": "kassym-jomart-tokayev",
+      "purpose": "State visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Kassym-Jomart_Tokayev"
+        }
+      ],
+      "startDate": "2026-06-22",
+      "statusHint": null,
+      "type": "state_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Doha",
+        "coordinates": [
+          51.529444444,
+          25.286111111
+        ],
+        "countryCode": "QAT",
+        "region": "Asia"
+      },
+      "endDate": "2026-07-13",
+      "engagements": [],
+      "eventName": null,
+      "id": "kassym-jomart-tokayev--2026-07-13--QAT",
+      "officialId": "kassym-jomart-tokayev",
+      "purpose": "Gave condolences for the death of former Emir.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Kassym-Jomart_Tokayev"
+        }
+      ],
+      "startDate": "2026-07-13",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Shanghai",
+        "coordinates": [
+          121.469166666,
+          31.2325
+        ],
+        "countryCode": "CHN",
+        "region": "Asia"
+      },
+      "endDate": "2026-07-17",
+      "engagements": [],
+      "eventName": "World AI Conference",
+      "id": "kassym-jomart-tokayev--2026-07-15--CHN",
+      "officialId": "kassym-jomart-tokayev",
+      "purpose": "Attended the World AI Conference.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Kassym-Jomart_Tokayev"
+        }
+      ],
+      "startDate": "2026-07-15",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Omsk",
+        "coordinates": [
+          73.383333333,
+          54.966666666
         ],
         "countryCode": "RUS",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2026-07-25",
@@ -11711,11 +13336,42 @@
         {
           "label": "Kremlin (CC BY 4.0)",
           "url": "http://en.kremlin.ru/events/president/news/80333"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Kassym-Jomart_Tokayev"
         }
       ],
       "startDate": "2026-07-25",
       "statusHint": null,
       "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Cholpon-Ata",
+        "coordinates": [
+          77.082222222,
+          42.649444444
+        ],
+        "countryCode": "KGZ",
+        "region": "Asia"
+      },
+      "endDate": "2026-08-01",
+      "engagements": [],
+      "eventName": null,
+      "id": "kassym-jomart-tokayev--2026-07-31--KGZ",
+      "officialId": "kassym-jomart-tokayev",
+      "purpose": "Working visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Kassym-Jomart_Tokayev"
+        }
+      ],
+      "startDate": "2026-07-31",
+      "statusHint": null,
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
@@ -11807,7 +13463,34 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Avaza",
+        "city": "Berlin",
+        "coordinates": [
+          13.383333333,
+          52.516666666
+        ],
+        "countryCode": "DEU",
+        "region": "Europe"
+      },
+      "endDate": "2026-09-30",
+      "engagements": [],
+      "eventName": null,
+      "id": "kassym-jomart-tokayev--2026-09-28--DEU",
+      "officialId": "kassym-jomart-tokayev",
+      "purpose": "State visit by invitation of chancellor Friedrich Merz.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Kassym-Jomart_Tokayev"
+        }
+      ],
+      "startDate": "2026-09-28",
+      "statusHint": null,
+      "type": "state_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Awaza",
         "coordinates": [
           52.966666666,
           40.016666666
@@ -11817,19 +13500,73 @@
       },
       "endDate": "2026-10-09",
       "engagements": [],
-      "eventName": null,
-      "id": "kassym-jomart-tokayev--2026-10-09--TKM",
+      "eventName": "Attended the CIS summit.",
+      "id": "kassym-jomart-tokayev--2026-10-07--TKM",
       "officialId": "kassym-jomart-tokayev",
-      "purpose": "Tokayev is plan to attend the 2026 CIS summit.",
+      "purpose": "Attended the CIS summit.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Kassym-Jomart_Tokayev"
         }
       ],
-      "startDate": "2026-10-09",
-      "statusHint": "planned",
+      "startDate": "2026-10-07",
+      "statusHint": null,
       "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Baku",
+        "coordinates": [
+          49.835183333,
+          40.366655555
+        ],
+        "countryCode": "AZE",
+        "region": "Asia"
+      },
+      "endDate": "2026-10-15",
+      "engagements": [],
+      "eventName": "Attended the CICA summit.",
+      "id": "kassym-jomart-tokayev--2026-10-14--AZE",
+      "officialId": "kassym-jomart-tokayev",
+      "purpose": "Attended the CICA summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Kassym-Jomart_Tokayev"
+        }
+      ],
+      "startDate": "2026-10-14",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Yerevan",
+        "coordinates": [
+          44.514444444,
+          40.181388888
+        ],
+        "countryCode": "ARM",
+        "region": "Asia"
+      },
+      "endDate": "2026-10-16",
+      "engagements": [],
+      "eventName": "Attended the 17th meeting of the COP 17 for Biodiversity (CBD).",
+      "id": "kassym-jomart-tokayev--2026-10-15--ARM",
+      "officialId": "kassym-jomart-tokayev",
+      "purpose": "Attended the 17th meeting of the COP 17 for Biodiversity (CBD).",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Kassym-Jomart_Tokayev"
+        }
+      ],
+      "startDate": "2026-10-15",
+      "statusHint": null,
+      "type": "conference"
     },
     {
       "datePrecision": "day",
@@ -11845,18 +13582,18 @@
       "endDate": "2026-10-30",
       "engagements": [],
       "eventName": null,
-      "id": "kassym-jomart-tokayev--2026-10-30--TUR",
+      "id": "kassym-jomart-tokayev--2026-10-28--TUR",
       "officialId": "kassym-jomart-tokayev",
-      "purpose": "Tokayev is plan to attend the 13th OTS summit.",
+      "purpose": "State visit by invitation of president Recep Tayyip Erdoğan. Attended the 13th OTS summit.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Kassym-Jomart_Tokayev"
         }
       ],
-      "startDate": "2026-10-30",
-      "statusHint": "planned",
-      "type": "summit"
+      "startDate": "2026-10-28",
+      "statusHint": null,
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
@@ -11871,100 +13608,50 @@
       },
       "endDate": "2026-11-11",
       "engagements": [],
-      "eventName": null,
-      "id": "kassym-jomart-tokayev--2026-11-11--RUS",
+      "eventName": "Attended the CSTO summit.",
+      "id": "kassym-jomart-tokayev--2026-11-10--RUS",
       "officialId": "kassym-jomart-tokayev",
-      "purpose": "Tokayev is plan to attend the 2026 CSTO summit.",
+      "purpose": "Attended the CSTO summit.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Kassym-Jomart_Tokayev"
         }
       ],
-      "startDate": "2026-11-11",
-      "statusHint": "planned",
+      "startDate": "2026-11-10",
+      "statusHint": null,
       "type": "summit"
     },
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Antalya",
+        "city": "Moscow",
         "coordinates": [
-          30.69556,
-          36.90812
-        ],
-        "countryCode": "TUR",
-        "region": "Asia"
-      },
-      "endDate": "2026-11-12",
-      "engagements": [],
-      "eventName": null,
-      "id": "kassym-jomart-tokayev--2026-11-11--TUR",
-      "officialId": "kassym-jomart-tokayev",
-      "purpose": "Tokayev is scheduled to attend the 2026 United Nations Climate Change Conference.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Kassym-Jomart_Tokayev"
-        }
-      ],
-      "startDate": "2026-11-11",
-      "statusHint": "planned",
-      "type": "conference"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
-        "city": "Shenzhen",
-        "coordinates": [
-          114.054444444,
-          22.546666666
-        ],
-        "countryCode": "CHN",
-        "region": "Asia"
-      },
-      "endDate": "2026-11-19",
-      "engagements": [],
-      "eventName": null,
-      "id": "kassym-jomart-tokayev--2026-11-18--CHN",
-      "officialId": "kassym-jomart-tokayev",
-      "purpose": "Tokayev is expected to attend the APEC China 2026.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Kassym-Jomart_Tokayev"
-        }
-      ],
-      "startDate": "2026-11-18",
-      "statusHint": "planned",
-      "type": "summit"
-    },
-    {
-      "datePrecision": "month",
-      "destination": {
-        "city": "Saint Petersburg",
-        "coordinates": [
-          30.316666666,
-          59.95
+          37.6175,
+          55.750555555
         ],
         "countryCode": "RUS",
         "region": "Europe"
       },
-      "endDate": "2026-12-31",
+      "endDate": "2026-11-25",
       "engagements": [],
-      "eventName": null,
-      "id": "kassym-jomart-tokayev--2026-12-01--RUS",
+      "eventName": "Attended the AI Journey Conference.",
+      "id": "kassym-jomart-tokayev--2026-11-25--RUS",
       "officialId": "kassym-jomart-tokayev",
-      "purpose": "Tokayev is plan to attend the EAEU and informal CIS summit.",
+      "purpose": "Conversation with President of Kazakhstan Kassym-Jomart Tokayev",
       "sources": [
+        {
+          "label": "Kremlin (CC BY 4.0)",
+          "url": "http://en.kremlin.ru/events/president/news/81350"
+        },
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Kassym-Jomart_Tokayev"
         }
       ],
-      "startDate": "2026-12-01",
-      "statusHint": "planned",
-      "type": "summit"
+      "startDate": "2026-11-25",
+      "statusHint": null,
+      "type": "conference"
     },
     {
       "datePrecision": "day",
@@ -11990,6 +13677,60 @@
         }
       ],
       "startDate": "2026-12-14",
+      "statusHint": "planned",
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Saint Petersburg",
+        "coordinates": [
+          30.316666666,
+          59.95
+        ],
+        "countryCode": "RUS",
+        "region": "Europe"
+      },
+      "endDate": "2026-12-22",
+      "engagements": [],
+      "eventName": null,
+      "id": "kassym-jomart-tokayev--2026-12-21--RUS",
+      "officialId": "kassym-jomart-tokayev",
+      "purpose": "Tokayev is plan to attend the EAEU and informal CIS summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Kassym-Jomart_Tokayev"
+        }
+      ],
+      "startDate": "2026-12-21",
+      "statusHint": "planned",
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Baku",
+        "coordinates": [
+          49.835183333,
+          40.366655555
+        ],
+        "countryCode": "AZE",
+        "region": "Asia"
+      },
+      "endDate": "2027-06-24",
+      "engagements": [],
+      "eventName": null,
+      "id": "kassym-jomart-tokayev--2027-06-23--AZE",
+      "officialId": "kassym-jomart-tokayev",
+      "purpose": "Tokayev is scheduled to attend the 16th OIC summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Kassym-Jomart_Tokayev"
+        }
+      ],
+      "startDate": "2027-06-23",
       "statusHint": "planned",
       "type": "summit"
     },
@@ -14185,8 +15926,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -17957,8 +19698,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -19007,8 +20748,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -25739,8 +27480,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -26014,8 +27755,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",

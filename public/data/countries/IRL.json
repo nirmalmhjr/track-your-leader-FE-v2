@@ -193,7 +193,7 @@
       ],
       "countryCode": "IRL",
       "fullName": "Éamon de Valera",
-      "id": "eamon-de-valera",
+      "id": "eamon-de-valera-gbr",
       "party": "Fianna Fáil",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eamon_de_Valera_c_1922-30.jpg?width=160",
       "positions": [
@@ -202,7 +202,7 @@
             "head_of_state"
           ],
           "endDate": "1973-06-24",
-          "id": "eamon-de-valera-p1",
+          "id": "eamon-de-valera-gbr-p1",
           "ministry": null,
           "portfolio": null,
           "startDate": "1959-06-25",
@@ -213,7 +213,7 @@
             "party_leader"
           ],
           "endDate": "1959-06-23",
-          "id": "eamon-de-valera-p2",
+          "id": "eamon-de-valera-gbr-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "1926-03-23",
@@ -224,7 +224,7 @@
             "head_of_government"
           ],
           "endDate": "1959-06-23",
-          "id": "eamon-de-valera-p3",
+          "id": "eamon-de-valera-gbr-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "1957-03-20",
@@ -235,7 +235,7 @@
             "legislator"
           ],
           "endDate": "1959-06-23",
-          "id": "eamon-de-valera-p4",
+          "id": "eamon-de-valera-gbr-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "1957-03-20",
@@ -246,7 +246,7 @@
             "party_leader"
           ],
           "endDate": "1957-03-20",
-          "id": "eamon-de-valera-p5",
+          "id": "eamon-de-valera-gbr-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "1954-06-02",
@@ -257,7 +257,7 @@
             "legislator"
           ],
           "endDate": "1956-12-13",
-          "id": "eamon-de-valera-p6",
+          "id": "eamon-de-valera-gbr-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": "1954-06-02",
@@ -268,7 +268,7 @@
             "head_of_government"
           ],
           "endDate": "1954-06-02",
-          "id": "eamon-de-valera-p7",
+          "id": "eamon-de-valera-gbr-p7",
           "ministry": null,
           "portfolio": null,
           "startDate": "1951-06-13",
@@ -279,7 +279,7 @@
             "legislator"
           ],
           "endDate": "1954-04-23",
-          "id": "eamon-de-valera-p8",
+          "id": "eamon-de-valera-gbr-p8",
           "ministry": null,
           "portfolio": null,
           "startDate": "1951-06-13",
@@ -290,7 +290,7 @@
             "party_leader"
           ],
           "endDate": "1951-06-13",
-          "id": "eamon-de-valera-p9",
+          "id": "eamon-de-valera-gbr-p9",
           "ministry": null,
           "portfolio": null,
           "startDate": "1948-02-18",
@@ -301,7 +301,7 @@
             "legislator"
           ],
           "endDate": "1951-05-02",
-          "id": "eamon-de-valera-p10",
+          "id": "eamon-de-valera-gbr-p10",
           "ministry": null,
           "portfolio": null,
           "startDate": "1948-02-18",
@@ -312,7 +312,7 @@
             "minister"
           ],
           "endDate": "1948-02-18",
-          "id": "eamon-de-valera-p11",
+          "id": "eamon-de-valera-gbr-p11",
           "ministry": "Ministry of Foreign Affairs (Ireland)",
           "portfolio": "foreign_affairs",
           "startDate": "1932-03-09",
@@ -323,7 +323,7 @@
             "head_of_government"
           ],
           "endDate": "1948-02-18",
-          "id": "eamon-de-valera-p12",
+          "id": "eamon-de-valera-gbr-p12",
           "ministry": null,
           "portfolio": null,
           "startDate": "1937-12-29",
@@ -334,7 +334,7 @@
             "legislator"
           ],
           "endDate": "1947-12-11",
-          "id": "eamon-de-valera-p13",
+          "id": "eamon-de-valera-gbr-p13",
           "ministry": null,
           "portfolio": null,
           "startDate": "1944-06-09",
@@ -344,8 +344,9 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "GBR",
           "endDate": null,
-          "id": "eamon-de-valera-p14",
+          "id": "eamon-de-valera-gbr-p14",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -563,7 +564,7 @@
           "url": "https://en.wikipedia.org/wiki/Mary_McAleese"
         }
       ],
-      "summary": "Mary Patricia McAleese is an Irish activist lawyer, academic, author, and former politician who served as the president of Ireland from November 1997 to November 2011. McAleese was first elected as president in 1997, having received the nomination of Fianna Fáil.",
+      "summary": "Mary Patricia McAleese is an Irish activist lawyer, academic, author, and former politician who served as the president of Ireland from November 1997 to November 2011. McAleese was first elected president in 1997, having received the nomination of Fianna Fáil.",
       "wikidataId": "Q174662"
     },
     {
@@ -2178,7 +2179,7 @@
           "url": "https://en.wikipedia.org/wiki/Darragh_O'Brien"
         }
       ],
-      "summary": "Darragh O'Brien (born 8 July 1974) is an Irish Fianna Fáil politician who has served as Minister for Transport and Minister for Climate, Energy and the Environment since January 2025. He has been a Teachta Dála (TD) since 2016, and previously from 2007 to 2011, for the constituencies of Dublin Fingal East (since 2025), Dublin Fingal (2016 to 2024), and Dublin North (2007 to 2011).",
+      "summary": "Darragh O'Brien (born 8 July 1974) is an Irish Fianna Fáil politician who has served as government minister since 2020, as Minister for Housing, Local Government and Heritage from 2020 to 2025 and as Minister for Transport and Minister for Climate, Energy and the Environment since 2025. He has been a TD since 2016 for Dublin Fingal East (since 2024) and Dublin Fingal (2016 to 2024) and previously from 2007 to 2011 for Dublin North (2007 to 2011).",
       "wikidataId": "Q1166562"
     },
     {
@@ -2477,39 +2478,6 @@
       ],
       "summary": "Gerald Bartley (12 June 1898 – 18 April 1975) was an Irish Fianna Fáil politician who served as Minister for the Gaeltacht and Minister for Defence from 1959 to 1965. He was a TD for the Galway and Galway West constituencies from 1932 until his retirement in 1965.",
       "wikidataId": "Q1509799"
-    },
-    {
-      "aliases": [],
-      "countryCode": "IRL",
-      "fullName": "Harry Whelehan",
-      "id": "harry-whelehan",
-      "party": "Fianna Fáil",
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1994-11-11",
-          "id": "harry-whelehan-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1991-09-26",
-          "title": "Attorney General of Ireland"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q5673335"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Harry_Whelehan"
-        }
-      ],
-      "summary": "Harry Whelehan (born 17 February 1944) is a retired Irish judge and barrister who served as President of the High Court and a Judge of the High Court from 15 November 1994 to 17 November 1994, and Attorney General of Ireland from 1991 to 1994.",
-      "wikidataId": "Q5673335"
     },
     {
       "aliases": [],
@@ -5249,7 +5217,7 @@
           "url": "https://en.wikipedia.org/wiki/Peter_Burke_(politician)"
         }
       ],
-      "summary": "Peter Burke (born 22 October 1982) is an Irish Fine Gael politician who has served as Minister for Enterprise, Tourism and Employment since January 2025, having previously served as Minister for Enterprise, Trade and Employment from 2024 to 2025. He served in various junior ministries from 2020 to 2024.",
+      "summary": "Peter Burke (born 22 October 1982) is an Irish Fine Gael politician who has served as Minister for Enterprise, Tourism and Employment since 2025, and as Minister for Culture, Communications and Sport since 2026. He previously served as Minister for Enterprise, Trade and Employment from 2024 to 2025.",
       "wikidataId": "Q23006313"
     },
     {
@@ -5976,17 +5944,6 @@
           "endDate": null,
           "id": "alan-dillon-p1",
           "ministry": null,
-          "portfolio": "energy",
-          "startDate": "2025-01-29",
-          "title": "Minister of State at the Department of Energy and Climate Change"
-        },
-        {
-          "categories": [
-            "junior_minister"
-          ],
-          "endDate": null,
-          "id": "alan-dillon-p2",
-          "ministry": null,
           "portfolio": "trade",
           "startDate": "2025-01-29",
           "title": "Minister of State at the Department of Enterprise, Trade and Employment"
@@ -5996,7 +5953,7 @@
             "legislator"
           ],
           "endDate": null,
-          "id": "alan-dillon-p3",
+          "id": "alan-dillon-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "2024-11-29",
@@ -6007,7 +5964,7 @@
             "junior_minister"
           ],
           "endDate": "2025-01-23",
-          "id": "alan-dillon-p4",
+          "id": "alan-dillon-p3",
           "ministry": null,
           "portfolio": "culture",
           "startDate": "2024-04-10",
@@ -6018,11 +5975,23 @@
             "legislator"
           ],
           "endDate": "2024-11-08",
-          "id": "alan-dillon-p5",
+          "id": "alan-dillon-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2020-02-08",
           "title": "Teachta Dála"
+        },
+        {
+          "categories": [
+            "junior_minister"
+          ],
+          "countryCode": "GBR",
+          "endDate": null,
+          "id": "alan-dillon-p5",
+          "ministry": null,
+          "portfolio": "energy",
+          "startDate": "2025-01-29",
+          "title": "Minister of State at the Department of Energy and Climate Change"
         }
       ],
       "sources": [
@@ -9160,6 +9129,94 @@
       ],
       "summary": "Kevin Boland (15 October 1917 – 23 September 2001) was an Irish Fianna Fáil politician who served as Leader of Aontacht Éireann from 1971 to 1976, Minister for Social Welfare from 1961 to 1966 and 1969 to 1970, Minister for Local Government from 1966 to 1970 and Minister for Defence from 1957 to 1961. He served as a Teachta Dála (TD) from 1957 to 1970.",
       "wikidataId": "Q1740089"
+    },
+    {
+      "aliases": [],
+      "countryCode": "IRL",
+      "fullName": "Lucinda Creighton",
+      "id": "lucinda-creighton",
+      "party": "Fine Gael",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lucinda_Creighton_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "2016-05-14",
+          "id": "lucinda-creighton-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2015-03-13",
+          "title": "Leader of Renua Ireland"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2016-02-03",
+          "id": "lucinda-creighton-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2015-03-13",
+          "title": "Teachta Dála"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2015-03-13",
+          "id": "lucinda-creighton-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2013-07-11",
+          "title": "Teachta Dála"
+        },
+        {
+          "categories": [
+            "junior_minister"
+          ],
+          "endDate": "2013-07-11",
+          "id": "lucinda-creighton-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2011-03-10",
+          "title": "Minister of State for European Affairs"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2013-07-11",
+          "id": "lucinda-creighton-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2011-03-09",
+          "title": "Teachta Dála"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2011-02-01",
+          "id": "lucinda-creighton-p6",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2007-06-14",
+          "title": "Teachta Dála"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q3265837"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Lucinda_Creighton"
+        }
+      ],
+      "summary": "Lucinda Creighton (born 20 January 1980) is an Irish businesswoman and former politician, who served as Minister of State for European Affairs from 2011 to 2013. She was leader of Renua from its March 2015 foundation until May 2016, and served as a Teachta Dála (TD) representing Dublin South-East from 2007 to 2016.",
+      "wikidataId": "Q3265837"
     },
     {
       "aliases": [
@@ -13189,7 +13246,7 @@
           "url": "https://en.wikipedia.org/wiki/Desmond_O'Malley"
         }
       ],
-      "summary": "Desmond Joseph O'Malley (2 February 1939 – 21 July 2021) was an Irish politician who served as Minister for Industry and Commerce from 1977 to 1981 and 1989 to 1992, Leader of the Progressive Democrats from 1985 to 1993, Minister for Trade, Commerce and Tourism from March 1982 to October 1982, Minister for Justice from 1970 to 1973 and Government Chief Whip and Parliamentary Secretary to the Minister of Defence from 1969 to 1970. He served as a Teachta Dála (TD) for the Limerick East constituency from 1968 to 2002.",
+      "summary": "Desmond Joseph O'Malley (2 February 1939 – 21 July 2021) was an Irish politician who served as Minister for Industry and Commerce from 1977 to 1981 and 1989 to 1992, leader of the Progressive Democrats from 1985 to 1993, Minister for Trade, Commerce and Tourism from March 1982 to October 1982, Minister for Justice from 1970 to 1973 and Government Chief Whip and Parliamentary Secretary to the Minister of Defence from 1969 to 1970. He served as a TD for Limerick East from 1968 to 2002.",
       "wikidataId": "Q1200814"
     },
     {
@@ -16521,7 +16578,7 @@
           "url": "https://en.wikipedia.org/wiki/Gerry_Collins_(politician)"
         }
       ],
-      "summary": "James Gerard Collins (born 16 October 1938) is an Irish former Fianna Fáil politician who served as Minister for Foreign Affairs from March 1982 to December 1982 and 1989 to 1992, Minister for Justice from 1977 to 1981 and 1987 to 1989, Minister for Posts and Telegraphs from 1970 to 1973, and a Parliamentary Secretary from 1969 to 1970. He was a Member of the European Parliament (MEP) for the Munster constituency from 1994 to 2004.",
+      "summary": "James Gerard Collins (16 October 1938 – 1 November 2026) was an Irish Fianna Fáil politician who served as government minister in various governments between 1970 and 1992. He was a Member of the European Parliament (MEP) for Munster from 1994 to 2004 and a TD for Limerick West from 1967 to 1997.",
       "wikidataId": "Q446685"
     },
     {
@@ -21394,83 +21451,6 @@
       "wikidataId": "Q6660259"
     },
     {
-      "aliases": [],
-      "countryCode": "IRL",
-      "fullName": "Lucinda Creighton",
-      "id": "lucinda-creighton",
-      "party": "Fine Gael",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lucinda_Creighton_(cropped).jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2016-02-03",
-          "id": "lucinda-creighton-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2015-03-13",
-          "title": "Teachta Dála"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2015-03-13",
-          "id": "lucinda-creighton-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2013-07-11",
-          "title": "Teachta Dála"
-        },
-        {
-          "categories": [
-            "junior_minister"
-          ],
-          "endDate": "2013-07-11",
-          "id": "lucinda-creighton-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2011-03-10",
-          "title": "Minister of State for European Affairs"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2013-07-11",
-          "id": "lucinda-creighton-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2011-03-09",
-          "title": "Teachta Dála"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2011-02-01",
-          "id": "lucinda-creighton-p5",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2007-06-14",
-          "title": "Teachta Dála"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q3265837"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Lucinda_Creighton"
-        }
-      ],
-      "summary": "Lucinda Creighton (born 20 January 1980) is an Irish businesswoman and former politician, who served as Minister of State for European Affairs from 2011 to 2013. She was leader of Renua from its March 2015 foundation until May 2016, and served as a Teachta Dála (TD) representing Dublin South-East from 2007 to 2016.",
-      "wikidataId": "Q3265837"
-    },
-    {
       "aliases": [
         "Maire Geoghegan-Quinn"
       ],
@@ -22079,6 +22059,17 @@
           "portfolio": null,
           "startDate": "1977-10-27",
           "title": "Senator of Ireland"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "1981-01-01",
+          "id": "mary-harney-p16",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1979-01-01",
+          "title": "Dublin County councilmember"
         }
       ],
       "sources": [
@@ -25573,7 +25564,7 @@
       "fullName": "Oliver J. Flanagan",
       "id": "oliver-j-flanagan",
       "party": "Fine Gael",
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Oliver_J._Flanagan%2C_1948.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -25740,7 +25731,7 @@
           "url": "https://en.wikipedia.org/wiki/Oliver_J._Flanagan"
         }
       ],
-      "summary": "Oliver James Flanagan (22 May 1920 – 26 April 1987) was an Irish Fine Gael politician who served as Minister for Defence from 1976 to 1977 and as a Parliamentary Secretary from 1954 to 1957 and from 1975 to 1976. He served as a Teachta Dála (TD) for the Laois-Offaly constituency from 1943 to 1987.",
+      "summary": "Oliver James Flanagan (22 May 1920 – 26 April 1987) was an Irish Fine Gael politician who served as Minister for Defence from 1976 to 1977 and as a Parliamentary Secretary from 1954 to 1957 and from 1975 to 1976. He represented the Laois–Offaly constituency as a Teachta Dála (TD) from 1943 to 1987, one of the longest periods of continuous service in the history of Dáil Éireann.",
       "wikidataId": "Q1347603"
     },
     {
@@ -27048,7 +27039,7 @@
       "fullName": "Patrick McGilligan",
       "id": "patrick-mcgilligan",
       "party": "Fine Gael",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Patrick_McGilligan_1925_(cropped).jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Patrick_McGilligan%2C_circa_1948.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -28885,6 +28876,142 @@
       "wikidataId": "Q16980123"
     },
     {
+      "aliases": [
+        "Roisin Shortall",
+        "Róisín Ní Shoirtéil"
+      ],
+      "countryCode": "IRL",
+      "fullName": "Róisín Shortall",
+      "id": "roisin-shortall",
+      "party": "Social Democrats",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/R%C3%B3is%C3%ADn_Shortall_2020.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2024-11-08",
+          "id": "roisin-shortall-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2020-02-08",
+          "title": "Teachta Dála"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2020-01-14",
+          "id": "roisin-shortall-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2016-03-10",
+          "title": "Teachta Dála"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2016-02-03",
+          "id": "roisin-shortall-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2015-07-15",
+          "title": "Teachta Dála"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2015-07-15",
+          "id": "roisin-shortall-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2012-09-26",
+          "title": "Teachta Dála"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2012-09-26",
+          "id": "roisin-shortall-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2011-03-09",
+          "title": "Teachta Dála"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2011-02-01",
+          "id": "roisin-shortall-p6",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2007-06-14",
+          "title": "Teachta Dála"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2007-04-26",
+          "id": "roisin-shortall-p7",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2002-06-06",
+          "title": "Teachta Dála"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2002-04-25",
+          "id": "roisin-shortall-p8",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1997-06-26",
+          "title": "Teachta Dála"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1997-05-15",
+          "id": "roisin-shortall-p9",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1992-12-14",
+          "title": "Teachta Dála"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "roisin-shortall-p10",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Ministers of State of the 31st Dáil",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q3777482"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/R%C3%B3is%C3%ADn_Shortall"
+        }
+      ],
+      "summary": "Róisín Shortall (born 25 April 1954) is an Irish former Social Democrats politician who served as a Teachta Dála (TD) for the Dublin North-West constituency from 1992 to 2024. She was previously founding joint leader of the Social Democrats from 2015 to 2023 and served as Minister of State for Primary Care from 2011 to 2012.",
+      "wikidataId": "Q3777482"
+    },
+    {
       "aliases": [],
       "countryCode": "IRL",
       "fullName": "Rory O'Hanlon",
@@ -30260,7 +30387,7 @@
           "url": "https://en.wikipedia.org/wiki/Se%C3%A1n_Lemass"
         }
       ],
-      "summary": "Seán Francis Lemass was an Irish Fianna Fáil politician who served as Taoiseach and Leader of Fianna Fáil from 1959 to 1966. He also served as Tánaiste from 1957 to 1959, 1951 to 1954 and 1945 to 1948, Minister for Industry and Commerce from 1957 to 1959, 1951 to 1954, 1945 to 1949 and 1932 to 1939 and Minister for Supplies from 1939 to 1945.",
+      "summary": "Seán Francis Lemass was an Irish Fianna Fáil politician who served as Taoiseach and Leader of Fianna Fáil from 1959 to 1966. He also served as Tánaiste from 1957 to 1959, 1951 to 1954 and 1945 to 1948, Minister for Industry and Commerce from 1957 to 1959, 1951 to 1954, 1941 to 1948 and 1932 to 1939, and Minister for Supplies from 1939 to 1945.",
       "wikidataId": "Q467680"
     },
     {
@@ -31782,7 +31909,7 @@
           "url": "https://en.wikipedia.org/wiki/Tony_Killeen"
         }
       ],
-      "summary": "Anthony Killeen (born 9 June 1952) is an Irish former Fianna Fáil politician who served Minister for Defence from 2010 to 2011, Minister of State for Fisheries and Forestry from 2008 to 2010, Minister of State at the Department of the Environment, Heritage and Local Government and at the Department of Communications, Energy and Natural Resources from 2007 to 2008 and Minister of State for Labour Affairs from 2004 to 2007. He served as a Teachta Dála (TD) for the Clare constituency from 1992 to 2011.",
+      "summary": "Anthony Killeen (born 9 June 1952) is an Irish former Fianna Fáil politician who served as Minister for Defence from 2010 to 2011, Minister of State for Fisheries and Forestry from 2008 to 2010, Minister of State at the Department of the Environment, Heritage and Local Government and at the Department of Communications, Energy and Natural Resources from 2007 to 2008 and Minister of State for Labour Affairs from 2004 to 2007. He served as a Teachta Dála (TD) for the Clare constituency from 1992 to 2011.",
       "wikidataId": "Q2442673"
     },
     {
@@ -32343,6 +32470,128 @@
       "wikidataId": "Q1390670"
     },
     {
+      "aliases": [],
+      "countryCode": "IRL",
+      "fullName": "Willie Penrose",
+      "id": "willie-penrose",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Willie_Penrose_2005_cropped.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2020-01-14",
+          "id": "willie-penrose-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2016-03-10",
+          "title": "Teachta Dála"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2016-03-03",
+          "id": "willie-penrose-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2013-10-07",
+          "title": "Teachta Dála"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2013-10-07",
+          "id": "willie-penrose-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2011-11-15",
+          "title": "Teachta Dála"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2011-11-15",
+          "id": "willie-penrose-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2011-03-09",
+          "title": "Teachta Dála"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2011-02-01",
+          "id": "willie-penrose-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2007-06-14",
+          "title": "Teachta Dála"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2007-04-26",
+          "id": "willie-penrose-p6",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2002-06-06",
+          "title": "Teachta Dála"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2002-04-25",
+          "id": "willie-penrose-p7",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1997-06-26",
+          "title": "Teachta Dála"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1997-05-15",
+          "id": "willie-penrose-p8",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1992-12-14",
+          "title": "Teachta Dála"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "willie-penrose-p9",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Ministers of State of the 31st Dáil",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q5277023"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Willie_Penrose"
+        }
+      ],
+      "summary": "Willie Penrose (born 1 August 1956) is an Irish former Labour Party politician who served as Chairman of the Labour Parliamentary Party from 2016 to 2020 and a Minister of State from March 2011 to November 2011. He served as a Teachta Dála (TD) from 1992 to 2020.",
+      "wikidataId": "Q5277023"
+    },
+    {
       "aliases": [
         "Aindrias O Caoimh",
         "Andreas O'Keefe"
@@ -32366,10 +32615,21 @@
         },
         {
           "categories": [
+            "judiciary"
+          ],
+          "endDate": "1975-02-02",
+          "id": "aindrias-o-caoimh-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1966-05-11",
+          "title": "President of the High Court"
+        },
+        {
+          "categories": [
             "minister"
           ],
           "endDate": "1965-03-15",
-          "id": "aindrias-o-caoimh-p2",
+          "id": "aindrias-o-caoimh-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "1957-03-20",
@@ -32380,7 +32640,7 @@
             "minister"
           ],
           "endDate": "1954-06-02",
-          "id": "aindrias-o-caoimh-p3",
+          "id": "aindrias-o-caoimh-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "1954-01-30",
@@ -32470,8 +32730,19 @@
           "categories": [
             "judiciary"
           ],
-          "endDate": "1998-09-03",
+          "endDate": "1998-10-12",
           "id": "declan-costello-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1995-08-01",
+          "title": "President of the High Court"
+        },
+        {
+          "categories": [
+            "judiciary"
+          ],
+          "endDate": "1998-09-03",
+          "id": "declan-costello-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "1977-06-01",
@@ -32482,7 +32753,7 @@
             "legislator"
           ],
           "endDate": "1977-05-25",
-          "id": "declan-costello-p2",
+          "id": "declan-costello-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "1973-03-14",
@@ -32493,7 +32764,7 @@
             "minister"
           ],
           "endDate": "1977-05-19",
-          "id": "declan-costello-p3",
+          "id": "declan-costello-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "1973-03-15",
@@ -32504,7 +32775,7 @@
             "legislator"
           ],
           "endDate": "1969-05-21",
-          "id": "declan-costello-p4",
+          "id": "declan-costello-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "1965-04-21",
@@ -32515,7 +32786,7 @@
             "legislator"
           ],
           "endDate": "1965-03-11",
-          "id": "declan-costello-p5",
+          "id": "declan-costello-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": "1961-10-11",
@@ -32526,7 +32797,7 @@
             "legislator"
           ],
           "endDate": "1961-09-01",
-          "id": "declan-costello-p6",
+          "id": "declan-costello-p7",
           "ministry": null,
           "portfolio": null,
           "startDate": "1957-03-20",
@@ -32537,7 +32808,7 @@
             "legislator"
           ],
           "endDate": "1956-12-13",
-          "id": "declan-costello-p7",
+          "id": "declan-costello-p8",
           "ministry": null,
           "portfolio": null,
           "startDate": "1954-06-02",
@@ -32548,7 +32819,7 @@
             "legislator"
           ],
           "endDate": "1954-04-23",
-          "id": "declan-costello-p8",
+          "id": "declan-costello-p9",
           "ministry": null,
           "portfolio": null,
           "startDate": "1951-06-13",
@@ -32567,6 +32838,50 @@
       ],
       "summary": "Declan Costello (1 August 1926 – 6 June 2011) was an Irish judge, barrister and Fine Gael politician who served as President of the High Court from 1995 to 1998, a Judge of the High Court from 1977 to 1998 and Attorney General of Ireland from 1973 to 1977. He also served as a Teachta Dála (TD) for the Dublin North-West constituency from 1951 to 1969 and for the Dublin South-West constituency from 1973 to 1977.",
       "wikidataId": "Q5249331"
+    },
+    {
+      "aliases": [],
+      "countryCode": "IRL",
+      "fullName": "Harry Whelehan",
+      "id": "harry-whelehan",
+      "party": "Fianna Fáil",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "judiciary"
+          ],
+          "endDate": "1994-11-17",
+          "id": "harry-whelehan-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1994-11-15",
+          "title": "President of the High Court"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1994-11-11",
+          "id": "harry-whelehan-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1991-09-26",
+          "title": "Attorney General of Ireland"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q5673335"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Harry_Whelehan"
+        }
+      ],
+      "summary": "Harry Whelehan (born 17 February 1944) is a retired Irish judge and barrister who served as President of the High Court and a Judge of the High Court from 15 November 1994 to 17 November 1994, and Attorney General of Ireland from 1991 to 1994.",
+      "wikidataId": "Q5673335"
     },
     {
       "aliases": [
@@ -38000,8 +38315,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -40232,8 +40547,8 @@
       "endDate": "1963-11-25",
       "engagements": [],
       "eventName": "Attended funeral of President Kennedy.",
-      "id": "eamon-de-valera--1963-11-24--USA",
-      "officialId": "eamon-de-valera",
+      "id": "eamon-de-valera-gbr--1963-11-24--USA",
+      "officialId": "eamon-de-valera-gbr",
       "purpose": "Attended funeral of President Kennedy.",
       "sources": [
         {
@@ -40264,8 +40579,8 @@
       "endDate": "1964-12-31",
       "engagements": [],
       "eventName": null,
-      "id": "eamon-de-valera--1964-01-01--CAN",
-      "officialId": "eamon-de-valera",
+      "id": "eamon-de-valera-gbr--1964-01-01--CAN",
+      "officialId": "eamon-de-valera-gbr",
       "purpose": "Visit to Canada",
       "sources": [
         {
@@ -40292,8 +40607,8 @@
       "endDate": "1964-05-30",
       "engagements": [],
       "eventName": "Addressed U.S. Congress",
-      "id": "eamon-de-valera--1964-05-27--USA",
-      "officialId": "eamon-de-valera",
+      "id": "eamon-de-valera-gbr--1964-05-27--USA",
+      "officialId": "eamon-de-valera-gbr",
       "purpose": "Official visit. Addressed U.S. Congress May 28. In U.S. May 26–30, visited Williamsburg (Virginia) and New York City.",
       "sources": [
         {
@@ -41883,8 +42198,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -47174,10 +47489,6 @@
       "purpose": "Visit to Ukraine",
       "sources": [
         {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Ireland%E2%80%93Ukraine_relations"
-        },
-        {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
@@ -48529,7 +48840,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://sv.wikipedia.org/wiki/Lista_%C3%B6ver_statsbes%C3%B6k_av_Carl_XVI_Gustaf_av_Sverige"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Carl_XVI_Gustaf"
         }
       ],
       "startDate": "1997-04-15",
@@ -50809,34 +51120,6 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Dublin",
-        "coordinates": [
-          -6.260277777,
-          53.349722222
-        ],
-        "countryCode": "IRL",
-        "precision": "country",
-        "region": "Europe"
-      },
-      "endDate": "2025-02-27",
-      "engagements": [],
-      "eventName": null,
-      "id": "micheal-martin--2025-02-27--IRL",
-      "officialId": "micheal-martin",
-      "purpose": "Visit to Ireland",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Ireland%E2%80%93Ukraine_relations"
-        }
-      ],
-      "startDate": "2025-02-27",
-      "statusHint": null,
-      "type": "other"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
         "city": "Liverpool",
         "coordinates": [
           -2.991666666,
@@ -52029,56 +52312,30 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Budapest",
+        "city": "Brussels",
         "coordinates": [
-          19.040833333,
-          47.498333333
+          4.351666666,
+          50.846666666
         ],
-        "countryCode": "HUN",
+        "countryCode": "BEL",
+        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2026-10-23",
+      "endDate": "2026-10-16",
       "engagements": [],
       "eventName": null,
-      "id": "micheal-martin--2026-10-22--HUN",
+      "id": "micheal-martin--2026-10-15--BEL",
       "officialId": "micheal-martin",
-      "purpose": "Martin is expected to attend the 70th Anniversary Commemoration Ceremony Hungarian Revolution of 1956.",
+      "purpose": "Martin attended the European Council.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Miche%C3%A1l_Martin"
         }
       ],
-      "startDate": "2026-10-22",
-      "statusHint": "planned",
+      "startDate": "2026-10-15",
+      "statusHint": null,
       "type": "other"
-    },
-    {
-      "datePrecision": "month",
-      "destination": {
-        "city": "Antalya",
-        "coordinates": [
-          30.69556,
-          36.90812
-        ],
-        "countryCode": "TUR",
-        "region": "Asia"
-      },
-      "endDate": "2026-11-30",
-      "engagements": [],
-      "eventName": null,
-      "id": "micheal-martin--2026-11-01--TUR",
-      "officialId": "micheal-martin",
-      "purpose": "Martin is scheduled to attend the 2026 United Nations Climate Change Conference.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Miche%C3%A1l_Martin"
-        }
-      ],
-      "startDate": "2026-11-01",
-      "statusHint": "planned",
-      "type": "conference"
     },
     {
       "datePrecision": "day",
@@ -52106,6 +52363,60 @@
       "startDate": "2026-12-14",
       "statusHint": "planned",
       "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Budapest",
+        "coordinates": [
+          19.040833333,
+          47.498333333
+        ],
+        "countryCode": "HUN",
+        "region": "Europe"
+      },
+      "endDate": "2027-10-23",
+      "engagements": [],
+      "eventName": null,
+      "id": "micheal-martin--2027-10-22--HUN",
+      "officialId": "micheal-martin",
+      "purpose": "Martin is expected to attend the 70th Anniversary Commemoration Ceremony Hungarian Revolution of 1956.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Miche%C3%A1l_Martin"
+        }
+      ],
+      "startDate": "2027-10-22",
+      "statusHint": "planned",
+      "type": "other"
+    },
+    {
+      "datePrecision": "month",
+      "destination": {
+        "city": "Antalya",
+        "coordinates": [
+          30.69556,
+          36.90812
+        ],
+        "countryCode": "TUR",
+        "region": "Asia"
+      },
+      "endDate": "2027-11-30",
+      "engagements": [],
+      "eventName": null,
+      "id": "micheal-martin--2027-11-01--TUR",
+      "officialId": "micheal-martin",
+      "purpose": "Martin is scheduled to attend the 2026 United Nations Climate Change Conference.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Miche%C3%A1l_Martin"
+        }
+      ],
+      "startDate": "2027-11-01",
+      "statusHint": "planned",
+      "type": "conference"
     },
     {
       "datePrecision": "year",
@@ -52477,34 +52788,6 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Kyiv",
-        "coordinates": [
-          30.5234,
-          50.4501
-        ],
-        "countryCode": "UKR",
-        "precision": "country",
-        "region": "Europe"
-      },
-      "endDate": "2022-04-14",
-      "engagements": [],
-      "eventName": null,
-      "id": "simon-coveney--2022-04-12--UKR",
-      "officialId": "simon-coveney",
-      "purpose": "Visit to Ukraine",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Ireland%E2%80%93Ukraine_relations"
-        }
-      ],
-      "startDate": "2022-04-12",
-      "statusHint": null,
-      "type": "other"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
         "city": "Brussels",
         "coordinates": [
           4.351666666,
@@ -52688,34 +52971,6 @@
       "startDate": "2024-06-27",
       "statusHint": null,
       "type": "summit"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
-        "city": "Dublin",
-        "coordinates": [
-          -6.260277777,
-          53.349722222
-        ],
-        "countryCode": "IRL",
-        "precision": "country",
-        "region": "Europe"
-      },
-      "endDate": "2024-07-13",
-      "engagements": [],
-      "eventName": null,
-      "id": "simon-harris--2024-07-13--IRL",
-      "officialId": "simon-harris",
-      "purpose": "Visit to Ireland",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Ireland%E2%80%93Ukraine_relations"
-        }
-      ],
-      "startDate": "2024-07-13",
-      "statusHint": null,
-      "type": "state_visit"
     },
     {
       "datePrecision": "day",
@@ -52939,7 +53194,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_United_States%3A_Europe"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Simon_Harris"
         },
         {
           "label": "COLT dataset",

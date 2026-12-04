@@ -20,7 +20,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": null,
-          "title": "President of Nicaragua",
+          "title": "Presidency of Nicaragua",
           "undated": true
         }
       ],
@@ -58,7 +58,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "1974-12-01",
-          "title": "President of Nicaragua"
+          "title": "Presidency of Nicaragua"
         },
         {
           "categories": [
@@ -70,7 +70,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "1967-05-01",
-          "title": "President of Nicaragua"
+          "title": "Presidency of Nicaragua"
         }
       ],
       "sources": [
@@ -106,7 +106,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "1950-05-07",
-          "title": "President of Nicaragua"
+          "title": "Presidency of Nicaragua"
         },
         {
           "categories": [
@@ -118,7 +118,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "1937-01-01",
-          "title": "President of Nicaragua"
+          "title": "Presidency of Nicaragua"
         }
       ],
       "sources": [
@@ -154,7 +154,18 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "1997-01-10",
-          "title": "President of Nicaragua"
+          "title": "Presidency of Nicaragua"
+        },
+        {
+          "categories": [
+            "local_leader"
+          ],
+          "endDate": "1995-01-01",
+          "id": "arnoldo-aleman-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1990-01-01",
+          "title": "Mayor of Managua"
         }
       ],
       "sources": [
@@ -167,7 +178,7 @@
           "url": "https://en.wikipedia.org/wiki/Arnoldo_Alem%C3%A1n"
         }
       ],
-      "summary": "José Arnoldo Alemán Lacayo (born January 23, 1946) is a Nicaraguan politician who served as the 60th president of Nicaragua from January 10, 1997 to January 10, 2002. His tenure as president was marked by corruption and attempts to centralize power.",
+      "summary": "José Arnoldo Alemán Lacayo (born 23 January 1946) is a Nicaraguan politician who served as the president of Nicaragua from 10 January 1997 to 10 January 2002. His tenure as president was marked by corruption and attempts to centralize power.",
       "wikidataId": "Q356647"
     },
     {
@@ -190,7 +201,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "1947-05-26",
-          "title": "President of Nicaragua"
+          "title": "Presidency of Nicaragua"
         }
       ],
       "sources": [
@@ -225,7 +236,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": null,
-          "title": "President of Nicaragua",
+          "title": "Presidency of Nicaragua",
           "undated": true
         }
       ],
@@ -256,7 +267,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "2002-01-10",
-          "title": "President of Nicaragua"
+          "title": "Presidency of Nicaragua"
         },
         {
           "categories": [
@@ -280,7 +291,7 @@
           "url": "https://en.wikipedia.org/wiki/Enrique_Bola%C3%B1os"
         }
       ],
-      "summary": "Enrique José Bolaños Geyer was a Nicaraguan politician who served as the last democratic president of Nicaragua from January 10, 2002 to January 10, 2007. From January 10, 1997 to October 24, 2000, Bolaños served as vice president under Arnoldo Alemán (1997-2002).",
+      "summary": "Enrique José Bolaños Geyer was a Nicaraguan politician who served as the president of Nicaragua from 10 January 2002 to 10 January 2007. From 1997 to 2002, Bolaños served as vice president under Arnoldo Alemán.",
       "wikidataId": "Q311355"
     },
     {
@@ -300,7 +311,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": null,
-          "title": "President of Nicaragua",
+          "title": "Presidency of Nicaragua",
           "undated": true
         }
       ],
@@ -335,7 +346,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "1979-07-17",
-          "title": "President of Nicaragua"
+          "title": "Presidency of Nicaragua"
         }
       ],
       "sources": [
@@ -369,7 +380,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "1947-05-01",
-          "title": "President of Nicaragua"
+          "title": "Presidency of Nicaragua"
         }
       ],
       "sources": [
@@ -403,7 +414,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "1966-08-04",
-          "title": "President of Nicaragua"
+          "title": "Presidency of Nicaragua"
         }
       ],
       "sources": [
@@ -439,7 +450,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "1956-09-29",
-          "title": "President of Nicaragua"
+          "title": "Presidency of Nicaragua"
         }
       ],
       "sources": [
@@ -473,7 +484,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "1950-05-06",
-          "title": "President of Nicaragua"
+          "title": "Presidency of Nicaragua"
         },
         {
           "categories": [
@@ -518,7 +529,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": null,
-          "title": "President of Nicaragua",
+          "title": "Presidency of Nicaragua",
           "undated": true
         }
       ],
@@ -553,7 +564,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "1966-08-03",
-          "title": "President of Nicaragua"
+          "title": "Presidency of Nicaragua"
         }
       ],
       "sources": [
@@ -590,7 +601,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "1963-05-01",
-          "title": "President of Nicaragua"
+          "title": "Presidency of Nicaragua"
         }
       ],
       "sources": [
@@ -625,7 +636,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": null,
-          "title": "President of Nicaragua",
+          "title": "Presidency of Nicaragua",
           "undated": true
         }
       ],
@@ -657,7 +668,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": null,
-          "title": "President of Nicaragua",
+          "title": "Presidency of Nicaragua",
           "undated": true
         }
       ],
@@ -696,7 +707,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "2025-02-18",
-          "title": "President of Nicaragua"
+          "title": "Presidency of Nicaragua"
         },
         {
           "categories": [
@@ -706,7 +717,7 @@
           "id": "rosario-murillo-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2025-02-18",
+          "startDate": null,
           "title": "Co-President"
         },
         {
@@ -724,11 +735,11 @@
           "categories": [
             "legislator"
           ],
-          "endDate": "1990-01-01",
+          "endDate": "1990-04-24",
           "id": "rosario-murillo-p4",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1984-01-01",
+          "startDate": "1985-01-09",
           "title": "Member of the National Assembly of Nicaragua"
         }
       ],
@@ -746,7 +757,7 @@
           "url": "https://en.wikipedia.org/wiki/Rosario_Murillo"
         }
       ],
-      "summary": "Rosario María Murillo Zambrana is a Nicaraguan politician and poet who has been Co-president of Nicaragua alongside her husband, Daniel Ortega, since February 2025. Before this, she served as Vice-President of Nicaragua, the country's second-highest office, from 2017 to 2025, as First Lady of Nicaragua from 2007 to 2025 and from 1985 to 1990, she had been the wife of President Ortega.",
+      "summary": "Rosario María Murillo Zambrana is a Nicaraguan politician and poet who has been Co-President of Nicaragua alongside her husband, Daniel Ortega, since February 2025. Before this, she served as Vice-President of Nicaragua, the country's second-highest office, from 2017 to 2025, as First Lady of Nicaragua from 2007 to 2025 and from 1985 to 1990, she had been the wife of President Ortega.",
       "wikidataId": "Q3034382"
     },
     {
@@ -769,7 +780,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "1947-08-15",
-          "title": "President of Nicaragua"
+          "title": "Presidency of Nicaragua"
         }
       ],
       "sources": [
@@ -787,11 +798,13 @@
     },
     {
       "aliases": [
+        "Violeta Barrios Torres",
+        "Violeta Barrios Torres Sacasa Hurtado",
         "Violeta Barrios Torres de Chamorro",
-        "Violeta Barrios de Chamorro"
+        "Violeta Chamorro"
       ],
       "countryCode": "NIC",
-      "fullName": "Violeta Chamorro",
+      "fullName": "Violeta Barrios de Chamorro",
       "id": "violeta-chamorro",
       "party": "National Opposition Union",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Violeta_Chamorro_1993.jpg?width=160",
@@ -806,7 +819,19 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "1990-04-25",
-          "title": "President of Nicaragua"
+          "title": "Presidency of Nicaragua"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "violeta-chamorro-p2",
+          "ministry": "Ministry of Defence",
+          "portfolio": "defence",
+          "startDate": null,
+          "title": "Minister of Defence",
+          "undated": true
         }
       ],
       "sources": [
@@ -839,7 +864,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": null,
-          "title": "President of Nicaragua",
+          "title": "Presidency of Nicaragua",
           "undated": true
         }
       ],
@@ -1004,6 +1029,55 @@
       ],
       "summary": "Leopoldo Navarro Bermúdez (October 22, 1917 – October 25, 2014) was the Vice President of Nicaragua, in the administration of president Arnoldo Alemán.",
       "wikidataId": "Q96007379"
+    },
+    {
+      "aliases": [
+        "Sergio Ramirez",
+        "Sergio Ramirez Mercado",
+        "Sergio Ramírez Mercado"
+      ],
+      "countryCode": "NIC",
+      "fullName": "Sergio Ramírez",
+      "id": "sergio-ramirez",
+      "party": "Democratic Renewal Union",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ramirez%2C_Sergio.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "1990-01-01",
+          "id": "sergio-ramirez-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1985-01-01",
+          "title": "Vice President of Nicaragua"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "sergio-ramirez-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1990-01-01",
+          "title": "Member of the National Assembly of Nicaragua",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1358652"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sergio_Ram%C3%ADrez"
+        }
+      ],
+      "summary": "Sergio Ramírez Mercado (born 5 August 1942) is a Nicaraguan writer and intellectual who was a key figure in 1979 revolution, served in the leftist Government Junta of National Reconstruction and as vice president of the country 1985–1990 under the presidency of Daniel Ortega. He has been described as Nicaragua's \"best-known living writer\".",
+      "wikidataId": "Q1358652"
     },
     {
       "aliases": [],
@@ -1591,6 +1665,39 @@
     {
       "aliases": [],
       "countryCode": "NIC",
+      "fullName": "Humberto Ortega",
+      "id": "humberto-ortega",
+      "party": "Sandinista National Liberation Front",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Humberto_Ortega_2005.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1990-04-25",
+          "id": "humberto-ortega-p1",
+          "ministry": "Ministry of Defence",
+          "portfolio": "defence",
+          "startDate": "1979-12-01",
+          "title": "Minister of Defence"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4337101"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Humberto_Ortega"
+        }
+      ],
+      "summary": "Humberto Ortega Saavedra (10 January 1947 – 30 September 2024) was a Nicaraguan revolutionary, military leader, writer and businessman. One of the nine members of the National Directorate of the Sandinista National Liberation Front (FSLN), he co-founded the Tercerista tendency faction within the FSLN and was the \"major theorist\" of the urban insurrection strategy that toppled the Somoza family dictatorship.",
+      "wikidataId": "Q4337101"
+    },
+    {
+      "aliases": [],
+      "countryCode": "NIC",
       "fullName": "Indiana Raquel Fuentes Ramirez",
       "id": "indiana-raquel-fuentes-ramirez",
       "party": null,
@@ -1771,7 +1878,11 @@
       "wikidataId": "Q108454830"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Amadeo Santana",
+        "Amadeo Santana Rodríguez",
+        "José Amadeo Santana"
+      ],
       "countryCode": "NIC",
       "fullName": "José Amadeo Santana Rodríguez",
       "id": "jose-amadeo-santana-rodriguez",
@@ -1786,7 +1897,7 @@
           "id": "jose-amadeo-santana-rodriguez-p1",
           "ministry": "Ministry of Transport and Infrastructure of Nicaragua",
           "portfolio": "transport",
-          "startDate": "2017-04-06",
+          "startDate": "2017-04-07",
           "title": "Minister of Transport and Infrastructure of Nicaragua"
         }
       ],
@@ -1796,7 +1907,7 @@
           "url": "https://www.wikidata.org/wiki/Q114755852"
         }
       ],
-      "summary": "Nicaraguan politician.",
+      "summary": "Nicaraguan civil engineer and politician, Minister of Transport and Infrastructure in 2017.",
       "wikidataId": "Q114755852"
     },
     {
@@ -2275,10 +2386,15 @@
     {
       "aliases": [
         "Gen. (Retd) Óscar Salvador Mojica Obregón",
-        "Oscar Salvador Mojica Obregón"
+        "Oscar Mojica",
+        "Oscar Mojica Obregon",
+        "Oscar Salvador Mojica Obregon",
+        "Oscar Salvador Mojica Obregón",
+        "Óscar Mojica",
+        "Óscar Mojica Obregón"
       ],
       "countryCode": "NIC",
-      "fullName": "Oscar Mojica",
+      "fullName": "Óscar Salvador Mojica Obregón",
       "id": "oscar-mojica",
       "party": null,
       "photoUrl": null,
@@ -2293,34 +2409,16 @@
           "portfolio": "transport",
           "startDate": "2017-08-18",
           "title": "Minister of Transport and Infrastructure of Nicaragua"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q114755818"
-        }
-      ],
-      "summary": "Nicaraguan politician.",
-      "wikidataId": "Q114755818"
-    },
-    {
-      "aliases": [],
-      "countryCode": "NIC",
-      "fullName": "Oscar Mojica Obregon",
-      "id": "oscar-mojica-obregon",
-      "party": null,
-      "photoUrl": null,
-      "positions": [
+        },
         {
           "categories": [
             "minister"
           ],
           "endDate": null,
-          "id": "oscar-mojica-obregon-p1",
+          "id": "oscar-mojica-p2",
           "ministry": "Ministry of Transportation and Infrastructure",
           "portfolio": "transport",
-          "startDate": null,
+          "startDate": "2017-08-18",
           "title": "Minister of Transportation and Infrastructure"
         }
       ],
@@ -2330,8 +2428,8 @@
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/nicaragua/"
         }
       ],
-      "summary": "",
-      "wikidataId": null
+      "summary": "Nicaraguan retired major general and minister of transport and infrastructure.",
+      "wikidataId": "Q114755818"
     },
     {
       "aliases": [],
@@ -2664,7 +2762,7 @@
           "id": "daniel-ortega-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2025-02-18",
+          "startDate": null,
           "title": "Co-President"
         },
         {
@@ -2677,7 +2775,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "2007-01-10",
-          "title": "President of Nicaragua"
+          "title": "Presidency of Nicaragua"
         },
         {
           "categories": [
@@ -2689,7 +2787,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "1985-01-10",
-          "title": "President of Nicaragua"
+          "title": "Presidency of Nicaragua"
         }
       ],
       "sources": [
@@ -2706,7 +2804,7 @@
           "url": "https://en.wikipedia.org/wiki/Daniel_Ortega"
         }
       ],
-      "summary": "José Daniel Ortega Saavedra is a Nicaraguan politician, revolutionary, and former guerrilla fighter who, under various titles, has been the leader of Nicaragua since 2007 and previously from 1979 to 1990. He first came to power as the coordinator of the Junta of National Reconstruction from 1979 to 1985, and then served as president of Nicaragua from 1985 until 1990.",
+      "summary": "José Daniel Ortega Saavedra is a Nicaraguan politician, revolutionary, and former guerrilla fighter who, under various titles, has been the leader of Nicaragua since 2007 and previously from 1981 to 1990. He first came to power as the coordinator of the Junta of National Reconstruction from 1979 to 1985, and then served as president of Nicaragua from 1985 until 1990.",
       "wikidataId": "Q57402"
     },
     {
@@ -2946,56 +3044,6 @@
       ],
       "summary": "",
       "wikidataId": null
-    },
-    {
-      "aliases": [
-        "Sergio Ramirez",
-        "Sergio Ramirez Mercado",
-        "Sergio Ramírez Mercado"
-      ],
-      "countryCode": "NIC",
-      "fullName": "Sergio Ramírez",
-      "id": "sergio-ramirez",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ramirez%2C_Sergio.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "sergio-ramirez-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the National Assembly of Nicaragua",
-          "undated": true
-        },
-        {
-          "categories": [
-            "deputy_leader"
-          ],
-          "endDate": null,
-          "id": "sergio-ramirez-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Vice President of Nicaragua",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q1358652"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Sergio_Ram%C3%ADrez"
-        }
-      ],
-      "summary": "Sergio Ramírez Mercado (born 5 August 1942) is a Nicaraguan writer and intellectual who was a key figure in 1979 revolution, served in the leftist Government Junta of National Reconstruction and as vice president of the country 1985–1990 under the presidency of Daniel Ortega. He has been described as Nicaragua's \"best-known living writer\".",
-      "wikidataId": "Q1358652"
     }
   ],
   "trips": [

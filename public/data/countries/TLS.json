@@ -214,7 +214,7 @@
           "url": "https://en.wikipedia.org/wiki/Mari_Alkatiri"
         }
       ],
-      "summary": "Mari bin Amude Alkatiri is a Timorese politician. He was Prime Minister of East Timor from May 2002 until his resignation on 26 June 2006 following weeks of political unrest in the country, and again from September 2017 until May 2018.",
+      "summary": "Mari bin Amude Alkatiri is an East Timorese politician. He was Prime Minister of Timor-Leste from May 2002 until his resignation on 26 June 2006 following weeks of political unrest in the country, and again from September 2017 until May 2018.",
       "wikidataId": "Q11664"
     },
     {
@@ -292,7 +292,7 @@
           "url": "https://en.wikipedia.org/wiki/Taur_Matan_Ruak"
         }
       ],
-      "summary": "José Maria de Vasconcelos (born 10 October 1956), popularly known as Taur Matan Ruak (lit. 'Two Sharp Eyes'), is an East Timorese politician who served as the fifth president of East Timor from 2012 to 2017 and as the 9th prime minister from 2018 to 2023. Before entering politics, he was the commander of the FALINTIL-Forças de Defesa de Timor-Leste (F-FDTL), the military of East Timor, from 2002 until 6 October 2011.",
+      "summary": "José Maria de Vasconcelos (born 10 October 1956), popularly known as Taur Matan Ruak (lit. 'Two Sharp Eyes'), is an East Timorese politician who served as the fifth president of Timor-Leste from 2012 to 2017 and as the 9th prime minister from 2018 to 2023. Before entering politics, he was the commander of the FALINTIL-Forças de Defesa de Timor-Leste (F-FDTL), the military of Timor-Leste, from 2002 until 6 October 2011.",
       "wikidataId": "Q57519"
     },
     {
@@ -954,7 +954,7 @@
           "url": "https://www.wikidata.org/wiki/Q55434158"
         }
       ],
-      "summary": "",
+      "summary": "Timorese politician.",
       "wikidataId": "Q55434158"
     },
     {
@@ -1496,7 +1496,7 @@
           "url": "https://www.wikidata.org/wiki/Q64416341"
         }
       ],
-      "summary": "",
+      "summary": "Timorese politician.",
       "wikidataId": "Q64416341"
     },
     {
@@ -1547,7 +1547,7 @@
           "url": "https://en.wikipedia.org/wiki/Francisco_Guterres"
         }
       ],
-      "summary": "Francisco Guterres (7 September 1954 – 21 June 2026), popularly known as Lú-Olo, was an East Timorese politician who served as the 6th president of Timor-Leste from 2017 to 2022. A member of Fretilin, he also served as the first president of the National Parliament of East Timor from 2002 to 2007.",
+      "summary": "Francisco Guterres (7 September 1954 – 21 June 2026), popularly known by his nom de guerre Lú-Olo, was an East Timorese revolutionary and politician who served as the 6th president of Timor-Leste from 2017 to 2022. A member of Fretilin, he was a leading figure in the East Timorese armed resistance during the Indonesian occupation of East Timor.",
       "wikidataId": "Q897790"
     },
     {
@@ -1860,9 +1860,13 @@
       "wikidataId": "Q47008307"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Jose Honorio da Costa Pereira Geronimo",
+        "José Honório",
+        "José Honório da Costa Jerónimo"
+      ],
       "countryCode": "TLS",
-      "fullName": "Jose Honorio da Costa Pereira Geronimo",
+      "fullName": "José Honório da Costa Pereira Jerónimo",
       "id": "jose-honorio-da-costa-pereira-geronimo",
       "party": null,
       "photoUrl": null,
@@ -1883,10 +1887,14 @@
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/timor-leste/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Hon%C3%B3rio"
         }
       ],
-      "summary": "",
-      "wikidataId": null
+      "summary": "José Honório da Costa Pereira Jerónimo (15 February 1973 – 21 April 2026) was an East Timorese university lecturer and politician.",
+      "wikidataId": "Q120411471"
     },
     {
       "aliases": [],
@@ -2882,7 +2890,7 @@
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/timor-leste/"
         }
       ],
-      "summary": "",
+      "summary": "Timorese diplomat.",
       "wikidataId": "Q107560725"
     }
   ],
@@ -4687,28 +4695,27 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Manila",
+        "city": "Lapu-Lapu City",
         "coordinates": [
-          120.977222222,
-          14.595833333
+          123.9488,
+          10.3127
         ],
         "countryCode": "PHL",
-        "precision": "country",
         "region": "Asia"
       },
-      "endDate": "2026-05-09",
+      "endDate": "2026-05-08",
       "engagements": [],
-      "eventName": null,
-      "id": "xanana-gusmao--2026-05-07--PHL",
+      "eventName": "2026 ASEAN Summits",
+      "id": "xanana-gusmao--2026-05-06--PHL",
       "officialId": "xanana-gusmao",
-      "purpose": "Attended the 48th ASEAN Summit and related meetings in Lapu-Lapu City",
+      "purpose": "Attended the 2026 ASEAN Summits",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_the_Philippines"
+          "url": "https://en.wikipedia.org/wiki/2026_ASEAN_Summits"
         }
       ],
-      "startDate": "2026-05-07",
+      "startDate": "2026-05-06",
       "statusHint": null,
       "type": "summit"
     },

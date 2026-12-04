@@ -62,7 +62,7 @@
           "url": "https://en.wikipedia.org/wiki/Abolhassan_Banisadr"
         }
       ],
-      "summary": "Abolhassan Banisadr (22 March 1933 – 9 October 2021) was an Iranian politician, writer, and political dissident who served as the first president of Iran following the Iranian Revolution, holding office from 1980 until his impeachment in 1981. Prior to his presidency, he was served as minister of foreign affairs in the Interim Government of Iran.",
+      "summary": "Abolhassan Banisadr (22 March 1933 – 9 October 2021) was an Iranian politician, writer, and political dissident who served as the first president of Iran following the Iranian Revolution, holding office from 1980 until his impeachment in 1981. Prior to his presidency, he was minister of foreign affairs in the Interim Government of Iran.",
       "wikidataId": "Q273866"
     },
     {
@@ -121,7 +121,7 @@
           "url": "https://en.wikipedia.org/wiki/Akbar_Hashemi_Rafsanjani"
         }
       ],
-      "summary": "Ali Akbar Hashemi Bahramani Rafsanjani was an Iranian Shia cleric and politician who was the president of Iran from 1989 to 1997. One of the founding fathers of the Islamic Republic of Iran, Rafsanjani was the head of the Assembly of Experts from 2007 until 2011 when he decided not to nominate himself for the post.",
+      "summary": "Ali Akbar Hashemi Bahramani Rafsanjani was an Iranian Shia cleric and politician who was the President of Iran from 1989 to 1997. One of the founding fathers of the Islamic Republic of Iran, Rafsanjani was the head of the Assembly of Experts from 2007 until 2011 when he decided not to nominate himself for the post.",
       "wikidataId": "Q186111"
     },
     {
@@ -425,7 +425,7 @@
           "url": "https://en.wikipedia.org/wiki/Masoud_Pezeshkian"
         }
       ],
-      "summary": "Masoud Pezeshkian (born 29 September 1954) is an Iranian politician and heart surgeon who has served as the president of Iran since 2024. A member of the reformist faction, he is the oldest person to serve in this position, taking office at the age of 69.",
+      "summary": "Masoud Pezeshkian (born 29 September 1954) is an Iranian politician and a cardiothoracic surgeon who has served as the president of Iran since 2024. A member of the reformist faction, he is the oldest person to serve in this position, taking office at the age of 69.",
       "wikidataId": "Q5933752"
     },
     {
@@ -760,7 +760,7 @@
           "url": "https://en.wikipedia.org/wiki/Mojtaba_Khamenei"
         }
       ],
-      "summary": "Mojtaba Hosseini Khamenei (born 8 September 1969) is an Iranian politician and Shia cleric who has served as the supreme leader of Iran since 2026. A member of the Khamenei family and the second son of second supreme leader Ali Khamenei, he previously served as Vakil of the Supreme Leader during his father's rule from 2008 to 2026.",
+      "summary": "Mojtaba Hosseini Khamenei (born c. 20 February 1970 to 20 March 1970) is an Iranian politician and Shia cleric who has served as the supreme leader of Iran since 2026.",
       "wikidataId": "Q2919350"
     },
     {
@@ -779,8 +779,19 @@
           "categories": [
             "head_of_government"
           ],
-          "endDate": null,
+          "endDate": "1948-11-09",
           "id": "abdolhossein-hazhir-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1948-06-13",
+          "title": "Prime Minister of Iran"
+        },
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": null,
+          "id": "abdolhossein-hazhir-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -800,6 +811,37 @@
       ],
       "summary": "Abdolhossein Hazhir was an Iranian politician who served as the Prime Minister of Iran under Mohammad Reza Pahlavi in 1948, having been a minister 10 times. One of his posts was the minister of finance.",
       "wikidataId": "Q308251"
+    },
+    {
+      "aliases": [
+        "Zeyn al-Abedin Razavi Khorram"
+      ],
+      "countryCode": "IRN",
+      "fullName": "Abedin Khorram",
+      "id": "abedin-khorram",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%B9%D8%A7%D8%A8%D8%AF%DB%8C%D9%86_%D8%AE%D8%B1%D9%85.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": "2024-01-20",
+          "id": "abedin-khorram-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2021-10-17",
+          "title": "Governor-general of East Azerbaijan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q109550676"
+        }
+      ],
+      "summary": "Iranian military officer.",
+      "wikidataId": "Q109550676"
     },
     {
       "aliases": [],
@@ -950,6 +992,50 @@
     {
       "aliases": [],
       "countryCode": "IRN",
+      "fullName": "Amir Abedini",
+      "id": "amir-abedini",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Amir_Abedini.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": "1987-05-12",
+          "id": "amir-abedini-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1984-01-09",
+          "title": "Governor-general of East Azerbaijan"
+        },
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": "1984-01-29",
+          "id": "amir-abedini-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1981-12-08",
+          "title": "Governor of Lorestan Province"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4746510"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Amir_Abedini"
+        }
+      ],
+      "summary": "Amir Abedini is an Iranian politician, football club chairman, former professional footballer and member of the City Council of Tehran.",
+      "wikidataId": "Q4746510"
+    },
+    {
+      "aliases": [],
+      "countryCode": "IRN",
       "fullName": "Amir-Abbas Hoveyda",
       "id": "amir-abbas-hoveyda",
       "party": "New Iran Party",
@@ -1014,6 +1100,103 @@
       ],
       "summary": "Asadollah Alam was an Iranian politician who was prime minister under Mohammad Reza Shah from 1962 to 1964. He was also Minister of Royal Court, president of Pahlavi University and governor of Sistan and Baluchestan province.",
       "wikidataId": "Q689394"
+    },
+    {
+      "aliases": [],
+      "countryCode": "IRN",
+      "fullName": "bahram sarmast",
+      "id": "bahram-sarmast",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bahram_Sarmast.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": null,
+          "id": "bahram-sarmast-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2024-09-29",
+          "title": "Governor-general of East Azerbaijan"
+        },
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": "2021-11-03",
+          "id": "bahram-sarmast-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2019-01-02",
+          "title": "Governor of Qom Province"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q65198639"
+        }
+      ],
+      "summary": "Iranian politician.",
+      "wikidataId": "Q65198639"
+    },
+    {
+      "aliases": [
+        "Esmaeil Jabbarzadeh"
+      ],
+      "countryCode": "IRN",
+      "fullName": "Easmaeil Jabbarzadeh",
+      "id": "easmaeil-jabbarzadeh",
+      "party": "Executives of Construction Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Esmaeil_Jabbarzadeh.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": "2017-09-11",
+          "id": "easmaeil-jabbarzadeh-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2013-10-30",
+          "title": "Governor-general of East Azerbaijan"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2008-05-25",
+          "id": "easmaeil-jabbarzadeh-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2004-05-27",
+          "title": "Member of the Islamic Consultative Assembly"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2000-05-24",
+          "id": "easmaeil-jabbarzadeh-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1996-06-01",
+          "title": "Member of the Islamic Consultative Assembly"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q5706974"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Esmaeil_Jabbarzadeh"
+        }
+      ],
+      "summary": "Esmaeil Jabbarzadeh was an Iranian reformist politician and a member of the Iranian Parliament who also served as Governor of East Azerbaijan, Iran from 2013 to 2017. He won a seat from Tabriz for parliament in Iranian legislative elections of 1992, 1996, 2000, and 2004 representing Executives of Construction Party.",
+      "wikidataId": "Q5706974"
     },
     {
       "aliases": [],
@@ -1326,6 +1509,85 @@
     {
       "aliases": [],
       "countryCode": "IRN",
+      "fullName": "Majid Khodabakhsh",
+      "id": "majid-khodabakhsh",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Majid_Khodabakhsh.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": "2018-11-28",
+          "id": "majid-khodabakhsh-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2017-09-24",
+          "title": "Governor-general of East Azerbaijan"
+        },
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": "2017-09-24",
+          "id": "majid-khodabakhsh-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2013-11-06",
+          "title": "Governor of Ardabil Province"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q15149337"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Majid_Khodabakhsh"
+        }
+      ],
+      "summary": "Majid Khodabakhsh (Persian: مجید خدابخش, born 1956 in Ardabil) is an Iranian moderate reformist politician, and the current Governor of East Azerbaijan since 2017, in the Government of Hassan Rouhani. He was previously Governor of Ardebil Province from 2013 to 2017, and also was former Deputy Governor of East Azerbaijan and West Azerbaijan.",
+      "wikidataId": "Q15149337"
+    },
+    {
+      "aliases": [
+        "Malik Rahmati"
+      ],
+      "countryCode": "IRN",
+      "fullName": "Malek Rahmati",
+      "id": "malek-rahmati",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Malek_Rahmati_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": "2024-05-19",
+          "id": "malek-rahmati-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2024-01-21",
+          "title": "Governor-general of East Azerbaijan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q125986293"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malek_Rahmati"
+        }
+      ],
+      "summary": "Malek Rahmati was an Iranian politician who served as governor-general of East Azerbaijan province from January 2024 until his death in May 2024. He had previously served as deputy director of the Astan Quds Razavi from 2021 to 2023, and headed the Privatization Organization of Iran from 2023 to 2024.",
+      "wikidataId": "Q125986293"
+    },
+    {
+      "aliases": [],
+      "countryCode": "IRN",
       "fullName": "Manouchehr Eghbal",
       "id": "manouchehr-eghbal",
       "party": "Nationalists’ Party",
@@ -1355,6 +1617,47 @@
       ],
       "summary": "Manouchehr Eghbal was an Iranian physician and royalist politician. He was the Prime Minister of Iran from 1957 to 1960.",
       "wikidataId": "Q876117"
+    },
+    {
+      "aliases": [],
+      "countryCode": "IRN",
+      "fullName": "Mohammad Ali Sobhanallahi",
+      "id": "mohammad-ali-sobhanallahi",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sobhanolahi.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": "2005-10-26",
+          "id": "mohammad-ali-sobhanallahi-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2001-11-07",
+          "title": "Governor-general of East Azerbaijan"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "mohammad-ali-sobhanallahi-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the Islamic Consultative Assembly",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q25424313"
+        }
+      ],
+      "summary": "",
+      "wikidataId": "Q25424313"
     },
     {
       "aliases": [],
@@ -1458,13 +1761,12 @@
           "categories": [
             "head_of_government"
           ],
-          "endDate": null,
+          "endDate": "1947-12-29",
           "id": "mohammad-reza-hekmat-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
-          "title": "Prime Minister of Iran",
-          "undated": true
+          "startDate": "1947-12-18",
+          "title": "Prime Minister of Iran"
         }
       ],
       "sources": [
@@ -1477,7 +1779,7 @@
           "url": "https://en.wikipedia.org/wiki/Reza_Hekmat"
         }
       ],
-      "summary": "Reza Hekmat He was a speaker of Parliament of Iran from 1947 to 1952 and 1953 to 1963. Hekmat was the Prime Minister of Iran from 18 December to 29 December 1947, but he resigned from the prime ministership before the formation of the government, for this reason, he is not included in the Prime Ministers of Iran.",
+      "summary": "Reza Hekmat, also known as Sardar Fakher (Persian: سردار فاخر), was a speaker of Parliament of Iran from 1947 to 1952 and 1953 to 1963. Hekmat was the Prime Minister of Iran from 18 December to 29 December 1947, but he resigned from the prime ministership before the formation of the government, for this reason, he is not included in the Prime Ministers of Iran.",
       "wikidataId": "Q3428941"
     },
     {
@@ -1538,6 +1840,39 @@
       "wikidataId": "Q722774"
     },
     {
+      "aliases": [],
+      "countryCode": "IRN",
+      "fullName": "Mohammad-Reza Pour-Mohammadi",
+      "id": "mohammad-reza-pour-mohammadi",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pourmohammadi.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": "2021-10-17",
+          "id": "mohammad-reza-pour-mohammadi-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2018-11-28",
+          "title": "Governor-general of East Azerbaijan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q20684843"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mohammad-Reza_Pour-Mohammadi"
+        }
+      ],
+      "summary": "Mohammad-Reza Pour-Mohammadi (born 1958 in Tabriz, East Azerbaijan) is the former governor of East Azerbaijan province, from 2018 to 2021. He was the President of Tabriz University from January 2014 to September 2018 and also from 2002 to 2005 at Reform Government.",
+      "wikidataId": "Q20684843"
+    },
+    {
       "aliases": [
         "Sadr-ol Ashraf"
       ],
@@ -1581,7 +1916,7 @@
           "url": "https://en.wikipedia.org/wiki/Mohsen_Sadr"
         }
       ],
-      "summary": "Mohsen Sadr was a judge and politician, the prime minister of Iran and the president of the Senate of Iran. During his government, Iran became one of the founding states of the United Nations by signing the Charter of the United Nations.",
+      "summary": "Mohsen Sadr, titled Sadr ol-Ashraf [II] (Persian: صدرالاشراف), was a judge and politician, the prime minister of Iran and the president of the Senate of Iran. During his government, Iran became one of the founding states of the United Nations by signing the Charter of the United Nations.",
       "wikidataId": "Q526520"
     },
     {
@@ -1666,6 +2001,51 @@
       "wikidataId": "Q983520"
     },
     {
+      "aliases": [],
+      "countryCode": "IRN",
+      "fullName": "Rahmatollah Moghaddam Maraghei",
+      "id": "rahmatollah-moghaddam-maraghei",
+      "party": "Muslim People's Republic Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rahmatollah_Moghaddam_Maraghei_-_1979.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": "1979-06-09",
+          "id": "rahmatollah-moghaddam-maraghei-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1979-02-25",
+          "title": "Governor-general of East Azerbaijan"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "rahmatollah-moghaddam-maraghei-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the National Consultative Assembly",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q6411272"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Rahmatollah_Moghaddam_Maraghei"
+        }
+      ],
+      "summary": "Rahmatollah Moghaddam Maraghei (Persian: رحمت‌الله مقدم مراغه‌ای) was an Iranian politician. A co-founder of the Iranian Writers' Association (IWA), he briefly served as a member of the parliament in the early 1960s, but was ousted for criticizing the Shah.",
+      "wikidataId": "Q6411272"
+    },
+    {
       "aliases": [
         "Shapur Bakhtiar"
       ],
@@ -1698,7 +2078,7 @@
           "url": "https://en.wikipedia.org/wiki/Shapour_Bakhtiar"
         }
       ],
-      "summary": "Shapour Bakhtiar was an Iranian politician who served as the last Prime Minister of Iran under the rule of Mohammad Reza Pahlavi. Bakhtiar stated that he favored neither a republican nor a monarchical system, advocating instead for what he called a \"progressive democracy.\" In 1991, he and his secretary were murdered in his home in Suresnes, France, by agents of the Islamic Republic of Iran.",
+      "summary": "Shapour Bakhtiar was an Iranian politician who served as the last Prime Minister of Iran under the rule of Mohammad Reza Pahlavi. Bakhtiar stated that he favored neither a republican nor a monarchical system, advocating instead for what he called a \"progressive democracy\".",
       "wikidataId": "Q471787"
     },
     {
@@ -1730,6 +2110,46 @@
       ],
       "summary": "Iranian politician and diplomat.",
       "wikidataId": "Q17993173"
+    },
+    {
+      "aliases": [],
+      "countryCode": "IRN",
+      "fullName": "اکبر پرهیزکار",
+      "id": "q97217932",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": "1992-07-30",
+          "id": "q97217932-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1987-09-13",
+          "title": "Governor-general of East Azerbaijan"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1988-05-26",
+          "id": "q97217932-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1984-05-28",
+          "title": "Member of the Islamic Consultative Assembly"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q97217932"
+        }
+      ],
+      "summary": "",
+      "wikidataId": "Q97217932"
     },
     {
       "aliases": [],
@@ -3172,7 +3592,7 @@
           "url": "https://en.wikipedia.org/wiki/Mohsen_Rezaei"
         }
       ],
-      "summary": "Mohsen Rezaei (Persian: محسن رضایی, born Sabzevar Rezaei Mirgha'ed (Persian: سبزوار رضایی میرقائد); born 1 September 1954) is a senior Iranian politician and former military officer who has served as Secretary of the Supreme National Security Council since August 2026. A principlist affiliated with the Resistance Front of Islamic Iran, he is also a member of the Expediency Discernment Council, secretary of the Supreme Council for Economic Coordination, and secretary of the government's Economic Committee.",
+      "summary": "Mohsen Rezaei (Persian: محسن رضایی, born Sabzevar Rezaei Mirgha'ed (Persian: سبزوار رضایی میرقائد); born 9 September 1954) is an Iranian politician and military officer who has served as Secretary of the Supreme National Security Council since August 2026. A principlist affiliated with the Resistance Front of Islamic Iran, he is also a member of the Expediency Discernment Council and secretary of the Supreme Council for Economic Coordination.",
       "wikidataId": "Q545979"
     },
     {
@@ -4860,7 +5280,7 @@
         },
         {
           "categories": [
-            "regional_leader"
+            "governor_general"
           ],
           "endDate": "1997-09-07",
           "id": "ali-abdolalizadeh-p2",
@@ -4915,10 +5335,21 @@
         },
         {
           "categories": [
+            "senior_official"
+          ],
+          "endDate": "2013-08-28",
+          "id": "ali-akbar-mehrabian-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2011-08-03",
+          "title": "Aide to the President of Iran"
+        },
+        {
+          "categories": [
             "minister"
           ],
           "endDate": "2011-05-15",
-          "id": "ali-akbar-mehrabian-p2",
+          "id": "ali-akbar-mehrabian-p3",
           "ministry": "Ministry of Industries and Mines",
           "portfolio": null,
           "startDate": "2007-11-14",
@@ -4929,7 +5360,7 @@
             "minister"
           ],
           "endDate": "2007-11-14",
-          "id": "ali-akbar-mehrabian-p3",
+          "id": "ali-akbar-mehrabian-p4",
           "ministry": "Ministry of Industries and Mines",
           "portfolio": null,
           "startDate": "2007-08-12",
@@ -5081,7 +5512,7 @@
           "url": "https://en.wikipedia.org/wiki/Ali-Asghar_Fani"
         }
       ],
-      "summary": "Ali Asghar Fani (Persian: علی‌اصفر فانی) is an Iranian politician and former Minister of Education. He took the office as acting minister on 23 August 2013 after parliament rejected nominated Mohammad-Ali Najafi for the post.",
+      "summary": "Ali Asghar Fani was an Iranian politician who served as Minister of Education. He took the office as acting minister on 23 August 2013 after parliament rejected Mohammad-Ali Najafi who had been nominated for the post.",
       "wikidataId": "Q15178137"
     },
     {
@@ -6723,7 +7154,7 @@
           "url": "https://en.wikipedia.org/wiki/Esmaeil_Khatib"
         }
       ],
-      "summary": "Esmaeil Khatib (1961 – 18 March 2026) was an Iranian cleric and politician who served as the Minister of Intelligence from August 2021 until his assassination in March 2026 during the 2026 Iran war by an Israeli airstrike. He was the eighth official to hold the post.",
+      "summary": "Esmaeil Khatib (1 July 1961 – 18 March 2026) was an Iranian cleric and politician who served as the Minister of Intelligence from August 2021 until his assassination in March 2026 during the 2026 Iran war by an Israeli airstrike. He was the eighth official to hold the post.",
       "wikidataId": "Q108120922"
     },
     {
@@ -7149,7 +7580,7 @@
           "url": "https://en.wikipedia.org/wiki/Gholamreza_Nouri_Ghezeljeh"
         }
       ],
-      "summary": "Gholamreza Nouri Ghezeljeh is an Iranian politician, who is currently the Minister of Agriculture Jihad since August 2024. Nouri Ghezeljeh was born in Ghezeljeh, Bostanabad, East Azerbaijan.",
+      "summary": "Gholamreza Nouri Ghezeljeh is an Iranian politician and former member of the Islamic Consultative Assembly (the Majlis) who has served as Minister of Agriculture Jihad since August 2024 under President Masoud Pezeshkian. He represented the Bostanabad constituency in East Azerbaijan Province during the ninth, eleventh and twelfth terms of the Iranian Parliament.",
       "wikidataId": "Q16053472"
     },
     {
@@ -7277,6 +7708,50 @@
       ],
       "summary": "Habibolah Bitaraf (Persian: حبیب‌الله بی‌طرف) is an Iranian reformist politician. He was Energy Minister for 8 years during Mohammad Khatami presidency.",
       "wikidataId": "Q5636831"
+    },
+    {
+      "aliases": [],
+      "countryCode": "IRN",
+      "fullName": "Hamid Bovard",
+      "id": "hamid-bovard",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "hamid-bovard-p1",
+          "ministry": "Ministry of Petroleum of Iran",
+          "portfolio": "energy",
+          "startDate": "2026-10-04",
+          "title": "Minister of Petroleum of Iran"
+        },
+        {
+          "categories": [
+            "junior_minister"
+          ],
+          "endDate": "2026-10-04",
+          "id": "hamid-bovard-p2",
+          "ministry": null,
+          "portfolio": "energy",
+          "startDate": "2024-08-01",
+          "title": "Deputy Minister of Petroleum of Iran"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141642717"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hamid_Bovard"
+        }
+      ],
+      "summary": "Hamid Bovard (born 27 March 1964) is an Iranian politician and CEO who serves as the Acting Minister of Petroleum of Iran since 4 October 2026. He was former CEO of the National Iranian Oil Company and Deputy Minister of Petroleum of Iran from August 2024 to October 2026.",
+      "wikidataId": "Q141642717"
     },
     {
       "aliases": [],
@@ -8232,7 +8707,7 @@
           "url": "https://en.wikipedia.org/wiki/Jalal_Abdoh"
         }
       ],
-      "summary": "Jalal Abdoh (1909 – 1996) was an Iranian diplomat, lawyer, and politician who served as permanent representative of Iran to the UN from 1958 to 1959, plebiscite commissioner for British Cameroons from 1959 to 1961, and as the UN administrator overseeing the transfer of West New Guinea from the Netherlands to Indonesia under the United Nations Temporary Executive Authority in 1962–1963. He is also known for leading Iran's 1952 initiative at the UN to establish permanent sovereignty over natural resources in international law.",
+      "summary": "The Ambassador of Iran to the United Nations is the leader of the delegation of Iran to the United Nations. The position is more formally known as the \"Permanent Representative of the Islamic Republic of Iran to the United Nations”, with the rank and status of Ambassador Extraordinary and Plenipotentiary, and Representative of Iran in the United Nations Security Council.",
       "wikidataId": "Q5955377"
     },
     {
@@ -8507,7 +8982,7 @@
           "url": "https://en.wikipedia.org/wiki/Karim_Sanjabi"
         }
       ],
-      "summary": "Karim Bakhtiar Sanjabi was an Iranian politician, a member of The National Consultative Assembly. He was also a professor at Tehran University Law School and one of the leaders of Iran National Front and Iran Party.",
+      "summary": "Karim Bakhtiar Sanjabi was an Iranian politician and academic. A professor of law at the University of Tehran, he was a leading figure in both the National Front and Iran Party.",
       "wikidataId": "Q6370654"
     },
     {
@@ -8576,7 +9051,7 @@
           "url": "https://en.wikipedia.org/wiki/Kazem_Vaziri_Hamaneh"
         }
       ],
-      "summary": "Seyyed Kazem Vaziri Hamaneh (born 1945) is an Iranian engineer who served as oil minister from 2005 to 2007.",
+      "summary": "Seyyed Kazem Vaziri Hamaneh is an Iranian engineer who served as oil minister from 2005 to 2007.",
       "wikidataId": "Q6381007"
     },
     {
@@ -9034,7 +9509,7 @@
       "fullName": "Majid Ibn Reza",
       "id": "majid-ibn-reza",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Majid_Ebnelreza.webp?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Majid_Ebn-e-Reza_in_October_2026_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -9066,10 +9541,10 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Majid_Ebn-e-Reza"
+          "url": "https://en.wikipedia.org/wiki/Majid_Ibn_Reza"
         }
       ],
-      "summary": "Majid Ebn-e-Reza (born 1964) is an Iranian military officer and politician who served as the acting minister of defense of Iran from 2 March 2026. According to the Deputy for Communications and Information of the Iranian President's Office, President Masoud Pezeshkian appointed Ebn-e-Reza as the acting Minister of Defense of the Islamic Republic of Iran.",
+      "summary": "Majid Ibn Reza is an Iranian military officer and politician who served as the acting minister of defense of Iran from March to October 2026. According to the Deputy for Communications and Information of the Iranian President's Office, President Masoud Pezeshkian appointed Ebn-e-Reza as the acting Minister of Defense of the Islamic Republic of Iran.",
       "wikidataId": "Q138565859"
     },
     {
@@ -9338,6 +9813,55 @@
       ],
       "summary": "Mehdi Ghazanfari Khansari (Persian: مهدی غضنفری خوانساری, born 16 November 1960) is an Iranian politician and the former chairman of the National Development Fund of Iran from 2021 to 2026. He was Minister of Industries and Business from 3 August 2011 to 15 August 2013 and Minister of Commerce in the second cabinet of Mahmoud Ahmadinejad from 9 August 2009 to 3 August 2011.",
       "wikidataId": "Q6809299"
+    },
+    {
+      "aliases": [
+        "Mehrdad Akhlaghi",
+        "Mehrdad Akhlaghi Ketabchi",
+        "Mehrdad Akhlaqi"
+      ],
+      "countryCode": "IRN",
+      "fullName": "Mehrdad Akhlaghi-Ketabachi",
+      "id": "mehrdad-akhlaghi-ketabachi",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Meet_Mehrdad_Akhlaghi_Ketabchi_in_October_2026.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "mehrdad-akhlaghi-ketabachi-p1",
+          "ministry": "Ministry of Defense and Armed Forces Logistics",
+          "portfolio": "defence",
+          "startDate": "2026-10-18",
+          "title": "Minister of Defense and Armed Forces Logistics"
+        },
+        {
+          "categories": [
+            "junior_minister"
+          ],
+          "endDate": null,
+          "id": "mehrdad-akhlaghi-ketabachi-p2",
+          "ministry": null,
+          "portfolio": "defence",
+          "startDate": "2026-10-18",
+          "title": "Deputy Minister of Defence and Armed Forces Logistics of Iran",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141653851"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mehrdad_Akhlaghi-Ketabachi"
+        }
+      ],
+      "summary": "Mehrdad Akhlaghi Ketabchi is an Iranian defence official who has served as Minister of Defence and Armed Forces Logistics since October 2026. A veteran in the Iranian missile program, he previously headed the Shahid Bagheri Industrial Group, the Aerospace Industries Organization, and the Defence Industries Organization, all involved in Iranian defense manufacturing.",
+      "wikidataId": "Q141653851"
     },
     {
       "aliases": [],
@@ -10719,7 +11243,7 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2026-10-04",
           "id": "mohsen-paknejad-p1",
           "ministry": "Ministry of Petroleum of Iran",
           "portfolio": "energy",
@@ -11298,7 +11822,7 @@
           "url": "https://en.wikipedia.org/wiki/Musa_Nuri_Esfandiari"
         }
       ],
-      "summary": "Musa Nuri Esfandiari was an Iranian diplomat and served as foreign minister and as ambassador during the Pahlavi era. He also used the name Musa Khan Mofaq ol-Saltaneh.",
+      "summary": "Musa Nuri Esfandiari, titled Movaffagh os-Saltaneh (Persian: موفق‌السلطنه), was an Iranian diplomat and served as foreign minister and as ambassador during the Pahlavi era. He also used the name Musa Khan Mofaq ol-Saltaneh.",
       "wikidataId": "Q16050269"
     },
     {
@@ -11688,7 +12212,7 @@
           "url": "https://en.wikipedia.org/wiki/Reza_Salehi_Amiri"
         }
       ],
-      "summary": "Reza Salehi Amiri (Persian: رضا صالحی امیری) is an Iranian politician and current minister of Ministry of Cultural Heritage, Tourism and Handicrafts since 2024. He was the President of National Olympic Committee of the Islamic Republic of Iran, from 2018 to 2022.",
+      "summary": "Reza Salehi Amiri is an Iranian politician and current minister of Ministry of Cultural Heritage, Tourism and Handicrafts since 2024. He was the President of National Olympic Committee of the Islamic Republic of Iran, from 2018 to 2022.",
       "wikidataId": "Q16046461"
     },
     {
@@ -11732,7 +12256,7 @@
           "url": "https://en.wikipedia.org/wiki/Rezamorad_Sahraei"
         }
       ],
-      "summary": "Dr. Rezamorad Sahraei (Persian: رضامراد صحرایی) is an Iranian politician who held the position of Minister of Education in the Government of Ebrahim Raisi from 2023 to 2024.",
+      "summary": "Dr. Rezamorad Sahraei is an Iranian politician who held the position of Minister of Education in the Government of Ebrahim Raisi from 2023 to 2024.",
       "wikidataId": "Q117442984"
     },
     {
@@ -11886,7 +12410,7 @@
           "url": "https://en.wikipedia.org/wiki/Saeed_Namaki"
         }
       ],
-      "summary": "Saeed Namaki (Persian: سعید نمکی, born 14 June 1958) is an Iranian politician and pharmacist. He is assistant professor of immunology at Shahid Beheshti University of Medical Sciences, Tehran.",
+      "summary": "Saeed Namaki (Persian: سعید نمکی, born 14 June 1958) is a former Iranian politician and pharmacist. He is assistant professor of immunology at Shahid Beheshti University of Medical Sciences, Tehran.",
       "wikidataId": "Q61065168"
     },
     {
@@ -13101,7 +13625,7 @@
           "url": "https://www.wikidata.org/wiki/Q131380255"
         }
       ],
-      "summary": "Official, Pahlavi Iran.",
+      "summary": "",
       "wikidataId": "Q131380255"
     },
     {
@@ -14174,6 +14698,7 @@
           "categories": [
             "diplomat"
           ],
+          "countryCode": "MAR",
           "endDate": "1970-01-01",
           "id": "ahmed-ali-bahrami-p1",
           "ministry": null,
@@ -14370,6 +14895,50 @@
       ],
       "summary": "Abolghasem Sarhaddizadeh was an Iranian reformist politician who served as a member of the Parliament of Iran for three terms representing Tehran, Rey, Shemiranat and Eslamshahr. Sarhaddizadeh also served as Minister of Labour and Social Affairs from 1983 to 1989.",
       "wikidataId": "Q5951647"
+    },
+    {
+      "aliases": [],
+      "countryCode": "IRN",
+      "fullName": "Ahmad Alirezabeighi",
+      "id": "ahmad-alirezabeighi",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ahmad_Alirezabeighi.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "ahmad-alirezabeighi-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2016-05-28",
+          "title": "Member of the Islamic Consultative Assembly"
+        },
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": "2013-10-30",
+          "id": "ahmad-alirezabeighi-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2008-09-14",
+          "title": "Governor-general of East Azerbaijan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q5954492"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ahmad_Alirezabeigi"
+        }
+      ],
+      "summary": "Ahmad Alirezabeigi (Persian: احمد علیرضابیگی, born 11 February 1964) is an Iranian retired police officer and principlist politician who served as a member of the Iranian Parliament representing Tabriz, Osku and Azarshahr electoral district from 2016 to 2024. He was governor of East Azerbaijan province from 2008 to 2013 under President Mahmoud Ahmadinejad.",
+      "wikidataId": "Q5954492"
     },
     {
       "aliases": [],
@@ -16611,6 +17180,57 @@
       "wikidataId": "Q16045551"
     },
     {
+      "aliases": [],
+      "countryCode": "IRN",
+      "fullName": "محمد علی نژاد سارخانی",
+      "id": "q17993667",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1996-05-26",
+          "id": "q17993667-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1992-05-28",
+          "title": "Member of the Islamic Consultative Assembly"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1984-05-27",
+          "id": "q17993667-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1980-05-28",
+          "title": "Member of the Islamic Consultative Assembly"
+        },
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": "1981-05-24",
+          "id": "q17993667-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1980-10-21",
+          "title": "Governor-general of East Azerbaijan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q17993667"
+        }
+      ],
+      "summary": "",
+      "wikidataId": "Q17993667"
+    },
+    {
       "aliases": [
         "محمدرضا آیتاللهی"
       ],
@@ -16666,7 +17286,7 @@
           "categories": [
             "judiciary"
           ],
-          "endDate": "2022-10-01",
+          "endDate": null,
           "id": "gholam-hossein-mohseni-eje-i-p1",
           "ministry": null,
           "portfolio": null,
@@ -18181,8 +18801,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -20006,7 +20626,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Hassan_Rouhani"
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_Holy_See_under_Pope_Francis"
         },
         {
           "label": "COLT dataset",
@@ -20659,14 +21279,14 @@
         "Met President Vladimir Putin",
         "Gave a public address"
       ],
-      "eventName": "Meeting with President of Iran Hassan Rouhani and President of Turkey Recep Tayyip Erdogan",
+      "eventName": "Meeting with President of Iran Hassan Rouhani",
       "id": "hassan-rouhani--2017-11-22--RUS",
       "officialId": "hassan-rouhani",
-      "purpose": "Meeting with President of Iran Hassan Rouhani and President of Turkey Recep Tayyip Erdogan",
+      "purpose": "Meeting with President of Iran Hassan Rouhani",
       "sources": [
         {
           "label": "Kremlin (CC BY 4.0)",
-          "url": "http://en.kremlin.ru/events/president/news/56152"
+          "url": "http://en.kremlin.ru/events/president/news/56154"
         },
         {
           "label": "Wikipedia",
@@ -21614,8 +22234,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -22226,8 +22846,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -22652,8 +23272,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -22711,8 +23331,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -24692,8 +25312,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -25986,6 +26606,34 @@
       "type": "multilateral_meeting"
     },
     {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Moscow",
+        "coordinates": [
+          37.6175,
+          55.750555555
+        ],
+        "countryCode": "RUS",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2026-10-27",
+      "engagements": [],
+      "eventName": "Meeting with President of Iran Masoud Pezeshkian",
+      "id": "masoud-pezeshkian--2026-10-27--RUS",
+      "officialId": "masoud-pezeshkian",
+      "purpose": "Meeting with President of Iran Masoud Pezeshkian",
+      "sources": [
+        {
+          "label": "Kremlin (CC BY 4.0)",
+          "url": "http://en.kremlin.ru/events/president/news/81098"
+        }
+      ],
+      "startDate": "2026-10-27",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
       "datePrecision": "month",
       "destination": {
         "city": "New Delhi",
@@ -26505,8 +27153,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -27181,8 +27829,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",

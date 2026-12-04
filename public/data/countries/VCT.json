@@ -236,7 +236,7 @@
       "fullName": "Ralph Gonsalves",
       "id": "ralph-gonsalves",
       "party": "Unity Labour Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ralph_Gonsalves_(cropped).jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ralph_Gonsalves_2016.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -816,7 +816,7 @@
       "fullName": "Fitzgerald Bramble",
       "id": "dwight-fitzgerald-bramble",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fitzgerald_Bramble.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -880,7 +880,7 @@
       "fullName": "Godwin Friday",
       "id": "godwin-friday",
       "party": "New Democratic Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Godwin_Friday_2019.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Godwin_Friday_2026.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -1655,6 +1655,60 @@
       "startDate": "2026-09-25",
       "statusHint": null,
       "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "St. John's",
+        "coordinates": [
+          -61.844722222,
+          17.121111111
+        ],
+        "countryCode": "ATG",
+        "region": "Americas"
+      },
+      "endDate": "2026-11-04",
+      "engagements": [],
+      "eventName": "2026 Commonwealth Heads of Government Meeting",
+      "id": "godwin-friday--2026-11-03--ATG",
+      "officialId": "godwin-friday",
+      "purpose": "Attended the 2026 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2026-11-03",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Nassau",
+        "coordinates": [
+          -77.338611111,
+          25.078055555
+        ],
+        "countryCode": "BHS",
+        "region": "Americas"
+      },
+      "endDate": "1985-10-22",
+      "engagements": [],
+      "eventName": "1985 Commonwealth Heads of Government Meeting",
+      "id": "james-fitz-allen-mitchell--1985-10-16--BHS",
+      "officialId": "james-fitz-allen-mitchell",
+      "purpose": "Attended the 1985 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1985-10-16",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -8854,8 +8908,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",

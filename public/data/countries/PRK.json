@@ -3343,7 +3343,7 @@
           "url": "https://en.wikipedia.org/wiki/Pak_Ui-chun"
         }
       ],
-      "summary": "Pak Ui-chun is a North Korean diplomat and politician. He was the minister for foreign affairs of the Democratic People's Republic of Korea and was replaced by Ri Su-yong following the 2014 North Korean parliamentary election.",
+      "summary": "Pak Ui-chun is a North Korean politician who served as Minister of Foreign Affairs from 2007 to 2014. He served as North Korea's ambassador to multiple countries starting in 1973, including ambassador to Russia from 1998 to 2006.",
       "wikidataId": "Q58214"
     },
     {
@@ -4597,7 +4597,7 @@
           "url": "https://en.wikipedia.org/wiki/Kim_Yo_Jong"
         }
       ],
-      "summary": "Kim Yo Jong is a North Korean politician and diplomat, and sister of WPK General Secretary Kim Jong Un. As of February 2026 she is the director of the General Affairs Department of the Workers' Party of Korea (WPK).",
+      "summary": "Kim Yo Jong is a North Korean politician and diplomat. She is the younger sister of the supreme leader of North Korea, Kim Jong Un, and the youngest child of former supreme leader Kim Jong Il.",
       "wikidataId": "Q4330912"
     },
     {
@@ -5226,7 +5226,7 @@
           "url": "https://en.wikipedia.org/wiki/Kim_Jong_Il"
         }
       ],
-      "summary": "Kim Jong Il (16 February 1941 or 1942 – 17 December 2011) was a North Korean politician and dictator who was the second supreme leader of North Korea from the death of his father Kim Il Sung in 1994 until his own death in 2011. Posthumously, Kim Jong Il was declared an eternal leader of the Workers' Party of Korea (WPK).",
+      "summary": "Kim Jong Il (16 February 1941 – 17 December 2011) was a North Korean politician and dictator who was the second supreme leader of North Korea from the death of his father Kim Il Sung in 1994 until his own death in 2011. Posthumously, Kim Jong Il was declared an eternal leader of the Workers' Party of Korea (WPK).",
       "wikidataId": "Q10665"
     },
     {
@@ -5669,7 +5669,7 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Ulan Bator",
+        "city": "Ulaanbaatar",
         "coordinates": [
           106.905515,
           47.921357
@@ -6560,7 +6560,7 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Ulan Bator",
+        "city": "Ulaanbaatar",
         "coordinates": [
           106.905515,
           47.921357
@@ -7586,30 +7586,33 @@
       "type": "diplomatic_visit"
     },
     {
-      "datePrecision": "year",
+      "datePrecision": "day",
       "destination": {
-        "city": "Beijing",
+        "city": "Dandong",
         "coordinates": [
-          116.407526,
-          39.90403
+          124.383333333,
+          40.116666666
         ],
         "countryCode": "CHN",
         "region": "Asia"
       },
-      "endDate": "2026-12-31",
-      "engagements": [],
+      "endDate": "2026-10-23",
+      "engagements": [
+        "Kim visited the Memorial of the War to Resist US Aggression and Aid Korea with Wang and Central Foreign Affairs Commission Office director and foreign minister Wang Yi, where he l…",
+        "Kim also visited an automobile factory in Dandong."
+      ],
       "eventName": null,
-      "id": "kim-jong-un--2026-01-01--CHN",
+      "id": "kim-jong-un--2026-10-23--CHN",
       "officialId": "kim-jong-un",
-      "purpose": "As China and North Korea strengthen relations Supreme Leader Kim Jong-Un may pay a visit to Beijing in 2026 to meet with Xi Jinping and oth…",
+      "purpose": "Met with CPPCC National Committee Chairman Wang Huning.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_Kim_Jong_Un"
         }
       ],
-      "startDate": "2026-01-01",
-      "statusHint": "planned",
+      "startDate": "2026-10-23",
+      "statusHint": null,
       "type": "diplomatic_visit"
     },
     {

@@ -282,7 +282,7 @@
           "url": "https://en.wikipedia.org/wiki/Rashad_al-Alimi"
         }
       ],
-      "summary": "Rashad Muhammad al-Alimi (born 15 January 1954) is a Yemeni politician who is serving as the president of the Presidential Leadership Council (PLC) since 2022.",
+      "summary": "Rashad Muhammad al-Alimi is a Yemeni politician, and the president of the Presidential Leadership Council since April 2022.",
       "wikidataId": "Q12213376"
     },
     {
@@ -522,7 +522,7 @@
           "url": "https://en.wikipedia.org/wiki/Abdul_Aziz_Abdul_Ghani"
         }
       ],
-      "summary": "Abdul Aziz Abdul Ghani was a Yemeni politician who served as prime minister of Yemen from 1994 to 1997, under President Ali Abdullah Saleh. Ghani was a member of the General People's Congress party.",
+      "summary": "Abdul Aziz Abdul Ghani was a Yemeni politician who served as the 11th Prime Minister of the Yemen Arab Republic from 1975 to 1980, and 1983 to 1990, and as the 2nd Prime Minister of Yemen from 1994 to 1997. He was assassinated during an attempt against the life of President Ali Abdullah Saleh.",
       "wikidataId": "Q2622743"
     },
     {
@@ -643,7 +643,7 @@
           "url": "https://www.wikidata.org/wiki/Q12222671"
         }
       ],
-      "summary": "Civil servant, Yemen.",
+      "summary": "Yemeni politician.",
       "wikidataId": "Q12222671"
     },
     {
@@ -677,7 +677,7 @@
           "url": "https://en.wikipedia.org/wiki/Abdul_Salam_Sabrah"
         }
       ],
-      "summary": "Abdul Salam Sabrah (Arabic: عبد السلام صبره) (1 January 1912 – 2 February 2012) was the acting Prime Minister of the Yemen Arab Republic three times. His first term was in 1969, from 9 July to 29 July.",
+      "summary": "Abdul Salam Sabrah (Arabic: عبد السلام صبره) (1912 – 2 February 2012) was the acting Prime Minister of the Yemen Arab Republic three times. His first term was in 1969, from 9 July to 29 July.",
       "wikidataId": "Q4665705"
     },
     {
@@ -2189,7 +2189,7 @@
       "countryCode": "YEM",
       "fullName": "Abdel Nasser Al-Wali",
       "id": "abdel-nasser-al-wali",
-      "party": "Southern Transitional Council",
+      "party": "South ArabianTransitional Council",
       "photoUrl": null,
       "positions": [
         {
@@ -3754,13 +3754,13 @@
     {
       "aliases": [
         "Afrah Abdulaziz Al-Zouba",
+        "Afrah Abdulaziz Alzouba",
         "Afrah Al-Zouba",
         "Afrah Alzouba",
-        "Afrah al-Zouba",
         "Afrāḥ ʻAbd al-ʻAzīz alzwbh"
       ],
       "countryCode": "YEM",
-      "fullName": "Afrah Abdulaziz Alzouba",
+      "fullName": "Afrah al-Zouba",
       "id": "afrah-abdulaziz-alzouba",
       "party": null,
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2026_Afrah_Abdulaziz_Alzouba_of_Yemen_%D8%A3%D9%81%D8%B1%D8%A7%D8%AD_%D8%A7%D9%84%D8%B2%D9%88%D8%A8%D8%A9_(cropped).jpg?width=160",
@@ -3792,9 +3792,13 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q110522160"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Afrah_al-Zouba"
         }
       ],
-      "summary": "Yemeni development and peacebuilding expert.",
+      "summary": "Afrah Abdulaziz al-Zouba is a Yemeni diplomat and activist, and the first female Minister of Foreign Affairs and Expatriates. Before being appointed to the ministry, she was an advisor to the Prime Minister for humanitarian-related matters, had performed high-level management between the Yemeni government and international partners, and served as Minister of Planning and International Cooperation.",
       "wikidataId": "Q110522160"
     },
     {
@@ -7651,7 +7655,7 @@
           "url": "https://en.wikipedia.org/wiki/Ibrahim_Haidan"
         }
       ],
-      "summary": "Ibrahim Ali Ahmed Haidan is a Yemeni military official who serves as current Interior Minister of the internationally recognized Yemeni government. On 18 December 2020, former President Abdrabbuh Mansour Hadi appointed Maj.",
+      "summary": "Ibrahim Ali Ahmed Haidan is a Yemeni military official who serves as current Interior Minister of the internationally recognized Yemeni government. On 18 December 2020 the President Abdrabbuh Mansour Hadi appointed Maj.",
       "wikidataId": "Q113574719"
     },
     {
@@ -8857,6 +8861,18 @@
           "portfolio": "youth",
           "startDate": "2012-01-03",
           "title": "Minister of Youth and Sports"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "moammar-al-eryani-p10",
+          "ministry": "Ministry of Information",
+          "portfolio": null,
+          "startDate": "2020-12-18",
+          "title": "Minister of Information",
+          "undated": true
         }
       ],
       "sources": [
@@ -11812,7 +11828,7 @@
           "url": "https://en.wikipedia.org/wiki/Qassem_Bahaibah"
         }
       ],
-      "summary": "Qassem Mohammed Bahaibah (Arabic: قاسم محمد بحيبح, born 1973 in Marib) is a Yemeni politician who has been served as minister of Health and Population in the cabinet of Yemen since 18 December 2020.",
+      "summary": "Qassem Mohammed Qassem Bahaibah (Arabic: قاسم محمد بحيبح, born 1973 in Marib) is a Yemeni politician who has been served as Ministry of Public Health and Population in the cabinet of Yemen since 18 December 2020.",
       "wikidataId": "Q114869710"
     },
     {
@@ -12800,7 +12816,7 @@
           "url": "https://en.wikipedia.org/wiki/Salem_Saleh_bin_Braik"
         }
       ],
-      "summary": "Salem Saleh Salem bin Braik is a Yemeni politician who has served as the internationally recognised prime minister of Yemen, under the Presidential Leadership Council (PLC), from 2025 to 2026.",
+      "summary": "Salem Saleh Salem bin Braik is a Yemeni politician who served as the internationally recognised prime minister of Yemen, under the Presidential Leadership Council (PLC), from 2025 to 2026.",
       "wikidataId": "Q68837007"
     },
     {
@@ -15052,11 +15068,13 @@
     },
     {
       "aliases": [
+        "Nageeb Aloj",
+        "Najeeb Mansour Hameed Al Auj",
         "Najib Mansour Al-Awj",
         "Najib al-Awj"
       ],
       "countryCode": "YEM",
-      "fullName": "Najeeb Mansour Hameed Al Auj",
+      "fullName": "Nageeb Mansoor Hameed Aloj",
       "id": "najeeb-mansour-hameed-al-auj",
       "party": null,
       "photoUrl": null,
@@ -15353,7 +15371,7 @@
       "fullName": "عبد الرحمن شيخ اليافعي",
       "id": "q138495812",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Abdulrahman_Sheikh_Al-Yafei%2C_2026.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -15384,7 +15402,7 @@
       "fullName": "Abdullah al-Alimi Bawazeer",
       "id": "abdullah-al-alimi-bawazeer",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bawazeer_and_Fagin%2C_2023_(cropped).jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Participation_of_Kaja_Kallas%2C_in_the_UNGA_(P-070483-00-59)_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -16332,7 +16350,7 @@
       "countryCode": "YEM",
       "fullName": "Aidarus al-Zoubaidi",
       "id": "aidarus-al-zoubaidi",
-      "party": "Southern Transitional Council",
+      "party": "South ArabianTransitional Council",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Al_Zubaidi.png?width=160",
       "positions": [
         {
@@ -17137,8 +17155,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -17167,8 +17185,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -17413,8 +17431,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -18408,8 +18426,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -19395,8 +19413,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -19901,8 +19919,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -20049,8 +20067,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -20170,8 +20188,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -20318,8 +20336,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -20648,8 +20666,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -20676,8 +20694,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -20967,8 +20985,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -20995,8 +21013,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -21025,8 +21043,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -21174,8 +21192,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -21202,8 +21220,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -21260,8 +21278,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -21288,8 +21306,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -21347,8 +21365,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -21377,8 +21395,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -21436,8 +21454,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",

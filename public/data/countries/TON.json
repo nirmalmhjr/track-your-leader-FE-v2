@@ -119,7 +119,7 @@
           "url": "https://en.wikipedia.org/wiki/T%C4%81ufa%CA%BB%C4%81hau_Tupou_IV"
         }
       ],
-      "summary": "Tāufaʻāhau Tupou IV was King of Tonga from 1965 until his death in 2006. He was previously Prime Minister of Tonga from 1949 to 1965.",
+      "summary": "Tāufaʻāhau Tupou IV was King of Tonga from 1965 until his death in 2006. He was also Prime Minister of Tonga from 1949 until his accession as king.",
       "wikidataId": "Q273739"
     },
     {
@@ -1799,7 +1799,7 @@
           "url": "https://en.wikipedia.org/wiki/Tevita_Poasi_Tupou"
         }
       ],
-      "summary": "Tevita Poasi Tupou (born 27 July 1941), styled Lord Tupou of Kolofo’ou, is a Tongan judge and former politician. During his political career, he served as Attorney General, Minister of Justice and Deputy Prime Minister.",
+      "summary": "Tevita Poasi Tupou (born 27 July 1941), also known as David Tupou, styled Lord Tupou of Kolofo‘ou, is a Tongan judge and former politician. He was the first Tongan admitted to the bar in New Zealand.",
       "wikidataId": "Q3519291"
     },
     {
@@ -3560,6 +3560,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "St. John's",
+        "coordinates": [
+          -61.844722222,
+          17.121111111
+        ],
+        "countryCode": "ATG",
+        "region": "Americas"
+      },
+      "endDate": "2026-11-04",
+      "engagements": [],
+      "eventName": "2026 Commonwealth Heads of Government Meeting",
+      "id": "fatafehi-fakafanua-8th-lord-fakafanua--2026-11-03--ATG",
+      "officialId": "fatafehi-fakafanua-8th-lord-fakafanua",
+      "purpose": "Attended the 2026 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2026-11-03",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "New York City",
         "coordinates": [
           -74.006111111,
@@ -4879,6 +4906,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Apia",
+        "coordinates": [
+          -171.833333333,
+          -13.833333333
+        ],
+        "countryCode": "WSM",
+        "region": "Oceania"
+      },
+      "endDate": "2024-10-26",
+      "engagements": [],
+      "eventName": "2024 Commonwealth Heads of Government Meeting",
+      "id": "hu-akavameiliku--2024-10-25--WSM",
+      "officialId": "hu-akavameiliku",
+      "purpose": "Attended the 2024 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2024-10-25",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "New York City",
         "coordinates": [
           -74.006111111,
@@ -6022,6 +6076,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Melbourne",
+        "coordinates": [
+          144.963055555,
+          -37.814166666
+        ],
+        "countryCode": "AUS",
+        "region": "Oceania"
+      },
+      "endDate": "1981-10-07",
+      "engagements": [],
+      "eventName": "1981 Commonwealth Heads of Government Meeting",
+      "id": "tu-i-pelehake--1981-09-30--AUS",
+      "officialId": "tu-i-pelehake",
+      "purpose": "Attended the 1981 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1981_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1981-09-30",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Coolum Beach",
         "coordinates": [
           153.1,
@@ -6043,6 +6124,33 @@
         }
       ],
       "startDate": "2002-03-02",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Valletta",
+        "coordinates": [
+          14.5125,
+          35.897777777
+        ],
+        "countryCode": "MLT",
+        "region": "Europe"
+      },
+      "endDate": "2005-11-27",
+      "engagements": [],
+      "eventName": "2005 Commonwealth Heads of Government Meeting",
+      "id": "tupou-vi-of-tonga--2005-11-25--MLT",
+      "officialId": "tupou-vi-of-tonga",
+      "purpose": "Attended the 2005 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2005_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2005-11-25",
       "statusHint": null,
       "type": "summit"
     },
@@ -6435,8 +6543,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -7050,8 +7158,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",

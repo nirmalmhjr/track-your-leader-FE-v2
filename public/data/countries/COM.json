@@ -7,7 +7,7 @@
       ],
       "countryCode": "COM",
       "fullName": "Ahmed Abdallah",
-      "id": "ahmed-abdallah",
+      "id": "ahmed-abdallah-fra",
       "party": "Comorian Union for Progress",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ahmed_Abdallah_illustration.png?width=160",
       "positions": [
@@ -17,7 +17,7 @@
             "head_of_government"
           ],
           "endDate": "1989-11-26",
-          "id": "ahmed-abdallah-p1",
+          "id": "ahmed-abdallah-fra-p1",
           "ministry": null,
           "portfolio": null,
           "startDate": "1978-05-23",
@@ -29,7 +29,7 @@
             "head_of_government"
           ],
           "endDate": "1975-08-03",
-          "id": "ahmed-abdallah-p2",
+          "id": "ahmed-abdallah-fra-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "1975-07-06",
@@ -39,8 +39,9 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "FRA",
           "endDate": null,
-          "id": "ahmed-abdallah-p3",
+          "id": "ahmed-abdallah-fra-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -51,8 +52,9 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "FRA",
           "endDate": null,
-          "id": "ahmed-abdallah-p4",
+          "id": "ahmed-abdallah-fra-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -524,9 +526,9 @@
       ],
       "countryCode": "COM",
       "fullName": "Said Mohamed Jaffar",
-      "id": "said-mohamed-jaffar",
+      "id": "said-mohamed-jaffar-fra",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Said_Mohammed_Djaffar.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -534,7 +536,7 @@
             "head_of_government"
           ],
           "endDate": "1976-01-03",
-          "id": "said-mohamed-jaffar-p1",
+          "id": "said-mohamed-jaffar-fra-p1",
           "ministry": null,
           "portfolio": null,
           "startDate": "1975-08-03",
@@ -544,8 +546,9 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "FRA",
           "endDate": "1975-11-06",
-          "id": "said-mohamed-jaffar-p2",
+          "id": "said-mohamed-jaffar-fra-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "1973-05-08",
@@ -903,8 +906,8 @@
         "Said Ibrahim bin Said Ali"
       ],
       "countryCode": "COM",
-      "fullName": "Said Ibrahim Ben Ali",
-      "id": "said-ibrahim-ben-ali",
+      "fullName": "Prince Ibrahim bin Ali of Grande Comore",
+      "id": "said-ibrahim-ben-ali-fra",
       "party": null,
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Said_Ibrahim.png?width=160",
       "positions": [
@@ -913,7 +916,7 @@
             "head_of_government"
           ],
           "endDate": "1972-07-16",
-          "id": "said-ibrahim-ben-ali-p1",
+          "id": "said-ibrahim-ben-ali-fra-p1",
           "ministry": null,
           "portfolio": null,
           "startDate": "1970-04-02",
@@ -923,8 +926,9 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "FRA",
           "endDate": "1970-04-15",
-          "id": "said-ibrahim-ben-ali-p2",
+          "id": "said-ibrahim-ben-ali-fra-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "1959-05-31",
@@ -2778,7 +2782,7 @@
       ],
       "countryCode": "COM",
       "fullName": "Mohamed Ahmed",
-      "id": "mohamed-ahmed",
+      "id": "mohamed-ahmed-fra",
       "party": null,
       "photoUrl": null,
       "positions": [
@@ -2787,7 +2791,7 @@
             "minister"
           ],
           "endDate": null,
-          "id": "mohamed-ahmed-p1",
+          "id": "mohamed-ahmed-fra-p1",
           "ministry": "Ministry of the Interior, Decentralization and Territorial Administration Responsible for Relations with Institutions",
           "portfolio": "home_affairs",
           "startDate": null,
@@ -2799,7 +2803,7 @@
             "head_of_government"
           ],
           "endDate": "1978-10-03",
-          "id": "mohamed-ahmed-p2",
+          "id": "mohamed-ahmed-fra-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "1978-05-23",
@@ -2809,13 +2813,61 @@
           "categories": [
             "legislator"
           ],
-          "endDate": null,
-          "id": "mohamed-ahmed-p3",
+          "countryCode": "FRA",
+          "endDate": "1978-04-02",
+          "id": "mohamed-ahmed-fra-p3",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
-          "title": "Member of the French National Assembly",
-          "undated": true
+          "startDate": "1973-03-04",
+          "title": "Member of the French National Assembly"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "countryCode": "FRA",
+          "endDate": "1973-04-01",
+          "id": "mohamed-ahmed-fra-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1968-06-23",
+          "title": "Member of the French National Assembly"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "countryCode": "FRA",
+          "endDate": "1968-05-30",
+          "id": "mohamed-ahmed-fra-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1967-03-05",
+          "title": "Member of the French National Assembly"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "countryCode": "FRA",
+          "endDate": "1967-04-02",
+          "id": "mohamed-ahmed-fra-p6",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1962-11-18",
+          "title": "Member of the French National Assembly"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "countryCode": "FRA",
+          "endDate": "1962-10-09",
+          "id": "mohamed-ahmed-fra-p7",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1962-03-04",
+          "title": "Member of the French National Assembly"
         }
       ],
       "sources": [
@@ -3400,7 +3452,7 @@
           "url": "https://en.wikipedia.org/wiki/Said_Ali_Kemal"
         }
       ],
-      "summary": "Said Ali Kemal (1938 – 13 September 2020) was a Comorian politician. He was the son of Prince Saïd Ibrahim Ben Ali and the grandson of Sultan Said Ali bin Said Omar of Grande Comore.",
+      "summary": "Sayyid Ali Kamaluddin bin Ibrahim al-Masili also known as Said Ali Kemal (1938 – 13 September 2020) was a Comorian politician. He was the son of Prince Saïd Ibrahim Ben Ali and the grandson of Sultan Said Ali bin Said Omar of Grande Comore.",
       "wikidataId": "Q24950569"
     },
     {
@@ -3961,54 +4013,6 @@
       ],
       "summary": "Ladaenti Houmadi (born 1983 in Chandra) is a Comorian politician. Houmadi was appointed Minister of Employment, Youth, and Sports in 2018 in the government of Azali Assoumani, which she left in June 2019.",
       "wikidataId": "Q106088222"
-    },
-    {
-      "aliases": [
-        "Saïd Mohamed Cheikh"
-      ],
-      "countryCode": "COM",
-      "fullName": "Said Mohamed Cheikh",
-      "id": "said-mohamed-cheikh",
-      "party": "Democratic and Socialist Union of the Resistance",
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "said-mohamed-cheikh-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the French National Assembly",
-          "undated": true
-        },
-        {
-          "categories": [
-            "head_of_government"
-          ],
-          "endDate": null,
-          "id": "said-mohamed-cheikh-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Prime Minister of Comoros",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q2688080"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Sa%C3%AFd_Mohamed_Cheikh"
-        }
-      ],
-      "summary": "Saïd Mohamed Ben Chech Abdallah Cheikh (1 July 1904 – 16 March 1970) was the head of the Government of Comoros from 1962 until his death in 1970. Cheikh served in the French National Assembly from 1946 until 1962 and was also the president of the Parti Vert.",
-      "wikidataId": "Q2688080"
     }
   ],
   "trips": [
@@ -6912,8 +6916,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -7364,8 +7368,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -8062,8 +8066,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -8530,8 +8534,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -9007,8 +9011,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -9537,8 +9541,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -10180,8 +10184,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -10269,8 +10273,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -10730,8 +10734,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",

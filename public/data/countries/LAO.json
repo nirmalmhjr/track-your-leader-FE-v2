@@ -76,7 +76,7 @@
           "url": "https://en.wikipedia.org/wiki/Bounnhang_Vorachit"
         }
       ],
-      "summary": "Bounnhang Vorachit is a Laotian politician. He was previously General Secretary of the Lao People's Revolutionary Party and President of Laos from 2016 to 2021.",
+      "summary": "Bounnhang Vorachit is a retired Laotian politician who was General Secretary of the Lao People's Revolutionary Party (LPRP), the country's top leader, and President of Laos from 2016 to 2021. He was previously prime minister from 2001 to 2006 and vice president from 2006 to 2016.",
       "wikidataId": "Q470024"
     },
     {
@@ -142,7 +142,7 @@
           "url": "https://en.wikipedia.org/wiki/Choummaly_Sayasone"
         }
       ],
-      "summary": "Lieutenant General Choummaly Sayasone is a Laotian politician who was General Secretary (supreme leader) of the Lao People's Revolutionary Party (LPRP) and President of Laos (head of state) from 2006 to 2016.",
+      "summary": "Lieutenant General Choummaly Sayasone is a retired Laotian politician and army officer who was General Secretary of the Lao People's Revolutionary Party (LPRP), the country's supreme leader, and President of Laos from 2006 to 2016. Born into a farming family in Attapeu Province, Sayasone joined the communist Pathet Lao forces in 1954 and the party in 1955, and he rose through the army during the Laotian Civil War to command the armed forces of Xieng Khouang Province in 1975.",
       "wikidataId": "Q57444"
     },
     {
@@ -282,31 +282,70 @@
     {
       "aliases": [],
       "countryCode": "LAO",
-      "fullName": "Savang Vathana",
-      "id": "savang-vathana",
+      "fullName": "Sisavang Vatthana",
+      "id": "sisavang-vatthana",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kroonprins_Savang_%2C_nieuwe_Koning_van_Laos%2C_Bestanddeelnr_910-7908.jpg?width=160",
       "positions": [
         {
           "categories": [
             "head_of_state"
           ],
-          "endDate": "1963-02-27",
-          "id": "savang-vathana-p1",
+          "endDate": "1975-12-02",
+          "id": "sisavang-vatthana-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1963-02-25",
-          "title": "Monarch"
+          "startDate": "1959-10-29",
+          "title": "King of Laos"
         }
       ],
       "sources": [
         {
-          "label": "US Office of the Historian",
-          "url": "https://history.state.gov/departmenthistory/visits"
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q379797"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sisavang_Vatthana"
         }
       ],
-      "summary": "",
-      "wikidataId": null
+      "summary": "Sisavang Vatthana (Lao: ພຣະບາທສົມເດັຈພຣະເຈົ້າມະຫາຊີວິຕສີສວ່າງວັດທະນາ) or sometimes Savang Vatthana was the last king of the Kingdom of Laos and the 6th prime minister of Laos serving from 29 October to 21 November 1951. He ruled from 1959 after his father's death until his forced abdication in 1975.",
+      "wikidataId": "Q379797"
+    },
+    {
+      "aliases": [
+        "Sisavang Phoulivong"
+      ],
+      "countryCode": "LAO",
+      "fullName": "Sisavang Vong",
+      "id": "sisavang-vong",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sisavang_Vong_-_1951.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "endDate": "1959-10-29",
+          "id": "sisavang-vong-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1904-04-28",
+          "title": "King of Laos"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q379794"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sisavang_Vong"
+        }
+      ],
+      "summary": "King Sisavangvong (Lao: ພຣະບາທສົມເດັຈພຣະເຈົ້າມະຫາຊີວິຕສີສວ່າງວົງສ໌; born Prince Khao (ຂາວ) 14 July 1885 – 29 October 1959), known by his courtesy name Sisavangvong, was the last ruler of the Lao Kingdom of Luang Prabang and the founding king of the Kingdom of Laos. Born Prince Khao on 14 July 1885, he ascended the throne at the age of 18 following the death of his father.",
+      "wikidataId": "Q379794"
     },
     {
       "aliases": [],
@@ -818,7 +857,7 @@
           "url": "https://en.wikipedia.org/wiki/Bounthong_Chitmany"
         }
       ],
-      "summary": "Bounthong Chitmany is a Laotian politician who has been the Vice President of Laos alongside Pany Yathotou since 2021. He was Deputy Prime Minister from 2016 to 2021.",
+      "summary": "Bounthong Chitmany is a Laotian politician who served as the Vice President of Laos alongside Pany Yathotou from 2021 to 2026. He was Deputy Prime Minister from 2016 to 2021.",
       "wikidataId": "Q104904363"
     },
     {
@@ -1049,7 +1088,7 @@
           "categories": [
             "deputy_leader"
           ],
-          "endDate": null,
+          "endDate": "2026-12-01",
           "id": "saleumxai-kommasit-p1",
           "ministry": null,
           "portfolio": null,
@@ -1067,7 +1106,9 @@
       "wikidataId": null
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Saleumsay Kommasith"
+      ],
       "countryCode": "LAO",
       "fullName": "Saleumxay Kommasith",
       "id": "saleumxay-kommasith",
@@ -1998,7 +2039,7 @@
           "url": "https://en.wikipedia.org/wiki/Phaivy_Siboualipha"
         }
       ],
-      "summary": "Phaivy Siboualipha, also rendered Phayvy Sibualipha, is a Laotian politician and judge who has served as President of the People's Supreme Court of Laos since March 2026. He previously served as Minister of Justice from 2021 to 2026.",
+      "summary": "Phaivy Siboualipha (Lao: ໄພວີ ສີບົວລິພາ), also rendered Phayvy Sibualipha, is a Laotian politician and judge who has served as President of the People's Supreme Court of Laos since March 2026. He previously served as Minister of Justice from 2021 to 2026.",
       "wikidataId": "Q114451206"
     },
     {
@@ -5115,30 +5156,29 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Washington",
+        "city": "Lapu-Lapu City",
         "coordinates": [
-          -77.0369,
-          38.9072
+          123.9488,
+          10.3127
         ],
-        "countryCode": "USA",
-        "precision": "country",
-        "region": "Americas"
+        "countryCode": "PHL",
+        "region": "Asia"
       },
-      "endDate": "1963-02-27",
+      "endDate": "2026-05-08",
       "engagements": [],
-      "eventName": null,
-      "id": "savang-vathana--1963-02-25--USA",
-      "officialId": "savang-vathana",
-      "purpose": "State visit. In U.S. February 21–27, visited Knoxville (Tennessee) and New York City.",
+      "eventName": "2026 ASEAN Summits",
+      "id": "saleumxay-kommasith--2026-05-06--PHL",
+      "officialId": "saleumxay-kommasith",
+      "purpose": "Attended the 2026 ASEAN Summits",
       "sources": [
         {
-          "label": "US Office of the Historian",
-          "url": "https://history.state.gov/departmenthistory/visits"
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_ASEAN_Summits"
         }
       ],
-      "startDate": "1963-02-25",
+      "startDate": "2026-05-06",
       "statusHint": null,
-      "type": "state_visit"
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -5165,6 +5205,34 @@
         }
       ],
       "startDate": "1999-05-23",
+      "statusHint": null,
+      "type": "state_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Washington",
+        "coordinates": [
+          -77.0369,
+          38.9072
+        ],
+        "countryCode": "USA",
+        "precision": "country",
+        "region": "Americas"
+      },
+      "endDate": "1963-02-27",
+      "engagements": [],
+      "eventName": null,
+      "id": "sisavang-vatthana--1963-02-25--USA",
+      "officialId": "sisavang-vatthana",
+      "purpose": "State visit. In U.S. February 21–27, visited Knoxville (Tennessee) and New York City.",
+      "sources": [
+        {
+          "label": "US Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/visits"
+        }
+      ],
+      "startDate": "1963-02-25",
       "statusHint": null,
       "type": "state_visit"
     },
@@ -5335,28 +5403,27 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Manila",
+        "city": "Lapu-Lapu City",
         "coordinates": [
-          120.977222222,
-          14.595833333
+          123.9488,
+          10.3127
         ],
         "countryCode": "PHL",
-        "precision": "country",
         "region": "Asia"
       },
-      "endDate": "2026-05-09",
+      "endDate": "2026-05-08",
       "engagements": [],
-      "eventName": null,
-      "id": "sonexay-siphandone--2026-05-07--PHL",
+      "eventName": "2026 ASEAN Summits",
+      "id": "sonexay-siphandone--2026-05-06--PHL",
       "officialId": "sonexay-siphandone",
-      "purpose": "Attended the 48th ASEAN Summit and related meetings in Lapu-Lapu City",
+      "purpose": "Attended the 2026 ASEAN Summits",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_the_Philippines"
+          "url": "https://en.wikipedia.org/wiki/2026_ASEAN_Summits"
         }
       ],
-      "startDate": "2026-05-07",
+      "startDate": "2026-05-06",
       "statusHint": null,
       "type": "summit"
     },

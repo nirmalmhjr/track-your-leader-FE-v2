@@ -171,19 +171,19 @@
           "id": "denis-becirovic-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2026-03-16",
-          "title": "Chairman of the Presidency of Bosnia and Herzegovina"
+          "startDate": "2022-11-16",
+          "title": "Presidency Member (Bosniak)"
         },
         {
           "categories": [
             "senior_official"
           ],
-          "endDate": null,
+          "endDate": "2026-11-16",
           "id": "denis-becirovic-p3",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2022-11-16",
-          "title": "Presidency Member (Bosniak)"
+          "startDate": "2026-03-16",
+          "title": "Chairman of the Presidency of Bosnia and Herzegovina"
         },
         {
           "categories": [
@@ -211,7 +211,7 @@
           "url": "https://en.wikipedia.org/wiki/Denis_Be%C4%87irovi%C4%87"
         }
       ],
-      "summary": "Denis Bećirović (born 28 November 1975) is a Bosnian politician, professor and historian who has served as the Bosniak member of the Presidency of Bosnia and Herzegovina since 2022. He has also been serving as chairman of the Presidency since March 2026.",
+      "summary": "Denis Bećirović (born 28 November 1975) is a Bosnian politician, professor and historian who has served as the Bosniak member of the Presidency of Bosnia and Herzegovina since 2022. Previously, Bećirović was a member of the national House of Peoples from 2019 to 2022.",
       "wikidataId": "Q13081568"
     },
     {
@@ -330,7 +330,7 @@
       "fullName": "Željka Cvijanović",
       "id": "zeljka-cvijanovic",
       "party": "Alliance of Independent Social Democrats",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%C5%BDeljka_Cvijanovi%C4%87_(2024-12-18).jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%C5%BDeljka_Cvijanovi%C4%87_(2026-11-25)_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -351,6 +351,17 @@
           "id": "zeljka-cvijanovic-p2",
           "ministry": null,
           "portfolio": null,
+          "startDate": "2026-11-16",
+          "title": "Chairman of the Presidency of Bosnia and Herzegovina"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": null,
+          "id": "zeljka-cvijanovic-p3",
+          "ministry": null,
+          "portfolio": null,
           "startDate": "2022-11-16",
           "title": "Presidency Member (Serb)"
         },
@@ -359,7 +370,7 @@
             "senior_official"
           ],
           "endDate": "2025-07-16",
-          "id": "zeljka-cvijanovic-p3",
+          "id": "zeljka-cvijanovic-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2024-11-16",
@@ -370,7 +381,7 @@
             "senior_official"
           ],
           "endDate": "2023-07-16",
-          "id": "zeljka-cvijanovic-p4",
+          "id": "zeljka-cvijanovic-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "2022-11-16",
@@ -381,7 +392,7 @@
             "senior_official"
           ],
           "endDate": "2022-11-15",
-          "id": "zeljka-cvijanovic-p5",
+          "id": "zeljka-cvijanovic-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": "2018-11-19",
@@ -392,7 +403,7 @@
             "regional_leader"
           ],
           "endDate": "2018-11-19",
-          "id": "zeljka-cvijanovic-p6",
+          "id": "zeljka-cvijanovic-p7",
           "ministry": null,
           "portfolio": null,
           "startDate": "2013-03-12",
@@ -2073,6 +2084,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "SRB",
           "endDate": "2018-12-18",
           "id": "zoran-tegeltija-p3",
           "ministry": "Ministry of Finance",
@@ -2553,7 +2565,7 @@
           "id": "zeljko-komsic-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2018-11-20",
+          "startDate": "2025-07-16",
           "title": "Presidency Member (Croat)"
         },
         {
@@ -3719,8 +3731,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -4481,8 +4493,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -4926,8 +4938,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -5254,8 +5266,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -5831,8 +5843,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -6330,8 +6342,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -7611,8 +7623,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -11099,8 +11111,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -12224,8 +12236,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",

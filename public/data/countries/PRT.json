@@ -2201,7 +2201,7 @@
           "url": "https://en.wikipedia.org/wiki/Ana_Catarina_Mendes"
         }
       ],
-      "summary": "Ana Catarina Veiga dos Santos Mendonça Mendes (born 14 January 1973) is a Portuguese politician of the Socialist Party (PS) who has been a member of the Assembly of the Republic since 1995 and, from 2019, led the party in Parliament. In March 2022, she was appointed Minister of Parliamentary Affairs in the XXIII Constitutional Government, a position she held until after the March 2024 national election.",
+      "summary": "Ana Catarina Veiga dos Santos Mendonça Mendes (born 14 January 1973) is a Portuguese politician of the Socialist Party (PS) was a member of the Assembly of the Republic from 1995 to 2024. From 2019, she led the party in Parliament.",
       "wikidataId": "Q65498266"
     },
     {
@@ -2290,7 +2290,7 @@
           "url": "https://www.wikidata.org/wiki/Q139847270"
         }
       ],
-      "summary": "Portugese politician.",
+      "summary": "Portuguese politician.",
       "wikidataId": "Q139847270"
     },
     {
@@ -2366,7 +2366,7 @@
           "url": "https://www.wikidata.org/wiki/Q138655190"
         }
       ],
-      "summary": "Portugese politician.",
+      "summary": "Portuguese politician.",
       "wikidataId": "Q138655190"
     },
     {
@@ -2639,7 +2639,8 @@
     {
       "aliases": [
         "Angelo Correia",
-        "José Ângelo Correia"
+        "José Ângelo Correia",
+        "José Ângelo Ferreira Correia"
       ],
       "countryCode": "PRT",
       "fullName": "Ângelo Correia",
@@ -2746,7 +2747,7 @@
           "url": "https://www.wikidata.org/wiki/Q21290153"
         }
       ],
-      "summary": "Civil servant, Portugal.",
+      "summary": "",
       "wikidataId": "Q21290153"
     },
     {
@@ -3023,7 +3024,9 @@
     {
       "aliases": [
         "Antonio C.de Abreu Freire Egas Moniz",
+        "Antonio Caetano de Abreu Freire Egas Moniz",
         "Antonio Egas Moniz",
+        "António Caetano de Abreu Freire Egas Moniz",
         "Egas Moniz"
       ],
       "countryCode": "PRT",
@@ -3721,7 +3724,7 @@
           "url": "https://en.wikipedia.org/wiki/Carlos_Costa_Neves"
         }
       ],
-      "summary": "The Social Democratic Party (Portuguese: Partido Social Democrata [pɐɾˈtiðu susiˈal dɨmuˈkɾatɐ], PSD) is a liberal-conservative political party in Portugal that is currently the country's ruling party. Commonly known by its colloquial initials PSD, on ballot papers its initials appear as its official form PPD/PSD, with the first three letters coming from the party's original name, the Democratic People's Party (Partido Popular Democrático, PPD).",
+      "summary": "The Social Democratic Party (Portuguese: Partido Social Democrata [pɐɾˈtiðu susiˈal dɨmuˈkɾatɐ], PSD) is a liberal-conservative political party in Portugal. Commonly known by its colloquial initials PSD, on ballot papers its initials appear as its official form PPD/PSD, with the first three letters coming from the party's original name, the Democratic People's Party (Partido Popular Democrático, PPD).",
       "wikidataId": "Q9184746"
     },
     {
@@ -3845,7 +3848,7 @@
           "url": "https://en.wikipedia.org/wiki/Carlos_Melancia"
         }
       ],
-      "summary": "Carlos Montez Melancia (21 August 1927 – 23 October 2022) was a Portuguese politician. He was the Governor of Macau from 9 July 1987 to 23 April 1992.",
+      "summary": "Carlos Montez Melancia (21 August 1927 – 23 October 2022) was a Portuguese politician. He was the Governor of Macau from 1987 to 1990.",
       "wikidataId": "Q5042399"
     },
     {
@@ -4288,10 +4291,11 @@
     },
     {
       "aliases": [
-        "Diogo Pinto de Freitas do Amaral"
+        "Diogo Pinto de Freitas do Amaral",
+        "Diogo de Freitas do Amaral"
       ],
       "countryCode": "PRT",
-      "fullName": "Diogo de Freitas do Amaral",
+      "fullName": "Diogo Freitas do Amaral",
       "id": "diogo-de-freitas-do-amaral",
       "party": "Socialist Party",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Professor_Doutor_Diogo_Freitas_do_Amaral.png?width=160",
@@ -4342,10 +4346,21 @@
         },
         {
           "categories": [
-            "minister"
+            "deputy_leader"
           ],
           "endDate": "1981-01-09",
           "id": "diogo-de-freitas-do-amaral-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1980-01-03",
+          "title": "Deputy Prime Minister of Portugal"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1981-01-09",
+          "id": "diogo-de-freitas-do-amaral-p6",
           "ministry": "Ministry of Foreign Affairs",
           "portfolio": "foreign_affairs",
           "startDate": "1980-01-03",
@@ -4356,7 +4371,7 @@
             "head_of_government"
           ],
           "endDate": "1981-01-09",
-          "id": "diogo-de-freitas-do-amaral-p6",
+          "id": "diogo-de-freitas-do-amaral-p7",
           "ministry": null,
           "portfolio": null,
           "startDate": "1980-12-04",
@@ -4367,7 +4382,7 @@
             "legislator"
           ],
           "endDate": "1980-01-02",
-          "id": "diogo-de-freitas-do-amaral-p7",
+          "id": "diogo-de-freitas-do-amaral-p8",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -4378,7 +4393,7 @@
             "legislator"
           ],
           "endDate": "1976-04-02",
-          "id": "diogo-de-freitas-do-amaral-p8",
+          "id": "diogo-de-freitas-do-amaral-p9",
           "ministry": null,
           "portfolio": null,
           "startDate": "1975-06-02",
@@ -4389,7 +4404,7 @@
             "legislator"
           ],
           "endDate": null,
-          "id": "diogo-de-freitas-do-amaral-p9",
+          "id": "diogo-de-freitas-do-amaral-p10",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -4401,7 +4416,7 @@
             "legislator"
           ],
           "endDate": null,
-          "id": "diogo-de-freitas-do-amaral-p10",
+          "id": "diogo-de-freitas-do-amaral-p11",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -4756,7 +4771,7 @@
           "url": "https://www.wikidata.org/wiki/Q18707747"
         }
       ],
-      "summary": "Civil servant, Portugal.",
+      "summary": "",
       "wikidataId": "Q18707747"
     },
     {
@@ -5523,7 +5538,7 @@
           "url": "https://www.wikidata.org/wiki/Q16930119"
         }
       ],
-      "summary": "Civil servant, Portugal.",
+      "summary": "",
       "wikidataId": "Q16930119"
     },
     {
@@ -7915,7 +7930,7 @@
           "url": "https://www.wikidata.org/wiki/Q10310669"
         }
       ],
-      "summary": "Civil servant, Portugal.",
+      "summary": "",
       "wikidataId": "Q10310669"
     },
     {
@@ -12217,7 +12232,7 @@
           "url": "https://www.wikidata.org/wiki/Q10389304"
         }
       ],
-      "summary": "Civil servant, Portugal.",
+      "summary": "",
       "wikidataId": "Q10389304"
     },
     {
@@ -12263,7 +12278,7 @@
       "fullName": "Vítor Alves",
       "id": "vitor-alves",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/V%C3%ADtor_Alves.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vitor_Alves_em_N%E2%80%99Riquinha.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -12317,7 +12332,7 @@
           "url": "https://www.wikidata.org/wiki/Q20046250"
         }
       ],
-      "summary": "Civil servant, Portugal.",
+      "summary": "",
       "wikidataId": "Q20046250"
     },
     {
@@ -14787,7 +14802,7 @@
       "fullName": "Margarida Marques",
       "id": "margarida-marques",
       "party": "Socialist Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/HAND_SHAKE_2016-09-02_(28782106053)_(cropped)_-_Margarida_Marques.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Margarida_Marques_MEP.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -16231,8 +16246,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -17706,8 +17721,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -18195,7 +18210,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_An%C3%ADbal_Cavaco_Silva"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Carl_XVI_Gustaf"
         }
       ],
       "startDate": "2013-10-01",
@@ -18592,20 +18607,23 @@
       "destination": {
         "city": "Paris",
         "coordinates": [
-          2.3522,
-          48.8566
+          2.352222222,
+          48.856666666
         ],
         "countryCode": "FRA",
-        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2015-12-03",
+      "endDate": "2015-11-30",
       "engagements": [],
       "eventName": "UN Climate Change Conference",
       "id": "antonio-costa--2015-11-30--FRA",
       "officialId": "antonio-costa",
-      "purpose": "Attended UN Climate Change Conference",
+      "purpose": "António Costa attended the 2015 United Nations Climate Change Conference.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -18620,11 +18638,10 @@
       "destination": {
         "city": "Brussels",
         "coordinates": [
-          4.351666666,
+          4.3525,
           50.846666666
         ],
         "countryCode": "BEL",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2015-12-18",
@@ -18632,8 +18649,12 @@
       "eventName": "European Council Summit",
       "id": "antonio-costa--2015-12-17--BEL",
       "officialId": "antonio-costa",
-      "purpose": "Attended European Council Summit",
+      "purpose": "António Costa attended the European Council meeting.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -18657,7 +18678,7 @@
       "endDate": "2016-01-19",
       "engagements": [],
       "eventName": null,
-      "id": "antonio-costa--2016-01-19--CPV",
+      "id": "antonio-costa--2016-01-17--CPV",
       "officialId": "antonio-costa",
       "purpose": "António Costa, on his first official visit to Cape Verde as Prime Minister, was accompanied by the Minister of Foreign Affairs, Augusto San…",
       "sources": [
@@ -18666,7 +18687,7 @@
           "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
         }
       ],
-      "startDate": "2016-01-19",
+      "startDate": "2016-01-17",
       "statusHint": null,
       "type": "official_visit"
     },
@@ -18738,20 +18759,23 @@
       "destination": {
         "city": "Brussels",
         "coordinates": [
-          4.351666666,
+          4.3525,
           50.846666666
         ],
         "countryCode": "BEL",
-        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2016-02-19",
+      "endDate": "2016-02-20",
       "engagements": [],
       "eventName": "European Council Summit",
       "id": "antonio-costa--2016-02-18--BEL",
       "officialId": "antonio-costa",
-      "purpose": "Attended European Council Summit",
+      "purpose": "António Costa attended the European Council meeting.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -18822,6 +18846,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2016-03-18",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2016-03-17--BEL",
+      "officialId": "antonio-costa",
+      "purpose": "António Costa attended the European Council meeting.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2016-03-17",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Athens",
         "coordinates": [
           23.728055555,
@@ -18830,7 +18881,7 @@
         "countryCode": "GRC",
         "region": "Europe"
       },
-      "endDate": "2016-04-11",
+      "endDate": "2016-04-12",
       "engagements": [
         "In an interview with the newspaper Ekathimerini, Costa advocated for \"more Europe\".",
         "Met Prime Minister Alexis Tsipras"
@@ -18894,7 +18945,6 @@
       },
       "endDate": "2016-06-19",
       "engagements": [
-        "The Portuguese Prime Minister also attended the Austria vs Portugal match during the 2016 European Football Championship.",
         "Met President Francois Hollande"
       ],
       "eventName": null,
@@ -18920,11 +18970,10 @@
       "destination": {
         "city": "Brussels",
         "coordinates": [
-          4.351666666,
+          4.3525,
           50.846666666
         ],
         "countryCode": "BEL",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2016-06-29",
@@ -18932,8 +18981,12 @@
       "eventName": "European Council Summit",
       "id": "antonio-costa--2016-06-28--BEL",
       "officialId": "antonio-costa",
-      "purpose": "Attended European Council Summit",
+      "purpose": "António Costa attended the European Council meeting.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -18948,11 +19001,10 @@
       "destination": {
         "city": "Paris",
         "coordinates": [
-          2.3522,
-          48.8566
+          2.352222222,
+          48.856666666
         ],
         "countryCode": "FRA",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2016-06-30",
@@ -18960,14 +19012,45 @@
       "eventName": null,
       "id": "antonio-costa--2016-06-30--FRA",
       "officialId": "antonio-costa",
-      "purpose": "Visit to France",
+      "purpose": "Costa attended to the game Portugal vs Poland of UEFA Euro 2016.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
       "startDate": "2016-06-30",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Paris",
+        "coordinates": [
+          2.352222222,
+          48.856666666
+        ],
+        "countryCode": "FRA",
+        "region": "Europe"
+      },
+      "endDate": "2016-07-06",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2016-07-06--FRA",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended to the game Portugal vs Wales of UEFA Euro 2016.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2016-07-06",
       "statusHint": null,
       "type": "other"
     },
@@ -18987,11 +19070,11 @@
       "eventName": "2016 Warsaw NATO summit",
       "id": "antonio-costa--2016-07-08--POL",
       "officialId": "antonio-costa",
-      "purpose": "Attended the 2016 Warsaw NATO summit",
+      "purpose": "António Costa attended the 2016 Warsaw NATO summit.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/2016_Warsaw_NATO_summit"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
         },
         {
           "label": "COLT dataset",
@@ -19199,7 +19282,7 @@
       "endDate": "2016-09-17",
       "engagements": [],
       "eventName": "European Council Summit",
-      "id": "antonio-costa--2016-09-17--SVK",
+      "id": "antonio-costa--2016-09-16--SVK",
       "officialId": "antonio-costa",
       "purpose": "Informal summit in the Slovak capital, Bratislava, where the Prime Minister met with several European leaders.",
       "sources": [
@@ -19212,7 +19295,7 @@
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2016-09-17",
+      "startDate": "2016-09-16",
       "statusHint": null,
       "type": "summit"
     },
@@ -19287,6 +19370,87 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2016-10-21",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2016-10-20--BEL",
+      "officialId": "antonio-costa",
+      "purpose": "António Costa attended the European Council meeting.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2016-10-20",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Cartagena de Indias",
+        "coordinates": [
+          -75.525277777,
+          10.423611111
+        ],
+        "countryCode": "COL",
+        "region": "Americas"
+      },
+      "endDate": "2016-10-30",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2016-10-29--COL",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the XXV Ibero-American Summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2016-10-29",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brasília",
+        "coordinates": [
+          -47.882777777,
+          -15.793888888
+        ],
+        "countryCode": "BRA",
+        "region": "Americas"
+      },
+      "endDate": "2016-11-01",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2016-10-31--BRA",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the XI CPLP Summit and the XII Portugal–Brazil Summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2016-10-31",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Madrid",
         "coordinates": [
           -3.703333333,
@@ -19320,7 +19484,7 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Marrakech",
+        "city": "Marrakesh",
         "coordinates": [
           -7.98108,
           31.62947
@@ -19335,7 +19499,7 @@
       "eventName": null,
       "id": "antonio-costa--2016-11-15--MAR",
       "officialId": "antonio-costa",
-      "purpose": "António Costa participated in the climate change conference held in Marrakech.",
+      "purpose": "António Costa participated in the climate change conference held in Marrakesh.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -19378,20 +19542,23 @@
       "destination": {
         "city": "Brussels",
         "coordinates": [
-          4.351666666,
+          4.3525,
           50.846666666
         ],
         "countryCode": "BEL",
-        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2016-12-16",
+      "endDate": "2016-12-15",
       "engagements": [],
       "eventName": "European Council Summit",
       "id": "antonio-costa--2016-12-15--BEL",
       "officialId": "antonio-costa",
-      "purpose": "Attended European Council Summit",
+      "purpose": "Costa attended an informal meeting of EU heads of state or government.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -19417,7 +19584,7 @@
       "eventName": null,
       "id": "antonio-costa--2017-01-07--IND",
       "officialId": "antonio-costa",
-      "purpose": "State visit",
+      "purpose": "Costa made a State Visit to India.",
       "sources": [
         {
           "label": "Ministry of External Affairs, India",
@@ -19425,7 +19592,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://pt.wikipedia.org/wiki/Lista_de_viagens_primo-ministeriais_de_Ant%C3%B3nio_Costa"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
         },
         {
           "label": "COLT dataset",
@@ -19435,6 +19602,33 @@
       "startDate": "2017-01-07",
       "statusHint": null,
       "type": "state_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Valletta",
+        "coordinates": [
+          14.5125,
+          35.897777777
+        ],
+        "countryCode": "MLT",
+        "region": "Europe"
+      },
+      "endDate": "2017-02-03",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2017-02-03--MLT",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended an informal European Council meeting.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2017-02-03",
+      "statusHint": null,
+      "type": "other"
     },
     {
       "datePrecision": "day",
@@ -19452,11 +19646,11 @@
       "eventName": null,
       "id": "antonio-costa--2017-02-12--CAF",
       "officialId": "antonio-costa",
-      "purpose": "Visit to Central African Republic",
+      "purpose": "Costa made a surprise visit to Portuguese military personnel participating in the UN MINUSCA mission.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://pt.wikipedia.org/wiki/Lista_de_viagens_primo-ministeriais_de_Ant%C3%B3nio_Costa"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
         }
       ],
       "startDate": "2017-02-12",
@@ -19479,36 +19673,39 @@
       "eventName": null,
       "id": "antonio-costa--2017-02-20--CPV",
       "officialId": "antonio-costa",
-      "purpose": "Visit to Cape Verde",
+      "purpose": "Costa participate in the IV Portugal–Cape Verde Summit.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://pt.wikipedia.org/wiki/Lista_de_viagens_primo-ministeriais_de_Ant%C3%B3nio_Costa"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
         }
       ],
       "startDate": "2017-02-20",
       "statusHint": null,
-      "type": "other"
+      "type": "summit"
     },
     {
       "datePrecision": "day",
       "destination": {
         "city": "Brussels",
         "coordinates": [
-          4.351666666,
+          4.3525,
           50.846666666
         ],
         "countryCode": "BEL",
-        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2017-03-10",
+      "endDate": "2017-03-09",
       "engagements": [],
       "eventName": "European Council Summit",
       "id": "antonio-costa--2017-03-09--BEL",
       "officialId": "antonio-costa",
-      "purpose": "Attended European Council Summit",
+      "purpose": "Costa attended the European Council meeting.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -19580,7 +19777,7 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Luxembourg",
+        "city": "Luxembourg City",
         "coordinates": [
           6.13,
           49.611388888
@@ -19593,16 +19790,16 @@
       "eventName": null,
       "id": "antonio-costa--2017-04-05--LUX",
       "officialId": "antonio-costa",
-      "purpose": "Visit to Luxembourg",
+      "purpose": "Costa made an official bilateral visit, and met with Prime Minister Xavier Bettel.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://pt.wikipedia.org/wiki/Lista_de_viagens_primo-ministeriais_de_Ant%C3%B3nio_Costa"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
         }
       ],
       "startDate": "2017-04-05",
       "statusHint": null,
-      "type": "other"
+      "type": "bilateral_meeting"
     },
     {
       "datePrecision": "day",
@@ -19620,11 +19817,11 @@
       "eventName": "Southern EU States Summit",
       "id": "antonio-costa--2017-04-10--ESP",
       "officialId": "antonio-costa",
-      "purpose": "Attended Southern EU States Summit",
+      "purpose": "Costa participate in the Southern European Countries Summit.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://pt.wikipedia.org/wiki/Lista_de_viagens_primo-ministeriais_de_Ant%C3%B3nio_Costa"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
         },
         {
           "label": "COLT dataset",
@@ -19679,23 +19876,23 @@
       "eventName": null,
       "id": "antonio-costa--2017-05-08--QAT",
       "officialId": "antonio-costa",
-      "purpose": "Visit to Qatar",
+      "purpose": "Costa made an official 24-hour visit, and met with Emir Tamim bin Hamad Al Thani.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://pt.wikipedia.org/wiki/Lista_de_viagens_primo-ministeriais_de_Ant%C3%B3nio_Costa"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
         }
       ],
       "startDate": "2017-05-08",
       "statusHint": null,
-      "type": "other"
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
       "destination": {
         "city": "Brussels",
         "coordinates": [
-          4.351666666,
+          4.3525,
           50.846666666
         ],
         "countryCode": "BEL",
@@ -19706,11 +19903,11 @@
       "eventName": "2017 Brussels NATO summit",
       "id": "antonio-costa--2017-05-25--BEL",
       "officialId": "antonio-costa",
-      "purpose": "Attended the 2017 Brussels NATO summit",
+      "purpose": "Costa attended the 2017 Brussels NATO summit.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/2017_Brussels_NATO_summit"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
         },
         {
           "label": "COLT dataset",
@@ -19754,6 +19951,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "São Paulo",
+        "coordinates": [
+          -46.633947222,
+          -23.550394444
+        ],
+        "countryCode": "BRA",
+        "region": "Americas"
+      },
+      "endDate": "2017-06-11",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2017-06-10--BRA",
+      "officialId": "antonio-costa",
+      "purpose": "Costa participate in the Portugal Day celebrations.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2017-06-10",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Buenos Aires",
         "coordinates": [
           -58.381944444,
@@ -19769,11 +19993,11 @@
       "eventName": null,
       "id": "antonio-costa--2017-06-12--ARG",
       "officialId": "antonio-costa",
-      "purpose": "Visit to Argentina",
+      "purpose": "Costa made an official visit and met with President Mauricio Macri.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://pt.wikipedia.org/wiki/Lista_de_viagens_primo-ministeriais_de_Ant%C3%B3nio_Costa"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
         },
         {
           "label": "COLT dataset",
@@ -19800,27 +20024,26 @@
       "eventName": null,
       "id": "antonio-costa--2017-06-14--CHL",
       "officialId": "antonio-costa",
-      "purpose": "Visit to Chile",
+      "purpose": "Costa made an official visit and met with President Michelle Bachelet.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://pt.wikipedia.org/wiki/Lista_de_viagens_primo-ministeriais_de_Ant%C3%B3nio_Costa"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
         }
       ],
       "startDate": "2017-06-14",
       "statusHint": null,
-      "type": "other"
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
       "destination": {
         "city": "Brussels",
         "coordinates": [
-          4.351666666,
+          4.3525,
           50.846666666
         ],
         "countryCode": "BEL",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2017-06-23",
@@ -19828,8 +20051,12 @@
       "eventName": "European Council Summit",
       "id": "antonio-costa--2017-06-22--BEL",
       "officialId": "antonio-costa",
-      "purpose": "Attended European Council Summit",
+      "purpose": "Costa attended the European Council meeting.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -19855,16 +20082,16 @@
       "eventName": null,
       "id": "antonio-costa--2017-07-28--FRA",
       "officialId": "antonio-costa",
-      "purpose": "Visit to France",
+      "purpose": "Costa made a working visit and met with President Emmanuel Macron at the Élysée Palace.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://pt.wikipedia.org/wiki/Lista_de_viagens_primo-ministeriais_de_Ant%C3%B3nio_Costa"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
         }
       ],
       "startDate": "2017-07-28",
       "statusHint": null,
-      "type": "other"
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
@@ -19902,13 +20129,39 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Stockholm",
+        "city": "Brussels",
         "coordinates": [
-          18.068611111,
-          59.329444444
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2017-10-20",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2017-10-19--BEL",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the European Council meeting.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2017-10-19",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Gothenburg",
+        "coordinates": [
+          11.9675,
+          57.7075
         ],
         "countryCode": "SWE",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2017-11-17",
@@ -19916,14 +20169,72 @@
       "eventName": "European Social Summit",
       "id": "antonio-costa--2017-11-17--SWE",
       "officialId": "antonio-costa",
-      "purpose": "Attended European Social Summit",
+      "purpose": "Costa participate in the Social Summit for Fair Jobs and Growth.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
       "startDate": "2017-11-17",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Tunis",
+        "coordinates": [
+          10.18,
+          36.800833333
+        ],
+        "countryCode": "TUN",
+        "region": "Africa"
+      },
+      "endDate": "2017-11-21",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2017-11-20--TUN",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the 4th Portugal–Tunisia Summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2017-11-20",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Abidjan",
+        "coordinates": [
+          -4.026666666,
+          5.336388888
+        ],
+        "countryCode": "CIV",
+        "region": "Africa"
+      },
+      "endDate": "2017-11-30",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2017-11-29--CIV",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the 5th African Union–European Union Summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2017-11-29",
       "statusHint": null,
       "type": "summit"
     },
@@ -19943,16 +20254,16 @@
       "eventName": null,
       "id": "antonio-costa--2017-12-04--MAR",
       "officialId": "antonio-costa",
-      "purpose": "Visit to Morocco",
+      "purpose": "Costa attended the 13th Portugal–Morocco Summit.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://pt.wikipedia.org/wiki/Lista_de_viagens_primo-ministeriais_de_Ant%C3%B3nio_Costa"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
         }
       ],
       "startDate": "2017-12-04",
       "statusHint": null,
-      "type": "other"
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -19983,114 +20294,191 @@
       "type": "summit"
     },
     {
-      "datePrecision": "year",
+      "datePrecision": "day",
       "destination": {
-        "city": "Luanda",
+        "city": "Brussels",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          4.3525,
+          50.846666666
         ],
-        "countryCode": "AGO",
-        "precision": "country",
-        "region": "Africa"
+        "countryCode": "BEL",
+        "region": "Europe"
       },
-      "endDate": "2018-12-31",
+      "endDate": "2017-12-15",
       "engagements": [],
       "eventName": null,
-      "id": "antonio-costa--2018-01-01--AGO",
+      "id": "antonio-costa--2017-12-14--BEL",
       "officialId": "antonio-costa",
-      "purpose": "Visit to Angola",
+      "purpose": "Costa attended the European Council meeting.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Angola%E2%80%93Portugal_relations"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
         }
       ],
-      "startDate": "2018-01-01",
+      "startDate": "2017-12-14",
       "statusHint": null,
       "type": "other"
     },
     {
-      "datePrecision": "year",
+      "datePrecision": "day",
       "destination": {
-        "city": "Ottawa",
+        "city": "Rome",
         "coordinates": [
-          -75.6972,
-          45.4215
+          12.482777777,
+          41.893055555
         ],
-        "countryCode": "CAN",
-        "precision": "country",
-        "region": "Americas"
+        "countryCode": "ITA",
+        "region": "Europe"
       },
-      "endDate": "2018-12-31",
+      "endDate": "2018-01-10",
       "engagements": [],
       "eventName": null,
-      "id": "antonio-costa--2018-01-01--CAN",
+      "id": "antonio-costa--2018-01-10--ITA",
       "officialId": "antonio-costa",
-      "purpose": "Visit to Canada",
+      "purpose": "Costa attended the 4th MED7 Summit.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Canada%E2%80%93Portugal_relations"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
         }
       ],
-      "startDate": "2018-01-01",
+      "startDate": "2018-01-10",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Davos",
+        "coordinates": [
+          9.839833333,
+          46.809055555
+        ],
+        "countryCode": "CHE",
+        "region": "Europe"
+      },
+      "endDate": "2018-01-26",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2018-01-23--CHE",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the 48th World Economic Forum.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2018-01-23",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2018-01-31",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2018-01-31--BEL",
+      "officialId": "antonio-costa",
+      "purpose": "Costa had multiple european institutional meetings.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2018-01-31",
       "statusHint": null,
       "type": "other"
     },
     {
-      "datePrecision": "year",
+      "datePrecision": "day",
       "destination": {
-        "city": "Mexico City",
+        "city": "Brussels",
         "coordinates": [
-          -99.1332,
-          19.4326
+          4.3525,
+          50.846666666
         ],
-        "countryCode": "MEX",
-        "precision": "country",
-        "region": "Americas"
+        "countryCode": "BEL",
+        "region": "Europe"
       },
-      "endDate": "2018-12-31",
+      "endDate": "2018-02-23",
       "engagements": [],
       "eventName": null,
-      "id": "antonio-costa--2018-01-01--MEX",
+      "id": "antonio-costa--2018-02-22--BEL",
       "officialId": "antonio-costa",
-      "purpose": "Visit to Mexico",
+      "purpose": "Costa attended an informal meeting of EU leaders.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Mexico%E2%80%93Portugal_relations"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
         }
       ],
-      "startDate": "2018-01-01",
+      "startDate": "2018-02-22",
       "statusHint": null,
       "type": "other"
     },
     {
-      "datePrecision": "year",
+      "datePrecision": "day",
       "destination": {
-        "city": "Washington",
+        "city": "Brussels",
         "coordinates": [
-          -77.0369,
-          38.9072
+          4.3525,
+          50.846666666
         ],
-        "countryCode": "USA",
-        "precision": "country",
-        "region": "Americas"
+        "countryCode": "BEL",
+        "region": "Europe"
       },
-      "endDate": "2018-12-31",
+      "endDate": "2018-03-23",
       "engagements": [],
       "eventName": null,
-      "id": "antonio-costa--2018-01-01--USA",
+      "id": "antonio-costa--2018-03-22--BEL",
       "officialId": "antonio-costa",
-      "purpose": "Visit to United States",
+      "purpose": "Costa attended the European Council and Euro Summit.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Portugal%E2%80%93United_States_relations"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
         }
       ],
-      "startDate": "2018-01-01",
+      "startDate": "2018-03-22",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Paris",
+        "coordinates": [
+          2.352222222,
+          48.856666666
+        ],
+        "countryCode": "FRA",
+        "region": "Europe"
+      },
+      "endDate": "2018-04-09",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2018-04-08--FRA",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the centenary commemorations of the Battle of La Lys.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2018-04-08",
       "statusHint": null,
       "type": "other"
     },
@@ -20110,14 +20498,122 @@
       "eventName": null,
       "id": "antonio-costa--2018-04-10--GBR",
       "officialId": "antonio-costa",
-      "purpose": "Visit to United Kingdom",
+      "purpose": "Costa had a bilateral meeting with Prime Minister Theresa May at 10 Downing Street.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://pt.wikipedia.org/wiki/Lista_de_viagens_primo-ministeriais_de_Ant%C3%B3nio_Costa"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
         }
       ],
       "startDate": "2018-04-10",
+      "statusHint": null,
+      "type": "bilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Ottawa",
+        "coordinates": [
+          -75.695,
+          45.424722222
+        ],
+        "countryCode": "CAN",
+        "region": "Americas"
+      },
+      "endDate": "2018-05-05",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2018-05-01--CAN",
+      "officialId": "antonio-costa",
+      "purpose": "Costa made a State Visit to Canada.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2018-05-01",
+      "statusHint": null,
+      "type": "state_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Sofia",
+        "coordinates": [
+          23.321726,
+          42.697886
+        ],
+        "countryCode": "BGR",
+        "region": "Europe"
+      },
+      "endDate": "2018-05-17",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2018-05-16--BGR",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended an informal European Council meeting and the EU–Western Balkans Summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2018-05-16",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Boston",
+        "coordinates": [
+          -71.057777777,
+          42.360277777
+        ],
+        "countryCode": "USA",
+        "region": "Americas"
+      },
+      "endDate": "2018-06-16",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2018-06-10--USA",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the Portugal Day celebrations and had an official programme.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2018-06-10",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Saransk",
+        "coordinates": [
+          45.183333333,
+          54.183333333
+        ],
+        "countryCode": "RUS",
+        "region": "Europe"
+      },
+      "endDate": "2018-06-25",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2018-06-25--RUS",
+      "officialId": "antonio-costa",
+      "purpose": "Costa watched the game Portugal vs Iran of 2018 FIFA World Cup.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2018-06-25",
       "statusHint": null,
       "type": "other"
     },
@@ -20126,7 +20622,34 @@
       "destination": {
         "city": "Brussels",
         "coordinates": [
-          4.351666666,
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2018-06-29",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2018-06-28--BEL",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the European Council and Euro Summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2018-06-28",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
           50.846666666
         ],
         "countryCode": "BEL",
@@ -20137,11 +20660,11 @@
       "eventName": "2018 Brussels NATO summit",
       "id": "antonio-costa--2018-07-11--BEL",
       "officialId": "antonio-costa",
-      "purpose": "Attended the 2018 Brussels NATO summit",
+      "purpose": "Costa attended the 2018 Brussels NATO summit.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/2018_Brussels_NATO_summit"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
         }
       ],
       "startDate": "2018-07-11",
@@ -20151,10 +20674,469 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Watford",
+        "city": "Luanda",
         "coordinates": [
-          -0.395833333,
-          51.655277777
+          13.23,
+          -8.815
+        ],
+        "countryCode": "AGO",
+        "region": "Africa"
+      },
+      "endDate": "2018-09-18",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2018-09-17--AGO",
+      "officialId": "antonio-costa",
+      "purpose": "Costa made an official bilateral visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2018-09-17",
+      "statusHint": null,
+      "type": "bilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Salzburg",
+        "coordinates": [
+          13.045,
+          47.8
+        ],
+        "countryCode": "AUT",
+        "region": "Europe"
+      },
+      "endDate": "2018-09-20",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2018-09-19--AUT",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended an informal European Council meeting.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2018-09-19",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2018-10-18",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2018-10-17--BEL",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the European Council meeting.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2018-10-17",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Mexico City",
+        "coordinates": [
+          -99.13589,
+          19.353773
+        ],
+        "countryCode": "MEX",
+        "region": "Americas"
+      },
+      "endDate": "2018-12-02",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2018-12-01--MEX",
+      "officialId": "antonio-costa",
+      "purpose": "Costa made an official visit for the inauguration of President Andrés Manuel López Obrador, with further engagements in Guadalajara.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2018-12-01",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2018-12-14",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2018-12-13--BEL",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the final European Council meeting and the Euro Summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2018-12-13",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Nicosia",
+        "coordinates": [
+          33.365,
+          35.1725
+        ],
+        "countryCode": "CYP",
+        "region": "Europe"
+      },
+      "endDate": "2019-01-29",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2019-01-29--CYP",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the 5th MED7 Summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2019-01-29",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2019-03-22",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2019-03-21--BEL",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the European Council meeting.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2019-03-21",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2019-04-10",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2019-04-10--BEL",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended an extraordinary European Council meeting.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2019-04-10",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Sibiu",
+        "coordinates": [
+          24.15,
+          45.8
+        ],
+        "countryCode": "ROU",
+        "region": "Europe"
+      },
+      "endDate": "2019-05-09",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2019-05-09--ROU",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended an informal European Council meeting.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2019-05-09",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2019-05-28",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2019-05-28--BEL",
+      "officialId": "antonio-costa",
+      "purpose": "Costa participated in the informal dinner of EU heads of state and government following the European Parliament elections.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2019-05-28",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Mindelo",
+        "coordinates": [
+          -24.987983333,
+          16.891352777
+        ],
+        "countryCode": "CPV",
+        "region": "Africa"
+      },
+      "endDate": "2019-06-11",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2019-06-11--CPV",
+      "officialId": "antonio-costa",
+      "purpose": "Costa participated in the celebrations of Portugal Day, Camões and the Portuguese Communities.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2019-06-11",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Valletta",
+        "coordinates": [
+          14.5125,
+          35.897777777
+        ],
+        "countryCode": "MLT",
+        "region": "Europe"
+      },
+      "endDate": "2019-06-14",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2019-06-14--MLT",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the 6th MED7 Summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2019-06-14",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2019-06-21",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2019-06-20--BEL",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the European Council and Euro Summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2019-06-20",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2019-07-02",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2019-06-30--BEL",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended an extraordinary European Council meeting.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2019-06-30",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2019-10-18",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2019-10-17--BEL",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the European Council meeting.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2019-10-17",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Paris",
+        "coordinates": [
+          2.352222222,
+          48.856666666
+        ],
+        "countryCode": "FRA",
+        "region": "Europe"
+      },
+      "endDate": "2019-11-25",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2019-11-25--FRA",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the UNESCO General Conference.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2019-11-25",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Madrid",
+        "coordinates": [
+          -3.703333333,
+          40.416944444
+        ],
+        "countryCode": "ESP",
+        "region": "Europe"
+      },
+      "endDate": "2019-12-02",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2019-12-02--ESP",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the 2019 United Nations Climate Change Conference.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2019-12-02",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "London",
+        "coordinates": [
+          -0.1275,
+          51.507222222
         ],
         "countryCode": "GBR",
         "region": "Europe"
@@ -20164,16 +21146,70 @@
       "eventName": "2019 London NATO summit",
       "id": "antonio-costa--2019-12-03--GBR",
       "officialId": "antonio-costa",
-      "purpose": "Attended the 2019 London NATO summit",
+      "purpose": "Costa attended the 2019 London NATO summit.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/2019_London_NATO_summit"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
         }
       ],
       "startDate": "2019-12-03",
       "statusHint": null,
       "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2019-12-13",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2019-12-12--BEL",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the European Council meeting.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2019-12-12",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Samos",
+        "coordinates": [
+          26.8333,
+          37.75
+        ],
+        "countryCode": "GRC",
+        "region": "Europe"
+      },
+      "endDate": "2019-12-17",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2019-12-17--GRC",
+      "officialId": "antonio-costa",
+      "purpose": "Costa visited the Portuguese Maritime Police personnel stationed on the Greek island of Samos.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2019-12-17",
+      "statusHint": null,
+      "type": "other"
     },
     {
       "datePrecision": "day",
@@ -20191,7 +21227,7 @@
       "eventName": null,
       "id": "antonio-costa--2019-12-19--IND",
       "officialId": "antonio-costa",
-      "purpose": "Woking visit",
+      "purpose": "Costa participate in the second meeting of the Committee for the 150th anniversary celebrations of Mahatma Gandhi.",
       "sources": [
         {
           "label": "Ministry of External Affairs, India",
@@ -20199,12 +21235,148 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_India"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
         }
       ],
       "startDate": "2019-12-19",
       "statusHint": null,
       "type": "state_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2020-02-21",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2020-02-20--BEL",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended an special European Council meeting on the EU's long-term budget.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2020-02-20",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Badajoz",
+        "coordinates": [
+          -6.970609,
+          38.87789
+        ],
+        "countryCode": "ESP",
+        "region": "Europe"
+      },
+      "endDate": "2020-07-01",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2020-07-01--ESP",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the ceremony of the reopening of the Portugal–Spain border.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2020-07-01",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Amsterdam",
+        "coordinates": [
+          4.883333333,
+          52.366666666
+        ],
+        "countryCode": "NLD",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2020-07-13",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2020-07-13--NLD",
+      "officialId": "antonio-costa",
+      "purpose": "Costa had an bilateral meeting with Prime Minister Mark Rutte.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2020-07-13",
+      "statusHint": null,
+      "type": "bilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2020-07-21",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2020-07-17--BEL",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended an extraordinary European Council meeting on the recovery fund.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2020-07-17",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Porticcio",
+        "coordinates": [
+          8.963611111,
+          41.871388888
+        ],
+        "countryCode": "FRA",
+        "region": "Europe"
+      },
+      "endDate": "2020-09-10",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2020-09-10--FRA",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the 7th EU MED9 Summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2020-09-10",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -20238,7 +21410,223 @@
       "destination": {
         "city": "Brussels",
         "coordinates": [
-          4.351666666,
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2020-10-16",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2020-10-15--BEL",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the European Council meeting.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2020-10-15",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2020-12-01",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2020-12-01--BEL",
+      "officialId": "antonio-costa",
+      "purpose": "Costa met with European Council President Charles Michel.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2020-12-01",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2020-12-11",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2020-12-10--BEL",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the European Council meeting.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2020-12-10",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Paris",
+        "coordinates": [
+          2.352222222,
+          48.856666666
+        ],
+        "countryCode": "FRA",
+        "region": "Europe"
+      },
+      "endDate": "2020-12-16",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2020-12-16--FRA",
+      "officialId": "antonio-costa",
+      "purpose": "Costa had a working meeting with President Emmanuel Macron.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2020-12-16",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2021-03-10",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2021-03-10--BEL",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the Conference on the Future of Europe.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2021-03-10",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Andorra la Vella",
+        "coordinates": [
+          1.522222222,
+          42.507222222
+        ],
+        "countryCode": "AND",
+        "region": "Europe"
+      },
+      "endDate": "2021-04-21",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2021-04-20--AND",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the XXVII Ibero-American Summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2021-04-20",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Paris",
+        "coordinates": [
+          2.352222222,
+          48.856666666
+        ],
+        "countryCode": "FRA",
+        "region": "Europe"
+      },
+      "endDate": "2021-05-19",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2021-05-18--FRA",
+      "officialId": "antonio-costa",
+      "purpose": "Costa participate in the Summit on Financing African Economies.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2021-05-18",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2021-05-25",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2021-05-24--BEL",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the Special Meeting of the European Council.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2021-05-24",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
           50.846666666
         ],
         "countryCode": "BEL",
@@ -20249,16 +21637,70 @@
       "eventName": "2021 Brussels NATO summit",
       "id": "antonio-costa--2021-06-14--BEL",
       "officialId": "antonio-costa",
-      "purpose": "Attended the 2021 Brussels NATO summit",
+      "purpose": "Costa attended the 2021 Brussels NATO summit.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/2021_Brussels_NATO_summit"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
         }
       ],
       "startDate": "2021-06-14",
       "statusHint": null,
       "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Munich",
+        "coordinates": [
+          11.575,
+          48.1375
+        ],
+        "countryCode": "DEU",
+        "region": "Europe"
+      },
+      "endDate": "2021-06-19",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2021-06-19--DEU",
+      "officialId": "antonio-costa",
+      "purpose": "Costa watched the game Portugal vs Germany of UEFA Euro 2020.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2021-06-19",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2021-06-25",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2021-06-24--BEL",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the European Council meeting.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2021-06-24",
+      "statusHint": null,
+      "type": "other"
     },
     {
       "datePrecision": "day",
@@ -20317,13 +21759,147 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Trujillo",
+        "coordinates": [
+          -5.878888888,
+          39.465277777
+        ],
+        "countryCode": "ESP",
+        "region": "Europe"
+      },
+      "endDate": "2021-10-28",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2021-10-28--ESP",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the 32nd Portuguese-Spanish Summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2021-10-28",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Berlin",
+        "coordinates": [
+          13.383333333,
+          52.516666666
+        ],
+        "countryCode": "DEU",
+        "region": "Europe"
+      },
+      "endDate": "2021-11-10",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2021-11-10--DEU",
+      "officialId": "antonio-costa",
+      "purpose": "Costa met with Angela Merkel and Olaf Scholz at the Meseberg Palace.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2021-11-10",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "São Tomé",
+        "coordinates": [
+          6.728333333,
+          0.3375
+        ],
+        "countryCode": "STP",
+        "region": "Africa"
+      },
+      "endDate": "2021-12-19",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2021-12-19--STP",
+      "officialId": "antonio-costa",
+      "purpose": "Costa visited the Portuguese military personnel and had a bilateral meeting.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2021-12-19",
+      "statusHint": null,
+      "type": "bilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Paris",
+        "coordinates": [
+          2.352222222,
+          48.856666666
+        ],
+        "countryCode": "FRA",
+        "region": "Europe"
+      },
+      "endDate": "2022-02-12",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2022-02-11--FRA",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the opening of the France–Portugal Cultural Season.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2022-02-11",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Brussels",
         "coordinates": [
-          4.351666666,
+          4.3525,
           50.846666666
         ],
         "countryCode": "BEL",
-        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2022-02-18",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2022-02-17--BEL",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the 6th European Union–African Union Summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2022-02-17",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
         "region": "Europe"
       },
       "endDate": "2022-02-24",
@@ -20341,6 +21917,60 @@
       "startDate": "2022-02-24",
       "statusHint": null,
       "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Bissau",
+        "coordinates": [
+          -15.583333333,
+          11.86
+        ],
+        "countryCode": "GNB",
+        "region": "Africa"
+      },
+      "endDate": "2022-03-05",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2022-03-05--GNB",
+      "officialId": "antonio-costa",
+      "purpose": "Costa made an official visit and bilateral cooperation summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2022-03-05",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Praia",
+        "coordinates": [
+          -23.509155555,
+          14.917719444
+        ],
+        "countryCode": "CPV",
+        "region": "Africa"
+      },
+      "endDate": "2022-03-07",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2022-03-06--CPV",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the VI Portugal–Cabo Verde Summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2022-03-06",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -20385,7 +22015,7 @@
       "eventName": "2022 Brussels extraordinary NATO summit",
       "id": "antonio-costa--2022-03-24--BEL",
       "officialId": "antonio-costa",
-      "purpose": "Costa travelled to Brussels to attend the extraordinary NATO summit to discuss the Russian invasion of Ukraine.",
+      "purpose": "Costa travelled to Brussels to attend the extraordinary 2022 Brussels extraordinary NATO summit to discuss the Russian invasion of Ukraine.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -20395,6 +22025,60 @@
       "startDate": "2022-03-24",
       "statusHint": null,
       "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Bucharest",
+        "coordinates": [
+          26.097777777,
+          44.413361111
+        ],
+        "countryCode": "ROU",
+        "region": "Europe"
+      },
+      "endDate": "2022-05-19",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2022-05-18--ROU",
+      "officialId": "antonio-costa",
+      "purpose": "Costa visited to Portuguese NATO forces and bilateral meetings.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2022-05-18",
+      "statusHint": null,
+      "type": "bilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Warsaw",
+        "coordinates": [
+          21.011111111,
+          52.23
+        ],
+        "countryCode": "POL",
+        "region": "Europe"
+      },
+      "endDate": "2022-05-20",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2022-05-19--POL",
+      "officialId": "antonio-costa",
+      "purpose": "Costa met with polish leadership and visit to a Ukrainian refugee reception centre.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2022-05-19",
+      "statusHint": null,
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
@@ -20422,6 +22106,60 @@
       "startDate": "2022-05-21",
       "statusHint": null,
       "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Hanover",
+        "coordinates": [
+          9.738611111,
+          52.374444444
+        ],
+        "countryCode": "DEU",
+        "region": "Europe"
+      },
+      "endDate": "2022-05-30",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2022-05-29--DEU",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the Hannover Messe 2022, alongside Chancellor Olaf Scholz.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2022-05-29",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Paris",
+        "coordinates": [
+          2.352222222,
+          48.856666666
+        ],
+        "countryCode": "FRA",
+        "region": "Europe"
+      },
+      "endDate": "2022-06-07",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2022-06-07--FRA",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the Portugal–France cultural season and had a working lunch with Emmanuel Macron.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2022-06-07",
+      "statusHint": null,
+      "type": "other"
     },
     {
       "datePrecision": "day",
@@ -20483,6 +22221,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2022-06-24",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2022-06-23--BEL",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the European Council meeting.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2022-06-23",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Madrid",
         "coordinates": [
           -3.703333333,
@@ -20496,7 +22261,7 @@
       "eventName": "2022 Madrid NATO summit",
       "id": "antonio-costa--2022-06-28--ESP",
       "officialId": "antonio-costa",
-      "purpose": "Costa attended the NATO summit.",
+      "purpose": "Costa attended the 2022 Madrid summit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -20504,6 +22269,33 @@
         }
       ],
       "startDate": "2022-06-28",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Maputo",
+        "coordinates": [
+          32.573333333,
+          -25.968888888
+        ],
+        "countryCode": "MOZ",
+        "region": "Africa"
+      },
+      "endDate": "2022-09-02",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2022-09-01--MOZ",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the V Portugal–Mozambique Summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2022-09-01",
       "statusHint": null,
       "type": "summit"
     },
@@ -20550,7 +22342,7 @@
       "eventName": null,
       "id": "antonio-costa--2022-10-06--CZE",
       "officialId": "antonio-costa",
-      "purpose": "Costa travelled to Prague to attend the inaugural meeting of the European Political Community.",
+      "purpose": "Costa travelled to Prague to attend the 1st European Political Community Summit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -20559,7 +22351,88 @@
       ],
       "startDate": "2022-10-06",
       "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Berlin",
+        "coordinates": [
+          13.383333333,
+          52.516666666
+        ],
+        "countryCode": "DEU",
+        "region": "Europe"
+      },
+      "endDate": "2022-10-14",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2022-10-14--DEU",
+      "officialId": "antonio-costa",
+      "purpose": "Costa met with Olaf Scholz and Pedro Sánchez to prepare for the European Council and discuss energy connections and the war in Ukraine.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2022-10-14",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2022-10-21",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2022-10-20--BEL",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the European Council meeting.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2022-10-20",
+      "statusHint": null,
       "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Sharm el-Sheikh",
+        "coordinates": [
+          34.32995,
+          27.91582
+        ],
+        "countryCode": "EGY",
+        "region": "Africa"
+      },
+      "endDate": "2022-11-08",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2022-11-06--EGY",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the 2022 United Nations Climate Change Conference.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2022-11-06",
+      "statusHint": null,
+      "type": "conference"
     },
     {
       "datePrecision": "day",
@@ -20591,6 +22464,276 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Lusail",
+        "coordinates": [
+          51.5075,
+          25.4175
+        ],
+        "countryCode": "QAT",
+        "region": "Asia"
+      },
+      "endDate": "2022-12-06",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2022-12-06--QAT",
+      "officialId": "antonio-costa",
+      "purpose": "Costa watched the game Portugal vs Switzerland of 2022 FIFA World Cup.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2022-12-06",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Alicante",
+        "coordinates": [
+          -0.483055555,
+          38.345277777
+        ],
+        "countryCode": "ESP",
+        "region": "Europe"
+      },
+      "endDate": "2022-12-09",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2022-12-09--ESP",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the 9th EU MED9 Summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2022-12-09",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2022-12-15",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2022-12-14--BEL",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the European Council meeting.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2022-12-14",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2023-01-20",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2023-01-19--BEL",
+      "officialId": "antonio-costa",
+      "purpose": "Costa made an official visit to the European Commission.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2023-01-19",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2023-02-09",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2023-02-09--BEL",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended an extraordinary European Council, including discussions on Ukraine.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2023-02-09",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Addis Ababa",
+        "coordinates": [
+          38.7525,
+          9.035833333
+        ],
+        "countryCode": "ETH",
+        "region": "Africa"
+      },
+      "endDate": "2023-02-19",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2023-02-18--ETH",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended, as an observer, the 36th African Union Summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2023-02-18",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Lanzarote",
+        "coordinates": [
+          -13.635,
+          29.035
+        ],
+        "countryCode": "ESP",
+        "region": "Europe"
+      },
+      "endDate": "2023-03-15",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2023-03-14--ESP",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the 34th Portugal–Spain Summit, with Pedro Sánchez.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2023-03-14",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2023-03-24",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2023-03-23--BEL",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the European Council meeting, covering economic competitiveness, growth and employment.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2023-03-23",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Santo Domingo",
+        "coordinates": [
+          -69.936111111,
+          18.4625
+        ],
+        "countryCode": "DOM",
+        "region": "Americas"
+      },
+      "endDate": "2023-03-25",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2023-03-24--DOM",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the XXVIII Ibero-American Summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2023-03-24",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Seoul",
+        "coordinates": [
+          126.99,
+          37.56
+        ],
+        "countryCode": "KOR",
+        "region": "Asia"
+      },
+      "endDate": "2023-04-12",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2023-04-11--KOR",
+      "officialId": "antonio-costa",
+      "purpose": "Costa made an official visit focused on political, scientific and economic cooperation, particularly semiconductors, electronics, automotiv…",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2023-04-11",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Reykjavík",
         "coordinates": [
           -21.935,
@@ -20614,6 +22757,33 @@
       "startDate": "2023-05-15",
       "statusHint": null,
       "type": "bilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Budapest",
+        "coordinates": [
+          19.040833333,
+          47.498333333
+        ],
+        "countryCode": "HUN",
+        "region": "Europe"
+      },
+      "endDate": "2023-05-31",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2023-05-31--HUN",
+      "officialId": "antonio-costa",
+      "purpose": "Costa made a stopover during the journey to Moldova; Costa attended the UEFA Europa League final.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2023-05-31",
+      "statusHint": null,
+      "type": "other"
     },
     {
       "datePrecision": "day",
@@ -20645,6 +22815,114 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Luanda",
+        "coordinates": [
+          13.23,
+          -8.815
+        ],
+        "countryCode": "AGO",
+        "region": "Africa"
+      },
+      "endDate": "2023-06-06",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2023-06-05--AGO",
+      "officialId": "antonio-costa",
+      "purpose": "Costa made an official bilateral visit, including meetings with President João Lourenço.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2023-06-05",
+      "statusHint": null,
+      "type": "bilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Pretoria",
+        "coordinates": [
+          28.188055555,
+          -25.746388888
+        ],
+        "countryCode": "ZAF",
+        "region": "Africa"
+      },
+      "endDate": "2023-06-07",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2023-06-07--ZAF",
+      "officialId": "antonio-costa",
+      "purpose": "Costa participate in the celebrations with the Portuguese community, alongside President Marcelo Rebelo de Sousa.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2023-06-07",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Paris",
+        "coordinates": [
+          2.352222222,
+          48.856666666
+        ],
+        "countryCode": "FRA",
+        "region": "Europe"
+      },
+      "endDate": "2023-06-28",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2023-06-28--FRA",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the 6th Portugal–France High-Level Meeting, chaired with Élisabeth Borne.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2023-06-28",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2023-06-30",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2023-06-29--BEL",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the European Council meeting.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2023-06-29",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Vilnius",
         "coordinates": [
           25.28,
@@ -20654,18 +22932,155 @@
         "region": "Europe"
       },
       "endDate": "2023-07-12",
-      "engagements": [],
+      "engagements": [
+        "The day before, he visited the portuguese Air Force personnel at Šiauliai Air Base."
+      ],
       "eventName": "2023 Vilnius NATO summit",
-      "id": "antonio-costa--2023-07-11--LTU",
+      "id": "antonio-costa--2023-07-10--LTU",
       "officialId": "antonio-costa",
-      "purpose": "Costa attended the NATO summit.",
+      "purpose": "Costa attended the 2023 Vilnius summit.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
         }
       ],
-      "startDate": "2023-07-11",
+      "startDate": "2023-07-10",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2023-07-18",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2023-07-17--BEL",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the 3rd EU–CELAC summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2023-07-17",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Dunedin",
+        "coordinates": [
+          170.503611111,
+          -45.874166666
+        ],
+        "countryCode": "NZL",
+        "region": "Oceania"
+      },
+      "endDate": "2023-07-23",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2023-07-23--NZL",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the Portugal's opening match in the FIFA Women's World Cup.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2023-07-23",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Dili",
+        "coordinates": [
+          125.578333333,
+          -8.553611111
+        ],
+        "countryCode": "TLS",
+        "region": "Asia"
+      },
+      "endDate": "2023-07-26",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2023-07-25--TLS",
+      "officialId": "antonio-costa",
+      "purpose": "Costa made an official bilateral visit, meeting President José Ramos-Horta and Prime Minister Xanana Gusmão.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2023-07-25",
+      "statusHint": null,
+      "type": "bilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Santiago",
+        "coordinates": [
+          -70.65,
+          -33.4375
+        ],
+        "countryCode": "CHL",
+        "region": "Americas"
+      },
+      "endDate": "2023-09-11",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2023-09-10--CHL",
+      "officialId": "antonio-costa",
+      "purpose": "Costa participate in the international commemorations marking 50 years since the 1973 coup d'état.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2023-09-10",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Mdina",
+        "coordinates": [
+          14.403055555,
+          35.885833333
+        ],
+        "countryCode": "MLT",
+        "region": "Europe"
+      },
+      "endDate": "2023-09-29",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2023-09-29--MLT",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the 10th EU MED9 Summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2023-09-29",
       "statusHint": null,
       "type": "summit"
     },
@@ -20695,6 +23110,303 @@
       "startDate": "2023-10-05",
       "statusHint": null,
       "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2023-10-23",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2023-10-23--BEL",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the Global Gateway Forum, including the closing ceremony.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2023-10-23",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2023-10-27",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2023-10-26--BEL",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the European Council meeting.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2023-10-26",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Dubai",
+        "coordinates": [
+          55.309444444,
+          25.269722222
+        ],
+        "countryCode": "ARE",
+        "region": "Asia"
+      },
+      "endDate": "2023-12-02",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2023-12-01--ARE",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the 2023 United Nations Climate Change Conference.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2023-12-01",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Tirana",
+        "coordinates": [
+          19.818055555,
+          41.328333333
+        ],
+        "countryCode": "ALB",
+        "region": "Europe"
+      },
+      "endDate": "2023-12-03",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2023-12-03--ALB",
+      "officialId": "antonio-costa",
+      "purpose": "Costa met with Prime Minister Edi Rama.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2023-12-03",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Skopje",
+        "coordinates": [
+          21.431666666,
+          41.996111111
+        ],
+        "countryCode": "MKD",
+        "region": "Europe"
+      },
+      "endDate": "2023-12-04",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2023-12-04--MKD",
+      "officialId": "antonio-costa",
+      "purpose": "Costa met with Prime Minister Dimitar Kovačevski.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2023-12-04",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Podgorica",
+        "coordinates": [
+          19.262777777,
+          42.441388888
+        ],
+        "countryCode": "MNE",
+        "region": "Europe"
+      },
+      "endDate": "2023-12-04",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2023-12-04--MNE",
+      "officialId": "antonio-costa",
+      "purpose": "Costa met with Prime Minister Milojko Spajić.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2023-12-04",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2023-12-15",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2023-12-14--BEL",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the European Council meeting.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2023-12-14",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2024-02-01",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2024-01-31--BEL",
+      "officialId": "antonio-costa",
+      "purpose": "Costa participate in the Jacques Delors memorial ceremony on 31 January and attended the extraordinary European Council on 1 February.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2024-01-31",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "New York City",
+        "coordinates": [
+          -74.006111111,
+          40.712777777
+        ],
+        "countryCode": "USA",
+        "region": "Americas"
+      },
+      "endDate": "2024-03-18",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2024-03-18--USA",
+      "officialId": "antonio-costa",
+      "purpose": "Costa made an official visit to the United Nations.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2024-03-18",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2024-03-22",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2024-03-21--BEL",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended the European Council meeting and bilateral meetings with European leaders.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2024-03-21",
+      "statusHint": null,
+      "type": "bilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Paris",
+        "coordinates": [
+          2.352222222,
+          48.856666666
+        ],
+        "countryCode": "FRA",
+        "region": "Europe"
+      },
+      "endDate": "2024-03-23",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-costa--2024-03-22--FRA",
+      "officialId": "antonio-costa",
+      "purpose": "Costa attended cultural events commemorating the 50th anniversary of the Portuguese Revolution.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ant%C3%B3nio_Costa"
+        }
+      ],
+      "startDate": "2024-03-22",
+      "statusHint": null,
+      "type": "other"
     },
     {
       "datePrecision": "day",
@@ -22264,8 +24976,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -23831,8 +26543,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -25019,8 +27731,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "region": "Oceania"
@@ -26774,10 +29486,10 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Lviv",
+        "city": "Vinnytsia",
         "coordinates": [
-          24.0315921,
-          49.841952
+          28.467222222,
+          49.237222222
         ],
         "countryCode": "UKR",
         "region": "Europe"
@@ -26965,8 +29677,8 @@
       "destination": {
         "city": "Sharm El Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -27073,8 +29785,8 @@
       "destination": {
         "city": "Sharm El Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -29993,8 +32705,8 @@
       "destination": {
         "city": "Sharm El-Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -30209,8 +32921,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -30236,8 +32948,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -30829,6 +33541,87 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Bishkek",
+        "coordinates": [
+          74.566666666,
+          42.866666666
+        ],
+        "countryCode": "KGZ",
+        "region": "Asia"
+      },
+      "endDate": "2026-09-02",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-guterres--2026-08-31--KGZ",
+      "officialId": "antonio-guterres",
+      "purpose": "Visit to Kyrgyzstan",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_Ant%C3%B3nio_Guterres_as_Secretary-General_of_the_United_Nations"
+        }
+      ],
+      "startDate": "2026-08-31",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "New Delhi",
+        "coordinates": [
+          77.208888888,
+          28.613888888
+        ],
+        "countryCode": "IND",
+        "region": "Asia"
+      },
+      "endDate": "2026-09-13",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-guterres--2026-09-11--IND",
+      "officialId": "antonio-guterres",
+      "purpose": "Visit to India",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_Ant%C3%B3nio_Guterres_as_Secretary-General_of_the_United_Nations"
+        }
+      ],
+      "startDate": "2026-09-11",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Yerevan",
+        "coordinates": [
+          44.514444444,
+          40.181388888
+        ],
+        "countryCode": "ARM",
+        "region": "Asia"
+      },
+      "endDate": "2026-10-16",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-guterres--2026-10-15--ARM",
+      "officialId": "antonio-guterres",
+      "purpose": "Visit to Armenia",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_Ant%C3%B3nio_Guterres_as_Secretary-General_of_the_United_Nations"
+        }
+      ],
+      "startDate": "2026-10-15",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Manila",
         "coordinates": [
           120.977222222,
@@ -30850,7 +33643,7 @@
         }
       ],
       "startDate": "2026-11-16",
-      "statusHint": "planned",
+      "statusHint": null,
       "type": "other"
     },
     {
@@ -31137,6 +33930,33 @@
       "startDate": "2026-09-30",
       "statusHint": null,
       "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Ljubljana",
+        "coordinates": [
+          14.506111111,
+          46.051388888
+        ],
+        "countryCode": "SVN",
+        "region": "Europe"
+      },
+      "endDate": "2026-10-16",
+      "engagements": [],
+      "eventName": null,
+      "id": "antonio-jose-seguro--2026-10-15--SVN",
+      "officialId": "antonio-jose-seguro",
+      "purpose": "Took part of the 21st Arraiolos Group Summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Ant%C3%B3nio_Jos%C3%A9_Seguro"
+        }
+      ],
+      "startDate": "2026-10-15",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "year",
@@ -32203,8 +35023,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -36693,12 +39513,13 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Frankfurt",
+        "city": "Berlin",
         "coordinates": [
-          8.682222222,
-          50.110555555
+          13.405,
+          52.52
         ],
         "countryCode": "DEU",
+        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2024-07-01",
@@ -36753,8 +39574,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -37111,7 +39932,7 @@
       "destination": {
         "city": "Brussels",
         "coordinates": [
-          4.351666666,
+          4.3525,
           50.846666666
         ],
         "countryCode": "BEL",
@@ -37640,8 +40461,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -38255,6 +41076,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Strasbourg",
+        "coordinates": [
+          7.752222222,
+          48.573333333
+        ],
+        "countryCode": "FRA",
+        "region": "Europe"
+      },
+      "endDate": "2026-10-06",
+      "engagements": [],
+      "eventName": null,
+      "id": "luis-montenegro--2026-10-06--FRA",
+      "officialId": "luis-montenegro",
+      "purpose": "Montenegro participates and speaks at the European Parliament Plenary Session.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Lu%C3%ADs_Montenegro"
+        }
+      ],
+      "startDate": "2026-10-06",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Split",
         "coordinates": [
           16.44,
@@ -38268,7 +41116,7 @@
       "eventName": null,
       "id": "luis-montenegro--2026-10-07--HRV",
       "officialId": "luis-montenegro",
-      "purpose": "Montenegro is scheduled to attend the 13th EU Med Summit.",
+      "purpose": "Montenegro attended the 13th EU Med Summit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -38276,62 +41124,62 @@
         }
       ],
       "startDate": "2026-10-07",
-      "statusHint": "planned",
+      "statusHint": null,
       "type": "summit"
     },
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Budapest",
+        "city": "Brussels",
         "coordinates": [
-          19.040833333,
-          47.498333333
+          4.3525,
+          50.846666666
         ],
-        "countryCode": "HUN",
+        "countryCode": "BEL",
         "region": "Europe"
       },
-      "endDate": "2026-10-23",
+      "endDate": "2026-10-16",
       "engagements": [],
       "eventName": null,
-      "id": "luis-montenegro--2026-10-22--HUN",
+      "id": "luis-montenegro--2026-10-15--BEL",
       "officialId": "luis-montenegro",
-      "purpose": "Montenegro is plan to attend the 70th Anniversary Commemoration Ceremony Hungarian Revolution of 1956.",
+      "purpose": "Montenegro attended the European Council and also the \"Friends of Cohesion\" meeting.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Lu%C3%ADs_Montenegro"
         }
       ],
-      "startDate": "2026-10-22",
-      "statusHint": "planned",
-      "type": "other"
+      "startDate": "2026-10-15",
+      "statusHint": null,
+      "type": "multilateral_meeting"
     },
     {
-      "datePrecision": "month",
+      "datePrecision": "day",
       "destination": {
-        "city": "Antalya",
+        "city": "Madrid",
         "coordinates": [
-          30.69556,
-          36.90812
+          -3.703333333,
+          40.416944444
         ],
-        "countryCode": "TUR",
-        "region": "Asia"
+        "countryCode": "ESP",
+        "region": "Europe"
       },
-      "endDate": "2026-11-30",
+      "endDate": "2026-11-05",
       "engagements": [],
       "eventName": null,
-      "id": "luis-montenegro--2026-11-01--TUR",
+      "id": "luis-montenegro--2026-11-04--ESP",
       "officialId": "luis-montenegro",
-      "purpose": "Montenegro is scheduled to attend the 2026 United Nations Climate Change Conference.",
+      "purpose": "Montenegro attended the 30th Ibero-American Summit.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Lu%C3%ADs_Montenegro"
         }
       ],
-      "startDate": "2026-11-01",
-      "statusHint": "planned",
-      "type": "conference"
+      "startDate": "2026-11-04",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -38349,7 +41197,7 @@
       "eventName": null,
       "id": "luis-montenegro--2026-11-12--IRL",
       "officialId": "luis-montenegro",
-      "purpose": "Montenegro is plan to attend the 9th European Political Community Summit.",
+      "purpose": "Montenegro attended the 9th European Political Community Summit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -38357,8 +41205,35 @@
         }
       ],
       "startDate": "2026-11-12",
-      "statusHint": "planned",
+      "statusHint": null,
       "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2026-11-27",
+      "engagements": [],
+      "eventName": null,
+      "id": "luis-montenegro--2026-11-26--BEL",
+      "officialId": "luis-montenegro",
+      "purpose": "Montenegro attended the European Council meeting.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Lu%C3%ADs_Montenegro"
+        }
+      ],
+      "startDate": "2026-11-26",
+      "statusHint": null,
+      "type": "other"
     },
     {
       "datePrecision": "year",
@@ -38493,7 +41368,7 @@
       "eventName": null,
       "id": "marcelo-rebelo-de-sousa--2016-03-16--VAT",
       "officialId": "marcelo-rebelo-de-sousa",
-      "purpose": "Visit to the Vatican City to meet Pope Francis and Cardinal Secretary of State Pietro Parolin and then to Spain to meet King Felipe VI.",
+      "purpose": "Pope Francis met Portuguese President Marcelo Rebelo de Sousa on his first official trip.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -39243,8 +42118,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -39739,8 +42614,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -40217,11 +43092,11 @@
       "eventName": null,
       "id": "marcelo-rebelo-de-sousa--2021-03-12--VAT",
       "officialId": "marcelo-rebelo-de-sousa",
-      "purpose": "Visit to the Vatican City to meet Pope Francis and Cardinal Secretary of State Pietro Parolin and then to Spain to meet King Felipe VI.",
+      "purpose": "Pope Francis met Portugal’s President Marcelo Rebelo de Sousa to discuss strong ties, the Church’s role, the health crisis, life protection…",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Marcelo_Rebelo_de_Sousa"
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_Holy_See_under_Pope_Francis"
         }
       ],
       "startDate": "2021-03-12",
@@ -40722,8 +43597,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -40776,8 +43651,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -42664,7 +45539,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://nl.wikipedia.org/wiki/Lijst_van_staatsbezoeken_van_Beatrix_der_Nederlanden"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_M%C3%A1rio_Soares"
         }
       ],
       "startDate": "1989-10-02",
@@ -42859,7 +45734,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_M%C3%A1rio_Soares"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Carl_XVI_Gustaf"
         }
       ],
       "startDate": "1990-10-09",
@@ -43635,8 +46510,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",

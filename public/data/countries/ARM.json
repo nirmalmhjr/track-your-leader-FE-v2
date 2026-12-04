@@ -301,7 +301,7 @@
           "url": "https://en.wikipedia.org/wiki/Aram_Sargsyan"
         }
       ],
-      "summary": "Aram Zaveni Sargsyan is an Armenian political figure. He is the younger brother of Vazgen Sargsyan.",
+      "summary": "Aram Zaveni Sargsyan is an Armenian politician. He is the younger brother of Vazgen Sargsyan.",
       "wikidataId": "Q501736"
     },
     {
@@ -539,9 +539,7 @@
       "wikidataId": "Q1975237"
     },
     {
-      "aliases": [
-        "Nikol Vovayi Pashinyan"
-      ],
+      "aliases": [],
       "countryCode": "ARM",
       "fullName": "Nikol Pashinyan",
       "id": "nikol-pashinyan",
@@ -947,14 +945,14 @@
     },
     {
       "aliases": [
-        "Grigoryan, Mher",
+        "Grigoryan, Mher Herberti",
         "Mher Herberti Grigoryan"
       ],
       "countryCode": "ARM",
       "fullName": "Mher Grigoryan",
       "id": "mher-grigoryan",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mher-Grigoryan.jpg?width=160",
+      "party": "independent politician",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mher-Grigoryan-.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -1451,7 +1449,7 @@
           "url": "https://en.wikipedia.org/wiki/Armen_Grigoryan_(politician)"
         }
       ],
-      "summary": "Armen Valerii Grigoryan is an Armenian politician and political scientist who was the Secretary of the Security Council of Armenia from 2018-2026. After Serzh Sargsyan, he is the second longest serving holder of the position.",
+      "summary": "Armen Valerii Grigoryan is an Armenian politician and political scientist who served as Secretary of the Security Council of Armenia from 2018 to 2026. After Serzh Sargsyan, he is the second longest-serving holder of the position.",
       "wikidataId": "Q56648535"
     },
     {
@@ -2306,7 +2304,7 @@
       "fullName": "Hakob Simidyan",
       "id": "hakob-simidyan",
       "party": "Civil Contract",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D5%80%D5%A1%D5%AF%D5%B8%D5%A2_%D5%8D%D5%AB%D5%B4%D5%AB%D5%A4%D5%B5%D5%A1%D5%B6_(%C2%AB%D4%BB%D5%B4_%D5%94%D5%A1%D5%B5%D5%AC%D5%A8%C2%BB_%D5%A4%D5%A1%D5%B7%D5%AB%D5%B6%D6%84).png?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hakob_Simidyan_(COP17)_(P-070812-00-14)_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -2455,7 +2453,7 @@
           "url": "https://www.wikidata.org/wiki/Q130468174"
         }
       ],
-      "summary": "Official, Soviet Union.",
+      "summary": "",
       "wikidataId": "Q130468174"
     },
     {
@@ -2652,7 +2650,10 @@
       "wikidataId": "Q4103713"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Ալեքսանյան, Մարատ Եգորի",
+        "Մարատ Եգորի Ալեքսանյան"
+      ],
       "countryCode": "ARM",
       "fullName": "Marat Aleksanian",
       "id": "marat-aleksanian",
@@ -2982,7 +2983,7 @@
     },
     {
       "aliases": [
-        "Srbuhi Howhannessi Galjan"
+        "Srbuhi Galjan"
       ],
       "countryCode": "ARM",
       "fullName": "Srbuhi Galyan",
@@ -3126,19 +3127,18 @@
       "fullName": "Vahan Kerobyan",
       "id": "vahan-kerobyan-arm",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kerobyan_(2023-11-09).jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vahan_Kerobyan_Minister_of_Economy_of_The_Republic_of_Armenia_in_Isfahan-Iran_(Corp).jpg?width=160",
       "positions": [
         {
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2024-02-01",
           "id": "vahan-kerobyan-arm-p1",
           "ministry": "Ministry of Economy",
-          "portfolio": "trade",
-          "startDate": null,
-          "title": "Minister of Economy",
-          "undated": true
+          "portfolio": "finance",
+          "startDate": "2020-11-01",
+          "title": "Minister of Economy"
         }
       ],
       "sources": [
@@ -3644,7 +3644,7 @@
           "url": "https://en.wikipedia.org/wiki/Zhanna_Andreasyan"
         }
       ],
-      "summary": "Zhanna Arami Andreasyan, is an Armenian sociologist and politician, Minister of Education, Science, Culture and Sports of Armenia since 2022.",
+      "summary": "Zhanna Arami Andreasyan is an Armenian sociologist and politician. She has been serving as Minister of Education, Science, Culture and Sports of Armenia since 2022.",
       "wikidataId": "Q87491070"
     },
     {
@@ -3710,7 +3710,7 @@
           "url": "https://www.wikidata.org/wiki/Q130468207"
         }
       ],
-      "summary": "Official, Soviet Union.",
+      "summary": "",
       "wikidataId": "Q130468207"
     },
     {
@@ -4001,7 +4001,7 @@
           "categories": [
             "legislator"
           ],
-          "endDate": null,
+          "endDate": "2026-08-02",
           "id": "alen-simonyan-p1",
           "ministry": null,
           "portfolio": null,
@@ -4178,7 +4178,7 @@
           "id": "seyran-ohanyan-p3",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2007-05-01",
+          "startDate": "2007-05-11",
           "title": "Chief of the General Staff"
         }
       ],
@@ -6545,8 +6545,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -13008,8 +13008,8 @@
       "destination": {
         "city": "Sharm El-Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -13422,10 +13422,10 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Bishkek",
+        "city": "Cholpon-Ata",
         "coordinates": [
-          74.566666666,
-          42.866666666
+          77.082222222,
+          42.649444444
         ],
         "countryCode": "KGZ",
         "region": "Asia"
@@ -13480,6 +13480,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Paris",
+        "coordinates": [
+          2.352222222,
+          48.856666666
+        ],
+        "countryCode": "FRA",
+        "region": "Europe"
+      },
+      "endDate": "2026-09-10",
+      "engagements": [],
+      "eventName": null,
+      "id": "nikol-pashinyan--2026-09-09--FRA",
+      "officialId": "nikol-pashinyan",
+      "purpose": "Attended the International Space Summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Nikol_Pashinyan"
+        }
+      ],
+      "startDate": "2026-09-09",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "New York City",
         "coordinates": [
           -74.006111111,
@@ -13518,48 +13545,48 @@
       "endDate": "2026-10-09",
       "engagements": [],
       "eventName": null,
-      "id": "nikol-pashinyan--2026-10-09--TKM",
+      "id": "nikol-pashinyan--2026-10-08--TKM",
       "officialId": "nikol-pashinyan",
-      "purpose": "Pashinyan is with President of Azerbaijan Ilham Aliyev plan attend the 2026 CIS summit.",
+      "purpose": "Attended the CIS summit.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Nikol_Pashinyan"
         }
       ],
-      "startDate": "2026-10-09",
-      "statusHint": "planned",
+      "startDate": "2026-10-08",
+      "statusHint": null,
       "type": "summit"
     },
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Budapest",
+        "city": "Paris",
         "coordinates": [
-          19.040833333,
-          47.498333333
+          2.352222222,
+          48.856666666
         ],
-        "countryCode": "HUN",
+        "countryCode": "FRA",
         "region": "Europe"
       },
-      "endDate": "2026-10-23",
+      "endDate": "2026-11-10",
       "engagements": [],
       "eventName": null,
-      "id": "nikol-pashinyan--2026-10-22--HUN",
+      "id": "nikol-pashinyan--2026-11-09--FRA",
       "officialId": "nikol-pashinyan",
-      "purpose": "Pashinyan is expected to attend the 70th Anniversary Commemoration Ceremony Hungarian Revolution of 1956.",
+      "purpose": "Attended the Paris Peace Forum.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Nikol_Pashinyan"
         }
       ],
-      "startDate": "2026-10-22",
-      "statusHint": "planned",
-      "type": "other"
+      "startDate": "2026-11-09",
+      "statusHint": null,
+      "type": "conference"
     },
     {
-      "datePrecision": "month",
+      "datePrecision": "day",
       "destination": {
         "city": "Antalya",
         "coordinates": [
@@ -13569,20 +13596,20 @@
         "countryCode": "TUR",
         "region": "Asia"
       },
-      "endDate": "2026-11-30",
+      "endDate": "2026-11-12",
       "engagements": [],
       "eventName": null,
-      "id": "nikol-pashinyan--2026-11-01--TUR",
+      "id": "nikol-pashinyan--2026-11-11--TUR",
       "officialId": "nikol-pashinyan",
-      "purpose": "Pashinyan is expected to attend the 2026 United Nations Climate Change Conference.",
+      "purpose": "Attended the 2026 United Nations Climate Change Conference.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Nikol_Pashinyan"
         }
       ],
-      "startDate": "2026-11-01",
-      "statusHint": "planned",
+      "startDate": "2026-11-11",
+      "statusHint": null,
       "type": "conference"
     },
     {
@@ -13596,12 +13623,12 @@
         "countryCode": "IRL",
         "region": "Europe"
       },
-      "endDate": "2026-11-12",
+      "endDate": "2026-11-13",
       "engagements": [],
       "eventName": null,
       "id": "nikol-pashinyan--2026-11-12--IRL",
       "officialId": "nikol-pashinyan",
-      "purpose": "Pashinyan is plan to attend the 9th European Political Community Summit.",
+      "purpose": "Attended the 9th European Political Community Summit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -13609,7 +13636,7 @@
         }
       ],
       "startDate": "2026-11-12",
-      "statusHint": "planned",
+      "statusHint": null,
       "type": "summit"
     },
     {
@@ -13626,21 +13653,75 @@
       "endDate": "2026-11-16",
       "engagements": [],
       "eventName": null,
-      "id": "nikol-pashinyan--2026-11-15--KHM",
+      "id": "nikol-pashinyan--2026-11-14--KHM",
       "officialId": "nikol-pashinyan",
-      "purpose": "Pashinyan is scheduled to attend the 20th Organisation internationale de la Francophonie summit.",
+      "purpose": "Attended the 20th Organisation internationale de la Francophonie summit.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Nikol_Pashinyan"
         }
       ],
-      "startDate": "2026-11-15",
+      "startDate": "2026-11-14",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Bucharest",
+        "coordinates": [
+          26.097777777,
+          44.413361111
+        ],
+        "countryCode": "ROU",
+        "region": "Europe"
+      },
+      "endDate": "2026-11-24",
+      "engagements": [],
+      "eventName": null,
+      "id": "nikol-pashinyan--2026-11-23--ROU",
+      "officialId": "nikol-pashinyan",
+      "purpose": "Official visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Nikol_Pashinyan"
+        }
+      ],
+      "startDate": "2026-11-23",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Miami",
+        "coordinates": [
+          -80.193611111,
+          25.774166666
+        ],
+        "countryCode": "USA",
+        "region": "Americas"
+      },
+      "endDate": "2026-12-15",
+      "engagements": [],
+      "eventName": "2026 G20 Miami summit",
+      "id": "nikol-pashinyan--2026-12-14--USA",
+      "officialId": "nikol-pashinyan",
+      "purpose": "Attended the 2026 G20 Miami summit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_G20_Miami_summit"
+        }
+      ],
+      "startDate": "2026-12-14",
       "statusHint": "planned",
       "type": "summit"
     },
     {
-      "datePrecision": "month",
+      "datePrecision": "day",
       "destination": {
         "city": "Saint Petersburg",
         "coordinates": [
@@ -13650,10 +13731,10 @@
         "countryCode": "RUS",
         "region": "Europe"
       },
-      "endDate": "2026-12-31",
+      "endDate": "2026-12-22",
       "engagements": [],
       "eventName": null,
-      "id": "nikol-pashinyan--2026-12-01--RUS",
+      "id": "nikol-pashinyan--2026-12-21--RUS",
       "officialId": "nikol-pashinyan",
       "purpose": "Pashinyan is plan to attend the EAEU and informal CIS summit.",
       "sources": [
@@ -13662,7 +13743,7 @@
           "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Nikol_Pashinyan"
         }
       ],
-      "startDate": "2026-12-01",
+      "startDate": "2026-12-21",
       "statusHint": "planned",
       "type": "summit"
     },

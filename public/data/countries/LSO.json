@@ -88,7 +88,7 @@
       "fullName": "Mamohato of Lesotho",
       "id": "mamohato-of-lesotho",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Queen_Mamohato_2000_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -664,7 +664,8 @@
     {
       "aliases": [
         "Justice Nthomeng Majara",
-        "Nthomeng Justina Majara"
+        "Nthomeng Justina Majara",
+        "Nthomeng ‘Matoka Justina Majara"
       ],
       "countryCode": "LSO",
       "fullName": "Nthomeng Majara",
@@ -2553,7 +2554,7 @@
           "url": "https://en.wikipedia.org/wiki/Retselisitsoe_Matlanyane"
         }
       ],
-      "summary": "Adelaide Retselisitsoe Matlanyane is a Lesotho economic expert specilised in Macro-econometric and Economy Wide Modeling. Currently serving as minister of finance and development planning of Lesotho since 2022, she was the first woman governor of Central Bank of Lesotho (CBL) serving from 2012 to 2021.",
+      "summary": "Adelaide Retselisitsoe Matlanyane is a Mosotho economic expert specilised in Macro-econometric and Economy Wide Modeling. Currently serving as minister of finance and development planning of Lesotho since 2022, she was the first woman governor of Central Bank of Lesotho (CBL) serving from 2012 to 2021.",
       "wikidataId": "Q109821337"
     },
     {
@@ -3221,6 +3222,42 @@
     },
     {
       "aliases": [
+        "Archibald Lesao Lehohla"
+      ],
+      "countryCode": "LSO",
+      "fullName": "Lesao Lehohla",
+      "id": "lesao-lehohla",
+      "party": "Lesotho Congress for Democracy",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "lesao-lehohla-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the National Assembly of Lesotho",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q6530223"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Lesao_Lehohla"
+        }
+      ],
+      "summary": "Archibald Lesao Lehohla (born 28 July 1946) is a former Deputy Prime Minister and Minister of Home Affairs and Public Safety of Lesotho.",
+      "wikidataId": "Q6530223"
+    },
+    {
+      "aliases": [
         "Mathibeli Edwin Mokhothu"
       ],
       "countryCode": "LSO",
@@ -3695,6 +3732,33 @@
         }
       ],
       "startDate": "1977-06-08",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Valletta",
+        "coordinates": [
+          14.5125,
+          35.897777777
+        ],
+        "countryCode": "MLT",
+        "region": "Europe"
+      },
+      "endDate": "2005-11-27",
+      "engagements": [],
+      "eventName": "2005 Commonwealth Heads of Government Meeting",
+      "id": "lesao-lehohla--2005-11-25--MLT",
+      "officialId": "lesao-lehohla",
+      "purpose": "Attended the 2005 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2005_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2005-11-25",
       "statusHint": null,
       "type": "summit"
     },
@@ -4329,6 +4393,33 @@
       "startDate": "1971-10-12",
       "statusHint": null,
       "type": "state_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Nassau",
+        "coordinates": [
+          -77.338611111,
+          25.078055555
+        ],
+        "countryCode": "BHS",
+        "region": "Americas"
+      },
+      "endDate": "1985-10-22",
+      "engagements": [],
+      "eventName": "1985 Commonwealth Heads of Government Meeting",
+      "id": "moshoeshoe-ii-of-lesotho--1985-10-16--BHS",
+      "officialId": "moshoeshoe-ii-of-lesotho",
+      "purpose": "Attended the 1985 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1985-10-16",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -5938,8 +6029,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -6144,6 +6235,33 @@
       "startDate": "2015-10-26",
       "statusHint": null,
       "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Valletta",
+        "coordinates": [
+          14.5125,
+          35.897777777
+        ],
+        "countryCode": "MLT",
+        "region": "Europe"
+      },
+      "endDate": "2015-11-29",
+      "engagements": [],
+      "eventName": "2015 Commonwealth Heads of Government Meeting",
+      "id": "pakalitha-mosisili--2015-11-27--MLT",
+      "officialId": "pakalitha-mosisili",
+      "purpose": "Attended the 2015 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2015-11-27",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -6477,8 +6595,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -6571,8 +6689,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -6865,6 +6983,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Apia",
+        "coordinates": [
+          -171.833333333,
+          -13.833333333
+        ],
+        "countryCode": "WSM",
+        "region": "Oceania"
+      },
+      "endDate": "2024-10-26",
+      "engagements": [],
+      "eventName": "2024 Commonwealth Heads of Government Meeting",
+      "id": "sam-matekane--2024-10-25--WSM",
+      "officialId": "sam-matekane",
+      "purpose": "Attended the 2024 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2024-10-25",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Kigali",
         "coordinates": [
           30.115,
@@ -7148,6 +7293,33 @@
       "startDate": "2026-09-25",
       "statusHint": null,
       "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "St. John's",
+        "coordinates": [
+          -61.844722222,
+          17.121111111
+        ],
+        "countryCode": "ATG",
+        "region": "Americas"
+      },
+      "endDate": "2026-11-04",
+      "engagements": [],
+      "eventName": "2026 Commonwealth Heads of Government Meeting",
+      "id": "sam-matekane--2026-11-03--ATG",
+      "officialId": "sam-matekane",
+      "purpose": "Attended the 2026 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2026-11-03",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "month",

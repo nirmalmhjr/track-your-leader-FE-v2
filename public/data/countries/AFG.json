@@ -67,15 +67,12 @@
           "url": "https://en.wikipedia.org/wiki/Akhtar_Mansur"
         }
       ],
-      "summary": "Akhtar Mohammad Mansur (c. 1959 – 21 May 2016) was an Afghan militant who served as the second supreme leader of the Taliban from 2015 until his assassination in a US drone strike in Balochistan, Pakistan in 2016. He was a close aide and successor of the Taliban's founding leader, Mullah Omar.",
+      "summary": "Akhtar Mohammad Mansur (c. 1959 – 21 May 2016) was an Afghan milita leader, political figure, and religious leader who served as the second supreme leader of the Taliban from 2015 until his killing in a US drone strike in 2016. A close aide of the Taliban's founder, Mullah Omar, he served as the group's second deputy leader from 2007 to 2010 and as first deputy leader from 2010 to 2015.",
       "wikidataId": "Q2829007"
     },
     {
       "aliases": [
-        "Masha",
-        "Mashengesho Uwiragiye",
-        "gæshe",
-        "mashi"
+        "Mohammad Ashraf Ghani Ahmadzai"
       ],
       "countryCode": "AFG",
       "fullName": "Ashraf Ghani",
@@ -442,7 +439,7 @@
           "url": "https://en.wikipedia.org/wiki/Abdul_Rahim_Ghafoorzai"
         }
       ],
-      "summary": "Abdul Rahim Ghafoorzai (c.1947 – 21 August 1997) was a politician and diplomat of Afghanistan. He was an ethnic Pashtun, a member of the Barakzai Mohammadzai tribe.",
+      "summary": "Abdul Rahim Ghafoorzai was a politician and diplomat of Afghanistan. He was an ethnic Pashtun, a member of the Barakzai Mohammadzai tribe.",
       "wikidataId": "Q4665621"
     },
     {
@@ -513,7 +510,7 @@
           "url": "https://en.wikipedia.org/wiki/Gulbuddin_Hekmatyar"
         }
       ],
-      "summary": "Gulbuddin Hekmatyar (born 1 August 1949) is an Afghan politician, and former mujahideen commander and drug trafficker. He is the founder and current leader of the Hezb-e-Islami Gulbuddin political party, so called after Mohammad Yunus Khalis split from Hezbi Islami in 1979 to found Hezb-i Islami Khalis.",
+      "summary": "Gulbuddin Hekmatyar (born 1 August 1949) is an Afghan politician, and former mujahideen commander and drug trafficker. He is the founder and current leader of the Hizb-i-Islami Afghanistan political party.",
       "wikidataId": "Q317797"
     },
     {
@@ -877,6 +874,7 @@
           "categories": [
             "senior_official"
           ],
+          "countryCode": "SAU",
           "endDate": "2001-11-13",
           "id": "abdul-kabir-p2",
           "ministry": null,
@@ -1138,7 +1136,7 @@
           "url": "https://en.wikipedia.org/wiki/Karim_Khalili"
         }
       ],
-      "summary": "Karim Khalili (born 1950), also known as Mohammad Karim Khalili, is an Afghan politician and former mujahideen leader who served as a vice president of Afghanistan from 2002 to 2014. A prominent political figure among the Hazara community, he has led the Hezb-e Wahdat Islami Afghanistan party since the death of Abdul Ali Mazari in 1995.",
+      "summary": "Karim Khalili (born 1950) is an Afghan politician serving as leader of the party. Most recently he was Chief of the Afghan High Peace Council from 2017 until its dissolvement in 2019.",
       "wikidataId": "Q115596"
     },
     {
@@ -1812,7 +1810,7 @@
           "url": "https://en.wikipedia.org/wiki/Abdul_Sattar_Mirzakwal"
         }
       ],
-      "summary": "General Abdul Satar Mirzakwal; is an Afghan politician. He served as the Minister of Interior Affairs, Governor of the Kunduz and Kunar Provinces of the Islamic Republic of Afghanistan.",
+      "summary": "General Abdul Satar Mirzakwal; is an Afghan politician and the last Minister of Interior Affairs of the Islamic Republic of Afghanistan before the surrender to the Taliban. He was the Governor of the Kunduz and Kunar Provinces of the Islamic Republic of Afghanistan.",
       "wikidataId": "Q108104361"
     },
     {
@@ -2586,7 +2584,7 @@
           "url": "https://en.wikipedia.org/wiki/Hemat_Akhundzada"
         }
       ],
-      "summary": "Hemat Akhundzada is an Afghan politician and member of the Taliban. He served as acting education minister of the Islamic Emirate of Afghanistan from 23 August to 7 September 2021.",
+      "summary": "Hemat Akhundzada (Pashto: همت اخوندزاده) is an Afghan politician and member of the Taliban. He served as acting education minister of the Islamic Emirate of Afghanistan from 23 August to 7 September 2021.",
       "wikidataId": "Q108323762"
     },
     {
@@ -2931,7 +2929,7 @@
       ],
       "countryCode": "AFG",
       "fullName": "Mohammad Yaqoob",
-      "id": "mohammad-yaqoob",
+      "id": "mohammad-yaqoob-fra",
       "party": null,
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mullah_Yaqoob_in_January_2022.png?width=160",
       "positions": [
@@ -2940,7 +2938,7 @@
             "minister"
           ],
           "endDate": null,
-          "id": "mohammad-yaqoob-p1",
+          "id": "mohammad-yaqoob-fra-p1",
           "ministry": null,
           "portfolio": null,
           "startDate": "2021-08-15",
@@ -2951,7 +2949,7 @@
             "minister"
           ],
           "endDate": null,
-          "id": "mohammad-yaqoob-p2",
+          "id": "mohammad-yaqoob-fra-p2",
           "ministry": "Ministry of Defence of Afghanistan",
           "portfolio": "defence",
           "startDate": "2021-09-07",
@@ -2962,7 +2960,7 @@
             "minister"
           ],
           "endDate": "2016-05-25",
-          "id": "mohammad-yaqoob-p3",
+          "id": "mohammad-yaqoob-fra-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2016-05-25",
@@ -2972,8 +2970,9 @@
           "categories": [
             "military_leader"
           ],
+          "countryCode": "FRA",
           "endDate": null,
-          "id": "mohammad-yaqoob-p4",
+          "id": "mohammad-yaqoob-fra-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -3697,7 +3696,7 @@
           "url": "https://en.wikipedia.org/wiki/Sheikh_Mohammad_Khalid"
         }
       ],
-      "summary": "Mohammad Khalid Hanafi (Dari: محمدخالد حنفی [ʃɪx mʊˈhamad xɑˈlɪd]) is the Minister for the Propagation of Virtue and the Prevention of Vice (Minister of Dawat-wal-Irshad) of the Islamic Emirate of Afghanistan since 7 September 2021. He is an ethnic Nuristani, from Kolam village, Nuristan Province.",
+      "summary": "Mohammad Khalid Hanafi (Pashto: محمدخالد حنفی [ʃɪx mʊˈhamad xɑˈlɪd]) is the Minister for the Propagation of Virtue and the Prevention of Vice (Minister of Dawat-wal-Irshad) of the Islamic Emirate of Afghanistan since 7 September 2021. He is an ethnic Nuristani, from Kolam village, Nuristan Province.",
       "wikidataId": "Q108455564"
     },
     {
@@ -3752,7 +3751,7 @@
           "id": "sirajuddin-haqqani-acting-p4",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2016-05-25",
+          "startDate": "2015-07-29",
           "title": "Deputy Leader of the Islamic Emirate of Afghanistan"
         },
         {
@@ -3763,7 +3762,7 @@
           "id": "sirajuddin-haqqani-acting-p5",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2015-07-29",
+          "startDate": "2016-05-25",
           "title": "Deputy Leader of the Islamic Emirate of Afghanistan"
         }
       ],
@@ -5824,7 +5823,7 @@
           "url": "https://en.wikipedia.org/wiki/Hamid_Karzai"
         }
       ],
-      "summary": "Hamid Karzai (born 24 December 1957) is an Afghan politician who served as the seventh president of Afghanistan from 2002 to 2014, particularly as the first president of the Islamic Republic of Afghanistan from 2004 to 2014. He also served as chairman of the Afghan Interim Administration from 2001 to 2002.",
+      "summary": "Hamid Karzai (born 24 December 1957) is a former Afghan politician who served as the seventh president of Afghanistan from 2002 to 2014, particularly as the first president of the Islamic Republic of Afghanistan from 2004 to 2014. He also served as chairman of the Afghan Interim Administration from 2001 to 2002.",
       "wikidataId": "Q43944"
     },
     {
@@ -5839,6 +5838,7 @@
           "categories": [
             "senior_official"
           ],
+          "countryCode": "SAU",
           "endDate": "2001-04-13",
           "id": "mohammad-rabbani-p1",
           "ministry": null,
@@ -5890,6 +5890,7 @@
           "categories": [
             "senior_official"
           ],
+          "countryCode": "SAU",
           "endDate": "2001-11-13",
           "id": "mohammed-omar-p1",
           "ministry": null,
@@ -6101,6 +6102,52 @@
       ],
       "summary": "Abdul Sabur Farid Kohistani (Dari/Pashto عبدل صبور فرید کوهستانی ) (1952 – May 2, 2007) briefly served as Prime Minister of Afghanistan from July 6, 1992, until August 15, 1992. He was a member of Gulbuddin Hekmatyar's Hezbi Islami.",
       "wikidataId": "Q317450"
+    },
+    {
+      "aliases": [
+        "Ajmal Ahmadi"
+      ],
+      "countryCode": "AFG",
+      "fullName": "Ajmal Ahmady",
+      "id": "ajmal-ahmady",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Minister_Ajmal_Ahmady_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": "2021-08-15",
+          "id": "ajmal-ahmady-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2020-06-03",
+          "title": "Governor of the Da Afghanistan Bank"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2020-06-03",
+          "id": "ajmal-ahmady-p2",
+          "ministry": "Ministry of Commerce and Industries of Afghanistan",
+          "portfolio": "trade",
+          "startDate": "2019-02-06",
+          "title": "Minister of Commerce and Industries of Afghanistan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q105641732"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ajmal_Ahmady"
+        }
+      ],
+      "summary": "Ajmal Ahmady (Persian/Pashto: اجمل احمدی) is an Afghan-American economist and politician who formerly served as the Acting Governor of the Central Bank of Afghanistan, Da Afghanistan Bank, the Acting Minister of Commerce and Industry of Afghanistan, the Senior Economic Advisor to the President of Afghanistan, and represented Afghanistan on the Turkmenistan-Afghanistan-Pakistan-India (TAPI) natural gas pipeline. He was born in Afghanistan and grew up in the United States.",
+      "wikidataId": "Q105641732"
     },
     {
       "aliases": [],
@@ -7045,8 +7092,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -7319,8 +7366,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -7379,8 +7426,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -8138,8 +8185,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -8485,8 +8532,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -9286,8 +9333,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -9404,8 +9451,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -10072,8 +10119,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -10687,8 +10734,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -11573,8 +11620,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -11904,8 +11951,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -12053,8 +12100,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -14192,8 +14239,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -14357,7 +14404,6 @@
           27.47135
         ],
         "countryCode": "BTN",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2010-04-29",
@@ -14365,17 +14411,21 @@
         "Met Prime Minister Jigmi Thinley",
         "Signed agreements"
       ],
-      "eventName": "South Asian Association For Regional Cooperation (SAARC) Summit",
-      "id": "hamid-karzai--2010-04-27--BTN",
+      "eventName": "16th SAARC summit",
+      "id": "hamid-karzai--2010-04-28--BTN",
       "officialId": "hamid-karzai",
-      "purpose": "Attended South Asian Association For Regional Cooperation (SAARC) Summit",
+      "purpose": "Attended the 16th SAARC summit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/16th_SAARC_summit"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2010-04-27",
+      "startDate": "2010-04-28",
       "statusHint": null,
       "type": "summit"
     },
@@ -15071,8 +15121,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -15198,8 +15248,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -15608,8 +15658,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",

@@ -72,6 +72,7 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "MYS",
           "endDate": "1969-03-20",
           "id": "devan-nair-p3",
           "ministry": null,
@@ -90,7 +91,7 @@
           "url": "https://en.wikipedia.org/wiki/Devan_Nair"
         }
       ],
-      "summary": "Chengara Veetil Devan Nair (5 August 1923 – 6 December 2005) was a Singaporean union leader and politician who served as the third president of Singapore from 1981 until his resignation in 1985. Politically active in both Malaysia and Singapore, Nair was a communist in his youth, having been affiliated with the Malayan Communist Party (MCP).",
+      "summary": "Chengara Veetil Devan Nair, , (5 August 1923 – 6 December 2005) was a Singaporean union leader and politician who served as the third president of Singapore from 1981 until his resignation in 1985. A former member of the People's Action Party (PAP), he served as Member of Parliament (MP) for Anson Single Member Constituency from 1979 to 1981 .",
       "wikidataId": "Q457929"
     },
     {
@@ -215,7 +216,7 @@
           "url": "https://en.wikipedia.org/wiki/Ong_Teng_Cheong"
         }
       ],
-      "summary": "Ong Teng Cheong (22 January 1936 – 8 February 2002) was a Singaporean architect and politician who served as the fifth president of Singapore between 1993 and 1999 after winning the 1993 presidential election. Born when Singapore was part of the Straits Settlements, Ong was educated at the University of Adelaide, where he studied architecture.",
+      "summary": "Ong Teng Cheong (22 January 1936 – 8 February 2002) was a Singaporean architect and politician who served as the fifth president of Singapore from 1993 and 1999. A former member of the People's Action Party (PAP), he served as Member of Parliament (MP) for Kim Keat of Toa Payoh Group Representation Constituency (GRC) from 1991 to 1993 and Kim Keat Single Member Constituency from 1972 to 1991 .",
       "wikidataId": "Q543664"
     },
     {
@@ -490,7 +491,7 @@
           "url": "https://en.wikipedia.org/wiki/Tony_Tan"
         }
       ],
-      "summary": "Tony Tan Keng Yam (born 7 February 1940) is a Singaporean banker and politician who served as the seventh president of Singapore between 2011 and 2017 after winning the 2011 presidential election. Prior to entering politics, Tan was a general manager at OCBC Bank.",
+      "summary": "Tony Tan Keng Yam (born 7 February 1940) is a Singaporean banker and politician who served as the seventh president of Singapore between 2011 and 2017. A former member of the People's Action Party (PAP), he served as Member of Parliament (MP) for Sembawang of Sembawang Group Representation Constituency (GRC) from 1988 to 2006 and Sembawang Single Member Constituency from 1979 to 1988.",
       "wikidataId": "Q38987"
     },
     {
@@ -544,7 +545,7 @@
       "fullName": "Yusof bin Ishak",
       "id": "yusof-bin-ishak",
       "party": "People's Action Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Yusof_Ishak%2C_1929.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Yusof_Ishak%2C_1960.png?width=160",
       "positions": [
         {
           "categories": [
@@ -561,6 +562,7 @@
           "categories": [
             "senior_official"
           ],
+          "countryCode": "MYS",
           "endDate": "1965-08-09",
           "id": "yusof-bin-ishak-p2",
           "ministry": null,
@@ -696,37 +698,8 @@
           "url": "https://en.wikipedia.org/wiki/Lawrence_Wong"
         }
       ],
-      "summary": "Lawrence Wong Shyun Tsai (born 18 December 1972) is a Singaporean politician and civil servant who has served as the fourth prime minister of Singapore since 2024. A member of the People's Action Party (PAP), he has also served as a Member of Parliament (MP) for Marsiling–Yew Tee Group Representation Constituency (GRC) since 2015 and the minister of finance since 2021.",
+      "summary": "Lawrence Wong Shyun Tsai (born 18 December 1972) is a Singaporean politician who has served as the fourth prime minister of Singapore since 2024. A member of the People's Action Party (PAP), he has also served as a Member of Parliament (MP) for Marsiling–Yew Tee Group Representation Constituency (GRC) since 2015 and the minister of finance since 2021.",
       "wikidataId": "Q6504758"
-    },
-    {
-      "aliases": [],
-      "countryCode": "SGP",
-      "fullName": "Deputy Prime Minister",
-      "id": "deputy-prime-minister",
-      "party": null,
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "deputy_leader"
-          ],
-          "endDate": "2025-08-13",
-          "id": "deputy-prime-minister-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2025-08-12",
-          "title": "Deputy Prime Minister"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Ministry of External Affairs, India",
-          "url": "https://www.mea.gov.in/incoming-visit-info?1/1525/Visit_of_Deputy_Prime_Minister_Foreign_Minister__the_Ministerial_delegation_of_Singapore_to_India_1213_August_2025"
-        }
-      ],
-      "summary": "",
-      "wikidataId": null
     },
     {
       "aliases": [
@@ -841,7 +814,7 @@
       "fullName": "Goh Keng Swee",
       "id": "goh-keng-swee",
       "party": "People's Action Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Goh_Keng_Swee%2C_1948_(3x4_cropped).png?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Goh_Keng_Swee%2C_1967_(3x4_crop).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -913,6 +886,7 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "MYS",
           "endDate": "1965-08-09",
           "id": "goh-keng-swee-p7",
           "ministry": null,
@@ -1730,7 +1704,7 @@
           "url": "https://en.wikipedia.org/wiki/Jeffrey_Siow"
         }
       ],
-      "summary": "Jeffrey Siow Chen Siang (born 1978) is a Singaporean politician and former civil servant who has served as the Minister for Transport since 2025. A member of the ruling People's Action Party (PAP), he is the Member of Parliament (MP) representing the Brickland-Tengah ward of Chua Chu Kang Group Representation Constituency (GRC) since 2025.",
+      "summary": "Jeffrey Siow Chen Siang (born 1978) is a Singaporean politician and former civil servant who has served as the Minister for Transport since 2025. A member of the ruling People's Action Party (PAP), he is a Member of Parliament (MP) for Chua Chu Kang Group Representation Constituency (GRC) since 2025.",
       "wikidataId": "Q134312221"
     },
     {
@@ -2146,6 +2120,7 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "MYS",
           "endDate": "1965-08-09",
           "id": "lim-kim-san-p9",
           "ministry": null,
@@ -2895,6 +2870,7 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "MYS",
           "endDate": "1965-08-09",
           "id": "s-rajaratnam-p7",
           "ministry": null,
@@ -3355,7 +3331,7 @@
           "url": "https://en.wikipedia.org/wiki/Wong_Kan_Seng"
         }
       ],
-      "summary": "Wong Kan Seng (born 8 September 1946) is a Singaporean former politician who served as the fifth Deputy Prime Minister of Singapore, from 2005 to 2011. Currently, he is the chairman of both UOB Bank (since 2017) and CapitaLand Group (since 2021).",
+      "summary": "Wong Kan Seng is a Singaporean former politician who served from 2005 to 2011 as the fifth Deputy Prime Minister of Singapore. He has been the chairman of UOB Bank (UOB) since 2017 and of CapitaLand Group since 2021.",
       "wikidataId": "Q461128"
     },
     {
@@ -3451,7 +3427,7 @@
           "url": "https://en.wikipedia.org/wiki/Lee_Hsien_Loong"
         }
       ],
-      "summary": "Lee Hsien Loong, also known by his initials LHL, is a Singaporean politician and former military officer who has served as the Senior Minister of Singapore since 2024, having previously served as the third Prime Minister between 2004 and 2024. He also served as the secretary-general of the governing People's Action Party (PAP) between 2004 and 2024.",
+      "summary": "Lee Hsien Loong, also known by his initials LHL, is a Singaporean politician and former military officer who has served as the senior minister of Singapore since 2024, having previously served as the third prime minister between 2004 and 2024. He also served as the secretary-general of the governing People's Action Party (PAP) between 2004 and 2024.",
       "wikidataId": "Q57643"
     },
     {
@@ -3597,6 +3573,7 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "MYS",
           "endDate": "1965-08-09",
           "id": "edmund-w-barker-p6",
           "ministry": null,
@@ -3869,17 +3846,6 @@
           "portfolio": null,
           "startDate": "1959-06-05",
           "title": "Prime Minister of Singapore"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1965-08-09",
-          "id": "kuan-yew-lee-p5",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1963-11-02",
-          "title": "Member of the Dewan Rakyat"
         }
       ],
       "sources": [
@@ -3892,7 +3858,7 @@
           "url": "https://en.wikipedia.org/wiki/Lee_Kuan_Yew"
         }
       ],
-      "summary": "Lee Kuan Yew, also known as LKY, was a Singaporean politician, barrister and statesman who served as the first prime minister of Singapore from 1959 to 1990. A member of the People's Action Party (PAP), his authoritarian governance oversaw the transformation of post-independence Singapore into a highly developed country and one of the four Asian Tigers.",
+      "summary": "Lee Kuan Yew, also known as LKY, was a Singaporean politician and barrister who served as the first prime minister of Singapore from 1959 to 1990. A member of the People's Action Party (PAP), his authoritarian governance oversaw the transformation of post-independence Singapore into a highly developed country and one of the four Asian Tigers.",
       "wikidataId": "Q131248"
     },
     {
@@ -4201,34 +4167,6 @@
   ],
   "trips": [
     {
-      "datePrecision": "day",
-      "destination": {
-        "city": "New Delhi",
-        "coordinates": [
-          77.209,
-          28.6139
-        ],
-        "countryCode": "IND",
-        "precision": "country",
-        "region": "Asia"
-      },
-      "endDate": "2025-08-13",
-      "engagements": [],
-      "eventName": null,
-      "id": "deputy-prime-minister--2025-08-12--IND",
-      "officialId": "deputy-prime-minister",
-      "purpose": "Visit to India",
-      "sources": [
-        {
-          "label": "Ministry of External Affairs, India",
-          "url": "https://www.mea.gov.in/incoming-visit-info?1/1525/Visit_of_Deputy_Prime_Minister_Foreign_Minister__the_Ministerial_delegation_of_Singapore_to_India_1213_August_2025"
-        }
-      ],
-      "startDate": "2025-08-12",
-      "statusHint": null,
-      "type": "other"
-    },
-    {
       "datePrecision": "month",
       "destination": {
         "city": "Geneva",
@@ -4389,6 +4327,33 @@
       "startDate": "2019-05-01",
       "statusHint": null,
       "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "St. John's",
+        "coordinates": [
+          -61.844722222,
+          17.121111111
+        ],
+        "countryCode": "ATG",
+        "region": "Americas"
+      },
+      "endDate": "2026-11-04",
+      "engagements": [],
+      "eventName": "2026 Commonwealth Heads of Government Meeting",
+      "id": "gan-kim-yong--2026-11-03--ATG",
+      "officialId": "gan-kim-yong",
+      "purpose": "Attended the 2026 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2026-11-03",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -8977,7 +8942,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://nl.wikipedia.org/wiki/Lijst_van_staatsbezoeken_van_Willem-Alexander_der_Nederlanden"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Willem-Alexander_of_the_Netherlands"
         }
       ],
       "startDate": "2018-11-21",
@@ -9741,6 +9706,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Melbourne",
+        "coordinates": [
+          144.963055555,
+          -37.814166666
+        ],
+        "countryCode": "AUS",
+        "region": "Oceania"
+      },
+      "endDate": "1981-10-07",
+      "engagements": [],
+      "eventName": "1981 Commonwealth Heads of Government Meeting",
+      "id": "kuan-yew-lee--1981-09-30--AUS",
+      "officialId": "kuan-yew-lee",
+      "purpose": "Attended the 1981 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1981_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1981-09-30",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Washington",
         "coordinates": [
           -77.0369,
@@ -9773,6 +9765,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "New Delhi",
+        "coordinates": [
+          77.208888888,
+          28.613888888
+        ],
+        "countryCode": "IND",
+        "region": "Asia"
+      },
+      "endDate": "1983-11-29",
+      "engagements": [],
+      "eventName": "1983 Commonwealth Heads of Government Meeting",
+      "id": "kuan-yew-lee--1983-11-23--IND",
+      "officialId": "kuan-yew-lee",
+      "purpose": "Attended the 1983 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1983_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1983-11-23",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Washington",
         "coordinates": [
           -77.0369,
@@ -9801,6 +9820,33 @@
       "startDate": "1985-10-07",
       "statusHint": null,
       "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Nassau",
+        "coordinates": [
+          -77.338611111,
+          25.078055555
+        ],
+        "countryCode": "BHS",
+        "region": "Americas"
+      },
+      "endDate": "1985-10-22",
+      "engagements": [],
+      "eventName": "1985 Commonwealth Heads of Government Meeting",
+      "id": "kuan-yew-lee--1985-10-16--BHS",
+      "officialId": "kuan-yew-lee",
+      "purpose": "Attended the 1985 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1985-10-16",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -10512,7 +10558,7 @@
         "Held bilateral meetings with New Zealand Prime Minister Christopher Luxon, Samoa Prime Minister Fiame Naomi Mata’afa, Guyana President Mohamed Irfaan Ali, Papua New Guinea Prime M…",
         "Attended a reception hosted by His Majesty King Charles for new Commonwealth Leaders."
       ],
-      "eventName": "Commonwealth Heads of Government Meeting (CHOGM)",
+      "eventName": "2024 Commonwealth Heads of Government Meeting",
       "id": "lawrence-wong--2024-10-23--WSM",
       "officialId": "lawrence-wong",
       "purpose": "Attended the Commonwealth Heads of Government Meeting (CHOGM) in Apia, Samoa, first CHOGM as prime minister.",
@@ -11238,19 +11284,19 @@
         "countryCode": "PHL",
         "region": "Asia"
       },
-      "endDate": "2026-05-09",
+      "endDate": "2026-05-08",
       "engagements": [],
-      "eventName": null,
-      "id": "lawrence-wong--2026-05-07--PHL",
+      "eventName": "2026 ASEAN Summits",
+      "id": "lawrence-wong--2026-05-06--PHL",
       "officialId": "lawrence-wong",
-      "purpose": "Visit to the Philippines for the 48th ASEAN Summit and Related Meetings.",
+      "purpose": "Attended the 2026 ASEAN Summits",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_the_Philippines"
+          "url": "https://en.wikipedia.org/wiki/2026_ASEAN_Summits"
         }
       ],
-      "startDate": "2026-05-07",
+      "startDate": "2026-05-06",
       "statusHint": null,
       "type": "summit"
     },
@@ -11372,29 +11418,60 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Saint John’s",
+        "city": "Doha",
         "coordinates": [
-          -61.844722222,
-          17.121111111
+          51.529444444,
+          25.286111111
         ],
-        "countryCode": "ATG",
-        "region": "Americas"
+        "countryCode": "QAT",
+        "region": "Asia"
       },
-      "endDate": "2026-11-04",
-      "engagements": [],
+      "endDate": "2026-10-20",
+      "engagements": [
+        "Met Emir of Qatar Tamim bin Hamad Al Thani and Prime Minister and Minister for Foreign Affairs Mohammed bin Abdulrahman bin Jassim Al Thani and co-chaired the ninth Qatar-Singapor…"
+      ],
       "eventName": null,
-      "id": "lawrence-wong--2026-11-01--ATG",
+      "id": "lawrence-wong--2026-10-18--QAT",
       "officialId": "lawrence-wong",
-      "purpose": "Expected to attend the 2026 Commonwealth Heads of Government Meeting.",
+      "purpose": "Official visit to Qatar as Prime Minister.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Lawrence_Wong"
         }
       ],
-      "startDate": "2026-11-01",
-      "statusHint": "planned",
-      "type": "summit"
+      "startDate": "2026-10-18",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Abu Dhabi",
+        "coordinates": [
+          54.396944444,
+          24.451111111
+        ],
+        "countryCode": "ARE",
+        "region": "Asia"
+      },
+      "endDate": "2026-10-22",
+      "engagements": [
+        "Met President of the United Arab Emirates and Ruler of Abu Dhabi Mohamed bin Zayed Al Nahyan, Crown Prince and Chairman of the Abu Dhabi Executive Council Khaled bin Mohamed Al Na…"
+      ],
+      "eventName": null,
+      "id": "lawrence-wong--2026-10-20--ARE",
+      "officialId": "lawrence-wong",
+      "purpose": "Official visit to UAE as Prime Minister.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Lawrence_Wong"
+        }
+      ],
+      "startDate": "2026-10-20",
+      "statusHint": null,
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
@@ -11410,17 +11487,17 @@
       "endDate": "2026-11-18",
       "engagements": [],
       "eventName": null,
-      "id": "lawrence-wong--2026-11-16--PHL",
+      "id": "lawrence-wong--2026-11-14--PHL",
       "officialId": "lawrence-wong",
-      "purpose": "Visit to Philippines for the 49th ASEAN Summit following Philippines takeover as ASEAN Chair.",
+      "purpose": "Visit to the Philippines for the 49th ASEAN Summit and related meetings as the Philippines turns over the ASEAN chairmanship to Singapore f…",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Lawrence_Wong"
         }
       ],
-      "startDate": "2026-11-16",
-      "statusHint": "planned",
+      "startDate": "2026-11-14",
+      "statusHint": null,
       "type": "summit"
     },
     {
@@ -11434,12 +11511,12 @@
         "countryCode": "CHN",
         "region": "Asia"
       },
-      "endDate": "2026-11-19",
+      "endDate": "2026-11-21",
       "engagements": [],
       "eventName": "APEC China 2026",
       "id": "lawrence-wong--2026-11-18--CHN",
       "officialId": "lawrence-wong",
-      "purpose": "Expected Attendance at the 2026 APEC Summit in China.",
+      "purpose": "Visit to China for the 2026 APEC Summit in China.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -11447,8 +11524,35 @@
         }
       ],
       "startDate": "2026-11-18",
-      "statusHint": "planned",
+      "statusHint": null,
       "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Canberra",
+        "coordinates": [
+          149.126944444,
+          -35.293055555
+        ],
+        "countryCode": "AUS",
+        "region": "Oceania"
+      },
+      "endDate": "2026-11-25",
+      "engagements": [],
+      "eventName": null,
+      "id": "lawrence-wong--2026-11-23--AUS",
+      "officialId": "lawrence-wong",
+      "purpose": "Official visit to Australia for the 11th Singapore-Australia Annual Leaders’ Retreat.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Lawrence_Wong"
+        }
+      ],
+      "startDate": "2026-11-23",
+      "statusHint": null,
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
@@ -12236,22 +12340,25 @@
           35.897777777
         ],
         "countryCode": "MLT",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2005-11-27",
       "engagements": [],
-      "eventName": "Commonwealth Heads of Government Meeting (CHOGM)",
-      "id": "lee-hsien-loong--2005-11-24--MLT",
+      "eventName": "2005 Commonwealth Heads of Government Meeting",
+      "id": "lee-hsien-loong--2005-11-25--MLT",
       "officialId": "lee-hsien-loong",
-      "purpose": "Attended Commonwealth Heads of Government Meeting (CHOGM)",
+      "purpose": "Attended the 2005 Commonwealth Heads of Government Meeting",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2005_Commonwealth_Heads_of_Government_Meeting"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2005-11-24",
+      "startDate": "2005-11-25",
       "statusHint": null,
       "type": "summit"
     },
@@ -12592,8 +12699,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -18143,8 +18250,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -18579,6 +18686,33 @@
       "startDate": "2009-05-09",
       "statusHint": null,
       "type": "state_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Valletta",
+        "coordinates": [
+          14.5125,
+          35.897777777
+        ],
+        "countryCode": "MLT",
+        "region": "Europe"
+      },
+      "endDate": "2015-11-29",
+      "engagements": [],
+      "eventName": "2015 Commonwealth Heads of Government Meeting",
+      "id": "tharman-shanmugaratnam--2015-11-27--MLT",
+      "officialId": "tharman-shanmugaratnam",
+      "purpose": "Attended the 2015 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2015-11-27",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -19490,6 +19624,61 @@
       "startDate": "2026-08-18",
       "statusHint": null,
       "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Bangkok",
+        "coordinates": [
+          100.516666666,
+          13.75
+        ],
+        "countryCode": "THA",
+        "precision": "country",
+        "region": "Asia"
+      },
+      "endDate": "2026-10-12",
+      "engagements": [],
+      "eventName": null,
+      "id": "tharman-shanmugaratnam--2026-10-12--THA",
+      "officialId": "tharman-shanmugaratnam",
+      "purpose": "Working visit to Thailand as President.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Tharman_Shanmugaratnam"
+        }
+      ],
+      "startDate": "2026-10-12",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Stockholm",
+        "coordinates": [
+          18.068611111,
+          59.329444444
+        ],
+        "countryCode": "SWE",
+        "region": "Europe"
+      },
+      "endDate": "2026-10-21",
+      "engagements": [],
+      "eventName": null,
+      "id": "tharman-shanmugaratnam--2026-10-17--SWE",
+      "officialId": "tharman-shanmugaratnam",
+      "purpose": "State Visit to Sweden as President.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Tharman_Shanmugaratnam"
+        }
+      ],
+      "startDate": "2026-10-17",
+      "statusHint": null,
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",

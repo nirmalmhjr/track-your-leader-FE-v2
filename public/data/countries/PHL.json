@@ -438,11 +438,13 @@
     {
       "aliases": [
         "Apo Lakay",
+        "FPFEM",
         "Ferdinand E Marcos",
         "Ferdinand E. E. Marcos",
         "Ferdinand Edralin Marcos",
         "Ferdinand Emmanuel Edralin Marcos",
         "Ferdinand Emmanuel Edralín Marcos",
+        "Ferdinand Emmanuel Marcos y Edralin",
         "Ferdinand Marcos Sr.",
         "Mcoy"
       ],
@@ -1247,7 +1249,7 @@
           "url": "https://en.wikipedia.org/wiki/Sara_Duterte"
         }
       ],
-      "summary": "Sara Zimmerman Duterte-Carpio, commonly known as Inday Sara, is a Filipino lawyer and politician who is the 15th and current vice president of the Philippines. She is the third female vice president (after Gloria Macapagal Arroyo and Leni Robredo), the third vice president to come from Mindanao, and the youngest ever Philippine vice president.",
+      "summary": "Sara Zimmerman Duterte-Carpio (born May 31, 1978), commonly known as Inday Sara, is a Filipino lawyer and politician who is the 15th and current vice president of the Philippines. She is the third female vice president (after Gloria Macapagal Arroyo and Leni Robredo), the third vice president to come from Mindanao, and the youngest ever Philippine vice president.",
       "wikidataId": "Q1491004"
     },
     {
@@ -1302,7 +1304,7 @@
           "url": "https://en.wikipedia.org/wiki/Teofisto_Guingona_Jr."
         }
       ],
-      "summary": "Teofisto \"Tito\" Tayko Guingona Jr. (born July 4, 1928) is a Filipino statesman and diplomat who served as the 11th vice president of the Philippines from 2001 to 2004, during the first term of President Gloria Macapagal Arroyo.",
+      "summary": "Teofisto \"Tito\" Tayko Guingona Jr. (born July 4, 1928) is a Filipino statesman, lawyer and diplomat who served as the 11th vice president of the Philippines from 2001 to 2004, during the first term of President Gloria Macapagal Arroyo.",
       "wikidataId": "Q983317"
     },
     {
@@ -2415,7 +2417,7 @@
           "url": "https://en.wikipedia.org/wiki/Carlos_Dominguez_III"
         }
       ],
-      "summary": "Carlos Garcia \"Sonny\" Domínguez III (born September 16, 1945) is a Filipino businessman who served as a Philippine Cabinet Secretary three times: as Minister of Natural Resources (1986–1987), Secretary of Agriculture (1987–1989), and as Secretary of Finance (2016–2022).",
+      "summary": "Carlos Garcia \"Sonny\" Domínguez III (born September 16, 1945) is a Filipino businessman who served as a Philippine Cabinet Secretary three times: as secretary of environment, energy, and natural resources (1986–1987), as secretary of agriculture (1987–1989), and as secretary of finance (2016–2022). Dominguez also served as CEO and chairman of Philippine Airlines from 1993 to January 1995, and as CEO, chairman and president of the mining company Lafayette Philippines Inc.",
       "wikidataId": "Q25350470"
     },
     {
@@ -2478,6 +2480,7 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "USA",
           "endDate": null,
           "id": "carlos-p-romulo-p5",
           "ministry": null,
@@ -3261,7 +3264,7 @@
           "url": "https://en.wikipedia.org/wiki/Enrique_Ona"
         }
       ],
-      "summary": "Enrique Tangonan Ona Jr. (born June 4, 1939) is a Filipino surgeon and public servant.",
+      "summary": "Enrique Tangonan Ona (born June 4, 1939) is a Filipino surgeon and public servant. He was the Secretary of the Department of Health from 2010 to 2014, succeeding Dr.",
       "wikidataId": "Q5379779"
     },
     {
@@ -4001,7 +4004,7 @@
           "url": "https://en.wikipedia.org/wiki/Jesus_Estanislao"
         }
       ],
-      "summary": "Jesus P. Estanislao is a Filipino economist best known for having been the 6th Socio-economic Planning Secretary and concurrent Director-General of the National Economic and Development Authority (NEDA) from 1989-1990, and Secretary of Finance of the Philippines from 1990-1992, during the government of President Corazon Aquino. He presently heads two private institutes committed to governance reforms: the Institute of Corporate Directors (for corporate governance), and the Institute for Solidarity in Asia (for national governance).",
+      "summary": "Jesus P. Estanislao is a Filipino economist best known for having been the 6th Socio-economic Planning Secretary and concurrent Director-General of the National Economic and Development Authority (NEDA) from 1989 to 1990, and Secretary of Finance of the Philippines from 1990 to 1992, during the government of President Corazon Aquino. He presently heads two private institutes committed to governance reforms: the Institute of Corporate Directors (for corporate governance), and the Institute for Solidarity in Asia (for national governance).",
       "wikidataId": "Q16210707"
     },
     {
@@ -4682,7 +4685,7 @@
           "url": "https://en.wikipedia.org/wiki/Juan_Ponce_Enrile"
         }
       ],
-      "summary": "Juan Furagganan Ponce Enrile Sr.,, also referred to by his initials JPE, was a Filipino politician and lawyer, who served as 26th President of the Senate of the Philippines from 2008 until his resignation in 2013. Enrile was one of the longest-serving Filipino politicians in history, and one of the few to reach the age of 100.",
+      "summary": "Juan Furagganan Ponce Enrile Sr., also referred to by his initials JPE, was a Filipino politician and lawyer, who served as 26th President of the Senate of the Philippines from 2008 until his resignation in 2013.",
       "wikidataId": "Q145881"
     },
     {
@@ -7275,7 +7278,7 @@
           "url": "https://en.wikipedia.org/wiki/Vince_Dizon"
         }
       ],
-      "summary": "Vivencio \"Vince\" Bringas Dizon (born August 18, 1974) is a Filipino economist, consultant, and political aide who has served as the secretary of public works and highways since 2025 on an ad interim basis under President Bongbong Marcos. He previously served as the 41st secretary of transportation under President Marcos from February to September 2025.",
+      "summary": "Vivencio Bringas Dizon (born August 18, 1974) also known as Vince Dizon, is a Filipino economist, consultant, and political aide who has served as the 41st secretary of transportation since October 2026, a position he previously held from February to September 2025, both times under President Bongbong Marcos. He previously served as the acting secretary of public works and highways under the same president from September 2025 to October 2026.",
       "wikidataId": "Q99646428"
     },
     {
@@ -7527,14 +7530,12 @@
       "wikidataId": "Q8007583"
     },
     {
-      "aliases": [
-        "Maria Zenaida Benedicto Angping"
-      ],
+      "aliases": [],
       "countryCode": "PHL",
       "fullName": "Zenaida Angping",
       "id": "zenaida-angping",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/PMS_Secretary_Zenaida_Angping_-_2022_(cropped).jpg?width=160",
+      "photoUrl": null,
       "positions": [
         {
           "categories": [
@@ -7552,13 +7553,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q112660887"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Zenaida_Angping"
         }
       ],
-      "summary": "Maria Zenaida \"Naida\" Arteche Benedicto Angping is a Filipina politician who served as the secretary of the Presidential Management Staff (PMS) from June 30, 2022, to December 2, 2022, under the administration of President Bongbong Marcos. She previously represented Manila's 3rd congressional district in the House of Representatives from 2007 to 2016.",
+      "summary": "",
       "wikidataId": "Q112660887"
     },
     {
@@ -8915,7 +8912,7 @@
           "url": "https://en.wikipedia.org/wiki/Alan_Peter_Cayetano"
         }
       ],
-      "summary": "Alan Peter Schramm Cayetano, also known by his initials APC, is a Filipino lawyer, politician, and former diplomat who served as the 33rd president of the Senate from May 2026 until his removal from the post in June 2026. Cayetano had the second-shortest total tenure as Senate president at 23 days.",
+      "summary": "Alan Peter Schramm Cayetano is a Filipino politician and lawyer who served as the 33rd president of the Senate for 23 days after being ousted. He is a Senator of the Philippines since 2022 and previously from 2007 to 2017.",
       "wikidataId": "Q471883"
     },
     {
@@ -10254,7 +10251,7 @@
           "url": "https://en.wikipedia.org/wiki/Miriam_Defensor_Santiago"
         }
       ],
-      "summary": "Miriam Palma Defensor-Santiago (June 15, 1945 – September 29, 2016) was a Filipino stateswoman and lawyer who served in all three branches of the Philippine government: judicial, executive, and legislative. Defensor Santiago was known for being a long serving senator of the Philippines and an elected judge of the International Criminal Court.",
+      "summary": "Miriam Palma Defensor-Santiago (June 15, 1945 – September 29, 2016) was a Filipino stateswoman, judge and lawyer who served in all three branches of the Philippine government: judicial, executive, and legislative. Defensor Santiago was known for being a long serving senator of the Philippines and an elected judge of the International Criminal Court.",
       "wikidataId": "Q264252"
     },
     {
@@ -11030,27 +11027,28 @@
         "countryCode": "USA",
         "region": "Americas"
       },
-      "endDate": "2010-09-24",
+      "endDate": "2010-09-26",
       "engagements": [
+        "President Barack Obama and Filipino Americans.",
         "Gave a public address"
       ],
       "eventName": "UN General Assembly general debate",
-      "id": "benigno-aquino-iii--2010-09-24--USA",
+      "id": "benigno-aquino-iii--2010-09-20--USA",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Addressed the general debate of the sixty-fifth session of the UN General Assembly",
+      "purpose": "President Aquino attended the 65th United Nations General Assembly and held meetings with U.S.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_United_States%3A_Asia"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
         },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2010-09-24",
+      "startDate": "2010-09-20",
       "statusHint": null,
-      "type": "multilateral_meeting"
+      "type": "conference"
     },
     {
       "datePrecision": "day",
@@ -11063,39 +11061,38 @@
         "countryCode": "VNM",
         "region": "Asia"
       },
-      "endDate": "2010-10-31",
+      "endDate": "2010-10-30",
       "engagements": [
         "Met President Nguyen Minh Triet",
         "Signed agreements"
       ],
       "eventName": "Fifth East Asia Summit",
-      "id": "benigno-aquino-iii--2010-10-28--VNM",
+      "id": "benigno-aquino-iii--2010-10-26--VNM",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Attended the Fifth East Asia Summit",
+      "purpose": "President Aquino made a state visit to Hanoi and attended the 17th ASEAN Summit, where he held bilateral meetings with regional leaders.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Fifth_East_Asia_Summit"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
         },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2010-10-28",
+      "startDate": "2010-10-26",
       "statusHint": null,
-      "type": "summit"
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Tokyo",
+        "city": "Yokohama",
         "coordinates": [
-          139.6917,
-          35.6895
+          139.634222222,
+          35.450333333
         ],
         "countryCode": "JPN",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2010-11-14",
@@ -11103,8 +11100,12 @@
       "eventName": "Asia-Pacific Economic Cooperation (APEC) Summit",
       "id": "benigno-aquino-iii--2010-11-12--JPN",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Attended Asia-Pacific Economic Cooperation (APEC) Summit",
+      "purpose": "President Aquino attended the APEC Economic Leaders’ Meeting in Yokohama and held bilateral meetings with other leaders.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -11119,14 +11120,13 @@
       "destination": {
         "city": "Jakarta",
         "coordinates": [
-          106.8456,
-          -6.2088
+          106.826944444,
+          -6.175277777
         ],
         "countryCode": "IDN",
-        "precision": "country",
         "region": "Asia"
       },
-      "endDate": "2011-03-09",
+      "endDate": "2011-03-08",
       "engagements": [
         "Met President Susilo Bambang Yudhoyono",
         "Signed agreements"
@@ -11134,8 +11134,12 @@
       "eventName": null,
       "id": "benigno-aquino-iii--2011-03-07--IDN",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Visit to Indonesia",
+      "purpose": "President Aquino made a state visit to Indonesia and met President Susilo Bambang Yudhoyono.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -11143,7 +11147,7 @@
       ],
       "startDate": "2011-03-07",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
@@ -11159,14 +11163,18 @@
       },
       "endDate": "2011-03-11",
       "engagements": [
-        "Met President S.R. Nathan",
-        "Gave a public address"
+        "Nathan and Prime Minister Lee Hsien Loong.",
+        "Met President S.R. Nathan"
       ],
       "eventName": null,
       "id": "benigno-aquino-iii--2011-03-09--SGP",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Visit to Singapore",
+      "purpose": "He then made a state visit to Singapore and met President S.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -11174,18 +11182,17 @@
       ],
       "startDate": "2011-03-09",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
       "destination": {
         "city": "Jakarta",
         "coordinates": [
-          106.8456,
-          -6.2088
+          106.826944444,
+          -6.175277777
         ],
         "countryCode": "IDN",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2011-05-08",
@@ -11195,8 +11202,12 @@
       "eventName": "Association of Southeast Asian Nations (ASEAN) Summit",
       "id": "benigno-aquino-iii--2011-05-07--IDN",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Attended Association of Southeast Asian Nations (ASEAN) Summit",
+      "purpose": "President Aquino returned to Indonesia for the 18th ASEAN Summit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -11226,8 +11237,12 @@
       "eventName": null,
       "id": "benigno-aquino-iii--2011-05-26--THA",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Visit to Thailand",
+      "purpose": "President Aquino made his first official visit to Thailand and met Prime Minister Abhisit Vejjajiva.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -11246,7 +11261,6 @@
           4.916666666
         ],
         "countryCode": "BRN",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2011-06-02",
@@ -11257,8 +11271,12 @@
       "eventName": null,
       "id": "benigno-aquino-iii--2011-06-01--BRN",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Visit to Brunei",
+      "purpose": "President Aquino made a state visit to Brunei and met Sultan Hassanal Bolkiah.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -11266,18 +11284,17 @@
       ],
       "startDate": "2011-06-01",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
       "destination": {
         "city": "Tokyo",
         "coordinates": [
-          139.6917,
-          35.6895
+          139.691666666,
+          35.689444444
         ],
         "countryCode": "JPN",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2011-08-05",
@@ -11285,8 +11302,12 @@
       "eventName": null,
       "id": "benigno-aquino-iii--2011-08-04--JPN",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Visit to Japan",
+      "purpose": "President Aquino met with Moro Islamic Liberation Front chairman Al Haj Murad Ibrahim in Tokyo for peace talks.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -11294,18 +11315,17 @@
       ],
       "startDate": "2011-08-04",
       "statusHint": null,
-      "type": "other"
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
       "destination": {
         "city": "Beijing",
         "coordinates": [
-          116.4074,
-          39.9042
+          116.407526,
+          39.90403
         ],
         "countryCode": "CHN",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2011-09-03",
@@ -11315,8 +11335,12 @@
       "eventName": null,
       "id": "benigno-aquino-iii--2011-08-30--CHN",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Visit to China",
+      "purpose": "President Aquino made a state visit to China, meeting national leaders and business representatives in Beijing, Shanghai and Xiamen.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -11324,18 +11348,17 @@
       ],
       "startDate": "2011-08-30",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Washington",
+        "city": "New York City",
         "coordinates": [
-          -77.0369,
-          38.9072
+          -74.006111111,
+          40.712777777
         ],
         "countryCode": "USA",
-        "precision": "country",
         "region": "Americas"
       },
       "endDate": "2011-09-21",
@@ -11346,11 +11369,11 @@
       "eventName": "Open Government Partnership (OGP)",
       "id": "benigno-aquino-iii--2011-09-18--USA",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Working visit.",
+      "purpose": "President Aquino visited New York and Washington, D.C., for the launch of the Open Government Partnership and meetings with U.S. officials.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_United_States%3A_Asia"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
         },
         {
           "label": "COLT dataset",
@@ -11366,11 +11389,10 @@
       "destination": {
         "city": "Tokyo",
         "coordinates": [
-          139.6917,
-          35.6895
+          139.691666666,
+          35.689444444
         ],
         "countryCode": "JPN",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2011-09-28",
@@ -11381,8 +11403,12 @@
       "eventName": null,
       "id": "benigno-aquino-iii--2011-09-25--JPN",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Visit to Japan",
+      "purpose": "President Aquino made an official visit to Japan, meeting Emperor Akihito and Prime Minister Yoshihiko Noda.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -11395,10 +11421,10 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Hawaii Convention Center",
+        "city": "New York City",
         "coordinates": [
-          -157.836,
-          21.2904
+          -74.006111111,
+          40.712777777
         ],
         "countryCode": "USA",
         "region": "Americas"
@@ -11432,10 +11458,10 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Bali",
+        "city": "Jakarta",
         "coordinates": [
-          115,
-          -8.5
+          106.826944444,
+          -6.175277777
         ],
         "countryCode": "IDN",
         "region": "Asia"
@@ -11445,20 +11471,20 @@
         "Signed agreements"
       ],
       "eventName": "Sixth East Asia Summit",
-      "id": "benigno-aquino-iii--2011-11-18--IDN",
+      "id": "benigno-aquino-iii--2011-11-17--IDN",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Attended the Sixth East Asia Summit",
+      "purpose": "President Aquino attended the 19th ASEAN Summit in Bali.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Sixth_East_Asia_Summit"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
         },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2011-11-18",
+      "startDate": "2011-11-17",
       "statusHint": null,
       "type": "summit"
     },
@@ -11471,7 +11497,6 @@
           11.569583333
         ],
         "countryCode": "KHM",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2012-04-04",
@@ -11479,8 +11504,12 @@
       "eventName": "Association of Southeast Asian Nations (ASEAN) Summit",
       "id": "benigno-aquino-iii--2012-04-02--KHM",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Attended Association of Southeast Asian Nations (ASEAN) Summit",
+      "purpose": "President Aquino attended the 20th ASEAN Summit in Phnom Penh.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -11495,11 +11524,10 @@
       "destination": {
         "city": "London",
         "coordinates": [
-          -0.1276,
-          51.5072
+          -0.1275,
+          51.507222222
         ],
         "countryCode": "GBR",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2012-06-06",
@@ -11509,8 +11537,12 @@
       "eventName": null,
       "id": "benigno-aquino-iii--2012-06-04--GBR",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Visit to United Kingdom",
+      "purpose": "In London, President Aquino met Prime Minister David Cameron to discuss bilateral cooperation.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -11518,18 +11550,17 @@
       ],
       "startDate": "2012-06-04",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "bilateral_meeting"
     },
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Washington",
+        "city": "Washington, D.C.",
         "coordinates": [
-          -77.0369,
-          38.9072
+          -77.036666666,
+          38.895
         ],
         "countryCode": "USA",
-        "precision": "country",
         "region": "Americas"
       },
       "endDate": "2012-06-08",
@@ -11548,7 +11579,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_United_States%3A_Asia"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
         },
         {
           "label": "COLT dataset",
@@ -11562,30 +11593,33 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Moscow",
+        "city": "Vladivostok",
         "coordinates": [
-          37.6175,
-          55.750555555
+          131.885277777,
+          43.115
         ],
         "countryCode": "RUS",
-        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2012-09-09",
+      "endDate": "2012-09-10",
       "engagements": [
         "Met President Vladimir Putin"
       ],
       "eventName": "Asia-Pacific Economic Cooperation (APEC) Summit",
-      "id": "benigno-aquino-iii--2012-09-02--RUS",
+      "id": "benigno-aquino-iii--2012-09-08--RUS",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Attended Asia-Pacific Economic Cooperation (APEC) Summit",
+      "purpose": "President Aquino attended the APEC summit in Vladivostok.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2012-09-02",
+      "startDate": "2012-09-08",
       "statusHint": null,
       "type": "summit"
     },
@@ -11626,7 +11660,6 @@
           4.916666666
         ],
         "countryCode": "BRN",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2012-09-23",
@@ -11634,8 +11667,12 @@
       "eventName": null,
       "id": "benigno-aquino-iii--2012-09-23--BRN",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Visit to Brunei",
+      "purpose": "President Aquino attended the wedding of Sultan Hassanal Bolkiah’s daughter in Brunei.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -11648,25 +11685,28 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Wellington",
+        "city": "Auckland",
         "coordinates": [
-          174.7762,
-          -41.2865
+          174.765277777,
+          -36.849166666
         ],
         "countryCode": "NZL",
-        "precision": "country",
         "region": "Oceania"
       },
-      "endDate": "2012-10-24",
+      "endDate": "2012-10-23",
       "engagements": [
-        "Met Prime Minister John Key",
-        "Signed agreements"
+        "He visited Auckland, where he met with members of the Filipino community and attended business engagements, and Wellington, where he was formally welcomed by Governor-General Jerr…",
+        "Met Prime Minister John Key"
       ],
       "eventName": null,
       "id": "benigno-aquino-iii--2012-10-22--NZL",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Visit to New Zealand",
+      "purpose": "President Aquino made a state visit to New Zealand, where he met Prime Minister John Key to discuss bilateral relations and economic cooper…",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -11674,38 +11714,41 @@
       ],
       "startDate": "2012-10-22",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
       "destination": {
         "city": "Canberra",
         "coordinates": [
-          149.13,
-          -35.2809
+          149.126944444,
+          -35.293055555
         ],
         "countryCode": "AUS",
-        "precision": "country",
         "region": "Oceania"
       },
       "endDate": "2012-10-26",
       "engagements": [
-        "Met Prime Minister Julia Gillard",
-        "Gave a public address"
+        "Aquino and Gillard discussed bilateral trade and investment, regional cooperation, security, and development assistance, and welcomed agreements to strengthen cooperation between…",
+        "Met Prime Minister Julia Gillard"
       ],
       "eventName": null,
-      "id": "benigno-aquino-iii--2012-10-25--AUS",
+      "id": "benigno-aquino-iii--2012-10-24--AUS",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Visit to Australia",
+      "purpose": "President Aquino made a three-day state visit and met Prime Minister Julia Gillard and Governor-General Quentin Bryce in Canberra.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2012-10-25",
+      "startDate": "2012-10-24",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
@@ -11716,7 +11759,6 @@
           17.98
         ],
         "countryCode": "LAO",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2012-11-06",
@@ -11724,8 +11766,12 @@
       "eventName": "Asia-Europe Meeting (ASEM)",
       "id": "benigno-aquino-iii--2012-11-05--LAO",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Attended Asia-Europe Meeting (ASEM)",
+      "purpose": "President Aquino attended the 10th Asia-Europe Meeting in Vientiane.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -11751,33 +11797,32 @@
         "Signed agreements"
       ],
       "eventName": "Seventh East Asia Summit",
-      "id": "benigno-aquino-iii--2012-11-19--KHM",
+      "id": "benigno-aquino-iii--2012-11-18--KHM",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Attended the Seventh East Asia Summit",
+      "purpose": "President Aquino attended the 21st ASEAN Summit in Phnom Penh.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Seventh_East_Asia_Summit"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
         },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2012-11-19",
+      "startDate": "2012-11-18",
       "statusHint": null,
       "type": "summit"
     },
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Bern",
+        "city": "Davos",
         "coordinates": [
-          7.44743,
-          46.94798
+          9.839833333,
+          46.809055555
         ],
         "countryCode": "CHE",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2013-01-27",
@@ -11787,8 +11832,12 @@
       "eventName": "World Economic Forum (WEF)",
       "id": "benigno-aquino-iii--2013-01-24--CHE",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Attended World Economic Forum (WEF)",
+      "purpose": "President Aquino attended the 2013 World Economic Forum in Davos.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -11807,7 +11856,6 @@
           4.916666666
         ],
         "countryCode": "BRN",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2013-04-25",
@@ -11815,8 +11863,12 @@
       "eventName": "Association of Southeast Asian Nations (ASEAN) Summit",
       "id": "benigno-aquino-iii--2013-04-24--BRN",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Attended Association of Southeast Asian Nations (ASEAN) Summit",
+      "purpose": "President Aquino made an official visit to Brunei.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -11824,7 +11876,7 @@
       ],
       "startDate": "2013-04-24",
       "statusHint": null,
-      "type": "summit"
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
@@ -11835,7 +11887,6 @@
           19.7475
         ],
         "countryCode": "MMR",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2013-06-08",
@@ -11845,8 +11896,12 @@
       "eventName": "World Economic Forum (WEF)",
       "id": "benigno-aquino-iii--2013-06-07--MMR",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Attended World Economic Forum (WEF)",
+      "purpose": "President Aquino attended regional meetings in Naypyidaw.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -11903,20 +11958,20 @@
         "Signed agreements"
       ],
       "eventName": "Eighth East Asia Summit",
-      "id": "benigno-aquino-iii--2013-10-09--BRN",
+      "id": "benigno-aquino-iii--2013-10-08--BRN",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Attended the Eighth East Asia Summit",
+      "purpose": "He then attended the ASEAN and East Asia summits in Bandar Seri Begawan.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Eighth_East_Asia_Summit"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
         },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2013-10-09",
+      "startDate": "2013-10-08",
       "statusHint": null,
       "type": "summit"
     },
@@ -11925,23 +11980,26 @@
       "destination": {
         "city": "Seoul",
         "coordinates": [
-          126.978,
-          37.5665
+          126.99,
+          37.56
         ],
         "countryCode": "KOR",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2013-10-18",
       "engagements": [
-        "Met President Park Geun-hye",
-        "Signed agreements"
+        "The two leaders also discussed South Korea's proposed export of 12 FA-50 fighter jets to the Philippines and the development of agricultural Multi-Industry Clusters.",
+        "Met President Park Geun-hye"
       ],
       "eventName": null,
       "id": "benigno-aquino-iii--2013-10-17--KOR",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Visit to South Korea",
+      "purpose": "President Aquino made a two-day state visit to South Korea, meeting President Park Geun-hye to discuss cooperation in trade, investment and…",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -11949,18 +12007,17 @@
       ],
       "startDate": "2013-10-17",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
       "destination": {
         "city": "Tokyo",
         "coordinates": [
-          139.6917,
-          35.6895
+          139.691666666,
+          35.689444444
         ],
         "countryCode": "JPN",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2013-12-14",
@@ -11971,8 +12028,12 @@
       "eventName": "Association of Southeast Asian Nations (ASEAN) Summit",
       "id": "benigno-aquino-iii--2013-12-12--JPN",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Attended Association of Southeast Asian Nations (ASEAN) Summit",
+      "purpose": "President Aquino made an official visit to Japan.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -11980,7 +12041,7 @@
       ],
       "startDate": "2013-12-12",
       "statusHint": null,
-      "type": "summit"
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
@@ -11991,7 +12052,6 @@
           3.147777777
         ],
         "countryCode": "MYS",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2014-02-28",
@@ -12002,8 +12062,12 @@
       "eventName": null,
       "id": "benigno-aquino-iii--2014-02-27--MYS",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Visit to Malaysia",
+      "purpose": "President Aquino attended the 2014 ASEAN Summit in Kuala Lumpur.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -12011,7 +12075,7 @@
       ],
       "startDate": "2014-02-27",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -12050,7 +12114,6 @@
           19.7475
         ],
         "countryCode": "MMR",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2014-05-11",
@@ -12058,8 +12121,12 @@
       "eventName": "Association of Southeast Asian Nations (ASEAN) Summit",
       "id": "benigno-aquino-iii--2014-05-10--MMR",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Attended Association of Southeast Asian Nations (ASEAN) Summit",
+      "purpose": "President Aquino attended the World Economic Forum on East Asia in Naypyidaw.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -12067,18 +12134,17 @@
       ],
       "startDate": "2014-05-10",
       "statusHint": null,
-      "type": "summit"
+      "type": "conference"
     },
     {
       "datePrecision": "day",
       "destination": {
         "city": "Tokyo",
         "coordinates": [
-          139.6917,
-          35.6895
+          139.691666666,
+          35.689444444
         ],
         "countryCode": "JPN",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2014-06-24",
@@ -12089,8 +12155,12 @@
       "eventName": null,
       "id": "benigno-aquino-iii--2014-06-24--JPN",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Visit to Japan",
+      "purpose": "President Aquino visited Japan and took part in official engagements in Tokyo and Hiroshima.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -12109,7 +12179,6 @@
           40.416944444
         ],
         "countryCode": "ESP",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2014-09-15",
@@ -12120,8 +12189,12 @@
       "eventName": null,
       "id": "benigno-aquino-iii--2014-09-14--ESP",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Visit to Spain",
+      "purpose": "President Aquino visited Madrid to promote bilateral and economic cooperation.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -12129,18 +12202,17 @@
       ],
       "startDate": "2014-09-14",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "bilateral_meeting"
     },
     {
       "datePrecision": "day",
       "destination": {
         "city": "Brussels",
         "coordinates": [
-          4.351666666,
+          4.3525,
           50.846666666
         ],
         "countryCode": "BEL",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2014-09-17",
@@ -12151,8 +12223,12 @@
       "eventName": null,
       "id": "benigno-aquino-iii--2014-09-15--BEL",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Visit to Belgium",
+      "purpose": "In Brussels, he continued talks on bilateral and economic cooperation.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -12160,18 +12236,17 @@
       ],
       "startDate": "2014-09-15",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "bilateral_meeting"
     },
     {
       "datePrecision": "day",
       "destination": {
         "city": "Paris",
         "coordinates": [
-          2.3522,
-          48.8566
+          2.352222222,
+          48.856666666
         ],
         "countryCode": "FRA",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2014-09-19",
@@ -12182,8 +12257,12 @@
       "eventName": null,
       "id": "benigno-aquino-iii--2014-09-17--FRA",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Visit to France",
+      "purpose": "He visited Paris as part of his European trip.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -12198,11 +12277,10 @@
       "destination": {
         "city": "Berlin",
         "coordinates": [
-          13.405,
-          52.52
+          13.383333333,
+          52.516666666
         ],
         "countryCode": "DEU",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2014-09-20",
@@ -12212,8 +12290,12 @@
       "eventName": null,
       "id": "benigno-aquino-iii--2014-09-19--DEU",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Visit to Germany",
+      "purpose": "In Berlin, he continued his meetings to strengthen bilateral and economic ties.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -12221,18 +12303,17 @@
       ],
       "startDate": "2014-09-19",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "bilateral_meeting"
     },
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Washington",
+        "city": "Boston",
         "coordinates": [
-          -77.0369,
-          38.9072
+          -71.057777777,
+          42.360277777
         ],
         "countryCode": "USA",
-        "precision": "country",
         "region": "Americas"
       },
       "endDate": "2014-09-24",
@@ -12242,11 +12323,11 @@
       "eventName": "United Nations Climate Summit",
       "id": "benigno-aquino-iii--2014-09-20--USA",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Working visit.",
+      "purpose": "In the United States, he visited Boston, New York City and San Francisco and attended the UN Climate Summit in New York.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_United_States%3A_Asia"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
         },
         {
           "label": "COLT dataset",
@@ -12260,13 +12341,12 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Jakarta",
+        "city": "Nusa Dua",
         "coordinates": [
-          106.8456,
-          -6.2088
+          115.2275,
+          -8.8025
         ],
         "countryCode": "IDN",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2014-10-10",
@@ -12276,8 +12356,12 @@
       "eventName": "Bali Democracy Forum",
       "id": "benigno-aquino-iii--2014-10-09--IDN",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Attended Bali Democracy Forum",
+      "purpose": "President Aquino attended the APEC summit in Bali.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -12285,7 +12369,7 @@
       ],
       "startDate": "2014-10-09",
       "statusHint": null,
-      "type": "conference"
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -12298,32 +12382,32 @@
         "countryCode": "CHN",
         "region": "Asia"
       },
-      "endDate": "2014-11-12",
+      "endDate": "2014-11-11",
       "engagements": [
         "Met General Secretary Xi Jinping"
       ],
       "eventName": "APEC China 2014",
-      "id": "benigno-aquino-iii--2014-11-10--CHN",
+      "id": "benigno-aquino-iii--2014-11-09--CHN",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Attended the APEC China 2014",
+      "purpose": "President Aquino attended the APEC summit in Beijing and met with other world leaders.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/APEC_China_2014"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
         },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2014-11-10",
+      "startDate": "2014-11-09",
       "statusHint": null,
       "type": "summit"
     },
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Nay Pyi Taw",
+        "city": "Naypyidaw",
         "coordinates": [
           96.115,
           19.7475
@@ -12331,16 +12415,16 @@
         "countryCode": "MMR",
         "region": "Asia"
       },
-      "endDate": "2014-11-14",
+      "endDate": "2014-11-13",
       "engagements": [],
       "eventName": "Ninth East Asia Summit",
       "id": "benigno-aquino-iii--2014-11-12--MMR",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Attended the Ninth East Asia Summit",
+      "purpose": "He then travelled to Naypyidaw for the ASEAN and East Asia summits.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Ninth_East_Asia_Summit"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
         },
         {
           "label": "COLT dataset",
@@ -12371,8 +12455,12 @@
       "eventName": null,
       "id": "benigno-aquino-iii--2014-11-18--SGP",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Visit to Singapore",
+      "purpose": "President Aquino made an official visit to Singapore.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -12385,13 +12473,12 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Seoul",
+        "city": "Busan",
         "coordinates": [
-          126.978,
-          37.5665
+          129.075,
+          35.18
         ],
         "countryCode": "KOR",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2014-12-12",
@@ -12402,8 +12489,12 @@
       "eventName": "Association of Southeast Asian Nations (ASEAN) Summit",
       "id": "benigno-aquino-iii--2014-12-11--KOR",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Attended Association of Southeast Asian Nations (ASEAN) Summit",
+      "purpose": "President Aquino attended the ASEAN–Republic of Korea Commemorative Summit in Busan.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -12422,7 +12513,6 @@
           3.147777777
         ],
         "countryCode": "MYS",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2015-04-28",
@@ -12430,8 +12520,12 @@
       "eventName": "Association of Southeast Asian Nations (ASEAN) Summit",
       "id": "benigno-aquino-iii--2015-04-26--MYS",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Attended Association of Southeast Asian Nations (ASEAN) Summit",
+      "purpose": "President Aquino attended the 26th ASEAN Summit in Kuala Lumpur.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -12444,13 +12538,12 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Washington",
+        "city": "Chicago",
         "coordinates": [
-          -77.0369,
-          38.9072
+          -87.627777777,
+          41.881944444
         ],
         "countryCode": "USA",
-        "precision": "country",
         "region": "Americas"
       },
       "endDate": "2015-05-06",
@@ -12458,8 +12551,12 @@
       "eventName": null,
       "id": "benigno-aquino-iii--2015-05-06--USA",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Visit to United States",
+      "purpose": "President Aquino made a working visit to Chicago, meeting business representatives and the Filipino community.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -12467,18 +12564,17 @@
       ],
       "startDate": "2015-05-06",
       "statusHint": null,
-      "type": "other"
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
       "destination": {
         "city": "Ottawa",
         "coordinates": [
-          -75.6972,
-          45.4215
+          -75.695,
+          45.424722222
         ],
         "countryCode": "CAN",
-        "precision": "country",
         "region": "Americas"
       },
       "endDate": "2015-05-09",
@@ -12489,8 +12585,12 @@
       "eventName": null,
       "id": "benigno-aquino-iii--2015-05-07--CAN",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Visit to Canada",
+      "purpose": "In Canada, he made a state visit and met with government and business leaders in Ottawa, Toronto and Vancouver.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -12498,18 +12598,17 @@
       ],
       "startDate": "2015-05-07",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
       "destination": {
         "city": "Tokyo",
         "coordinates": [
-          139.6917,
-          35.6895
+          139.691666666,
+          35.689444444
         ],
         "countryCode": "JPN",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2015-06-05",
@@ -12520,11 +12619,11 @@
       "eventName": null,
       "id": "benigno-aquino-iii--2015-06-02--JPN",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Visit to Japan",
+      "purpose": "President Aquino made a state visit to Japan, meeting Emperor Akihito and Prime Minister Shinzō Abe.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Akihito"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
         },
         {
           "label": "COLT dataset",
@@ -12551,20 +12650,20 @@
         "Signed agreements"
       ],
       "eventName": "Tenth East Asia Summit",
-      "id": "benigno-aquino-iii--2015-11-21--MYS",
+      "id": "benigno-aquino-iii--2015-11-20--MYS",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Attended the Tenth East Asia Summit",
+      "purpose": "President Aquino attended the 27th ASEAN Summit and the 10th East Asia Summit in Kuala Lumpur.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Tenth_East_Asia_Summit"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
         },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2015-11-21",
+      "startDate": "2015-11-20",
       "statusHint": null,
       "type": "summit"
     },
@@ -12573,11 +12672,10 @@
       "destination": {
         "city": "Paris",
         "coordinates": [
-          2.3522,
-          48.8566
+          2.352222222,
+          48.856666666
         ],
         "countryCode": "FRA",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2015-12-01",
@@ -12586,16 +12684,20 @@
         "Signed agreements"
       ],
       "eventName": "UN Climate Change Conference",
-      "id": "benigno-aquino-iii--2015-11-30--FRA",
+      "id": "benigno-aquino-iii--2015-11-29--FRA",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Attended UN Climate Change Conference",
+      "purpose": "President Aquino attended the UN Climate Change Conference in Paris.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2015-11-30",
+      "startDate": "2015-11-29",
       "statusHint": null,
       "type": "conference"
     },
@@ -12604,11 +12706,10 @@
       "destination": {
         "city": "Rome",
         "coordinates": [
-          12.4964,
-          41.9028
+          12.482777777,
+          41.893055555
         ],
         "countryCode": "ITA",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2015-12-03",
@@ -12616,16 +12717,20 @@
         "Met Prime Minister Matteo Renzi"
       ],
       "eventName": null,
-      "id": "benigno-aquino-iii--2015-12-01--ITA",
+      "id": "benigno-aquino-iii--2015-12-02--ITA",
       "officialId": "benigno-aquino-iii",
-      "purpose": "Visit to Italy",
+      "purpose": "In Rome, he held meetings with Italian President Sergio Mattarella and Prime Minister Matteo Renzi.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2015-12-01",
+      "startDate": "2015-12-02",
       "statusHint": null,
       "type": "official_visit"
     },
@@ -12649,11 +12754,11 @@
       "eventName": null,
       "id": "benigno-aquino-iii--2015-12-04--VAT",
       "officialId": "benigno-aquino-iii",
-      "purpose": "On 4 Dec 2015, Pope Francis met Philippine President Aquino.",
+      "purpose": "In Vatican City, he had an audience with Pope Francis.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_Holy_See_under_Pope_Francis"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
         },
         {
           "label": "COLT dataset",
@@ -12667,13 +12772,12 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Washington",
+        "city": "Rancho Mirage",
         "coordinates": [
-          -77.0369,
-          38.9072
+          -116.421111111,
+          33.769166666
         ],
         "countryCode": "USA",
-        "precision": "country",
         "region": "Americas"
       },
       "endDate": "2016-02-18",
@@ -12691,7 +12795,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_United_States%3A_Asia"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Benigno_Aquino_III"
         },
         {
           "label": "COLT dataset",
@@ -13247,8 +13351,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -13896,7 +14000,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_United_States%3A_Asia"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Bongbong_Marcos"
         },
         {
           "label": "COLT dataset",
@@ -14244,8 +14348,8 @@
       },
       "endDate": "2026-07-16",
       "engagements": [
-        "President Marcos will meet with Prime Minister Lawrence Wong.",
-        "He will also participate in a round table discussion with business leaders hosted by the Milken Institute."
+        "President Marcos met with Prime Minister Lawrence Wong.",
+        "He also participated in a round table discussion with business leaders hosted by the Milken Institute."
       ],
       "eventName": null,
       "id": "bongbong-marcos--2026-07-14--SGP",
@@ -14294,6 +14398,36 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Central Area",
+        "coordinates": [
+          103.85194444,
+          1.28777778
+        ],
+        "countryCode": "SGP",
+        "region": "Asia"
+      },
+      "endDate": "2026-10-11",
+      "engagements": [
+        "President Marcos participated in a one-on-one onstage discussion with Forbes editor-in-chief Steve Forbes during the 24th Forbes Global CEO Conference at the Shangri-La Hotel.",
+        "He also met with other business executives and visited the Singapore Nuclear Research and Safety Institute."
+      ],
+      "eventName": null,
+      "id": "bongbong-marcos--2026-10-07--SGP",
+      "officialId": "bongbong-marcos",
+      "purpose": "Working visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Bongbong_Marcos"
+        }
+      ],
+      "startDate": "2026-10-07",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Shenzhen",
         "coordinates": [
           114.054444444,
@@ -14302,20 +14436,22 @@
         "countryCode": "CHN",
         "region": "Asia"
       },
-      "endDate": "2026-11-19",
-      "engagements": [],
+      "endDate": "2026-11-20",
+      "engagements": [
+        "He also met with Chilean president José Antonio Kast, Papuan prime minister James Marape, and Peruvian president Keiko Fujimori."
+      ],
       "eventName": "APEC China 2026",
       "id": "bongbong-marcos--2026-11-18--CHN",
       "officialId": "bongbong-marcos",
-      "purpose": "Attended the APEC China 2026",
+      "purpose": "President Marcos attended the APEC Economic Leaders' Meeting.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/APEC_China_2026"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Bongbong_Marcos"
         }
       ],
       "startDate": "2026-11-18",
-      "statusHint": "planned",
+      "statusHint": null,
       "type": "summit"
     },
     {
@@ -16377,8 +16513,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -17086,8 +17222,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -20054,8 +20190,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -21432,8 +21568,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -21987,8 +22123,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -23012,23 +23148,24 @@
       },
       "endDate": "2016-09-08",
       "engagements": [
-        "Gave a public address"
+        "He met with the local Filipino community upon arrival on September 5.",
+        "On the sidelines of the summits, he held separate bilateral meetings with Japanese prime minister Shinzō Abe, New Zealand prime minister John Key, Singaporean prime minister Lee H…"
       ],
       "eventName": "Eleventh East Asia Summit",
-      "id": "rodrigo-duterte--2016-09-06--LAO",
+      "id": "rodrigo-duterte--2016-09-05--LAO",
       "officialId": "rodrigo-duterte",
-      "purpose": "Attended the Eleventh East Asia Summit",
+      "purpose": "President Duterte attended the 28th and 29th ASEAN Summits and the Eleventh East Asia Summit.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Eleventh_East_Asia_Summit"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Rodrigo_Duterte"
         },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2016-09-06",
+      "startDate": "2016-09-05",
       "statusHint": null,
       "type": "summit"
     },
@@ -23037,31 +23174,34 @@
       "destination": {
         "city": "Jakarta",
         "coordinates": [
-          106.8456,
-          -6.2088
+          106.826944444,
+          -6.175277777
         ],
         "countryCode": "IDN",
-        "precision": "country",
         "region": "Asia"
       },
-      "endDate": "2016-09-09",
+      "endDate": "2016-09-10",
       "engagements": [
-        "Met President Joko Widodo",
-        "Signed agreements"
+        "President Duterte met with the local Filipino community on September 9.",
+        "He laid a wreath at the Kalibata Heroes' Cemetery and visited the Tanah Abang market with Indonesian president Joko Widodo on a blusukan (impromptu visit)."
       ],
       "eventName": null,
-      "id": "rodrigo-duterte--2016-09-09--IDN",
+      "id": "rodrigo-duterte--2016-09-08--IDN",
       "officialId": "rodrigo-duterte",
-      "purpose": "Visit to Indonesia",
+      "purpose": "State visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Rodrigo_Duterte"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2016-09-09",
+      "startDate": "2016-09-08",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
@@ -23072,19 +23212,22 @@
           21.0245
         ],
         "countryCode": "VNM",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2016-09-29",
       "engagements": [
-        "Met Prime Minister Nguyen Xuan Phuc",
-        "Gave a public address"
+        "President Duterte met with the local Filipino community on September 28.",
+        "On September 29, he laid a wreath at the Vietnam War Memorial and met with Vietnamese president Trần Đại Quang at the Presidential Palace, where the two agreed on a six-year actio…"
       ],
       "eventName": null,
       "id": "rodrigo-duterte--2016-09-28--VNM",
       "officialId": "rodrigo-duterte",
-      "purpose": "Visit to Vietnam",
+      "purpose": "Official visit, coinciding with the 40th anniversary of diplomatic ties.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Rodrigo_Duterte"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -23103,19 +23246,22 @@
           4.916666666
         ],
         "countryCode": "BRN",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2016-10-18",
       "engagements": [
-        "Met Sultan Hassanal Bolkiah",
-        "Gave a public address"
+        "President Duterte met with Sultan Hassanal Bolkiah at the Istana Nurul Iman and with the local Filipino community.",
+        "The visit was originally planned for September but was postponed after the 2016 Davao City bombing."
       ],
       "eventName": null,
       "id": "rodrigo-duterte--2016-10-16--BRN",
       "officialId": "rodrigo-duterte",
-      "purpose": "Visit to Brunei",
+      "purpose": "State visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Rodrigo_Duterte"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -23123,30 +23269,33 @@
       ],
       "startDate": "2016-10-16",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
       "destination": {
         "city": "Beijing",
         "coordinates": [
-          116.4074,
-          39.9042
+          116.407526,
+          39.90403
         ],
         "countryCode": "CHN",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2016-10-21",
       "engagements": [
-        "Met General Secretary Xi Jinping",
-        "Signed agreements"
+        "President Duterte met with Chinese president Xi Jinping and premier Li Keqiang, and the two governments agreed to resolve their South China Sea disputes through bilateral discussi…",
+        "He was accompanied by around 400 Filipino business executives."
       ],
       "eventName": null,
       "id": "rodrigo-duterte--2016-10-18--CHN",
       "officialId": "rodrigo-duterte",
-      "purpose": "Visit to China",
+      "purpose": "State visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Rodrigo_Duterte"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -23154,67 +23303,39 @@
       ],
       "startDate": "2016-10-18",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
       "destination": {
         "city": "Tokyo",
         "coordinates": [
-          139.6917,
-          35.6895
+          139.691666666,
+          35.689444444
         ],
         "countryCode": "JPN",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2016-10-27",
       "engagements": [
-        "Met Prime Minister Abe Shinzo",
-        "Gave a public address"
+        "President Duterte met with Japanese prime minister Shinzō Abe at the Prime Minister's Official Residence, where the two leaders issued a joint statement reaffirming their strategi…",
+        "He addressed Filipino and Japanese businessmen at the Palace Hotel and visited the headquarters of the Japan Coast Guard in Yokohama."
       ],
       "eventName": null,
       "id": "rodrigo-duterte--2016-10-25--JPN",
       "officialId": "rodrigo-duterte",
-      "purpose": "Visit to Japan",
+      "purpose": "Official visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Rodrigo_Duterte"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
       "startDate": "2016-10-25",
-      "statusHint": null,
-      "type": "official_visit"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
-        "city": "Kuala Lumpur",
-        "coordinates": [
-          101.695277777,
-          3.147777777
-        ],
-        "countryCode": "MYS",
-        "precision": "country",
-        "region": "Asia"
-      },
-      "endDate": "2016-11-10",
-      "engagements": [
-        "Met Prime Minister Najib Razak",
-        "Signed agreements"
-      ],
-      "eventName": null,
-      "id": "rodrigo-duterte--2016-11-09--MYS",
-      "officialId": "rodrigo-duterte",
-      "purpose": "Visit to Malaysia",
-      "sources": [
-        {
-          "label": "COLT dataset",
-          "url": "https://doi.org/10.7910/DVN/HJK7DN"
-        }
-      ],
-      "startDate": "2016-11-09",
       "statusHint": null,
       "type": "official_visit"
     },
@@ -23235,8 +23356,12 @@
       "eventName": null,
       "id": "rodrigo-duterte--2016-11-09--THA",
       "officialId": "rodrigo-duterte",
-      "purpose": "Visit to Thailand",
+      "purpose": "President Duterte paid his respects to the late King Bhumibol Adulyadej at the Grand Palace.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Rodrigo_Duterte"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -23245,6 +23370,40 @@
       "startDate": "2016-11-09",
       "statusHint": null,
       "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Kuala Lumpur",
+        "coordinates": [
+          101.695277777,
+          3.147777777
+        ],
+        "countryCode": "MYS",
+        "region": "Asia"
+      },
+      "endDate": "2016-11-11",
+      "engagements": [
+        "President Duterte met with Malaysian prime minister Najib Razak to discuss piracy in the Strait of Malacca and the Sulu Sea, and agreed to set aside the Sabah dispute to focus on…",
+        "The Philippines also allowed Malaysian forces to pursue Abu Sayyaf kidnappers into Philippine waters, and several economic agreements were signed."
+      ],
+      "eventName": null,
+      "id": "rodrigo-duterte--2016-11-10--MYS",
+      "officialId": "rodrigo-duterte",
+      "purpose": "Official visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Rodrigo_Duterte"
+        },
+        {
+          "label": "COLT dataset",
+          "url": "https://doi.org/10.7910/DVN/HJK7DN"
+        }
+      ],
+      "startDate": "2016-11-10",
+      "statusHint": null,
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
@@ -23258,7 +23417,10 @@
         "region": "Americas"
       },
       "endDate": "2016-11-19",
-      "engagements": [],
+      "engagements": [
+        "President Duterte attended the APEC Economic Leaders' Meeting on November 19–20.",
+        "His aircraft made technical stopovers in Auckland, New Zealand, en route to and from Lima."
+      ],
       "eventName": "Meeting with President of the Philippines Rodrigo Duterte",
       "id": "rodrigo-duterte--2016-11-19--PER",
       "officialId": "rodrigo-duterte",
@@ -23270,7 +23432,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/APEC_Peru_2016"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Rodrigo_Duterte"
         },
         {
           "label": "COLT dataset",
@@ -23318,19 +23480,22 @@
           11.569583333
         ],
         "countryCode": "KHM",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2016-12-14",
       "engagements": [
-        "Met Prime Minister Hun Sen",
-        "Signed agreements"
+        "President Duterte was received by King Norodom Sihamoni at the Royal Palace and met with prime minister Hun Sen at the Peace Palace, where they witnessed the signing of agreements…",
+        "He laid a wreath at the memorial of the late King Norodom Sihanouk, and the King hosted him to a state dinner."
       ],
       "eventName": null,
       "id": "rodrigo-duterte--2016-12-13--KHM",
       "officialId": "rodrigo-duterte",
-      "purpose": "Visit to Cambodia",
+      "purpose": "State visit, upgraded by the Cambodian government from a working visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Rodrigo_Duterte"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -23338,30 +23503,33 @@
       ],
       "startDate": "2016-12-13",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Singapore",
+        "city": "Central Area",
         "coordinates": [
-          103.8,
-          1.3
+          103.85194444,
+          1.28777778
         ],
         "countryCode": "SGP",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2016-12-16",
       "engagements": [
-        "Met Prime Minister Lee Hsien Loong",
-        "Gave a public address"
+        "President Duterte met with Singaporean president Tony Tan and prime minister Lee Hsien Loong at the Istana to discuss counter-terrorism and combating the illegal drug trade, follo…",
+        "On December 16, Lee hosted him to a nasi lemak lunch at Ann Siang Hill, and Duterte visited the Singapore Botanic Gardens, where a Dendrobium orchid was named after him."
       ],
       "eventName": null,
       "id": "rodrigo-duterte--2016-12-14--SGP",
       "officialId": "rodrigo-duterte",
-      "purpose": "Visit to Singapore",
+      "purpose": "State visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Rodrigo_Duterte"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -23369,7 +23537,7 @@
       ],
       "startDate": "2016-12-14",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
@@ -23380,19 +23548,22 @@
           19.7475
         ],
         "countryCode": "MMR",
-        "precision": "country",
         "region": "Asia"
       },
-      "endDate": "2017-03-20",
+      "endDate": "2017-03-21",
       "engagements": [
-        "Met President Htin Kyaw",
-        "Signed agreements"
+        "President Duterte addressed the local Filipino community upon arrival, and met with president Htin Kyaw at the Presidential Palace, where he was accorded arrival honors.",
+        "He also met with State Counsellor Aung San Suu Kyi, to whom he handed a US$300,000 pledge for humanitarian assistance to Rakhine State, and with Tatmadaw commander-in-chief Min Au…"
       ],
       "eventName": null,
       "id": "rodrigo-duterte--2017-03-19--MMR",
       "officialId": "rodrigo-duterte",
-      "purpose": "Visit to Myanmar",
+      "purpose": "Official visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Rodrigo_Duterte"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -23416,19 +23587,24 @@
       },
       "endDate": "2017-03-22",
       "engagements": [
-        "Met Prime Minister Prayuth Chan-o-cha"
+        "President Duterte was welcomed by Thai prime minister Prayut Chan-o-cha at the Government House, where the two discussed politics, economy, agriculture, energy, education, and def…",
+        "The visit marked the end of Duterte's introductory visits to all ASEAN member states."
       ],
       "eventName": null,
-      "id": "rodrigo-duterte--2017-03-20--THA",
+      "id": "rodrigo-duterte--2017-03-21--THA",
       "officialId": "rodrigo-duterte",
-      "purpose": "Visit to Thailand",
+      "purpose": "Official visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Rodrigo_Duterte"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2017-03-20",
+      "startDate": "2017-03-21",
       "statusHint": null,
       "type": "official_visit"
     },
@@ -23437,23 +23613,26 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
-        "precision": "country",
         "region": "Asia"
       },
-      "endDate": "2017-04-12",
+      "endDate": "2017-04-13",
       "engagements": [
-        "Met King Salman bin Abdulaziz Al Saud",
-        "Signed agreements"
+        "President Duterte met with King Salman on April 11, and the two witnessed the signing of agreements on political consultations, diplomatic academies, and labor.",
+        "He also addressed Saudi businessmen and the local Filipino community."
       ],
       "eventName": null,
       "id": "rodrigo-duterte--2017-04-10--SAU",
       "officialId": "rodrigo-duterte",
-      "purpose": "Visit to Saudi Arabia",
+      "purpose": "State visit, the first leg of Duterte's Gulf tour.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Rodrigo_Duterte"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -23461,7 +23640,7 @@
       ],
       "startDate": "2017-04-10",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
@@ -23472,27 +23651,30 @@
           26.216666666
         ],
         "countryCode": "BHR",
-        "precision": "country",
         "region": "Asia"
       },
-      "endDate": "2017-04-14",
+      "endDate": "2017-04-15",
       "engagements": [
-        "Met King Hamad bin Isa Al Khalifa",
-        "Signed agreements"
+        "President Duterte met with King Hamad bin Isa Al Khalifa at the Sakhir Palace, where four agreements were signed, and with Crown Prince Salman at the Bahrain International Circuit.",
+        "He told Bahraini businessmen that the Philippines was ready to send troops in the event of an attack on Bahrain."
       ],
       "eventName": null,
-      "id": "rodrigo-duterte--2017-04-12--BHR",
+      "id": "rodrigo-duterte--2017-04-13--BHR",
       "officialId": "rodrigo-duterte",
-      "purpose": "Visit to Bahrain",
+      "purpose": "State visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Rodrigo_Duterte"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2017-04-12",
+      "startDate": "2017-04-13",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
@@ -23503,27 +23685,30 @@
           25.286111111
         ],
         "countryCode": "QAT",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2017-04-16",
       "engagements": [
-        "Met Emir Tamim bin Hamad Al Thani",
-        "Signed agreements"
+        "President Duterte addressed Qatari businessmen and the local Filipino community at the Lusail Sports Arena, and met with Emir Tamim bin Hamad Al Thani at the Amiri Diwan, where ag…",
+        "The Gulf tour yielded about $925 million in investments."
       ],
       "eventName": null,
-      "id": "rodrigo-duterte--2017-04-14--QAT",
+      "id": "rodrigo-duterte--2017-04-15--QAT",
       "officialId": "rodrigo-duterte",
-      "purpose": "Visit to Qatar",
+      "purpose": "State visit, the last leg of Duterte's Gulf tour.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Rodrigo_Duterte"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2017-04-14",
+      "startDate": "2017-04-15",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
@@ -23534,18 +23719,22 @@
           11.569583333
         ],
         "countryCode": "KHM",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2017-05-12",
       "engagements": [
-        "Gave a public address"
+        "President Duterte attended the World Economic Forum on ASEAN in his capacity as ASEAN chairman, accompanied for the first time by his partner Honeylet Avanceña and daughter Veroni…",
+        "He was scheduled to present his economic plan \"Dutertenomics\" but was represented by cabinet officials; he attended the ASEAN: 50 Years Young plenary with the Laotian, Cambodian,…"
       ],
       "eventName": "World Economic Forum (WEF)",
       "id": "rodrigo-duterte--2017-05-10--KHM",
       "officialId": "rodrigo-duterte",
-      "purpose": "Attended World Economic Forum (WEF)",
+      "purpose": "Working visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Rodrigo_Duterte"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -23560,29 +23749,32 @@
       "destination": {
         "city": "Beijing",
         "coordinates": [
-          116.4074,
-          39.9042
+          116.407526,
+          39.90403
         ],
         "countryCode": "CHN",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2017-05-16",
       "engagements": [
-        "Met General Secretary Xi Jinping",
-        "Signed agreements"
+        "He also met informally with Turkish president Recep Tayyip Erdoğan.",
+        "Duterte did not attend the opening ceremony of the forum."
       ],
       "eventName": "One Belt One Road Initiative Forum",
-      "id": "rodrigo-duterte--2017-05-12--CHN",
+      "id": "rodrigo-duterte--2017-05-13--CHN",
       "officialId": "rodrigo-duterte",
-      "purpose": "Attended One Belt One Road Initiative Forum",
+      "purpose": "President Duterte attended the Belt and Road Forum hosted by Chinese president Xi Jinping, and held bilateral meetings with Mongolian prime…",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Rodrigo_Duterte"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2017-05-12",
+      "startDate": "2017-05-13",
       "statusHint": null,
       "type": "conference"
     },
@@ -23595,19 +23787,22 @@
           55.750555555
         ],
         "countryCode": "RUS",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2017-05-24",
       "engagements": [
-        "Met President Vladimir Putin",
-        "Signed agreements"
+        "President Duterte met with Russian president Vladimir Putin at the Moscow Kremlin and asked for a soft loan to purchase firearms.",
+        "He departed Moscow on the night of May 23, and Foreign Affairs Secretary Alan Peter Cayetano and Russian foreign minister Sergey Lavrov signed agreements on defense, intelligence…"
       ],
       "eventName": null,
       "id": "rodrigo-duterte--2017-05-22--RUS",
       "officialId": "rodrigo-duterte",
-      "purpose": "Visit to Russia",
+      "purpose": "Official visit, originally set for May 22–26 but shortened due to the clashes in Marawi and Duterte's declaration of martial law in Mindana…",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Rodrigo_Duterte"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -23626,7 +23821,6 @@
           4.916666666
         ],
         "countryCode": "BRN",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2017-10-06",
@@ -23634,8 +23828,12 @@
       "eventName": null,
       "id": "rodrigo-duterte--2017-10-05--BRN",
       "officialId": "rodrigo-duterte",
-      "purpose": "Visit to Brunei",
+      "purpose": "President Duterte attended the celebration of Sultan Hassanal Bolkiah's golden jubilee.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Rodrigo_Duterte"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -23650,23 +23848,26 @@
       "destination": {
         "city": "Tokyo",
         "coordinates": [
-          139.6917,
-          35.6895
+          139.691666666,
+          35.689444444
         ],
         "countryCode": "JPN",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2017-10-31",
       "engagements": [
-        "Met Prime Minister Abe Shinzo",
-        "Gave a public address"
+        "President Duterte, accompanied by Honeylet Avanceña and daughter Veronica, met with prime minister Shinzō Abe at his official residence, becoming the first head of state to visit…",
+        "The two leaders declared a \"golden age of strategic partnership\", and Abe announced US$9 billion in Japanese assistance for the rehabilitation of Marawi."
       ],
       "eventName": null,
       "id": "rodrigo-duterte--2017-10-29--JPN",
       "officialId": "rodrigo-duterte",
-      "purpose": "Visit to Japan",
+      "purpose": "Official visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Rodrigo_Duterte"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -23679,16 +23880,17 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "InterContinental Danang Sun Peninsula Resort",
+        "city": "Da Nang",
         "coordinates": [
-          108.306162,
-          16.120502
+          108.209722222,
+          16.069444444
         ],
         "countryCode": "VNM",
         "region": "Asia"
       },
       "endDate": "2017-11-10",
       "engagements": [
+        "On the sidelines, he met with Russian president Vladimir Putin and Chinese president Xi Jinping.",
         "Gave a public address"
       ],
       "eventName": "Meeting with President of the Philippines Rodrigo Duterte",
@@ -23702,7 +23904,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/APEC_Vietnam_2017"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Rodrigo_Duterte"
         },
         {
           "label": "COLT dataset",
@@ -23730,45 +23932,48 @@
         "Met Prime Minister Narendra Modi"
       ],
       "eventName": "India-Association of Southeast Asian Nations (ASEAN) Summit",
-      "id": "rodrigo-duterte--2018-01-25--IND",
+      "id": "rodrigo-duterte--2018-01-24--IND",
       "officialId": "rodrigo-duterte",
-      "purpose": "69th Republic Day parade",
+      "purpose": "President Duterte attended the 25th ASEAN–India Commemorative Summit and, with his fellow ASEAN leaders, was a chief guest at the 2018 Repu…",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_India"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Rodrigo_Duterte"
         },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2018-01-25",
+      "startDate": "2018-01-24",
       "statusHint": null,
-      "type": "state_visit"
+      "type": "summit"
     },
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Beijing",
+        "city": "Boao",
         "coordinates": [
-          116.4074,
-          39.9042
+          110.580916666,
+          19.160666666
         ],
         "countryCode": "CHN",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2018-04-12",
       "engagements": [
-        "Met General Secretary Xi Jinping",
-        "Signed agreements"
+        "He met with Chinese president Xi Jinping, witnessed the signing of six agreements, and was hosted to a dinner by Xi and Peng Liyuan, before traveling to Hong Kong.",
+        "Met General Secretary Xi Jinping"
       ],
       "eventName": "Boao Forum",
       "id": "rodrigo-duterte--2018-04-09--CHN",
       "officialId": "rodrigo-duterte",
-      "purpose": "Attended Boao Forum",
+      "purpose": "President Duterte attended the Boao Forum for Asia, accompanied by his daughter, Davao City mayor Sara Duterte, and grandson.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Rodrigo_Duterte"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -23781,16 +23986,15 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Singapore",
+        "city": "Central Area",
         "coordinates": [
-          103.8,
-          1.3
+          103.85194444,
+          1.28777778
         ],
         "countryCode": "SGP",
-        "precision": "country",
         "region": "Asia"
       },
-      "endDate": "2018-04-29",
+      "endDate": "2018-04-28",
       "engagements": [
         "Met Prime Minister Lee Hsien Loong",
         "Signed agreements"
@@ -23798,8 +24002,12 @@
       "eventName": "Association of Southeast Asian Nations (ASEAN) Summit",
       "id": "rodrigo-duterte--2018-04-27--SGP",
       "officialId": "rodrigo-duterte",
-      "purpose": "Attended Association of Southeast Asian Nations (ASEAN) Summit",
+      "purpose": "President Duterte attended the 32nd ASEAN Summit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Rodrigo_Duterte"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -23814,23 +24022,26 @@
       "destination": {
         "city": "Seoul",
         "coordinates": [
-          126.978,
-          37.5665
+          126.99,
+          37.56
         ],
         "countryCode": "KOR",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2018-06-05",
       "engagements": [
-        "Met President Moon Jae-in",
-        "Signed agreements"
+        "President Duterte met with South Korean president Moon Jae-in at the Blue House on June 4.",
+        "The visit became controversial after Duterte was filmed kissing a married woman on stage at an event with the local Filipino community, drawing condemnation from groups such as GA…"
       ],
       "eventName": null,
       "id": "rodrigo-duterte--2018-06-03--KOR",
       "officialId": "rodrigo-duterte",
-      "purpose": "Visit to South Korea",
+      "purpose": "Official visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Rodrigo_Duterte"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -23849,18 +24060,22 @@
           3.147777777
         ],
         "countryCode": "MYS",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2018-07-16",
       "engagements": [
+        "President Duterte attended the boxing match of Senator Manny Pacquiao at the Axiata Arena on July 15, and on July 16 met with prime minister Mahathir Mohamad, agreeing to intensif…",
         "Met Prime Minister Mahathir bin Mohamad"
       ],
       "eventName": null,
       "id": "rodrigo-duterte--2018-07-15--MYS",
       "officialId": "rodrigo-duterte",
-      "purpose": "Visit to Malaysia",
+      "purpose": "Working visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Rodrigo_Duterte"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -23882,21 +24097,26 @@
         "precision": "country",
         "region": "Asia"
       },
-      "endDate": "2018-09-04",
+      "endDate": "2018-09-05",
       "engagements": [
+        "President Duterte met with Israeli president Reuven Rivlin in Jerusalem, where the meeting was met with protests over arms sales to the Philippines.",
         "Met Prime Minister Benjamin Netanyahu"
       ],
       "eventName": null,
-      "id": "rodrigo-duterte--2018-09-03--ISR",
+      "id": "rodrigo-duterte--2018-09-02--ISR",
       "officialId": "rodrigo-duterte",
-      "purpose": "Visit to Israel",
+      "purpose": "Official visit, the first by a Philippine president to Israel.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Rodrigo_Duterte"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2018-09-03",
+      "startDate": "2018-09-02",
       "statusHint": null,
       "type": "official_visit"
     },
@@ -23905,22 +24125,25 @@
       "destination": {
         "city": "Amman",
         "coordinates": [
-          35.926084,
-          31.930983
+          35.933333333,
+          31.95
         ],
         "countryCode": "JOR",
-        "precision": "country",
         "region": "Asia"
       },
-      "endDate": "2018-09-06",
+      "endDate": "2018-09-08",
       "engagements": [
         "Met King Abdullah II bin Al-Hussein"
       ],
       "eventName": null,
       "id": "rodrigo-duterte--2018-09-05--JOR",
       "officialId": "rodrigo-duterte",
-      "purpose": "Visit to Jordan",
+      "purpose": "Official visit, the first by a Philippine president to Jordan.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Rodrigo_Duterte"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -23933,13 +24156,12 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Jakarta",
+        "city": "Bali",
         "coordinates": [
-          106.8456,
-          -6.2088
+          115,
+          -8.5
         ],
         "countryCode": "IDN",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2018-10-11",
@@ -23949,8 +24171,12 @@
       "eventName": "Association of Southeast Asian Nations (ASEAN) Summit",
       "id": "rodrigo-duterte--2018-10-11--IDN",
       "officialId": "rodrigo-duterte",
-      "purpose": "Attended Association of Southeast Asian Nations (ASEAN) Summit",
+      "purpose": "President Duterte accepted the invitation of Indonesian president Joko Widodo to attend an informal meeting with ASEAN leaders.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Rodrigo_Duterte"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -23958,15 +24184,15 @@
       ],
       "startDate": "2018-10-11",
       "statusHint": null,
-      "type": "summit"
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Suntec Singapore Convention and Exhibition Centre",
+        "city": "Central Area",
         "coordinates": [
-          103.856944444,
-          1.293611111
+          103.85194444,
+          1.28777778
         ],
         "countryCode": "SGP",
         "region": "Asia"
@@ -23974,20 +24200,20 @@
       "endDate": "2018-11-15",
       "engagements": [],
       "eventName": "Thirteenth East Asia Summit",
-      "id": "rodrigo-duterte--2018-11-14--SGP",
+      "id": "rodrigo-duterte--2018-11-13--SGP",
       "officialId": "rodrigo-duterte",
-      "purpose": "Attended the Thirteenth East Asia Summit",
+      "purpose": "President Duterte attended the 33rd ASEAN Summit.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Thirteenth_East_Asia_Summit"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Rodrigo_Duterte"
         },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2018-11-14",
+      "startDate": "2018-11-13",
       "statusHint": null,
       "type": "summit"
     },
@@ -24007,20 +24233,20 @@
         "Signed agreements"
       ],
       "eventName": "APEC Papua New Guinea 2018",
-      "id": "rodrigo-duterte--2018-11-17--PNG",
+      "id": "rodrigo-duterte--2018-11-15--PNG",
       "officialId": "rodrigo-duterte",
-      "purpose": "Attended the APEC Papua New Guinea 2018",
+      "purpose": "President Duterte attended the APEC Economic Leaders' Meeting, becoming the first Philippine president to visit Papua New Guinea.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/APEC_Papua_New_Guinea_2018"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Rodrigo_Duterte"
         },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2018-11-17",
+      "startDate": "2018-11-15",
       "statusHint": null,
       "type": "summit"
     },
@@ -24029,29 +24255,32 @@
       "destination": {
         "city": "Beijing",
         "coordinates": [
-          116.4074,
-          39.9042
+          116.407526,
+          39.90403
         ],
         "countryCode": "CHN",
-        "precision": "country",
         "region": "Asia"
       },
-      "endDate": "2019-04-28",
+      "endDate": "2019-04-27",
       "engagements": [
-        "Met General Secretary Xi Jinping",
-        "Gave a public address"
+        "He raised the 2016 arbitral ruling with Xi, who responded that China did not recognize it.",
+        "The Philippines secured at least $12.165 billion in investment and trade deals, with Duterte witnessing the signing of 19 business agreements."
       ],
       "eventName": "Belt and Road Forum for International Cooperation",
-      "id": "rodrigo-duterte--2019-04-24--CHN",
+      "id": "rodrigo-duterte--2019-04-25--CHN",
       "officialId": "rodrigo-duterte",
-      "purpose": "Attended Belt and Road Forum for International Cooperation",
+      "purpose": "President Duterte attended the second Belt and Road Forum and held bilateral meetings with Chinese president Xi Jinping and premier Li Keqi…",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Rodrigo_Duterte"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2019-04-24",
+      "startDate": "2019-04-25",
       "statusHint": null,
       "type": "conference"
     },
@@ -24060,29 +24289,32 @@
       "destination": {
         "city": "Tokyo",
         "coordinates": [
-          139.6917,
-          35.6895
+          139.691666666,
+          35.689444444
         ],
         "countryCode": "JPN",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2019-05-31",
       "engagements": [
-        "Met Prime Minister Abe Shinzo",
-        "Gave a public address"
+        "He was accompanied by 16 cabinet members, which Malacañang denied was a \"reward\" for the 2019 midterm elections.",
+        "Met Prime Minister Abe Shinzo"
       ],
       "eventName": "International Conference on the Future of Asia",
-      "id": "rodrigo-duterte--2019-05-31--JPN",
+      "id": "rodrigo-duterte--2019-05-29--JPN",
       "officialId": "rodrigo-duterte",
-      "purpose": "Attended International Conference on the Future of Asia",
+      "purpose": "President Duterte attended the Nikkei's International Conference on the Future of Asia and held a bilateral meeting with prime minister Shi…",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Rodrigo_Duterte"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2019-05-31",
+      "startDate": "2019-05-29",
       "statusHint": null,
       "type": "conference"
     },
@@ -24098,21 +24330,26 @@
         "precision": "country",
         "region": "Asia"
       },
-      "endDate": "2019-06-24",
+      "endDate": "2019-06-23",
       "engagements": [
+        "He also urged Thai businessmen to invest more in the Philippines.",
         "Met Prime Minister Prayuth Chan-o-cha"
       ],
       "eventName": "Association of Southeast Asian Nations (ASEAN) Summit",
-      "id": "rodrigo-duterte--2019-06-22--THA",
+      "id": "rodrigo-duterte--2019-06-21--THA",
       "officialId": "rodrigo-duterte",
-      "purpose": "Attended Association of Southeast Asian Nations (ASEAN) Summit",
+      "purpose": "President Duterte attended the 34th ASEAN Summit and the 13th BIMP-EAGA Summit, where he sought more flights and shipping routes within the…",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Rodrigo_Duterte"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2019-06-22",
+      "startDate": "2019-06-21",
       "statusHint": null,
       "type": "summit"
     },
@@ -24121,23 +24358,26 @@
       "destination": {
         "city": "Beijing",
         "coordinates": [
-          116.4074,
-          39.9042
+          116.407526,
+          39.90403
         ],
         "countryCode": "CHN",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2019-09-01",
       "engagements": [
-        "Met General Secretary Xi Jinping",
-        "Signed agreements"
+        "The leaders discussed the South China Sea, with Xi reiterating that China rejected the 2016 ruling, and six agreements were signed.",
+        "A planned visit to a school in Fujian built in honor of his late mother, Soledad Duterte, was moved to a later date."
       ],
       "eventName": null,
       "id": "rodrigo-duterte--2019-08-28--CHN",
       "officialId": "rodrigo-duterte",
-      "purpose": "Visit to China",
+      "purpose": "President Duterte met with Chinese president Xi Jinping, their eighth bilateral meeting, and premier Li Keqiang.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Rodrigo_Duterte"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -24145,7 +24385,7 @@
       ],
       "startDate": "2019-08-28",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "bilateral_meeting"
     },
     {
       "datePrecision": "day",
@@ -24156,13 +24396,12 @@
           55.750555555
         ],
         "countryCode": "RUS",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2019-10-03",
       "engagements": [
-        "Met President Vladimir Putin",
-        "Gave a public address"
+        "He also met with prime minister Dmitry Medvedev, King Abdullah II of Jordan, and chess grandmaster Anatoly Karpov, spoke at the Valdai forum in Sochi, and received an honorary doc…",
+        "Met President Vladimir Putin"
       ],
       "eventName": "Meeting with President of the Philippines Rodrigo Duterte",
       "id": "rodrigo-duterte--2019-10-03--RUS",
@@ -24172,6 +24411,10 @@
         {
           "label": "Kremlin (CC BY 4.0)",
           "url": "http://en.kremlin.ru/events/president/news/61718"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Rodrigo_Duterte"
         },
         {
           "label": "COLT dataset",
@@ -24185,31 +24428,62 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Bangkok",
+        "city": "Tokyo",
+        "coordinates": [
+          139.691666666,
+          35.689444444
+        ],
+        "countryCode": "JPN",
+        "region": "Asia"
+      },
+      "endDate": "2019-10-22",
+      "engagements": [
+        "Sara Duterte represented him at the imperial banquet."
+      ],
+      "eventName": null,
+      "id": "rodrigo-duterte--2019-10-21--JPN",
+      "officialId": "rodrigo-duterte",
+      "purpose": "President Duterte attended the enthronement of Emperor Naruhito, but cut the trip short due to \"unbearable pain\" in his spine following a m…",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Rodrigo_Duterte"
+        }
+      ],
+      "startDate": "2019-10-21",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Nonthaburi",
         "coordinates": [
           100.516666666,
-          13.75
+          13.866666666
         ],
         "countryCode": "THA",
         "region": "Asia"
       },
       "endDate": "2019-11-04",
-      "engagements": [],
+      "engagements": [
+        "A report that Thai king Vajiralongkorn told Duterte to \"behave\" was denied by Malacañang as \"black propaganda\"."
+      ],
       "eventName": "Fourteenth East Asia Summit",
-      "id": "rodrigo-duterte--2019-11-04--THA",
+      "id": "rodrigo-duterte--2019-11-01--THA",
       "officialId": "rodrigo-duterte",
-      "purpose": "Attended the Fourteenth East Asia Summit",
+      "purpose": "President Duterte attended the 35th ASEAN Summit.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Fourteenth_East_Asia_Summit"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Rodrigo_Duterte"
         },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2019-11-04",
+      "startDate": "2019-11-01",
       "statusHint": null,
       "type": "summit"
     },
@@ -24243,31 +24517,34 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Seoul",
+        "city": "Busan",
         "coordinates": [
-          126.978,
-          37.5665
+          129.075,
+          35.18
         ],
         "countryCode": "KOR",
-        "precision": "country",
         "region": "Asia"
       },
-      "endDate": "2019-11-26",
+      "endDate": "2019-11-27",
       "engagements": [
-        "Met President Moon Jae-in",
-        "Signed agreements"
+        "The two countries signed four agreements and a joint statement on a proposed free trade deal.",
+        "Met President Moon Jae-in"
       ],
       "eventName": "Association of Southeast Asian Nations (ASEAN) Summit",
-      "id": "rodrigo-duterte--2019-11-24--KOR",
+      "id": "rodrigo-duterte--2019-11-25--KOR",
       "officialId": "rodrigo-duterte",
-      "purpose": "Attended Association of Southeast Asian Nations (ASEAN) Summit",
+      "purpose": "President Duterte attended the ASEAN-Republic of Korea Commemorative Summit and held a bilateral meeting with South Korean president Moon J…",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Rodrigo_Duterte"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2019-11-24",
+      "startDate": "2019-11-25",
       "statusHint": null,
       "type": "summit"
     },

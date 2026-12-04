@@ -68,7 +68,7 @@
           "url": "https://en.wikipedia.org/wiki/Almazbek_Atambayev"
         }
       ],
-      "summary": "Almazbek Sharshenovich Atambayev (born 17 September 1956) is a Kyrgyzstani politician who served as the fourth president of Kyrgyzstan from 2011 to 2017. He previously served as the 11th prime minister of Kyrgyzstan from 2010 to 2011, and from 2007 to 2007 and Chairman of the Social Democratic Party of Kyrgyzstan (SDPK) from 1999 to 2011.",
+      "summary": "Almazbek Sharshen uulu Atambayev (born 17 September 1956) is a Kyrgyzstani politician who served as the fourth president of Kyrgyzstan from 2011 to 2017. He previously served as the 11th prime minister of Kyrgyzstan from 2010 to 2011, and from 2007 to 2007 and Chairman of the Social Democratic Party of Kyrgyzstan (SDPK) from 1999 to 2011.",
       "wikidataId": "Q24692"
     },
     {
@@ -152,7 +152,7 @@
           "url": "https://en.wikipedia.org/wiki/Ishenbai_Kadyrbekov"
         }
       ],
-      "summary": "Ishenbai Duyshonbiyevich Kadyrbekov (Kyrgyz: Ишенбай Дүйшөнбиевич (Дүйшөнби уулу) Кадырбеков; born July 16, 1949) was the Chairman of the Legislative Assembly of Kyrgyzstan and the interim president of Kyrgyzstan in 24 March 2005 to 25 March 2005 (only one day).",
+      "summary": "Ishenbai Duyshonbiyevich Kadyrbekov (Kyrgyz: Ишенбай Дүйшөнбиевич (Дүйшөнби уулу) Кадырбеков; born 16 July 1949) is a Kyrgyz politician who served as the speaker of the Legislative Assembly of Kyrgyzstan from 2000 to 2005, and as the interim president of Kyrgyzstan for a few hours on 24 March 2005, before Kurmanbek Bakiyev took over.",
       "wikidataId": "Q24669"
     },
     {
@@ -275,10 +275,21 @@
         },
         {
           "categories": [
+            "legislator"
+          ],
+          "endDate": "2010-05-01",
+          "id": "roza-otunbayeva-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2007-12-01",
+          "title": "Member of the Supreme Council of Kyrgyzstan"
+        },
+        {
+          "categories": [
             "minister"
           ],
           "endDate": "2005-01-01",
-          "id": "roza-otunbayeva-p2",
+          "id": "roza-otunbayeva-p3",
           "ministry": "Ministry of Foreign Affairs of Kyrgyzstan",
           "portfolio": "foreign_affairs",
           "startDate": "2005-01-01",
@@ -289,7 +300,7 @@
             "minister"
           ],
           "endDate": "1997-01-01",
-          "id": "roza-otunbayeva-p3",
+          "id": "roza-otunbayeva-p4",
           "ministry": "Ministry of Foreign Affairs of Kyrgyzstan",
           "portfolio": "foreign_affairs",
           "startDate": "1994-05-01",
@@ -300,7 +311,7 @@
             "minister"
           ],
           "endDate": "1992-10-10",
-          "id": "roza-otunbayeva-p4",
+          "id": "roza-otunbayeva-p5",
           "ministry": "Ministry of Foreign Affairs of Kyrgyzstan",
           "portfolio": "foreign_affairs",
           "startDate": "1992-02-26",
@@ -435,39 +446,6 @@
       "wikidataId": "Q23810819"
     },
     {
-      "aliases": [],
-      "countryCode": "KGZ",
-      "fullName": "Aaly Karashev",
-      "id": "aaly-karashev",
-      "party": "Respublika–Ata Zhurt",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%90%D0%B0%D0%BB%D1%8B_%D0%9A%D0%B0%D1%80%D0%B0%D1%88%D0%B5%D0%B2.png?width=160",
-      "positions": [
-        {
-          "categories": [
-            "head_of_government"
-          ],
-          "endDate": "2012-09-05",
-          "id": "aaly-karashev-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2012-09-01",
-          "title": "Prime Minister of Kyrgyzstan"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q4214522"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Aaly_Karashev"
-        }
-      ],
-      "summary": "Aaly Karashev is a Kyrgyz politician who served as acting Prime Minister from 1 September to 5 September 2012.",
-      "wikidataId": "Q4214522"
-    },
-    {
       "aliases": [
         "Adylbek Kasymaliyev",
         "Adylbek Qasymaliev",
@@ -596,7 +574,7 @@
           "url": "https://en.wikipedia.org/wiki/Akylbek_Japarov"
         }
       ],
-      "summary": "Akylbek Üsönbek uulu Japarov is a Kyrgyz politician who served as Chairman of the Cabinet of Ministers of Kyrgyzstan from 2021 to 2024. He replaced Ulukbek Maripov, who had been appointed to the new role by President Sadyr Japarov on 5 May 2021.",
+      "summary": "Akylbek Üsönbek uulu Japarov is a Kyrgyz politician who served as Chairman of the Cabinet of Ministers of Kyrgyzstan from 2021 to 2024, diring his term he was described as the \"de facto leader of the Cabinet\". He replaced Ulukbek Maripov, who had been appointed to the new role by President Sadyr Japarov on 5 May 2021.",
       "wikidataId": "Q4060344"
     },
     {
@@ -772,6 +750,17 @@
           "portfolio": null,
           "startDate": "2007-01-29",
           "title": "Prime Minister of Kyrgyzstan"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2007-01-01",
+          "id": "azim-isabekov-p2",
+          "ministry": "Ministry of Agriculture, Food Industry and Melioration",
+          "portfolio": "trade",
+          "startDate": "2006-05-01",
+          "title": "Minister of Agriculture, Food Industry and Melioration"
         }
       ],
       "sources": [
@@ -818,6 +807,18 @@
           "portfolio": null,
           "startDate": "1998-12-23",
           "title": "Prime Minister of Kyrgyzstan"
+        },
+        {
+          "categories": [
+            "local_leader"
+          ],
+          "endDate": null,
+          "id": "boris-silayev-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Mayor of Bishkek",
+          "undated": true
         }
       ],
       "sources": [
@@ -855,6 +856,17 @@
           "portfolio": null,
           "startDate": "2009-10-21",
           "title": "Prime Minister of Kyrgyzstan"
+        },
+        {
+          "categories": [
+            "local_leader"
+          ],
+          "endDate": "2009-10-21",
+          "id": "daniar-usenov-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2007-10-10",
+          "title": "Mayor of Bishkek"
         }
       ],
       "sources": [
@@ -890,6 +902,17 @@
           "portfolio": null,
           "startDate": "2014-04-03",
           "title": "Prime Minister of Kyrgyzstan"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2012-09-06",
+          "id": "djoomart-otorbaev-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2011-12-23",
+          "title": "Deputy Prime Minister of Kyrgyzstan"
         }
       ],
       "sources": [
@@ -952,41 +975,6 @@
       ],
       "summary": "Felix Sharshenbayevich Kulov (Russian: Феликс Шаршенбаевич Кулов; Kyrgyz: Феликс Шаршенбаевич (Шаршенбай уулу) Кулов, Feliks Sharshenbayevich (Sharshenbay uulu) Kulov; born 29 October 1948) is a Kyrgyz politician who served as the 9th Prime Minister of Kyrgyzstan from 2005 to 2007, following the Tulip Revolution. He first served from 1 September 2005 until he resigned on 19 December 2006.",
       "wikidataId": "Q457980"
-    },
-    {
-      "aliases": [
-        "Igor Vitalyevich Chudinov"
-      ],
-      "countryCode": "KGZ",
-      "fullName": "Igor Chudinov",
-      "id": "igor-chudinov",
-      "party": "Ak Jol",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Igor_Chudinov.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "head_of_government"
-          ],
-          "endDate": "2009-10-21",
-          "id": "igor-chudinov-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2007-12-24",
-          "title": "Prime Minister of Kyrgyzstan"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q466022"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Igor_Chudinov"
-        }
-      ],
-      "summary": "Igor Vitalyevich Chudinov is a former Prime Minister of Kyrgyzstan. He was appointed to that position on 24 December 2007, following the resignation of Iskenderbek Aidaraliyev.",
-      "wikidataId": "Q466022"
     },
     {
       "aliases": [
@@ -1309,6 +1297,39 @@
           "portfolio": null,
           "startDate": "2011-12-24",
           "title": "Prime Minister of Kyrgyzstan"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2011-12-01",
+          "id": "omurbek-babanov-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2010-12-01",
+          "title": "Deputy Prime Minister of Kyrgyzstan"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2009-10-01",
+          "id": "omurbek-babanov-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2009-01-01",
+          "title": "Deputy Prime Minister of Kyrgyzstan"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2007-01-01",
+          "id": "omurbek-babanov-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2005-01-01",
+          "title": "Member of the Supreme Council of Kyrgyzstan"
         }
       ],
       "sources": [
@@ -1385,8 +1406,19 @@
           "categories": [
             "minister"
           ],
-          "endDate": "2010-07-01",
+          "endDate": "2015-04-30",
           "id": "temir-sariyev-p2",
+          "ministry": "Ministry of Economy",
+          "portfolio": "trade",
+          "startDate": "2011-12-24",
+          "title": "Minister of Economy"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2010-07-01",
+          "id": "temir-sariyev-p3",
           "ministry": "Ministry of Finance",
           "portfolio": "finance",
           "startDate": "2010-04-08",
@@ -1496,6 +1528,17 @@
           "portfolio": null,
           "startDate": "2012-09-06",
           "title": "Prime Minister of Kyrgyzstan"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2011-01-01",
+          "id": "zhantoro-satybaldiyev-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2010-07-14",
+          "title": "Deputy Prime Minister of Kyrgyzstan"
         }
       ],
       "sources": [
@@ -1510,6 +1553,61 @@
       ],
       "summary": "Zhantoro Zholdoshevich Satybaldiyev (Kyrgyz: Жантөрө Жолдошевич (Жолдош уулу) Сатыбалдиев, Zhantörö Zholdoshevich (Zholdosh uulu) Satybaldiyev; born 6 January 1956) is a Kyrgyz politician who was Prime Minister of Kyrgyzstan from September 2012 until March 2014.",
       "wikidataId": "Q24565"
+    },
+    {
+      "aliases": [],
+      "countryCode": "KGZ",
+      "fullName": "Aaly Karashev",
+      "id": "aaly-karashev",
+      "party": "Respublika–Ata Zhurt",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%90%D0%B0%D0%BB%D1%8B_%D0%9A%D0%B0%D1%80%D0%B0%D1%88%D0%B5%D0%B2.png?width=160",
+      "positions": [
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2016-04-13",
+          "id": "aaly-karashev-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2015-11-05",
+          "title": "Deputy Prime Minister of Kyrgyzstan"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2012-09-05",
+          "id": "aaly-karashev-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2011-12-23",
+          "title": "Deputy Prime Minister of Kyrgyzstan"
+        },
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "2012-09-05",
+          "id": "aaly-karashev-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2012-09-01",
+          "title": "Prime Minister of Kyrgyzstan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4214522"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Aaly_Karashev"
+        }
+      ],
+      "summary": "Aaly Karashev is a Kyrgyz politician who served as acting Prime Minister from 1 September to 5 September 2012.",
+      "wikidataId": "Q4214522"
     },
     {
       "aliases": [
@@ -1547,6 +1645,50 @@
       "wikidataId": "Q97325252"
     },
     {
+      "aliases": [],
+      "countryCode": "KGZ",
+      "fullName": "Altynai Omurbekova",
+      "id": "altynai-omurbekova",
+      "party": "Respublika",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2020-01-01",
+          "id": "altynai-omurbekova-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2018-01-01",
+          "title": "Deputy Prime Minister of Kyrgyzstan"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2011-01-01",
+          "id": "altynai-omurbekova-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2010-01-01",
+          "title": "Member of the Supreme Council of Kyrgyzstan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q111548508"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Altynai_Omurbekova"
+        }
+      ],
+      "summary": "Altynai Omurbekova (born in 1973 in Frunze) is a Kyrgyz politician. She was the vice-speaker of the parliament of Kyrgyzstan.",
+      "wikidataId": "Q111548508"
+    },
+    {
       "aliases": [
         "Artyom Eduardovich Novikov"
       ],
@@ -1569,10 +1711,21 @@
         },
         {
           "categories": [
-            "head_of_government"
+            "minister"
           ],
           "endDate": "2021-05-20",
           "id": "artyom-novikov-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2021-05-06",
+          "title": "First Deputy Chairman of the Cabinet of Ministers"
+        },
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "2021-05-20",
+          "id": "artyom-novikov-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2021-05-05",
@@ -1583,7 +1736,7 @@
             "head_of_government"
           ],
           "endDate": "2021-02-03",
-          "id": "artyom-novikov-p3",
+          "id": "artyom-novikov-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2020-11-14",
@@ -1664,6 +1817,17 @@
           "portfolio": null,
           "startDate": "2007-12-16",
           "title": "Member of the Supreme Council of Kyrgyzstan"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2010-01-01",
+          "id": "bakyt-torobayev-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2009-12-15",
+          "title": "Kyrgyzstan Emergency Situations Minister"
         }
       ],
       "sources": [
@@ -1782,6 +1946,50 @@
       "wikidataId": "Q3744690"
     },
     {
+      "aliases": [],
+      "countryCode": "KGZ",
+      "fullName": "Elmira Sultanovna Ibraimova",
+      "id": "elmira-sultanovna-ibraimova",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%98%D0%B1%D1%80%D0%B0%D0%B8%D0%BC%D0%BE%D0%B2%D0%B0_%D0%AD%D0%BB%D1%8C%D0%BC%D0%B8%D1%80%D0%B0_%D0%A1%D1%83%D0%BB%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BD%D0%B0.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2009-01-01",
+          "id": "elmira-sultanovna-ibraimova-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2008-05-01",
+          "title": "Deputy Prime Minister of Kyrgyzstan"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2008-01-01",
+          "id": "elmira-sultanovna-ibraimova-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2007-01-01",
+          "title": "Member of the Supreme Council of Kyrgyzstan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q109324065"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Elmira_Ibraimova"
+        }
+      ],
+      "summary": "Elmira Sultan kyzy Ibraimova is a Kyrgyzstani former civil servant and politician who was Deputy Prime Minister of Kyrgyzstan in Igor Chudinov's government following the Tulip Revolution.",
+      "wikidataId": "Q109324065"
+    },
+    {
       "aliases": [
         "German Serapionovich Kuznetsov"
       ],
@@ -1816,6 +2024,117 @@
       ],
       "summary": "German Serapionovich Kuznetsov is a Kyrgyz-Russian politician. He was Vice President of Kyrgyzstan from 1991 to 1992 under Askar Akayev.",
       "wikidataId": "Q16731124"
+    },
+    {
+      "aliases": [
+        "Q131356234",
+        "Костюк, Александр Васильевич"
+      ],
+      "countryCode": "KGZ",
+      "fullName": "Kostyuk, Aleksandr Vasil'evich",
+      "id": "q131356234",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2010-12-01",
+          "id": "q131356234-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2010-07-01",
+          "title": "Deputy Prime Minister of Kyrgyzstan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q131356234"
+        }
+      ],
+      "summary": "",
+      "wikidataId": "Q131356234"
+    },
+    {
+      "aliases": [
+        "Omurbek Chirkeshovich Tekebayev",
+        "Omurbek Tekebaev"
+      ],
+      "countryCode": "KGZ",
+      "fullName": "Omurbek Tekebayev",
+      "id": "omurbek-tekebayev",
+      "party": "Ata Meken Socialist Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Omurbek_Tekebaev%2C_1_July_2016_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2010-07-12",
+          "id": "omurbek-tekebayev-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2010-04-07",
+          "title": "Deputy Prime Minister of Kyrgyzstan"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2006-02-27",
+          "id": "omurbek-tekebayev-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2005-03-27",
+          "title": "Speaker of the Supreme Council of Kyrgyzstan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q297568"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Omurbek_Tekebayev"
+        }
+      ],
+      "summary": "Ömürbek Chirkesh uulu Tekebayev (Kyrgyz: Өмүрбек Чиркеш уулу Текебаев) is a Kyrgyz politician. He was Speaker of the Kyrgyz Parliament from March 2005 to March 2006.",
+      "wikidataId": "Q297568"
+    },
+    {
+      "aliases": [
+        "Q54637863",
+        "Санжар Турдукожоевич Муканбетов"
+      ],
+      "countryCode": "KGZ",
+      "fullName": "Sanzhar Turdukozhoevich Mukanbetov",
+      "id": "q54637863",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2018-04-19",
+          "id": "q54637863-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2018-01-11",
+          "title": "Deputy Prime Minister of Kyrgyzstan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q54637863"
+        }
+      ],
+      "summary": "Politician.",
+      "wikidataId": "Q54637863"
     },
     {
       "aliases": [],
@@ -1889,6 +2208,79 @@
     {
       "aliases": [],
       "countryCode": "KGZ",
+      "fullName": "Abdil Segizbayev",
+      "id": "abdil-segizbayev",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2018-04-07",
+          "id": "abdil-segizbayev-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2015-01-01",
+          "title": "Chairman of the State Committee for National Security"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q65305381"
+        }
+      ],
+      "summary": "",
+      "wikidataId": "Q65305381"
+    },
+    {
+      "aliases": [],
+      "countryCode": "KGZ",
+      "fullName": "Abibilla Kudayberdiev",
+      "id": "abibilla-kudayberdiev",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Abibilla_Kudayberdiev.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2015-10-12",
+          "id": "abibilla-kudayberdiev-p1",
+          "ministry": "Ministry of Defense of the Kyrgyz Republic",
+          "portfolio": "defence",
+          "startDate": "2014-04-04",
+          "title": "Minister of Defense of the Kyrgyz Republic"
+        },
+        {
+          "categories": [
+            "military_leader"
+          ],
+          "endDate": "2010-07-01",
+          "id": "abibilla-kudayberdiev-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2009-11-01",
+          "title": "Chief of the General Staff of the Kyrgyz Republic"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q33396357"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Abibilla_Kudayberdiev"
+        }
+      ],
+      "summary": "Abibilla Kudayberdiev (Kyrgyz and Russian: Абибилла Кудайбердиев born June 1, 1962) is the former Minister of Defense of Kyrgyzstan.",
+      "wikidataId": "Q33396357"
+    },
+    {
+      "aliases": [],
+      "countryCode": "KGZ",
       "fullName": "Abylai Mukhamedzhanov",
       "id": "abylai-mukhamedzhanov",
       "party": null,
@@ -1914,51 +2306,6 @@
       ],
       "summary": "Politician in Kyrgyzstan.",
       "wikidataId": "Q115685982"
-    },
-    {
-      "aliases": [],
-      "countryCode": "KGZ",
-      "fullName": "Aida Salyanova",
-      "id": "aida-salyanova",
-      "party": null,
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2010-01-01",
-          "id": "aida-salyanova-p1",
-          "ministry": "Ministry of Justice of Kyrgyzstan",
-          "portfolio": "justice",
-          "startDate": "2010-01-01",
-          "title": "Minister of Justice of Kyrgyzstan"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "aida-salyanova-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the Supreme Council of Kyrgyzstan",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q4406248"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Aida_Salyanova"
-        }
-      ],
-      "summary": "Aida Salyanova (born August 1972) is a deputy of the Jogorku Kenesh, Prosecutor General of Kyrgyzstan (2011-2015), Minister of Justice (2010), and State Counselor of Justice Class 3. She is married and has a son and two daughters.",
-      "wikidataId": "Q4406248"
     },
     {
       "aliases": [
@@ -2177,6 +2524,17 @@
           "portfolio": null,
           "startDate": "2026-10-05",
           "title": "Chairman, National Bank"
+        },
+        {
+          "categories": [
+            "central_banker"
+          ],
+          "endDate": null,
+          "id": "almaz-baketaev-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-03-18",
+          "title": "Governor of the National Bank of the Kyrgyz Republic"
         }
       ],
       "sources": [
@@ -2238,6 +2596,17 @@
           "ministry": "Ministry of Education and Science",
           "portfolio": "education",
           "startDate": "2022-02-15",
+          "title": "Minister of Education and Science"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2021-05-01",
+          "id": "almazbek-beyshenaliev-p2",
+          "ministry": "Ministry of Education and Science",
+          "portfolio": "education",
+          "startDate": "2020-11-01",
           "title": "Minister of Education and Science"
         }
       ],
@@ -2342,6 +2711,37 @@
       "wikidataId": "Q110087319"
     },
     {
+      "aliases": [
+        "Асаналиев, Максат Кубатович"
+      ],
+      "countryCode": "KGZ",
+      "fullName": "Asanaliev, Maksat Kubatovich",
+      "id": "asanaliev-maksat-kubatovich",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "asanaliev-maksat-kubatovich-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-09-03",
+          "title": "Chairman of the State Committee for National Security"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q130285827"
+        }
+      ],
+      "summary": "",
+      "wikidataId": "Q130285827"
+    },
+    {
       "aliases": [],
       "countryCode": "KGZ",
       "fullName": "Asel Chynbaeva",
@@ -2437,6 +2837,17 @@
           "portfolio": "trade",
           "startDate": "2021-10-13",
           "title": "Minister of Agriculture, Food Industry and Melioration"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2012-09-01",
+          "id": "askarbek-zhanybekov-p3",
+          "ministry": "Ministry of Agriculture, Food Industry and Melioration",
+          "portfolio": "trade",
+          "startDate": "2012-03-01",
+          "title": "Minister of Agriculture, Food Industry and Melioration"
         }
       ],
       "sources": [
@@ -2447,41 +2858,6 @@
       ],
       "summary": "Politician in Kyrgyzstan.",
       "wikidataId": "Q110086089"
-    },
-    {
-      "aliases": [
-        "Baetov Ayaz Batyrkulovich"
-      ],
-      "countryCode": "KGZ",
-      "fullName": "Ayaz Baetov",
-      "id": "ayaz-baetov",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Minjustbaetov.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "ayaz-baetov-p1",
-          "ministry": "Ministry of Justice of Kyrgyzstan",
-          "portfolio": "justice",
-          "startDate": "2021-10-13",
-          "title": "Minister of Justice of Kyrgyzstan"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q110086097"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Ayaz_Baetov"
-        }
-      ],
-      "summary": "Ayav Batyrkulovich Baetov is a Kyrgyz lawyer and politician who has been serving as the Minister of Justice of Kyrgyzstan since October 2021 under President Sadyr Japarov. Prior to being appointed as minister, he worked as a professor in the Faculty of Law at various universities.",
-      "wikidataId": "Q110086097"
     },
     {
       "aliases": [],
@@ -2548,42 +2924,6 @@
       "wikidataId": "Q109495949"
     },
     {
-      "aliases": [
-        "Baktygul Janybekovna Jeenbaeva"
-      ],
-      "countryCode": "KGZ",
-      "fullName": "Baktygul Jeenbaeva",
-      "id": "baktygul-jeenbaeva",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Baktygul_Jeenbaeva_(sq_cropped).jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "baktygul-jeenbaeva-p1",
-          "ministry": "Ministry of Finance",
-          "portfolio": "finance",
-          "startDate": null,
-          "title": "Minister of Finance",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q63313631"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Baktygul_Jeenbaeva"
-        }
-      ],
-      "summary": "Baktygul Janybekovna Jeenbaeva (born 31 July 1960) is a Kyrgyzstani politician who was the country's Finance Minister from December 2018 until October 2020.",
-      "wikidataId": "Q63313631"
-    },
-    {
       "aliases": [],
       "countryCode": "KGZ",
       "fullName": "Bakyt Sydykov",
@@ -2611,6 +2951,39 @@
       ],
       "summary": "",
       "wikidataId": null
+    },
+    {
+      "aliases": [
+        "Batyraliev, Talantbek Abdullaevich",
+        "Батыралиев Талантбек Абдулаевич",
+        "Батыралиев, Талантбек Абдуллаевич"
+      ],
+      "countryCode": "KGZ",
+      "fullName": "Batyraliev Talantbek Abdulaevich",
+      "id": "batyraliev-talantbek-abdullaevich",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%91%D0%B0%D1%82%D1%8B%D1%80%D0%B0%D0%BB%D0%B8%D0%B5%D0%B2_%D0%A2.%D0%90.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2018-01-01",
+          "id": "batyraliev-talantbek-abdullaevich-p1",
+          "ministry": "Ministry of Health",
+          "portfolio": "health",
+          "startDate": "2014-11-06",
+          "title": "Minister of Health"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q20623628"
+        }
+      ],
+      "summary": "",
+      "wikidataId": "Q20623628"
     },
     {
       "aliases": [],
@@ -2708,6 +3081,37 @@
       "wikidataId": "Q57776448"
     },
     {
+      "aliases": [
+        "Чынбаева, Асель Рыспековна"
+      ],
+      "countryCode": "KGZ",
+      "fullName": "Chynbaeva, Asel' Ryspekovna",
+      "id": "chynbaeva-asel-ryspekovna",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2021-10-13",
+          "id": "chynbaeva-asel-ryspekovna-p1",
+          "ministry": "Ministry of Justice of Kyrgyzstan",
+          "portfolio": "justice",
+          "startDate": "2021-02-03",
+          "title": "Minister of Justice of Kyrgyzstan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q109489124"
+        }
+      ],
+      "summary": "",
+      "wikidataId": "Q109489124"
+    },
+    {
       "aliases": [],
       "countryCode": "KGZ",
       "fullName": "Damirbek Osmonov",
@@ -2752,10 +3156,10 @@
           ],
           "endDate": null,
           "id": "daniyar-amangeldiev-p1",
-          "ministry": "Ministry of Economics and Commerce",
-          "portfolio": "trade",
-          "startDate": "2021-10-13",
-          "title": "Minister of Economics and Commerce"
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2024-12-18",
+          "title": "First Deputy Chairman of the Cabinet of Ministers"
         },
         {
           "categories": [
@@ -2765,8 +3169,19 @@
           "id": "daniyar-amangeldiev-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
+          "startDate": "2024-12-18",
           "title": "First Deputy Chmn, Cabinet of Ministers"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2024-12-16",
+          "id": "daniyar-amangeldiev-p3",
+          "ministry": "Ministry of Economics and Commerce",
+          "portfolio": "trade",
+          "startDate": "2021-10-13",
+          "title": "Minister of Economics and Commerce"
         }
       ],
       "sources": [
@@ -2848,7 +3263,7 @@
       "fullName": "Dogdurkul Kendirbaeva",
       "id": "dogdurkul-kendirbaeva",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/15_15-kendirbaeva-dogdurkul-sarseevna.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -2858,18 +3273,33 @@
           "id": "dogdurkul-kendirbaeva-p1",
           "ministry": "Ministry of Education",
           "portfolio": "education",
-          "startDate": null,
+          "startDate": "2023-10-06",
           "title": "Minister of Education"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "dogdurkul-kendirbaeva-p2",
+          "ministry": "Ministry of Education and Science",
+          "portfolio": "education",
+          "startDate": "2023-10-06",
+          "title": "Minister of Education and Science"
         }
       ],
       "sources": [
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/kyrgyzstan/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dogdurkul_Kendirbaeva"
         }
       ],
-      "summary": "",
-      "wikidataId": null
+      "summary": "Dogdurkul Sharsheevna Kendirbaeva is a Kyrgyz educator and politician. She has been serving as Minister of Education and Science of Kyrgyzstan since 2023.",
+      "wikidataId": "Q140181312"
     },
     {
       "aliases": [],
@@ -2899,6 +3329,37 @@
       ],
       "summary": "Politician in Kyrgyzstan.",
       "wikidataId": "Q110086092"
+    },
+    {
+      "aliases": [
+        "Джунушалиев, Кашкар Астаканович"
+      ],
+      "countryCode": "KGZ",
+      "fullName": "Dzhunushaliev, Kashkar Astakanovich",
+      "id": "dzhunushaliev-kashkar-astakanovich",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2020-10-05",
+          "id": "dzhunushaliev-kashkar-astakanovich-p1",
+          "ministry": "Ministry of the Interior",
+          "portfolio": "home_affairs",
+          "startDate": "2018-01-01",
+          "title": "Minister of the Interior"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q97344456"
+        }
+      ],
+      "summary": "",
+      "wikidataId": "Q97344456"
     },
     {
       "aliases": [],
@@ -2976,6 +3437,39 @@
       "wikidataId": "Q366160"
     },
     {
+      "aliases": [
+        "El'vira Kubanychbekovna Sarieva",
+        "Эльвира Кубанычбековна Сариева",
+        "Эльвира Сариева"
+      ],
+      "countryCode": "KGZ",
+      "fullName": "El'vira Sarieva",
+      "id": "el-vira-kubanychbekovna-sarieva",
+      "party": "Social Democratic Party of Kyrgyzstan",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2016-10-01",
+          "id": "el-vira-kubanychbekovna-sarieva-p1",
+          "ministry": "Ministry of Education and Science",
+          "portfolio": "education",
+          "startDate": "2014-12-01",
+          "title": "Minister of Education and Science"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q35269872"
+        }
+      ],
+      "summary": "",
+      "wikidataId": "Q35269872"
+    },
+    {
       "aliases": [],
       "countryCode": "KGZ",
       "fullName": "Erkinbek Osoev",
@@ -3040,12 +3534,14 @@
       "wikidataId": "Q44185879"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Erlist Abakirovich Akunbekov"
+      ],
       "countryCode": "KGZ",
       "fullName": "Erlist Akunbekov",
       "id": "erlist-akunbekov",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Erlist_Akunbekov.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -3068,6 +3564,18 @@
           "portfolio": null,
           "startDate": null,
           "title": "Deputy Chmn, Cabinet of Ministers"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": null,
+          "id": "erlist-akunbekov-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Deputy Prime Minister of Kyrgyzstan",
+          "undated": true
         }
       ],
       "sources": [
@@ -3076,8 +3584,8 @@
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/kyrgyzstan/"
         }
       ],
-      "summary": "",
-      "wikidataId": null
+      "summary": "Kyrgyz politician.",
+      "wikidataId": "Q141963161"
     },
     {
       "aliases": [
@@ -3196,6 +3704,41 @@
       ],
       "summary": "Politician in Kyrgyzstan.",
       "wikidataId": "Q115685985"
+    },
+    {
+      "aliases": [
+        "Ismail Isakovich Isakov"
+      ],
+      "countryCode": "KGZ",
+      "fullName": "Ismail Isakov",
+      "id": "ismail-isakov",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ismail_Isakovich_Isakov_070605-D-7203T-004.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2008-05-26",
+          "id": "ismail-isakov-p1",
+          "ministry": "Ministry of Defense of the Kyrgyz Republic",
+          "portfolio": "defence",
+          "startDate": "2005-09-01",
+          "title": "Minister of Defense of the Kyrgyz Republic"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q2562313"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ismail_Isakov"
+        }
+      ],
+      "summary": "Ismail Isakovich Isakov (Kyrgyz: Исмаил Исакович (Исак уулу) Исаков, İsmail İsaqoviç (İsaq uulu) İsaqov born 11 June 1950) is a Kyrgyz politician and a Lieutenant General in the Armed Forces of the Republic of Kyrgyzstan.",
+      "wikidataId": "Q2562313"
     },
     {
       "aliases": [],
@@ -3413,14 +3956,36 @@
         },
         {
           "categories": [
+            "legislator"
+          ],
+          "endDate": "2013-01-01",
+          "id": "kamchybek-tashiev-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2010-01-01",
+          "title": "Member of the Supreme Council of Kyrgyzstan"
+        },
+        {
+          "categories": [
             "minister"
           ],
           "endDate": "2009-01-01",
-          "id": "kamchybek-tashiev-p3",
+          "id": "kamchybek-tashiev-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2007-01-01",
           "title": "Kyrgyzstan Emergency Situations Minister"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2007-01-01",
+          "id": "kamchybek-tashiev-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2005-01-01",
+          "title": "Member of the Supreme Council of Kyrgyzstan"
         }
       ],
       "sources": [
@@ -3466,6 +4031,41 @@
       "wikidataId": null
     },
     {
+      "aliases": [
+        "Kanybek Abdouvassitovitch Isakov"
+      ],
+      "countryCode": "KGZ",
+      "fullName": "Kanybek Isakov",
+      "id": "kanybek-isakov",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kanybek_Abduvasitovich_Isakov._14.05.2013.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2020-10-14",
+          "id": "kanybek-isakov-p1",
+          "ministry": "Ministry of Education and Science",
+          "portfolio": "education",
+          "startDate": "2019-09-11",
+          "title": "Minister of Education and Science"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q17746498"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kanybek_Isakov"
+        }
+      ],
+      "summary": "Kanybek Abdouvassitovitch Isakov (Kyrgyz: Каныбек Абдуваситович Исаков, 4 June 1969 – 12 November 2020) was a Kyrgyz politician and academic.",
+      "wikidataId": "Q17746498"
+    },
+    {
       "aliases": [],
       "countryCode": "KGZ",
       "fullName": "Kendirbaeva Dogdurkul Sarseevna",
@@ -3494,6 +4094,121 @@
       ],
       "summary": "",
       "wikidataId": "Q137598342"
+    },
+    {
+      "aliases": [],
+      "countryCode": "KGZ",
+      "fullName": "Keneshbek Dushebaev",
+      "id": "keneshbek-dushebaev",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2012-08-03",
+          "id": "keneshbek-dushebaev-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2010-04-07",
+          "title": "Chairman of the State Committee for National Security"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q15066112"
+        }
+      ],
+      "summary": "Kyrgyz politician.",
+      "wikidataId": "Q15066112"
+    },
+    {
+      "aliases": [
+        "Кожошев, Арзыбек Орозбекович"
+      ],
+      "countryCode": "KGZ",
+      "fullName": "Kozhoshev, Arzybek Orozbekovich",
+      "id": "kozhoshev-arzybek-orozbekovich",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kozhoshev.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2022-06-15",
+          "id": "kozhoshev-arzybek-orozbekovich-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2021-10-01",
+          "title": "First Deputy Chairman of the Cabinet of Ministers"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2017-01-01",
+          "id": "kozhoshev-arzybek-orozbekovich-p2",
+          "ministry": "Ministry of Economy",
+          "portfolio": "trade",
+          "startDate": "2015-01-01",
+          "title": "Minister of Economy"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q112992862"
+        }
+      ],
+      "summary": "Kyrgyzstani politician.",
+      "wikidataId": "Q112992862"
+    },
+    {
+      "aliases": [],
+      "countryCode": "KGZ",
+      "fullName": "Kubatbek Baibolov",
+      "id": "kubatbek-baibolov",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2010-09-13",
+          "id": "kubatbek-baibolov-p1",
+          "ministry": "Ministry of the Interior",
+          "portfolio": "home_affairs",
+          "startDate": "2010-07-07",
+          "title": "Minister of the Interior"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2007-10-01",
+          "id": "kubatbek-baibolov-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2005-01-01",
+          "title": "Member of the Supreme Council of Kyrgyzstan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q6441189"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kubatbek_Baibolov"
+        }
+      ],
+      "summary": "Kubatbek Baibolov (born 2 Jan 1952) (Russian: Кубатбек Байболов) was an Interior Minister of Kyrgyzstan. He also served as commander of Jalal-Abad.",
+      "wikidataId": "Q6441189"
     },
     {
       "aliases": [
@@ -3554,6 +4269,37 @@
       ],
       "summary": "Politician in Kyrgyzstan.",
       "wikidataId": "Q115685987"
+    },
+    {
+      "aliases": [
+        "Максутов, Алтынбек Аскарович"
+      ],
+      "countryCode": "KGZ",
+      "fullName": "Maksutov, Altynbek Askarovich",
+      "id": "maksutov-altynbek-askarovich",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2016-01-01",
+          "id": "maksutov-altynbek-askarovich-p1",
+          "ministry": "Ministry of Culture, Information and Tourism",
+          "portfolio": "culture",
+          "startDate": "2014-01-01",
+          "title": "Minister of Culture, Information and Tourism"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q60829019"
+        }
+      ],
+      "summary": "",
+      "wikidataId": "Q60829019"
     },
     {
       "aliases": [],
@@ -3641,6 +4387,37 @@
       ],
       "summary": "",
       "wikidataId": null
+    },
+    {
+      "aliases": [
+        "Мирзахмедов, Нурболот Сабиржанович"
+      ],
+      "countryCode": "KGZ",
+      "fullName": "Mirzakhmedov, Nurbolot Sabirzhanovich",
+      "id": "mirzakhmedov-nurbolot-sabirzhanovich",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2020-01-23",
+          "id": "mirzakhmedov-nurbolot-sabirzhanovich-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2018-04-20",
+          "title": "Kyrgyzstan Emergency Situations Minister"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q112993632"
+        }
+      ],
+      "summary": "Kyrgyz politician.",
+      "wikidataId": "Q112993632"
     },
     {
       "aliases": [
@@ -3888,7 +4665,7 @@
           "url": "https://en.wikipedia.org/wiki/Ruslan_Kazakbayev"
         }
       ],
-      "summary": "Ruslan Aitbaevich Kazakbayev is a Kyrgyzstani politician. He served as Minister of Foreign Affairs as of October 2020.",
+      "summary": "Ruslan Aitbaevich Kazakbayev is a Kyrgyzstani politician and diplomat. He served as Minister of Foreign Affairs from October 2020 to April 2022.",
       "wikidataId": "Q58312"
     },
     {
@@ -3907,18 +4684,44 @@
           "id": "ruslan-mukambetov-p1",
           "ministry": "Ministry of Defense",
           "portfolio": "defence",
-          "startDate": null,
+          "startDate": "2025-05-22",
           "title": "Minister of Defense"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "ruslan-mukambetov-p2",
+          "ministry": "Ministry of Defense of the Kyrgyz Republic",
+          "portfolio": "defence",
+          "startDate": "2025-05-22",
+          "title": "Minister of Defense of the Kyrgyz Republic"
+        },
+        {
+          "categories": [
+            "military_leader"
+          ],
+          "endDate": "2025-05-22",
+          "id": "ruslan-mukambetov-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2023-10-02",
+          "title": "Chief of the General Staff of the Kyrgyz Republic"
         }
       ],
       "sources": [
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/kyrgyzstan/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ruslan_Mukambetov"
         }
       ],
-      "summary": "",
-      "wikidataId": null
+      "summary": "Ruslan Mustafaevich Mukambetov (Kyrgyz: Руслан Мустафаевич Мукамбетов) is a Kyrgyz general who was the Secretary of the Security Council of Kyrgyzstan since May 22, 2025.",
+      "wikidataId": "Q136817140"
     },
     {
       "aliases": [],
@@ -3951,6 +4754,97 @@
     },
     {
       "aliases": [
+        "Рустенбеков, Жаныш Султанкулович"
+      ],
+      "countryCode": "KGZ",
+      "fullName": "Rustenbekov, Zhanysh Sultankulovich",
+      "id": "rustenbekov-zhanysh-sultankulovich",
+      "party": "Communist Party of the Soviet Union",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2007-01-01",
+          "id": "rustenbekov-zhanysh-sultankulovich-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2005-01-01",
+          "title": "Kyrgyzstan Emergency Situations Minister"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q109485199"
+        }
+      ],
+      "summary": "",
+      "wikidataId": "Q109485199"
+    },
+    {
+      "aliases": [],
+      "countryCode": "KGZ",
+      "fullName": "Sultan Raev",
+      "id": "sultan-raev",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sultan_Raev.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2014-04-04",
+          "id": "sultan-raev-p1",
+          "ministry": "Ministry of Culture, Information and Tourism",
+          "portfolio": "culture",
+          "startDate": "2013-03-07",
+          "title": "Minister of Culture, Information and Tourism"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q13172527"
+        }
+      ],
+      "summary": "Kyrgyz statesman and poet.",
+      "wikidataId": "Q13172527"
+    },
+    {
+      "aliases": [
+        "Суранчиев, Абдылда Шергазиевич"
+      ],
+      "countryCode": "KGZ",
+      "fullName": "Suranchiev, Abdylda Shergazievich",
+      "id": "suranchiev-abdylda-shergazievich",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2014-09-16",
+          "id": "suranchiev-abdylda-shergazievich-p1",
+          "ministry": "Ministry of the Interior",
+          "portfolio": "home_affairs",
+          "startDate": "2013-02-22",
+          "title": "Minister of the Interior"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q109493344"
+        }
+      ],
+      "summary": "",
+      "wikidataId": "Q109493344"
+    },
+    {
+      "aliases": [
         "Taalaibek Baryktabasovich Omuraliev"
       ],
       "countryCode": "KGZ",
@@ -3972,14 +4866,36 @@
         },
         {
           "categories": [
+            "military_leader"
+          ],
+          "endDate": "2021-03-29",
+          "id": "taalaibek-omuraliev-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2020-10-09",
+          "title": "Chief of the General Staff of the Kyrgyz Republic"
+        },
+        {
+          "categories": [
             "minister"
           ],
           "endDate": "2014-04-04",
-          "id": "taalaibek-omuraliev-p2",
+          "id": "taalaibek-omuraliev-p3",
           "ministry": "Ministry of Defense of the Kyrgyz Republic",
           "portfolio": "defence",
           "startDate": "2011-12-26",
           "title": "Minister of Defense of the Kyrgyz Republic"
+        },
+        {
+          "categories": [
+            "military_leader"
+          ],
+          "endDate": "2011-12-01",
+          "id": "taalaibek-omuraliev-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2010-07-01",
+          "title": "Chief of the General Staff of the Kyrgyz Republic"
         }
       ],
       "sources": [
@@ -4234,6 +5150,48 @@
       "wikidataId": "Q115685990"
     },
     {
+      "aliases": [
+        "Жунусов, Ибрагим Коджоназарович"
+      ],
+      "countryCode": "KGZ",
+      "fullName": "Zhunusov, Ibragim Kodzhonazarovich",
+      "id": "zhunusov-ibragim-kodzhonazarovich",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2013-02-26",
+          "id": "zhunusov-ibragim-kodzhonazarovich-p1",
+          "ministry": "Ministry of Culture, Information and Tourism",
+          "portfolio": "culture",
+          "startDate": "2011-12-23",
+          "title": "Minister of Culture, Information and Tourism"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2010-12-01",
+          "id": "zhunusov-ibragim-kodzhonazarovich-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2010-10-10",
+          "title": "Member of the Supreme Council of Kyrgyzstan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q18242160"
+        }
+      ],
+      "summary": "",
+      "wikidataId": "Q18242160"
+    },
+    {
       "aliases": [],
       "countryCode": "KGZ",
       "fullName": "Aibek Dayirbekov",
@@ -4261,6 +5219,52 @@
       ],
       "summary": "Kyrgyz film director, screenwriter and producer.",
       "wikidataId": "Q21663943"
+    },
+    {
+      "aliases": [
+        "Adakhan Kumsanbayevich Madumarov"
+      ],
+      "countryCode": "KGZ",
+      "fullName": "Adakhan Madumarov",
+      "id": "adakhan-madumarov",
+      "party": "Ata-Zhurt",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Adakhan_Madumarov.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2008-05-29",
+          "id": "adakhan-madumarov-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2007-12-24",
+          "title": "Speaker of the Supreme Council of Kyrgyzstan"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2006-01-01",
+          "id": "adakhan-madumarov-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2005-01-01",
+          "title": "Deputy Prime Minister of Kyrgyzstan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q346446"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Adakhan_Madumarov"
+        }
+      ],
+      "summary": "Adakhan Kimsanbayevich Madumarov is a Kyrgyz lawyer, historian, and politician, who serves as the party chairman of United Kyrgyzstan since 2010, and previously served as a member of the Supreme Council of Kyrgyzstan from 1995 to 2005.",
+      "wikidataId": "Q346446"
     },
     {
       "aliases": [
@@ -4309,6 +5313,53 @@
       ],
       "summary": "Asylbek Sharip uulu Jeenbekov is a Kyrgyz politician. He was elected the Speaker of the 5th and 6th Supreme Council of Kyrgyzstan in 2006 and 2011, respectively.",
       "wikidataId": "Q4182022"
+    },
+    {
+      "aliases": [
+        "Baktygul Janybekovna Jeenbaeva"
+      ],
+      "countryCode": "KGZ",
+      "fullName": "Baktygul Jeenbaeva",
+      "id": "baktygul-jeenbaeva",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Baktygul_Jeenbaeva_(sq_cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "central_banker"
+          ],
+          "endDate": "2011-06-01",
+          "id": "baktygul-jeenbaeva-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2010-07-01",
+          "title": "Governor of the National Bank of the Kyrgyz Republic"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "baktygul-jeenbaeva-p2",
+          "ministry": "Ministry of Finance",
+          "portfolio": "finance",
+          "startDate": null,
+          "title": "Minister of Finance",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q63313631"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Baktygul_Jeenbaeva"
+        }
+      ],
+      "summary": "Baktygul Janybekovna Jeenbaeva (born 31 July 1960) is a Kyrgyzstani politician who was the country's Finance Minister from December 2018 until October 2020.",
+      "wikidataId": "Q63313631"
     },
     {
       "aliases": [],
@@ -4397,6 +5448,50 @@
       "wikidataId": "Q11340957"
     },
     {
+      "aliases": [],
+      "countryCode": "KGZ",
+      "fullName": "Melis Turgunbaev",
+      "id": "melis-turgunbaev",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A2%D1%83%D1%80%D0%B3%D1%83%D0%BD%D0%B1%D0%B0%D0%B5%D0%B2.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "central_banker"
+          ],
+          "endDate": "2026-03-01",
+          "id": "melis-turgunbaev-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2024-06-01",
+          "title": "Governor of the National Bank of the Kyrgyz Republic"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2024-01-01",
+          "id": "melis-turgunbaev-p2",
+          "ministry": "Ministry of Natural Resources, Environmental and Technical Supervision",
+          "portfolio": "environment",
+          "startDate": "2023-01-01",
+          "title": "Minister of Natural Resources, Environmental and Technical Supervision"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q120279045"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Melis_Turgunbaev"
+        }
+      ],
+      "summary": "Melis Turgunbaev is a Kyrgyz politician and government official who was the chairman of the National Bank of the Kyrgyz Republic since June 2024.",
+      "wikidataId": "Q120279045"
+    },
+    {
       "aliases": [
         "Talant Mamytow",
         "Talant Turdumamatovich Mamytov"
@@ -4428,6 +5523,17 @@
           "portfolio": null,
           "startDate": "2020-11-14",
           "title": "President of Kyrgyzstan"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2015-10-04",
+          "id": "talant-mamytov-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2010-10-10",
+          "title": "Member of the Supreme Council of Kyrgyzstan"
         }
       ],
       "sources": [
@@ -4473,18 +5579,20 @@
       "wikidataId": null
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Aida Kasymalijewa"
+      ],
       "countryCode": "KGZ",
       "fullName": "Aida Kasymalieva",
       "id": "aida-kasymalieva",
-      "party": null,
-      "photoUrl": null,
+      "party": "Social Democratic Party of Kyrgyzstan",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Aida_Kasymalieva_(2019-10-27).jpg?width=160",
       "positions": [
         {
           "categories": [
             "diplomat"
           ],
-          "endDate": null,
+          "endDate": "2026-12-01",
           "id": "aida-kasymalieva-p1",
           "ministry": null,
           "portfolio": null,
@@ -4496,10 +5604,60 @@
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/kyrgyzstan/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Aida_Kasymalieva"
         }
       ],
-      "summary": "",
-      "wikidataId": null
+      "summary": "Aida Kasymalieva (Kyrgyz: Аида Касымалиева, born 1984) is a Kyrgyz journalist and politician who has been deputy speaker of the Supreme Council since December 2018. She has been an advocate for women's rights in the context of domestic violence, bride kidnapping and child marriages within her country.",
+      "wikidataId": "Q13169503"
+    },
+    {
+      "aliases": [
+        "Baetov Ayaz Batyrkulovich"
+      ],
+      "countryCode": "KGZ",
+      "fullName": "Ayaz Baetov",
+      "id": "ayaz-baetov",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Minjustbaetov.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "diplomat"
+          ],
+          "endDate": null,
+          "id": "ayaz-baetov-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-12-01",
+          "title": "Permanent Representative to the UN, New York"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-01-01",
+          "id": "ayaz-baetov-p2",
+          "ministry": "Ministry of Justice of Kyrgyzstan",
+          "portfolio": "justice",
+          "startDate": "2021-10-13",
+          "title": "Minister of Justice of Kyrgyzstan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/kyrgyzstan/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ayaz_Baetov"
+        }
+      ],
+      "summary": "Ayav Batyrkulovich Baetov is a Kyrgyz lawyer and politician who has been serving as the Minister of Justice of Kyrgyzstan since October 2021 under President Sadyr Japarov. Prior to being appointed as minister, he worked as a professor in the Faculty of Law at various universities.",
+      "wikidataId": "Q110086097"
     },
     {
       "aliases": [],
@@ -4529,6 +5687,147 @@
       ],
       "summary": "",
       "wikidataId": null
+    },
+    {
+      "aliases": [],
+      "countryCode": "KGZ",
+      "fullName": "Aida Salyanova",
+      "id": "aida-salyanova",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2018-02-08",
+          "id": "aida-salyanova-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2015-10-04",
+          "title": "Member of the Supreme Council of Kyrgyzstan"
+        },
+        {
+          "categories": [
+            "judiciary"
+          ],
+          "endDate": "2015-01-22",
+          "id": "aida-salyanova-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2011-04-14",
+          "title": "Prosecutor General of Kyrgyzstan"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2010-01-01",
+          "id": "aida-salyanova-p3",
+          "ministry": "Ministry of Justice of Kyrgyzstan",
+          "portfolio": "justice",
+          "startDate": "2010-01-01",
+          "title": "Minister of Justice of Kyrgyzstan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4406248"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Aida_Salyanova"
+        }
+      ],
+      "summary": "Aida Salyanova (born August 1972) is a deputy of the Jogorku Kenesh, Prosecutor General of Kyrgyzstan (2011-2015), Minister of Justice (2010), and State Counselor of Justice Class 3. She is married and has a son and two daughters.",
+      "wikidataId": "Q4406248"
+    },
+    {
+      "aliases": [],
+      "countryCode": "KGZ",
+      "fullName": "Elvira Surabaldieva",
+      "id": "elvira-surabaldieva",
+      "party": "Ata Meken Socialist Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A1%D1%83%D1%80%D0%B0%D0%B1%D0%B0%D0%BB%D0%B4%D0%B8%D0%B5%D0%B2%D0%B0_%D0%AD_%D0%96.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "elvira-surabaldieva-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2015-01-01",
+          "title": "Member of the Supreme Council of Kyrgyzstan"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2021-02-01",
+          "id": "elvira-surabaldieva-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2020-10-01",
+          "title": "Deputy Prime Minister of Kyrgyzstan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q65499727"
+        }
+      ],
+      "summary": "Kyrgyzstani politician.",
+      "wikidataId": "Q65499727"
+    },
+    {
+      "aliases": [
+        "Igor Vitalyevich Chudinov"
+      ],
+      "countryCode": "KGZ",
+      "fullName": "Igor Chudinov",
+      "id": "igor-chudinov",
+      "party": "Ak Jol",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Igor_Chudinov.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2018-06-14",
+          "id": "igor-chudinov-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2015-10-01",
+          "title": "Member of the Supreme Council of Kyrgyzstan"
+        },
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "2009-10-21",
+          "id": "igor-chudinov-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2007-12-24",
+          "title": "Prime Minister of Kyrgyzstan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q466022"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Igor_Chudinov"
+        }
+      ],
+      "summary": "Igor Vitalyevich Chudinov is a former Prime Minister of Kyrgyzstan. He was appointed to that position on 24 December 2007, following the resignation of Iskenderbek Aidaraliyev.",
+      "wikidataId": "Q466022"
     },
     {
       "aliases": [
@@ -4589,6 +5888,52 @@
       "wikidataId": "Q31451910"
     },
     {
+      "aliases": [
+        "Osmonbek Mambetzhanovich Artykbayev"
+      ],
+      "countryCode": "KGZ",
+      "fullName": "Osmonbek Artykbayev",
+      "id": "osmonbek-artykbayev",
+      "party": "Social Democratic Party of Kyrgyzstan",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2020-01-01",
+          "id": "osmonbek-artykbayev-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2015-01-01",
+          "title": "Member of the Supreme Council of Kyrgyzstan"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2011-01-19",
+          "id": "osmonbek-artykbayev-p2",
+          "ministry": "Ministry of Energy",
+          "portfolio": "energy",
+          "startDate": "2010-04-13",
+          "title": "Minister of Energy"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4070339"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Osmonbek_Artykbayev"
+        }
+      ],
+      "summary": "Osmonbek Mambetzhanovich Artykbayev (born 19 February 1960) is a Kyrgyz politician, and former member of the Supreme Council of Kyrgyzstan.",
+      "wikidataId": "Q4070339"
+    },
+    {
       "aliases": [],
       "countryCode": "KGZ",
       "fullName": "Malik Bekturganov",
@@ -4616,6 +5961,50 @@
       ],
       "summary": "",
       "wikidataId": null
+    },
+    {
+      "aliases": [],
+      "countryCode": "KGZ",
+      "fullName": "Aibek Junushaliev",
+      "id": "aibek-junushaliev",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "local_leader"
+          ],
+          "endDate": null,
+          "id": "aibek-junushaliev-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2023-10-31",
+          "title": "Mayor of Bishkek"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2021-08-26",
+          "id": "aibek-junushaliev-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2021-05-20",
+          "title": "First Deputy Chairman of the Cabinet of Ministers"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q107442836"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Aibek_Junushaliev"
+        }
+      ],
+      "summary": "Aibek Junushaliev is a Kyrgyz politician. He was born in Kegeti in the Chüy District.",
+      "wikidataId": "Q107442836"
     }
   ],
   "trips": [
@@ -7588,8 +8977,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -12813,6 +14202,33 @@
       "type": "multilateral_meeting"
     },
     {
+      "datePrecision": "month",
+      "destination": {
+        "city": "Geneva",
+        "coordinates": [
+          6.15,
+          46.2
+        ],
+        "countryCode": "CHE",
+        "region": "Europe"
+      },
+      "endDate": "2017-05-31",
+      "engagements": [],
+      "eventName": "World Health Assembly",
+      "id": "batyraliev-talantbek-abdullaevich--2017-05-01--CHE",
+      "officialId": "batyraliev-talantbek-abdullaevich",
+      "purpose": "Led or joined their country's delegation to the World Health Assembly (WHA70)",
+      "sources": [
+        {
+          "label": "World Health Organization",
+          "url": "https://apps.who.int/gb/ebwha/pdf_files/WHA70/WHA70_DIV1REV1-en.pdf"
+        }
+      ],
+      "startDate": "2017-05-01",
+      "statusHint": null,
+      "type": "multilateral_meeting"
+    },
+    {
       "datePrecision": "day",
       "destination": {
         "city": "New Delhi",
@@ -15459,7 +16875,7 @@
       "eventName": null,
       "id": "sadyr-japarov--2021-03-11--UZB",
       "officialId": "sadyr-japarov",
-      "purpose": "Official visit.",
+      "purpose": "State visit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -15472,7 +16888,7 @@
       ],
       "startDate": "2021-03-11",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
@@ -16593,8 +18009,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -16718,33 +18134,6 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Astana",
-        "coordinates": [
-          71.433333333,
-          51.133333333
-        ],
-        "countryCode": "KAZ",
-        "region": "Asia"
-      },
-      "endDate": "2023-11-03",
-      "engagements": [],
-      "eventName": "2023 Organization of Turkic States summit",
-      "id": "sadyr-japarov--2023-11-03--KAZ",
-      "officialId": "sadyr-japarov",
-      "purpose": "Attended the 2023 Organization of Turkic States summit",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/2023_Organization_of_Turkic_States_summit"
-        }
-      ],
-      "startDate": "2023-11-03",
-      "statusHint": null,
-      "type": "summit"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
         "city": "Tashkent",
         "coordinates": [
           69.279722222,
@@ -16840,8 +18229,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -17659,8 +19048,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -18157,7 +19546,7 @@
         "countryCode": "KAZ",
         "region": "Asia"
       },
-      "endDate": "2025-06-18",
+      "endDate": "2025-06-17",
       "engagements": [
         "Met President Kasymzhomart Tokayev",
         "Signed agreements"
@@ -18165,8 +19554,12 @@
       "eventName": "Central Asia-China Summit",
       "id": "sadyr-japarov--2025-06-17--KAZ",
       "officialId": "sadyr-japarov",
-      "purpose": "Attended Central Asia-China Summit",
+      "purpose": "Attended the Astana 2nd China–Central Asia Summit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Sadyr_Japarov"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -18843,7 +20236,7 @@
       "eventName": null,
       "id": "sadyr-japarov--2026-05-28--KAZ",
       "officialId": "sadyr-japarov",
-      "purpose": "Attend the summit of the Eurasian Economic Union in Astana.",
+      "purpose": "Attended the summit of the Eurasian Economic Union in Astana.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -18896,7 +20289,7 @@
       },
       "endDate": "2026-09-18",
       "engagements": [
-        "Attend the 1st Korea-Central Asia Summit in Seoul."
+        "Attended the 1st Korea-Central Asia Summit in Seoul."
       ],
       "eventName": null,
       "id": "sadyr-japarov--2026-09-15--KOR",
@@ -18945,55 +20338,115 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Avaza",
+        "city": "Ashgabat",
         "coordinates": [
-          52.966666666,
-          40.016666666
+          58.383333333,
+          37.95
         ],
         "countryCode": "TKM",
+        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2026-10-09",
       "engagements": [],
       "eventName": null,
-      "id": "sadyr-japarov--2026-10-09--TKM",
+      "id": "sadyr-japarov--2026-10-08--TKM",
       "officialId": "sadyr-japarov",
-      "purpose": "Japarov is plan to attend the 2026 CIS summit.",
+      "purpose": "Attended the CIS summit.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Sadyr_Japarov"
         }
       ],
-      "startDate": "2026-10-09",
-      "statusHint": "planned",
+      "startDate": "2026-10-08",
+      "statusHint": null,
       "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Baku",
+        "coordinates": [
+          49.835183333,
+          40.366655555
+        ],
+        "countryCode": "AZE",
+        "precision": "country",
+        "region": "Asia"
+      },
+      "endDate": "2026-10-15",
+      "engagements": [],
+      "eventName": null,
+      "id": "sadyr-japarov--2026-10-14--AZE",
+      "officialId": "sadyr-japarov",
+      "purpose": "Attended the CICA summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Sadyr_Japarov"
+        }
+      ],
+      "startDate": "2026-10-14",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Yerevan",
+        "coordinates": [
+          44.514444444,
+          40.181388888
+        ],
+        "countryCode": "ARM",
+        "precision": "country",
+        "region": "Asia"
+      },
+      "endDate": "2026-10-17",
+      "engagements": [
+        "Attended the 17th meeting of the COP 17 for Biodiversity (CBD)."
+      ],
+      "eventName": null,
+      "id": "sadyr-japarov--2026-10-15--ARM",
+      "officialId": "sadyr-japarov",
+      "purpose": "Official visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Sadyr_Japarov"
+        }
+      ],
+      "startDate": "2026-10-15",
+      "statusHint": null,
+      "type": "conference"
     },
     {
       "datePrecision": "day",
       "destination": {
         "city": "Ankara",
         "coordinates": [
-          32.83869,
-          39.93576
+          32.8597,
+          39.9334
         ],
         "countryCode": "TUR",
+        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2026-10-30",
       "engagements": [],
       "eventName": null,
-      "id": "sadyr-japarov--2026-10-30--TUR",
+      "id": "sadyr-japarov--2026-10-29--TUR",
       "officialId": "sadyr-japarov",
-      "purpose": "Japarov is plan to attend the 13th OTS summit.",
+      "purpose": "Attended the 13th OTS summit.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Sadyr_Japarov"
         }
       ],
-      "startDate": "2026-10-30",
-      "statusHint": "planned",
+      "startDate": "2026-10-29",
+      "statusHint": null,
       "type": "summit"
     },
     {
@@ -19005,6 +20458,7 @@
           55.750555555
         ],
         "countryCode": "RUS",
+        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2026-11-11",
@@ -19012,73 +20466,23 @@
       "eventName": null,
       "id": "sadyr-japarov--2026-11-11--RUS",
       "officialId": "sadyr-japarov",
-      "purpose": "Japarov is plan to attend the 2026 CSTO summit.",
+      "purpose": "Conversation with President of Kyrgyzstan Sadyr Japarov",
       "sources": [
+        {
+          "label": "Kremlin (CC BY 4.0)",
+          "url": "http://en.kremlin.ru/events/president/news/81240"
+        },
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Sadyr_Japarov"
         }
       ],
       "startDate": "2026-11-11",
-      "statusHint": "planned",
+      "statusHint": null,
       "type": "summit"
     },
     {
       "datePrecision": "day",
-      "destination": {
-        "city": "Antalya",
-        "coordinates": [
-          30.69556,
-          36.90812
-        ],
-        "countryCode": "TUR",
-        "region": "Asia"
-      },
-      "endDate": "2026-11-12",
-      "engagements": [],
-      "eventName": null,
-      "id": "sadyr-japarov--2026-11-11--TUR",
-      "officialId": "sadyr-japarov",
-      "purpose": "Japarov is scheduled to attend the 2026 United Nations Climate Change Conference.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Sadyr_Japarov"
-        }
-      ],
-      "startDate": "2026-11-11",
-      "statusHint": "planned",
-      "type": "conference"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
-        "city": "Shenzhen",
-        "coordinates": [
-          114.054444444,
-          22.546666666
-        ],
-        "countryCode": "CHN",
-        "region": "Asia"
-      },
-      "endDate": "2026-11-19",
-      "engagements": [],
-      "eventName": null,
-      "id": "sadyr-japarov--2026-11-18--CHN",
-      "officialId": "sadyr-japarov",
-      "purpose": "Japarov is expected to attend the APEC China 2026.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Sadyr_Japarov"
-        }
-      ],
-      "startDate": "2026-11-18",
-      "statusHint": "planned",
-      "type": "summit"
-    },
-    {
-      "datePrecision": "month",
       "destination": {
         "city": "Saint Petersburg",
         "coordinates": [
@@ -19088,10 +20492,10 @@
         "countryCode": "RUS",
         "region": "Europe"
       },
-      "endDate": "2026-12-31",
+      "endDate": "2026-12-22",
       "engagements": [],
       "eventName": null,
-      "id": "sadyr-japarov--2026-12-01--RUS",
+      "id": "sadyr-japarov--2026-12-21--RUS",
       "officialId": "sadyr-japarov",
       "purpose": "Japarov is plan to attend the EAEU summit and informal CIS summit.",
       "sources": [
@@ -19100,7 +20504,34 @@
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Sadyr_Japarov"
         }
       ],
-      "startDate": "2026-12-01",
+      "startDate": "2026-12-21",
+      "statusHint": "planned",
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Baku",
+        "coordinates": [
+          49.835183333,
+          40.366655555
+        ],
+        "countryCode": "AZE",
+        "region": "Asia"
+      },
+      "endDate": "2027-06-24",
+      "engagements": [],
+      "eventName": null,
+      "id": "sadyr-japarov--2027-06-23--AZE",
+      "officialId": "sadyr-japarov",
+      "purpose": "Japarov is scheduled to attend the 16th OIC summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Sadyr_Japarov"
+        }
+      ],
+      "startDate": "2027-06-23",
       "statusHint": "planned",
       "type": "summit"
     },
@@ -20379,8 +21810,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"

@@ -55,7 +55,7 @@
           "url": "https://en.wikipedia.org/wiki/L%C3%AA_%C4%90%E1%BB%A9c_Anh"
         }
       ],
-      "summary": "Lê Đức Anh was a Vietnamese politician and general who served as the fifth President of Vietnam from 1992 to 1997. He previously led the Vietnamese forces in Cambodia throughout the 1980s.",
+      "summary": "Lê Đức Anh was a Vietnamese general and politician who served as the fifth President of Vietnam from 1992 to 1997. A veteran of the wars against France and the United States, he was deputy commander of the 1975 Ho Chi Minh campaign, served as Chairman of the Saigon-Gia Dinh Military Management Committee at 11:30 on 30/4 to in the afternoon on 1/5/1975 which ended the Vietnam War.",
       "wikidataId": "Q470920"
     },
     {
@@ -1379,7 +1379,7 @@
           "url": "https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_H%E1%BB%AFu_Th%E1%BB%8D"
         }
       ],
-      "summary": "Nguyễn Hữu Thọ was a South Vietnamese politician, revolutionary and Chairman of Provisional Revolutionary Government of the Republic of South Vietnam from 6 June 1969 to 2 July 1976, and the Chairman of the National Assembly of Vietnam from 4 July 1981 to 18 June 1987. Nguyễn Hữu Thọ began his political career in 1949, when he led protests against French colonial rule of Indochina and the patrols of US naval warships off the coast of southern Vietnam.",
+      "summary": "Nguyễn Hữu Thọ was a Vietnamese lawyer and politician. A Saigon lawyer who opposed French rule and the government of Ngô Đình Diệm, he chaired the National Liberation Front of South Vietnam from 1962 and the Advisory Council of the Provisional Revolutionary Government of the Republic of South Vietnam from 1969.",
       "wikidataId": "Q983839"
     },
     {
@@ -1616,7 +1616,7 @@
           "url": "https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_Th%E1%BB%8B_Doan"
         }
       ],
-      "summary": "Madam Nguyễn Thị Doan (born 8 November 1951) is a Vietnamese educator, former legislator, and Vietnamese politician, who was Vice President of Vietnam from 2007 to 2016. Nguyễn Thị Doan is a member of the Central Committee of the Communist Party of Vietnam, and a deputy to the National Assembly of Vietnam for Hà Nam Province.",
+      "summary": "Nguyễn Thị Doan (born 8 November 1951) is a Vietnamese educator, former legislator, and Vietnamese politician, who was Vice President of Vietnam from 2007 to 2016. Nguyễn Thị Doan is a member of the Central Committee of the Communist Party of Vietnam, and a deputy to the National Assembly of Vietnam for Hà Nam Province.",
       "wikidataId": "Q7022967"
     },
     {
@@ -1674,7 +1674,7 @@
           "url": "https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_Thi%E1%BB%87n_Nh%C3%A2n"
         }
       ],
-      "summary": "Nguyễn Thiện Nhân is a Vietnamese economist, engineer, professor and politician. He is currently a member of the National Assembly representing Ho Chi Minh City, where he served as its party secretary (de facto mayor) from 2017 until his retirement in 2020.",
+      "summary": "Nguyễn Thiện Nhân is a Vietnamese economist, engineer, professor and politician. He is formerly a member of the National Assembly representing Ho Chi Minh City, where he served as its party secretary (de facto mayor) from 2017 until his retirement in 2020.",
       "wikidataId": "Q7022980"
     },
     {
@@ -1895,7 +1895,7 @@
       "fullName": "Phạm Gia Túc",
       "id": "pham-gia-tuc",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pham_Gia_Tuc_21112025.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ph%E1%BA%A1m_Gia_T%C3%BAc_20260610_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -1972,7 +1972,7 @@
       "fullName": "Phan Văn Giang",
       "id": "phan-van-giang",
       "party": "Communist Party of Vietnam",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vietnam_Minister_of_National_Defense_Phan_V%C4%83n_Giang_(Phan_Van_Giang)_at_the_Pentagon%2C_USA_on_September_9%2C_2024_(cropped).jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2026_Phan_V%C4%83n_Giang_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -2281,7 +2281,7 @@
       "fullName": "Võ Thị Ánh Xuân",
       "id": "vo-thi-anh-xuan",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/U.S._Secretary_of_Agriculture_Tom_Vilsack_met_Vietnam_Vice_President_Vo_Thi_Anh_Xuan_at_the_St._Regis_Hotel_in_Washington%2C_D.C._on_March_14%2C_2024_-_20.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vo_Thi_Anh_Xuan_in_October_2026_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -2861,9 +2861,13 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q49081097"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/%C4%90%C3%A0o_H%E1%BB%93ng_Lan"
         }
       ],
-      "summary": "Vietnamese politician.",
+      "summary": "Đào Hồng Lan (born 23 July 1971) is a Vietnamese politician and economist. She has been serving as Minister of Health of Vietnam since 2022 and member of the National Assembly since 2021.",
       "wikidataId": "Q49081097"
     },
     {
@@ -2975,7 +2979,7 @@
       "fullName": "Đỗ Đức Duy",
       "id": "o-uc-duy",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Doducduy-17246639124371069545143.jpg?width=160",
+      "photoUrl": null,
       "positions": [
         {
           "categories": [
@@ -3909,7 +3913,7 @@
           "url": "https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_Ch%C3%AD_D%C5%A9ng"
         }
       ],
-      "summary": "Nguyễn Chí Dũng (born 5 August 1960) is a Vietnamese politician currently serving as Deputy Prime Minister in the Government of Vietnam.",
+      "summary": "Nguyễn Chí Dũng (born 5 August 1960) is a Vietnamese politician. He is a former member of the 13th Central Committee of the Communist Party of Vietnam, former member of the Standing Committee of the Government Party Committee, and former Deputy Prime Minister of Vietnam.",
       "wikidataId": "Q10799005"
     },
     {
@@ -6895,45 +6899,47 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Manila",
+        "city": "Lapu-Lapu City",
         "coordinates": [
-          120.977222222,
-          14.595833333
+          123.9488,
+          10.3127
         ],
         "countryCode": "PHL",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2026-05-08",
-      "engagements": [],
-      "eventName": null,
-      "id": "le-minh-hung--2026-05-07--PHL",
+      "engagements": [
+        "Met with Philippine President Bongbong Marcos, Singaporean Prime Minister Lawrence Wong, Lao Prime Minister Sonexay Siphandone, Thai Prime Minister Anutin Charnvirakul, Indonesian…"
+      ],
+      "eventName": "2026 ASEAN Summits",
+      "id": "le-minh-hung--2026-05-06--PHL",
       "officialId": "le-minh-hung",
-      "purpose": "Attended the 48th ASEAN Summit and related meetings in Lapu-Lapu City",
+      "purpose": "Attended the 2026 ASEAN Summits",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_the_Philippines"
+          "url": "https://en.wikipedia.org/wiki/2026_ASEAN_Summits"
         }
       ],
-      "startDate": "2026-05-07",
+      "startDate": "2026-05-06",
       "statusHint": null,
       "type": "summit"
     },
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Moscow",
+        "city": "Kazan",
         "coordinates": [
-          37.6175,
-          55.750555555
+          49.114444444,
+          55.790833333
         ],
         "countryCode": "RUS",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2026-06-18",
-      "engagements": [],
+      "engagements": [
+        "Met with Russian President Vladimir Putin, Tatarstan Head Rustam Minnikhanov, and Russian Direct Investment Fund CEO Kirill Dmitriev."
+      ],
       "eventName": null,
       "id": "le-minh-hung--2026-06-18--RUS",
       "officialId": "le-minh-hung",
@@ -6942,11 +6948,15 @@
         {
           "label": "Kremlin (CC BY 4.0)",
           "url": "http://en.kremlin.ru/events/president/news/80061"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_L%C3%AA_Minh_H%C6%B0ng"
         }
       ],
       "startDate": "2026-06-18",
       "statusHint": null,
-      "type": "other"
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -6961,7 +6971,8 @@
       },
       "endDate": "2026-09-13",
       "engagements": [
-        "Leaders of BRICS partner countries"
+        "Leaders of BRICS partner countries",
+        "Met with Indian Prime Minister Narendra Modi, Russian President Vladimir Putin, Indonesian President Prabowo Subianto, Philippine President Bongbong Marcos, Malaysian Prime Minist…"
       ],
       "eventName": "18th BRICS Summit",
       "id": "le-minh-hung--2026-09-11--IND",
@@ -6980,28 +6991,88 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Miami",
+        "city": "Vientiane",
         "coordinates": [
-          -80.193611111,
-          25.774166666
+          102.63,
+          17.98
         ],
-        "countryCode": "USA",
-        "region": "Americas"
+        "countryCode": "LAO",
+        "region": "Asia"
       },
-      "endDate": "2026-12-15",
-      "engagements": [],
-      "eventName": "2026 G20 Miami summit",
-      "id": "le-minh-hung--2026-12-14--USA",
+      "endDate": "2026-10-09",
+      "engagements": [
+        "Met with Prime Minister Saleumxay Kommasith."
+      ],
+      "eventName": null,
+      "id": "le-minh-hung--2026-10-08--LAO",
       "officialId": "le-minh-hung",
-      "purpose": "Attended the 2026 G20 Miami summit",
+      "purpose": "Official visit.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/2026_G20_Miami_summit"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_L%C3%AA_Minh_H%C6%B0ng"
         }
       ],
-      "startDate": "2026-12-14",
-      "statusHint": "planned",
+      "startDate": "2026-10-08",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Phnom Penh",
+        "coordinates": [
+          104.921027777,
+          11.569583333
+        ],
+        "countryCode": "KHM",
+        "region": "Asia"
+      },
+      "endDate": "2026-10-10",
+      "engagements": [
+        "Met with Prime Minister Hun Manet."
+      ],
+      "eventName": null,
+      "id": "le-minh-hung--2026-10-09--KHM",
+      "officialId": "le-minh-hung",
+      "purpose": "Official visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_L%C3%AA_Minh_H%C6%B0ng"
+        }
+      ],
+      "startDate": "2026-10-09",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Metro Manila",
+        "coordinates": [
+          121,
+          14.583333333
+        ],
+        "countryCode": "PHL",
+        "region": "Asia"
+      },
+      "endDate": "2026-11-17",
+      "engagements": [
+        "Met with Australian Prime Minister Anthony Albanese and IMF Managing Director Kristalina Georgieva."
+      ],
+      "eventName": null,
+      "id": "le-minh-hung--2026-11-14--PHL",
+      "officialId": "le-minh-hung",
+      "purpose": "Attended the 49th ASEAN Summit and related summits.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_L%C3%AA_Minh_H%C6%B0ng"
+        }
+      ],
+      "startDate": "2026-11-14",
+      "statusHint": null,
       "type": "summit"
     },
     {
@@ -8149,8 +8220,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -8594,6 +8665,60 @@
       "type": "summit"
     },
     {
+      "datePrecision": "month",
+      "destination": {
+        "city": "Geneva",
+        "coordinates": [
+          6.15,
+          46.2
+        ],
+        "countryCode": "CHE",
+        "region": "Europe"
+      },
+      "endDate": "2010-05-31",
+      "engagements": [],
+      "eventName": "World Health Assembly",
+      "id": "nguyen-quoc-trieu--2010-05-01--CHE",
+      "officialId": "nguyen-quoc-trieu",
+      "purpose": "Led or joined their country's delegation to the World Health Assembly (WHA63)",
+      "sources": [
+        {
+          "label": "World Health Organization",
+          "url": "https://apps.who.int/gb/ebwha/pdf_files/WHA63/A63_DIV1.pdf"
+        }
+      ],
+      "startDate": "2010-05-01",
+      "statusHint": null,
+      "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "month",
+      "destination": {
+        "city": "Geneva",
+        "coordinates": [
+          6.15,
+          46.2
+        ],
+        "countryCode": "CHE",
+        "region": "Europe"
+      },
+      "endDate": "2011-05-31",
+      "engagements": [],
+      "eventName": "World Health Assembly",
+      "id": "nguyen-quoc-trieu--2011-05-01--CHE",
+      "officialId": "nguyen-quoc-trieu",
+      "purpose": "Led or joined their country's delegation to the World Health Assembly (WHA64)",
+      "sources": [
+        {
+          "label": "World Health Organization",
+          "url": "https://apps.who.int/gb/ebwha/pdf_files/WHA64/A64_DIV1.pdf"
+        }
+      ],
+      "startDate": "2011-05-01",
+      "statusHint": null,
+      "type": "multilateral_meeting"
+    },
+    {
       "datePrecision": "year",
       "destination": {
         "city": "Mexico City",
@@ -8990,6 +9115,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "New York City",
+        "coordinates": [
+          -74.006111111,
+          40.712777777
+        ],
+        "countryCode": "USA",
+        "region": "Americas"
+      },
+      "endDate": "2013-09-27",
+      "engagements": [],
+      "eventName": "UN General Assembly general debate",
+      "id": "nguyen-tan-dung--2013-09-27--USA",
+      "officialId": "nguyen-tan-dung",
+      "purpose": "Addressed the general debate of the sixty-eighth session of the UN General Assembly",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/General_debate_of_the_sixty-eighth_session_of_the_United_Nations_General_Assembly"
+        }
+      ],
+      "startDate": "2013-09-27",
+      "statusHint": null,
+      "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Bandar Seri Begawan",
         "coordinates": [
           114.916666666,
@@ -9243,6 +9395,141 @@
       "startDate": "2014-11-02",
       "statusHint": null,
       "type": "state_visit"
+    },
+    {
+      "datePrecision": "month",
+      "destination": {
+        "city": "Geneva",
+        "coordinates": [
+          6.15,
+          46.2
+        ],
+        "countryCode": "CHE",
+        "region": "Europe"
+      },
+      "endDate": "2013-05-31",
+      "engagements": [],
+      "eventName": "World Health Assembly",
+      "id": "nguyen-thi-kim-tien--2013-05-01--CHE",
+      "officialId": "nguyen-thi-kim-tien",
+      "purpose": "Led or joined their country's delegation to the World Health Assembly (WHA66)",
+      "sources": [
+        {
+          "label": "World Health Organization",
+          "url": "https://apps.who.int/gb/ebwha/pdf_files/WHA66/WHA66_DIV1REV1-en.pdf"
+        }
+      ],
+      "startDate": "2013-05-01",
+      "statusHint": null,
+      "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "month",
+      "destination": {
+        "city": "Geneva",
+        "coordinates": [
+          6.15,
+          46.2
+        ],
+        "countryCode": "CHE",
+        "region": "Europe"
+      },
+      "endDate": "2015-05-31",
+      "engagements": [],
+      "eventName": "World Health Assembly",
+      "id": "nguyen-thi-kim-tien--2015-05-01--CHE",
+      "officialId": "nguyen-thi-kim-tien",
+      "purpose": "Led or joined their country's delegation to the World Health Assembly (WHA68)",
+      "sources": [
+        {
+          "label": "World Health Organization",
+          "url": "https://apps.who.int/gb/ebwha/pdf_files/WHA68/A68_DIV1-en.pdf"
+        }
+      ],
+      "startDate": "2015-05-01",
+      "statusHint": null,
+      "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "month",
+      "destination": {
+        "city": "Geneva",
+        "coordinates": [
+          6.15,
+          46.2
+        ],
+        "countryCode": "CHE",
+        "region": "Europe"
+      },
+      "endDate": "2016-05-31",
+      "engagements": [],
+      "eventName": "World Health Assembly",
+      "id": "nguyen-thi-kim-tien--2016-05-01--CHE",
+      "officialId": "nguyen-thi-kim-tien",
+      "purpose": "Led or joined their country's delegation to the World Health Assembly (WHA69)",
+      "sources": [
+        {
+          "label": "World Health Organization",
+          "url": "https://apps.who.int/gb/ebwha/pdf_files/WHA69/A69_DIV1REV1-en.pdf"
+        }
+      ],
+      "startDate": "2016-05-01",
+      "statusHint": null,
+      "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "month",
+      "destination": {
+        "city": "Geneva",
+        "coordinates": [
+          6.15,
+          46.2
+        ],
+        "countryCode": "CHE",
+        "region": "Europe"
+      },
+      "endDate": "2017-05-31",
+      "engagements": [],
+      "eventName": "World Health Assembly",
+      "id": "nguyen-thi-kim-tien--2017-05-01--CHE",
+      "officialId": "nguyen-thi-kim-tien",
+      "purpose": "Led or joined their country's delegation to the World Health Assembly (WHA70)",
+      "sources": [
+        {
+          "label": "World Health Organization",
+          "url": "https://apps.who.int/gb/ebwha/pdf_files/WHA70/WHA70_DIV1REV1-en.pdf"
+        }
+      ],
+      "startDate": "2017-05-01",
+      "statusHint": null,
+      "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "month",
+      "destination": {
+        "city": "Geneva",
+        "coordinates": [
+          6.15,
+          46.2
+        ],
+        "countryCode": "CHE",
+        "region": "Europe"
+      },
+      "endDate": "2019-05-31",
+      "engagements": [],
+      "eventName": "World Health Assembly",
+      "id": "nguyen-thi-kim-tien--2019-05-01--CHE",
+      "officialId": "nguyen-thi-kim-tien",
+      "purpose": "Led or joined their country's delegation to the World Health Assembly (WHA72)",
+      "sources": [
+        {
+          "label": "World Health Organization",
+          "url": "https://apps.who.int/gb/ebwha/pdf_files/WHA72/A72_DIV1REV1-en.pdf"
+        }
+      ],
+      "startDate": "2019-05-01",
+      "statusHint": null,
+      "type": "multilateral_meeting"
     },
     {
       "datePrecision": "day",
@@ -10448,6 +10735,35 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Paris",
+        "coordinates": [
+          2.352222222,
+          48.856666666
+        ],
+        "countryCode": "FRA",
+        "region": "Europe"
+      },
+      "endDate": "2021-11-05",
+      "engagements": [
+        "Met with Prime Minister Jean Castex."
+      ],
+      "eventName": null,
+      "id": "pham-minh-chinh--2021-11-03--FRA",
+      "officialId": "pham-minh-chinh",
+      "purpose": "Official visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ph%E1%BA%A1m_Minh_Ch%C3%ADnh"
+        }
+      ],
+      "startDate": "2021-11-03",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Tokyo",
         "coordinates": [
           139.691666666,
@@ -10461,7 +10777,7 @@
       "eventName": null,
       "id": "pham-minh-chinh--2021-11-22--JPN",
       "officialId": "pham-minh-chinh",
-      "purpose": "This the first official visit to Japan since he became Prime Minister and he is the first foreign guest hosted by the Japanese Prime Minist…",
+      "purpose": "Chính is the first foreign guest hosted by the Prime Minister Fumio Kishida.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -10470,7 +10786,7 @@
       ],
       "startDate": "2021-11-22",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "other"
     },
     {
       "datePrecision": "day",
@@ -10488,7 +10804,7 @@
       "eventName": "Attended the U.S.-ASEAN Summit.",
       "id": "pham-minh-chinh--2022-05-10--USA",
       "officialId": "pham-minh-chinh",
-      "purpose": "Met with President Joe Biden and Vice President Kamala Harris, along with other ASEAN leaders, at the White House for the ASEAN-US Special…",
+      "purpose": "Met with President Joe Biden and Vice President Kamala Harris, along with other ASEAN leaders, at the White House for the ASEAN–US Special…",
       "sources": [
         {
           "label": "Wikipedia",
@@ -10512,8 +10828,8 @@
       },
       "endDate": "2022-11-13",
       "engagements": [
-        "Prime Minister Chính attended the 40th and 41st ASEAN Summits and the related summits.",
-        "Throughout the sidelines of the summits, the Prime Minister held bilateral meetings with Cambodian Prime Minister Hun Sen, Filipino President, Bongbong Marcos."
+        "Chính attended the 40th and 41st ASEAN Summits and related summits.",
+        "Held bilateral meetings with Cambodian Prime Minister Hun Sen and Filipino President Bongbong Marcos."
       ],
       "eventName": "Seventeenth East Asia Summit",
       "id": "pham-minh-chinh--2022-11-08--KHM",
@@ -10532,6 +10848,178 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Luxembourg",
+        "coordinates": [
+          6.13,
+          49.611388888
+        ],
+        "countryCode": "LUX",
+        "region": "Europe"
+      },
+      "endDate": "2022-12-10",
+      "engagements": [],
+      "eventName": null,
+      "id": "pham-minh-chinh--2022-12-09--LUX",
+      "officialId": "pham-minh-chinh",
+      "purpose": "Official visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ph%E1%BA%A1m_Minh_Ch%C3%ADnh"
+        }
+      ],
+      "startDate": "2022-12-09",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Amsterdam",
+        "coordinates": [
+          4.883333333,
+          52.366666666
+        ],
+        "countryCode": "NLD",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2022-12-13",
+      "engagements": [],
+      "eventName": null,
+      "id": "pham-minh-chinh--2022-12-10--NLD",
+      "officialId": "pham-minh-chinh",
+      "purpose": "Official visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ph%E1%BA%A1m_Minh_Ch%C3%ADnh"
+        }
+      ],
+      "startDate": "2022-12-10",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2022-12-16",
+      "engagements": [
+        "Attended the ASEAN–EU Commemorative Summit marking the 45th anniversary of ASEAN–EU relations."
+      ],
+      "eventName": null,
+      "id": "pham-minh-chinh--2022-12-13--BEL",
+      "officialId": "pham-minh-chinh",
+      "purpose": "Official visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ph%E1%BA%A1m_Minh_Ch%C3%ADnh"
+        }
+      ],
+      "startDate": "2022-12-13",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Vientiane",
+        "coordinates": [
+          102.63,
+          17.98
+        ],
+        "countryCode": "LAO",
+        "region": "Asia"
+      },
+      "endDate": "2023-01-12",
+      "engagements": [
+        "Co-chaired the 45th meeting of the Vietnam–Laos Intergovernmental Committee."
+      ],
+      "eventName": null,
+      "id": "pham-minh-chinh--2023-01-11--LAO",
+      "officialId": "pham-minh-chinh",
+      "purpose": "Official visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ph%E1%BA%A1m_Minh_Ch%C3%ADnh"
+        }
+      ],
+      "startDate": "2023-01-11",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Singapore",
+        "coordinates": [
+          103.8,
+          1.3
+        ],
+        "countryCode": "SGP",
+        "precision": "country",
+        "region": "Asia"
+      },
+      "endDate": "2023-02-10",
+      "engagements": [
+        "The two sides witnessed the exchange of four cooperation documents between the two governments and their respective agencies and businesses."
+      ],
+      "eventName": null,
+      "id": "pham-minh-chinh--2023-02-08--SGP",
+      "officialId": "pham-minh-chinh",
+      "purpose": "Official visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ph%E1%BA%A1m_Minh_Ch%C3%ADnh"
+        }
+      ],
+      "startDate": "2023-02-08",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Bandar Seri Begawan",
+        "coordinates": [
+          114.916666666,
+          4.916666666
+        ],
+        "countryCode": "BRN",
+        "region": "Asia"
+      },
+      "endDate": "2023-02-11",
+      "engagements": [
+        "The two sides witnessed the signing and exchange of the Action Programme implementing the Comprehensive Partnership for 2023–2027 and the exchange of diplomatic notes on the visa…"
+      ],
+      "eventName": null,
+      "id": "pham-minh-chinh--2023-02-10--BRN",
+      "officialId": "pham-minh-chinh",
+      "purpose": "Official visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ph%E1%BA%A1m_Minh_Ch%C3%ADnh"
+        }
+      ],
+      "startDate": "2023-02-10",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Labuan Bajo",
         "coordinates": [
           119.887777777,
@@ -10542,8 +11030,8 @@
       },
       "endDate": "2023-05-11",
       "engagements": [
-        "Prime Minister Chính attended the 42nd ASEAN Summit.",
-        "The Prime Minister also held separate bilateral meetings with Filipino President, Bongbong Marcos."
+        "Attended the 42nd ASEAN Summit.",
+        "Met with Filipino President Bongbong Marcos."
       ],
       "eventName": null,
       "id": "pham-minh-chinh--2023-05-09--IDN",
@@ -10562,7 +11050,7 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Washington, D. C.",
+        "city": "Washington, D.C.",
         "coordinates": [
           -77.036666666,
           38.895
@@ -10572,13 +11060,13 @@
       },
       "endDate": "2023-05-12",
       "engagements": [
-        "At the meeting, the two leaders discussed Vietnam-US bilateral relations as well as regional and international issues.",
-        "He also met with executives from leading American corporations as well as businesses led by Vietnamese-Americans."
+        "During the meeting, the two leaders discussed Vietnam–United States bilateral relations and regional and international issues.",
+        "He also met with executives from leading American corporations as well as businesses led by Vietnamese Americans."
       ],
       "eventName": null,
       "id": "pham-minh-chinh--2023-05-12--USA",
       "officialId": "pham-minh-chinh",
-      "purpose": "Prime Minister Chính had a meeting with US President Joe Biden at the White House.",
+      "purpose": "Met with United States President Joe Biden at the White House.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -10605,7 +11093,7 @@
       "eventName": "49th G7 summit",
       "id": "pham-minh-chinh--2023-05-19--JPN",
       "officialId": "pham-minh-chinh",
-      "purpose": "Chính attended the G7 summit.",
+      "purpose": "Attended the 49th G7 summit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -10629,7 +11117,8 @@
       },
       "endDate": "2023-06-28",
       "engagements": [
-        "By invitation from Premier Li Qiang attended the World Economic Forum."
+        "This was the first official visit to China by a Vietnamese Prime Minister in seven years.",
+        "It was also the first in-person meeting between the two countries' top leaders following China's completion of its new state leadership appointments."
       ],
       "eventName": null,
       "id": "pham-minh-chinh--2023-06-25--CHN",
@@ -10658,8 +11147,8 @@
       },
       "endDate": "2023-09-07",
       "engagements": [
-        "Prime Minister Chính attended the 43rd ASEAN Summit, the Eighteenth East Asia Summit, and other related meetings.",
-        "The Prime Minister also met separately with Filipino President, Bongbong Marcos."
+        "Attended the 43rd ASEAN Summit, the 18th East Asia Summit, and related meetings.",
+        "Met with Filipino President Bongbong Marcos."
       ],
       "eventName": "Eighteenth East Asia Summit",
       "id": "pham-minh-chinh--2023-09-04--IDN",
@@ -10687,11 +11176,14 @@
         "region": "Americas"
       },
       "endDate": "2023-09-20",
-      "engagements": [],
+      "engagements": [
+        "Walsh School of Foreign Service of Georgetown University on Vietnam's foreign policy and Vietnam–United States relations.",
+        "Met with United States government and congressional officials, including Secretary of Commerce Gina Raimondo and Speaker of the House Kevin McCarthy."
+      ],
       "eventName": "UN General Assembly general debate",
       "id": "pham-minh-chinh--2023-09-20--USA",
       "officialId": "pham-minh-chinh",
-      "purpose": "he gave a speech at Walsh School of Foreign Service of Georgetown University on Vietnam's foreign policy and US-Vietnam relations before me…",
+      "purpose": "Delivered a policy speech at the Edmund A.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -10701,6 +11193,316 @@
       "startDate": "2023-09-20",
       "statusHint": null,
       "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Rio de Janeiro",
+        "coordinates": [
+          -43.205555555,
+          -22.911111111
+        ],
+        "countryCode": "BRA",
+        "region": "Americas"
+      },
+      "endDate": "2023-09-26",
+      "engagements": [],
+      "eventName": null,
+      "id": "pham-minh-chinh--2023-09-23--BRA",
+      "officialId": "pham-minh-chinh",
+      "purpose": "Official visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ph%E1%BA%A1m_Minh_Ch%C3%ADnh"
+        }
+      ],
+      "startDate": "2023-09-23",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Ankara",
+        "coordinates": [
+          32.83869,
+          39.93576
+        ],
+        "countryCode": "TUR",
+        "region": "Asia"
+      },
+      "endDate": "2023-11-30",
+      "engagements": [],
+      "eventName": null,
+      "id": "pham-minh-chinh--2023-11-29--TUR",
+      "officialId": "pham-minh-chinh",
+      "purpose": "Official visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ph%E1%BA%A1m_Minh_Ch%C3%ADnh"
+        }
+      ],
+      "startDate": "2023-11-29",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Dubai",
+        "coordinates": [
+          55.309444444,
+          25.269722222
+        ],
+        "countryCode": "ARE",
+        "region": "Asia"
+      },
+      "endDate": "2023-12-03",
+      "engagements": [
+        "Co-chaired the event \"Mobilizing Finance for Vietnam's Climate Change Commitments\" with the Global CEO of Standard Chartered."
+      ],
+      "eventName": null,
+      "id": "pham-minh-chinh--2023-11-30--ARE",
+      "officialId": "pham-minh-chinh",
+      "purpose": "Attended the opening ceremony of the World Climate Action Summit as part of COP28.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ph%E1%BA%A1m_Minh_Ch%C3%ADnh"
+        }
+      ],
+      "startDate": "2023-11-30",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Tokyo",
+        "coordinates": [
+          139.691666666,
+          35.689444444
+        ],
+        "countryCode": "JPN",
+        "region": "Asia"
+      },
+      "endDate": "2023-12-18",
+      "engagements": [
+        "Attended the ASEAN–Japan Commemorative Summit marking the 50th anniversary of ASEAN–Japan relations and conducted bilateral activities in Japan."
+      ],
+      "eventName": null,
+      "id": "pham-minh-chinh--2023-12-16--JPN",
+      "officialId": "pham-minh-chinh",
+      "purpose": "Working visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ph%E1%BA%A1m_Minh_Ch%C3%ADnh"
+        }
+      ],
+      "startDate": "2023-12-16",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Davos",
+        "coordinates": [
+          9.839833333,
+          46.809055555
+        ],
+        "countryCode": "CHE",
+        "region": "Europe"
+      },
+      "endDate": "2024-01-18",
+      "engagements": [
+        "Attended the 54th World Economic Forum Annual Meeting."
+      ],
+      "eventName": null,
+      "id": "pham-minh-chinh--2024-01-16--CHE",
+      "officialId": "pham-minh-chinh",
+      "purpose": "Working visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ph%E1%BA%A1m_Minh_Ch%C3%ADnh"
+        }
+      ],
+      "startDate": "2024-01-16",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Budapest",
+        "coordinates": [
+          19.040833333,
+          47.498333333
+        ],
+        "countryCode": "HUN",
+        "region": "Europe"
+      },
+      "endDate": "2024-01-20",
+      "engagements": [],
+      "eventName": null,
+      "id": "pham-minh-chinh--2024-01-18--HUN",
+      "officialId": "pham-minh-chinh",
+      "purpose": "Official visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ph%E1%BA%A1m_Minh_Ch%C3%ADnh"
+        }
+      ],
+      "startDate": "2024-01-18",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Bucharest",
+        "coordinates": [
+          26.097777777,
+          44.413361111
+        ],
+        "countryCode": "ROU",
+        "region": "Europe"
+      },
+      "endDate": "2024-01-22",
+      "engagements": [],
+      "eventName": null,
+      "id": "pham-minh-chinh--2024-01-20--ROU",
+      "officialId": "pham-minh-chinh",
+      "purpose": "Official visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ph%E1%BA%A1m_Minh_Ch%C3%ADnh"
+        }
+      ],
+      "startDate": "2024-01-20",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Canberra",
+        "coordinates": [
+          149.126944444,
+          -35.293055555
+        ],
+        "countryCode": "AUS",
+        "region": "Oceania"
+      },
+      "endDate": "2024-03-09",
+      "engagements": [
+        "The two sides jointly announced the elevation of bilateral relations to a Comprehensive Strategic Partnership."
+      ],
+      "eventName": null,
+      "id": "pham-minh-chinh--2024-03-07--AUS",
+      "officialId": "pham-minh-chinh",
+      "purpose": "Official visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ph%E1%BA%A1m_Minh_Ch%C3%ADnh"
+        }
+      ],
+      "startDate": "2024-03-07",
+      "statusHint": null,
+      "type": "bilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Wellington",
+        "coordinates": [
+          174.777222222,
+          -41.288888888
+        ],
+        "countryCode": "NZL",
+        "region": "Oceania"
+      },
+      "endDate": "2024-03-11",
+      "engagements": [],
+      "eventName": null,
+      "id": "pham-minh-chinh--2024-03-10--NZL",
+      "officialId": "pham-minh-chinh",
+      "purpose": "Official visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ph%E1%BA%A1m_Minh_Ch%C3%ADnh"
+        }
+      ],
+      "startDate": "2024-03-10",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Dalian",
+        "coordinates": [
+          121.6,
+          38.9
+        ],
+        "countryCode": "CHN",
+        "region": "Asia"
+      },
+      "endDate": "2024-06-27",
+      "engagements": [
+        "Attended the 15th Annual Meeting of the New Champions of the World Economic Forum.",
+        "Held talks and meetings with senior Chinese leaders, worked with several major Chinese economic organisations and corporations, and met with staff members of Vietnamese representa…"
+      ],
+      "eventName": null,
+      "id": "pham-minh-chinh--2024-06-24--CHN",
+      "officialId": "pham-minh-chinh",
+      "purpose": "Working visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ph%E1%BA%A1m_Minh_Ch%C3%ADnh"
+        }
+      ],
+      "startDate": "2024-06-24",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Seoul",
+        "coordinates": [
+          126.99,
+          37.56
+        ],
+        "countryCode": "KOR",
+        "region": "Asia"
+      },
+      "endDate": "2024-07-03",
+      "engagements": [
+        "Met with Prime Minister Han Duck-soo, President Yoon Suk Yeol, and Speaker of the National Assembly Woo Won-shik."
+      ],
+      "eventName": null,
+      "id": "pham-minh-chinh--2024-06-30--KOR",
+      "officialId": "pham-minh-chinh",
+      "purpose": "Official visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ph%E1%BA%A1m_Minh_Ch%C3%ADnh"
+        }
+      ],
+      "startDate": "2024-06-30",
+      "statusHint": null,
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
@@ -10715,12 +11517,13 @@
       },
       "endDate": "2024-08-01",
       "engagements": [
-        "Despite being the de jure head of government, the prime minister is de facto only the third most important political position in Vietnam, behind the General Secretary of the Commu…"
+        "This was the first visit to India by a Vietnamese Prime Minister in ten years and the first prime ministerial-level visit between the two countries since they elevated their relat…",
+        "During the visit, the two sides adopted an Action Programme for implementing the Comprehensive Strategic Partnership for 2024–2028, exchanged a diplomatic note concerning Vietnam'…"
       ],
       "eventName": null,
       "id": "pham-minh-chinh--2024-07-30--IND",
       "officialId": "pham-minh-chinh",
-      "purpose": "Despite being the de jure head of government, the prime minister is de facto only the third most important political position in Vietnam, b…",
+      "purpose": "State visit.",
       "sources": [
         {
           "label": "Ministry of External Affairs, India",
@@ -10748,8 +11551,8 @@
       },
       "endDate": "2024-10-11",
       "engagements": [
-        "Prime Minister Chính attended the 44th and 45th ASEAN Summit, the Nineteenth East Asia Summit, and other related meetings.",
-        "He met separately with Filipino President, Bongbong Marcos."
+        "Attended the 44th and 45th ASEAN Summits and related meetings.",
+        "Met with Filipino President Bongbong Marcos."
       ],
       "eventName": "Nineteenth East Asia Summit",
       "id": "pham-minh-chinh--2024-10-08--LAO",
@@ -10763,7 +11566,7 @@
       ],
       "startDate": "2024-10-08",
       "statusHint": null,
-      "type": "summit"
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
@@ -10799,6 +11602,120 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Abu Dhabi",
+        "coordinates": [
+          54.396944444,
+          24.451111111
+        ],
+        "countryCode": "ARE",
+        "region": "Asia"
+      },
+      "endDate": "2024-10-29",
+      "engagements": [],
+      "eventName": null,
+      "id": "pham-minh-chinh--2024-10-27--ARE",
+      "officialId": "pham-minh-chinh",
+      "purpose": "Official visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ph%E1%BA%A1m_Minh_Ch%C3%ADnh"
+        }
+      ],
+      "startDate": "2024-10-27",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Riyadh",
+        "coordinates": [
+          46.715,
+          24.638333333
+        ],
+        "countryCode": "SAU",
+        "region": "Asia"
+      },
+      "endDate": "2024-10-30",
+      "engagements": [
+        "Attended the 8th Future Investment Initiative."
+      ],
+      "eventName": null,
+      "id": "pham-minh-chinh--2024-10-29--SAU",
+      "officialId": "pham-minh-chinh",
+      "purpose": "Official visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ph%E1%BA%A1m_Minh_Ch%C3%ADnh"
+        }
+      ],
+      "startDate": "2024-10-29",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Doha",
+        "coordinates": [
+          51.529444444,
+          25.286111111
+        ],
+        "countryCode": "QAT",
+        "region": "Asia"
+      },
+      "endDate": "2024-11-01",
+      "engagements": [
+        "This was the first visit by a Vietnamese Prime Minister to Qatar in 15 years."
+      ],
+      "eventName": null,
+      "id": "pham-minh-chinh--2024-10-30--QAT",
+      "officialId": "pham-minh-chinh",
+      "purpose": "Official visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ph%E1%BA%A1m_Minh_Ch%C3%ADnh"
+        }
+      ],
+      "startDate": "2024-10-30",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Yunnan",
+        "coordinates": [
+          102.708888888,
+          25.049444444
+        ],
+        "countryCode": "CHN",
+        "region": "Asia"
+      },
+      "endDate": "2024-11-08",
+      "engagements": [
+        "Attended the 8th Greater Mekong Subregion Summit, the 10th Ayeyawady–Chao Phraya–Mekong Economic Cooperation Strategy Summit, and the 11th Cambodia–Laos–Myanmar–Vietnam Summit."
+      ],
+      "eventName": null,
+      "id": "pham-minh-chinh--2024-11-05--CHN",
+      "officialId": "pham-minh-chinh",
+      "purpose": "Working visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ph%E1%BA%A1m_Minh_Ch%C3%ADnh"
+        }
+      ],
+      "startDate": "2024-11-05",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Rio de Janeiro",
         "coordinates": [
           -43.205555555,
@@ -10808,20 +11725,168 @@
         "region": "Americas"
       },
       "endDate": "2024-11-19",
-      "engagements": [],
+      "engagements": [
+        "Attended the G20 Summit."
+      ],
       "eventName": "2024 G20 Rio de Janeiro summit",
       "id": "pham-minh-chinh--2024-11-16--BRA",
       "officialId": "pham-minh-chinh",
-      "purpose": "Attended the 2024 G20 Rio de Janeiro summit",
+      "purpose": "Working visit.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/2024_G20_Rio_de_Janeiro_summit"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ph%E1%BA%A1m_Minh_Ch%C3%ADnh"
         }
       ],
       "startDate": "2024-11-16",
       "statusHint": null,
       "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Santo Domingo",
+        "coordinates": [
+          -69.936111111,
+          18.4625
+        ],
+        "countryCode": "DOM",
+        "region": "Americas"
+      },
+      "endDate": "2024-11-21",
+      "engagements": [
+        "This was the first visit by a Vietnamese leader to the Dominican Republic since the two countries established diplomatic relations in 2005."
+      ],
+      "eventName": null,
+      "id": "pham-minh-chinh--2024-11-19--DOM",
+      "officialId": "pham-minh-chinh",
+      "purpose": "Official visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ph%E1%BA%A1m_Minh_Ch%C3%ADnh"
+        }
+      ],
+      "startDate": "2024-11-19",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Vientiane",
+        "coordinates": [
+          102.63,
+          17.98
+        ],
+        "countryCode": "LAO",
+        "region": "Asia"
+      },
+      "endDate": "2025-01-10",
+      "engagements": [
+        "Co-chaired the 47th meeting of the Vietnam–Laos Intergovernmental Committee."
+      ],
+      "eventName": null,
+      "id": "pham-minh-chinh--2025-01-09--LAO",
+      "officialId": "pham-minh-chinh",
+      "purpose": "Working visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ph%E1%BA%A1m_Minh_Ch%C3%ADnh"
+        }
+      ],
+      "startDate": "2025-01-09",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Warsaw",
+        "coordinates": [
+          21.011111111,
+          52.23
+        ],
+        "countryCode": "POL",
+        "region": "Europe"
+      },
+      "endDate": "2025-01-18",
+      "engagements": [
+        "Held talks with Prime Minister Donald Tusk and met with other senior officials.",
+        "Following the talks, Vietnam decided to grant short-term visa exemptions to Polish citizens, while Poland affirmed that it would soon ratify the Vietnam–EU Investment Protection A…"
+      ],
+      "eventName": null,
+      "id": "pham-minh-chinh--2025-01-15--POL",
+      "officialId": "pham-minh-chinh",
+      "purpose": "Official visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ph%E1%BA%A1m_Minh_Ch%C3%ADnh"
+        }
+      ],
+      "startDate": "2025-01-15",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Prague",
+        "coordinates": [
+          14.421388888,
+          50.0875
+        ],
+        "countryCode": "CZE",
+        "region": "Europe"
+      },
+      "endDate": "2025-01-20",
+      "engagements": [
+        "This was the first official visit by a Vietnamese Prime Minister to the Czech Republic in six years."
+      ],
+      "eventName": null,
+      "id": "pham-minh-chinh--2025-01-18--CZE",
+      "officialId": "pham-minh-chinh",
+      "purpose": "Official visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ph%E1%BA%A1m_Minh_Ch%C3%ADnh"
+        }
+      ],
+      "startDate": "2025-01-18",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Davos",
+        "coordinates": [
+          9.839833333,
+          46.809055555
+        ],
+        "countryCode": "CHE",
+        "region": "Europe"
+      },
+      "endDate": "2025-01-23",
+      "engagements": [
+        "Attended the 55th Annual Meeting of the World Economic Forum (WEF Davos 55)."
+      ],
+      "eventName": null,
+      "id": "pham-minh-chinh--2025-01-20--CHE",
+      "officialId": "pham-minh-chinh",
+      "purpose": "Working visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ph%E1%BA%A1m_Minh_Ch%C3%ADnh"
+        }
+      ],
+      "startDate": "2025-01-20",
+      "statusHint": null,
+      "type": "conference"
     },
     {
       "datePrecision": "day",
@@ -10839,7 +11904,7 @@
       "eventName": "2025 ASEAN Summits",
       "id": "pham-minh-chinh--2025-05-25--MYS",
       "officialId": "pham-minh-chinh",
-      "purpose": "Prime Minister Chính attended the 46th ASEAN Summit at the Kuala Lumpur Convention Centre on May 26–27.",
+      "purpose": "Prime Minister Chinh attended the 46th ASEAN Summit at the Kuala Lumpur Convention Centre on 26–27 May.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -10849,6 +11914,93 @@
       "startDate": "2025-05-25",
       "statusHint": null,
       "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Tallinn",
+        "coordinates": [
+          24.745,
+          59.437222222
+        ],
+        "countryCode": "EST",
+        "region": "Europe"
+      },
+      "endDate": "2025-06-07",
+      "engagements": [
+        "This was the first visit by a Vietnamese Prime Minister to Estonia since the two countries established diplomatic relations in 1992."
+      ],
+      "eventName": null,
+      "id": "pham-minh-chinh--2025-06-05--EST",
+      "officialId": "pham-minh-chinh",
+      "purpose": "Official visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ph%E1%BA%A1m_Minh_Ch%C3%ADnh"
+        }
+      ],
+      "startDate": "2025-06-05",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Nice",
+        "coordinates": [
+          7.268333333,
+          43.701944444
+        ],
+        "countryCode": "FRA",
+        "region": "Europe"
+      },
+      "endDate": "2025-06-11",
+      "engagements": [
+        "Attended the third United Nations Ocean Conference and related bilateral activities in France."
+      ],
+      "eventName": null,
+      "id": "pham-minh-chinh--2025-06-07--FRA",
+      "officialId": "pham-minh-chinh",
+      "purpose": "Working visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ph%E1%BA%A1m_Minh_Ch%C3%ADnh"
+        }
+      ],
+      "startDate": "2025-06-07",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Stockholm",
+        "coordinates": [
+          18.068611111,
+          59.329444444
+        ],
+        "countryCode": "SWE",
+        "region": "Europe"
+      },
+      "endDate": "2025-06-14",
+      "engagements": [
+        "This was the first visit by a Vietnamese Prime Minister to Sweden in six years."
+      ],
+      "eventName": null,
+      "id": "pham-minh-chinh--2025-06-12--SWE",
+      "officialId": "pham-minh-chinh",
+      "purpose": "Official visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ph%E1%BA%A1m_Minh_Ch%C3%ADnh"
+        }
+      ],
+      "startDate": "2025-06-12",
+      "statusHint": null,
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
@@ -10919,7 +12071,7 @@
       },
       "endDate": "2025-09-01",
       "engagements": [
-        "Attended SCO Summit."
+        "Attended the 2025 Shanghai Cooperation Organisation summit."
       ],
       "eventName": "Meeting with Prime Minister of Vietnam Pham Minh Chinh",
       "id": "pham-minh-chinh--2025-09-01--CHN",
@@ -10955,7 +12107,7 @@
       "eventName": null,
       "id": "pham-minh-chinh--2025-10-25--MYS",
       "officialId": "pham-minh-chinh",
-      "purpose": "Prime Minister Chính attended the 47th ASEAN Summit and related summits at the Kuala Lumpur Convention Centre.",
+      "purpose": "Attended the 47th ASEAN Summit and related summits at the Kuala Lumpur Convention Centre.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -10969,6 +12121,65 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Kuwait City",
+        "coordinates": [
+          47.98,
+          29.375
+        ],
+        "countryCode": "KWT",
+        "region": "Asia"
+      },
+      "endDate": "2025-11-18",
+      "engagements": [
+        "This was the first visit by a Vietnamese Prime Minister to Kuwait in 16 years."
+      ],
+      "eventName": null,
+      "id": "pham-minh-chinh--2025-11-16--KWT",
+      "officialId": "pham-minh-chinh",
+      "purpose": "Official visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ph%E1%BA%A1m_Minh_Ch%C3%ADnh"
+        }
+      ],
+      "startDate": "2025-11-16",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Algiers",
+        "coordinates": [
+          3.058611111,
+          36.776388888
+        ],
+        "countryCode": "DZA",
+        "region": "Africa"
+      },
+      "endDate": "2025-11-20",
+      "engagements": [
+        "Attended the Vietnam–Algeria Economic Forum and related meetings, and met with President Abdelmadjid Tebboune, Algerian Prime Minister Sifi Ghrieb, and other senior leaders.",
+        "The two sides also adopted a joint statement upgrading bilateral relations to a strategic partnership."
+      ],
+      "eventName": null,
+      "id": "pham-minh-chinh--2025-11-18--DZA",
+      "officialId": "pham-minh-chinh",
+      "purpose": "Official visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ph%E1%BA%A1m_Minh_Ch%C3%ADnh"
+        }
+      ],
+      "startDate": "2025-11-18",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Johannesburg",
         "coordinates": [
           28.041638888,
@@ -10977,21 +12188,52 @@
         "countryCode": "ZAF",
         "region": "Africa"
       },
-      "endDate": "2025-11-23",
-      "engagements": [],
+      "endDate": "2025-11-24",
+      "engagements": [
+        "Attended the G20 Summit."
+      ],
       "eventName": "2025 G20 Johannesburg summit",
-      "id": "pham-minh-chinh--2025-11-22--ZAF",
+      "id": "pham-minh-chinh--2025-11-21--ZAF",
       "officialId": "pham-minh-chinh",
-      "purpose": "Attended the 2025 G20 Johannesburg summit",
+      "purpose": "Working visit.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/2025_G20_Johannesburg_summit"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ph%E1%BA%A1m_Minh_Ch%C3%ADnh"
         }
       ],
-      "startDate": "2025-11-22",
+      "startDate": "2025-11-21",
       "statusHint": null,
       "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Vientiane",
+        "coordinates": [
+          102.63,
+          17.98
+        ],
+        "countryCode": "LAO",
+        "region": "Asia"
+      },
+      "endDate": "2025-12-03",
+      "engagements": [
+        "Attended the meeting between the Politburos of Vietnam and Laos and co-chaired the 48th meeting of the Vietnam–Laos Intergovernmental Committee."
+      ],
+      "eventName": null,
+      "id": "pham-minh-chinh--2025-12-02--LAO",
+      "officialId": "pham-minh-chinh",
+      "purpose": "Working visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ph%E1%BA%A1m_Minh_Ch%C3%ADnh"
+        }
+      ],
+      "startDate": "2025-12-02",
+      "statusHint": null,
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
@@ -11002,11 +12244,12 @@
           55.750555555
         ],
         "countryCode": "RUS",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2026-03-25",
-      "engagements": [],
+      "engagements": [
+        "Visited and held working sessions at leading Russian economic, scientific research, and educational institutions; attended the Vietnam–Russia Business Forum; and met with leading…"
+      ],
       "eventName": "Meeting with Prime Minister of Vietnam Pham Minh Chinh",
       "id": "pham-minh-chinh--2026-03-25--RUS",
       "officialId": "pham-minh-chinh",
@@ -11015,6 +12258,10 @@
         {
           "label": "Kremlin (CC BY 4.0)",
           "url": "http://en.kremlin.ru/events/president/news/79410"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ph%E1%BA%A1m_Minh_Ch%C3%ADnh"
         }
       ],
       "startDate": "2026-03-25",
@@ -11414,7 +12661,7 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "New York",
+        "city": "New York City",
         "coordinates": [
           -74.006111111,
           40.712777777
@@ -11493,7 +12740,7 @@
         "Signed agreements"
       ],
       "eventName": null,
-      "id": "to-lam--2024-10-02--IRL",
+      "id": "to-lam--2024-10-01--IRL",
       "officialId": "to-lam",
       "purpose": "State visit.",
       "sources": [
@@ -11506,7 +12753,7 @@
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2024-10-02",
+      "startDate": "2024-10-01",
       "statusHint": null,
       "type": "state_visit"
     },
@@ -11527,7 +12774,7 @@
         "Met President Emmanuel Macron"
       ],
       "eventName": "Organisation Internationale de la Francophonie (OIF) Summit",
-      "id": "to-lam--2024-10-06--FRA",
+      "id": "to-lam--2024-10-03--FRA",
       "officialId": "to-lam",
       "purpose": "Official visit.",
       "sources": [
@@ -11540,7 +12787,7 @@
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2024-10-06",
+      "startDate": "2024-10-03",
       "statusHint": null,
       "type": "summit"
     },
@@ -11582,7 +12829,7 @@
         "countryCode": "IDN",
         "region": "Asia"
       },
-      "endDate": "2025-03-09",
+      "endDate": "2025-03-11",
       "engagements": [],
       "eventName": null,
       "id": "to-lam--2025-03-09--IDN",
@@ -11601,18 +12848,19 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Central Area",
+        "city": "Singapore",
         "coordinates": [
-          103.85194444,
-          1.28777778
+          103.8,
+          1.3
         ],
         "countryCode": "SGP",
+        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2025-03-13",
       "engagements": [],
       "eventName": null,
-      "id": "to-lam--2025-03-13--SGP",
+      "id": "to-lam--2025-03-11--SGP",
       "officialId": "to-lam",
       "purpose": "Official visit.",
       "sources": [
@@ -11621,7 +12869,7 @@
           "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_T%C3%B4_L%C3%A2m"
         }
       ],
-      "startDate": "2025-03-13",
+      "startDate": "2025-03-11",
       "statusHint": null,
       "type": "official_visit"
     },
@@ -11642,7 +12890,7 @@
         "Attended the Astana Victory Day Parade on Kazakh Eli Square."
       ],
       "eventName": null,
-      "id": "to-lam--2025-05-06--KAZ",
+      "id": "to-lam--2025-05-05--KAZ",
       "officialId": "to-lam",
       "purpose": "State visit.",
       "sources": [
@@ -11651,7 +12899,7 @@
           "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_T%C3%B4_L%C3%A2m"
         }
       ],
-      "startDate": "2025-05-06",
+      "startDate": "2025-05-05",
       "statusHint": null,
       "type": "state_visit"
     },
@@ -11917,7 +13165,7 @@
         "countryCode": "LAO",
         "region": "Asia"
       },
-      "endDate": "2026-02-05",
+      "endDate": "2026-02-06",
       "engagements": [],
       "eventName": null,
       "id": "to-lam--2026-02-05--LAO",
@@ -12108,12 +13356,13 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Central Area",
+        "city": "Singapore",
         "coordinates": [
-          103.85194444,
-          1.28777778
+          103.8,
+          1.3
         ],
         "countryCode": "SGP",
+        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2026-05-31",
@@ -12164,15 +13413,15 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Canberra",
+        "city": "Sydney",
         "coordinates": [
-          149.126944444,
-          -35.293055555
+          151.21,
+          -33.867777777
         ],
         "countryCode": "AUS",
         "region": "Oceania"
       },
-      "endDate": "2026-08-14",
+      "endDate": "2026-08-12",
       "engagements": [],
       "eventName": null,
       "id": "to-lam--2026-08-09--AUS",
@@ -12191,10 +13440,10 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Wellington",
+        "city": "Auckland",
         "coordinates": [
-          174.777222222,
-          -41.288888888
+          174.765277777,
+          -36.849166666
         ],
         "countryCode": "NZL",
         "region": "Oceania"
@@ -12202,7 +13451,7 @@
       "endDate": "2026-08-14",
       "engagements": [],
       "eventName": null,
-      "id": "to-lam--2026-08-09--NZL",
+      "id": "to-lam--2026-08-12--NZL",
       "officialId": "to-lam",
       "purpose": "State visit.",
       "sources": [
@@ -12211,38 +13460,9 @@
           "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_T%C3%B4_L%C3%A2m"
         }
       ],
-      "startDate": "2026-08-09",
+      "startDate": "2026-08-12",
       "statusHint": null,
       "type": "state_visit"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
-        "city": "Paris",
-        "coordinates": [
-          2.352222222,
-          48.856666666
-        ],
-        "countryCode": "FRA",
-        "region": "Europe"
-      },
-      "endDate": "2026-09-12",
-      "engagements": [
-        "Attended the International Space Summit."
-      ],
-      "eventName": null,
-      "id": "to-lam--2026-09-07--FRA",
-      "officialId": "to-lam",
-      "purpose": "Official visit.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_T%C3%B4_L%C3%A2m"
-        }
-      ],
-      "startDate": "2026-09-07",
-      "statusHint": null,
-      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -12255,7 +13475,7 @@
         "countryCode": "RUS",
         "region": "Europe"
       },
-      "endDate": "2026-09-12",
+      "endDate": "2026-09-09",
       "engagements": [],
       "eventName": null,
       "id": "to-lam--2026-09-07--RUS",
@@ -12274,29 +13494,31 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Ottawa",
+        "city": "Paris",
         "coordinates": [
-          -75.695,
-          45.424722222
+          2.352222222,
+          48.856666666
         ],
-        "countryCode": "CAN",
-        "region": "Americas"
+        "countryCode": "FRA",
+        "region": "Europe"
       },
-      "endDate": "2026-09-25",
-      "engagements": [],
+      "endDate": "2026-09-11",
+      "engagements": [
+        "Attended the International Space Summit."
+      ],
       "eventName": null,
-      "id": "to-lam--2026-09-20--CAN",
+      "id": "to-lam--2026-09-10--FRA",
       "officialId": "to-lam",
-      "purpose": "State visit.",
+      "purpose": "Official visit.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_T%C3%B4_L%C3%A2m"
         }
       ],
-      "startDate": "2026-09-20",
+      "startDate": "2026-09-10",
       "statusHint": null,
-      "type": "state_visit"
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -12309,7 +13531,7 @@
         "countryCode": "USA",
         "region": "Americas"
       },
-      "endDate": "2026-09-25",
+      "endDate": "2026-09-23",
       "engagements": [
         "Attended the United Nations General Assembly’s high-level debate."
       ],
@@ -12328,31 +13550,31 @@
       "type": "conference"
     },
     {
-      "datePrecision": "month",
+      "datePrecision": "day",
       "destination": {
-        "city": "Brussels",
+        "city": "Ottawa",
         "coordinates": [
-          4.3525,
-          50.846666666
+          -75.695,
+          45.424722222
         ],
-        "countryCode": "BEL",
-        "region": "Europe"
+        "countryCode": "CAN",
+        "region": "Americas"
       },
-      "endDate": "2026-10-31",
+      "endDate": "2026-09-25",
       "engagements": [],
       "eventName": null,
-      "id": "to-lam--2026-10-01--BEL",
+      "id": "to-lam--2026-09-23--CAN",
       "officialId": "to-lam",
-      "purpose": "Meet EU leaders.",
+      "purpose": "State visit.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_T%C3%B4_L%C3%A2m"
         }
       ],
-      "startDate": "2026-10-01",
+      "startDate": "2026-09-23",
       "statusHint": null,
-      "type": "other"
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
@@ -12363,7 +13585,6 @@
           55.676111111
         ],
         "countryCode": "DNK",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2026-10-21",
@@ -12371,16 +13592,101 @@
       "eventName": null,
       "id": "to-lam--2026-10-19--DNK",
       "officialId": "to-lam",
-      "purpose": "Visit to Denmark",
+      "purpose": "State visit.",
       "sources": [
         {
           "label": "Danish Royal House",
           "url": "https://www.kongehuset.dk/monarkiet-i-danmark/stats-og-officielle-besog"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_T%C3%B4_L%C3%A2m"
         }
       ],
       "startDate": "2026-10-19",
-      "statusHint": "planned",
+      "statusHint": null,
       "type": "state_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2026-10-24",
+      "engagements": [],
+      "eventName": null,
+      "id": "to-lam--2026-10-21--BEL",
+      "officialId": "to-lam",
+      "purpose": "State visit & meet EU leaders.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_T%C3%B4_L%C3%A2m"
+        }
+      ],
+      "startDate": "2026-10-21",
+      "statusHint": null,
+      "type": "state_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Tokyo",
+        "coordinates": [
+          139.691666666,
+          35.689444444
+        ],
+        "countryCode": "JPN",
+        "region": "Asia"
+      },
+      "endDate": "2026-11-11",
+      "engagements": [],
+      "eventName": null,
+      "id": "to-lam--2026-11-08--JPN",
+      "officialId": "to-lam",
+      "purpose": "Official visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_T%C3%B4_L%C3%A2m"
+        }
+      ],
+      "startDate": "2026-11-08",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Phnom Penh",
+        "coordinates": [
+          104.921027777,
+          11.569583333
+        ],
+        "countryCode": "KHM",
+        "region": "Asia"
+      },
+      "endDate": "2026-11-17",
+      "engagements": [],
+      "eventName": null,
+      "id": "to-lam--2026-11-14--KHM",
+      "officialId": "to-lam",
+      "purpose": "Attended 20th Francophonie summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_T%C3%B4_L%C3%A2m"
+        }
+      ],
+      "startDate": "2026-11-14",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -12393,19 +13699,46 @@
         "countryCode": "CHN",
         "region": "Asia"
       },
-      "endDate": "2026-11-19",
+      "endDate": "2026-11-20",
       "engagements": [],
       "eventName": "APEC China 2026",
-      "id": "to-lam--2026-11-18--CHN",
+      "id": "to-lam--2026-11-17--CHN",
       "officialId": "to-lam",
-      "purpose": "Attended the APEC China 2026",
+      "purpose": "Attended the APEC China 2026.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/APEC_China_2026"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_T%C3%B4_L%C3%A2m"
         }
       ],
-      "startDate": "2026-11-18",
+      "startDate": "2026-11-17",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Miami",
+        "coordinates": [
+          -80.193611111,
+          25.774166666
+        ],
+        "countryCode": "USA",
+        "region": "Americas"
+      },
+      "endDate": "2026-12-15",
+      "engagements": [],
+      "eventName": "2026 G20 Miami summit",
+      "id": "to-lam--2026-12-14--USA",
+      "officialId": "to-lam",
+      "purpose": "Attended the 2026 G20 Miami summit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_G20_Miami_summit"
+        }
+      ],
+      "startDate": "2026-12-14",
       "statusHint": "planned",
       "type": "summit"
     },
@@ -12981,6 +14314,33 @@
       "startDate": "2018-08-25",
       "statusHint": null,
       "type": "official_visit"
+    },
+    {
+      "datePrecision": "month",
+      "destination": {
+        "city": "Geneva",
+        "coordinates": [
+          6.15,
+          46.2
+        ],
+        "countryCode": "CHE",
+        "region": "Europe"
+      },
+      "endDate": "2003-05-31",
+      "engagements": [],
+      "eventName": "World Health Assembly",
+      "id": "tran-thi-trung-chien--2003-05-01--CHE",
+      "officialId": "tran-thi-trung-chien",
+      "purpose": "Led or joined their country's delegation to the World Health Assembly (WHA56)",
+      "sources": [
+        {
+          "label": "World Health Organization",
+          "url": "https://apps.who.int/gb/ebwha/pdf_files/WHA56/a56d1r1.pdf"
+        }
+      ],
+      "startDate": "2003-05-01",
+      "statusHint": null,
+      "type": "multilateral_meeting"
     },
     {
       "datePrecision": "day",
@@ -13736,8 +15096,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",

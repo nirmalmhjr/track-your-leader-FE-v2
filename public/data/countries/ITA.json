@@ -248,7 +248,7 @@
           "url": "https://en.wikipedia.org/wiki/Victor_Emmanuel_III"
         }
       ],
-      "summary": "Victor Emmanuel III was King of Italy from 29 July 1900 until his abdication on 9 May 1946. A member of the House of Savoy, he also reigned as Emperor of Ethiopia from 1936 to 1941 and King of the Albanians from 1939 to 1943, following the Italian invasions of Ethiopia and Albania.",
+      "summary": "Victor Emmanuel III was King of Italy from 29 July 1900 until his abdication on 9 May 1946. A member of the House of Savoy, he was also King-Emperor of Italian East Africa from 1936 to 1941 following the Second Italo-Ethiopian War and King of the Albanians from 1939 to 1943 following the Italian invasion of Albania.",
       "wikidataId": "Q150642"
     },
     {
@@ -5587,7 +5587,7 @@
       "fullName": "Giovanni Marongiu",
       "id": "giovanni-marongiu",
       "party": "Christian Democracy",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giulio_Andreotti%2C_ca_1979.jpg?width=160",
+      "photoUrl": null,
       "positions": [
         {
           "categories": [
@@ -7204,7 +7204,7 @@
           "url": "https://en.wikipedia.org/wiki/Luigi_Scotti"
         }
       ],
-      "summary": "Luigi Scotti (born 14 January 1932) is an Italian former magistrate, politician and jurist. Between 6 February 2008 and 8 May 2008 he was minister of justice in Romano Prodi's government.",
+      "summary": "Luigi Scotti (born 14 January 1932) is an Italian former magistrate, politician and jurist. Between 6 February 2008 and 8 May 2008, he was minister of justice in Romano Prodi's government.",
       "wikidataId": "Q1074349"
     },
     {
@@ -8524,7 +8524,7 @@
           "url": "https://en.wikipedia.org/wiki/Raffaele_de_Courten"
         }
       ],
-      "summary": "Raffaele de Courten (Milan, 23 September 1888 – Frascati, 23 August 1978) was an Italian admiral. He was the last Chief of Staff of the Italian Regia Marina (\"Royal Navy\").",
+      "summary": "Raffaele de Courten (23 September 1888 in Milan – 23 August 1978 in Frascati) was an Italian admiral. He was the last Chief of Staff of the Italian Regia Marina (\"Royal Navy\").",
       "wikidataId": "Q1378662"
     },
     {
@@ -9247,6 +9247,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "VAT",
           "endDate": "2013-10-15",
           "id": "tarcisio-bertone-p1",
           "ministry": null,
@@ -9264,6 +9265,17 @@
           "portfolio": null,
           "startDate": "2002-12-10",
           "title": "Archbishop of Genoa"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "1995-06-13",
+          "id": "tarcisio-bertone-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1991-06-04",
+          "title": "Roman Catholic Archbishop of Vercelli"
         }
       ],
       "sources": [
@@ -9861,6 +9873,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "VAT",
           "endDate": "1969-04-30",
           "id": "amleto-giovanni-cicognani-p2",
           "ministry": null,
@@ -10040,6 +10053,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "VAT",
           "endDate": null,
           "id": "angelo-dell-acqua-p2",
           "ministry": null,
@@ -10098,6 +10112,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "VAT",
           "endDate": "2006-09-15",
           "id": "angelo-sodano-p3",
           "ministry": null,
@@ -10109,6 +10124,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "VAT",
           "endDate": "1990-12-01",
           "id": "angelo-sodano-p4",
           "ministry": null,
@@ -10433,6 +10449,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "VAT",
           "endDate": "2002-10-01",
           "id": "francis-arinze-p2",
           "ministry": null,
@@ -10542,24 +10559,25 @@
           "id": "giovanni-battista-re-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2020-01-18",
-          "title": "Cardinal-bishop of Ostia"
-        },
-        {
-          "categories": [
-            "senior_official"
-          ],
-          "endDate": "2020-01-18",
-          "id": "giovanni-battista-re-p2",
-          "ministry": null,
-          "portfolio": null,
           "startDate": "2002-10-01",
           "title": "Cardinal-bishop of Sabina-Poggio Mirteto"
         },
         {
           "categories": [
+            "senior_official"
+          ],
+          "endDate": "2026-10-08",
+          "id": "giovanni-battista-re-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2020-01-18",
+          "title": "Cardinal-bishop of Ostia"
+        },
+        {
+          "categories": [
             "regional_leader"
           ],
+          "countryCode": "VAT",
           "endDate": "2010-06-30",
           "id": "giovanni-battista-re-p3",
           "ministry": null,
@@ -10571,6 +10589,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "VAT",
           "endDate": null,
           "id": "giovanni-battista-re-p4",
           "ministry": null,
@@ -10590,7 +10609,7 @@
           "url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Re"
         }
       ],
-      "summary": "Giovanni Battista Re (born 30 January 1934) is an Italian Catholic prelate who has served as Dean of the College of Cardinals since 2020. He was made a cardinal in 2001 and served as prefect of the Congregation for Bishops from 2000 to 2010.",
+      "summary": "Giovanni Battista Re (born 30 January 1934) is an Italian Catholic prelate who served as Dean of the College of Cardinals from 2020 until 2026. He was made a cardinal in 2001 and served as prefect of the Congregation for Bishops from 2000 to 2010.",
       "wikidataId": "Q44842"
     },
     {
@@ -10618,6 +10637,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "VAT",
           "endDate": null,
           "id": "giovanni-benelli-p2",
           "ministry": null,
@@ -11098,17 +11118,6 @@
           ],
           "endDate": null,
           "id": "maurizio-massari-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2021-07-19",
-          "title": "Permanent representative of Italy to the United Nations"
-        },
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": null,
-          "id": "maurizio-massari-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "2026-10-05",
@@ -22233,7 +22242,7 @@
           "url": "https://en.wikipedia.org/wiki/Ennio_Zelioli-Lanzini"
         }
       ],
-      "summary": "Ennio Zelioli Lanzini (8 February 1899 – 8 February 1976) was an Italian politician that become President of the Senate in 1967.",
+      "summary": "Ennio Zelioli Lanzini (8 February 1899 – 8 February 1976) was an Italian politician who become president of the Italian Senate in 1967.",
       "wikidataId": "Q968365"
     },
     {
@@ -24451,6 +24460,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "CMR",
           "endDate": "1980-10-17",
           "id": "francesco-compagna-p3",
           "ministry": null,
@@ -26901,6 +26911,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "CMR",
           "endDate": "1946-06-13",
           "id": "gaetano-barbareschi-p5",
           "ministry": "Ministry of Public Works of the Kingdom of Italy",
@@ -27199,7 +27210,7 @@
           "id": "gennaro-cassiani-p9",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1946-06-25",
+          "startDate": "1946-06-12",
           "title": "Member of the Constituent Assembly of Italy"
         },
         {
@@ -27210,7 +27221,7 @@
           "id": "gennaro-cassiani-p10",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1946-06-12",
+          "startDate": "1946-06-25",
           "title": "Member of the Constituent Assembly of Italy"
         }
       ],
@@ -34010,6 +34021,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "CMR",
           "endDate": "1945-12-10",
           "id": "giuseppe-romita-p8",
           "ministry": "Ministry of Public Works of the Kingdom of Italy",
@@ -35825,7 +35837,7 @@
           "url": "https://en.wikipedia.org/wiki/Ignazio_La_Russa"
         }
       ],
-      "summary": "Ignazio Benito Maria La Russa (born 18 July 1947) is an Italian politician who is serving as president of the Senate of the Republic since 13 October 2022. He is the first politician with a neo-fascist background to hold the position of President of the Senate, the second highest-ranking office of the Italian Republic.",
+      "summary": "Ignazio Benito Maria La Russa (born 18 July 1947) is an Italian politician, who has been serving as president of the Senate of the Republic since 13 October 2022. He is the first politician with a neo-fascist background to hold the position of President of the Senate, the second highest-ranking office of the Italian Republic.",
       "wikidataId": "Q1394411"
     },
     {
@@ -42999,6 +43011,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "CMR",
           "endDate": "1945-06-21",
           "id": "meuccio-ruini-p4",
           "ministry": "Ministry of Public Works of the Kingdom of Italy",
@@ -43022,7 +43035,7 @@
     },
     {
       "aliases": [
-        "Brambilla"
+        "Michela Brambilla"
       ],
       "countryCode": "ITA",
       "fullName": "Michela Vittoria Brambilla",
@@ -50766,10 +50779,7 @@
       "wikidataId": "Q54565819"
     },
     {
-      "aliases": [
-        "Berlusconi",
-        "il Cavaliere"
-      ],
+      "aliases": [],
       "countryCode": "ITA",
       "fullName": "Silvio Berlusconi",
       "id": "silvio-berlusconi",
@@ -57287,6 +57297,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Rambouillet",
+        "coordinates": [
+          1.83,
+          48.643611111
+        ],
+        "countryCode": "FRA",
+        "region": "Europe"
+      },
+      "endDate": "1975-11-17",
+      "engagements": [],
+      "eventName": "1st G6 summit",
+      "id": "aldo-moro--1975-11-15--FRA",
+      "officialId": "aldo-moro",
+      "purpose": "Attended the 1st G6 summit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1st_G6_summit"
+        }
+      ],
+      "startDate": "1975-11-15",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Dorado",
         "coordinates": [
           -66.267777777,
@@ -59918,8 +59955,8 @@
       "destination": {
         "city": "Sharm El Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -59932,7 +59969,7 @@
       "eventName": "Conference of the Parties (COP)",
       "id": "giorgia-meloni--2022-11-06--EGY",
       "officialId": "giorgia-meloni",
-      "purpose": "Prime Minister Meloni travelled to Sharm El Sheikh to attend the high level segment of the 2022 United Nations Climate Change Conference (C…",
+      "purpose": "Prime Minister Meloni attended the 2022 United Nations Climate Change Conference (COP27).",
       "sources": [
         {
           "label": "Wikipedia",
@@ -60128,17 +60165,17 @@
       },
       "endDate": "2023-01-10",
       "engagements": [
-        "The two held private talks inside the Apostolic Palace, where they discussed about Russo-Ukrainian War, immigration, Europe and education.",
-        "Talks praised strong ties and addressed social issues like poverty, family, youth education, and international matters including Europe, Ukraine, and migration."
+        "Talks praised strong ties and addressed social issues like poverty, family, youth education, and international matters including Europe, Ukraine, and migration.",
+        "The two held private talks inside the Apostolic Palace, where they discussed about Russo-Ukrainian War, immigration, Europe and education."
       ],
       "eventName": null,
       "id": "giorgia-meloni--2023-01-10--VAT",
       "officialId": "giorgia-meloni",
-      "purpose": "Prime Minister Meloni met with Pope Francis during her first official visit to Vatican City.",
+      "purpose": "Pope Francis met Italian PM Giorgia Meloni.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Giorgia_Meloni"
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_Holy_See_under_Pope_Francis"
         },
         {
           "label": "COLT dataset",
@@ -60147,7 +60184,7 @@
       ],
       "startDate": "2023-01-10",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
@@ -60162,13 +60199,13 @@
       },
       "endDate": "2023-01-23",
       "engagements": [
-        "They discuss the increasing of gas supplies to Italy through the Trans-Mediterranean Pipeline to eliminate imports from Russia by 2024, following the 2022 Russian invasion of Ukra…",
+        "They discussed the increasing of gas supplies to Italy through the Trans-Mediterranean Pipeline to eliminate imports from Russia by 2024, following the 2022 Russian invasion of Uk…",
         "They later signed bilateral agreements in the presence of managing directors of Eni, Claudio Descalzi and Sonatrach, Toufik Hakkar."
       ],
       "eventName": null,
       "id": "giorgia-meloni--2023-01-22--DZA",
       "officialId": "giorgia-meloni",
-      "purpose": "Prime Minister Meloni travelled to Algiers in her first visit to the African continent, where she met President Abdelmadjid Tebboune to imp…",
+      "purpose": "In her first visit to the African continent, Prime Minister Meloni met President Abdelmadjid Tebboune to improve relations between Italy an…",
       "sources": [
         {
           "label": "Wikipedia",
@@ -60197,13 +60234,13 @@
       },
       "endDate": "2023-01-29",
       "engagements": [
-        "Prime Minister Meloni met Libyan Chairman of the Presidential Council Mohamed al-Menfi and Prime Minister Abdul Hamid Dbeibeh.",
-        "Met Chairman of the Presidential Council Muhammad Younes Menfi"
+        "Met Chairman of the Presidential Council Muhammad Younes Menfi",
+        "Signed agreements"
       ],
       "eventName": null,
       "id": "giorgia-meloni--2023-01-28--LBY",
       "officialId": "giorgia-meloni",
-      "purpose": "Prime Minister Meloni travelled to Tripoli to sign bilateral agreements regarding cooperation, energy and migration flows.",
+      "purpose": "Prime Minister Meloni met the Chairman of the Presidential Council Mohamed al-Menfi and Prime Minister Abdul Hamid Dbeibeh, and signed bila…",
       "sources": [
         {
           "label": "Wikipedia",
@@ -60300,7 +60337,7 @@
       "eventName": "European Council Summit",
       "id": "giorgia-meloni--2023-02-09--BEL",
       "officialId": "giorgia-meloni",
-      "purpose": "Prime Minister Meloni travelled to Brussels in order to attend a one-day special European Council focused on Ukraine, economy, migration, B…",
+      "purpose": "Prime Minister Meloni attended a one-day special European Council focused on Ukraine, economy, migration, Belgrade-Pristina negotiations, a…",
       "sources": [
         {
           "label": "Wikipedia",
@@ -60501,13 +60538,13 @@
       },
       "endDate": "2023-04-15",
       "engagements": [
-        "In Addis Ababa she attend a trilateral meeting with Prime Minister Abiy Ahmed Ali and Somali President Hassan Sheikh Mohamud.",
-        "She also met with Chairperson of the African Union Commission Moussa Faki Mahamat."
+        "She also met with Chairperson of the African Union Commission Moussa Faki Mahamat.",
+        "Met Prime Minister Abiy Ahmed"
       ],
       "eventName": "Ethiopia-Italy-Somalia Trilateral Meeting",
       "id": "giorgia-meloni--2023-04-14--ETH",
       "officialId": "giorgia-meloni",
-      "purpose": "Prime Minister Meloni travelled to Ethiopia on the first trip by a Western head of government since the end of the Tigray War.",
+      "purpose": "In the first trip by a Western head of government since the end of the Tigray War, Prime Minister Meloni attended a trilateral meeting with…",
       "sources": [
         {
           "label": "Wikipedia",
@@ -60541,7 +60578,7 @@
       "eventName": null,
       "id": "giorgia-meloni--2023-04-27--GBR",
       "officialId": "giorgia-meloni",
-      "purpose": "In her first visit to the United Kingdom, Meloni met with British prime minister Rishi Sunak to sign a Memorandum of Understanding on Bilat…",
+      "purpose": "In her first visit to the United Kingdom, Prime Minister Meloni met with Prime Minister Rishi Sunak to sign a Memorandum of Understanding o…",
       "sources": [
         {
           "label": "Wikipedia",
@@ -60630,7 +60667,7 @@
       "endDate": "2023-05-20",
       "engagements": [
         "She later attended the 49th G7 summit and held bilateral meetings with other heads of government, including Canadian Prime Minister Justin Trudeau, German Chancellor Olaf Scholz a…",
-        "Later, Meloni anticipates her return home a day early to address the flood emergency in Emilia-Romagna region."
+        "She returned to Italy a day early to address the flood emergency in Emilia-Romagna region."
       ],
       "eventName": "49th G7 summit",
       "id": "giorgia-meloni--2023-05-18--JPN",
@@ -60762,7 +60799,7 @@
       "eventName": null,
       "id": "giorgia-meloni--2023-06-20--FRA",
       "officialId": "giorgia-meloni",
-      "purpose": "Prime Minister Meloni travelled to Paris to visit the Bureau International des Expositions for the presentation of Rome bid for the Expo 20…",
+      "purpose": "Prime Minister Meloni visited the Bureau International des Expositions for the presentation of Rome bid for the Expo 2030.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -60790,7 +60827,7 @@
       },
       "endDate": "2023-06-24",
       "engagements": [
-        "Prior to the summit, Meloni met with Austrian Chancellor Karl Nehammer.",
+        "Prior to the summit, she met with Austrian Chancellor Karl Nehammer.",
         "Met Chancellor Karl Nehammer"
       ],
       "eventName": null,
@@ -60830,7 +60867,7 @@
       "eventName": "European Council Summit",
       "id": "giorgia-meloni--2023-06-29--BEL",
       "officialId": "giorgia-meloni",
-      "purpose": "Prime Minister Meloni travelled to Brussels in order to attend the European Council, focused on military and financial support for Ukraine,…",
+      "purpose": "Prime Minister Meloni attended the European Council, focused on military and financial support for Ukraine, migration, EU relationship with…",
       "sources": [
         {
           "label": "Wikipedia",
@@ -61000,7 +61037,7 @@
       "eventName": "European Union and the Community of Latin American and Caribbean States (EU-CELAC) Summit",
       "id": "giorgia-meloni--2023-07-17--BEL",
       "officialId": "giorgia-meloni",
-      "purpose": "Prime Minister Meloni travelled to Brussels in order to attend the EU-CELAC summit.",
+      "purpose": "Prime Minister Meloni attended the EU-CELAC summit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -61135,7 +61172,7 @@
       "eventName": "2023 G20 New Delhi summit",
       "id": "giorgia-meloni--2023-09-08--IND",
       "officialId": "giorgia-meloni",
-      "purpose": "Prime Minister Meloni travelled to New Delhi to attend the 2023 G20 summit.",
+      "purpose": "Prime Minister Meloni attended the 2023 G20 summit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -61202,7 +61239,7 @@
       "eventName": null,
       "id": "giorgia-meloni--2023-09-14--HUN",
       "officialId": "giorgia-meloni",
-      "purpose": "Meloni met with President Katalin Novák and Prime Minister Viktor Orbán.",
+      "purpose": "Prime Minister Meloni met with President Katalin Novák and Prime Minister Viktor Orbán.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -61236,7 +61273,7 @@
       "eventName": "UN General Assembly general debate",
       "id": "giorgia-meloni--2023-09-18--USA",
       "officialId": "giorgia-meloni",
-      "purpose": "Prime Minister Meloni travelled to New York City to attend the seventy-eighth session of the United Nations General Assembly, where she del…",
+      "purpose": "Prime Minister Meloni attended the seventy-eighth session of the United Nations General Assembly, where she delivered a speech focused on g…",
       "sources": [
         {
           "label": "Wikipedia",
@@ -61270,7 +61307,7 @@
       "eventName": "Southern European (MED9) Summit",
       "id": "giorgia-meloni--2023-09-29--MLT",
       "officialId": "giorgia-meloni",
-      "purpose": "Prime Minister Meloni travelled to Valletta to attend the EU Med9 summit, which discussed migrations issues, Ukraine and EU enlargement pol…",
+      "purpose": "Prime Minister Meloni attended the EU Med9 summit, which discussed migrations issues, Ukraine and EU enlargement policies.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -61336,7 +61373,7 @@
       "eventName": null,
       "id": "giorgia-meloni--2023-10-13--COG",
       "officialId": "giorgia-meloni",
-      "purpose": "Prime Minister Meloni travelled to Brazzaville to meet with President Denis Sassou Nguesso and Prime Minister Anatole Collinet Makosso to d…",
+      "purpose": "Prime Minister Meloni met with President Denis Sassou Nguesso and Prime Minister Anatole Collinet Makosso to discuss energy cooperation and…",
       "sources": [
         {
           "label": "Wikipedia",
@@ -61364,13 +61401,13 @@
       },
       "endDate": "2023-10-13",
       "engagements": [
-        "In Maputo, Meloni met with President Filipe Nyusi to discuss economic, energy and development cooperation.",
+        "In Maputo, she met with President Filipe Nyusi to discuss economic, energy and development cooperation.",
         "She also met with peacekeepers and soldiers of the Italian Navy Luigi Durand de la Penne destroyer."
       ],
       "eventName": null,
       "id": "giorgia-meloni--2023-10-13--MOZ",
       "officialId": "giorgia-meloni",
-      "purpose": "Prime Minister Meloni started a one-day trip to Africa \"to build a new approach in relations between Europe and African countries\".",
+      "purpose": "Prime Minister Meloni went on a one-day trip to Africa \"to build a new approach in relations between Europe and African countries\".",
       "sources": [
         {
           "label": "Wikipedia",
@@ -61432,13 +61469,13 @@
       },
       "endDate": "2023-10-21",
       "engagements": [
-        "Meloni shared Italy support to Israel following the October 7 attacks and to discuss the humanitarian crisis in the Gaza Strip.",
+        "She shared Italy's support to Israel following the October 7 attacks and discussed the humanitarian crisis in the Gaza Strip.",
         "Met Prime Minister Benjamin Netanyahu"
       ],
       "eventName": null,
       "id": "giorgia-meloni--2023-10-21--ISR",
       "officialId": "giorgia-meloni",
-      "purpose": "After the summit in Cairo, Prime Minister Meloni headed to Tel Aviv to paid a three-our visit to meet with Prime Minister Benjamin Netanyah…",
+      "purpose": "After the summit in Cairo, Prime Minister Meloni paid a three-hour visit to Tel Aviv to meet with Prime Minister Benjamin Netanyahu.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -61471,7 +61508,7 @@
       "eventName": "European Council Summit",
       "id": "giorgia-meloni--2023-10-26--BEL",
       "officialId": "giorgia-meloni",
-      "purpose": "Meloni travelled to Brussels in order to attend the European Council, focused on Middle East, Ukraine, economic growth and external relatio…",
+      "purpose": "Prime Minister Meloni attended the European Council, focused on Middle East, Ukraine, economic growth and external relations.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -61505,7 +61542,7 @@
       "eventName": null,
       "id": "giorgia-meloni--2023-11-02--GBR",
       "officialId": "giorgia-meloni",
-      "purpose": "Meloni attended the 2023 AI Safety Summit in Bletchley Park, Milton Keynes.",
+      "purpose": "Prime Minister Meloni attended the 2023 AI Safety Summit in Bletchley Park, Milton Keynes.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -61639,7 +61676,7 @@
       "eventName": null,
       "id": "giorgia-meloni--2023-12-03--SRB",
       "officialId": "giorgia-meloni",
-      "purpose": "Prime Minister Meloni travelled to Belgrade to meet with President Aleksandar Vučić.",
+      "purpose": "Prime Minister Meloni met with President Aleksandar Vučić.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -61672,7 +61709,7 @@
       "eventName": "European Council Summit",
       "id": "giorgia-meloni--2023-12-13--BEL",
       "officialId": "giorgia-meloni",
-      "purpose": "Prime Minister Meloni travelled to Brussels in order to attend the EU-Western Balkans summit.",
+      "purpose": "Prime Minister Meloni attended the EU-Western Balkans summit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -61705,7 +61742,7 @@
       "eventName": null,
       "id": "giorgia-meloni--2024-01-20--TUR",
       "officialId": "giorgia-meloni",
-      "purpose": "Meloni made her first official trip of the year to meet with Turkish president Recep Tayyip Erdogan in Istanbul to discuss relations betwee…",
+      "purpose": "Prime Minister Meloni made her first official trip of the year to meet with Turkish president Recep Tayyip Erdogan in Istanbul to discuss r…",
       "sources": [
         {
           "label": "Wikipedia",
@@ -61736,7 +61773,7 @@
       "eventName": "European Council Summit",
       "id": "giorgia-meloni--2024-02-01--BEL",
       "officialId": "giorgia-meloni",
-      "purpose": "Prime Minister Meloni travelled to Brussels in order to attend an extraordinary European Council to discuss the EU long-term budget review…",
+      "purpose": "Prime Minister Meloni attended an extraordinary European Council to discuss the EU long-term budget review and Ukraine.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -61770,7 +61807,7 @@
       "eventName": null,
       "id": "giorgia-meloni--2024-02-04--JPN",
       "officialId": "giorgia-meloni",
-      "purpose": "Prime Minister Meloni travelled to Tokyo for an official visit to Japan, where she met with Prime Minister Fumio Kishida to discuss global…",
+      "purpose": "Prime Minister Meloni met with Prime Minister Fumio Kishida to discuss global issues such as the conflicts in Ukraine and Middle East, nucl…",
       "sources": [
         {
           "label": "Wikipedia",
@@ -61783,7 +61820,7 @@
       ],
       "startDate": "2024-02-04",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
@@ -61943,7 +61980,7 @@
       "eventName": "European Council Summit",
       "id": "giorgia-meloni--2024-03-21--BEL",
       "officialId": "giorgia-meloni",
-      "purpose": "Meloni travelled to Brussels in order to attend the European Council, focused on Ukraine, security and defence issues, Middle East, enlarge…",
+      "purpose": "Prime Minister Meloni attended the European Council, focused on Ukraine, security and defence issues, Middle East, enlargement policies and…",
       "sources": [
         {
           "label": "Wikipedia",
@@ -61977,7 +62014,7 @@
       "eventName": null,
       "id": "giorgia-meloni--2024-03-27--LBN",
       "officialId": "giorgia-meloni",
-      "purpose": "Meloni visited the Italian troops committed to UNIFIL peacekeeping mission and met with Lebanese prime minister Najib Mikati.",
+      "purpose": "Prime Minister Meloni visited the Italian troops committed to UNIFIL peacekeeping mission and met with Lebanese prime minister Najib Mikati.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -62176,7 +62213,7 @@
       "eventName": "European Council Summit",
       "id": "giorgia-meloni--2024-06-17--BEL",
       "officialId": "giorgia-meloni",
-      "purpose": "Meloni attended an informal European summit with European Union leaders to prepare the designation of the new European Commission President…",
+      "purpose": "Prime Minister Meloni attended an informal European summit with European Union leaders to prepare the designation of the new European Commi…",
       "sources": [
         {
           "label": "Wikipedia",
@@ -62209,7 +62246,7 @@
       "eventName": "European Council Summit",
       "id": "giorgia-meloni--2024-06-27--BEL",
       "officialId": "giorgia-meloni",
-      "purpose": "Prime Minister Meloni travelled to Brussels in order to attend the European Council, which appointed António Costa as European Council Pres…",
+      "purpose": "Prime Minister Meloni attended the European Council, which appointed António Costa as European Council President and Kaja Kallas as High Re…",
       "sources": [
         {
           "label": "Wikipedia",
@@ -62278,7 +62315,7 @@
       "eventName": null,
       "id": "giorgia-meloni--2024-07-17--LBY",
       "officialId": "giorgia-meloni",
-      "purpose": "Prime Minister Meloni travelled to Tripoli to attend the Trans-Mediterranean Migration Forum and met with Prime Minister Abdul Hamid Dbeiba…",
+      "purpose": "Prime Minister Meloni attended the Trans-Mediterranean Migration Forum and met with Prime Minister Abdul Hamid Dbeibah.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -62346,7 +62383,7 @@
       "eventName": null,
       "id": "giorgia-meloni--2024-07-28--CHN",
       "officialId": "giorgia-meloni",
-      "purpose": "Prime Minister Meloni travelled to Beijing and Shanghai with a goal to improve bilateral relations with China, where she met with Premier L…",
+      "purpose": "Prime Minister Meloni met with Premier Li Qiang and addressed a business forum.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -62411,7 +62448,7 @@
       "eventName": null,
       "id": "giorgia-meloni--2024-08-01--FRA",
       "officialId": "giorgia-meloni",
-      "purpose": "Prime Minister Meloni travelled to Paris in order to attend events held at the 2024 Summer Olympics as well as to visit Italian Olympic tea…",
+      "purpose": "Prime Minister Meloni attended events held at the 2024 Summer Olympics, and visited Italian Olympic team.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -62508,7 +62545,7 @@
       "eventName": "Southern European (MED9) Summit",
       "id": "giorgia-meloni--2024-10-11--CYP",
       "officialId": "giorgia-meloni",
-      "purpose": "Prime Minister Meloni travelled to Paphos to attend the 11th EU Med summit along with Southern European leaders.",
+      "purpose": "Prime Minister Meloni attended the 11th EU Med summit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -62542,7 +62579,7 @@
       "eventName": "European Union-Gulf Council Cooperation (EU-GCC) Summit",
       "id": "giorgia-meloni--2024-10-16--BEL",
       "officialId": "giorgia-meloni",
-      "purpose": "Prime Minister Meloni travelled to Brussels in order to attend the first EU-Gulf Cooperation Council summit.",
+      "purpose": "Prime Minister Meloni attended the first EU-Gulf Cooperation Council summit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -62637,13 +62674,13 @@
       },
       "endDate": "2024-10-29",
       "engagements": [
-        "In Tripoli, Meloni attended the Italian-Libyan Economic Forum and met with Prime Minister Abdul Hamid Dbeibeh to discuss the strengthening of friendship and strategic partnership…",
+        "The two leaders agreed to strengthen cooperation on cultural and economic development projects, such as Italian support for the construction of the Musaid-Ras Ajdir coastal road a…",
         "Signed agreements"
       ],
       "eventName": null,
       "id": "giorgia-meloni--2024-10-29--LBY",
       "officialId": "giorgia-meloni",
-      "purpose": "Prime Minister Meloni travelled to Libya for a one-day visit.",
+      "purpose": "Prime Minister Meloni attended the Italian-Libyan Economic Forum and met with Prime Minister Abdul Hamid Dbeibeh to discuss the strengtheni…",
       "sources": [
         {
           "label": "Wikipedia",
@@ -62737,7 +62774,7 @@
       },
       "endDate": "2024-11-19",
       "engagements": [
-        "Meloni had also bilateral meetings with newly elected Japanese prime minister Shigeru Ishiba, British prime minister Keir Starmer and the president of World Bank Group Ajay Banga.",
+        "She also held bilateral meetings with newly elected Japanese prime minister Shigeru Ishiba, British prime minister Keir Starmer, and the president of World Bank Group Ajay Banga.",
         "Met President Luiz Inacio Lula da Silva"
       ],
       "eventName": "2024 G20 Rio de Janeiro summit",
@@ -62772,12 +62809,12 @@
       "endDate": "2024-11-20",
       "engagements": [
         "On 19 November, she attended an informal dinner with Argentinian president Javier Milei at the Quinta de Olivos.",
-        "The next day, Meloni laid a wreath at the monument to José de San Martín, then had a meeting with President Milei at the Casa Rosada, where the historical cultural ties between It…"
+        "The next day, she laid a wreath at the monument to José de San Martín, then had a meeting with President Milei at the Casa Rosada, where the historical cultural ties between Italy…"
       ],
       "eventName": null,
       "id": "giorgia-meloni--2024-11-19--ARG",
       "officialId": "giorgia-meloni",
-      "purpose": "Prime Minister Meloni travelled to Buenos Aires for a two-day visit in order to reaffirm cultural and economic relations with Argentina.",
+      "purpose": "Prime Minister Meloni travelled to Buenos Aires in order to reaffirm cultural and economic relations with Argentina.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -62843,7 +62880,7 @@
       "eventName": "European Council Summit",
       "id": "giorgia-meloni--2024-12-18--BEL",
       "officialId": "giorgia-meloni",
-      "purpose": "Prime Minister Meloni travelled to Brussels in order to attend the EU-Western Balkans Summit.",
+      "purpose": "Prime Minister Meloni attended the EU-Western Balkans Summit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -62874,7 +62911,7 @@
       "eventName": "North-South Summit",
       "id": "giorgia-meloni--2024-12-21--FIN",
       "officialId": "giorgia-meloni",
-      "purpose": "Prime Minister Meloni travelled to Saariselkä, in the Finnish Lapland, to participate to the first EU North-South Summit with Finnish Prime…",
+      "purpose": "Prime Minister Meloni attended the first EU North-South Summit with Finnish Prime Minister Petteri Orpo, Swedish Prime Minister Ulf Krister…",
       "sources": [
         {
           "label": "Wikipedia",
@@ -62969,13 +63006,13 @@
       },
       "endDate": "2025-01-05",
       "engagements": [
-        "Meloni paid a three-hour visit to Palm Beach to meet with President-elect Donald Trump at his Mar-a-Lago residence.",
-        "They discussed the situation in Middle East and US support to Ukraine, as well as relations with Iran following the arrest of Italian journalist Cecilia Sala."
+        "They discussed the situation in Middle East and US support to Ukraine, as well as relations with Iran following the arrest of Italian journalist Cecilia Sala.",
+        "She also met with Secretary of State nominee Marco Rubio, future U.S."
       ],
       "eventName": null,
       "id": "giorgia-meloni--2025-01-05--USA",
       "officialId": "giorgia-meloni",
-      "purpose": "This visit was unannounced.",
+      "purpose": "Prime Minister Meloni paid an unannounced three-hour visit to Palm Beach to meet with President-elect Donald Trump at his Mar-a-Lago reside…",
       "sources": [
         {
           "label": "Wikipedia",
@@ -63009,7 +63046,7 @@
       "eventName": "Albania-Italy-United Arab Emirates Trilateral Meeting",
       "id": "giorgia-meloni--2025-01-15--ARE",
       "officialId": "giorgia-meloni",
-      "purpose": "Prime Minister Meloni travelled to the United Arab Emirates to attend the Abu Dhabi Sustainability Week Summit, where she delivered a keyno…",
+      "purpose": "Prime Minister Meloni attended the Abu Dhabi Sustainability Week Summit, where she delivered a keynote speech, and met with President Moham…",
       "sources": [
         {
           "label": "Wikipedia",
@@ -63140,7 +63177,7 @@
       "eventName": "Informal European Union (EU) Leaders Retreat",
       "id": "giorgia-meloni--2025-02-03--BEL",
       "officialId": "giorgia-meloni",
-      "purpose": "Prime Minister Meloni travelled to Brussels to attend an informal European Council focused on defence issues.",
+      "purpose": "Prime Minister Meloni attended an informal European Council focused on defence issues.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -63201,7 +63238,7 @@
       },
       "endDate": "2025-03-02",
       "engagements": [
-        "Prior to the summit, Meloni met with Prime Minister Keir Starmer at 10 Downing Street and Ukrainian President Volodymyr Zelenskyy.",
+        "Prior to the summit, she met with Prime Minister Keir Starmer at 10 Downing Street and Ukrainian President Volodymyr Zelenskyy.",
         "Met Prime Minister Keir Starmer"
       ],
       "eventName": "Securing our Future London Summit",
@@ -63238,7 +63275,7 @@
       "eventName": "European Council Summit",
       "id": "giorgia-meloni--2025-03-06--BEL",
       "officialId": "giorgia-meloni",
-      "purpose": "Prime Minister Meloni travelled to Brussels in order to attend an extraordinary European Council focused on defence investments in EU defen…",
+      "purpose": "Prime Minister Meloni attended an extraordinary European Council focused on defence investments in EU defence issues Ukraine.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -63298,7 +63335,7 @@
       "eventName": "European Council Summit",
       "id": "giorgia-meloni--2025-03-19--BEL",
       "officialId": "giorgia-meloni",
-      "purpose": "Prime Minister Meloni travelled to Brussels to attend the European Council focused on defence, migration, Ukraine, Middle East and European…",
+      "purpose": "Prime Minister Meloni attended the European Council focused on defence, migration, Ukraine, Middle East and European competitiveness.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -63961,8 +63998,8 @@
       "destination": {
         "city": "Sharm El Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -64059,8 +64096,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -64386,7 +64423,7 @@
       },
       "endDate": "2026-02-14",
       "engagements": [
-        "In addition, Meloni attended the 39th Session of the Assembly of the African Union."
+        "In addition, she attended the 39th Session of the Assembly of the African Union."
       ],
       "eventName": null,
       "id": "giorgia-meloni--2026-02-13--ETH",
@@ -64910,7 +64947,7 @@
       "eventName": null,
       "id": "giorgia-meloni--2026-10-07--HRV",
       "officialId": "giorgia-meloni",
-      "purpose": "Meloni is scheduled to attend the 13th EU Med Summit.",
+      "purpose": "Prime Minister Meloni attended the 13th EU Med Summit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -64918,62 +64955,62 @@
         }
       ],
       "startDate": "2026-10-07",
-      "statusHint": "planned",
+      "statusHint": null,
       "type": "summit"
     },
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Budapest",
+        "city": "Brussels",
         "coordinates": [
-          19.040833333,
-          47.498333333
+          4.3525,
+          50.846666666
         ],
-        "countryCode": "HUN",
+        "countryCode": "BEL",
         "region": "Europe"
+      },
+      "endDate": "2026-10-16",
+      "engagements": [],
+      "eventName": null,
+      "id": "giorgia-meloni--2026-10-15--BEL",
+      "officialId": "giorgia-meloni",
+      "purpose": "Prime Minister Meloni attended the European Council summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Giorgia_Meloni"
+        }
+      ],
+      "startDate": "2026-10-15",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Kuwait City",
+        "coordinates": [
+          47.98,
+          29.375
+        ],
+        "countryCode": "KWT",
+        "region": "Asia"
       },
       "endDate": "2026-10-23",
       "engagements": [],
       "eventName": null,
-      "id": "giorgia-meloni--2026-10-22--HUN",
+      "id": "giorgia-meloni--2026-10-23--KWT",
       "officialId": "giorgia-meloni",
-      "purpose": "Meloni is expected to attend the 70th Anniversary Commemoration Ceremony Hungarian Revolution of 1956.",
+      "purpose": "Prime Minister Meloni held a bilateral meeting with the Emir Sheikh Mishal Al-Ahmad Al-Jaber Al-Sabah, the Crown Prince Sheikh Sabah Al-Kha…",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Giorgia_Meloni"
         }
       ],
-      "startDate": "2026-10-22",
-      "statusHint": "planned",
-      "type": "other"
-    },
-    {
-      "datePrecision": "month",
-      "destination": {
-        "city": "Antalya",
-        "coordinates": [
-          30.69556,
-          36.90812
-        ],
-        "countryCode": "TUR",
-        "region": "Asia"
-      },
-      "endDate": "2026-11-30",
-      "engagements": [],
-      "eventName": null,
-      "id": "giorgia-meloni--2026-11-01--TUR",
-      "officialId": "giorgia-meloni",
-      "purpose": "Meloni is scheduled to attend the 2026 United Nations Climate Change Conference.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Giorgia_Meloni"
-        }
-      ],
-      "startDate": "2026-11-01",
-      "statusHint": "planned",
-      "type": "conference"
+      "startDate": "2026-10-23",
+      "statusHint": null,
+      "type": "bilateral_meeting"
     },
     {
       "datePrecision": "day",
@@ -64991,7 +65028,7 @@
       "eventName": null,
       "id": "giorgia-meloni--2026-11-12--IRL",
       "officialId": "giorgia-meloni",
-      "purpose": "Meloni is scheduled to attend the 9th European Political Community Summit.",
+      "purpose": "Prime Minister Meloni attended the 9th European Political Community Summit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -64999,8 +65036,62 @@
         }
       ],
       "startDate": "2026-11-12",
-      "statusHint": "planned",
+      "statusHint": null,
       "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Berlin",
+        "coordinates": [
+          13.383333333,
+          52.516666666
+        ],
+        "countryCode": "DEU",
+        "region": "Europe"
+      },
+      "endDate": "2026-11-19",
+      "engagements": [],
+      "eventName": null,
+      "id": "giorgia-meloni--2026-11-19--DEU",
+      "officialId": "giorgia-meloni",
+      "purpose": "Prime Minister Meloni attended a meeting with heads of state and government in the Coalition of the Willing.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Giorgia_Meloni"
+        }
+      ],
+      "startDate": "2026-11-19",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2026-11-27",
+      "engagements": [],
+      "eventName": null,
+      "id": "giorgia-meloni--2026-11-26--BEL",
+      "officialId": "giorgia-meloni",
+      "purpose": "Prime Minister Meloni attended an extraordinary European Council to discuss the EU's long-term budget for 2028–2034, Ukraine's financial ne…",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Giorgia_Meloni"
+        }
+      ],
+      "startDate": "2026-11-26",
+      "statusHint": null,
+      "type": "other"
     },
     {
       "datePrecision": "day",
@@ -65018,7 +65109,7 @@
       "eventName": "2026 G20 Miami summit",
       "id": "giorgia-meloni--2026-12-14--USA",
       "officialId": "giorgia-meloni",
-      "purpose": "Meloni is scheduled to attend the 2026 G20 summit.",
+      "purpose": "Prime Minister Meloni is scheduled to attend the 2026 G20 summit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -65026,6 +65117,33 @@
         }
       ],
       "startDate": "2026-12-14",
+      "statusHint": "planned",
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2026-12-18",
+      "engagements": [],
+      "eventName": null,
+      "id": "giorgia-meloni--2026-12-17--BEL",
+      "officialId": "giorgia-meloni",
+      "purpose": "Prime Minister Meloni is scheduled to attend the European Council summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Giorgia_Meloni"
+        }
+      ],
+      "startDate": "2026-12-17",
       "statusHint": "planned",
       "type": "summit"
     },
@@ -68436,8 +68554,8 @@
       "destination": {
         "city": "Sharm-el-Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -75493,8 +75611,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -76430,8 +76548,8 @@
       "destination": {
         "city": "Sharm el-Sheik",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -77198,8 +77316,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -78670,7 +78788,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://sv.wikipedia.org/wiki/Lista_%C3%B6ver_statsbes%C3%B6k_av_Carl_XVI_Gustaf_av_Sverige"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Carl_XVI_Gustaf"
         }
       ],
       "startDate": "1998-05-05",
@@ -79753,8 +79871,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -79911,8 +80029,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -83703,8 +83821,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -85089,7 +85207,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://sv.wikipedia.org/wiki/Lista_%C3%B6ver_statsbes%C3%B6k_av_Carl_XVI_Gustaf_av_Sverige"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Carl_XVI_Gustaf"
         }
       ],
       "startDate": "2018-11-13",
@@ -86031,8 +86149,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -90808,8 +90926,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",

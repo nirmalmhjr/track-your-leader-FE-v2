@@ -179,7 +179,7 @@
           "url": "https://en.wikipedia.org/wiki/Min_Aung_Hlaing"
         }
       ],
-      "summary": "Min Aung Hlaing (born 3 July 1956) is a Burmese politician and retired military officer who has been the 11th president of Myanmar since April 2026, having ruled the country continuously since seizing power in February 2021 through a military coup d'état against the elected government. Prior to the start of his nominally civilian presidency, he was a military ruler under various titles.",
+      "summary": "Min Aung Hlaing (born 3 July 1956) is a politician and retired Myanmar Army officer who has been the 11th President of Myanmar since April 2026, having ruled the country continuously since seizing power in February 2021 through a military coup d'état against the elected government. Prior to the start of his nominally civilian presidency, he was a military dictator under various titles.",
       "wikidataId": "Q3462649"
     },
     {
@@ -366,7 +366,7 @@
           "url": "https://en.wikipedia.org/wiki/Sao_Shwe_Thaik"
         }
       ],
-      "summary": "Sao Shwe Thaik was a Burmese politician who served as the first president of the Union of Burma and the last Saopha of Yawnghwe. His full royal title was Kambawsarahta Thiri Pawaramahawuntha Thudamaraza.",
+      "summary": "Sao Shwe Thaik was a Burmese politician who served as the first president of the Union of Burma and the last Saopha of Yawnghwe.",
       "wikidataId": "Q3034878"
     },
     {
@@ -375,7 +375,7 @@
       "fullName": "Thein Sein",
       "id": "thein-sein",
       "party": "Union Solidarity and Development Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Thein_Sein.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/TheinSeinASEAN.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -1170,7 +1170,7 @@
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/burma/"
         }
       ],
-      "summary": "Statesperson, Myanmar.",
+      "summary": "",
       "wikidataId": "Q131881860"
     },
     {
@@ -1362,7 +1362,7 @@
           "url": "https://en.wikipedia.org/wiki/Aung_San_Suu_Kyi"
         }
       ],
-      "summary": "Aung San Suu Kyi (born 19 June 1945) is a Burmese politician, diplomat, and author who served as State Counsellor of Myanmar and Union Minister of Foreign Affairs from 2016 to 2021. She has served as the general secretary of the National League for Democracy (NLD) since the party's founding in 1988 and was registered as its chairperson while it was a legal party from 2011 to 2023.",
+      "summary": "Aung San Suu Kyi (born 19 June 1945) is a Burmese politician, diplomat, and author who served as the State Counsellor and Union Minister for Foreign Affairs from 2016 to 2021. She has served as the General Secretary of the National League for Democracy (NLD) since the party's founding in 1988 and was registered as its Chairperson while it was a legal party from 2011 to 2023.",
       "wikidataId": "Q36740"
     },
     {
@@ -1703,13 +1703,13 @@
       "fullName": "Htun Aung",
       "id": "tun-aung",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Myanmar's_MoD.png?width=160",
       "positions": [
         {
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2026-12-01",
           "id": "tun-aung-p1",
           "ministry": "Ministry of Defense",
           "portfolio": "defence",
@@ -1825,6 +1825,17 @@
           ],
           "endDate": null,
           "id": "khin-maung-soe-p1",
+          "ministry": "Ministry of Hotels, Tourism and Culture",
+          "portfolio": "culture",
+          "startDate": "2026-12-01",
+          "title": "Minister of Hotels, Tourism and Culture"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-12-01",
+          "id": "khin-maung-soe-p2",
           "ministry": "Ministry of Labor",
           "portfolio": "labour",
           "startDate": null,
@@ -1897,7 +1908,7 @@
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/burma/"
         }
       ],
-      "summary": "Statesperson, Myanmar.",
+      "summary": "",
       "wikidataId": "Q136387081"
     },
     {
@@ -1941,7 +1952,7 @@
           "url": "https://en.wikipedia.org/wiki/Khin_Yi"
         }
       ],
-      "summary": "Khin Yi (born 29 December 1952) is a Myanmar politician and former military officer who has served as the fourth speaker and Member of the Pyithu Hluttaw for Zeyathiri since 2026, and Chairman of Union Solidarity and Development Party (USDP) since 2022. He was previously Minister of Immigration and Population from 2011 to 2015 and again fron 2021 to 2022, and was also Chief of the Myanmar Police Force from 2002 to 2011.",
+      "summary": "Khin Yi (born 29 December 1952) is a Burmese politician and former military officer who has served as the fourth speaker and Member of the Pyithu Hluttaw for Zeyathiri since 2026, and Chairman of Union Solidarity and Development Party (USDP) since 2022. He was previously Minister of Immigration and Population from 2011 to 2015 and again fron 2021 to 2022, and was also Chief of the Myanmar Police Force from 2002 to 2011.",
       "wikidataId": "Q6401687"
     },
     {
@@ -2204,6 +2215,17 @@
           ],
           "endDate": null,
           "id": "maung-myint-p1",
+          "ministry": "Ministry of Labor",
+          "portfolio": "labour",
+          "startDate": "2026-12-01",
+          "title": "Minister of Labor"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-12-01",
+          "id": "maung-myint-p2",
           "ministry": "Ministry of Hotels, Tourism and Culture",
           "portfolio": "culture",
           "startDate": null,
@@ -2231,7 +2253,7 @@
       "fullName": "Maung Thin",
       "id": "maung-thin",
       "party": "Union Solidarity and Development Party",
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dr_Maung_Thin.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -2446,7 +2468,7 @@
           "url": "https://en.wikipedia.org/wiki/Mya_Tun_Oo"
         }
       ],
-      "summary": "Mya Tun Oo is a Burmese politician and retired military officer who concurrently serves as Union Minister for Transport and Union Minister for Digital Development and Communications since April 2026. He was elected as a member of the Pyithu Hluttaw in 2025-26 general election.",
+      "summary": "Mya Tun Oo is a Myanmar politician and retired military officer who currently serves as the Union Minister for Transport since April 2026. He was elected as a member of the Pyithu Hluttaw in 2025-26 general election.",
       "wikidataId": "Q19718465"
     },
     {
@@ -2655,7 +2677,7 @@
           "url": "https://en.wikipedia.org/wiki/Nai_Thuwanna"
         }
       ],
-      "summary": "Nai Suwunna is a Burmese politician who currently serves as Minister of Labour of NUG and as the president of Mon State Interim Coordination Committee (MSICC). He was appointed by the Committee Representing Pyidaungsu Hluttaw as the Minister of Labour in the National Unity Government of Myanmar on 3 May 2021.",
+      "summary": "Nai Suwunna was a Burmese politician who served as Minister of Labour of NUG and as the president of Mon State Interim Coordination Committee (MSICC). Thuwanna was appointed by the Committee Representing Pyidaungsu Hluttaw as the Minister of Labour in the National Unity Government of Myanmar on 3 May 2021.",
       "wikidataId": "Q107451326"
     },
     {
@@ -2942,6 +2964,17 @@
           "portfolio": "energy",
           "startDate": null,
           "title": "Minister of Electric Power and Energy"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "ko-ko-lwin-p2",
+          "ministry": "Ministry of Social Welfare, Relief and Resettlement",
+          "portfolio": "social_affairs",
+          "startDate": "2026-12-01",
+          "title": "Minister of Social Welfare, Relief and Resettlement"
         }
       ],
       "sources": [
@@ -3008,10 +3041,10 @@
           ],
           "endDate": null,
           "id": "soe-win-p1",
-          "ministry": "Ministry of Social Welfare, Relief and Resettlement",
-          "portfolio": "social_affairs",
-          "startDate": null,
-          "title": "Minister of Social Welfare, Relief and Resettlement"
+          "ministry": "Ministry of Health",
+          "portfolio": "health",
+          "startDate": "2026-12-01",
+          "title": "Minister of Health"
         },
         {
           "categories": [
@@ -3048,10 +3081,21 @@
         },
         {
           "categories": [
+            "minister"
+          ],
+          "endDate": "2026-12-01",
+          "id": "soe-win-p5",
+          "ministry": "Ministry of Social Welfare, Relief and Resettlement",
+          "portfolio": "social_affairs",
+          "startDate": null,
+          "title": "Minister of Social Welfare, Relief and Resettlement"
+        },
+        {
+          "categories": [
             "deputy_leader"
           ],
           "endDate": "2023-02-01",
-          "id": "soe-win-p5",
+          "id": "soe-win-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": "2021-08-01",
@@ -3072,7 +3116,7 @@
           "url": "https://en.wikipedia.org/wiki/Soe_Win_(general)"
         }
       ],
-      "summary": "Soe Win is a retired Burmese general and the current Chairman of the Union Consultative Council. Appointed following the formation of the provisional government on 1 August 2021, his many roles include being the Vice Chairman of the State Administration Council (SAC), Deputy Commander-in-Chief of the Tatmadaw (Myanmar Armed Forces), and Commander-in-Chief of the Myanmar Army, which he held until March 2026.",
+      "summary": "Soe Win is a retired Burmese general and the current Chairman of the Union Consultative Council (UCC). Appointed following the formation of the Provisional Government of the Republic of the Union of Myanmar on 1 August 2021, his many roles included being the Vice Chairman of the State Administration Council (SAC), Deputy Commander-in-Chief of the Tatmadaw (Myanmar Armed Forces), and Commander-in-Chief of the Myanmar Army, which he held until March 2026.",
       "wikidataId": "Q19702386"
     },
     {
@@ -3264,11 +3308,11 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2026-12-01",
           "id": "thet-win-khaing-p1",
           "ministry": "Ministry of Health",
           "portfolio": "health",
-          "startDate": "2021-02-01",
+          "startDate": null,
           "title": "Minister of Health"
         }
       ],
@@ -3679,7 +3723,7 @@
           "url": "https://www.wikidata.org/wiki/Q130468383"
         }
       ],
-      "summary": "Statesperson, Myanmar.",
+      "summary": "",
       "wikidataId": "Q130468383"
     },
     {
@@ -3876,19 +3920,8 @@
           "categories": [
             "diplomat"
           ],
-          "endDate": "2011-03-30",
-          "id": "wunna-maung-lwin-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2007-01-01",
-          "title": "Permanent Representative of Myanmar to the United Nations"
-        },
-        {
-          "categories": [
-            "diplomat"
-          ],
           "endDate": "2004-01-01",
-          "id": "wunna-maung-lwin-p4",
+          "id": "wunna-maung-lwin-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2001-01-01",
@@ -3914,14 +3947,25 @@
       "fullName": "Yar Pyae",
       "id": "yar-pyae",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/General_Yar_Pyae.png?width=160",
       "positions": [
         {
           "categories": [
             "minister"
           ],
-          "endDate": "2023-08-03",
+          "endDate": null,
           "id": "yar-pyae-p1",
+          "ministry": "Ministry of Defense",
+          "portfolio": "defence",
+          "startDate": "2026-12-01",
+          "title": "Minister of Defense"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2023-08-03",
+          "id": "yar-pyae-p2",
           "ministry": "Ministry of the Office of the Union Government",
           "portfolio": null,
           "startDate": "2021-05-11",
@@ -3932,6 +3976,10 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q19718768"
+        },
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/burma/"
         },
         {
           "label": "Wikipedia",
@@ -4566,6 +4614,7 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "MWI",
           "endDate": "2009-01-01",
           "id": "papano-patricia-mwafulirwa-p2",
           "ministry": null,
@@ -4849,7 +4898,7 @@
           "url": "https://en.wikipedia.org/wiki/Kyaw_Moe_Tun"
         }
       ],
-      "summary": "Kyaw Moe Tun is a Burmese diplomat who serves as the Permanent Representative of Myanmar to the United Nations. Prior to his appointment to UN, he had served as director-general of International Organizations and Economic Development Department under the Ministry of Foreign Affairs from 2016 to 2018.",
+      "summary": "Kyaw Moe Tun is a Burmese diplomat who is currently serveing as the Permanent Representative of Myanmar to the United Nations. Prior to his appointment to UN, he had served as director-general of International Organizations and Economic Development Department under the Ministry of Foreign Affairs from 2016 to 2018.",
       "wikidataId": "Q105691824"
     },
     {
@@ -6763,33 +6812,6 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Novosibirsk",
-        "coordinates": [
-          82.916666666,
-          55.033333333
-        ],
-        "countryCode": "RUS",
-        "region": "Europe"
-      },
-      "endDate": "2025-06-26",
-      "engagements": [],
-      "eventName": null,
-      "id": "min-aung-hlaing--2025-06-26--RUS",
-      "officialId": "min-aung-hlaing",
-      "purpose": "Visit to Russia",
-      "sources": [
-        {
-          "label": "COLT dataset",
-          "url": "https://doi.org/10.7910/DVN/HJK7DN"
-        }
-      ],
-      "startDate": "2025-06-26",
-      "statusHint": null,
-      "type": "other"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
         "city": "Ulan-Ude",
         "coordinates": [
           107.606388888,
@@ -6798,15 +6820,19 @@
         "countryCode": "RUS",
         "region": "Europe"
       },
-      "endDate": "2025-06-29",
+      "endDate": "2025-06-30",
       "engagements": [
         "Gave a public address"
       ],
       "eventName": null,
       "id": "min-aung-hlaing--2025-06-28--RUS",
       "officialId": "min-aung-hlaing",
-      "purpose": "Visit to Russia",
+      "purpose": "Working visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_Min_Aung_Hlaing"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -6814,7 +6840,7 @@
       ],
       "startDate": "2025-06-28",
       "statusHint": null,
-      "type": "other"
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
@@ -7125,6 +7151,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Kyzyl",
+        "coordinates": [
+          94.45,
+          51.716666666
+        ],
+        "countryCode": "RUS",
+        "region": "Europe"
+      },
+      "endDate": "2026-08-23",
+      "engagements": [],
+      "eventName": null,
+      "id": "min-aung-hlaing--2026-08-22--RUS",
+      "officialId": "min-aung-hlaing",
+      "purpose": "Official visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_Min_Aung_Hlaing"
+        }
+      ],
+      "startDate": "2026-08-22",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Hanoi",
         "coordinates": [
           105.84117,
@@ -7173,6 +7226,33 @@
         }
       ],
       "startDate": "2026-09-11",
+      "statusHint": null,
+      "type": "state_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Kuala Lumpur",
+        "coordinates": [
+          101.695277777,
+          3.147777777
+        ],
+        "countryCode": "MYS",
+        "region": "Asia"
+      },
+      "endDate": "2026-10-08",
+      "engagements": [],
+      "eventName": null,
+      "id": "min-aung-hlaing--2026-10-07--MYS",
+      "officialId": "min-aung-hlaing",
+      "purpose": "State visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_Min_Aung_Hlaing"
+        }
+      ],
+      "startDate": "2026-10-07",
       "statusHint": null,
       "type": "state_visit"
     },

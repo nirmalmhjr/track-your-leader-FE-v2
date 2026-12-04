@@ -32,7 +32,7 @@
           "url": "https://en.wikipedia.org/wiki/Abulfaz_Elchibey"
         }
       ],
-      "summary": "Abulfaz Gadirgulu oghlu Aliyev (Azerbaijani: Əbülfəz Qədirqulu oğlu Əliyev, 24 June 1938 – 22 August 2000), commonly known as Abulfaz Elchibey, was a Pan-Turkist Azerbaijani nationalist, politician and Soviet dissident who was the first and, as of early 2026, only democratically elected President in post-Soviet Azerbaijan. He served from 17 June 1992 until his ouster in a 24 June 1993 military coup backed by Russia that led to the installation of Heydar Aliyev as president.",
+      "summary": "Abulfaz Gadirgulu oghlu Aliyev (Azerbaijani: Əbülfəz Qədirqulu oğlu Əliyev, 24 June 1938 – 22 August 2000), commonly known as Abulfaz Elchibey, was a Azerbaijani nationalist and Soviet dissident who was the first, and as of today, only democratically elected president of post-Soviet Azerbaijan. He served from 17 June 1992 until his ouster in a 24 June 1993 military coup backed by Russia that led to the installation of Heydar Aliyev as president.",
       "wikidataId": "Q319912"
     },
     {
@@ -222,7 +222,7 @@
           "url": "https://en.wikipedia.org/wiki/Ilham_Aliyev"
         }
       ],
-      "summary": "Ilham Heydar oghlu Aliyev (Azerbaijani: İlham Heydər oğlu Əliyev, born 24 December 1961) is an Azerbaijani politician and statesman who has been the fourth president of Azerbaijan since 2003. He is the son of the previous president, Heydar Aliyev, and has led the New Azerbaijan Party since 2005.",
+      "summary": "Ilham Heydar oghlu Aliyev (born 24 December 1961) is an Azerbaijani politician and statesman who has been the fourth president of Azerbaijan since 2003. He is the son of the previous president, Heydar Aliyev, and has led the New Azerbaijan Party since 2005.",
       "wikidataId": "Q57371"
     },
     {
@@ -269,7 +269,7 @@
       "fullName": "Yaqub Mammadov",
       "id": "yaqub-mammadov",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%AF%D0%B3%D1%83%D0%B1_%D0%9C%D0%B0%D0%BC%D0%BC%D0%B0%D0%B4%D0%BE%D0%B2%2C_%D0%9A%D0%BE%D0%BD%D1%84%D0%B5%D1%80%D0%B5%D0%BD%D1%86%D0%B8%D1%8F%2C_%D0%9C%D0%B8%D1%80%D0%BD%D0%B0%D1%8F_%D0%B8%D0%BD%D0%B8%D1%86%D0%B8%D0%B0%D1%82%D0%B8%D0%B2%D0%B0_%D0%BD%D0%B0_%D0%AE%D0%B6%D0%BD%D0%BE%D0%BC_%D0%9A%D0%B0%D0%B2%D0%BA%D0%B0%D0%B7%D0%B5%2C_%D0%91%D0%B0%D0%BA%D1%83%2C_24.05.2013.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -666,7 +666,7 @@
           "categories": [
             "deputy_leader"
           ],
-          "endDate": "2018-04-21",
+          "endDate": "2024-09-23",
           "id": "ali-ahmadov-p1",
           "ministry": null,
           "portfolio": null,
@@ -681,7 +681,7 @@
           "id": "ali-ahmadov-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2013-10-22",
+          "startDate": null,
           "title": "Member of the National Assembly of Azerbaijan",
           "undated": true
         }
@@ -1003,6 +1003,86 @@
     {
       "aliases": [],
       "countryCode": "AZE",
+      "fullName": "Hikmet Hajizade",
+      "id": "hikmet-hajizade",
+      "party": "Popular Front of Azerbaijan",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hikmat_Hajizade_2_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "1993-01-01",
+          "id": "hikmet-hajizade-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1992-06-13",
+          "title": "Deputy Prime Minister of Azerbaijan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q16368702"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hikmet_Hajizade"
+        }
+      ],
+      "summary": "Hikmet Hajizade (November 11, 1954, Baku – November 20, 2020, Baku) was the politician, diplomat, former ambassador of Azerbaijan to Russia.",
+      "wikidataId": "Q16368702"
+    },
+    {
+      "aliases": [
+        "Ismat Abasov Dursun oglu",
+        "Ismat Abbasov"
+      ],
+      "countryCode": "AZE",
+      "fullName": "Ismat Abasov",
+      "id": "ismat-abasov",
+      "party": "New Azerbaijan Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ismat_Abasov.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2018-04-21",
+          "id": "ismat-abasov-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2013-10-22",
+          "title": "Deputy Prime Minister of Azerbaijan"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2013-10-22",
+          "id": "ismat-abasov-p2",
+          "ministry": "Ministry of Agriculture",
+          "portfolio": "agriculture",
+          "startDate": "2004-10-23",
+          "title": "Minister of Agriculture"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4054337"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ismat_Abasov"
+        }
+      ],
+      "summary": "Ismat Abasov Dursun oglu (born 25 May 1954) (Azerbaijani: Ismət Abasov Dursun oğlu) is an Azerbaijani politician who has served as Deputy Prime Minister of Azerbaijan from 2013-2018. Previously Abasov was First Deputy Minister of Agriculture from October 1997 to October 2004 and Minister of Agriculture from October 2004 to October 2013.",
+      "wikidataId": "Q4054337"
+    },
+    {
+      "aliases": [],
+      "countryCode": "AZE",
       "fullName": "Khalik Mammadov",
       "id": "khalik-mammadov",
       "party": "New Azerbaijan Party",
@@ -1028,6 +1108,37 @@
       ],
       "summary": "Azerbaijani politician.",
       "wikidataId": "Q16375915"
+    },
+    {
+      "aliases": [
+        "Q112286524"
+      ],
+      "countryCode": "AZE",
+      "fullName": "Matvey Radayev",
+      "id": "q112286524",
+      "party": "Communist Party of the Soviet Union",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "1992-06-02",
+          "id": "q112286524-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1991-05-22",
+          "title": "Deputy Prime Minister of Azerbaijan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q112286524"
+        }
+      ],
+      "summary": "",
+      "wikidataId": "Q112286524"
     },
     {
       "aliases": [
@@ -1073,7 +1184,7 @@
           "url": "https://en.wikipedia.org/wiki/Mehriban_Aliyeva"
         }
       ],
-      "summary": "Mehriban Arif gizi Aliyeva Azerbaijani: Mehriban Arif qızı Əliyeva; born 26 August 1964) is an Azerbaijani politician and former physician who is the First Vice President and First Lady of Azerbaijan. She is married to Ilham Aliyev, the president of Azerbaijan.",
+      "summary": "Mehriban Arif gizi Aliyeva is an Azerbaijani politician and former physician who is the First Vice President and First Lady of Azerbaijan. She is married to Ilham Aliyev, the president of Azerbaijan.",
       "wikidataId": "Q671930"
     },
     {
@@ -1262,7 +1373,7 @@
           "categories": [
             "deputy_leader"
           ],
-          "endDate": null,
+          "endDate": "2026-10-19",
           "id": "samir-sharifov-p2",
           "ministry": null,
           "portfolio": null,
@@ -1452,6 +1563,78 @@
       ],
       "summary": "Vice President for Economic Affairs of the State Oil Company of the Republic of Azerbaijan..",
       "wikidataId": "Q16374429"
+    },
+    {
+      "aliases": [
+        "Teymur Yusif oghlu Musayev"
+      ],
+      "countryCode": "AZE",
+      "fullName": "Teymur Musayev",
+      "id": "teymur-musayev",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Teymur_Musayev_in_August_2026.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": null,
+          "id": "teymur-musayev-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-10-19",
+          "title": "Deputy Prime Minister of Azerbaijan"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "teymur-musayev-p2",
+          "ministry": "Ministry of Health",
+          "portfolio": "health",
+          "startDate": null,
+          "title": "Minister of Health"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-10-19",
+          "id": "teymur-musayev-p3",
+          "ministry": "Ministry of Health of the Republic of Azerbaijan",
+          "portfolio": "health",
+          "startDate": "2022-01-19",
+          "title": "Minister of Health of the Republic of Azerbaijan"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2022-01-19",
+          "id": "teymur-musayev-p4",
+          "ministry": "Ministry of Health of the Republic of Azerbaijan",
+          "portfolio": "health",
+          "startDate": "2021-04-23",
+          "title": "Minister of Health of the Republic of Azerbaijan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q106637032"
+        },
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/azerbaijan/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Teymur_Musayev"
+        }
+      ],
+      "summary": "Teymur Yusif oghlu Musayev (Azerbaijani: Teymur Yusif oğlu Musayev, 16 September 1970) is the Deputy Prime Minister of Azerbaijan.",
+      "wikidataId": "Q106637032"
     },
     {
       "aliases": [
@@ -1881,6 +2064,35 @@
       ],
       "summary": "Anar Vagif oglu Aliyev (Azerbaijani: Anar Vaqif oğlu Əliyev) was an Azerbaijani military officer, lieutenant colonel serving in the special forces of the Nakhchivan Garrison, which is part of the Azerbaijani Armed Forces. He had taken part in the 2020 Nagorno-Karabakh war, in which he was killed.",
       "wikidataId": "Q104643372"
+    },
+    {
+      "aliases": [],
+      "countryCode": "AZE",
+      "fullName": "Anar Bayramov",
+      "id": "anar-bayramov",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "anar-bayramov-p1",
+          "ministry": "Ministry of Health of the Republic of Azerbaijan",
+          "portfolio": "health",
+          "startDate": "2026-10-19",
+          "title": "Minister of Health of the Republic of Azerbaijan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141785754"
+        }
+      ],
+      "summary": "Minister of Healthcare of Azerbaijan (since 2026).",
+      "wikidataId": "Q141785754"
     },
     {
       "aliases": [],
@@ -3201,9 +3413,11 @@
       "wikidataId": "Q112995156"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Ilyas Ismayılov"
+      ],
       "countryCode": "AZE",
-      "fullName": "Ilyas Ismayılov",
+      "fullName": "Ilyas Ismayilov",
       "id": "ilyas-ismay-lov",
       "party": "Justice Party",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%C4%B0lyas_%C4%B0smay%C4%B1lov_(cropped).png?width=160",
@@ -3538,7 +3752,7 @@
       "fullName": "Majid Karimov",
       "id": "majid-karimov",
       "party": "New Azerbaijan Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/MAJID_KARIMOV.jpg?width=160",
+      "photoUrl": null,
       "positions": [
         {
           "categories": [
@@ -3658,7 +3872,8 @@
     },
     {
       "aliases": [
-        "Mikayil Chingiz oghlu Jabbarov"
+        "Mikayil Chingiz oghlu Jabbarov",
+        "Mikayıl Çingiz oğlu Cabbarov"
       ],
       "countryCode": "AZE",
       "fullName": "Mikayil Jabbarov",
@@ -4717,6 +4932,17 @@
           "portfolio": null,
           "startDate": "2018-04-23",
           "title": "Chairman of the State Customs Committee"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2018-04-23",
+          "id": "safar-mehdiyev-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2006-02-06",
+          "title": "First Deputy Chairman of the State Customs Committee of Azerbaijan"
         }
       ],
       "sources": [
@@ -4738,7 +4964,7 @@
       "fullName": "Sahil Babayev",
       "id": "sahil-babayev",
       "party": "New Azerbaijan Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sahil_Babayev_-_Maliyy%C9%99_Naziri.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sahil_Babayev_in_2018_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -4835,7 +5061,7 @@
           "url": "https://www.wikidata.org/wiki/Q31294992"
         }
       ],
-      "summary": "Civil servant, Soviet Union.",
+      "summary": "",
       "wikidataId": "Q31294992"
     },
     {
@@ -4928,67 +5154,6 @@
       ],
       "summary": "Tajaddin Mehdiyev is an Azerbaijani military leader and politician. He was the Minister of Defense of Azerbaijan and is the Chairman of Committee for Protection of Rights of Officers in Azerbaijan.",
       "wikidataId": "Q3143066"
-    },
-    {
-      "aliases": [
-        "Teymur Yusif oghlu Musayev"
-      ],
-      "countryCode": "AZE",
-      "fullName": "Teymur Musayev",
-      "id": "teymur-musayev",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Teymur_Musayev_in_August_2026.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "teymur-musayev-p1",
-          "ministry": "Ministry of Health",
-          "portfolio": "health",
-          "startDate": "2022-01-19",
-          "title": "Minister of Health"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "teymur-musayev-p2",
-          "ministry": "Ministry of Health of the Republic of Azerbaijan",
-          "portfolio": "health",
-          "startDate": "2022-01-19",
-          "title": "Minister of Health of the Republic of Azerbaijan"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2022-01-19",
-          "id": "teymur-musayev-p3",
-          "ministry": "Ministry of Health of the Republic of Azerbaijan",
-          "portfolio": "health",
-          "startDate": "2021-04-23",
-          "title": "Minister of Health of the Republic of Azerbaijan"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q106637032"
-        },
-        {
-          "label": "CIA World Leaders",
-          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/azerbaijan/"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Teymur_Musayev"
-        }
-      ],
-      "summary": "Teymur Yusif oghlu Musayev (Azerbaijani: Teymur Yusif oğlu Musayev, 16 September 1970) is the Minister of Healthcare of the Republic of Azerbaijan.",
-      "wikidataId": "Q106637032"
     },
     {
       "aliases": [],
@@ -5363,7 +5528,7 @@
           "url": "https://en.wikipedia.org/wiki/Vilayat_Eyvazov"
         }
       ],
-      "summary": "Vilayat Suleyman oglu Eyvazov (Azerbaijani: Vilayət Süleyman oğlu Eyvazov, born 28 June 1854) is an Azerbaijani politician, colonel general and incumbent Minister of Internal Affairs of Azerbaijan.",
+      "summary": "Vilayat Suleyman oglu Eyvazov (Azerbaijani: Vilayət Süleyman oğlu Eyvazov, born 28 June 1968) is an Azerbaijani politician, colonel general and incumbent Minister of Internal Affairs of Azerbaijan.",
       "wikidataId": "Q64752976"
     },
     {
@@ -5608,7 +5773,7 @@
           "url": "https://www.wikidata.org/wiki/Q141278346"
         }
       ],
-      "summary": "",
+      "summary": "Azerbaijani politician.",
       "wikidataId": "Q141278346"
     },
     {
@@ -6120,7 +6285,7 @@
           "categories": [
             "junior_minister"
           ],
-          "endDate": null,
+          "endDate": "2026-10-27",
           "id": "mirsaleh-seyidov-p1",
           "ministry": null,
           "portfolio": "justice",
@@ -6131,7 +6296,7 @@
           "categories": [
             "senior_official"
           ],
-          "endDate": null,
+          "endDate": "2026-10-27",
           "id": "mirsaleh-seyidov-p2",
           "ministry": null,
           "portfolio": null,
@@ -6216,6 +6381,64 @@
       ],
       "summary": "",
       "wikidataId": "Q134082479"
+    },
+    {
+      "aliases": [],
+      "countryCode": "AZE",
+      "fullName": "Nəzir Əhmədov",
+      "id": "n-zir-hm-dov",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "junior_minister"
+          ],
+          "endDate": "2001-04-30",
+          "id": "n-zir-hm-dov-p1",
+          "ministry": null,
+          "portfolio": "trade",
+          "startDate": "1998-08-12",
+          "title": "Deputy Minister of Economy of Azerbaijan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q61122298"
+        }
+      ],
+      "summary": "",
+      "wikidataId": "Q61122298"
+    },
+    {
+      "aliases": [],
+      "countryCode": "AZE",
+      "fullName": "Oqtay Kərimov",
+      "id": "oqtay-k-rimov",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "junior_minister"
+          ],
+          "endDate": null,
+          "id": "oqtay-k-rimov-p1",
+          "ministry": null,
+          "portfolio": "home_affairs",
+          "startDate": "2022-12-16",
+          "title": "Deputy Minister of Internal Affairs of the Republic of Azerbaijan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q124204795"
+        }
+      ],
+      "summary": "",
+      "wikidataId": "Q124204795"
     },
     {
       "aliases": [
@@ -6309,6 +6532,75 @@
       ],
       "summary": "Rovnag Ibrahim oghlu Abdullayev is an Azerbaijani politician who was the longstanding CEO of SOCAR, Azerbaijan's state-owned oil company from 2005 to 2022. During his tenure, SOCAR was widely characterized as corrupt by transparency advocates and anti-corruption specialists.",
       "wikidataId": "Q1995614"
+    },
+    {
+      "aliases": [],
+      "countryCode": "AZE",
+      "fullName": "Sahib Məmmədov",
+      "id": "sahib-m-mm-dov",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "junior_minister"
+          ],
+          "endDate": "2024-08-27",
+          "id": "sahib-m-mm-dov-p1",
+          "ministry": null,
+          "portfolio": "trade",
+          "startDate": "2021-12-23",
+          "title": "Deputy Minister of Economy of Azerbaijan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q124634809"
+        }
+      ],
+      "summary": "",
+      "wikidataId": "Q124634809"
+    },
+    {
+      "aliases": [],
+      "countryCode": "AZE",
+      "fullName": "Sahib Rzayev",
+      "id": "sahib-rzayev",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "junior_minister"
+          ],
+          "endDate": null,
+          "id": "sahib-rzayev-p1",
+          "ministry": null,
+          "portfolio": "justice",
+          "startDate": "2026-10-27",
+          "title": "Deputy Minister of Justice of the Republic of Azerbaijan"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": null,
+          "id": "sahib-rzayev-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-10-27",
+          "title": "Head of the Azerbaijan Penitentiary Service"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141929762"
+        }
+      ],
+      "summary": "Azerbaijani jurist.",
+      "wikidataId": "Q141929762"
     },
     {
       "aliases": [],
@@ -6432,6 +6724,46 @@
       ],
       "summary": "",
       "wikidataId": "Q134703343"
+    },
+    {
+      "aliases": [],
+      "countryCode": "AZE",
+      "fullName": "Zahid Dünyamalıyev",
+      "id": "zahid-dunyamal-yev",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "junior_minister"
+          ],
+          "endDate": "2005-03-24",
+          "id": "zahid-dunyamal-yev-p1",
+          "ministry": null,
+          "portfolio": "home_affairs",
+          "startDate": "2001-07-18",
+          "title": "Deputy Minister of Internal Affairs of the Republic of Azerbaijan"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2001-07-18",
+          "id": "zahid-dunyamal-yev-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1993-08-08",
+          "title": "First Deputy Minister of Internal Affairs of the Republic of Azerbaijan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q12848218"
+        }
+      ],
+      "summary": "",
+      "wikidataId": "Q12848218"
     },
     {
       "aliases": [],
@@ -6977,6 +7309,52 @@
       ],
       "summary": "",
       "wikidataId": "Q136292039"
+    },
+    {
+      "aliases": [
+        "Heydar Khanish oglu Asadov"
+      ],
+      "countryCode": "AZE",
+      "fullName": "Heydar Asadov",
+      "id": "heydar-asadov",
+      "party": "New Azerbaijan Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Heyd%C9%99r_%C6%8Fs%C9%99dov.jpeg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "heydar-asadov-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2024-09-23",
+          "title": "Member of the National Assembly of Azerbaijan"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2018-04-21",
+          "id": "heydar-asadov-p2",
+          "ministry": "Ministry of Agriculture",
+          "portfolio": "agriculture",
+          "startDate": "2013-10-22",
+          "title": "Minister of Agriculture"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q12840307"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Heydar_Asadov"
+        }
+      ],
+      "summary": "Heydar Khanish oglu Asadov is the Rector of the Azerbaijan State Maritime Academy (as of April 3, 2019), and ex-Minister of Agriculture of the Republic of Azerbaijan.",
+      "wikidataId": "Q12840307"
     },
     {
       "aliases": [
@@ -8532,8 +8910,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -13209,8 +13587,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -13579,8 +13957,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -13708,8 +14086,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -19371,8 +19749,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -20544,8 +20922,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -23729,7 +24107,7 @@
       "type": "diplomatic_visit"
     },
     {
-      "datePrecision": "day",
+      "datePrecision": "month",
       "destination": {
         "city": "Astana",
         "coordinates": [
@@ -23739,19 +24117,19 @@
         "countryCode": "KAZ",
         "region": "Asia"
       },
-      "endDate": "2023-11-03",
+      "endDate": "2023-11-30",
       "engagements": [],
-      "eventName": "2023 Organization of Turkic States summit",
-      "id": "ilham-aliyev--2023-11-03--KAZ",
+      "eventName": null,
+      "id": "ilham-aliyev--2023-11-01--KAZ",
       "officialId": "ilham-aliyev",
-      "purpose": "Attended the 2023 Organization of Turkic States summit",
+      "purpose": "Attended 10th summit of the Organization of Turkic States.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/2023_Organization_of_Turkic_States_summit"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Ilham_Aliyev"
         }
       ],
-      "startDate": "2023-11-03",
+      "startDate": "2023-11-01",
       "statusHint": null,
       "type": "summit"
     },
@@ -24379,21 +24757,21 @@
       "engagements": [
         "Gave a public address"
       ],
-      "eventName": "2024 Organization of Turkic States summit",
-      "id": "ilham-aliyev--2024-11-06--KGZ",
+      "eventName": "Organization of Turkic States (OTS) Summit",
+      "id": "ilham-aliyev--2024-11-05--KGZ",
       "officialId": "ilham-aliyev",
-      "purpose": "Attended the 2024 Organization of Turkic States summit",
+      "purpose": "Attended Organization of Turkic States (OTS) Summit",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/2024_Organization_of_Turkic_States_summit"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Ilham_Aliyev"
         },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2024-11-06",
+      "startDate": "2024-11-05",
       "statusHint": null,
       "type": "summit"
     },
@@ -24908,8 +25286,8 @@
       "destination": {
         "city": "Sharm El Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -25426,7 +25804,7 @@
       "type": "state_visit"
     },
     {
-      "datePrecision": "day",
+      "datePrecision": "month",
       "destination": {
         "city": "Avaza",
         "coordinates": [
@@ -25436,105 +25814,24 @@
         "countryCode": "TKM",
         "region": "Asia"
       },
-      "endDate": "2026-10-09",
+      "endDate": "2026-10-31",
       "engagements": [],
       "eventName": null,
-      "id": "ilham-aliyev--2026-10-09--TKM",
+      "id": "ilham-aliyev--2026-10-01--TKM",
       "officialId": "ilham-aliyev",
-      "purpose": "Aliyev is with Prime Minister of Armenia Nikol Pashinyan plan attend the 2026 CIS summit.",
+      "purpose": "Attended the CIS summit.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Ilham_Aliyev"
         }
       ],
-      "startDate": "2026-10-09",
-      "statusHint": "planned",
+      "startDate": "2026-10-01",
+      "statusHint": null,
       "type": "summit"
     },
     {
-      "datePrecision": "day",
-      "destination": {
-        "city": "Budapest",
-        "coordinates": [
-          19.040833333,
-          47.498333333
-        ],
-        "countryCode": "HUN",
-        "region": "Europe"
-      },
-      "endDate": "2026-10-23",
-      "engagements": [],
-      "eventName": null,
-      "id": "ilham-aliyev--2026-10-22--HUN",
-      "officialId": "ilham-aliyev",
-      "purpose": "Aliyev is expected to attend the 70th Anniversary Commemoration Ceremony Hungarian Revolution of 1956.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Ilham_Aliyev"
-        }
-      ],
-      "startDate": "2026-10-22",
-      "statusHint": "planned",
-      "type": "other"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
-        "city": "Ankara",
-        "coordinates": [
-          32.83869,
-          39.93576
-        ],
-        "countryCode": "TUR",
-        "region": "Asia"
-      },
-      "endDate": "2026-10-30",
-      "engagements": [],
-      "eventName": null,
-      "id": "ilham-aliyev--2026-10-30--TUR",
-      "officialId": "ilham-aliyev",
-      "purpose": "Aliyev is plan to attend the 13th OTS summit.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Ilham_Aliyev"
-        }
-      ],
-      "startDate": "2026-10-30",
-      "statusHint": "planned",
-      "type": "summit"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
-        "city": "Antalya",
-        "coordinates": [
-          30.69556,
-          36.90812
-        ],
-        "countryCode": "TUR",
-        "region": "Asia"
-      },
-      "endDate": "2026-11-12",
-      "engagements": [],
-      "eventName": null,
-      "id": "ilham-aliyev--2026-11-11--TUR",
-      "officialId": "ilham-aliyev",
-      "purpose": "Aliyev is expected to attend the 2026 United Nations Climate Change Conference.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Ilham_Aliyev"
-        }
-      ],
-      "startDate": "2026-11-11",
-      "statusHint": "planned",
-      "type": "conference"
-    },
-    {
-      "datePrecision": "day",
+      "datePrecision": "month",
       "destination": {
         "city": "Dublin",
         "coordinates": [
@@ -25544,48 +25841,75 @@
         "countryCode": "IRL",
         "region": "Europe"
       },
-      "endDate": "2026-11-12",
+      "endDate": "2026-11-30",
       "engagements": [],
       "eventName": null,
-      "id": "ilham-aliyev--2026-11-12--IRL",
+      "id": "ilham-aliyev--2026-11-01--IRL",
       "officialId": "ilham-aliyev",
-      "purpose": "Aliyev is plan to attend the 9th European Political Community Summit.",
+      "purpose": "Attended the 9th European Political Community Summit.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Ilham_Aliyev"
         }
       ],
-      "startDate": "2026-11-12",
-      "statusHint": "planned",
+      "startDate": "2026-11-01",
+      "statusHint": null,
       "type": "summit"
     },
     {
       "datePrecision": "month",
       "destination": {
-        "city": "Saint Petersburg",
+        "city": "Antalya",
         "coordinates": [
-          30.316666666,
-          59.95
+          30.69556,
+          36.90812
         ],
-        "countryCode": "RUS",
-        "region": "Europe"
+        "countryCode": "TUR",
+        "region": "Asia"
       },
-      "endDate": "2026-12-31",
+      "endDate": "2026-11-30",
       "engagements": [],
       "eventName": null,
-      "id": "ilham-aliyev--2026-12-01--RUS",
+      "id": "ilham-aliyev--2026-11-01--TUR",
       "officialId": "ilham-aliyev",
-      "purpose": "Aliyev is with Prime Minister of Armenia Nikol Pashinyan plan attend the informal CIS summit.",
+      "purpose": "Attended the 2026 United Nations Climate Change Conference.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Ilham_Aliyev"
         }
       ],
-      "startDate": "2026-12-01",
-      "statusHint": "planned",
-      "type": "summit"
+      "startDate": "2026-11-01",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "month",
+      "destination": {
+        "city": "Hanoi",
+        "coordinates": [
+          105.84117,
+          21.0245
+        ],
+        "countryCode": "VNM",
+        "region": "Asia"
+      },
+      "endDate": "2026-11-30",
+      "engagements": [],
+      "eventName": null,
+      "id": "ilham-aliyev--2026-11-01--VNM",
+      "officialId": "ilham-aliyev",
+      "purpose": "Official visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Ilham_Aliyev"
+        }
+      ],
+      "startDate": "2026-11-01",
+      "statusHint": null,
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
@@ -25611,6 +25935,33 @@
         }
       ],
       "startDate": "2026-12-14",
+      "statusHint": "planned",
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Saint Petersburg",
+        "coordinates": [
+          30.316666666,
+          59.95
+        ],
+        "countryCode": "RUS",
+        "region": "Europe"
+      },
+      "endDate": "2026-12-22",
+      "engagements": [],
+      "eventName": null,
+      "id": "ilham-aliyev--2026-12-21--RUS",
+      "officialId": "ilham-aliyev",
+      "purpose": "Aliyev is with Prime Minister of Armenia Nikol Pashinyan plan attend the informal CIS summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Ilham_Aliyev"
+        }
+      ],
+      "startDate": "2026-12-21",
       "statusHint": "planned",
       "type": "summit"
     },

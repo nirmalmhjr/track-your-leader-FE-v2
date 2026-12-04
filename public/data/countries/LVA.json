@@ -330,7 +330,7 @@
           "url": "https://en.wikipedia.org/wiki/Raimonds_V%C4%93jonis"
         }
       ],
-      "summary": "Raimonds Vējonis is a Latvian politician who served as the 9th President of Latvia from 2015 to 2019 and the president of the Latvian Basketball Association since 2020. He is a member of the Latvian Green Party, part of the Union of Greens and Farmers.",
+      "summary": "Raimonds Vējonis is a Latvian politician who served as the 9th President of Latvia from 2015 to 2019 and the president of the Latvian Basketball Association since 2020. He is a member of the Latvian Green Party, part of the United List.",
       "wikidataId": "Q2416022"
     },
     {
@@ -915,7 +915,7 @@
       "fullName": "Agnese Lāce",
       "id": "agnese-lace",
       "party": "The Progressives",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Agnese_L%C4%81ce%2C_2024-06-20.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Saeimas_20.j%C5%ABnija_s%C4%93de_(cropped_5).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -939,7 +939,7 @@
           "url": "https://en.wikipedia.org/wiki/Agnese_L%C4%81ce"
         }
       ],
-      "summary": "Agnese Lāce (born 23 August 1987) is a Latvian politician of The Progressives who served as minister of culture from 2024 until 2026. She was previously parliamentary secretary to the minister of culture from 2023 to 2024, and worked at Providus from 2016 to 2023.",
+      "summary": "Agnese Lāce (born 23 August 1987 in Talsi) is a Latvian politician of The Progressives and researcher who served as Minister of Culture from 2024 until 2026. She was previously Parliamentary Secretary to the Minister of Culture from 2023 to 2024, and worked at Providus from 2016 to 2023.",
       "wikidataId": "Q126716527"
     },
     {
@@ -1280,94 +1280,6 @@
       ],
       "summary": "Artūrs Toms Plešs (born 4 January 1992) is a Latvian politician. As of 17 December 2020, he serves as Minister for Environmental Protection and Regional Development in the cabinet of Prime Minister Arturs Krišjānis Kariņš.",
       "wikidataId": "Q58371508"
-    },
-    {
-      "aliases": [],
-      "countryCode": "LVA",
-      "fullName": "Arvils Ašeradens",
-      "id": "arvils-aseradens",
-      "party": "Unity",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Flickr_-_Saeima_-_10.Saeimas_deput%C4%81ts_Arvils_A%C5%A1eradens.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "arvils-aseradens-p1",
-          "ministry": "Ministry of Finance",
-          "portfolio": "finance",
-          "startDate": "2022-12-14",
-          "title": "Minister of Finance"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "arvils-aseradens-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2018-11-06",
-          "title": "Deputy of Saeima"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2019-01-23",
-          "id": "arvils-aseradens-p3",
-          "ministry": "Ministry of the Economy",
-          "portfolio": "trade",
-          "startDate": "2016-02-11",
-          "title": "Minister of the Economy"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2017-06-22",
-          "id": "arvils-aseradens-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2017-06-22",
-          "title": "Deputy of Saeima"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2014-11-04",
-          "id": "arvils-aseradens-p5",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2011-11-03",
-          "title": "Deputy of Saeima"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2011-10-17",
-          "id": "arvils-aseradens-p6",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2010-11-02",
-          "title": "Deputy of Saeima"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q12667125"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Arvils_A%C5%A1eradens"
-        }
-      ],
-      "summary": "Arvils Ašeradens (born 30 December 1962) is a Latvian politician who was a former Minister for Economics and Deputy Prime Minister in the Kučinskis cabinet.",
-      "wikidataId": "Q12667125"
     },
     {
       "aliases": [],
@@ -2713,7 +2625,7 @@
           "url": "https://www.wikidata.org/wiki/Q16358642"
         }
       ],
-      "summary": "Civil servant, Latvia.",
+      "summary": "",
       "wikidataId": "Q16358642"
     },
     {
@@ -3005,6 +2917,116 @@
     {
       "aliases": [],
       "countryCode": "LVA",
+      "fullName": "Māris Kučinskis",
+      "id": "maris-kucinskis",
+      "party": "Liepāja Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Flickr_-_Saeima_-_10.Saeimas_deput%C4%81ts_M%C4%81ris_Ku%C4%8Dinskis.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "maris-kucinskis-p1",
+          "ministry": "Ministry of Finance",
+          "portfolio": "finance",
+          "startDate": "2026-05-28",
+          "title": "Minister of Finance"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "maris-kucinskis-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2018-11-06",
+          "title": "Deputy of Saeima"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2023-09-15",
+          "id": "maris-kucinskis-p3",
+          "ministry": "Ministry of Interior",
+          "portfolio": "home_affairs",
+          "startDate": "2022-12-14",
+          "title": "Minister for Interior"
+        },
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "2019-01-23",
+          "id": "maris-kucinskis-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2016-02-11",
+          "title": "Prime Minister of Latvia"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2016-02-18",
+          "id": "maris-kucinskis-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2014-11-04",
+          "title": "Deputy of Saeima"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2014-11-04",
+          "id": "maris-kucinskis-p6",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2014-06-05",
+          "title": "Deputy of Saeima"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2011-10-17",
+          "id": "maris-kucinskis-p7",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2010-11-02",
+          "title": "Deputy of Saeima"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2010-11-02",
+          "id": "maris-kucinskis-p8",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2006-11-07",
+          "title": "Deputy of Saeima"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q6112509"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/M%C4%81ris_Ku%C4%8Dinskis"
+        }
+      ],
+      "summary": "Māris Kučinskis (born 28 November 1961) is a Latvian politician, who served as the prime minister of Latvia, from 2016 to 2019.",
+      "wikidataId": "Q6112509"
+    },
+    {
+      "aliases": [],
+      "countryCode": "LVA",
       "fullName": "Māris Sprindžuks",
       "id": "maris-sprindzuks",
       "party": null,
@@ -3102,7 +3124,7 @@
           "url": "https://en.wikipedia.org/wiki/Nauris_Puntulis"
         }
       ],
-      "summary": "Nauris Puntulis (born 17 July 1961) is a Latvian singer and politician. From July 8, 2019 to September 15, 2023, he served as the Minister of Culture in the Kariņš cabinet.",
+      "summary": "Nauris Puntulis (born 17 July 1961) is a Latvian singer and politician. From 2019 to 2023, he served as the Minister of Culture in the Kariņš cabinet.",
       "wikidataId": "Q56449573"
     },
     {
@@ -3278,7 +3300,7 @@
           "url": "https://en.wikipedia.org/wiki/Rihards_Kozlovskis"
         }
       ],
-      "summary": "Rihards Kozlovskis (born 26 May 1969) is a Latvian politician and lawyer. He has served as the Minister of the Transport of Latvia since 2026; he had previously served as Minister of the Interior from 2011 to 2019, and from 2023 until 2026.",
+      "summary": "Rihards Kozlovskis (born 26 May 1969) is a Latvian politician and lawyer. He has served as the Minister of the Transport of Latvia in 2026; he had previously served as Minister of the Interior from 2011 to 2019, and from 2023 until 2026.",
       "wikidataId": "Q2607084"
     },
     {
@@ -3631,7 +3653,7 @@
           "url": "https://www.wikidata.org/wiki/Q16356053"
         }
       ],
-      "summary": "Civil servant, Latvia.",
+      "summary": "",
       "wikidataId": "Q16356053"
     },
     {
@@ -3738,7 +3760,7 @@
       "fullName": "Edgars Skuja",
       "id": "edgars-skuja",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dmitry_Medvedev_29_May_2009-6.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%AD%D0%B4%D0%B3%D0%B0%D1%80%D1%81_%D0%A1%D0%BA%D1%83%D1%8F_%D0%B8_%D0%98%D0%BB%D1%8C%D1%85%D0%B0%D0%BC_%D0%90%D0%BB%D0%B8%D0%B5%D0%B2_%D0%9E%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C_2023.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -4416,6 +4438,94 @@
       ],
       "summary": "Anrijs Matīss (born 13 September 1973) is a Latvian politician and former Minister for Transport of Latvia.",
       "wikidataId": "Q5639367"
+    },
+    {
+      "aliases": [],
+      "countryCode": "LVA",
+      "fullName": "Arvils Ašeradens",
+      "id": "arvils-aseradens",
+      "party": "Unity",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Flickr_-_Saeima_-_10.Saeimas_deput%C4%81ts_Arvils_A%C5%A1eradens.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "arvils-aseradens-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2018-11-06",
+          "title": "Deputy of Saeima"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-05-28",
+          "id": "arvils-aseradens-p2",
+          "ministry": "Ministry of Finance",
+          "portfolio": "finance",
+          "startDate": "2022-12-14",
+          "title": "Minister of Finance"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2019-01-23",
+          "id": "arvils-aseradens-p3",
+          "ministry": "Ministry of the Economy",
+          "portfolio": "trade",
+          "startDate": "2016-02-11",
+          "title": "Minister of the Economy"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2017-06-22",
+          "id": "arvils-aseradens-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2017-06-22",
+          "title": "Deputy of Saeima"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2014-11-04",
+          "id": "arvils-aseradens-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2011-11-03",
+          "title": "Deputy of Saeima"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2011-10-17",
+          "id": "arvils-aseradens-p6",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2010-11-02",
+          "title": "Deputy of Saeima"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q12667125"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Arvils_A%C5%A1eradens"
+        }
+      ],
+      "summary": "Arvils Ašeradens (born 30 December 1962) is a Latvian politician who was a former Minister for Economics and Deputy Prime Minister in the Kučinskis cabinet.",
+      "wikidataId": "Q12667125"
     },
     {
       "aliases": [],
@@ -5686,105 +5796,6 @@
       ],
       "summary": "Linda Mūrniece is a Latvian politician and journalist. She is a member of Unity, and has served as both the Minister for the Interior as well as the Minister for Defence of Latvia.",
       "wikidataId": "Q2560770"
-    },
-    {
-      "aliases": [],
-      "countryCode": "LVA",
-      "fullName": "Māris Kučinskis",
-      "id": "maris-kucinskis",
-      "party": "Liepāja Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Flickr_-_Saeima_-_10.Saeimas_deput%C4%81ts_M%C4%81ris_Ku%C4%8Dinskis.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "maris-kucinskis-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2018-11-06",
-          "title": "Deputy of Saeima"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2023-09-15",
-          "id": "maris-kucinskis-p2",
-          "ministry": "Ministry of Interior",
-          "portfolio": "home_affairs",
-          "startDate": "2022-12-14",
-          "title": "Minister for Interior"
-        },
-        {
-          "categories": [
-            "head_of_government"
-          ],
-          "endDate": "2019-01-23",
-          "id": "maris-kucinskis-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2016-02-11",
-          "title": "Prime Minister of Latvia"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2016-02-18",
-          "id": "maris-kucinskis-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2014-11-04",
-          "title": "Deputy of Saeima"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2014-11-04",
-          "id": "maris-kucinskis-p5",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2014-06-05",
-          "title": "Deputy of Saeima"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2011-10-17",
-          "id": "maris-kucinskis-p6",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2010-11-02",
-          "title": "Deputy of Saeima"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2010-11-02",
-          "id": "maris-kucinskis-p7",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2006-11-07",
-          "title": "Deputy of Saeima"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q6112509"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/M%C4%81ris_Ku%C4%8Dinskis"
-        }
-      ],
-      "summary": "Māris Kučinskis (born 28 November 1961) is a Latvian politician, who served as the prime minister of Latvia, from 2016 to 2019.",
-      "wikidataId": "Q6112509"
     },
     {
       "aliases": [],
@@ -12197,33 +12208,6 @@
       "type": "conference"
     },
     {
-      "datePrecision": "day",
-      "destination": {
-        "city": "Budapest",
-        "coordinates": [
-          19.040833333,
-          47.498333333
-        ],
-        "countryCode": "HUN",
-        "region": "Europe"
-      },
-      "endDate": "2026-10-23",
-      "engagements": [],
-      "eventName": null,
-      "id": "edgars-rinkevics--2026-10-22--HUN",
-      "officialId": "edgars-rinkevics",
-      "purpose": "Rinkēvičs is expected to attend the 70th Anniversary Commemoration Ceremony Hungarian Revolution of 1956.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Edgars_Rink%C4%93vi%C4%8Ds"
-        }
-      ],
-      "startDate": "2026-10-22",
-      "statusHint": "planned",
-      "type": "other"
-    },
-    {
       "datePrecision": "year",
       "destination": {
         "city": "Tirana",
@@ -12249,6 +12233,33 @@
       "startDate": "2027-01-01",
       "statusHint": "planned",
       "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Budapest",
+        "coordinates": [
+          19.040833333,
+          47.498333333
+        ],
+        "countryCode": "HUN",
+        "region": "Europe"
+      },
+      "endDate": "2027-10-23",
+      "engagements": [],
+      "eventName": null,
+      "id": "edgars-rinkevics--2027-10-22--HUN",
+      "officialId": "edgars-rinkevics",
+      "purpose": "Rinkēvičs is expected to attend the 70th Anniversary Commemoration Ceremony Hungarian Revolution of 1956.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Edgars_Rink%C4%93vi%C4%8Ds"
+        }
+      ],
+      "startDate": "2027-10-22",
+      "statusHint": "planned",
+      "type": "other"
     },
     {
       "datePrecision": "year",
@@ -13048,12 +13059,13 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Lviv",
+        "city": "Kyiv",
         "coordinates": [
-          24.0315921,
-          49.841952
+          30.5234,
+          50.4501
         ],
         "countryCode": "UKR",
+        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2023-03-03",
@@ -16628,7 +16640,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://sv.wikipedia.org/wiki/Lista_%C3%B6ver_statsbes%C3%B6k_av_Carl_XVI_Gustaf_av_Sverige"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Carl_XVI_Gustaf"
         }
       ],
       "startDate": "1995-10-16",
@@ -19829,13 +19841,13 @@
       },
       "endDate": "2019-05-09",
       "engagements": [
-        "He expressed support for the Spitzenkandidat process of electing a new European Commissioner used in 2014 that had come under fire by other leaders such as President of France Emm…",
+        "Used in 2014, this election process came under fire by other leaders such as President of France Emmanuel Macron and President of Lithuania Dalia Grybauskaitė.",
         "Signed agreements"
       ],
       "eventName": "European Council Summit",
       "id": "krisjanis-karins--2019-05-09--ROU",
       "officialId": "krisjanis-karins",
-      "purpose": "Meeting with other EU leaders.",
+      "purpose": "In a meeting with other EU leaders, Kariņš expressed support for the Spitzenkandidat process of electing a new European Commissioner.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -20057,13 +20069,13 @@
       },
       "endDate": "2019-07-15",
       "engagements": [
-        "Kariņš met with representatives of the US presidential administration and Congress to have discussions with entrepreneurs, representatives of think-tanks and gave interviews to th…",
-        "The prime minister also met representatives of the Latvian diaspora in New York and Washington."
+        "Vice President Mike Pence, House Speaker Nancy Pelosi, Financial Secretary Steven Mnuchin and Energy Secretary Rick Perry, among others.",
+        "The prime minister also met with members of the Latvian diaspora in New York and Washington."
       ],
       "eventName": null,
       "id": "krisjanis-karins--2019-07-08--USA",
       "officialId": "krisjanis-karins",
-      "purpose": "This was a working visit.",
+      "purpose": "Kariņš met with representatives of the US presidential administration and Congress, including U.S.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -20259,7 +20271,7 @@
       "eventName": null,
       "id": "krisjanis-karins--2020-01-16--BLR",
       "officialId": "krisjanis-karins",
-      "purpose": "He made the short trip across the eastern border to Belarus to meet with his Belarusian counterpart Sergei Roumas and long-time President A…",
+      "purpose": "In neighboring Belarus, Kariņš met with Prime Minister Sergei Roumas and long-time President Alexander Lukashenko.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -20287,7 +20299,7 @@
       },
       "endDate": "2020-01-31",
       "engagements": [
-        "They discussed topical issues with the representatives of the Latvian diaspora, as well as visited two Danish companies: \"State of Green\", which gathers national expertise and ach…",
+        "They discussed topical issues with representatives of the Latvian diaspora, as well as visited two Danish companies: \"State of Green\", which works in green technology, and \"Energy…",
         "Met Prime Minister Mette Frederiksen"
       ],
       "eventName": null,
@@ -20499,7 +20511,7 @@
       "eventName": "European Council Summit",
       "id": "krisjanis-karins--2020-10-01--BEL",
       "officialId": "krisjanis-karins",
-      "purpose": "Kariņs attended an extraordinary European Council.",
+      "purpose": "Kariņs attended a European Council.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -20887,7 +20899,7 @@
       },
       "endDate": "2022-01-19",
       "engagements": [
-        "The leaders also exchanged views on the situation in Ukraine, the activities of the Alexander Lukashenko regime in Belarus, and energy policy in Europe, emphasizing that Poland an…"
+        "The leaders also discussed the situation in Ukraine, the activities of the Alexander Lukashenko regime in Belarus, and energy policy in Europe, emphasizing that Poland and Latvia…"
       ],
       "eventName": null,
       "id": "krisjanis-karins--2022-01-19--POL",
@@ -21115,13 +21127,13 @@
       },
       "endDate": "2022-05-12",
       "engagements": [
-        "The Prime Minister Kariņš highlighted Canada's contribution to strengthening Baltic regional security.",
-        "Officials discussed the international security situation regarding the Russian invasion of Ukraine, further support to Ukraine, discussed ways to strengthen NATO's deterrence and…"
+        "Kariņš highlighted Canada's contribution to strengthening Baltic regional security.",
+        "Officials discussed the international security situation regarding the Russian invasion of Ukraine, and ways to strengthen NATO's deterrence and defence measures ahead of an upcom…"
       ],
       "eventName": null,
       "id": "krisjanis-karins--2022-05-11--CAN",
       "officialId": "krisjanis-karins",
-      "purpose": "On 11 May, he met the Honourable Anthony Rota, Speaker of the House of Commons, and with the Deputy Prime Minister and Minister of Finance,…",
+      "purpose": "Kariņš met the Honourable Anthony Rota, Speaker of the House of Commons, as well as the Deputy Prime Minister and Minister of Finance, Chry…",
       "sources": [
         {
           "label": "Wikipedia",
@@ -21208,7 +21220,7 @@
       },
       "endDate": "2022-06-01",
       "engagements": [
-        "Met with President of Moldova Maia Sandu",
+        "Met with President of Moldova Maia Sandu.",
         "Gave a public address"
       ],
       "eventName": "European People's Party (EPP) Congress",
@@ -21470,7 +21482,7 @@
       "eventName": "Estonia-Latvia-Lithuania Trilateral Meeting",
       "id": "krisjanis-karins--2022-09-04--DEU",
       "officialId": "krisjanis-karins",
-      "purpose": "Krišjānis Kariņš participated in a festive ceremony with Estonian Prime Minister Kaja Kallas and Lithuanian Prime Minister Ingrida Šimonytė…",
+      "purpose": "Krišjānis Kariņš participated in a ceremony with Estonian Prime Minister Kaja Kallas and Lithuanian Prime Minister Ingrida Šimonytė in Berl…",
       "sources": [
         {
           "label": "Wikipedia",
@@ -21501,7 +21513,7 @@
       "eventName": "European Council Summit",
       "id": "krisjanis-karins--2022-10-06--CZE",
       "officialId": "krisjanis-karins",
-      "purpose": "Attended at the Prague Castle the 1st European Political Community Summit and an informal European Council.",
+      "purpose": "Attended the 1st European Political Community Summit, and an informal European Council meeting at the Prague Castle.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -21535,7 +21547,7 @@
       "eventName": "European Council Summit",
       "id": "krisjanis-karins--2022-10-20--BEL",
       "officialId": "krisjanis-karins",
-      "purpose": "Participation in the European Council.",
+      "purpose": "Participated in the European Council.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -21727,7 +21739,7 @@
       "eventName": null,
       "id": "krisjanis-karins--2023-03-16--UKR",
       "officialId": "krisjanis-karins",
-      "purpose": "Met with President Volodymyr Zelenskyy.",
+      "purpose": "Met with President Volodymyr Zelenskyy to discuss Latvian military support against the Russian invasion.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -26178,7 +26190,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://sv.wikipedia.org/wiki/Lista_%C3%B6ver_statsbes%C3%B6k_av_Carl_XVI_Gustaf_av_Sverige"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Carl_XVI_Gustaf"
         }
       ],
       "startDate": "2005-03-31",

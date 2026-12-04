@@ -5,8 +5,7 @@
         "Alex Stubb",
         "Alexander Cai-Göran Stubb",
         "C.-G. Alexander Stubb",
-        "Cai-Göran Alexander Stubb",
-        "STUBB ACG"
+        "Cai-Göran Alexander Stubb"
       ],
       "countryCode": "FIN",
       "fullName": "Alexander Stubb",
@@ -4296,7 +4295,7 @@
           "id": "jussi-saukkonen-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1958-07-22",
+          "startDate": "1949-09-01",
           "title": "Member of the Parliament of Finland"
         },
         {
@@ -4307,7 +4306,7 @@
           "id": "jussi-saukkonen-p3",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1949-09-01",
+          "startDate": "1958-07-22",
           "title": "Member of the Parliament of Finland"
         },
         {
@@ -4318,7 +4317,7 @@
           "id": "jussi-saukkonen-p4",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1958-07-22",
+          "startDate": "1949-09-01",
           "title": "Member of the Parliament of Finland"
         },
         {
@@ -4329,7 +4328,7 @@
           "id": "jussi-saukkonen-p5",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1949-09-01",
+          "startDate": "1958-07-22",
           "title": "Member of the Parliament of Finland"
         }
       ],
@@ -4744,6 +4743,41 @@
     },
     {
       "aliases": [
+        "Keijo Tero Korhonen"
+      ],
+      "countryCode": "FIN",
+      "fullName": "Keijo Korhonen",
+      "id": "keijo-korhonen",
+      "party": "Centre Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Keijo_Korhonen_1993_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1977-05-15",
+          "id": "keijo-korhonen-p1",
+          "ministry": "Ministry of Foreign Affairs of Finland",
+          "portfolio": "foreign_affairs",
+          "startDate": "1976-09-29",
+          "title": "Minister for Foreign Affairs of Finland"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1335237"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Keijo_Korhonen_(politician)"
+        }
+      ],
+      "summary": "Keijo Tero Korhonen (23 February 1934 – 6 June 2022) was a Finnish politician, ambassador, and professor. During his political career, he served as the Finnish foreign minister and Permanent Representative of Finland to the United Nations.",
+      "wikidataId": "Q1335237"
+    },
+    {
+      "aliases": [
         "Kimmo Kalevi Immeri Sasi"
       ],
       "countryCode": "FIN",
@@ -5049,7 +5083,8 @@
     },
     {
       "aliases": [
-        "Kaarlo Lauri Torvald Malmberg"
+        "Kaarlo Lauri Torvald Malmberg",
+        "Malmberg"
       ],
       "countryCode": "FIN",
       "fullName": "Lauri Malmberg",
@@ -6367,7 +6402,9 @@
       "wikidataId": "Q4357515"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Paavo Ilmari Rantanen"
+      ],
       "countryCode": "FIN",
       "fullName": "Paavo Rantanen",
       "id": "paavo-rantanen",
@@ -6396,7 +6433,7 @@
           "url": "https://en.wikipedia.org/wiki/Paavo_Rantanen"
         }
       ],
-      "summary": "Paavo Rantanen (born 28 February 1934) is a Finnish former Foreign Ministry official who was briefly the Minister for Foreign Affairs. Rantanen was an undersecretary of foreign trade before becoming the Finnish ambassador to Washington.",
+      "summary": "Paavo Ilmari Rantanen (28 February 1934 – 16 October 2026) was a Finnish former Foreign Ministry official who was briefly the Minister for Foreign Affairs. Rantanen was an undersecretary of foreign trade before becoming the Finnish ambassador to Washington.",
       "wikidataId": "Q4348163"
     },
     {
@@ -7244,7 +7281,7 @@
           "id": "sari-essayah-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2015-04-22",
+          "startDate": "2019-04-17",
           "title": "Member of the Parliament of Finland"
         },
         {
@@ -7255,7 +7292,7 @@
           "id": "sari-essayah-p3",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2019-04-17",
+          "startDate": "2015-04-22",
           "title": "Member of the Parliament of Finland"
         },
         {
@@ -8062,43 +8099,6 @@
       ],
       "summary": "Ulla-Maj Wideroos (born 22 October 1951 in Jakobstad, Finland) is a Finnish politician and former minister who belongs to the Swedish People's Party. She has an education in economy and trade.",
       "wikidataId": "Q3497402"
-    },
-    {
-      "aliases": [
-        "Urho Castren",
-        "Urho Jonas Castrén"
-      ],
-      "countryCode": "FIN",
-      "fullName": "Urho Castrén",
-      "id": "urho-castren",
-      "party": "National Coalition Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Urho_Castr%C3%A9n.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "urho-castren-p1",
-          "ministry": "Ministry of Justice of Finland",
-          "portfolio": "justice",
-          "startDate": null,
-          "title": "Minister of Justice of Finland",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q1371055"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Urho_Castr%C3%A9n"
-        }
-      ],
-      "summary": "Urho Jonas Castrén (30 December 1886, in Jyväskylä – 8 March 1965, in Helsinki) was a judge, serving for 27 years as the President of the Supreme Administrative Court of Finland. During the constitutional crisis of 1944, Castrén, representing the National Coalition Party, became Prime Minister of Finland briefly.",
-      "wikidataId": "Q1371055"
     },
     {
       "aliases": [],
@@ -9829,52 +9829,6 @@
       "wikidataId": "Q1691981"
     },
     {
-      "aliases": [
-        "Keijo Tero Korhonen"
-      ],
-      "countryCode": "FIN",
-      "fullName": "Keijo Korhonen",
-      "id": "keijo-korhonen",
-      "party": "Centre Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Keijo_Korhonen_1993_(cropped).jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": "1986-01-01",
-          "id": "keijo-korhonen-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1982-01-01",
-          "title": "Permanent Representative of Finland to the United Nations"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1977-05-15",
-          "id": "keijo-korhonen-p2",
-          "ministry": "Ministry of Foreign Affairs of Finland",
-          "portfolio": "foreign_affairs",
-          "startDate": "1976-09-29",
-          "title": "Minister for Foreign Affairs of Finland"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q1335237"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Keijo_Korhonen_(politician)"
-        }
-      ],
-      "summary": "Keijo Tero Korhonen (23 February 1934 – 6 June 2022) was a Finnish politician, ambassador, and professor. During his political career, he served as the Finnish foreign minister and Permanent Representative of Finland to the United Nations.",
-      "wikidataId": "Q1335237"
-    },
-    {
       "aliases": [],
       "countryCode": "FIN",
       "fullName": "Leena-Kaisa Mikkola",
@@ -10311,7 +10265,7 @@
           "id": "anne-mari-virolainen-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2007-03-21",
+          "startDate": "2019-04-17",
           "title": "Member of the Parliament of Finland"
         },
         {
@@ -10322,7 +10276,7 @@
           "id": "anne-mari-virolainen-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2019-04-17",
+          "startDate": "2007-03-21",
           "title": "Member of the Parliament of Finland"
         },
         {
@@ -10564,7 +10518,7 @@
           "id": "antti-kaikkonen-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2003-03-19",
+          "startDate": "2019-04-17",
           "title": "Member of the Parliament of Finland"
         },
         {
@@ -10575,7 +10529,7 @@
           "id": "antti-kaikkonen-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2019-04-17",
+          "startDate": "2003-03-19",
           "title": "Member of the Parliament of Finland"
         },
         {
@@ -11661,7 +11615,7 @@
           "url": "https://en.wikipedia.org/wiki/Emma_Kari"
         }
       ],
-      "summary": "Emma Karoliina Kari (born 15 May 1983 in Espoo) is a Finnish politician of the Green League. She was elected to the Parliament of Finland in the 2015 parliamentary election with a vote total of 4,647.",
+      "summary": "Emma Karoliina Kari (born 15 May 1983 in Espoo) is an author and Finnish politician of the Green League, a former Member of Parliament and Minister of the Environment and Climate. Kari has been a member of the City Council of Helsinki since 2008.",
       "wikidataId": "Q16299674"
     },
     {
@@ -13950,7 +13904,7 @@
           "id": "katri-kulmuni-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2019-04-17",
+          "startDate": "2015-04-22",
           "title": "Member of the Parliament of Finland"
         },
         {
@@ -13961,7 +13915,7 @@
           "id": "katri-kulmuni-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2015-04-22",
+          "startDate": "2019-04-17",
           "title": "Member of the Parliament of Finland"
         },
         {
@@ -16053,7 +16007,7 @@
           "id": "onni-peltonen-p4",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1945-01-01",
+          "startDate": "1951-01-01",
           "title": "Finnish Minister of Employment"
         },
         {
@@ -16064,7 +16018,7 @@
           "id": "onni-peltonen-p5",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1951-01-01",
+          "startDate": "1945-01-01",
           "title": "Finnish Minister of Employment"
         },
         {
@@ -16075,7 +16029,7 @@
           "id": "onni-peltonen-p6",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1948-01-01",
+          "startDate": "1951-01-01",
           "title": "Finnish Minister of Employment"
         },
         {
@@ -16097,7 +16051,7 @@
           "id": "onni-peltonen-p8",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1951-01-01",
+          "startDate": "1948-01-01",
           "title": "Finnish Minister of Employment"
         },
         {
@@ -16108,7 +16062,7 @@
           "id": "onni-peltonen-p9",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1948-01-01",
+          "startDate": "1951-01-01",
           "title": "Finnish Minister of Employment"
         },
         {
@@ -16119,7 +16073,7 @@
           "id": "onni-peltonen-p10",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1945-01-01",
+          "startDate": "1948-01-01",
           "title": "Finnish Minister of Employment"
         },
         {
@@ -16130,7 +16084,7 @@
           "id": "onni-peltonen-p11",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1951-01-01",
+          "startDate": "1945-01-01",
           "title": "Finnish Minister of Employment"
         }
       ],
@@ -16544,7 +16498,7 @@
           "url": "https://en.wikipedia.org/wiki/P%C3%A4ivi_R%C3%A4s%C3%A4nen"
         }
       ],
-      "summary": "Päivi Maria Räsänen, née Kuvaja (born 19 December 1959), is a Finnish politician. She was the chairwoman of the Christian Democrats from 2004 to 2015, and the Minister of the Interior of Finland between 2011 and 2015.",
+      "summary": "Päivi Maria Räsänen, née Kuvaja (born 19 December 1959), is a Finnish politician and physician. She was the chairwoman of the Christian Democrats from 2004 to 2015, and the Minister of the Interior of Finland between 2011 and 2015.",
       "wikidataId": "Q438819"
     },
     {
@@ -18179,7 +18133,7 @@
           "url": "https://en.wikipedia.org/wiki/Tanja_Karpela"
         }
       ],
-      "summary": "Tanja Tellervo Karpela is a Finnish former politician and beauty pageant titleholder who was crowned Miss Finland 1991. She was a Member of Parliament of Finland from 1999 to 2011 and served in the government of Finland as Minister of Culture from 2003 to 2007.",
+      "summary": "Tanja Tellervo Karpela is a Finnish coach of women's italian football, manager of Women's Serie A, former politician and beauty pageant titleholder who was crowned Miss Finland 1991. She was a Member of Parliament of Finland from 1999 to 2011 and served in the government of Finland as Minister of Culture from 2003 to 2007.",
       "wikidataId": "Q133361"
     },
     {
@@ -19226,7 +19180,7 @@
       "fullName": "Yrjö Puhakka",
       "id": "yrjo-puhakka",
       "party": "National Coalition Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kallion-IV-hallitus.jpg?width=160",
+      "photoUrl": null,
       "positions": [
         {
           "categories": [
@@ -19532,10 +19486,21 @@
         },
         {
           "categories": [
+            "judiciary"
+          ],
+          "endDate": "1965-01-01",
+          "id": "reino-kuuskoski-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1958-01-01",
+          "title": "President of the Supreme Administrative Court"
+        },
+        {
+          "categories": [
             "head_of_government"
           ],
           "endDate": "1958-08-29",
-          "id": "reino-kuuskoski-p2",
+          "id": "reino-kuuskoski-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "1958-04-26",
@@ -19546,7 +19511,7 @@
             "minister"
           ],
           "endDate": "1954-01-01",
-          "id": "reino-kuuskoski-p3",
+          "id": "reino-kuuskoski-p4",
           "ministry": "Ministry of Justice of Finland",
           "portfolio": "justice",
           "startDate": "1953-01-01",
@@ -19565,6 +19530,54 @@
       ],
       "summary": "Reino Iisakki Kuuskoski (18 January 1907 – 27 January 1965) was a Finnish jurist, born in Loimaa. Kuuskoski was a member of the Agrarian League.",
       "wikidataId": "Q708302"
+    },
+    {
+      "aliases": [
+        "Urho Castren",
+        "Urho Jonas Castrén"
+      ],
+      "countryCode": "FIN",
+      "fullName": "Urho Castrén",
+      "id": "urho-castren",
+      "party": "National Coalition Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Urho_Castr%C3%A9n.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "judiciary"
+          ],
+          "endDate": "1956-01-01",
+          "id": "urho-castren-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1929-01-01",
+          "title": "President of the Supreme Administrative Court"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "urho-castren-p2",
+          "ministry": "Ministry of Justice of Finland",
+          "portfolio": "justice",
+          "startDate": null,
+          "title": "Minister of Justice of Finland",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1371055"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Urho_Castr%C3%A9n"
+        }
+      ],
+      "summary": "Urho Jonas Castrén (30 December 1886, in Jyväskylä – 8 March 1965, in Helsinki) was a judge, serving for 27 years as the President of the Supreme Administrative Court of Finland. During the constitutional crisis of 1944, Castrén, representing the National Coalition Party, became Prime Minister of Finland briefly.",
+      "wikidataId": "Q1371055"
     },
     {
       "aliases": [
@@ -19894,7 +19907,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Alexander_Stubb"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Carl_XVI_Gustaf"
         },
         {
           "label": "COLT dataset",
@@ -20443,7 +20456,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Alexander_Stubb"
+          "url": "https://no.wikipedia.org/wiki/Liste_over_statsbes%C3%B8k_under_Harald_V"
         },
         {
           "label": "COLT dataset",
@@ -21611,7 +21624,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Alexander_Stubb"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Willem-Alexander_of_the_Netherlands"
         },
         {
           "label": "COLT dataset",
@@ -22362,32 +22375,113 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Budapest",
+        "city": "Oslo",
         "coordinates": [
-          19.040833333,
-          47.498333333
+          10.738888888,
+          59.913333333
         ],
-        "countryCode": "HUN",
+        "countryCode": "NOR",
         "region": "Europe"
       },
-      "endDate": "2026-10-23",
+      "endDate": "2026-10-08",
       "engagements": [],
       "eventName": null,
-      "id": "alexander-stubb--2026-10-22--HUN",
+      "id": "alexander-stubb--2026-10-08--NOR",
       "officialId": "alexander-stubb",
-      "purpose": "Stubb is with Prime Minister Petteri Orpo scheduled to the 70th Anniversary Commemoration Ceremony Hungarian Revolution of 1956.",
+      "purpose": "Working visit",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Alexander_Stubb"
         }
       ],
-      "startDate": "2026-10-22",
-      "statusHint": "planned",
-      "type": "other"
+      "startDate": "2026-10-08",
+      "statusHint": null,
+      "type": "official_visit"
     },
     {
-      "datePrecision": "month",
+      "datePrecision": "day",
+      "destination": {
+        "city": "Oslo",
+        "coordinates": [
+          10.738888888,
+          59.913333333
+        ],
+        "countryCode": "NOR",
+        "region": "Europe"
+      },
+      "endDate": "2026-10-20",
+      "engagements": [],
+      "eventName": null,
+      "id": "alexander-stubb--2026-10-20--NOR",
+      "officialId": "alexander-stubb",
+      "purpose": "Working visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Alexander_Stubb"
+        }
+      ],
+      "startDate": "2026-10-20",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brugge",
+        "coordinates": [
+          3.224166666,
+          51.208888888
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2026-10-26",
+      "engagements": [],
+      "eventName": null,
+      "id": "alexander-stubb--2026-10-26--BEL",
+      "officialId": "alexander-stubb",
+      "purpose": "Working visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Alexander_Stubb"
+        }
+      ],
+      "startDate": "2026-10-26",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Gothenburg",
+        "coordinates": [
+          11.9675,
+          57.7075
+        ],
+        "countryCode": "SWE",
+        "region": "Europe"
+      },
+      "endDate": "2026-11-05",
+      "engagements": [],
+      "eventName": null,
+      "id": "alexander-stubb--2026-11-05--SWE",
+      "officialId": "alexander-stubb",
+      "purpose": "Working visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Alexander_Stubb"
+        }
+      ],
+      "startDate": "2026-11-05",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
       "destination": {
         "city": "Antalya",
         "coordinates": [
@@ -22397,21 +22491,21 @@
         "countryCode": "TUR",
         "region": "Asia"
       },
-      "endDate": "2026-11-30",
+      "endDate": "2026-11-12",
       "engagements": [],
       "eventName": null,
-      "id": "alexander-stubb--2026-11-01--TUR",
+      "id": "alexander-stubb--2026-11-11--TUR",
       "officialId": "alexander-stubb",
-      "purpose": "Stubb is scheduled to attend the 2026 United Nations Climate Change Conference.",
+      "purpose": "Working visit",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Alexander_Stubb"
         }
       ],
-      "startDate": "2026-11-01",
-      "statusHint": "planned",
-      "type": "conference"
+      "startDate": "2026-11-11",
+      "statusHint": null,
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
@@ -22836,7 +22930,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://sv.wikipedia.org/wiki/Lista_%C3%B6ver_statsbes%C3%B6k_av_Carl_XVI_Gustaf_av_Sverige"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Carl_XVI_Gustaf"
         },
         {
           "label": "COLT dataset",
@@ -27776,7 +27870,7 @@
       "eventName": null,
       "id": "petteri-orpo--2023-06-29--BEL",
       "officialId": "petteri-orpo",
-      "purpose": "Attened European People's Party summit.",
+      "purpose": "Attended European People's Party summit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -27898,6 +27992,35 @@
       "startDate": "2023-08-23",
       "statusHint": null,
       "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Harpsund",
+        "coordinates": [
+          16.485277777,
+          59.099166666
+        ],
+        "countryCode": "SWE",
+        "region": "Europe"
+      },
+      "endDate": "2023-08-25",
+      "engagements": [
+        "They discussed bilateral relations, defence cooperation, European security, support for Ukraine, the green transition and competitiveness."
+      ],
+      "eventName": null,
+      "id": "petteri-orpo--2023-08-25--SWE",
+      "officialId": "petteri-orpo",
+      "purpose": "Orpo met Swedish Prime Minister Ulf Kristersson at his summer residence.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Petteri_Orpo"
+        }
+      ],
+      "startDate": "2023-08-25",
+      "statusHint": null,
+      "type": "bilateral_meeting"
     },
     {
       "datePrecision": "day",
@@ -28070,6 +28193,35 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Stockholm",
+        "coordinates": [
+          18.068611111,
+          59.329444444
+        ],
+        "countryCode": "SWE",
+        "region": "Europe"
+      },
+      "endDate": "2024-01-19",
+      "engagements": [
+        "They also visited Stora Enso's biomaterials innovation laboratory in Nacka."
+      ],
+      "eventName": null,
+      "id": "petteri-orpo--2024-01-19--SWE",
+      "officialId": "petteri-orpo",
+      "purpose": "Orpo met Kristersson and Ursula von der Leyen, President of the European Commission, to discuss EU priorities for 2024–2029, including comp…",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Petteri_Orpo"
+        }
+      ],
+      "startDate": "2024-01-19",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Warsaw",
         "coordinates": [
           21.011111111,
@@ -28234,6 +28386,36 @@
       "startDate": "2024-06-11",
       "statusHint": null,
       "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Stockholm",
+        "coordinates": [
+          18.068611111,
+          59.329444444
+        ],
+        "countryCode": "SWE",
+        "region": "Europe"
+      },
+      "endDate": "2024-09-16",
+      "engagements": [
+        "Discussions included European security, support for Ukraine, crime prevention, fossil-free energy, research and innovation, cultural exchanges and tourism.",
+        "The governments adopted a joint declaration on further cooperation."
+      ],
+      "eventName": null,
+      "id": "petteri-orpo--2024-09-16--SWE",
+      "officialId": "petteri-orpo",
+      "purpose": "Orpo participated in a joint session of the Finnish and Swedish governments, hosted by Kristersson.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Petteri_Orpo"
+        }
+      ],
+      "startDate": "2024-09-16",
+      "statusHint": null,
+      "type": "other"
     },
     {
       "datePrecision": "day",
@@ -28653,6 +28835,35 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Stockholm",
+        "coordinates": [
+          18.068611111,
+          59.329444444
+        ],
+        "countryCode": "SWE",
+        "region": "Europe"
+      },
+      "endDate": "2025-10-28",
+      "engagements": [
+        "Discussions focused on Nordic cooperation, regional security, Russia's actions in the Baltic Sea region and the war in Ukraine."
+      ],
+      "eventName": null,
+      "id": "petteri-orpo--2025-10-28--SWE",
+      "officialId": "petteri-orpo",
+      "purpose": "Orpo attended a meeting of Nordic heads of government and the Nordic Council's 77th plenary session.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Petteri_Orpo"
+        }
+      ],
+      "startDate": "2025-10-28",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Brussels",
         "coordinates": [
           4.3525,
@@ -28958,28 +29169,29 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Budapest",
+        "city": "Brussels",
         "coordinates": [
-          19.040833333,
-          47.498333333
+          4.351666666,
+          50.846666666
         ],
-        "countryCode": "HUN",
+        "countryCode": "BEL",
+        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2026-10-23",
+      "endDate": "2026-10-16",
       "engagements": [],
       "eventName": null,
-      "id": "petteri-orpo--2026-10-22--HUN",
+      "id": "petteri-orpo--2026-10-15--BEL",
       "officialId": "petteri-orpo",
-      "purpose": "Orpo is plan to attend the 70th Anniversary Commemoration Ceremony Hungarian Revolution of 1956.",
+      "purpose": "Orpo attended the European Council.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Petteri_Orpo"
         }
       ],
-      "startDate": "2026-10-22",
-      "statusHint": "planned",
+      "startDate": "2026-10-15",
+      "statusHint": null,
       "type": "other"
     },
     {
@@ -28998,7 +29210,7 @@
       "eventName": null,
       "id": "petteri-orpo--2026-11-12--IRL",
       "officialId": "petteri-orpo",
-      "purpose": "Orpo is plan to attend the 9th European Political Community Summit.",
+      "purpose": "Orpo attended the 9th European Political Community Summit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -29006,7 +29218,7 @@
         }
       ],
       "startDate": "2026-11-12",
-      "statusHint": "planned",
+      "statusHint": null,
       "type": "summit"
     },
     {
@@ -29153,7 +29365,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://sv.wikipedia.org/wiki/Lista_%C3%B6ver_statsbes%C3%B6k_av_Carl_XVI_Gustaf_av_Sverige"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Carl_XVI_Gustaf"
         },
         {
           "label": "COLT dataset",
@@ -30395,12 +30607,13 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Frankfurt",
+        "city": "Berlin",
         "coordinates": [
-          8.682222222,
-          50.110555555
+          13.405,
+          52.52
         ],
         "countryCode": "DEU",
+        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2014-10-08",
@@ -32080,7 +32293,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Kolinda_Grabar-Kitarovi%C4%87"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Sauli_Niinist%C3%B6"
         },
         {
           "label": "COLT dataset",
@@ -34536,7 +34749,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://sv.wikipedia.org/wiki/Lista_%C3%B6ver_statsbes%C3%B6k_av_Carl_XVI_Gustaf_av_Sverige"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Carl_XVI_Gustaf"
         },
         {
           "label": "COLT dataset",
@@ -38111,8 +38324,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -41395,7 +41608,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Elizabeth_II"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Urho_Kekkonen"
         }
       ],
       "startDate": "1969-07-15",

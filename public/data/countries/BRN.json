@@ -121,21 +121,21 @@
           ],
           "endDate": null,
           "id": "hassanal-bolkiah-i-of-brunei-p7",
-          "ministry": "Ministry of Foreign Affairs",
+          "ministry": "Ministry of Foreign Affairs of Brunei",
           "portfolio": "foreign_affairs",
           "startDate": "2022-06-07",
-          "title": "Minister of Foreign Affairs"
+          "title": "Minister of Foreign Affairs of Brunei"
         },
         {
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2026-12-01",
           "id": "hassanal-bolkiah-i-of-brunei-p8",
-          "ministry": "Ministry of Foreign Affairs of Brunei",
+          "ministry": "Ministry of Foreign Affairs",
           "portfolio": "foreign_affairs",
-          "startDate": "2022-06-07",
-          "title": "Minister of Foreign Affairs of Brunei"
+          "startDate": null,
+          "title": "Minister of Foreign Affairs"
         },
         {
           "categories": [
@@ -201,37 +201,8 @@
           "url": "https://en.wikipedia.org/wiki/Abdul_Manaf_Metussin"
         }
       ],
-      "summary": "Abdul Manaf bin Haji Metussin (born October 1966) is a Bruneian politician who currently serves as the Minister of Primary Resources and Tourism (MPRT) since 2022. Additionally, he formerly held the position of Deputy Minister of Finance and Economy from 2018 to 2022, and chairman of Royal Brunei Airlines from 2021 to 2023.",
+      "summary": "Abdul Manaf bin Haji Metussin (born October 1966) is a Bruneian politician who currently serves as the Minister Ministry of Economy, Trade and Industry (METI) since 2022. Additionally, he formerly held the position of Deputy Minister of Finance and Economy from 2018 to 2022, and chairman of Royal Brunei Airlines from 2021 to 2023.",
       "wikidataId": "Q113630374"
-    },
-    {
-      "aliases": [],
-      "countryCode": "BRN",
-      "fullName": "Abdul Mateen",
-      "id": "abdul-mateen",
-      "party": null,
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "abdul-mateen-p1",
-          "ministry": null,
-          "portfolio": "foreign_affairs",
-          "startDate": "2026-09-26",
-          "title": "Minister for Foreign Affairs"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/General_debate_of_the_eighty-first_session_of_the_United_Nations_General_Assembly"
-        }
-      ],
-      "summary": "",
-      "wikidataId": null
     },
     {
       "aliases": [],
@@ -315,6 +286,17 @@
           "portfolio": "home_affairs",
           "startDate": null,
           "title": "Minister of Home Affairs"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": null,
+          "id": "ahmaddin-abdullah-rahman-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-12-01",
+          "title": "Coordinating Min of Social Policy and Manpower"
         }
       ],
       "sources": [
@@ -388,11 +370,11 @@
           "categories": [
             "senior_official"
           ],
-          "endDate": null,
+          "endDate": "2026-12-01",
           "id": "al-muhtadee-billah-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2022-06-07",
+          "startDate": null,
           "title": "Senior Minister in the Prime Minister’s Office"
         },
         {
@@ -564,6 +546,41 @@
     },
     {
       "aliases": [
+        "Azmi Hanifah"
+      ],
+      "countryCode": "BRN",
+      "fullName": "Azmi Mohd Hanifah",
+      "id": "azmi-hanifah",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Azmi_Mohd_Hanifah_-_53890907840.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "azmi-hanifah-p1",
+          "ministry": "Ministry of Energy at the Prime Minister’s Office",
+          "portfolio": "energy",
+          "startDate": "2026-12-01",
+          "title": "Minister of Energy at the Prime Minister’s Office"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/brunei/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Azmi_Hanifah"
+        }
+      ],
+      "summary": "Mohamad Azmi bin Haji Mohd Hanifah (born December 1971) is a politician and engineer from Brunei who became the incumbent Deputy Minister of Energy at the Prime Minister's Office (PMO) since 2023.",
+      "wikidataId": "Q124396114"
+    },
+    {
+      "aliases": [
         "Awang Badaruddin bin Awang Othman",
         "Badaruddin H.O.",
         "Pehin Dato Seri Haji Badaruddin Bin Haji Othman"
@@ -578,11 +595,11 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2026-12-01",
           "id": "badaruddin-bin-othman-p1",
           "ministry": "Ministry of Religious Affairs",
           "portfolio": null,
-          "startDate": "2022-06-07",
+          "startDate": null,
           "title": "Minister of Religious Affairs"
         }
       ],
@@ -598,6 +615,64 @@
       ],
       "summary": "Badaruddin bin Haji Othman (born 23 September 1942), known by his pen name Badaruddin H.O., is a Bruneian aristocrat, poet, and politician. He has served as the minister of religious affairs since 2015.",
       "wikidataId": "Q61114013"
+    },
+    {
+      "aliases": [],
+      "countryCode": "BRN",
+      "fullName": "Dato Manaf",
+      "id": "dato-manaf",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "dato-manaf-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-12-01",
+          "title": "Coordinating Minister for Economic Policy"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/brunei/"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
+    },
+    {
+      "aliases": [],
+      "countryCode": "BRN",
+      "fullName": "Dato Mohammad Riza",
+      "id": "dato-mohammad-riza",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "dato-mohammad-riza-p1",
+          "ministry": "Ministry of Transport and Infocommunications",
+          "portfolio": "transport",
+          "startDate": "2026-12-01",
+          "title": "Minister of Transport and Infocommunications"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/brunei/"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
     },
     {
       "aliases": [
@@ -723,6 +798,17 @@
           "endDate": null,
           "id": "halbi-muhammad-yussof-p1",
           "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-12-01",
+          "title": "Coordinating Minister for National Security"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "halbi-muhammad-yussof-p2",
+          "ministry": null,
           "portfolio": "defence",
           "startDate": null,
           "title": "Minister at the Prime Minister’s Office and Minister of Defense II"
@@ -802,7 +888,7 @@
           "url": "https://en.wikipedia.org/wiki/Hazair_Abdullah"
         }
       ],
-      "summary": "Hazair bin Haji Abdullah @ Hazari (born 6 August 1953) is a Bruneian aristocrat and politician who formerly held the position of Deputy Minister of Health (MOH) from 2005 to 2010, and Minister of Culture, Youth and Sports (MCYS) from 2010 to 2015. Notably, he was also the Brunei Representative of Human rights commission to ASEAN, chairman of the Royal Brunei Airlines and subsidiaries from 2003 to 2005, Public Service Reform Committee, Public Service Day Committee, E-Government Executive Committee, Chairman of the Police Commission, Criminal Law Act Advisory Committee, and the deputy chairman of the Employee Trust Fund.",
+      "summary": "Hazair bin Haji Abdullah @ Hazari (6 August 1953 – 21 October 2026) was a Bruneian aristocrat and politician who formerly held the position of Deputy Minister of Health (MOH) from 2005 to 2010, and Minister of Culture, Youth and Sports (MCYS) from 2010 to 2015. Notably, he was also the Brunei Representative of Human rights commission to ASEAN, chairman of the Royal Brunei Airlines and subsidiaries from 2003 to 2005, Public Service Reform Committee, Public Service Day Committee, E-Government Executive Committee, Chairman of the Police Commission, Criminal Law Act Advisory Committee, and the deputy chairman of the Employee Trust Fund.",
       "wikidataId": "Q118314705"
     },
     {
@@ -864,7 +950,7 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2026-12-01",
           "id": "mat-suny-bin-hussein-p1",
           "ministry": "Ministry of Energy at the Prime Minister’s Office",
           "portfolio": "energy",
@@ -994,6 +1080,35 @@
           "portfolio": null,
           "startDate": null,
           "title": "Minister of Development"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/brunei/"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
+    },
+    {
+      "aliases": [],
+      "countryCode": "BRN",
+      "fullName": "Mohammad Tashim",
+      "id": "mohammad-tashim",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "mohammad-tashim-p1",
+          "ministry": "Ministry of Religious Affairs",
+          "portfolio": null,
+          "startDate": "2026-12-01",
+          "title": "Minister of Religious Affairs"
         }
       ],
       "sources": [
@@ -1198,7 +1313,7 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2026-12-01",
           "id": "nazmi-mohammad-p1",
           "ministry": "Ministry of Culture, Youth and Sports",
           "portfolio": "culture",
@@ -1249,6 +1364,35 @@
       "wikidataId": "Q125260457"
     },
     {
+      "aliases": [],
+      "countryCode": "BRN",
+      "fullName": "Pengiran Dato Shamhary",
+      "id": "pengiran-dato-shamhary",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "pengiran-dato-shamhary-p1",
+          "ministry": "Ministry of Culture, Youth and Sports",
+          "portfolio": "culture",
+          "startDate": "2026-12-01",
+          "title": "Minister of Culture, Youth and Sports"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/brunei/"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
+    },
+    {
       "aliases": [
         "Pengiran Haji Shamhary Bin Pengiran Dato Haji Mustapha",
         "Shamhary Mustapha"
@@ -1283,6 +1427,80 @@
       ],
       "summary": "Pengiran Dato Seri Setia Haji Shamhary bin Pengiran Dato Paduka Haji Mustapha is a Bruneian politician who has served as the Minister of Culture, Youth and Sports since 2026. He previously served as the eighth Minister of Transport and Infocommunications from 2022 to 2026.",
       "wikidataId": "Q114633276"
+    },
+    {
+      "aliases": [
+        "Abdul Malik",
+        "Prince Abdul Malik Bolkiah",
+        "Prince Malik"
+      ],
+      "countryCode": "BRN",
+      "fullName": "Prince Abdul Malik of Brunei",
+      "id": "abdul-malik",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2023_National_Day_of_Brunei_127.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "abdul-malik-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-12-01",
+          "title": "Minister in the Prime Minister Office"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/brunei/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Prince_Abdul_Malik_of_Brunei"
+        }
+      ],
+      "summary": "Abdul Malik ibni Hassanal Bolkiah is a member of the royal family of Brunei. He is the son of Sultan Hassanal Bolkiah and Queen Saleha.",
+      "wikidataId": "Q19840595"
+    },
+    {
+      "aliases": [
+        "Abdul Mateen",
+        "Prince Abdul Mateen Bolkiah of Brunei",
+        "Prince Mateen of Brunei"
+      ],
+      "countryCode": "BRN",
+      "fullName": "Prince Abdul Mateen of Brunei",
+      "id": "abdul-mateen",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Prince_Abdul_Mateen_-_53879742303.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "abdul-mateen-p1",
+          "ministry": "Ministry of Foreign Affairs",
+          "portfolio": "foreign_affairs",
+          "startDate": "2026-12-01",
+          "title": "Minister of Foreign Affairs"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/brunei/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Prince_Abdul_Mateen_of_Brunei"
+        }
+      ],
+      "summary": "Abdul Mateen ibni Hassanal Bolkiah is a member of the royal family of Brunei and the current minister of foreign affairs of Brunei since 2026. He is the son of Sultan Hassanal Bolkiah and his former second wife Mariam Abdul Aziz.",
+      "wikidataId": "Q16234007"
     },
     {
       "aliases": [
@@ -1393,7 +1611,7 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2026-12-01",
           "id": "shamhary-mustapha-p1",
           "ministry": "Ministry of Transport and Infocommunications",
           "portfolio": "transport",
@@ -1628,8 +1846,37 @@
           "url": "https://en.wikipedia.org/wiki/Omar_Ali_Saifuddien_III"
         }
       ],
-      "summary": "Omar Ali Saifuddien III Sa'adul Khairi Waddien (23 September 1914 – 7 September 1986) reigned as the Sultan of Brunei from 1950 until his abdication in 1967.",
+      "summary": "Omar Ali Saifuddien III Sa'adul Khairi Waddien (23 September 1914 – 7 September 1986) reigned as the Sultan of Brunei Darassalam from 1950 until his abdication in 1967.",
       "wikidataId": "Q40512"
+    },
+    {
+      "aliases": [],
+      "countryCode": "BRN",
+      "fullName": "Adnan Ja’Afar",
+      "id": "adnan-ja-afar",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "diplomat"
+          ],
+          "endDate": null,
+          "id": "adnan-ja-afar-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-12-01",
+          "title": "Ambassador to the US"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/brunei/"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
     },
     {
       "aliases": [],
@@ -1672,7 +1919,7 @@
           "categories": [
             "diplomat"
           ],
-          "endDate": null,
+          "endDate": "2026-12-01",
           "id": "serbini-ali-p1",
           "ministry": null,
           "portfolio": null,
@@ -2037,6 +2284,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Apia",
+        "coordinates": [
+          -171.833333333,
+          -13.833333333
+        ],
+        "countryCode": "WSM",
+        "region": "Oceania"
+      },
+      "endDate": "2024-10-26",
+      "engagements": [],
+      "eventName": "2024 Commonwealth Heads of Government Meeting",
+      "id": "erywan-yusof--2024-10-25--WSM",
+      "officialId": "erywan-yusof",
+      "purpose": "Attended the 2024 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2024-10-25",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "New York City",
         "coordinates": [
           -74.006111111,
@@ -2088,6 +2362,33 @@
       "startDate": "1984-04-05",
       "statusHint": null,
       "type": "state_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Nassau",
+        "coordinates": [
+          -77.338611111,
+          25.078055555
+        ],
+        "countryCode": "BHS",
+        "region": "Americas"
+      },
+      "endDate": "1985-10-22",
+      "engagements": [],
+      "eventName": "1985 Commonwealth Heads of Government Meeting",
+      "id": "hassanal-bolkiah-i-of-brunei--1985-10-16--BHS",
+      "officialId": "hassanal-bolkiah-i-of-brunei",
+      "purpose": "Attended the 1985 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1985-10-16",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -2294,8 +2595,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -2675,8 +2976,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -3507,8 +3808,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -3888,8 +4189,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -4961,8 +5262,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -5550,8 +5851,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -5666,8 +5967,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -7440,8 +7741,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -10258,8 +10559,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -11200,21 +11501,20 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Manila",
+        "city": "Lapu-Lapu City",
         "coordinates": [
-          120.977222222,
-          14.595833333
+          123.9488,
+          10.3127
         ],
         "countryCode": "PHL",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2026-05-08",
       "engagements": [],
-      "eventName": null,
+      "eventName": "2026 ASEAN Summits",
       "id": "hassanal-bolkiah-i-of-brunei--2026-05-06--PHL",
       "officialId": "hassanal-bolkiah-i-of-brunei",
-      "purpose": "Attended the 48th ASEAN Summit and related meetings in Lapu-Lapu City",
+      "purpose": "Attended the 2026 ASEAN Summits",
       "sources": [
         {
           "label": "Wikipedia",
@@ -11277,7 +11577,7 @@
         }
       ],
       "startDate": "2026-11-18",
-      "statusHint": "planned",
+      "statusHint": null,
       "type": "summit"
     },
     {
@@ -11440,6 +11740,33 @@
         }
       ],
       "startDate": "2002-03-02",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Valletta",
+        "coordinates": [
+          14.5125,
+          35.897777777
+        ],
+        "countryCode": "MLT",
+        "region": "Europe"
+      },
+      "endDate": "2005-11-27",
+      "engagements": [],
+      "eventName": "2005 Commonwealth Heads of Government Meeting",
+      "id": "prince-mohamed-bolkiah-of-brunei--2005-11-25--MLT",
+      "officialId": "prince-mohamed-bolkiah-of-brunei",
+      "purpose": "Attended the 2005 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2005_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2005-11-25",
       "statusHint": null,
       "type": "summit"
     },

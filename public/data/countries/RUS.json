@@ -244,7 +244,7 @@
           "url": "https://en.wikipedia.org/wiki/Vladimir_Putin"
         }
       ],
-      "summary": "Vladimir Vladimirovich Putin (born 7 October 1952) is a Russian politician and former intelligence officer who has served as President of Russia since 2012, having previously served from 2000 to 2008. Putin also served as Prime Minister of Russia from 1999 to 2000 and again from 2008 to 2012.",
+      "summary": "Vladimir Vladimirovich Putin (born 7 October 1952) is a Russian politician and former intelligence officer who has served as President of Russia since 2012, having previously served from 1999 to 2008. Putin also served as Prime Minister of Russia from 1999 to 2000 and again from 2008 to 2012.",
       "wikidataId": "Q7747"
     },
     {
@@ -547,6 +547,42 @@
     },
     {
       "aliases": [
+        "Michail Efimovič Fradkov",
+        "Michail Fradkov"
+      ],
+      "countryCode": "RUS",
+      "fullName": "Mikhail Fradkov",
+      "id": "mikhhail-fradkov",
+      "party": "Communist Party of the Soviet Union",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Visit_of_Mikhail_Fradkov%2C_Russian_Prime_Minister%2C_to_the_EC_-_2005.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "2007-09-14",
+          "id": "mikhhail-fradkov-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2004-03-05",
+          "title": "Prime Minister of Russia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q150080"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mikhail_Fradkov"
+        }
+      ],
+      "summary": "Mikhail Yefimovich Fradkov is a Russian politician who served as Prime Minister of Russia from 2004 to 2007. An independent, he was the longest serving director of Russia's Foreign Intelligence Service from 2007 to 2016.",
+      "wikidataId": "Q150080"
+    },
+    {
+      "aliases": [
         "Michail Michailovič Kasjanov",
         "Mikhail Kasyanov"
       ],
@@ -719,42 +755,6 @@
       ],
       "summary": "Mikhail Alekseyevich Yasnov was a Soviet politician. He was Chairman of the Moscow City Executive Committee and head of Moscow in 1950–1956.",
       "wikidataId": "Q2492361"
-    },
-    {
-      "aliases": [
-        "Michail Efimovič Fradkov",
-        "Michail Fradkov"
-      ],
-      "countryCode": "RUS",
-      "fullName": "Mikhail Fradkov",
-      "id": "mikhhail-fradkov",
-      "party": "Communist Party of the Soviet Union",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Visit_of_Mikhail_Fradkov%2C_Russian_Prime_Minister%2C_to_the_EC_-_2005.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "head_of_government"
-          ],
-          "endDate": "2007-09-14",
-          "id": "mikhhail-fradkov-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2004-03-05",
-          "title": "Prime Minister of Russia"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q150080"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Mikhail_Fradkov"
-        }
-      ],
-      "summary": "Mikhail Yefimovich Fradkov is a Russian politician who served as Prime Minister of Russia from 2004 to 2007. An independent, he was the longest serving director of Russia's Foreign Intelligence Service from 2007 to 2016.",
-      "wikidataId": "Q150080"
     },
     {
       "aliases": [
@@ -964,7 +964,7 @@
           "url": "https://en.wikipedia.org/wiki/Alexander_Khloponin"
         }
       ],
-      "summary": "Alexander Gennadyevich Khloponin is a Russian ex politician. Khloponin served Governor of Krasnoyarsk Krai, a krai located in Siberia, from October 2002 to January 2010.",
+      "summary": "Alexander Gennadyevich Khloponin is a Russian ex politician. Khloponin served as Governor of Krasnoyarsk Krai, a krai located in Siberia, from October 2002 to January 2010.",
       "wikidataId": "Q737860"
     },
     {
@@ -1632,7 +1632,7 @@
           "url": "https://en.wikipedia.org/wiki/Arkady_Dvorkovich"
         }
       ],
-      "summary": "Arkady Vladimirovich Dvorkovich is a Russian politician and economist who served as president of the International Chess Federation (FIDE) from 3 October 2018 until 26 September 2026. Previously, he served as deputy prime minister in Dmitry Medvedev's Cabinet from 21 May 2012 until 7 May 2018.",
+      "summary": "Arkady Vladimirovich Dvorkovich is a Russian politician and economist who served as president of the International Chess Federation (FIDE) from 3 October 2018 until 26 September 2026. Previously, he served as deputy prime minister in the first cabinet of Dmitry Medvedev from 21 May 2012 until 7 May 2018.",
       "wikidataId": "Q1430324"
     },
     {
@@ -2753,7 +2753,7 @@
         "YAKOVLEVA LYUBOV VASILIEVNA"
       ],
       "countryCode": "RUS",
-      "fullName": "Love Yakovleva",
+      "fullName": "Lyubov Yakovleva",
       "id": "love-yakovleva",
       "party": null,
       "photoUrl": null,
@@ -2942,7 +2942,7 @@
           "url": "https://en.wikipedia.org/wiki/Maxim_Akimov"
         }
       ],
-      "summary": "Maxim Alekseevich Akimov is a Russian politician, CEO of the Russian Post since 2020. Previously he was served as the Deputy Prime Minister of Russia from 2018–2020.",
+      "summary": "Maxim Alekseevich Akimov is a Russian politician, CEO of the Russian Post since 2020. Previously he served as the Deputy Prime Minister of Russia from 2018–2020.",
       "wikidataId": "Q45837991"
     },
     {
@@ -3024,6 +3024,53 @@
       ],
       "summary": "Russian politician.",
       "wikidataId": "Q136667517"
+    },
+    {
+      "aliases": [
+        "Mikhail Nikiforovich Poltoranin"
+      ],
+      "countryCode": "RUS",
+      "fullName": "Mikhail Poltoranin",
+      "id": "mikhail-poltoranin",
+      "party": "Communist Party of the Soviet Union",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mikhail_Poltoranin.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "1992-11-25",
+          "id": "mikhail-poltoranin-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1992-02-22",
+          "title": "Deputy Chairman of the Government of the Russian Federation"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "mikhail-poltoranin-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the State Duma",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4370878"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mikhail_Poltoranin"
+        }
+      ],
+      "summary": "Mikhail Nikiforovich Poltoranin is a Russian journalist and politician who held senior government posts under the first President of Russia, Boris Yeltsin. Most notably, Poltoranin served as the minister of information and later as the deputy prime minister for the sphere of the press and news.",
+      "wikidataId": "Q4370878"
     },
     {
       "aliases": [],
@@ -3838,6 +3885,72 @@
     {
       "aliases": [],
       "countryCode": "RUS",
+      "fullName": "Sergei Ivanov",
+      "id": "sergei-ivanov",
+      "party": "United Russia",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sergei_Ivanov_(2019-10-26)_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2011-12-22",
+          "id": "sergei-ivanov-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2008-05-12",
+          "title": "Deputy Chairman of the Government of the Russian Federation"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2008-05-12",
+          "id": "sergei-ivanov-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2007-02-15",
+          "title": "First Deputy Chairman of the Government of the Russian Federation"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2008-05-07",
+          "id": "sergei-ivanov-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2007-02-15",
+          "title": "First Deputy Chairman of the Government of the Russian Federation"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2007-02-15",
+          "id": "sergei-ivanov-p4",
+          "ministry": "Ministry of Defense of Russia",
+          "portfolio": "defence",
+          "startDate": "2001-03-28",
+          "title": "Minister of Defense of Russia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q204027"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sergei_Ivanov"
+        }
+      ],
+      "summary": "Sergei Borisovich Ivanov was a Russian politician, senior official, and former intelligence officer who served as Secretary of the Security Council from November 1999 to March 2001, as Minister of Defense from March 2001 to February 2007, as Deputy Prime Minister from November 2005 to February 2007, and as First Deputy Prime Minister from February 2007 to May 2008. After the election of Dmitry Medvedev as President of Russia, Ivanov was reappointed a Deputy Prime Minister (in office: 2008–2011) in Vladimir Putin's second cabinet.",
+      "wikidataId": "Q204027"
+    },
+    {
+      "aliases": [],
+      "countryCode": "RUS",
       "fullName": "Sergey Nikolaevich Vasin",
       "id": "sergey-nikolaevich-vasin",
       "party": null,
@@ -4390,7 +4503,7 @@
       "countryCode": "RUS",
       "fullName": "Viskhan Zelimkhaevich Matsuev",
       "id": "viskhan-zelimkhaevich-matsuev",
-      "party": null,
+      "party": "United Russia",
       "photoUrl": null,
       "positions": [
         {
@@ -5006,11 +5119,13 @@
       "wikidataId": "Q136668032"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Akhmed Dudayev"
+      ],
       "countryCode": "RUS",
       "fullName": "Ahmed Dudaev",
       "id": "ahmed-dudaev",
-      "party": null,
+      "party": "United Russia",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Akhmed_Makhmudovich_Dudayev_(2).jpg?width=160",
       "positions": [
         {
@@ -5031,7 +5146,7 @@
           "url": "https://www.wikidata.org/wiki/Q55663482"
         }
       ],
-      "summary": "Russian journalist.",
+      "summary": "Chechen politician.",
       "wikidataId": "Q55663482"
     },
     {
@@ -9113,7 +9228,7 @@
           "url": "https://www.wikidata.org/wiki/Q113435713"
         }
       ],
-      "summary": "Politician, Donetsk People's Republic.",
+      "summary": "",
       "wikidataId": "Q113435713"
     },
     {
@@ -11769,7 +11884,7 @@
           "url": "https://en.wikipedia.org/wiki/Andrey_Nikitin_(politician)"
         }
       ],
-      "summary": "Andrey Sergeyevich Nikitin is a Russian economist and government official who served as the Governor of Novgorod Oblast from 2017 to 2025. He is currently serving as Minister of Transport since 8 July 2025.",
+      "summary": "Andrey Sergeyevich Nikitin is a Russian economist and government official who served as the Governor of Novgorod Oblast from 2017 to 2025. He served as Minister of Transport from 8 July 2025 to 22 October 2026.",
       "wikidataId": "Q16680743"
     },
     {
@@ -12148,35 +12263,6 @@
       ],
       "summary": "Russian politician.",
       "wikidataId": "Q136667815"
-    },
-    {
-      "aliases": [],
-      "countryCode": "RUS",
-      "fullName": "Andrey Viktorovich Ermak",
-      "id": "andrey-viktorovich-ermak",
-      "party": null,
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "andrey-viktorovich-ermak-p1",
-          "ministry": "Ministry of Culture and Tourism",
-          "portfolio": "culture",
-          "startDate": "2024-05-24",
-          "title": "Minister of Culture and Tourism"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q136666872"
-        }
-      ],
-      "summary": "Russian politician.",
-      "wikidataId": "Q136666872"
     },
     {
       "aliases": [],
@@ -13314,7 +13400,7 @@
           "url": "https://en.wikipedia.org/wiki/Anton_Siluanov"
         }
       ],
-      "summary": "Anton Germanovich Siluanov is a Russian politician and economist who has served as Minister of Finance since December 2011. He has the federal state civilian service rank of 1st class Active State Councillor of the Russian Federation.",
+      "summary": "Anton Germanovich Siluanov is a Russian politician and economist who has served as Deputy Prime Minister of Russia since October 2026 and Minister of Finance since December 2011. He has the federal state civilian service rank of 1st class Active State Councillor of the Russian Federation.",
       "wikidataId": "Q589645"
     },
     {
@@ -14355,35 +14441,6 @@
       ],
       "summary": "Russian politician.",
       "wikidataId": "Q136667755"
-    },
-    {
-      "aliases": [],
-      "countryCode": "RUS",
-      "fullName": "Azat Rifgatovich Kadyrov",
-      "id": "azat-rifgatovich-kadyrov",
-      "party": null,
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "azat-rifgatovich-kadyrov-p1",
-          "ministry": "Ministry of Land and Property Relations",
-          "portfolio": null,
-          "startDate": "2024-07-01",
-          "title": "Minister of Land and Property Relations"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q136667701"
-        }
-      ],
-      "summary": "Russian politician.",
-      "wikidataId": "Q136667701"
     },
     {
       "aliases": [],
@@ -16120,7 +16177,7 @@
           "url": "https://en.wikipedia.org/wiki/Dmitry_Grigorenko"
         }
       ],
-      "summary": "Dmitry Yuryevich Grigorenko is a Russian politician serving as Deputy Prime Minister of the Russian Federation and Chief of the Government Staff assumed office in January 2020. He was born Nizhnevartovsk, Tyumen Region.",
+      "summary": "Dmitry Yuryevich Grigorenko is a Russian politician serving as Deputy Prime Minister of the Russian Federation and Chief of the Government Staff assuming office in January 2020. He was born in Nizhnevartovsk, Tyumen Region.",
       "wikidataId": "Q83380758"
     },
     {
@@ -16978,7 +17035,7 @@
       "fullName": "Dmitry Vyacheslavovich Panychev",
       "id": "dmitry-vyacheslavovich-panychev",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9F%D0%B0%D0%BD%D1%8B%D1%87%D0%B5%D0%B2_%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B9_%D0%92%D1%8F%D1%87%D0%B5%D1%81%D0%BB%D0%B0%D0%B2%D0%BE%D0%B2%D0%B8%D1%87_3_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -20680,11 +20737,11 @@
           "categories": [
             "minister"
           ],
-          "endDate": "2004-01-01",
+          "endDate": "2004-03-09",
           "id": "igor-ivanov-p1",
           "ministry": "Ministry of Foreign Affairs",
           "portfolio": "foreign_affairs",
-          "startDate": "1998-01-01",
+          "startDate": "1998-09-11",
           "title": "Minister of Foreign Affairs"
         }
       ],
@@ -20736,7 +20793,7 @@
       "fullName": "Igor Kornet",
       "id": "igor-kornet",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%98%D0%B3%D0%BE%D1%80%D1%8C_%D0%9A%D0%BE%D1%80%D0%BD%D0%B5%D1%82._2017.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -25386,35 +25443,6 @@
     {
       "aliases": [],
       "countryCode": "RUS",
-      "fullName": "Marina Anatolievna Sekergitskaya",
-      "id": "marina-anatolievna-sekergitskaya",
-      "party": null,
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "marina-anatolievna-sekergitskaya-p1",
-          "ministry": "Ministry of Education and Science",
-          "portfolio": "education",
-          "startDate": "2023-09-08",
-          "title": "Minister of Education and Science"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q136668068"
-        }
-      ],
-      "summary": "Russian politician.",
-      "wikidataId": "Q136668068"
-    },
-    {
-      "aliases": [],
-      "countryCode": "RUS",
       "fullName": "Marina Andreevna Starostina",
       "id": "marina-andreevna-starostina",
       "party": null,
@@ -26973,54 +27001,6 @@
       ],
       "summary": "Russian politician.",
       "wikidataId": "Q126624520"
-    },
-    {
-      "aliases": [
-        "Mikhail Nikiforovich Poltoranin"
-      ],
-      "countryCode": "RUS",
-      "fullName": "Mikhail Poltoranin",
-      "id": "mikhail-poltoranin",
-      "party": "Communist Party of the Soviet Union",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mikhail_Poltoranin.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "mikhail-poltoranin-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Deputy Chairman of the Government of the Russian Federation",
-          "undated": true
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "mikhail-poltoranin-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the State Duma",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q4370878"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Mikhail_Poltoranin"
-        }
-      ],
-      "summary": "Mikhail Nikiforovich Poltoranin is a Russian journalist and politician who held senior government posts under the first President of Russia, Boris Yeltsin. Most notably, Poltoranin served as the minister of information and later as the deputy prime minister for the sphere of the press and news.",
-      "wikidataId": "Q4370878"
     },
     {
       "aliases": [],
@@ -33110,35 +33090,6 @@
     {
       "aliases": [],
       "countryCode": "RUS",
-      "fullName": "Rinat Nail'Evich Sadykov",
-      "id": "rinat-nail-evich-sadykov",
-      "party": null,
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "rinat-nail-evich-sadykov-p1",
-          "ministry": "Ministry of Youth Affairs",
-          "portfolio": "youth",
-          "startDate": "2023-01-17",
-          "title": "Minister of Youth Affairs"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q136667706"
-        }
-      ],
-      "summary": "Russian politician.",
-      "wikidataId": "Q136667706"
-    },
-    {
-      "aliases": [],
-      "countryCode": "RUS",
       "fullName": "Rishat Rifatovich Altynbayev",
       "id": "rishat-rifatovich-altynbayev",
       "party": null,
@@ -34101,61 +34052,6 @@
       "wikidataId": "Q1426030"
     },
     {
-      "aliases": [],
-      "countryCode": "RUS",
-      "fullName": "Sergei Ivanov",
-      "id": "sergei-ivanov",
-      "party": "United Russia",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sergei_Ivanov_(2019-10-26)_(cropped).jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2008-05-12",
-          "id": "sergei-ivanov-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2007-02-15",
-          "title": "First Deputy Chairman of the Government of the Russian Federation"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2008-05-07",
-          "id": "sergei-ivanov-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2007-02-15",
-          "title": "First Deputy Chairman of the Government of the Russian Federation"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2007-02-15",
-          "id": "sergei-ivanov-p3",
-          "ministry": "Ministry of Defense of Russia",
-          "portfolio": "defence",
-          "startDate": "2001-03-28",
-          "title": "Minister of Defense of Russia"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q204027"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Sergei_Ivanov"
-        }
-      ],
-      "summary": "Sergei Borisovich Ivanov was a Russian politician, senior official, and former intelligence officer who served as Secretary of the Security Council from November 1999 to March 2001, as Minister of Defense from March 2001 to February 2007, as Deputy Prime Minister from November 2005 to February 2007, and as First Deputy Prime Minister from February 2007 to May 2008. After the election of Dmitry Medvedev as President of Russia, Ivanov was reappointed a Deputy Prime Minister (in office: 2008–2011) in Vladimir Putin's second cabinet.",
-      "wikidataId": "Q204027"
-    },
-    {
       "aliases": [
         "Sergei Sergeevich Kravtsov"
       ],
@@ -34895,7 +34791,7 @@
       "countryCode": "RUS",
       "fullName": "Sergey Lavrov",
       "id": "sergey-lavrov",
-      "party": "Communist Party of the Soviet Union",
+      "party": "United Russia",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9_%D0%9B%D0%B0%D0%B2%D1%80%D0%BE%D0%B2_(29-05-2025)_(cropped).jpg?width=160",
       "positions": [
         {
@@ -34935,7 +34831,7 @@
           "url": "https://en.wikipedia.org/wiki/Sergey_Lavrov"
         }
       ],
-      "summary": "Sergey Viktorovich Lavrov is a Russian diplomat who has served as Minister of Foreign Affairs since 2004. He is the country's longest-serving foreign minister since the Tsarist era.",
+      "summary": "Sergey Viktorovich Lavrov is a Russian politician and diplomat who has served as Minister of Foreign Affairs since 2004. He is the country's longest-serving foreign minister since the Tsarist era.",
       "wikidataId": "Q58217"
     },
     {
@@ -38267,37 +38163,6 @@
     },
     {
       "aliases": [
-        "Токарев, Владимир Александрович"
-      ],
-      "countryCode": "RUS",
-      "fullName": "Tokarev, Vladimir Aleksandrovich",
-      "id": "q4459465",
-      "party": "United Russia",
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2012-05-21",
-          "id": "q4459465-p1",
-          "ministry": "Ministry of Regional Development",
-          "portfolio": null,
-          "startDate": "2012-04-28",
-          "title": "Minister of Regional Development"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q4459465"
-        }
-      ],
-      "summary": "Economist, Russia.",
-      "wikidataId": "Q4459465"
-    },
-    {
-      "aliases": [
         "NEDIK VADIM ANATOLIEVICH"
       ],
       "countryCode": "RUS",
@@ -38783,7 +38648,7 @@
           "url": "https://en.wikipedia.org/wiki/Valery_Makharadze"
         }
       ],
-      "summary": "Valery Antonovich Makharadze was a politician in Russia who held a number of senior posts during the presidency of Boris Yeltsin, including deputy prime minister. He was removed from the latter office with the dissolution of the cabinet of Boris Yeltsin and Yegor Gaidar and the creation of Viktor Chernomyrdin's first cabinet.",
+      "summary": "Valery Antonovich Makharadze was a Russian politician who held a number of senior posts during the presidency of Boris Yeltsin, including deputy prime minister. He was removed from the latter office with the dissolution of the cabinet of Boris Yeltsin and Yegor Gaidar and the creation of Viktor Chernomyrdin's first cabinet.",
       "wikidataId": "Q15640472"
     },
     {
@@ -40382,35 +40247,6 @@
     {
       "aliases": [],
       "countryCode": "RUS",
-      "fullName": "Vladimir Alexandrovich Leonov",
-      "id": "vladimir-alexandrovich-leonov",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rustam_Minnikhanov_and_Fedor_Emelianenko_(2017-12-18)_05.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "vladimir-alexandrovich-leonov-p1",
-          "ministry": "Ministry of Sports",
-          "portfolio": "youth",
-          "startDate": "2022-09-24",
-          "title": "Minister of Sports"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q136667703"
-        }
-      ],
-      "summary": "Russian politician.",
-      "wikidataId": "Q136667703"
-    },
-    {
-      "aliases": [],
-      "countryCode": "RUS",
       "fullName": "Vladimir Alexeevich Toropov",
       "id": "vladimir-alexeevich-toropov",
       "party": null,
@@ -41356,7 +41192,7 @@
           "url": "https://www.wikidata.org/wiki/Q4344258"
         }
       ],
-      "summary": "Economist, Soviet Union.",
+      "summary": "",
       "wikidataId": "Q4344258"
     },
     {
@@ -41572,6 +41408,37 @@
       ],
       "summary": "Russian health minister.",
       "wikidataId": "Q4440220"
+    },
+    {
+      "aliases": [
+        "Vladimir Aleksandrovich Tokarev"
+      ],
+      "countryCode": "RUS",
+      "fullName": "Vladimir Tokarev",
+      "id": "q4459465",
+      "party": "United Russia",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2012-05-21",
+          "id": "q4459465-p1",
+          "ministry": "Ministry of Regional Development",
+          "portfolio": null,
+          "startDate": "2012-04-28",
+          "title": "Minister of Regional Development"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4459465"
+        }
+      ],
+      "summary": "",
+      "wikidataId": "Q4459465"
     },
     {
       "aliases": [
@@ -41848,7 +41715,7 @@
           "url": "https://en.wikipedia.org/wiki/Vladimir_Yakushev"
         }
       ],
-      "summary": "Vladimir Vladimirovich Yakushev is a Russian politician. Secretary of the General Council party of the United Russia from 14 December 2024.",
+      "summary": "Vladimir Vladimirovich Yakushev is a Russian politician. He has been Secretary of the General Council of United Russia from 14 December 2024 and a Senator from Tyumen Oblast and First Deputy Speaker of the Federation Council since September 2024.",
       "wikidataId": "Q4537299"
     },
     {
@@ -43622,7 +43489,7 @@
           "url": "https://en.wikipedia.org/wiki/Yury_Yarov"
         }
       ],
-      "summary": "Yury Fyodorovich Yarov is a Russian politician who was a deputy prime minister from 1992 until 1996. Previously he was the 4th Executive Secretary of the Commonwealth of Independent States from 6 November 1999 to 14 July 2004.",
+      "summary": "Yury Fyodorovich Yarov is a Russian politician who was a Deputy Prime Minister of Russia from 1992 until 1996. Previously he was the 4th Executive Secretary of the Commonwealth of Independent States from 6 November 1999 to 14 July 2004.",
       "wikidataId": "Q4538682"
     },
     {
@@ -44611,7 +44478,7 @@
       "fullName": "Arkadiy Aleksandrovich Gostev",
       "id": "q4146428",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Arkady_Gostev.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -44629,9 +44496,13 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q4146428"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Arkady_Gostev"
         }
       ],
-      "summary": "",
+      "summary": "Arkady Alexandrovich Gostev is a Russian law enforcement official. He has served as the Director of the Federal Penitentiary Service of Russia since November 25, 2021, and holds the rank of General of the Internal Service (awarded in 2023).",
       "wikidataId": "Q4146428"
     },
     {
@@ -44751,9 +44622,13 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q4344080"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dmitry_Pankin"
         }
       ],
-      "summary": "Russian economist.",
+      "summary": "Dmitry Vladimirovich Pankin is a Russian economist, civil servant, and politician. Pankin previously served in governmental roles such as being the 3rd Chairman of the Federal Financial Markets Service (FFMS) from 2011 until it was dissolved in 2013 and was Deputy Minister of Finance from 2008 to 2011 and again from 2013 to 2015.",
       "wikidataId": "Q4344080"
     },
     {
@@ -45967,7 +45842,7 @@
           "url": "https://en.wikipedia.org/wiki/Vladimir_Titov_(diplomat)"
         }
       ],
-      "summary": "Vladimir Gennadievich Titov was a Russian diplomat who served as First Deputy Minister of Foreign Affairs of the Russian Federation from April 22, 2013 to July 29, 2024. He held the title Ambassador Extraordinary and Plenipotentiary since 2004.",
+      "summary": "Vladimir Gennadievich Titov was a Russian diplomat who served as First Deputy Minister of Foreign Affairs of the Russian Federation from April 22, 2013, to July 29, 2024. He held the title Ambassador Extraordinary and Plenipotentiary since 2004.",
       "wikidataId": "Q4458253"
     },
     {
@@ -46082,7 +45957,7 @@
       "fullName": "Yuri Ushakov",
       "id": "yuri-ushakov",
       "party": "independent politician",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Yuri_Ushakov_(2023-05-23).jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vladimir_Putin_and_Subrahmanyam_Jaishankar_(2026-08-24)_08.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -48025,15 +47900,25 @@
         },
         {
           "categories": [
-            "minister"
+            "deputy_leader"
           ],
-          "endDate": null,
+          "endDate": "1994-11-06",
           "id": "alexander-shokhin-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
-          "title": "Deputy Chairman of the Government of the Russian Federation",
-          "undated": true
+          "startDate": "1994-03-23",
+          "title": "Deputy Chairman of the Government of the Russian Federation"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "1994-01-20",
+          "id": "alexander-shokhin-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1993-12-25",
+          "title": "Deputy Chairman of the Government of the Russian Federation"
         }
       ],
       "sources": [
@@ -48309,10 +48194,21 @@
         },
         {
           "categories": [
-            "minister"
+            "deputy_leader"
           ],
           "endDate": "1998-03-23",
           "id": "anatoly-kulikov-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1997-02-04",
+          "title": "Deputy Chairman of the Government of the Russian Federation"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1998-03-23",
+          "id": "anatoly-kulikov-p4",
           "ministry": "Ministry of Internal Affairs of Russia",
           "portfolio": "home_affairs",
           "startDate": "1995-07-06",
@@ -48323,23 +48219,11 @@
             "junior_minister"
           ],
           "endDate": "1995-07-06",
-          "id": "anatoly-kulikov-p4",
+          "id": "anatoly-kulikov-p5",
           "ministry": null,
           "portfolio": "home_affairs",
           "startDate": "1992-12-23",
           "title": "Deputy Minister of Internal Affairs of Russia"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "anatoly-kulikov-p5",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Deputy Chairman of the Government of the Russian Federation",
-          "undated": true
         }
       ],
       "sources": [
@@ -50448,15 +50332,14 @@
         },
         {
           "categories": [
-            "minister"
+            "deputy_leader"
           ],
-          "endDate": null,
+          "endDate": "1997-03-17",
           "id": "vitaly-ignatenko-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
-          "title": "Deputy Chairman of the Government of the Russian Federation",
-          "undated": true
+          "startDate": "1995-05-31",
+          "title": "Deputy Chairman of the Government of the Russian Federation"
         }
       ],
       "sources": [
@@ -53901,7 +53784,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://sv.wikipedia.org/wiki/Lista_%C3%B6ver_statsbes%C3%B6k_av_Carl_XVI_Gustaf_av_Sverige"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Carl_XVI_Gustaf"
         },
         {
           "label": "COLT dataset",
@@ -55234,8 +55117,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -56107,7 +55990,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Dmitry_Medvedev"
+          "url": "https://no.wikipedia.org/wiki/Liste_over_statsbes%C3%B8k_under_Harald_V"
         }
       ],
       "startDate": "2010-04-26",
@@ -61352,6 +61235,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Lapu-Lapu City",
+        "coordinates": [
+          123.9488,
+          10.3127
+        ],
+        "countryCode": "PHL",
+        "region": "Asia"
+      },
+      "endDate": "2026-05-08",
+      "engagements": [],
+      "eventName": "2026 ASEAN Summits",
+      "id": "sergey-lavrov--2026-05-06--PHL",
+      "officialId": "sergey-lavrov",
+      "purpose": "Attended the 2026 ASEAN Summits",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_ASEAN_Summits"
+        }
+      ],
+      "startDate": "2026-05-06",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "New York City",
         "coordinates": [
           -74.006111111,
@@ -62669,7 +62579,7 @@
       },
       "endDate": "2001-03-02",
       "engagements": [
-        "Met with President Tran Duc Luong and General Secretary of the Communist Party Le Kha Phieu.",
+        "Met with President Trần Đức Lương and General Secretary of the Communist Party Lê Khả Phiêu.",
         "Met Prime Minister Phan Van Khai"
       ],
       "eventName": null,
@@ -62879,6 +62789,33 @@
       "startDate": "2001-06-16",
       "statusHint": null,
       "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Pristina",
+        "coordinates": [
+          21.166666666,
+          42.666666666
+        ],
+        "countryCode": "XKX",
+        "region": "Europe"
+      },
+      "endDate": "2001-06-17",
+      "engagements": [],
+      "eventName": null,
+      "id": "vladimir-putin--2001-06-16--XKX",
+      "officialId": "vladimir-putin",
+      "purpose": "Visit to Kosovo",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Anexo%3AVisitas_oficiales_al_exterior_del_presidente_Vlad%C3%ADmir_Putin"
+        }
+      ],
+      "startDate": "2001-06-16",
+      "statusHint": null,
+      "type": "other"
     },
     {
       "datePrecision": "day",
@@ -63475,8 +63412,8 @@
       "destination": {
         "city": "Odesa",
         "coordinates": [
-          30.73262,
-          46.47747
+          30.7325,
+          46.484166666
         ],
         "countryCode": "UKR",
         "region": "Europe"
@@ -64766,10 +64703,10 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Alushta",
+        "city": "Yalta",
         "coordinates": [
-          34.397777777,
-          44.667222222
+          34.155277777,
+          44.499444444
         ],
         "countryCode": "UKR",
         "region": "Europe"
@@ -64779,16 +64716,16 @@
       "eventName": null,
       "id": "vladimir-putin--2004-04-23--UKR",
       "officialId": "vladimir-putin",
-      "purpose": "Visit to Ukraine",
+      "purpose": "Met with President Leonid Kuchma and exchanged documents ratifying border and economic agreements.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://es.wikipedia.org/wiki/Anexo%3AVisitas_oficiales_al_exterior_del_presidente_Vlad%C3%ADmir_Putin"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vladimir_Putin"
         }
       ],
       "startDate": "2004-04-23",
       "statusHint": null,
-      "type": "other"
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
@@ -64867,20 +64804,22 @@
         "region": "Americas"
       },
       "endDate": "2004-06-08",
-      "engagements": [],
+      "engagements": [
+        "Met with President Vicente Fox and discussed bilateral economic cooperation."
+      ],
       "eventName": null,
       "id": "vladimir-putin--2004-06-07--MEX",
       "officialId": "vladimir-putin",
-      "purpose": "Visit to Mexico",
+      "purpose": "Official visit.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://es.wikipedia.org/wiki/Anexo%3AVisitas_oficiales_al_exterior_del_presidente_Vlad%C3%ADmir_Putin"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vladimir_Putin"
         }
       ],
       "startDate": "2004-06-07",
       "statusHint": null,
-      "type": "other"
+      "type": "bilateral_meeting"
     },
     {
       "datePrecision": "day",
@@ -64966,7 +64905,7 @@
       "eventName": null,
       "id": "vladimir-putin--2004-06-17--KAZ",
       "officialId": "vladimir-putin",
-      "purpose": "Visit to Kazakhstan",
+      "purpose": "Participated in meetings in Astana and delivered remarks concerning Eurasian cooperation.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -64993,16 +64932,16 @@
       "eventName": null,
       "id": "vladimir-putin--2004-06-27--UKR",
       "officialId": "vladimir-putin",
-      "purpose": "Visit to Ukraine",
+      "purpose": "Met with President Leonid Kuchma and Belarusian President Alexander Lukashenko during a trilateral visit.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://es.wikipedia.org/wiki/Anexo%3AVisitas_oficiales_al_exterior_del_presidente_Vlad%C3%ADmir_Putin"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vladimir_Putin"
         }
       ],
       "startDate": "2004-06-27",
       "statusHint": null,
-      "type": "other"
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
@@ -65961,16 +65900,16 @@
       "eventName": null,
       "id": "vladimir-putin--2005-09-08--GRC",
       "officialId": "vladimir-putin",
-      "purpose": "Visit to Greece",
+      "purpose": "Met with Prime Minister Kostas Karamanlis and visited the monasteries of Mount Athos.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://es.wikipedia.org/wiki/Anexo%3AVisitas_oficiales_al_exterior_del_presidente_Vlad%C3%ADmir_Putin"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vladimir_Putin"
         }
       ],
       "startDate": "2005-09-08",
       "statusHint": null,
-      "type": "other"
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
@@ -66817,7 +66756,7 @@
       },
       "endDate": "2006-11-20",
       "engagements": [
-        "Met with President Nguyen Minh Triet.",
+        "Met with President Nguyễn Minh Triết.",
         "Attended the APEC summit."
       ],
       "eventName": "APEC Vietnam 2006",
@@ -67017,8 +66956,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -67283,6 +67222,33 @@
       "startDate": "2007-05-11",
       "statusHint": null,
       "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Aktau",
+        "coordinates": [
+          51.1575,
+          43.6525
+        ],
+        "countryCode": "KAZ",
+        "region": "Asia"
+      },
+      "endDate": "2007-05-13",
+      "engagements": [],
+      "eventName": null,
+      "id": "vladimir-putin--2007-05-13--KAZ",
+      "officialId": "vladimir-putin",
+      "purpose": "President Putin returned to Kazakhstan following his visit to Turkmenistan for further talks with President Nursultan Nazarbayev on regiona…",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vladimir_Putin"
+        }
+      ],
+      "startDate": "2007-05-13",
+      "statusHint": null,
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
@@ -70621,6 +70587,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Republic of Abkhazia",
+        "coordinates": [
+          41,
+          43.15
+        ],
+        "countryCode": "GEO",
+        "region": "Asia"
+      },
+      "endDate": "2013-08-25",
+      "engagements": [],
+      "eventName": null,
+      "id": "vladimir-putin--2013-08-25--GEO",
+      "officialId": "vladimir-putin",
+      "purpose": "Visit to Georgia",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Anexo%3AVisitas_oficiales_al_exterior_del_presidente_Vlad%C3%ADmir_Putin"
+        }
+      ],
+      "startDate": "2013-08-25",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Bishkek",
         "coordinates": [
           74.566666666,
@@ -70726,7 +70719,7 @@
       },
       "endDate": "2013-11-12",
       "engagements": [
-        "Met with President Truong Tan Sang, Prime Minister Nguyen Tan Dung and General Secretary of the Communist Party Nguyễn Phú Trọng",
+        "Met with President Trương Tấn Sang, Prime Minister Nguyễn Tấn Dũng and General Secretary of the Communist Party Nguyễn Phú Trọng",
         "Met Prime Minister Nguyen Tan Dung"
       ],
       "eventName": null,
@@ -73183,6 +73176,34 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Tbilisi",
+        "coordinates": [
+          44.7925,
+          41.7225
+        ],
+        "countryCode": "GEO",
+        "precision": "country",
+        "region": "Asia"
+      },
+      "endDate": "2017-08-08",
+      "engagements": [],
+      "eventName": null,
+      "id": "vladimir-putin--2017-08-08--GEO",
+      "officialId": "vladimir-putin",
+      "purpose": "Met with de facto President Raul Khajimba.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vladimir_Putin"
+        }
+      ],
+      "startDate": "2017-08-08",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Budapest",
         "coordinates": [
           19.040833333,
@@ -74823,8 +74844,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -75889,8 +75910,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -76714,44 +76735,17 @@
       "endDate": "2026-10-09",
       "engagements": [],
       "eventName": null,
-      "id": "vladimir-putin--2026-10-09--TKM",
+      "id": "vladimir-putin--2026-10-08--TKM",
       "officialId": "vladimir-putin",
-      "purpose": "President Putin will attend the 2026 CIS summit.",
+      "purpose": "Attended the CIS summit.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vladimir_Putin"
         }
       ],
-      "startDate": "2026-10-09",
-      "statusHint": "planned",
-      "type": "summit"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
-        "city": "Manila",
-        "coordinates": [
-          120.977222222,
-          14.595833333
-        ],
-        "countryCode": "PHL",
-        "region": "Asia"
-      },
-      "endDate": "2026-11-18",
-      "engagements": [],
-      "eventName": null,
-      "id": "vladimir-putin--2026-11-17--PHL",
-      "officialId": "vladimir-putin",
-      "purpose": "President Putin will attend in 21st East Asia Summit",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vladimir_Putin"
-        }
-      ],
-      "startDate": "2026-11-17",
-      "statusHint": "planned",
+      "startDate": "2026-10-08",
+      "statusHint": null,
       "type": "summit"
     },
     {
@@ -76766,20 +76760,52 @@
         "region": "Asia"
       },
       "endDate": "2026-11-19",
-      "engagements": [],
+      "engagements": [
+        "Held bilateral meetings, including with President Xi Jinping and U.S.",
+        "President Donald Trump, as well as a trilateral meeting with both of them."
+      ],
       "eventName": "APEC China 2026",
-      "id": "vladimir-putin--2026-11-18--CHN",
+      "id": "vladimir-putin--2026-11-17--CHN",
       "officialId": "vladimir-putin",
-      "purpose": "President Putin will attend the 2026 APEC Summit.",
+      "purpose": "Attended the APEC Summit and addressed the APEC CEO Forum.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vladimir_Putin"
         }
       ],
-      "startDate": "2026-11-18",
-      "statusHint": "planned",
+      "startDate": "2026-11-17",
+      "statusHint": null,
       "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Dushanbe",
+        "coordinates": [
+          68.786388888,
+          38.573055555
+        ],
+        "countryCode": "TJK",
+        "region": "Asia"
+      },
+      "endDate": "2026-11-20",
+      "engagements": [
+        "Met with President Emomali Rahmon."
+      ],
+      "eventName": null,
+      "id": "vladimir-putin--2026-11-20--TJK",
+      "officialId": "vladimir-putin",
+      "purpose": "Working visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Anexo%3AVisitas_oficiales_al_exterior_del_presidente_Vlad%C3%ADmir_Putin"
+        }
+      ],
+      "startDate": "2026-11-20",
+      "statusHint": null,
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",

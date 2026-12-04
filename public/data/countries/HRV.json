@@ -340,13 +340,12 @@
           "categories": [
             "head_of_state"
           ],
-          "endDate": null,
+          "endDate": "1949-06-19",
           "id": "vladimir-nazor-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
-          "title": "President of Croatia",
-          "undated": true
+          "startDate": "1946-02-26",
+          "title": "President of Croatia"
         }
       ],
       "sources": [
@@ -449,7 +448,7 @@
           "url": "https://en.wikipedia.org/wiki/Zlatko_Tom%C4%8Di%C4%87"
         }
       ],
-      "summary": "Zlatko Tomčić is a Croatian politician who served as President of the Croatian Peasant Party from 1994 to 2005, as Speaker of the Croatian Parliament from 2000 to 2003, as a representative in the Croatian Parliament, and as acting President of Croatia in February 2000.",
+      "summary": "Zlatko Tomčić is a Croatian former politician who served as acting president of Croatia from 2 to 18 February 2000. He also served as minister of construction and environment in the government of Nikica Valentić from 1993 to 1994, president of the Croatian Peasant Party (HSS) from 1994 to 2005, and speaker of the Croatian Parliament from 2000 to 2003.",
       "wikidataId": "Q1287389"
     },
     {
@@ -718,7 +717,7 @@
           "url": "https://en.wikipedia.org/wiki/Jadranka_Kosor"
         }
       ],
-      "summary": "Jadranka Kosor is a Croatian politician and former journalist who served as Prime Minister of Croatia from 2009 to 2011, having taken office following the sudden resignation of her predecessor Ivo Sanader. Kosor was the first and so far only woman to become Prime Minister of Croatia since independence.",
+      "summary": "Jadranka Kosor is a Croatian politician and former journalist who served as Prime Minister of Croatia from 2009 to 2011. Kosor was the first and so far only woman to become Prime Minister of Croatia since independence.",
       "wikidataId": "Q57611"
     },
     {
@@ -909,7 +908,7 @@
           "url": "https://en.wikipedia.org/wiki/Vladimir_Bakari%C4%87"
         }
       ],
-      "summary": "Vladimir Bakarić was a Yugoslav and Croatian communist revolutionary and a politician. He served as the President of the Executive Council of the People's Republic of Croatia from 1945 to 1953 and Speaker of the Croatian Parliament from 1953 to 1963.",
+      "summary": "Vladimir Bakarić was a Yugoslav and Croatian communist revolutionary and a politician. He served as the President of the Government (later the Executive Council) of the People's Republic of Croatia from 1945 to 1953 and Speaker of the Croatian Parliament from 1953 to 1963.",
       "wikidataId": "Q701344"
     },
     {
@@ -1118,7 +1117,7 @@
           "url": "https://en.wikipedia.org/wiki/Branko_Ba%C4%8Di%C4%87"
         }
       ],
-      "summary": "Branko Bačić (born 7 June 1959) is a Croatian politician and graduate engineer in geodesy. He is currently Deputy Prime Minister of Croatia, Minister of Construction, Spatial Planning and State Property, and vice-president of the Croatian Democratic Union.",
+      "summary": "Branko Bačić (born 7 June 1959) is a Croatian politician and graduate engineer in geodesy. He is the current minister of construction, spatial planning and state property, and deputy prime minister of Croatia, positions he has held since 2023.",
       "wikidataId": "Q43676707"
     },
     {
@@ -1229,7 +1228,7 @@
           "url": "https://en.wikipedia.org/wiki/Davor_Bo%C5%BEinovi%C4%87"
         }
       ],
-      "summary": "Davor Božinović is a Croatian diplomat and politician who serves as Minister of the Interior and Deputy Prime Minister of Croatia since 2017. He previously served as Minister of Defence from 2010 to 2011.",
+      "summary": "Davor Božinović is a Croatian diplomat and politician who has served as minister of the interior since 2017 and deputy prime minister of Croatia since 2019. He previously served as minister of defence from 2010 to 2011.",
       "wikidataId": "Q2619574"
     },
     {
@@ -1371,7 +1370,7 @@
           "url": "https://en.wikipedia.org/wiki/Oleg_Butkovi%C4%87"
         }
       ],
-      "summary": "Oleg Butković (born 4 May 1979) is a Croatian politician serving as minister of maritime affairs, transport and infrastructure since 2016. He assumed the position in the cabinet of Tihomir Orešković and continued to hold the position in the first, second and third cabinet of Andrej Plenković.",
+      "summary": "Oleg Butković (born 4 May 1979) is a Croatian politician who has served as minister of maritime affairs, transport and infrastructure since 2016. He assumed the position in the cabinet of Tihomir Orešković and continued to hold the position in the first, second and third cabinet of Andrej Plenković.",
       "wikidataId": "Q26248569"
     },
     {
@@ -1451,7 +1450,7 @@
           "url": "https://en.wikipedia.org/wiki/Tomislav_%C4%86ori%C4%87"
         }
       ],
-      "summary": "Tomislav Ćorić (born 17 November 1979) is a Croatian politician who serves as deputy Prime Minister and minister of finance since 2026. In 2016 after the victory of the HDZ-led coalition in the parliamentary elections, Ćorić began representing the Ministry of Labour and Pension System in the first cabinet of Andrej Plenković.",
+      "summary": "Tomislav Ćorić (born 17 November 1979) is a Croatian politician who has served as minister of finance and deputy prime minister of Croatia since 2026. In 2016, after the victory of the HDZ-led coalition in the parliamentary elections, Ćorić began representing the Ministry of Labour and Pension System in the first cabinet of Andrej Plenković.",
       "wikidataId": "Q27537240"
     },
     {
@@ -1587,7 +1586,7 @@
           "url": "https://en.wikipedia.org/wiki/Tomo_Medved"
         }
       ],
-      "summary": "Tomo Medved (born 17 March 1968) is a Croatian politician and retired brigadier general of the Croatian Army who serves as Minister of Croatian Veterans since 2016 and as Deputy Prime Minister of Croatia since 2020.",
+      "summary": "Tomo Medved (born 17 March 1968) is a Croatian politician and retired brigadier general of the Croatian Army who has served as minister of veterans since 2016 and as deputy prime minister of Croatia since 2020.",
       "wikidataId": "Q24641177"
     },
     {
@@ -3277,7 +3276,7 @@
           "url": "https://www.wikidata.org/wiki/Q109944405"
         }
       ],
-      "summary": "Judge, Croatia.",
+      "summary": "",
       "wikidataId": "Q109944405"
     },
     {
@@ -5395,7 +5394,7 @@
           "id": "zeljko-reiner-p3",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1998-05-14",
+          "startDate": "1998-01-01",
           "title": "Health Minister"
         },
         {
@@ -5406,7 +5405,7 @@
           "id": "zeljko-reiner-p4",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1998-01-01",
+          "startDate": "1998-05-14",
           "title": "Health Minister"
         },
         {
@@ -6128,7 +6127,7 @@
           "id": "vlaho-orepic-p2",
           "ministry": "Ministry of the Interior",
           "portfolio": "home_affairs",
-          "startDate": "2017-06-09",
+          "startDate": "2016-01-22",
           "title": "Minister of the Interior"
         },
         {
@@ -6139,7 +6138,7 @@
           "id": "vlaho-orepic-p3",
           "ministry": "Ministry of the Interior",
           "portfolio": "home_affairs",
-          "startDate": "2016-01-22",
+          "startDate": "2017-06-09",
           "title": "Minister of the Interior"
         }
       ],
@@ -9807,6 +9806,36 @@
       "startDate": "2021-11-13",
       "statusHint": null,
       "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Pristina",
+        "coordinates": [
+          21.166666666,
+          42.666666666
+        ],
+        "countryCode": "XKX",
+        "region": "Europe"
+      },
+      "endDate": "2021-11-15",
+      "engagements": [
+        "He said that Croatia would help Kosovo on the path to European integration and visa liberalisation.",
+        "Currently, Kosovo is not a candidate country and, despite promises, does not enjoy visa liberalisation for its citizens."
+      ],
+      "eventName": null,
+      "id": "andrej-plenkovic--2021-11-15--XKX",
+      "officialId": "andrej-plenkovic",
+      "purpose": "Met with Prime Minister Albin Kurti.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Andrej_Plenkovi%C4%87"
+        }
+      ],
+      "startDate": "2021-11-15",
+      "statusHint": null,
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
@@ -13712,8 +13741,8 @@
       "destination": {
         "city": "Odesa",
         "coordinates": [
-          30.73262,
-          46.47747
+          30.7325,
+          46.484166666
         ],
         "countryCode": "UKR",
         "region": "Europe"
@@ -14648,56 +14677,30 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Budapest",
+        "city": "Brussels",
         "coordinates": [
-          19.040833333,
-          47.498333333
+          4.351666666,
+          50.846666666
         ],
-        "countryCode": "HUN",
+        "countryCode": "BEL",
+        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2026-10-23",
+      "endDate": "2026-10-16",
       "engagements": [],
       "eventName": null,
-      "id": "andrej-plenkovic--2026-10-22--HUN",
+      "id": "andrej-plenkovic--2026-10-15--BEL",
       "officialId": "andrej-plenkovic",
-      "purpose": "Plenkovic is expected to attend the 70th Anniversary Commemoration Ceremony Hungarian Revolution of 1956.",
+      "purpose": "Plenković attended the European Council.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Andrej_Plenkovi%C4%87"
         }
       ],
-      "startDate": "2026-10-22",
-      "statusHint": "planned",
+      "startDate": "2026-10-15",
+      "statusHint": null,
       "type": "other"
-    },
-    {
-      "datePrecision": "month",
-      "destination": {
-        "city": "Antalya",
-        "coordinates": [
-          30.69556,
-          36.90812
-        ],
-        "countryCode": "TUR",
-        "region": "Asia"
-      },
-      "endDate": "2026-11-30",
-      "engagements": [],
-      "eventName": null,
-      "id": "andrej-plenkovic--2026-11-01--TUR",
-      "officialId": "andrej-plenkovic",
-      "purpose": "Plenkovic is scheduled to attend the 2026 United Nations Climate Change Conference.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Andrej_Plenkovi%C4%87"
-        }
-      ],
-      "startDate": "2026-11-01",
-      "statusHint": "planned",
-      "type": "conference"
     },
     {
       "datePrecision": "day",
@@ -14715,7 +14718,7 @@
       "eventName": null,
       "id": "andrej-plenkovic--2026-11-12--IRL",
       "officialId": "andrej-plenkovic",
-      "purpose": "Plenkovic is plan to attend the 9th European Political Community Summit.",
+      "purpose": "Plenkovic attended the 9th European Political Community Summit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -14723,8 +14726,35 @@
         }
       ],
       "startDate": "2026-11-12",
-      "statusHint": "planned",
+      "statusHint": null,
       "type": "summit"
+    },
+    {
+      "datePrecision": "month",
+      "destination": {
+        "city": "Antalya",
+        "coordinates": [
+          30.69556,
+          36.90812
+        ],
+        "countryCode": "TUR",
+        "region": "Asia"
+      },
+      "endDate": "2027-11-30",
+      "engagements": [],
+      "eventName": null,
+      "id": "andrej-plenkovic--2027-11-01--TUR",
+      "officialId": "andrej-plenkovic",
+      "purpose": "Plenkovic is scheduled to attend the 2026 United Nations Climate Change Conference.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Andrej_Plenkovi%C4%87"
+        }
+      ],
+      "startDate": "2027-11-01",
+      "statusHint": "planned",
+      "type": "conference"
     },
     {
       "datePrecision": "day",
@@ -24962,7 +24992,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Kolinda_Grabar-Kitarovi%C4%87"
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_Holy_See_under_Pope_Francis"
         }
       ],
       "startDate": "2015-05-28",
@@ -25513,6 +25543,33 @@
       "startDate": "2016-03-30",
       "statusHint": null,
       "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Pristina",
+        "coordinates": [
+          21.166666666,
+          42.666666666
+        ],
+        "countryCode": "XKX",
+        "region": "Europe"
+      },
+      "endDate": "2016-04-08",
+      "engagements": [],
+      "eventName": null,
+      "id": "kolinda-grabar-kitarovic--2016-04-08--XKX",
+      "officialId": "kolinda-grabar-kitarovic",
+      "purpose": "Inauguration of Hashim Thaçi",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Kolinda_Grabar-Kitarovi%C4%87"
+        }
+      ],
+      "startDate": "2016-04-08",
+      "statusHint": null,
+      "type": "other"
     },
     {
       "datePrecision": "day",
@@ -32014,17 +32071,17 @@
       },
       "endDate": "2025-10-31",
       "engagements": [
-        "Talks with Cardinal Parolin highlighted good bilateral relations and discussed international issues, especially regional cooperation.",
-        "Milanović gifted pope with reprint of the 1483 Missale Romanum Glagolitice."
+        "Discussed the role of the Catholic Church in Croatian society and the status of Croats in Bosnia and Herzegovina.",
+        "Presented the Pope with a replica of the 1483 Glagolitic Missal."
       ],
       "eventName": null,
       "id": "zoran-milanovic--2025-10-31--VAT",
       "officialId": "zoran-milanovic",
-      "purpose": "Pope Leo XIV met Croatian President Zoran Milanović.",
+      "purpose": "Private audience with Pope Leo XIV.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_Holy_See_under_Pope_Leo_XIV"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Zoran_Milanovi%C4%87"
         }
       ],
       "startDate": "2025-10-31",

@@ -240,7 +240,7 @@
       ],
       "countryCode": "SUR",
       "fullName": "Johan Ferrier",
-      "id": "johan-ferrier",
+      "id": "johan-ferrier-nld",
       "party": "National Party of Suriname",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/JohanFerrier.jpg?width=160",
       "positions": [
@@ -250,7 +250,7 @@
             "head_of_government"
           ],
           "endDate": "1980-08-13",
-          "id": "johan-ferrier-p1",
+          "id": "johan-ferrier-nld-p1",
           "ministry": null,
           "portfolio": null,
           "startDate": "1975-11-25",
@@ -261,7 +261,7 @@
             "head_of_government"
           ],
           "endDate": "1958-07-16",
-          "id": "johan-ferrier-p2",
+          "id": "johan-ferrier-nld-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "1955-04-16",
@@ -271,8 +271,9 @@
           "categories": [
             "regional_leader"
           ],
+          "countryCode": "NLD",
           "endDate": null,
-          "id": "johan-ferrier-p3",
+          "id": "johan-ferrier-nld-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -2160,9 +2161,13 @@
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/suriname/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Lalinie_Gopal"
         }
       ],
-      "summary": "Surinamese government minister for Sport and Youth.",
+      "summary": "Lalinie Gopal is a Surinamese politician. She has been Minister of Sports and Youth Affairs since 2025, after previously serving from 2018 to 2020.",
       "wikidataId": "Q53333623"
     },
     {
@@ -3511,7 +3516,7 @@
           "url": "https://en.wikipedia.org/wiki/Ashwin_Adhin"
         }
       ],
-      "summary": "Michael Ashwin Satyandre Adhin (born 10 June 1980) is a Surinamese educator, politician, and was the Vice President of Suriname between 2015 and 2020. He is a member of the National Democratic Party.",
+      "summary": "Michael Ashwin Satyandre Adhin (born 10 June 1980) is a Surinamese politician and educator of Indian origin who served as the Vice President of Suriname between 2015 and 2020. He is a member of the National Democratic Party.",
       "wikidataId": "Q20670527"
     },
     {
@@ -4698,8 +4703,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -6858,8 +6863,8 @@
       "endDate": "1977-12-31",
       "engagements": [],
       "eventName": null,
-      "id": "johan-ferrier--1977-01-01--NLD",
-      "officialId": "johan-ferrier",
+      "id": "johan-ferrier-nld--1977-01-01--NLD",
+      "officialId": "johan-ferrier-nld",
       "purpose": "Visit to Netherlands",
       "sources": [
         {

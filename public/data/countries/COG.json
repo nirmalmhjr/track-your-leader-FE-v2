@@ -210,6 +210,54 @@
     },
     {
       "aliases": [
+        "Jean-Pierre Thystere Tchicaya",
+        "Jean-Pierre Thystère Tchikaya"
+      ],
+      "countryCode": "COG",
+      "fullName": "Jean-Pierre Thystère Tchicaya",
+      "id": "jean-pierre-thystere-tchicaya",
+      "party": "Rally for Democracy and Social Progress",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "endDate": "1979-02-08",
+          "id": "jean-pierre-thystere-tchicaya-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1979-02-05",
+          "title": "President of the Republic of the Congo"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "jean-pierre-thystere-tchicaya-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the National Assembly of the Republic of the Congo",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q3169789"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jean-Pierre_Thyst%C3%A8re_Tchicaya"
+        }
+      ],
+      "summary": "Jean-Pierre Thystère Tchicaya (January 7, 1936 – June 20, 2008) was a Congolese politician. He was briefly acting head of state of Congo-Brazzaville in February 1979 and was President of the National Assembly from 2002 to 2007.",
+      "wikidataId": "Q3169789"
+    },
+    {
+      "aliases": [
         "Ngouabi"
       ],
       "countryCode": "COG",
@@ -922,7 +970,7 @@
           "url": "https://en.wikipedia.org/wiki/Ange_Diawara"
         }
       ],
-      "summary": "Ange Diawara (1941 – April 1973) was a Congolese politician and military figure. He orchestrated the 1972 coup attempt and subsequently led the M 22 rebel movement until his capture and execution.",
+      "summary": "Ange Diawara (1941 – April 1973) was a Congolese politician and military leader. He orchestrated the 1972 coup attempt and subsequently led the M 22 rebel movement until his capture and execution.",
       "wikidataId": "Q964762"
     },
     {
@@ -1131,41 +1179,6 @@
       ],
       "summary": "Congolese politician.",
       "wikidataId": "Q50379869"
-    },
-    {
-      "aliases": [
-        "Aime Emmanuel Yoka"
-      ],
-      "countryCode": "COG",
-      "fullName": "Aimé Emmanuel Yoka",
-      "id": "aime-emmanuel-yoka",
-      "party": "Congolese Party of Labour",
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2016-04-30",
-          "id": "aime-emmanuel-yoka-p1",
-          "ministry": "Ministry of Justice",
-          "portfolio": "justice",
-          "startDate": "2007-03-03",
-          "title": "Minister of Justice"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q4697192"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Aim%C3%A9_Emmanuel_Yoka"
-        }
-      ],
-      "summary": "Aimé Emmanuel Yoka (1931 or 1932 – 18 April 2025) was a Congolese politician who served in the government of Congo-Brazzaville as Minister of State for Justice from 2007 to 2016. He had earlier been Director of the Cabinet of President Denis Sassou Nguesso from 2002 to 2007.",
-      "wikidataId": "Q4697192"
     },
     {
       "aliases": [],
@@ -1800,6 +1813,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "SEN",
           "endDate": "2024-04-05",
           "id": "birame-faye-p1",
           "ministry": "Ministry of Handicrafts and Transformation of the Informal Sector",
@@ -2286,58 +2300,7 @@
       "wikidataId": "Q5128679"
     },
     {
-      "aliases": [
-        "Claudine Mabondzo",
-        "Claudine Munari Mabondzo",
-        "Claudine Munari Mabondzot"
-      ],
-      "countryCode": "COG",
-      "fullName": "Claudine Munari",
-      "id": "claudine-munari",
-      "party": "Movement for Unity, Solidarity, and Work",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Claudine_Munari_(cropped).jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2015-08-10",
-          "id": "claudine-munari-p1",
-          "ministry": "Ministry of Commerce",
-          "portfolio": "trade",
-          "startDate": "2009-09-15",
-          "title": "Minister of Commerce"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "claudine-munari-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the National Assembly of the Republic of the Congo",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q5129307"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Claudine_Munari"
-        }
-      ],
-      "summary": "Claudine Munari Mabondzo (born 1954) is a Congolese politician. She was Director of the Cabinet of President Pascal Lissouba from 1992 to 1997.",
-      "wikidataId": "Q5129307"
-    },
-    {
-      "aliases": [
-        "Constant Serge Bounda"
-      ],
+      "aliases": [],
       "countryCode": "COG",
       "fullName": "Constant-Serge Bounda",
       "id": "constant-serge-bounda",
@@ -2350,13 +2313,28 @@
           ],
           "endDate": null,
           "id": "constant-serge-bounda-p1",
+          "ministry": "Ministry of Foreign Affairs of the Republic of Congo",
+          "portfolio": "foreign_affairs",
+          "startDate": "2026-04-24",
+          "title": "Minister of Foreign Affairs of the Republic of Congo"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "constant-serge-bounda-p2",
           "ministry": "Ministry of Foreign Affairs, Francophonie and Congolese Abroad",
           "portfolio": "foreign_affairs",
-          "startDate": null,
+          "startDate": "2026-04-24",
           "title": "Minister of Foreign Affairs, Francophonie and Congolese Abroad"
         }
       ],
       "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q5163608"
+        },
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/congo-republic-of-the/"
@@ -2656,10 +2634,21 @@
         },
         {
           "categories": [
+            "legislator"
+          ],
+          "endDate": "2007-03-10",
+          "id": "emilienne-raoul-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2002-07-18",
+          "title": "Member of the National Assembly of the Republic of the Congo"
+        },
+        {
+          "categories": [
             "minister"
           ],
           "endDate": "2007-03-03",
-          "id": "emilienne-raoul-p3",
+          "id": "emilienne-raoul-p4",
           "ministry": "Ministry of Social Affairs",
           "portfolio": "social_affairs",
           "startDate": "2002-08-18",
@@ -2670,23 +2659,11 @@
             "minister"
           ],
           "endDate": null,
-          "id": "emilienne-raoul-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Health minister of the Republic of the Congo",
-          "undated": true
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
           "id": "emilienne-raoul-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
-          "title": "Member of the National Assembly of the Republic of the Congo",
+          "title": "Health minister of the Republic of the Congo",
           "undated": true
         }
       ],
@@ -2728,10 +2705,21 @@
         },
         {
           "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "emille-ouosso-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-08-16",
+          "title": "Member of the National Assembly of the Republic of the Congo"
+        },
+        {
+          "categories": [
             "minister"
           ],
           "endDate": "2022-09-26",
-          "id": "emille-ouosso-p2",
+          "id": "emille-ouosso-p3",
           "ministry": "Ministry of Special Economic Zones",
           "portfolio": null,
           "startDate": "2021-05-15",
@@ -2742,7 +2730,7 @@
             "minister"
           ],
           "endDate": "2021-05-04",
-          "id": "emille-ouosso-p3",
+          "id": "emille-ouosso-p4",
           "ministry": "Ministry of Equipment",
           "portfolio": null,
           "startDate": "2017-08-22",
@@ -2753,7 +2741,7 @@
             "minister"
           ],
           "endDate": "2017-08-22",
-          "id": "emille-ouosso-p4",
+          "id": "emille-ouosso-p5",
           "ministry": "Ministry of Labour",
           "portfolio": "labour",
           "startDate": "2016-04-30",
@@ -2764,7 +2752,7 @@
             "minister"
           ],
           "endDate": "2016-04-30",
-          "id": "emille-ouosso-p5",
+          "id": "emille-ouosso-p6",
           "ministry": "Ministry of Equipment",
           "portfolio": null,
           "startDate": "2009-09-15",
@@ -2775,23 +2763,11 @@
             "minister"
           ],
           "endDate": "2009-09-15",
-          "id": "emille-ouosso-p6",
+          "id": "emille-ouosso-p7",
           "ministry": "Ministry of Transport",
           "portfolio": "transport",
           "startDate": "2007-03-03",
           "title": "Minister of Transport"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "emille-ouosso-p7",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the National Assembly of the Republic of the Congo",
-          "undated": true
         }
       ],
       "sources": [
@@ -3132,7 +3108,7 @@
       "fullName": "Frédéric Nzé",
       "id": "frederic-nze",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fr%C3%A9deric_Nz%C3%A9.jpg?width=160",
+      "photoUrl": null,
       "positions": [
         {
           "categories": [
@@ -3316,6 +3292,17 @@
           "portfolio": "labour",
           "startDate": "2021-05-15",
           "title": "Minister of Vocational Training and Employment"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "ghislain-thierry-maguessa-ebome-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-08-16",
+          "title": "Member of the National Assembly of the Republic of the Congo"
         }
       ],
       "sources": [
@@ -4099,95 +4086,6 @@
     {
       "aliases": [],
       "countryCode": "COG",
-      "fullName": "Isidore Mvouba",
-      "id": "isidore-mvouba",
-      "party": "Congolese Party of Labour",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Isidore_Mvouba_-_2019_(cropped).jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2016-04-30",
-          "id": "isidore-mvouba-p1",
-          "ministry": "Ministry of Industrial Development",
-          "portfolio": null,
-          "startDate": "2012-09-25",
-          "title": "Minister of Industrial Development"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2012-09-25",
-          "id": "isidore-mvouba-p2",
-          "ministry": "Ministry of Transport",
-          "portfolio": "transport",
-          "startDate": "2009-09-15",
-          "title": "Minister of Transport"
-        },
-        {
-          "categories": [
-            "head_of_government"
-          ],
-          "endDate": "2009-09-15",
-          "id": "isidore-mvouba-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2005-01-07",
-          "title": "Prime Minister of the Republic of the Congo"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2005-01-07",
-          "id": "isidore-mvouba-p4",
-          "ministry": "Ministry of Transport",
-          "portfolio": "transport",
-          "startDate": "2002-08-18",
-          "title": "Minister of Transport"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2002-08-18",
-          "id": "isidore-mvouba-p5",
-          "ministry": "Ministry of Transport",
-          "portfolio": "transport",
-          "startDate": "1999-01-13",
-          "title": "Minister of Transport"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "isidore-mvouba-p6",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the National Assembly of the Republic of the Congo",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q57890"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Isidore_Mvouba"
-        }
-      ],
-      "summary": "Isidore Mvouba (born 1954) is a Congolese politician who was Prime Minister of Congo-Brazzaville from 2005 to 2009. He is a member of the Congolese Labour Party (PCT, or Parti congolais du travail) and held key positions under President Denis Sassou Nguesso beginning in 1997.",
-      "wikidataId": "Q57890"
-    },
-    {
-      "aliases": [],
-      "countryCode": "COG",
       "fullName": "Jacqueline Lydia Mikolo",
       "id": "jacqueline-lydia-mikolo",
       "party": null,
@@ -4351,6 +4249,35 @@
     {
       "aliases": [],
       "countryCode": "COG",
+      "fullName": "Jean Olessongo Ondaye",
+      "id": "jean-olessongo-ondaye",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Olessongo_Ondaye.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "jean-olessongo-ondaye-p1",
+          "ministry": "Ministry of Interior",
+          "portfolio": "home_affairs",
+          "startDate": "2026-04-24",
+          "title": "Minister of Interior"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q139694913"
+        }
+      ],
+      "summary": "Congolese military officer and politician.",
+      "wikidataId": "Q139694913"
+    },
+    {
+      "aliases": [],
+      "countryCode": "COG",
       "fullName": "Jean Ollessongo Ondaye",
       "id": "jean-ollessongo-ondaye",
       "party": null,
@@ -4393,9 +4320,20 @@
           ],
           "endDate": null,
           "id": "jean-rosaire-ibara-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2025-01-01",
+          "title": "Health minister of the Republic of the Congo"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "jean-rosaire-ibara-p2",
           "ministry": "Ministry of Health and Population",
           "portfolio": "health",
-          "startDate": null,
+          "startDate": "2025-01-01",
           "title": "Minister of Health and Population"
         },
         {
@@ -4403,7 +4341,7 @@
             "junior_minister"
           ],
           "endDate": null,
-          "id": "jean-rosaire-ibara-p2",
+          "id": "jean-rosaire-ibara-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2021-05-15",
@@ -4505,7 +4443,7 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2026-04-24",
           "id": "jean-claude-gakosso-p2",
           "ministry": "Ministry of Foreign Affairs of the Republic of Congo",
           "portfolio": "foreign_affairs",
@@ -5506,7 +5444,7 @@
           "url": "https://en.wikipedia.org/wiki/Luc_Adamo_Mat%C3%A9ta"
         }
       ],
-      "summary": "Luc Daniel Adamo Matéta is a statesman, economist, and statistician from the Republic of the Congo, born on October 30, 1949, in Kintamba, Bouenza Department, to a father from the Democratic Republic of the Congo and a mother from Brazzaville. Holding a degree in statistical engineering, he earned his PhD in economics from Lomonosov Moscow State University, graduating at the top of his class.",
+      "summary": "Luc Daniel Adamo Matéta is a statesman, economist, and statistician from the Republic of the Congo, born on October 30, 1949, in Kintamba, Bouenza Department, to a father from the Democratic Republic of the Congo and a mother from Congo Brazzaville. Holding a degree in Statistical Engineering, he earned a PhD in Economics from Lomonosov Moscow State University, where he graduated top of his class.",
       "wikidataId": "Q6695723"
     },
     {
@@ -5943,7 +5881,7 @@
       "fullName": "Michel Djombo",
       "id": "michel-djombo",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Djombo_Michel.jpg?width=160",
+      "photoUrl": null,
       "positions": [
         {
           "categories": [
@@ -6015,6 +5953,17 @@
           "portfolio": "education",
           "startDate": null,
           "title": "Minister Del. to the Minister of Sports, Youth and Civic Education in Charge of Youth and Civic Education"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "prince-michrist-kaba-mboko-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-08-01",
+          "title": "Alternate Member of the National Assembly of the Republic of the Congo"
         }
       ],
       "sources": [
@@ -6097,8 +6046,19 @@
           "categories": [
             "legislator"
           ],
-          "endDate": null,
+          "endDate": "2016-01-01",
           "id": "nicephore-fylla-de-saint-eudes-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2011-01-01",
+          "title": "Member of the Senate of the Republic of the Congo"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "nicephore-fylla-de-saint-eudes-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -6287,7 +6247,7 @@
       "aliases": [],
       "countryCode": "COG",
       "fullName": "Pierre Goura",
-      "id": "pierre-goura",
+      "id": "pierre-goura-fra",
       "party": "Democratic and Socialist Union of the Resistance",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pierre_goura.JPG?width=160",
       "positions": [
@@ -6296,7 +6256,7 @@
             "minister"
           ],
           "endDate": "1963-01-01",
-          "id": "pierre-goura-p1",
+          "id": "pierre-goura-fra-p1",
           "ministry": "Ministry of Finance",
           "portfolio": "finance",
           "startDate": "1960-01-01",
@@ -6306,8 +6266,9 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "FRA",
           "endDate": null,
-          "id": "pierre-goura-p2",
+          "id": "pierre-goura-fra-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -6384,8 +6345,19 @@
           "categories": [
             "legislator"
           ],
-          "endDate": null,
+          "endDate": "2009-09-15",
           "id": "pierre-mabiala-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2008-08-12",
+          "title": "Member of the Senate of the Republic of the Congo"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "pierre-mabiala-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -6405,84 +6377,6 @@
       ],
       "summary": "Pierre Mabiala is a Congolese politician who has served in the government of the Congo-Brazzaville as Minister of Land Affairs since 2017. He serves in Anatole Collinet Makosso's government.",
       "wikidataId": "Q7192339"
-    },
-    {
-      "aliases": [],
-      "countryCode": "COG",
-      "fullName": "Pierre Moussa",
-      "id": "pierre-moussa",
-      "party": "Congolese Party of Labour",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pierre_Moussa%2C_President_of_the_Commission_of_the_CEMAC_-_2014_(cropped).jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2012-09-25",
-          "id": "pierre-moussa-p1",
-          "ministry": "Ministry of Economy",
-          "portfolio": "trade",
-          "startDate": "2009-09-15",
-          "title": "Minister of Economy"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2009-09-15",
-          "id": "pierre-moussa-p2",
-          "ministry": "Ministry of Planning",
-          "portfolio": null,
-          "startDate": "2007-03-03",
-          "title": "Minister of Planning"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2007-03-03",
-          "id": "pierre-moussa-p3",
-          "ministry": "Ministry of Planning",
-          "portfolio": null,
-          "startDate": "2002-08-18",
-          "title": "Minister of Planning"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2002-08-18",
-          "id": "pierre-moussa-p4",
-          "ministry": "Ministry of Territorial Administration",
-          "portfolio": null,
-          "startDate": "1997-11-03",
-          "title": "Minister of Territorial Administration"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "pierre-moussa-p5",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the National Assembly of the Republic of the Congo",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q3386379"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Pierre_Moussa"
-        }
-      ],
-      "summary": "Pierre Moussa (born 24 July 1941) is a Congolese politician and economist who has served as Secretary-General of the Congolese Party of Labour since 2019. He previously served as President of the Commission of the Economic and Monetary Community of Central Africa from 2012 to 2017.",
-      "wikidataId": "Q3386379"
     },
     {
       "aliases": [],
@@ -6528,61 +6422,6 @@
       ],
       "summary": "Pierre Nzila (1947/1948 – 25 October 2023) was a Congolese politician. A member of the Congolese Labour Party (PCT), he served in the government of Congo-Brazzaville as Minister of Basic and Secondary Education from 1997 to 1999 and subsequently as Minister of Primary, Secondary and Higher Education from 1999 to 2002.",
       "wikidataId": "Q7192384"
-    },
-    {
-      "aliases": [],
-      "countryCode": "COG",
-      "fullName": "Pierre Oba",
-      "id": "pierre-oba",
-      "party": "Congolese Party of Labour",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pierre_Oba_-_2017_(cropped).jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "pierre-oba-p1",
-          "ministry": "Ministry of Mines",
-          "portfolio": null,
-          "startDate": "2005-01-07",
-          "title": "Minister of Mines"
-        },
-        {
-          "categories": [
-            "junior_minister"
-          ],
-          "endDate": null,
-          "id": "pierre-oba-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Minister of State, Minister at the Presidency in Charge of Political Affairs"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2005-01-07",
-          "id": "pierre-oba-p3",
-          "ministry": "Ministry of Interior",
-          "portfolio": "home_affairs",
-          "startDate": "1997-11-03",
-          "title": "Minister of Interior"
-        }
-      ],
-      "sources": [
-        {
-          "label": "CIA World Leaders",
-          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/congo-republic-of-the/"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Pierre_Oba"
-        }
-      ],
-      "summary": "Pierre Oba (born 17 July 1953) is a Congolese security official who has served in the government of Congo-Brazzaville as Minister of Mines since 2005. During the 1980s, he served successively as Director of Presidential Security and as Director-General of Public Security.",
-      "wikidataId": "Q3386464"
     },
     {
       "aliases": [],
@@ -6744,7 +6583,7 @@
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/congo-republic-of-the/"
         }
       ],
-      "summary": "Politician, Republic of the Congo.",
+      "summary": "",
       "wikidataId": "Q139669435"
     },
     {
@@ -6775,6 +6614,17 @@
           ],
           "endDate": null,
           "id": "raymond-zephirin-mboulou-p2",
+          "ministry": "Ministry of National Defence",
+          "portfolio": "defence",
+          "startDate": "2026-04-24",
+          "title": "Minister of National Defence"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "raymond-zephirin-mboulou-p3",
           "ministry": "Ministry of National Defense",
           "portfolio": "defence",
           "startDate": null,
@@ -6785,7 +6635,7 @@
             "minister"
           ],
           "endDate": "2022-09-26",
-          "id": "raymond-zephirin-mboulou-p3",
+          "id": "raymond-zephirin-mboulou-p4",
           "ministry": "Ministry of Security and Public Order",
           "portfolio": null,
           "startDate": "2021-05-15",
@@ -6796,7 +6646,7 @@
             "minister"
           ],
           "endDate": "2021-05-04",
-          "id": "raymond-zephirin-mboulou-p4",
+          "id": "raymond-zephirin-mboulou-p5",
           "ministry": "Ministry of Interior",
           "portfolio": "home_affairs",
           "startDate": "2017-08-22",
@@ -6807,7 +6657,7 @@
             "minister"
           ],
           "endDate": "2017-08-22",
-          "id": "raymond-zephirin-mboulou-p5",
+          "id": "raymond-zephirin-mboulou-p6",
           "ministry": "Ministry of Interior",
           "portfolio": "home_affairs",
           "startDate": "2016-04-30",
@@ -6818,7 +6668,7 @@
             "minister"
           ],
           "endDate": "2016-04-30",
-          "id": "raymond-zephirin-mboulou-p6",
+          "id": "raymond-zephirin-mboulou-p7",
           "ministry": "Ministry of Territory Administration",
           "portfolio": null,
           "startDate": "2007-12-30",
@@ -6829,7 +6679,7 @@
             "legislator"
           ],
           "endDate": null,
-          "id": "raymond-zephirin-mboulou-p7",
+          "id": "raymond-zephirin-mboulou-p8",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -7335,7 +7185,7 @@
           "url": "https://www.wikidata.org/wiki/Q139718247"
         }
       ],
-      "summary": "Politician, Republic of the Congo.",
+      "summary": "",
       "wikidataId": "Q139718247"
     },
     {
@@ -7402,26 +7252,25 @@
         },
         {
           "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "thierry-moungalla-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-01-01",
+          "title": "Member of the National Assembly of the Republic of the Congo"
+        },
+        {
+          "categories": [
             "minister"
           ],
           "endDate": "2015-08-10",
-          "id": "thierry-moungalla-p3",
+          "id": "thierry-moungalla-p4",
           "ministry": "Ministry of Posts and Telecommunications",
           "portfolio": null,
           "startDate": "2007-12-30",
           "title": "Minister of Posts and Telecommunications"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "thierry-moungalla-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the National Assembly of the Republic of the Congo",
-          "undated": true
         }
       ],
       "sources": [
@@ -7599,6 +7448,61 @@
     {
       "aliases": [],
       "countryCode": "COG",
+      "fullName": "Pierre Oba",
+      "id": "pierre-oba",
+      "party": "Congolese Party of Labour",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pierre_Oba_-_2017_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "junior_minister"
+          ],
+          "endDate": null,
+          "id": "pierre-oba-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Minister of State, Minister at the Presidency in Charge of Political Affairs"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-01-01",
+          "id": "pierre-oba-p2",
+          "ministry": "Ministry of Mines",
+          "portfolio": null,
+          "startDate": "2005-01-07",
+          "title": "Minister of Mines"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2005-01-07",
+          "id": "pierre-oba-p3",
+          "ministry": "Ministry of Interior",
+          "portfolio": "home_affairs",
+          "startDate": "1997-11-03",
+          "title": "Minister of Interior"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/congo-republic-of-the/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pierre_Oba"
+        }
+      ],
+      "summary": "Pierre Oba (born 17 July 1953) is a Congolese security official who has served in the government of Congo-Brazzaville as Minister of Mines since 2005. During the 1980s, he served successively as Director of Presidential Security and as Director-General of Public Security.",
+      "wikidataId": "Q3386464"
+    },
+    {
+      "aliases": [],
+      "countryCode": "COG",
       "fullName": "Simon Mfoutou",
       "id": "simon-mfoutou",
       "party": null,
@@ -7624,6 +7528,106 @@
       ],
       "summary": "Congolese politician.",
       "wikidataId": "Q112321267"
+    },
+    {
+      "aliases": [],
+      "countryCode": "COG",
+      "fullName": "Isidore Mvouba",
+      "id": "isidore-mvouba",
+      "party": "Congolese Party of Labour",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Isidore_Mvouba_-_2019_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": null,
+          "id": "isidore-mvouba-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2017-08-19",
+          "title": "President of the National Assembly of the Republic of the Congo"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2016-04-30",
+          "id": "isidore-mvouba-p2",
+          "ministry": "Ministry of Industrial Development",
+          "portfolio": null,
+          "startDate": "2012-09-25",
+          "title": "Minister of Industrial Development"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2012-09-25",
+          "id": "isidore-mvouba-p3",
+          "ministry": "Ministry of Transport",
+          "portfolio": "transport",
+          "startDate": "2009-09-15",
+          "title": "Minister of Transport"
+        },
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "2009-09-15",
+          "id": "isidore-mvouba-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2005-01-07",
+          "title": "Prime Minister of the Republic of the Congo"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2005-01-07",
+          "id": "isidore-mvouba-p5",
+          "ministry": "Ministry of Transport",
+          "portfolio": "transport",
+          "startDate": "2002-08-18",
+          "title": "Minister of Transport"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2002-08-18",
+          "id": "isidore-mvouba-p6",
+          "ministry": "Ministry of Transport",
+          "portfolio": "transport",
+          "startDate": "1999-01-13",
+          "title": "Minister of Transport"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "isidore-mvouba-p7",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2017-08-19",
+          "title": "Member of the National Assembly of the Republic of the Congo",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q57890"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Isidore_Mvouba"
+        }
+      ],
+      "summary": "Isidore Mvouba (born 1954) is a Congolese politician who was Prime Minister of Congo-Brazzaville from 2005 to 2009. He is a member of the Congolese Labour Party (PCT, or Parti congolais du travail) and held key positions under President Denis Sassou Nguesso beginning in 1997.",
+      "wikidataId": "Q57890"
     },
     {
       "aliases": [
@@ -7703,6 +7707,141 @@
       ],
       "summary": "",
       "wikidataId": null
+    },
+    {
+      "aliases": [],
+      "countryCode": "COG",
+      "fullName": "Pierre Moussa",
+      "id": "pierre-moussa",
+      "party": "Congolese Party of Labour",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pierre_Moussa%2C_President_of_the_Commission_of_the_CEMAC_-_2014_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": null,
+          "id": "pierre-moussa-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2019-12-30",
+          "title": "Secretary-General of the Congolese Party of Labour"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2012-09-25",
+          "id": "pierre-moussa-p2",
+          "ministry": "Ministry of Economy",
+          "portfolio": "trade",
+          "startDate": "2009-09-15",
+          "title": "Minister of Economy"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2009-09-15",
+          "id": "pierre-moussa-p3",
+          "ministry": "Ministry of Planning",
+          "portfolio": null,
+          "startDate": "2007-03-03",
+          "title": "Minister of Planning"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2007-03-03",
+          "id": "pierre-moussa-p4",
+          "ministry": "Ministry of Planning",
+          "portfolio": null,
+          "startDate": "2002-08-18",
+          "title": "Minister of Planning"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2002-08-18",
+          "id": "pierre-moussa-p5",
+          "ministry": "Ministry of Territorial Administration",
+          "portfolio": null,
+          "startDate": "1997-11-03",
+          "title": "Minister of Territorial Administration"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "pierre-moussa-p6",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the National Assembly of the Republic of the Congo",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q3386379"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pierre_Moussa"
+        }
+      ],
+      "summary": "Pierre Moussa (born 24 July 1941) is a Congolese politician and economist who has served as Secretary-General of the Congolese Party of Labour since 2019. He previously served as President of the Commission of the Economic and Monetary Community of Central Africa from 2012 to 2017.",
+      "wikidataId": "Q3386379"
+    },
+    {
+      "aliases": [
+        "Aime Emmanuel Yoka"
+      ],
+      "countryCode": "COG",
+      "fullName": "Aimé Emmanuel Yoka",
+      "id": "aime-emmanuel-yoka",
+      "party": "Congolese Party of Labour",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2016-08-01",
+          "id": "aime-emmanuel-yoka-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2012-08-01",
+          "title": "Member of the National Assembly of the Republic of the Congo"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2016-04-30",
+          "id": "aime-emmanuel-yoka-p2",
+          "ministry": "Ministry of Justice",
+          "portfolio": "justice",
+          "startDate": "2007-03-03",
+          "title": "Minister of Justice"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4697192"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Aim%C3%A9_Emmanuel_Yoka"
+        }
+      ],
+      "summary": "Aimé Emmanuel Yoka (1931 or 1932 – 18 April 2025) was a Congolese politician who served in the government of Congo-Brazzaville as Minister of State for Justice from 2007 to 2016. He had earlier been Director of the Cabinet of President Denis Sassou Nguesso from 2002 to 2007.",
+      "wikidataId": "Q4697192"
     },
     {
       "aliases": [
@@ -7921,6 +8060,54 @@
     },
     {
       "aliases": [
+        "Claudine Mabondzo",
+        "Claudine Munari Mabondzo",
+        "Claudine Munari Mabondzot"
+      ],
+      "countryCode": "COG",
+      "fullName": "Claudine Munari",
+      "id": "claudine-munari",
+      "party": "Movement for Unity, Solidarity, and Work",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Claudine_Munari_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "claudine-munari-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-08-16",
+          "title": "Member of the National Assembly of the Republic of the Congo"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2015-08-10",
+          "id": "claudine-munari-p2",
+          "ministry": "Ministry of Commerce",
+          "portfolio": "trade",
+          "startDate": "2009-09-15",
+          "title": "Minister of Commerce"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q5129307"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Claudine_Munari"
+        }
+      ],
+      "summary": "Claudine Munari Mabondzo (born 1954) is a Congolese politician. She was Director of the Cabinet of President Pascal Lissouba from 1992 to 1997.",
+      "wikidataId": "Q5129307"
+    },
+    {
+      "aliases": [
         "Edouard Gakosso"
       ],
       "countryCode": "COG",
@@ -8134,7 +8321,7 @@
           "categories": [
             "legislator"
           ],
-          "endDate": null,
+          "endDate": "2022-08-01",
           "id": "leonidas-mottom-p1",
           "ministry": null,
           "portfolio": null,
@@ -9007,8 +9194,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -9274,8 +9461,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -9707,8 +9894,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -9908,8 +10095,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -10586,8 +10773,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -10715,7 +10902,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_United_States%3A_Africa"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Denis_Sassou_Nguesso"
         }
       ],
       "startDate": "2003-06-24",
@@ -13086,8 +13273,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -13573,8 +13760,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -15605,8 +15792,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -15750,8 +15937,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -15829,7 +16016,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_United_States%3A_Africa"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Denis_Sassou_Nguesso"
         },
         {
           "label": "COLT dataset",
@@ -16173,8 +16360,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -16574,8 +16761,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -16722,8 +16909,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -16776,7 +16963,7 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Marrakech",
+        "city": "Marrakesh",
         "coordinates": [
           -7.98108,
           31.62947
@@ -17039,8 +17226,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -17222,8 +17409,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -17626,8 +17813,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -18095,8 +18282,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -18125,8 +18312,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -18293,8 +18480,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -18435,8 +18622,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -18698,8 +18885,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -18786,8 +18973,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -18982,7 +19169,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_United_States%3A_Africa"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Denis_Sassou_Nguesso"
         },
         {
           "label": "COLT dataset",
@@ -19822,13 +20009,13 @@
       },
       "endDate": "2024-01-29",
       "engagements": [
-        "Met Prime Minister Giorgia Meloni",
-        "Gave a public address"
+        "Attended the Italy–Africa Summit.",
+        "Met Prime Minister Giorgia Meloni"
       ],
       "eventName": "Italy-Africa Summit",
       "id": "denis-sassou-nguesso--2024-01-27--ITA",
       "officialId": "denis-sassou-nguesso",
-      "purpose": "Met with President Sergio Mattarella and Prime Minister Giorgia Meloni; attended the Italy–Africa Summit.",
+      "purpose": "Met with President Sergio Mattarella and Prime Minister Giorgia Meloni.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -20093,8 +20280,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -20268,12 +20455,13 @@
       },
       "endDate": "2024-09-06",
       "engagements": [
+        "Attended the Forum on China–Africa Cooperation.",
         "Signed agreements"
       ],
       "eventName": "Forum on China-Africa Cooperation (FOCAC)",
       "id": "denis-sassou-nguesso--2024-09-02--CHN",
       "officialId": "denis-sassou-nguesso",
-      "purpose": "Met with President Xi Jinping and Premier Li Qiang; attended the Forum on China–Africa Cooperation.",
+      "purpose": "Met with President Xi Jinping and Premier Li Qiang.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -20896,8 +21084,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -21090,6 +21278,66 @@
         }
       ],
       "startDate": "2026-09-08",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Moscow",
+        "coordinates": [
+          37.6175,
+          55.750555555
+        ],
+        "countryCode": "RUS",
+        "region": "Europe"
+      },
+      "endDate": "2026-10-29",
+      "engagements": [],
+      "eventName": null,
+      "id": "denis-sassou-nguesso--2026-10-29--RUS",
+      "officialId": "denis-sassou-nguesso",
+      "purpose": "Conversation with President of the Republic of the Congo Denis Sassou Nguesso",
+      "sources": [
+        {
+          "label": "Kremlin (CC BY 4.0)",
+          "url": "http://en.kremlin.ru/events/president/news/81116"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Denis_Sassou_Nguesso"
+        }
+      ],
+      "startDate": "2026-10-29",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Antalya",
+        "coordinates": [
+          30.69556,
+          36.90812
+        ],
+        "countryCode": "TUR",
+        "region": "Asia"
+      },
+      "endDate": "2026-11-14",
+      "engagements": [
+        "He thanked President Recep Tayyip Erdoğan for Turkey's hospitality."
+      ],
+      "eventName": null,
+      "id": "denis-sassou-nguesso--2026-11-10--TUR",
+      "officialId": "denis-sassou-nguesso",
+      "purpose": "Attended the 31st United Nations Climate Change Conference (COP31) and addressed the Leaders' Summit on 11 November, urging all UN member s…",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Denis_Sassou_Nguesso"
+        }
+      ],
+      "startDate": "2026-11-10",
       "statusHint": null,
       "type": "summit"
     },
@@ -21864,8 +22112,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",

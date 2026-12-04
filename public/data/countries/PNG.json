@@ -810,7 +810,7 @@
           "url": "https://en.wikipedia.org/wiki/John_Rosso"
         }
       ],
-      "summary": "John Rosso is a Papua New Guinea politician and Member of the 10th Parliament of Papua New Guinea. He is also a businessman, and owns two companies based in Lae.",
+      "summary": "John Rosso is a Papua New Guinea politician and Member of the 10th Parliament of Papua New Guinea. He is also a businessman and owns two companies based in Lae.",
       "wikidataId": "Q80070005"
     },
     {
@@ -2436,7 +2436,7 @@
           "url": "https://www.wikidata.org/wiki/Q109040851"
         }
       ],
-      "summary": "Businessperson, Papua New Guinea.",
+      "summary": "",
       "wikidataId": "Q109040851"
     },
     {
@@ -5303,7 +5303,7 @@
           "url": "https://en.wikipedia.org/wiki/Michael_Nali"
         }
       ],
-      "summary": "Michael Nali CBE (born 1961) is a Papua New Guinean politician. He was the leader of the People's Progress Party from 2002 to 2007 and was Member of Parliament for the electorate of Mendi Open, in Southern Highlands Province, from 1992 until 2007.",
+      "summary": "Michael Buku Nali, (born 1961) is a Papua New Guinean politician. He was the leader of the People's Progress Party from 2002 to 2007 and was Member of Parliament for the electorate of Mendi Open, in Southern Highlands Province, from 1992 until 2007.",
       "wikidataId": "Q6833018"
     },
     {
@@ -6886,8 +6886,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -7036,8 +7036,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -7253,8 +7253,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -7869,18 +7869,21 @@
           -13.833333333
         ],
         "countryCode": "WSM",
-        "precision": "country",
         "region": "Oceania"
       },
       "endDate": "2024-10-26",
       "engagements": [
         "Signed agreements"
       ],
-      "eventName": "Commonwealth Heads of Government Meeting (CHOGM)",
+      "eventName": "2024 Commonwealth Heads of Government Meeting",
       "id": "james-marape--2024-10-25--WSM",
       "officialId": "james-marape",
-      "purpose": "Attended Commonwealth Heads of Government Meeting (CHOGM)",
+      "purpose": "Attended the 2024 Commonwealth Heads of Government Meeting",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024_Commonwealth_Heads_of_Government_Meeting"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -8442,7 +8445,7 @@
         }
       ],
       "startDate": "2026-11-18",
-      "statusHint": "planned",
+      "statusHint": null,
       "type": "summit"
     },
     {
@@ -8450,8 +8453,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -8559,6 +8562,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Melbourne",
+        "coordinates": [
+          144.963055555,
+          -37.814166666
+        ],
+        "countryCode": "AUS",
+        "region": "Oceania"
+      },
+      "endDate": "1981-10-07",
+      "engagements": [],
+      "eventName": "1981 Commonwealth Heads of Government Meeting",
+      "id": "julius-chan--1981-09-30--AUS",
+      "officialId": "julius-chan",
+      "purpose": "Attended the 1981 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1981_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1981-09-30",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Honiara",
         "coordinates": [
           159.95,
@@ -8621,8 +8651,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -9032,8 +9062,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -9328,6 +9358,33 @@
       "type": "official_visit"
     },
     {
+      "datePrecision": "day",
+      "destination": {
+        "city": "St. John's",
+        "coordinates": [
+          -61.844722222,
+          17.121111111
+        ],
+        "countryCode": "ATG",
+        "region": "Americas"
+      },
+      "endDate": "2026-11-04",
+      "engagements": [],
+      "eventName": "2026 Commonwealth Heads of Government Meeting",
+      "id": "justin-tkachenko--2026-11-03--ATG",
+      "officialId": "justin-tkachenko",
+      "purpose": "Attended the 2026 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2026-11-03",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
       "datePrecision": "year",
       "destination": {
         "city": "Mexico City",
@@ -9381,6 +9438,33 @@
       "startDate": "2013-09-28",
       "statusHint": null,
       "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Colombo",
+        "coordinates": [
+          79.860555555,
+          6.926666666
+        ],
+        "countryCode": "LKA",
+        "region": "Asia"
+      },
+      "endDate": "2013-11-17",
+      "engagements": [],
+      "eventName": "2013 Commonwealth Heads of Government Meeting",
+      "id": "leo-dion--2013-11-15--LKA",
+      "officialId": "leo-dion",
+      "purpose": "Attended the 2013 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2013_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2013-11-15",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "month",
@@ -9991,10 +10075,64 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "New Delhi",
+        "coordinates": [
+          77.208888888,
+          28.613888888
+        ],
+        "countryCode": "IND",
+        "region": "Asia"
+      },
+      "endDate": "1983-11-29",
+      "engagements": [],
+      "eventName": "1983 Commonwealth Heads of Government Meeting",
+      "id": "michael-somare--1983-11-23--IND",
+      "officialId": "michael-somare",
+      "purpose": "Attended the 1983 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1983_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1983-11-23",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Nassau",
+        "coordinates": [
+          -77.338611111,
+          25.078055555
+        ],
+        "countryCode": "BHS",
+        "region": "Americas"
+      },
+      "endDate": "1985-10-22",
+      "engagements": [],
+      "eventName": "1985 Commonwealth Heads of Government Meeting",
+      "id": "michael-somare--1985-10-16--BHS",
+      "officialId": "michael-somare",
+      "purpose": "Attended the 1985 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1985-10-16",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -10463,8 +10601,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -10810,8 +10948,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -10866,8 +11004,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -10956,18 +11094,21 @@
           35.897777777
         ],
         "countryCode": "MLT",
-        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2005-11-28",
+      "endDate": "2005-11-27",
       "engagements": [
         "Gave a public address"
       ],
-      "eventName": "Commonwealth Heads of Government Meeting (CHOGM)",
+      "eventName": "2005 Commonwealth Heads of Government Meeting",
       "id": "michael-somare--2005-11-25--MLT",
       "officialId": "michael-somare",
-      "purpose": "Attended Commonwealth Heads of Government Meeting (CHOGM)",
+      "purpose": "Attended the 2005 Commonwealth Heads of Government Meeting",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2005_Commonwealth_Heads_of_Government_Meeting"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -11010,8 +11151,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -11214,8 +11355,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -11367,8 +11508,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -11545,8 +11686,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -11601,8 +11742,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -11657,8 +11798,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -12369,8 +12510,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -12697,8 +12838,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -13226,8 +13367,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -13499,8 +13640,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -14100,8 +14241,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -14828,8 +14969,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -15196,8 +15337,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -15283,6 +15424,33 @@
       "startDate": "2019-04-25",
       "statusHint": null,
       "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "New York City",
+        "coordinates": [
+          -74.006111111,
+          40.712777777
+        ],
+        "countryCode": "USA",
+        "region": "Americas"
+      },
+      "endDate": "2008-09-27",
+      "engagements": [],
+      "eventName": "UN General Assembly general debate",
+      "id": "puka-temu--2008-09-27--USA",
+      "officialId": "puka-temu",
+      "purpose": "Addressed the general debate of the sixty-third session of the UN General Assembly",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/General_debate_of_the_sixty-third_session_of_the_United_Nations_General_Assembly"
+        }
+      ],
+      "startDate": "2008-09-27",
+      "statusHint": null,
+      "type": "multilateral_meeting"
     },
     {
       "datePrecision": "day",
@@ -15534,8 +15702,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -15900,6 +16068,33 @@
       "startDate": "2015-10-01",
       "statusHint": null,
       "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Valletta",
+        "coordinates": [
+          14.5125,
+          35.897777777
+        ],
+        "countryCode": "MLT",
+        "region": "Europe"
+      },
+      "endDate": "2015-11-29",
+      "engagements": [],
+      "eventName": "2015 Commonwealth Heads of Government Meeting",
+      "id": "rimbink-pato--2015-11-27--MLT",
+      "officialId": "rimbink-pato",
+      "purpose": "Attended the 2015 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2015-11-27",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",

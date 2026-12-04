@@ -104,7 +104,7 @@
           "url": "https://en.wikipedia.org/wiki/Festus_Mogae"
         }
       ],
-      "summary": "Festus Gontebanye Mogae (21 August 1939 – 8 May 2026) was a Motswana politician and economist who served as the third President of Botswana from 1998 to 2008. He was re-elected in October 2004.",
+      "summary": "Festus Gontebanye Mogae (21 August 1939 – 8 May 2026) was a Motswana economist and politician who served as the third president of Botswana from 1998 to 2008. He previously served as vice-president from 1992 to 1998 and minister of finance and development planning from 1989 to 1998 under Quett Masire.",
       "wikidataId": "Q193238"
     },
     {
@@ -140,7 +140,7 @@
           "id": "mokgweetsi-masisi-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2018-04-01",
+          "startDate": null,
           "title": "Member of the National Assembly of Botswana",
           "undated": true
         }
@@ -321,7 +321,7 @@
           "url": "https://en.wikipedia.org/wiki/Ian_Khama"
         }
       ],
-      "summary": "Seretse Khama Ian Khama is a Botswana politician and former military officer who served as the fourth President of Botswana from 1 April 2008 to 1 April 2018. After serving as Commander of the Botswana Defence Force, he entered politics and was Vice-President of Botswana from 1998 to 2008, then succeeded Festus Mogae as president on 1 April 2008.",
+      "summary": "Seretse Khama Ian Khama is a Motswana politician and former military officer who served as the fourth President of Botswana from 1 April 2008 to 1 April 2018. After serving as Commander of the Botswana Defence Force, he entered politics and was Vice-President of Botswana from 1998 to 2008, then succeeded Festus Mogae as president on 1 April 2008.",
       "wikidataId": "Q57449"
     },
     {
@@ -768,7 +768,7 @@
           "url": "https://en.wikipedia.org/wiki/Douglas_Letsholathebe"
         }
       ],
-      "summary": "Douglas Letsholathebe is a Motswana politician. A university physics lecturer by profession was elected to serve as a Member of Parliament for Tati East constituency and was appointed as the Minister of Tertiary Education, Research, Science and Technology.",
+      "summary": "Douglas Letsholathebe is a Motswana politician. A university physics lecturer by profession, he was elected to serve as a Member of Parliament for the Tati East constituency and was appointed as the Minister of Tertiary Education, Research, Science and Technology.",
       "wikidataId": "Q110210191"
     },
     {
@@ -1619,7 +1619,7 @@
           "url": "https://en.wikipedia.org/wiki/Lesego_Motsumi"
         }
       ],
-      "summary": "Lesego Ethel Motsumi (1955/56 – 9 January 2023) was a Motswana politician. She was elected to the National Assembly in 1999.",
+      "summary": "Lesego Ethel Motsumi (1955/56 – 9 January 2023) was a Botswana politician. She was elected to the National Assembly in 1999.",
       "wikidataId": "Q6530320"
     },
     {
@@ -1740,7 +1740,7 @@
           "url": "https://en.wikipedia.org/wiki/Mmusi_Kgafela"
         }
       ],
-      "summary": "Mmusi Kgafela is a Motswana politician, lawyer, and educator. He served as the Minister of Trade and Industry in Botswana, from 2022 to 2024.",
+      "summary": "Mmusi Kgafela is a Motswana politician and educator. He was the Minister of Trade and Industry in Botswana, having been appointed to the position in 2019 by the then president of Botswana, Mokgweetsi Masisi.",
       "wikidataId": "Q110210169"
     },
     {
@@ -1901,7 +1901,7 @@
       "fullName": "Mpho Balopi",
       "id": "mpho-balopi",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mpho_Balopi.png?width=160",
       "positions": [
         {
           "categories": [
@@ -2192,7 +2192,7 @@
           "url": "https://en.wikipedia.org/wiki/Peter_Mmusi"
         }
       ],
-      "summary": "Peter Simako Otlaadisang Mmusi (16 May 1929 –October 1994) was the Vice-President of Botswana from 3 January 1983 until 1992. He also served as the Minister of Finance from 1980 to 1989, and as the Minister of Local Government and Lands.",
+      "summary": "Peter Simako Otlaadisang Mmusi (16 May 1929 –October 1994) was a Motswana politician who served as the third Vice-President of Botswana from 3 January 1983 until 6 March 1992. Born in Mmankgodi in the Kweneng District, he also served as Minister of Finance from 1980 to 1989, and as Minister of Local Government and Lands.",
       "wikidataId": "Q4298758"
     },
     {
@@ -3974,8 +3974,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -4025,6 +4025,90 @@
       "startDate": "2026-09-19",
       "statusHint": null,
       "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Beijing",
+        "coordinates": [
+          116.407526,
+          39.90403
+        ],
+        "countryCode": "CHN",
+        "region": "Asia"
+      },
+      "endDate": "2026-10-17",
+      "engagements": [
+        "On 13 October, Boko held talks with Xi at the Great Hall of the People, and the two leaders announced the elevation of bilateral relations to a comprehensive strategic cooperative…",
+        "The visit also included a trip to Fujian province."
+      ],
+      "eventName": null,
+      "id": "duma-boko--2026-10-12--CHN",
+      "officialId": "duma-boko",
+      "purpose": "State visit at the invitation of President Xi Jinping, and Boko's first visit to China since taking office.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Duma_Boko"
+        }
+      ],
+      "startDate": "2026-10-12",
+      "statusHint": null,
+      "type": "state_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Antalya",
+        "coordinates": [
+          30.69556,
+          36.90812
+        ],
+        "countryCode": "TUR",
+        "region": "Asia"
+      },
+      "endDate": "2026-11-15",
+      "engagements": [],
+      "eventName": null,
+      "id": "duma-boko--2026-11-10--TUR",
+      "officialId": "duma-boko",
+      "purpose": "Attended the 2026 United Nations Climate Change Conference (COP31) Leaders' Summit in Antalya, where he called for urgent climate action an…",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Duma_Boko"
+        }
+      ],
+      "startDate": "2026-11-10",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Abidjan",
+        "coordinates": [
+          -4.026666666,
+          5.336388888
+        ],
+        "countryCode": "CIV",
+        "region": "Africa"
+      },
+      "endDate": "2026-11-18",
+      "engagements": [],
+      "eventName": null,
+      "id": "duma-boko--2026-11-15--CIV",
+      "officialId": "duma-boko",
+      "purpose": "State visit during which Boko met with President Alassane Ouattara and held talks focused on cooperation in mining, energy, agriculture, an…",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Duma_Boko"
+        }
+      ],
+      "startDate": "2026-11-15",
+      "statusHint": null,
+      "type": "state_visit"
     },
     {
       "datePrecision": "month",
@@ -5273,8 +5357,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -5331,8 +5415,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -6166,7 +6250,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://sv.wikipedia.org/wiki/Lista_%C3%B6ver_statsbes%C3%B6k_av_Carl_XVI_Gustaf_av_Sverige"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Carl_XVI_Gustaf"
         }
       ],
       "startDate": "2006-03-21",
@@ -6795,6 +6879,33 @@
       "type": "official_visit"
     },
     {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Colombo",
+        "coordinates": [
+          79.860555555,
+          6.926666666
+        ],
+        "countryCode": "LKA",
+        "region": "Asia"
+      },
+      "endDate": "2013-11-17",
+      "engagements": [],
+      "eventName": "2013 Commonwealth Heads of Government Meeting",
+      "id": "kenneth-matambo--2013-11-15--LKA",
+      "officialId": "kenneth-matambo",
+      "purpose": "Attended the 2013 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2013_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2013-11-15",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
       "datePrecision": "month",
       "destination": {
         "city": "Geneva",
@@ -6971,8 +7082,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -8041,8 +8152,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -8764,8 +8875,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -10101,8 +10212,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -10371,8 +10482,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -11149,6 +11260,60 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Melbourne",
+        "coordinates": [
+          144.963055555,
+          -37.814166666
+        ],
+        "countryCode": "AUS",
+        "region": "Oceania"
+      },
+      "endDate": "1981-10-07",
+      "engagements": [],
+      "eventName": "1981 Commonwealth Heads of Government Meeting",
+      "id": "quett-masire--1981-09-30--AUS",
+      "officialId": "quett-masire",
+      "purpose": "Attended the 1981 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1981_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1981-09-30",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "New Delhi",
+        "coordinates": [
+          77.208888888,
+          28.613888888
+        ],
+        "countryCode": "IND",
+        "region": "Asia"
+      },
+      "endDate": "1983-11-29",
+      "engagements": [],
+      "eventName": "1983 Commonwealth Heads of Government Meeting",
+      "id": "quett-masire--1983-11-23--IND",
+      "officialId": "quett-masire",
+      "purpose": "Attended the 1983 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1983_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1983-11-23",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Washington",
         "coordinates": [
           -77.0369,
@@ -11177,6 +11342,33 @@
       "startDate": "1984-05-07",
       "statusHint": null,
       "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Nassau",
+        "coordinates": [
+          -77.338611111,
+          25.078055555
+        ],
+        "countryCode": "BHS",
+        "region": "Americas"
+      },
+      "endDate": "1985-10-22",
+      "engagements": [],
+      "eventName": "1985 Commonwealth Heads of Government Meeting",
+      "id": "quett-masire--1985-10-16--BHS",
+      "officialId": "quett-masire",
+      "purpose": "Attended the 1985 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1985-10-16",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -12370,6 +12562,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Valletta",
+        "coordinates": [
+          14.5125,
+          35.897777777
+        ],
+        "countryCode": "MLT",
+        "region": "Europe"
+      },
+      "endDate": "2005-11-27",
+      "engagements": [],
+      "eventName": "2005 Commonwealth Heads of Government Meeting",
+      "id": "seretse-khama-ian-khama--2005-11-25--MLT",
+      "officialId": "seretse-khama-ian-khama",
+      "purpose": "Attended the 2005 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2005_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2005-11-25",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Lusaka",
         "coordinates": [
           28.283333333,
@@ -13168,8 +13387,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -13659,8 +13878,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -13724,22 +13943,25 @@
           35.897777777
         ],
         "countryCode": "MLT",
-        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2015-11-28",
+      "endDate": "2015-11-29",
       "engagements": [],
-      "eventName": "Commonwealth Heads of Government Meeting (CHOGM)",
-      "id": "seretse-khama-ian-khama--2015-11-26--MLT",
+      "eventName": "2015 Commonwealth Heads of Government Meeting",
+      "id": "seretse-khama-ian-khama--2015-11-27--MLT",
       "officialId": "seretse-khama-ian-khama",
-      "purpose": "Attended Commonwealth Heads of Government Meeting (CHOGM)",
+      "purpose": "Attended the 2015 Commonwealth Heads of Government Meeting",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015_Commonwealth_Heads_of_Government_Meeting"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2015-11-26",
+      "startDate": "2015-11-27",
       "statusHint": null,
       "type": "summit"
     },

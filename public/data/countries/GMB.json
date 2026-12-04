@@ -31,7 +31,7 @@
           "url": "https://en.wikipedia.org/wiki/Adama_Barrow"
         }
       ],
-      "summary": "Adama Barrow (Fula: 𞤀𞥄𞤣𞤢𞤥𞤢 𞤄𞤢𞥄𞤪𞤮, romanized: Aadama Baaro, born 15 February 1965) is a Fulani Gambian politician and real estate developer who has served as third president of the Gambia since 2017. A member of the National People's Party (NPP), he has served as the party's president since its creation in 2019.",
+      "summary": "Adama Barrow (Fula: 𞤀𞥄𞤣𞤢𞤥𞤢 𞤄𞤢𞥄𞤪𞤮, romanized: Aadama Baaro, born 15 February 1965) is a Gambian politician and real estate developer who has served as third president of the Gambia since 2017. A member of the National People's Party (NPP), he has served as the party's president since its creation in 2019.",
       "wikidataId": "Q27917049"
     },
     {
@@ -472,7 +472,7 @@
           "url": "https://en.wikipedia.org/wiki/Isatou_Touray"
         }
       ],
-      "summary": "Isatou Touray (born 17 March 1955) is a Gambian politician, activist, and social reformer. A noted campaigner against female genital mutilation (FGM), she became the first female Gambian presidential candidate in 2016, before dropping out to endorse Adama Barrow and Coalition 2016.",
+      "summary": "Isatou Touray (born 17 March 1955) is a Gambian politician, activist, and social reformer who served as Vice-President of the Gambia from 2019 to 2022. A noted campaigner against female genital mutilation (FGM), she became the first female Gambian presidential candidate in 2016, before dropping out to endorse Adama Barrow and Coalition 2016.",
       "wikidataId": "Q27541581"
     },
     {
@@ -3006,7 +3006,7 @@
           "url": "https://en.wikipedia.org/wiki/Omar_Touray"
         }
       ],
-      "summary": "Omar Alieu Touray (born 5 November 1965) is a Gambian diplomat who has served as president of the Economic Community of West African States Commission since 2022. He was the Gambia's Permanent Representative to the United Nations from 2007 to 2008 and was Secretary of State for Foreign Affairs from March 2008 to September 2009.",
+      "summary": "Omar Touray (born 10 October 2009) is a Gambian diplomat who has served as president of the Economic Community of West African States Commission since 2022. He was the Gambia's Permanent Representative to the United Nations from 2007 to 2008 and was Secretary of State for Foreign Affairs from March 2008 to September 2009.",
       "wikidataId": "Q2023146"
     },
     {
@@ -3015,7 +3015,7 @@
       "fullName": "Ousainou Darboe",
       "id": "ousainou-darboe",
       "party": "United Democratic Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ousainou_Darboe_2018.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ousainou_Darboe_-_2018.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -3881,7 +3881,7 @@
           "categories": [
             "deputy_leader"
           ],
-          "endDate": "2023-09-21",
+          "endDate": "2024-10-26",
           "id": "muhammad-b-s-jallow-p2",
           "ministry": null,
           "portfolio": null,
@@ -3901,6 +3901,10 @@
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/General_debate_of_the_eighty-first_session_of_the_United_Nations_General_Assembly"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024_Commonwealth_Heads_of_Government_Meeting"
         }
       ],
       "summary": "",
@@ -4530,8 +4534,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -4710,8 +4714,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -5154,8 +5158,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -5705,8 +5709,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -5962,8 +5966,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -6642,6 +6646,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Melbourne",
+        "coordinates": [
+          144.963055555,
+          -37.814166666
+        ],
+        "countryCode": "AUS",
+        "region": "Oceania"
+      },
+      "endDate": "1981-10-07",
+      "engagements": [],
+      "eventName": "1981 Commonwealth Heads of Government Meeting",
+      "id": "assan-musa-camara--1981-09-30--AUS",
+      "officialId": "assan-musa-camara",
+      "purpose": "Attended the 1981 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1981_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1981-09-30",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Kigali",
         "coordinates": [
           30.115,
@@ -6800,6 +6831,60 @@
         }
       ],
       "startDate": "1979-08-01",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "New Delhi",
+        "coordinates": [
+          77.208888888,
+          28.613888888
+        ],
+        "countryCode": "IND",
+        "region": "Asia"
+      },
+      "endDate": "1983-11-29",
+      "engagements": [],
+      "eventName": "1983 Commonwealth Heads of Government Meeting",
+      "id": "dawda-kairaba-jawara--1983-11-23--IND",
+      "officialId": "dawda-kairaba-jawara",
+      "purpose": "Attended the 1983 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1983_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1983-11-23",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Nassau",
+        "coordinates": [
+          -77.338611111,
+          25.078055555
+        ],
+        "countryCode": "BHS",
+        "region": "Americas"
+      },
+      "endDate": "1985-10-22",
+      "engagements": [],
+      "eventName": "1985 Commonwealth Heads of Government Meeting",
+      "id": "dawda-kairaba-jawara--1985-10-16--BHS",
+      "officialId": "dawda-kairaba-jawara",
+      "purpose": "Attended the 1985 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1985-10-16",
       "statusHint": null,
       "type": "summit"
     },
@@ -7316,6 +7401,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Valletta",
+        "coordinates": [
+          14.5125,
+          35.897777777
+        ],
+        "countryCode": "MLT",
+        "region": "Europe"
+      },
+      "endDate": "2005-11-27",
+      "engagements": [],
+      "eventName": "2005 Commonwealth Heads of Government Meeting",
+      "id": "lamin-kaba-bajo--2005-11-25--MLT",
+      "officialId": "lamin-kaba-bajo",
+      "purpose": "Attended the 2005 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2005_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2005-11-25",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "New York City",
         "coordinates": [
           -74.006111111,
@@ -7394,6 +7506,33 @@
       "startDate": "2023-09-21",
       "statusHint": null,
       "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Apia",
+        "coordinates": [
+          -171.833333333,
+          -13.833333333
+        ],
+        "countryCode": "WSM",
+        "region": "Oceania"
+      },
+      "endDate": "2024-10-26",
+      "engagements": [],
+      "eventName": "2024 Commonwealth Heads of Government Meeting",
+      "id": "muhammad-b-s-jallow--2024-10-25--WSM",
+      "officialId": "muhammad-b-s-jallow",
+      "purpose": "Attended the 2024 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2024-10-25",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -9240,8 +9379,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -9560,8 +9699,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -10392,8 +10531,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -10751,8 +10890,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -10837,8 +10976,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -10865,8 +11004,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -11859,8 +11998,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",

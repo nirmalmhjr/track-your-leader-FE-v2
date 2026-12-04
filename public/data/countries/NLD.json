@@ -119,7 +119,8 @@
         "Queen Wilhelmina of the Netherlands",
         "Wilhelmina",
         "Wilhelmina I",
-        "Wilhelmina Koningin der Nederlanden"
+        "Wilhelmina Koningin der Nederlanden",
+        "Wilhelmina der Nederlanden"
       ],
       "countryCode": "NLD",
       "fullName": "Wilhelmina of the Netherlands",
@@ -227,6 +228,52 @@
       "wikidataId": "Q154952"
     },
     {
+      "aliases": [],
+      "countryCode": "NLD",
+      "fullName": "Archibald Currie",
+      "id": "archibald-currie",
+      "party": "National Party of Suriname",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/A.Currie.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "countryCode": "SUR",
+          "endDate": "1955-04-16",
+          "id": "archibald-currie-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1952-12-04",
+          "title": "Prime Minister of Suriname"
+        },
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": null,
+          "id": "archibald-currie-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Governor of Suriname",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q3341214"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Archibald_Currie_(Surinamese_politician)"
+        }
+      ],
+      "summary": "Archibald Currie (7 March 1888 – 28 November 1986) was Prime Minister and Governor of Suriname. Currie started his career as a surveyor.",
+      "wikidataId": "Q3341214"
+    },
+    {
       "aliases": [
         "Jonkheer Bonifacius Cornelis de Jonge"
       ],
@@ -306,6 +353,52 @@
       ],
       "summary": "Hubertus Johannes \"Huib\" van Mook (30 May 1894 – 10 May 1965) was a Dutch administrator in the East Indies. During the Indonesian National Revolution, he served as the lieutenant governor-general of the Dutch East Indies from 1942 to 1948.",
       "wikidataId": "Q1383895"
+    },
+    {
+      "aliases": [],
+      "countryCode": "NLD",
+      "fullName": "Jan Buiskool",
+      "id": "jan-buiskool",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan_Buiskool_(1948).png?width=160",
+      "positions": [
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "countryCode": "SUR",
+          "endDate": "1952-09-06",
+          "id": "jan-buiskool-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1951-06-04",
+          "title": "Prime Minister of Suriname"
+        },
+        {
+          "categories": [
+            "local_leader"
+          ],
+          "endDate": null,
+          "id": "jan-buiskool-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Mayor of a place in the Netherlands",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q2653277"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jan_Buiskool"
+        }
+      ],
+      "summary": "Jan Buiskool (15 September 1899 – 30 October 1960) was Surinamese Prime Minister and judge in Suriname, the Netherlands and Tangier.",
+      "wikidataId": "Q2653277"
     },
     {
       "aliases": [
@@ -1362,7 +1455,7 @@
           "url": "https://en.wikipedia.org/wiki/Jan_de_Quay"
         }
       ],
-      "summary": "Jan Eduard de Quay (26 August 1901 – 4 July 1985) was a Dutch politician of the defunct Catholic People's Party (KVP) now the Christian Democratic Appeal (CDA) party and psychologist who served as Prime Minister of the Netherlands from 19 May 1959 until 24 July 1963. De Quay studied Applied psychology and Literature at the Utrecht University obtaining Master of Psychology and Letters degree's followed by a postgraduate education in Clinical Psychology at the Stanford University obtaining a Master of Social Science degree and worked as a researcher and associate professor of Applied psychology at the University of Tilburg from September 1927 until August 1939 before finishing his thesis at his alma and graduated as a Doctor of Psychology in Applied psychology and worked as a professor of Applied psychology, business administration and business theory at the University of Tilburg from March 1933 until August 1939.",
+      "summary": "Jan Eduard de Quay was a Dutch politician of the defunct Catholic People's Party (KVP) now the Christian Democratic Appeal (CDA) party and psychologist who served as Prime Minister of the Netherlands from 19 May 1959 until 24 July 1963. De Quay studied Applied psychology and Literature at the Utrecht University obtaining Master of Psychology and Letters degree's followed by a postgraduate education in Clinical Psychology at the Stanford University obtaining a Master of Social Science degree and worked as a researcher and associate professor of Applied psychology at the University of Tilburg from September 1927 until August 1939 before finishing his thesis at his alma and graduated as a Doctor of Psychology in Applied psychology and worked as a professor of Applied psychology, business administration and business theory at the University of Tilburg from March 1933 until August 1939.",
       "wikidataId": "Q781813"
     },
     {
@@ -2416,6 +2509,74 @@
       "wikidataId": "Q658258"
     },
     {
+      "aliases": [
+        "A. de Vries"
+      ],
+      "countryCode": "NLD",
+      "fullName": "Aukje de Vries",
+      "id": "aukje-de-vries",
+      "party": "People's Party for Freedom and Democracy",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Aukje_de_Vries%2C_November_2025.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-02-23",
+          "id": "aukje-de-vries-p1",
+          "ministry": null,
+          "portfolio": "foreign_affairs",
+          "startDate": "2025-09-05",
+          "title": "Secretary of State for Foreign Affairs"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2025-09-04",
+          "id": "aukje-de-vries-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2023-12-06",
+          "title": "Member of the House of Representatives of the Netherlands"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2024-07-02",
+          "id": "aukje-de-vries-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-01-10",
+          "title": "State Secretary for Benefits and Customs"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2022-01-10",
+          "id": "aukje-de-vries-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2012-11-08",
+          "title": "Member of the House of Representatives of the Netherlands"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1532558"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Aukje_de_Vries"
+        }
+      ],
+      "summary": "Aukje de Vries (born 21 October 1964) is a Dutch politician of the People's Party for Freedom and Democracy (VVD). She was a member of the municipal council of Leeuwarden from 2002 to 2011 and a member of the provincial parliament of Friesland from 11 March 2011 until November 2012.",
+      "wikidataId": "Q1532558"
+    },
+    {
       "aliases": [],
       "countryCode": "NLD",
       "fullName": "Barbara Visser",
@@ -3146,8 +3307,19 @@
           "categories": [
             "minister"
           ],
-          "endDate": "2003-07-01",
+          "endDate": "2007-02-22",
           "id": "cees-veerman-p1",
+          "ministry": "Ministry of agriculture, nature and food quality",
+          "portfolio": "agriculture",
+          "startDate": "2003-07-01",
+          "title": "Minister of agriculture, nature and food quality"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2003-07-01",
+          "id": "cees-veerman-p2",
           "ministry": "Ministry of Agriculture, Nature Management and Fisheries",
           "portfolio": "agriculture",
           "startDate": "2002-07-22",
@@ -3629,6 +3801,53 @@
     },
     {
       "aliases": [
+        "A.D. Wiersma",
+        "Auke Dennis Wiersma"
+      ],
+      "countryCode": "NLD",
+      "fullName": "Dennis Wiersma",
+      "id": "dennis-wiersma",
+      "party": "People's Party for Freedom and Democracy",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dennis_Wiersma_over_Leren_voor_het_Examen%2C_2022_(cropped).png?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2023-06-22",
+          "id": "dennis-wiersma-p1",
+          "ministry": "Ministry of Primary and Secondary Education",
+          "portfolio": "education",
+          "startDate": "2022-01-10",
+          "title": "Minister of Primary and Secondary Education"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2021-09-03",
+          "id": "dennis-wiersma-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2017-03-23",
+          "title": "Member of the House of Representatives of the Netherlands"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q28653560"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dennis_Wiersma"
+        }
+      ],
+      "summary": "Auke Dennis Wiersma (born 19 February 1986) is a Dutch politician, who served as a member of the House of Representatives from 2017 to 2021. A member of the People's Party for Freedom and Democracy (VVD), he was appointed State Secretary for Social Affairs and Employment on 10 August 2021, succeeding Bas van 't Wout.",
+      "wikidataId": "Q28653560"
+    },
+    {
+      "aliases": [
         "J.D.V. Polanen"
       ],
       "countryCode": "NLD",
@@ -3829,39 +4048,6 @@
       "wikidataId": "Q126540368"
     },
     {
-      "aliases": [],
-      "countryCode": "NLD",
-      "fullName": "Dirk Gerard Willem Spitzen",
-      "id": "dirk-gerard-willem-spitzen-nld",
-      "party": "independent politician",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Spitzer%2C_mr._D.G.W._-_SFA007000351.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1951-03-05",
-          "id": "dirk-gerard-willem-spitzen-nld-p1",
-          "ministry": "Ministry of Transport, Public Works and Water Management",
-          "portfolio": "transport",
-          "startDate": "1948-11-01",
-          "title": "Minister of Transport, Public Works and Water Management"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q2765536"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Dirk_Spitzen"
-        }
-      ],
-      "summary": "Dirk Gerard Willem Spitzen (18 March 1896, Wageningen – 26 January 1957, The Hague) was a Dutch politician.",
-      "wikidataId": "Q2765536"
-    },
-    {
       "aliases": [
         "Dirk Uipko Stikker"
       ],
@@ -3906,74 +4092,6 @@
       ],
       "summary": "Dirk Uipko Stikker (5 February 1897 – 23 December 1979) was a Dutch politician and diplomat of the defunct Liberal State Party (LSP), co-founder of the defunct Freedom Party (PvdV) and of the People's Party for Freedom and Democracy (VVD), and businessman. Stikker was known for his abilities as a manager and negotiator.",
       "wikidataId": "Q194654"
-    },
-    {
-      "aliases": [
-        "Adolf Marcus \"Dolf\" Joekes"
-      ],
-      "countryCode": "NLD",
-      "fullName": "Dolf Joekes",
-      "id": "dolf-joekes",
-      "party": "Labour Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Joekes%2C_A.M._-_SFA002012232.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1952-09-02",
-          "id": "dolf-joekes-p1",
-          "ministry": "Ministry of Social Affairs and Health of the Netherlands",
-          "portfolio": "health",
-          "startDate": "1951-09-15",
-          "title": "Minister of Social Affairs and Health of the Netherlands"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1951-09-15",
-          "id": "dolf-joekes-p2",
-          "ministry": "Ministry of Social Affairs",
-          "portfolio": "social_affairs",
-          "startDate": "1948-08-07",
-          "title": "Minister of Social Affairs"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1948-08-07",
-          "id": "dolf-joekes-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1946-02-09",
-          "title": "Member of the House of Representatives of the Netherlands"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1946-02-09",
-          "id": "dolf-joekes-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1925-09-15",
-          "title": "Member of the House of Representatives of the Netherlands"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q3513710"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Dolf_Joekes"
-        }
-      ],
-      "summary": "Adolf Marcus \"Dolf\" Joekes (5 May 1885 – 1 April 1962) was a Dutch politician and diplomat of the Free-thinking Democratic League (VDB) and later co-founder of the Labour Party (PvdA) and businessman.",
-      "wikidataId": "Q3513710"
     },
     {
       "aliases": [
@@ -4364,17 +4482,6 @@
           "portfolio": "trade",
           "startDate": "2017-10-26",
           "title": "Minister of Economic Affairs"
-        },
-        {
-          "categories": [
-            "senior_official"
-          ],
-          "endDate": "2017-10-26",
-          "id": "eric-wiebes-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2014-02-04",
-          "title": "Secretary of finance of The Netherlands"
         }
       ],
       "sources": [
@@ -4673,21 +4780,10 @@
         },
         {
           "categories": [
-            "senior_official"
-          ],
-          "endDate": "1973-11-01",
-          "id": "fons-van-der-stee-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1973-05-11",
-          "title": "Secretary of finance of The Netherlands"
-        },
-        {
-          "categories": [
             "legislator"
           ],
           "endDate": "1973-05-11",
-          "id": "fons-van-der-stee-p5",
+          "id": "fons-van-der-stee-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "1972-12-12",
@@ -4695,21 +4791,10 @@
         },
         {
           "categories": [
-            "senior_official"
-          ],
-          "endDate": "1973-03-12",
-          "id": "fons-van-der-stee-p6",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1971-07-14",
-          "title": "Secretary of finance of The Netherlands"
-        },
-        {
-          "categories": [
             "legislator"
           ],
           "endDate": "1971-07-14",
-          "id": "fons-van-der-stee-p7",
+          "id": "fons-van-der-stee-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "1971-05-11",
@@ -5404,7 +5489,9 @@
       "wikidataId": "Q1285893"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "J.S.J. Hillen"
+      ],
       "countryCode": "NLD",
       "fullName": "Hans Hillen",
       "id": "hans-hillen",
@@ -5737,17 +5824,6 @@
           "portfolio": null,
           "startDate": "2021-03-31",
           "title": "Member of the House of Representatives of the Netherlands"
-        },
-        {
-          "categories": [
-            "senior_official"
-          ],
-          "endDate": "2022-01-10",
-          "id": "hans-vijlbrief-p6",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2020-01-29",
-          "title": "Secretary of finance of The Netherlands"
         }
       ],
       "sources": [
@@ -5995,36 +6071,6 @@
     {
       "aliases": [],
       "countryCode": "NLD",
-      "fullName": "Hendrik Hermanus Wemmers",
-      "id": "hendrik-hermanus-wemmers-nld",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Wemmers%2C_H.H._-_SFA007000340.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "hendrik-hermanus-wemmers-nld-p1",
-          "ministry": "Ministry of Transport, Public Works and Water Management",
-          "portfolio": "transport",
-          "startDate": null,
-          "title": "Minister of Transport, Public Works and Water Management",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q2654443"
-        }
-      ],
-      "summary": "Dutch politician (1897-1983).",
-      "wikidataId": "Q2654443"
-    },
-    {
-      "aliases": [],
-      "countryCode": "NLD",
       "fullName": "Hendrik Mulderije",
       "id": "hendrik-mulderije",
       "party": "Christian Historical Union",
@@ -6242,83 +6288,6 @@
       ],
       "summary": "Henricus Gregorius Jozeph \"Henk\" Kamp is a Dutch politician of the People's Party for Freedom and Democracy (VVD) who was Minister of Defence in the Cabinet Rutte III from 24 September 2021 to 10 January 2022. He previously was Minister of Defence in the Cabinets Balkenende I, II and III from 12 December 2002 until 22 February 2007.",
       "wikidataId": "Q732818"
-    },
-    {
-      "aliases": [],
-      "countryCode": "NLD",
-      "fullName": "Henk Korthals",
-      "id": "henk-korthals",
-      "party": "People's Party for Freedom and Democracy",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Korthals%2C_H.A._-_SFA008007153.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1963-07-24",
-          "id": "henk-korthals-p1",
-          "ministry": "Ministry of Transport, Public Works and Water Management",
-          "portfolio": "transport",
-          "startDate": "1959-05-19",
-          "title": "Minister of Transport, Public Works and Water Management"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1959-09-01",
-          "id": "henk-korthals-p2",
-          "ministry": "Ministry of Colonial Affairs",
-          "portfolio": null,
-          "startDate": "1959-05-19",
-          "title": "Minister of Colonial Affairs"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1959-05-19",
-          "id": "henk-korthals-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1948-01-28",
-          "title": "Member of the House of Representatives of the Netherlands"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1948-01-27",
-          "id": "henk-korthals-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1946-06-04",
-          "title": "Member of the House of Representatives of the Netherlands"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1946-06-03",
-          "id": "henk-korthals-p5",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1945-11-20",
-          "title": "Member of the House of Representatives of the Netherlands"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q2742312"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Henk_Korthals"
-        }
-      ],
-      "summary": "Hendrik Albertus \"Henk\" Korthals (3 July 1911 – 3 November 1976) was a Dutch politician of the defunct Liberal State Party (LSP) later the Freedom Party (PvdV) and later co-founder of the People's Party for Freedom and Democracy (VVD) and journalist. Korthals attended a Gymnasium in Dordrecht from May 1923 until June 1929 and applied at the Rotterdam School of Economics in June 1929 majoring in Economics obtaining a Bachelor of Economics degree in June 1931 before graduating with a Master of Economics degree on 12 May 1936.",
-      "wikidataId": "Q2742312"
     },
     {
       "aliases": [],
@@ -6948,6 +6917,61 @@
       "wikidataId": "Q28860889"
     },
     {
+      "aliases": [],
+      "countryCode": "NLD",
+      "fullName": "Jan Anthonie Bruijn",
+      "id": "jan-anthonie-bruijn",
+      "party": "People's Party for Freedom and Democracy",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan_Anthonie_Bruijn_(2021)_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-02-23",
+          "id": "jan-anthonie-bruijn-p1",
+          "ministry": "Ministry of Health, Welfare and Sport",
+          "portfolio": "health",
+          "startDate": "2025-09-05",
+          "title": "Minister of Health, Welfare and Sport"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2025-09-05",
+          "id": "jan-anthonie-bruijn-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2012-11-06",
+          "title": "Member of the Senate of the Netherlands"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2025-09-05",
+          "id": "jan-anthonie-bruijn-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2019-07-02",
+          "title": "President of the Senate of the Netherlands"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1899440"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jan_Anthonie_Bruijn"
+        }
+      ],
+      "summary": "Jan Anthonie Bruijn (born 7 February 1958) is a Dutch pathologist and politician. A member of the People's Party for Freedom and Democracy (VVD), he became a member of the Senate on 6 November 2012.",
+      "wikidataId": "Q1899440"
+    },
+    {
       "aliases": [
         "J. de Koning"
       ],
@@ -7226,17 +7250,6 @@
           "portfolio": null,
           "startDate": "2010-06-17",
           "title": "Member of the House of Representatives of the Netherlands"
-        },
-        {
-          "categories": [
-            "senior_official"
-          ],
-          "endDate": "2010-02-23",
-          "id": "jan-kees-de-jager-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2007-02-22",
-          "title": "Secretary of finance of The Netherlands"
         }
       ],
       "sources": [
@@ -7517,63 +7530,6 @@
     },
     {
       "aliases": [
-        "J. Smallenbroek"
-      ],
-      "countryCode": "NLD",
-      "fullName": "Jan Smallenbroek",
-      "id": "jan-smallenbroek",
-      "party": "Anti-Revolutionary Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan_Smallenbroek_1965.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1966-09-01",
-          "id": "jan-smallenbroek-p1",
-          "ministry": "Ministry of the Interior and Kingdom Relations",
-          "portfolio": "home_affairs",
-          "startDate": "1965-04-14",
-          "title": "Minister of the Interior and Kingdom Relations"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1965-04-14",
-          "id": "jan-smallenbroek-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1956-11-06",
-          "title": "Member of the House of Representatives of the Netherlands"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1946-06-04",
-          "id": "jan-smallenbroek-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1945-11-20",
-          "title": "Member of the House of Representatives of the Netherlands"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q2331647"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Jan_Smallenbroek"
-        }
-      ],
-      "summary": "Jan Smallenbroek (21 February 1909 – 29 September 1974) was a Dutch politician of the defunct Anti-Revolutionary Party (ARP) now merged into the Christian Democratic Appeal (CDA) party and nonprofit director.",
-      "wikidataId": "Q2331647"
-    },
-    {
-      "aliases": [
         "Johannes van Aartsen"
       ],
       "countryCode": "NLD",
@@ -7663,84 +7619,6 @@
       ],
       "summary": "Jan Willem de Pous (23 January 1920 – 6 January 1996) was a Dutch politician of the defunct Christian Historical Union (CHU) party now merged into the Christian Democratic Appeal (CDA) party and economist.",
       "wikidataId": "Q655110"
-    },
-    {
-      "aliases": [],
-      "countryCode": "NLD",
-      "fullName": "Jelle Zijlstra",
-      "id": "jelle-zijlstra",
-      "party": "Christian Democratic Appeal",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jelle_Zijlstra_1966.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1967-04-05",
-          "id": "jelle-zijlstra-p1",
-          "ministry": "Ministry of Finance",
-          "portfolio": "finance",
-          "startDate": "1966-11-22",
-          "title": "Minister of Finance"
-        },
-        {
-          "categories": [
-            "head_of_government"
-          ],
-          "endDate": "1967-04-05",
-          "id": "jelle-zijlstra-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1966-11-22",
-          "title": "Prime Minister of the Netherlands"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1966-11-22",
-          "id": "jelle-zijlstra-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1963-06-25",
-          "title": "Member of the Senate of the Netherlands"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1956-10-03",
-          "id": "jelle-zijlstra-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1956-07-01",
-          "title": "Member of the House of Representatives of the Netherlands"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "jelle-zijlstra-p5",
-          "ministry": "Ministry of Economic Affairs",
-          "portfolio": "trade",
-          "startDate": null,
-          "title": "Minister of Economic Affairs",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q380970"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Jelle_Zijlstra"
-        }
-      ],
-      "summary": "Jelle Zijlstra was a Dutch politician and economist who served as Prime Minister of the Netherlands from 22 November 1966 until 5 April 1967. He was a member of the Anti-Revolutionary Party (ARP).",
-      "wikidataId": "Q380970"
     },
     {
       "aliases": [
@@ -8252,36 +8130,6 @@
       ],
       "summary": "Dutch politician (1883-1950).",
       "wikidataId": "Q2027326"
-    },
-    {
-      "aliases": [],
-      "countryCode": "NLD",
-      "fullName": "Johannes Antonius Marie van Buuren",
-      "id": "johannes-antonius-marie-van-buuren-nld",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Johannes_Antonius_Marie_van_Buuren.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "johannes-antonius-marie-van-buuren-nld-p1",
-          "ministry": "Ministry of Transport, Public Works and Water Management",
-          "portfolio": "transport",
-          "startDate": null,
-          "title": "Minister of Transport, Public Works and Water Management",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q2941304"
-        }
-      ],
-      "summary": "Dutch politician.",
-      "wikidataId": "Q2941304"
     },
     {
       "aliases": [
@@ -9491,7 +9339,7 @@
           "url": "https://en.wikipedia.org/wiki/Mark_Rutte"
         }
       ],
-      "summary": "Mark Rutte (Dutch: [ˈmɑr(ə)k ˈrʏtə] ; born 14 February 1967) is a Dutch politician who has served as the 14th secretary general of NATO since October 2024. He previously served as prime minister of the Netherlands from 2010 to 2024 and leader of the People's Party for Freedom and Democracy (VVD) from 2006 to 2023.",
+      "summary": "Mark Rutte (Dutch: [ˈmɑr(ə)k ˈrʏtə] ; born 14 February 1967) is a Dutch politician who has served as the 14th Secretary General of NATO since October 2024. He previously served as Prime Minister of the Netherlands from 2010 to 2024 and leader of the People's Party for Freedom and Democracy (VVD) from 2006 to 2023.",
       "wikidataId": "Q57792"
     },
     {
@@ -10443,6 +10291,17 @@
           "portfolio": null,
           "startDate": "2006-11-30",
           "title": "Member of the House of Representatives of the Netherlands"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2006-09-21",
+          "id": "piet-hein-donner-p4",
+          "ministry": "Ministry of Justice",
+          "portfolio": "justice",
+          "startDate": "2002-07-22",
+          "title": "Minister of Justice"
         }
       ],
       "sources": [
@@ -10460,6 +10319,7 @@
     },
     {
       "aliases": [
+        "P. Lieftinck",
         "Pieter Lieftinck"
       ],
       "countryCode": "NLD",
@@ -10839,7 +10699,7 @@
       "countryCode": "NLD",
       "fullName": "Rianne Letschert",
       "id": "rianne-letschert",
-      "party": null,
+      "party": "Democrats 66",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rianne_Letschert%2C_March_2018.jpg?width=160",
       "positions": [
         {
@@ -10986,7 +10846,7 @@
           "url": "https://en.wikipedia.org/wiki/Robert_Tieman"
         }
       ],
-      "summary": "Robert Tieman (born 17 May 1976) is a Dutch politician for the Farmer-Citizen Movement (BBB). He was Minister of Infrastructure and Water Management between 19 June 2025 and February 2026.",
+      "summary": "Robert Tieman (born 17 May 1976) is a Dutch politician for the Farmer-Citizen Movement (BBB) who served as Minister of Infrastructure and Water Management between June 2025 and February 2026. Previously, he was public affairs manager at the employers' organization VNO-NCW and manager at a chemical company and daily manager at the Delfland Water Board.",
       "wikidataId": "Q135009707"
     },
     {
@@ -11154,17 +11014,6 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "2024-12-12",
-          "title": "Secretary of finance of The Netherlands"
-        },
-        {
-          "categories": [
-            "senior_official"
-          ],
-          "endDate": "2025-08-22",
-          "id": "sandra-palmen-schlangen-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2024-12-12",
           "title": "State Secretary for Tax Affairs"
         },
         {
@@ -11172,7 +11021,7 @@
             "legislator"
           ],
           "endDate": "2024-12-12",
-          "id": "sandra-palmen-schlangen-p5",
+          "id": "sandra-palmen-schlangen-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2023-12-06",
@@ -11212,6 +11061,18 @@
           "portfolio": null,
           "startDate": "1963-01-01",
           "title": "Minister Plenipotentiary of Suriname"
+        },
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "countryCode": "SUR",
+          "endDate": "1963-06-01",
+          "id": "severinus-desire-emanuels-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1958-07-16",
+          "title": "Prime Minister of Suriname"
         }
       ],
       "sources": [
@@ -11656,10 +11517,21 @@
         },
         {
           "categories": [
+            "minister"
+          ],
+          "endDate": "2020-04-14",
+          "id": "stientje-van-veldhoven-p3",
+          "ministry": "Ministry of the environment and housing",
+          "portfolio": "environment",
+          "startDate": "2019-11-01",
+          "title": "Minister for the environment and housing"
+        },
+        {
+          "categories": [
             "senior_official"
           ],
           "endDate": "2019-11-01",
-          "id": "stientje-van-veldhoven-p3",
+          "id": "stientje-van-veldhoven-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2017-10-26",
@@ -11670,7 +11542,7 @@
             "legislator"
           ],
           "endDate": "2017-10-26",
-          "id": "stientje-van-veldhoven-p4",
+          "id": "stientje-van-veldhoven-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "2010-06-17",
@@ -11689,39 +11561,6 @@
       ],
       "summary": "Stientje van Veldhoven-van der Meer (born 22 June 1973) is a Dutch politician serving as Minister for the Environment and Housing in the Third Rutte cabinet since 2019. A member of the Democrats 66 (D66) party, she served as State Secretary for Infrastructure and Water Management from 2017 to 2019.",
       "wikidataId": "Q5090363"
-    },
-    {
-      "aliases": [],
-      "countryCode": "NLD",
-      "fullName": "Theodoor Philibert Tromp",
-      "id": "theodoor-philibert-tromp-nld",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ir._Th._Ph._Tromp%2C_1937.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1945-01-01",
-          "id": "theodoor-philibert-tromp-nld-p1",
-          "ministry": "Ministry of Transport, Public Works and Water Management",
-          "portfolio": "transport",
-          "startDate": "1945-01-01",
-          "title": "Minister of Transport, Public Works and Water Management"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q2322364"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Theo_Tromp"
-        }
-      ],
-      "summary": "Theodoor Philibert \"Theo\" Tromp (9 June 1903, Voorburg – 1 June 1984, Eindhoven) was a Dutch politician and engineer. Tromp was a mechanical engineer working at Philips since 1927, who in 1945, in the last Dutch government in exile (cabinet-Gerbrandy III), was Minister of Water Management.",
-      "wikidataId": "Q2322364"
     },
     {
       "aliases": [
@@ -12207,7 +12046,7 @@
       "fullName": "Willem Jan Arend Kernkamp",
       "id": "willem-jan-arend-kernkamp",
       "party": "Christian Historical Union",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Willem_Jan_Arend_Kernkamp.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Willem_Kernkamp_1955_(1).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -12262,21 +12101,10 @@
         },
         {
           "categories": [
-            "senior_official"
-          ],
-          "endDate": "1973-03-19",
-          "id": "willem-scholten-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1971-07-14",
-          "title": "Secretary of finance of The Netherlands"
-        },
-        {
-          "categories": [
             "legislator"
           ],
           "endDate": "1971-07-14",
-          "id": "willem-scholten-p4",
+          "id": "willem-scholten-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "1963-06-05",
@@ -12997,35 +12825,6 @@
       "wikidataId": "Q1950583"
     },
     {
-      "aliases": [],
-      "countryCode": "NLD",
-      "fullName": "OLAWANDE AYODELE",
-      "id": "olawande-ayodele-nld",
-      "party": null,
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "junior_minister"
-          ],
-          "endDate": null,
-          "id": "olawande-ayodele-nld-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2023-10-16",
-          "title": "Minister of State"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q129499382"
-        }
-      ],
-      "summary": "Minister of State for Youth Development.",
-      "wikidataId": "Q129499382"
-    },
-    {
       "aliases": [
         "P.J.M. Aalberse",
         "Piet Aalberse Sr."
@@ -13046,6 +12845,17 @@
           "portfolio": null,
           "startDate": "1934-12-31",
           "title": "Minister of State"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "1946-04-01",
+          "id": "piet-aalberse-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1937-11-16",
+          "title": "Member of the Council of State"
         }
       ],
       "sources": [
@@ -13488,6 +13298,140 @@
     {
       "aliases": [],
       "countryCode": "NLD",
+      "fullName": "Aad Kosto",
+      "id": "aad-kosto",
+      "party": "Labour Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tweede_Kamer_debat%2C_interpellatie_Kosto_over_Menten%2C_Kosto_aan_het_woord_-_NL-HaNA_Anefo_930-0465_WM315.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2008-02-01",
+          "id": "aad-kosto-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1994-09-12",
+          "title": "Member of the Council of State"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1994-09-11",
+          "id": "aad-kosto-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1994-05-17",
+          "title": "Member of the House of Representatives of the Netherlands"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1994-08-22",
+          "id": "aad-kosto-p3",
+          "ministry": "Ministry of Justice and Security",
+          "portfolio": "justice",
+          "startDate": "1994-05-27",
+          "title": "Minister of Justice and Security"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1989-11-07",
+          "id": "aad-kosto-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1972-12-07",
+          "title": "Member of the House of Representatives of the Netherlands"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q3988842"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Aad_Kosto"
+        }
+      ],
+      "summary": "Arie \"Aad\" Kosto (born 9 January 1938) is a retired Dutch politician of the Labour Party (PvdA) and jurist. Kosto attended the Gymnasium Leiden from April 1950 until June 1958 where he majored in Theology.",
+      "wikidataId": "Q3988842"
+    },
+    {
+      "aliases": [
+        "Adrianus Petrus Wilhelmus Melkert"
+      ],
+      "countryCode": "NLD",
+      "fullName": "Ad Melkert",
+      "id": "ad-melkert",
+      "party": "Labour Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/PvdA_-_Ad_Melkert2002.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": null,
+          "id": "ad-melkert-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2016-01-20",
+          "title": "Member of the Council of State"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2002-10-17",
+          "id": "ad-melkert-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1998-05-19",
+          "title": "Member of the House of Representatives of the Netherlands"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1998-08-03",
+          "id": "ad-melkert-p3",
+          "ministry": "Ministry of Social Affairs",
+          "portfolio": "social_affairs",
+          "startDate": "1994-08-22",
+          "title": "Minister of Social Affairs"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1994-08-22",
+          "id": "ad-melkert-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1986-06-03",
+          "title": "Member of the House of Representatives of the Netherlands"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q345536"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ad_Melkert"
+        }
+      ],
+      "summary": "Adrianus Petrus Wilhelmus \"Ad\" Melkert is a Dutch politician and diplomat of the Labour Party (PvdA) who has served as a Member of the Council of State since 20 January 2016. Melkert studied Political science at the University of Amsterdam obtaining a Master of Social Science degree.",
+      "wikidataId": "Q345536"
+    },
+    {
+      "aliases": [],
+      "countryCode": "NLD",
       "fullName": "Albert Koenders",
       "id": "albert-koenders",
       "party": null,
@@ -13652,6 +13596,474 @@
       "wikidataId": "Q2620323"
     },
     {
+      "aliases": [
+        "Adolf Marcus \"Dolf\" Joekes"
+      ],
+      "countryCode": "NLD",
+      "fullName": "Dolf Joekes",
+      "id": "dolf-joekes",
+      "party": "Labour Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Joekes%2C_A.M._-_SFA002012232.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "1960-06-01",
+          "id": "dolf-joekes-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1952-11-01",
+          "title": "Member of the Council of State"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1952-09-02",
+          "id": "dolf-joekes-p2",
+          "ministry": "Ministry of Social Affairs and Health of the Netherlands",
+          "portfolio": "health",
+          "startDate": "1951-09-15",
+          "title": "Minister of Social Affairs and Health of the Netherlands"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1951-09-15",
+          "id": "dolf-joekes-p3",
+          "ministry": "Ministry of Social Affairs",
+          "portfolio": "social_affairs",
+          "startDate": "1948-08-07",
+          "title": "Minister of Social Affairs"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1948-08-07",
+          "id": "dolf-joekes-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1946-02-09",
+          "title": "Member of the House of Representatives of the Netherlands"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1946-02-09",
+          "id": "dolf-joekes-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1925-09-15",
+          "title": "Member of the House of Representatives of the Netherlands"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q3513710"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dolf_Joekes"
+        }
+      ],
+      "summary": "Adolf Marcus \"Dolf\" Joekes (5 May 1885 – 1 April 1962) was a Dutch politician and diplomat of the Free-thinking Democratic League (VDB) and later co-founder of the Labour Party (PvdA) and businessman.",
+      "wikidataId": "Q3513710"
+    },
+    {
+      "aliases": [
+        "H. Vos"
+      ],
+      "countryCode": "NLD",
+      "fullName": "Hein Vos",
+      "id": "hein-vos",
+      "party": "Labour Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Beel_I_-_Hein_Vos.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "1972-04-23",
+          "id": "hein-vos-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1968-02-21",
+          "title": "Member of the Council of State"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1968-02-16",
+          "id": "hein-vos-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1956-11-06",
+          "title": "Member of the Senate of the Netherlands"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1948-12-16",
+          "id": "hein-vos-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1948-07-27",
+          "title": "Member of the House of Representatives of the Netherlands"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1948-08-07",
+          "id": "hein-vos-p4",
+          "ministry": "Ministry of Transport, Public Works and Water Management",
+          "portfolio": "transport",
+          "startDate": "1946-07-03",
+          "title": "Minister of Transport, Public Works and Water Management"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1946-07-09",
+          "id": "hein-vos-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1946-06-04",
+          "title": "Member of the House of Representatives of the Netherlands"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1945-06-25",
+          "id": "hein-vos-p6",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1937-06-08",
+          "title": "Member of the House of Representatives of the Netherlands"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q675945"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hein_Vos"
+        }
+      ],
+      "summary": "Hendrik \"Hein\" Vos (5 July 1903 – 23 April 1972) was a Dutch politician of the Social Democratic Workers' Party (SDAP) and later the Labour Party (PvdA) and economist.",
+      "wikidataId": "Q675945"
+    },
+    {
+      "aliases": [],
+      "countryCode": "NLD",
+      "fullName": "Henk Korthals",
+      "id": "henk-korthals",
+      "party": "People's Party for Freedom and Democracy",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Korthals%2C_H.A._-_SFA008007153.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "1976-11-03",
+          "id": "henk-korthals-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1964-04-01",
+          "title": "Member of the Council of State"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1963-07-24",
+          "id": "henk-korthals-p2",
+          "ministry": "Ministry of Transport, Public Works and Water Management",
+          "portfolio": "transport",
+          "startDate": "1959-05-19",
+          "title": "Minister of Transport, Public Works and Water Management"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1959-09-01",
+          "id": "henk-korthals-p3",
+          "ministry": "Ministry of Colonial Affairs",
+          "portfolio": null,
+          "startDate": "1959-05-19",
+          "title": "Minister of Colonial Affairs"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1959-05-19",
+          "id": "henk-korthals-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1948-01-28",
+          "title": "Member of the House of Representatives of the Netherlands"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1948-01-27",
+          "id": "henk-korthals-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1946-06-04",
+          "title": "Member of the House of Representatives of the Netherlands"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1946-06-03",
+          "id": "henk-korthals-p6",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1945-11-20",
+          "title": "Member of the House of Representatives of the Netherlands"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q2742312"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Henk_Korthals"
+        }
+      ],
+      "summary": "Hendrik Albertus \"Henk\" Korthals (3 July 1911 – 3 November 1976) was a Dutch politician of the defunct Liberal State Party (LSP) later the Freedom Party (PvdV) and later co-founder of the People's Party for Freedom and Democracy (VVD) and journalist. Korthals attended a Gymnasium in Dordrecht from May 1923 until June 1929 and applied at the Rotterdam School of Economics in June 1929 majoring in Economics obtaining a Bachelor of Economics degree in June 1931 before graduating with a Master of Economics degree on 12 May 1936.",
+      "wikidataId": "Q2742312"
+    },
+    {
+      "aliases": [],
+      "countryCode": "NLD",
+      "fullName": "Jaap Burger",
+      "id": "jaap-burger",
+      "party": "Labour Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Burger%2C_J.A.W._-_SFA008007091.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "1979-09-01",
+          "id": "jaap-burger-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1970-10-01",
+          "title": "Member of the Council of State"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1970-10-01",
+          "id": "jaap-burger-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1963-06-05",
+          "title": "Member of the Senate of the Netherlands"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1962-09-16",
+          "id": "jaap-burger-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1946-02-09",
+          "title": "Member of the House of Representatives of the Netherlands"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1946-02-09",
+          "id": "jaap-burger-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1945-11-20",
+          "title": "Member of the House of Representatives of the Netherlands"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1945-01-27",
+          "id": "jaap-burger-p5",
+          "ministry": "Ministry of the Interior and Kingdom Relations",
+          "portfolio": "home_affairs",
+          "startDate": "1944-05-31",
+          "title": "Minister of the Interior and Kingdom Relations"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q2156218"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jaap_Burger"
+        }
+      ],
+      "summary": "Jacobus Albertus Wilhelmus \"Jaap\" Burger (20 August 1904 – 19 August 1986) was a Dutch politician of the Social Democratic Workers' Party (SDAP) and later co-founder of the Labour Party (PvdA) and jurist. He was granted the honorary title of Minister of State on 4 January 1975.",
+      "wikidataId": "Q2156218"
+    },
+    {
+      "aliases": [
+        "J. Smallenbroek"
+      ],
+      "countryCode": "NLD",
+      "fullName": "Jan Smallenbroek",
+      "id": "jan-smallenbroek",
+      "party": "Anti-Revolutionary Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan_Smallenbroek_1965.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "1974-09-29",
+          "id": "jan-smallenbroek-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1967-09-01",
+          "title": "Member of the Council of State"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1966-09-01",
+          "id": "jan-smallenbroek-p2",
+          "ministry": "Ministry of the Interior and Kingdom Relations",
+          "portfolio": "home_affairs",
+          "startDate": "1965-04-14",
+          "title": "Minister of the Interior and Kingdom Relations"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1965-04-14",
+          "id": "jan-smallenbroek-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1956-11-06",
+          "title": "Member of the House of Representatives of the Netherlands"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1946-06-04",
+          "id": "jan-smallenbroek-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1945-11-20",
+          "title": "Member of the House of Representatives of the Netherlands"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q2331647"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jan_Smallenbroek"
+        }
+      ],
+      "summary": "Jan Smallenbroek (21 February 1909 – 29 September 1974) was a Dutch politician of the defunct Anti-Revolutionary Party (ARP) now merged into the Christian Democratic Appeal (CDA) party and nonprofit director.",
+      "wikidataId": "Q2331647"
+    },
+    {
+      "aliases": [],
+      "countryCode": "NLD",
+      "fullName": "Maarten Vrolijk",
+      "id": "maarten-vrolijk",
+      "party": "Labour Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vrolijk%2C_M._-_SFA002019686.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "1989-06-01",
+          "id": "maarten-vrolijk-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1984-12-01",
+          "title": "Member of the Council of State"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1972-03-10",
+          "id": "maarten-vrolijk-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1967-02-23",
+          "title": "Member of the House of Representatives of the Netherlands"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1966-11-22",
+          "id": "maarten-vrolijk-p3",
+          "ministry": "Ministry of Culture of the Netherlands",
+          "portfolio": "culture",
+          "startDate": "1965-04-14",
+          "title": "Minister of Culture of the Netherlands"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1963-06-04",
+          "id": "maarten-vrolijk-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1956-11-06",
+          "title": "Member of the House of Representatives of the Netherlands"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q2006321"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Maarten_Vrolijk"
+        }
+      ],
+      "summary": "Maarten Vrolijk (14 May 1919 – 7 February 1994) was a Dutch politician of the Labour Party (PvdA).",
+      "wikidataId": "Q2006321"
+    },
+    {
       "aliases": [],
       "countryCode": "NLD",
       "fullName": "Matthieu Borsboom",
@@ -13704,6 +14116,17 @@
           "portfolio": null,
           "startDate": "2026-10-05",
           "title": "President, The Netherlands Central Bank"
+        },
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": null,
+          "id": "olaf-sleijpen-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2025-07-01",
+          "title": "President of De Nederlandsche Bank"
         }
       ],
       "sources": [
@@ -13878,21 +14301,10 @@
         },
         {
           "categories": [
-            "senior_official"
-          ],
-          "endDate": "2002-07-22",
-          "id": "wouter-bos-p5",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2000-03-24",
-          "title": "Secretary of finance of The Netherlands"
-        },
-        {
-          "categories": [
             "legislator"
           ],
           "endDate": "2000-03-24",
-          "id": "wouter-bos-p6",
+          "id": "wouter-bos-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "1998-05-19",
@@ -13911,118 +14323,6 @@
       ],
       "summary": "Wouter Jacob Bos is a retired Dutch politician of the Labour Party (PvdA) and businessman. Bos attended the Christian Gymnasium in Zeist from June 1975 until July 1980 and applied at the Vrije Universiteit Amsterdam in June 1981 majoring in Political science and Economics obtaining a Bachelor of Social Science degree and a Bachelor of Economics degree in June 1984 before graduating with a Master of Social Science degree and a Master of Economics degree in July 1988.",
       "wikidataId": "Q554127"
-    },
-    {
-      "aliases": [],
-      "countryCode": "NLD",
-      "fullName": "Aad Kosto",
-      "id": "aad-kosto",
-      "party": "Labour Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tweede_Kamer_debat%2C_interpellatie_Kosto_over_Menten%2C_Kosto_aan_het_woord_-_NL-HaNA_Anefo_930-0465_WM315.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1994-09-11",
-          "id": "aad-kosto-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1994-05-17",
-          "title": "Member of the House of Representatives of the Netherlands"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1994-08-22",
-          "id": "aad-kosto-p2",
-          "ministry": "Ministry of Justice and Security",
-          "portfolio": "justice",
-          "startDate": "1994-05-27",
-          "title": "Minister of Justice and Security"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1989-11-07",
-          "id": "aad-kosto-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1972-12-07",
-          "title": "Member of the House of Representatives of the Netherlands"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q3988842"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Aad_Kosto"
-        }
-      ],
-      "summary": "Arie \"Aad\" Kosto (born 9 January 1938) is a retired Dutch politician of the Labour Party (PvdA) and jurist. Kosto attended the Gymnasium Leiden from April 1950 until June 1958 where he majored in Theology.",
-      "wikidataId": "Q3988842"
-    },
-    {
-      "aliases": [
-        "Adrianus Petrus Wilhelmus Melkert"
-      ],
-      "countryCode": "NLD",
-      "fullName": "Ad Melkert",
-      "id": "ad-melkert",
-      "party": "Labour Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/PvdA_-_Ad_Melkert2002.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2002-10-17",
-          "id": "ad-melkert-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1998-05-19",
-          "title": "Member of the House of Representatives of the Netherlands"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1998-08-03",
-          "id": "ad-melkert-p2",
-          "ministry": "Ministry of Social Affairs",
-          "portfolio": "social_affairs",
-          "startDate": "1994-08-22",
-          "title": "Minister of Social Affairs"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1994-08-22",
-          "id": "ad-melkert-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1986-06-03",
-          "title": "Member of the House of Representatives of the Netherlands"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q345536"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Ad_Melkert"
-        }
-      ],
-      "summary": "Adrianus Petrus Wilhelmus \"Ad\" Melkert is a Dutch politician and diplomat of the Labour Party (PvdA) who has served as a Member of the Council of State since 20 January 2016. Melkert studied Political science at the University of Amsterdam obtaining a Master of Social Science degree.",
-      "wikidataId": "Q345536"
     },
     {
       "aliases": [
@@ -16104,7 +16404,7 @@
       "fullName": "Frans Timmermans",
       "id": "frans-timmermans",
       "party": "Labour Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Frans_Timmermans_(2022).jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Frans_Timmermans_portret.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -17043,85 +17343,6 @@
       "wikidataId": "Q2530306"
     },
     {
-      "aliases": [
-        "H. Vos"
-      ],
-      "countryCode": "NLD",
-      "fullName": "Hein Vos",
-      "id": "hein-vos",
-      "party": "Labour Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Beel_I_-_Hein_Vos.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1968-02-16",
-          "id": "hein-vos-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1956-11-06",
-          "title": "Member of the Senate of the Netherlands"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1948-12-16",
-          "id": "hein-vos-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1948-07-27",
-          "title": "Member of the House of Representatives of the Netherlands"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1948-08-07",
-          "id": "hein-vos-p3",
-          "ministry": "Ministry of Transport, Public Works and Water Management",
-          "portfolio": "transport",
-          "startDate": "1946-07-03",
-          "title": "Minister of Transport, Public Works and Water Management"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1946-07-09",
-          "id": "hein-vos-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1946-06-04",
-          "title": "Member of the House of Representatives of the Netherlands"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1945-06-25",
-          "id": "hein-vos-p5",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1937-06-08",
-          "title": "Member of the House of Representatives of the Netherlands"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q675945"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Hein_Vos"
-        }
-      ],
-      "summary": "Hendrik \"Hein\" Vos (5 July 1903 – 23 April 1972) was a Dutch politician of the Social Democratic Workers' Party (SDAP) and later the Labour Party (PvdA) and economist.",
-      "wikidataId": "Q675945"
-    },
-    {
       "aliases": [],
       "countryCode": "NLD",
       "fullName": "Henk Beernink",
@@ -17526,73 +17747,9 @@
       "wikidataId": "Q536962"
     },
     {
-      "aliases": [],
-      "countryCode": "NLD",
-      "fullName": "Jaap Burger",
-      "id": "jaap-burger",
-      "party": "Labour Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Burger%2C_J.A.W._-_SFA008007091.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1970-10-01",
-          "id": "jaap-burger-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1963-06-05",
-          "title": "Member of the Senate of the Netherlands"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1962-09-16",
-          "id": "jaap-burger-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1946-02-09",
-          "title": "Member of the House of Representatives of the Netherlands"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1946-02-09",
-          "id": "jaap-burger-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1945-11-20",
-          "title": "Member of the House of Representatives of the Netherlands"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1945-01-27",
-          "id": "jaap-burger-p4",
-          "ministry": "Ministry of the Interior and Kingdom Relations",
-          "portfolio": "home_affairs",
-          "startDate": "1944-05-31",
-          "title": "Minister of the Interior and Kingdom Relations"
-        }
+      "aliases": [
+        "M.J. Algera"
       ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q2156218"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Jaap_Burger"
-        }
-      ],
-      "summary": "Jacobus Albertus Wilhelmus \"Jaap\" Burger (20 August 1904 – 19 August 1986) was a Dutch politician of the Social Democratic Workers' Party (SDAP) and later co-founder of the Labour Party (PvdA) and jurist. He was granted the honorary title of Minister of State on 4 January 1975.",
-      "wikidataId": "Q2156218"
-    },
-    {
-      "aliases": [],
       "countryCode": "NLD",
       "fullName": "Jacob Algera",
       "id": "jacob-algera",
@@ -17948,6 +18105,95 @@
       ],
       "summary": "Jeanine Antoinette Hennis-Plasschaert (born 7 April 1973) is a Dutch politician of the People's Party for Freedom and Democracy (VVD) and diplomat who has been serving as United Nations Under-Secretary-General for Safety and Security under the leadership of Secretary General António Guterres since 2026. Hennis-Plasschaert, a civil servant by occupation, was elected as a Member of the European Parliament for the Alliance of Liberals and Democrats for Europe group (ALDE) after the European Parliament election of 2004 on 20 July 2004; she was reelected after the European Parliament election of 2009.",
       "wikidataId": "Q457884"
+    },
+    {
+      "aliases": [],
+      "countryCode": "NLD",
+      "fullName": "Jelle Zijlstra",
+      "id": "jelle-zijlstra",
+      "party": "Christian Democratic Appeal",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jelle_Zijlstra_1966.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": "1981-01-01",
+          "id": "jelle-zijlstra-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1967-01-01",
+          "title": "President of De Nederlandsche Bank"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1967-04-05",
+          "id": "jelle-zijlstra-p2",
+          "ministry": "Ministry of Finance",
+          "portfolio": "finance",
+          "startDate": "1966-11-22",
+          "title": "Minister of Finance"
+        },
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "1967-04-05",
+          "id": "jelle-zijlstra-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1966-11-22",
+          "title": "Prime Minister of the Netherlands"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1966-11-22",
+          "id": "jelle-zijlstra-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1963-06-25",
+          "title": "Member of the Senate of the Netherlands"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1956-10-03",
+          "id": "jelle-zijlstra-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1956-07-01",
+          "title": "Member of the House of Representatives of the Netherlands"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "jelle-zijlstra-p6",
+          "ministry": "Ministry of Economic Affairs",
+          "portfolio": "trade",
+          "startDate": null,
+          "title": "Minister of Economic Affairs",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q380970"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jelle_Zijlstra"
+        }
+      ],
+      "summary": "Jelle Zijlstra was a Dutch politician and economist who served as Prime Minister of the Netherlands from 22 November 1966 until 5 April 1967. He was a member of the Anti-Revolutionary Party (ARP).",
+      "wikidataId": "Q380970"
     },
     {
       "aliases": [
@@ -18510,21 +18756,10 @@
         },
         {
           "categories": [
-            "senior_official"
-          ],
-          "endDate": "2006-07-07",
-          "id": "joop-wijn-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2003-05-27",
-          "title": "Secretary of finance of The Netherlands"
-        },
-        {
-          "categories": [
             "legislator"
           ],
           "endDate": "2003-05-27",
-          "id": "joop-wijn-p4",
+          "id": "joop-wijn-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2003-01-30",
@@ -18535,7 +18770,7 @@
             "legislator"
           ],
           "endDate": "2002-07-22",
-          "id": "joop-wijn-p5",
+          "id": "joop-wijn-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "1998-05-19",
@@ -19617,61 +19852,6 @@
       ],
       "summary": "Louis Marie Lucien Henri Alphonse \"Loek\" Hermans (born 23 April 1951) is a retired Dutch politician of the People's Party for Freedom and Democracy (VVD) and businessman.",
       "wikidataId": "Q1966582"
-    },
-    {
-      "aliases": [],
-      "countryCode": "NLD",
-      "fullName": "Maarten Vrolijk",
-      "id": "maarten-vrolijk",
-      "party": "Labour Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vrolijk%2C_M._-_SFA002019686.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1972-03-10",
-          "id": "maarten-vrolijk-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1967-02-23",
-          "title": "Member of the House of Representatives of the Netherlands"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1966-11-22",
-          "id": "maarten-vrolijk-p2",
-          "ministry": "Ministry of Culture of the Netherlands",
-          "portfolio": "culture",
-          "startDate": "1965-04-14",
-          "title": "Minister of Culture of the Netherlands"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1963-06-04",
-          "id": "maarten-vrolijk-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1956-11-06",
-          "title": "Member of the House of Representatives of the Netherlands"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q2006321"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Maarten_Vrolijk"
-        }
-      ],
-      "summary": "Maarten Vrolijk (14 May 1919 – 7 February 1994) was a Dutch politician of the Labour Party (PvdA).",
-      "wikidataId": "Q2006321"
     },
     {
       "aliases": [
@@ -22170,21 +22350,10 @@
         },
         {
           "categories": [
-            "senior_official"
-          ],
-          "endDate": "2000-03-24",
-          "id": "willem-vermeend-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1994-08-22",
-          "title": "Secretary of finance of The Netherlands"
-        },
-        {
-          "categories": [
             "legislator"
           ],
           "endDate": "1998-08-03",
-          "id": "willem-vermeend-p4",
+          "id": "willem-vermeend-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "1998-05-19",
@@ -22195,7 +22364,7 @@
             "legislator"
           ],
           "endDate": "1994-08-22",
-          "id": "willem-vermeend-p5",
+          "id": "willem-vermeend-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "1984-06-19",
@@ -22320,10 +22489,21 @@
       "positions": [
         {
           "categories": [
+            "regional_leader"
+          ],
+          "endDate": "1997-01-01",
+          "id": "wim-duisenberg-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1982-01-01",
+          "title": "President of De Nederlandsche Bank"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": "1978-06-27",
-          "id": "wim-duisenberg-p1",
+          "id": "wim-duisenberg-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "1978-01-16",
@@ -22334,7 +22514,7 @@
             "minister"
           ],
           "endDate": "1977-12-19",
-          "id": "wim-duisenberg-p2",
+          "id": "wim-duisenberg-p3",
           "ministry": "Ministry of Finance",
           "portfolio": "finance",
           "startDate": "1973-05-11",
@@ -22345,7 +22525,7 @@
             "legislator"
           ],
           "endDate": "1977-09-07",
-          "id": "wim-duisenberg-p3",
+          "id": "wim-duisenberg-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "1977-06-08",
@@ -23092,7 +23272,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://nl.wikipedia.org/wiki/Lijst_van_staatsbezoeken_van_Beatrix_der_Nederlanden"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Carl_XVI_Gustaf"
         }
       ],
       "startDate": "1987-05-21",
@@ -24112,7 +24292,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://nl.wikipedia.org/wiki/Lijst_van_staatsbezoeken_van_Beatrix_der_Nederlanden"
+          "url": "https://no.wikipedia.org/wiki/Liste_over_statsbes%C3%B8k_under_Harald_V"
         }
       ],
       "startDate": "2010-06-01",
@@ -25283,7 +25463,7 @@
       "eventName": null,
       "id": "dick-schoof--2025-04-26--VAT",
       "officialId": "dick-schoof",
-      "purpose": "Schoof is expected to attend the funeral of Pope Francis.",
+      "purpose": "Schoof attended the funeral of Pope Francis.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -25814,8 +25994,8 @@
       "destination": {
         "city": "Sharm El Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -36254,7 +36434,7 @@
       "eventName": null,
       "id": "mark-rutte--2016-06-15--SVK",
       "officialId": "mark-rutte",
-      "purpose": "Rutte met with his Slovakian and Maltese counterparts, and attended the Bratislava Summit.",
+      "purpose": "Rutte met with his Slovak and Maltese counterparts, and attended the Bratislava Summit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -36282,11 +36462,11 @@
       "eventName": null,
       "id": "mark-rutte--2016-06-15--VAT",
       "officialId": "mark-rutte",
-      "purpose": "Rutte met with Pope Francis.",
+      "purpose": "Pope Francis met Dutch PM Mark Rutte to discuss strong Holy See–Netherlands ties, shared concerns like migration, and various international…",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Mark_Rutte"
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_Holy_See_under_Pope_Francis"
         }
       ],
       "startDate": "2016-06-15",
@@ -38154,7 +38334,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_India"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Mark_Rutte"
         },
         {
           "label": "COLT dataset",
@@ -38991,8 +39171,8 @@
       "destination": {
         "city": "Sharm El-Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -41861,8 +42041,8 @@
       "destination": {
         "city": "Sharm El-Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -42613,6 +42793,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Pristina",
+        "coordinates": [
+          21.166666666,
+          42.666666666
+        ],
+        "countryCode": "XKX",
+        "region": "Europe"
+      },
+      "endDate": "2023-07-04",
+      "engagements": [],
+      "eventName": null,
+      "id": "mark-rutte--2023-07-04--XKX",
+      "officialId": "mark-rutte",
+      "purpose": "Rutte visits Kosovan president Vjosa Osmani and Kosovan prime minister Albin Kurti together with Luxembourgish prime minister Xavier Bettel…",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Mark_Rutte"
+        }
+      ],
+      "startDate": "2023-07-04",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Vilnius",
         "coordinates": [
           25.28,
@@ -42725,11 +42932,11 @@
       "eventName": "2023 G20 New Delhi summit",
       "id": "mark-rutte--2023-09-09--IND",
       "officialId": "mark-rutte",
-      "purpose": "2023 G20 New Delhi summit",
+      "purpose": "Rutte attended the 2023 G20 New Delhi summit.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_India"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Mark_Rutte"
         },
         {
           "label": "COLT dataset",
@@ -42871,8 +43078,8 @@
       "destination": {
         "city": "Odesa",
         "coordinates": [
-          30.73262,
-          46.47747
+          30.7325,
+          46.484166666
         ],
         "countryCode": "UKR",
         "region": "Europe"
@@ -43683,8 +43890,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -44303,6 +44510,34 @@
       "startDate": "2024-06-27",
       "statusHint": null,
       "type": "summit"
+    },
+    {
+      "datePrecision": "month",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.351666666,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2025-09-30",
+      "engagements": [],
+      "eventName": null,
+      "id": "mark-rutte--2025-09-01--BEL",
+      "officialId": "mark-rutte",
+      "purpose": "Visit to Belgium",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Albania%E2%80%93Belgium_relations"
+        }
+      ],
+      "startDate": "2025-09-01",
+      "statusHint": null,
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "year",
@@ -44928,83 +45163,113 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Budapest",
+        "city": "Münster",
         "coordinates": [
-          19.040833333,
-          47.498333333
+          7.625555555,
+          51.9625
         ],
-        "countryCode": "HUN",
+        "countryCode": "DEU",
         "region": "Europe"
       },
-      "endDate": "2026-10-23",
-      "engagements": [],
+      "endDate": "2026-10-01",
+      "engagements": [
+        "Jetten held a bilateral meeting with Merz to discuss German-Dutch cooperation, European and NATO affairs, migration, competitiveness, the future Multiannual Financial Framework of…",
+        "He also met with military personnel and attended a joint press conference with Merz and Rutte."
+      ],
       "eventName": null,
-      "id": "rob-jetten--2026-10-22--HUN",
+      "id": "rob-jetten--2026-10-01--DEU",
       "officialId": "rob-jetten",
-      "purpose": "Jetton is expect to attend the 70th Anniversary Commemoration Ceremony Hungarian Revolution of 1956.",
+      "purpose": "Jetten visited the 1 German-Netherlands Corps together with German Chancellor Friedrich Merz and NATO Secretary General Mark Rutte.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Rob_Jetten"
         }
       ],
-      "startDate": "2026-10-22",
-      "statusHint": "planned",
-      "type": "other"
-    },
-    {
-      "datePrecision": "month",
-      "destination": {
-        "city": "Antalya",
-        "coordinates": [
-          30.69556,
-          36.90812
-        ],
-        "countryCode": "TUR",
-        "region": "Asia"
-      },
-      "endDate": "2026-11-30",
-      "engagements": [],
-      "eventName": null,
-      "id": "rob-jetten--2026-11-01--TUR",
-      "officialId": "rob-jetten",
-      "purpose": "Jetton is scheduled to attend the 2026 United Nations Climate Change Conference.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Rob_Jetten"
-        }
-      ],
-      "startDate": "2026-11-01",
-      "statusHint": "planned",
+      "startDate": "2026-10-01",
+      "statusHint": null,
       "type": "conference"
     },
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Dublin",
+        "city": "Brussels",
         "coordinates": [
-          -6.260277777,
-          53.349722222
+          4.3525,
+          50.846666666
         ],
-        "countryCode": "IRL",
+        "countryCode": "BEL",
         "region": "Europe"
       },
-      "endDate": "2026-11-12",
+      "endDate": "2026-10-16",
       "engagements": [],
       "eventName": null,
-      "id": "rob-jetten--2026-11-12--IRL",
+      "id": "rob-jetten--2026-10-15--BEL",
       "officialId": "rob-jetten",
-      "purpose": "Jetton is plan to attend the 9th European Political Community Summit.",
+      "purpose": "Jetten attended the European Council.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Rob_Jetten"
         }
       ],
-      "startDate": "2026-11-12",
-      "statusHint": "planned",
-      "type": "summit"
+      "startDate": "2026-10-15",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Berlin",
+        "coordinates": [
+          13.383333333,
+          52.516666666
+        ],
+        "countryCode": "DEU",
+        "region": "Europe"
+      },
+      "endDate": "2026-11-19",
+      "engagements": [],
+      "eventName": null,
+      "id": "rob-jetten--2026-11-19--DEU",
+      "officialId": "rob-jetten",
+      "purpose": "Jetten attended a meeting of the Coalition of the Willing.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Rob_Jetten"
+        }
+      ],
+      "startDate": "2026-11-19",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2026-11-27",
+      "engagements": [],
+      "eventName": null,
+      "id": "rob-jetten--2026-11-26--BEL",
+      "officialId": "rob-jetten",
+      "purpose": "Jetten attended a Special European Council meeting to discuss the EU's long-term budget for 2028–2034.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Rob_Jetten"
+        }
+      ],
+      "startDate": "2026-11-26",
+      "statusHint": null,
+      "type": "other"
     },
     {
       "datePrecision": "day",
@@ -46800,7 +47065,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Akihito"
+          "url": "https://en.wikipedia.org/wiki/List_of_official_overseas_trips_made_by_Willem-Alexander_of_the_Netherlands"
         }
       ],
       "startDate": "2014-10-28",
@@ -47395,7 +47660,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Elizabeth_II"
+          "url": "https://en.wikipedia.org/wiki/List_of_official_overseas_trips_made_by_Willem-Alexander_of_the_Netherlands"
         }
       ],
       "startDate": "2018-10-23",
@@ -47483,7 +47748,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_India"
+          "url": "https://en.wikipedia.org/wiki/List_of_official_overseas_trips_made_by_Willem-Alexander_of_the_Netherlands"
         }
       ],
       "startDate": "2019-10-13",
@@ -48944,6 +49209,34 @@
       ],
       "startDate": "2025-12-01",
       "statusHint": null,
+      "type": "state_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Doha",
+        "coordinates": [
+          51.529444444,
+          25.286111111
+        ],
+        "countryCode": "QAT",
+        "precision": "country",
+        "region": "Asia"
+      },
+      "endDate": "2026-12-11",
+      "engagements": [],
+      "eventName": null,
+      "id": "william-alexander-of-the-netherlands--2026-12-09--QAT",
+      "officialId": "william-alexander-of-the-netherlands",
+      "purpose": "Visit to Qatar",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://nl.wikipedia.org/wiki/Lijst_van_staatsbezoeken_van_Willem-Alexander_der_Nederlanden"
+        }
+      ],
+      "startDate": "2026-12-09",
+      "statusHint": "planned",
       "type": "state_visit"
     },
     {

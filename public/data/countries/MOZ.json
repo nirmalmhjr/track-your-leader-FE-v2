@@ -204,7 +204,7 @@
           "url": "https://en.wikipedia.org/wiki/Joaquim_Chissano"
         }
       ],
-      "summary": "Joaquim Alberto Chissano (born 22 October 1939) is a Mozambican politician who served as the second President of Mozambique, from 1986 to 2005. He is credited with transforming the war-torn country of Mozambique into a successful African democracy.",
+      "summary": "Joaquim Alberto Chissano (born 22 October 1939) is a Mozambican politician who served as the second President of Mozambique, from 1986 to 2005. He is credited with transforming the war-torn country of Mozambique into an African democracy.",
       "wikidataId": "Q208355"
     },
     {
@@ -2183,7 +2183,7 @@
       "fullName": "Carmelita Namashulua",
       "id": "carmelita-namashulua",
       "party": "FRELIMO",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/USAID_%40_MZ_Mother_Language_Day.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Carmelita_Namashulua_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -3056,6 +3056,37 @@
       ],
       "summary": "Mozambican politician.",
       "wikidataId": "Q111828626"
+    },
+    {
+      "aliases": [
+        "Frances Rodrigues"
+      ],
+      "countryCode": "MOZ",
+      "fullName": "Frances Victória Velho Rodrigues",
+      "id": "frances-victoria-velho-rodrigues",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Frances_Rodrigues_of_Mozambique_(05310099).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2005-01-26",
+          "id": "frances-victoria-velho-rodrigues-p1",
+          "ministry": null,
+          "portfolio": "foreign_affairs",
+          "startDate": "1995-02-15",
+          "title": "Deputy Minister of Foreign Affairs and Cooperation of Mozambique"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q22669178"
+        }
+      ],
+      "summary": "Diplomat and ambassador for Mozambique.",
+      "wikidataId": "Q22669178"
     },
     {
       "aliases": [
@@ -4477,19 +4508,8 @@
           "categories": [
             "diplomat"
           ],
-          "endDate": "1989-01-05",
-          "id": "manuel-augusto-dos-santos-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1983-11-16",
-          "title": "Permanent Representative of Mozambique to the United Nations in New York"
-        },
-        {
-          "categories": [
-            "diplomat"
-          ],
           "endDate": "1983-11-16",
-          "id": "manuel-augusto-dos-santos-p3",
+          "id": "manuel-augusto-dos-santos-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "1980-04-03",
@@ -4978,28 +4998,6 @@
           "portfolio": null,
           "startDate": null,
           "title": "Ambassador of Mozambique to Palestine"
-        },
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": "1995-11-01",
-          "id": "murade-isaac-murargy-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Permanent Representative of Mozambique to the United Nations in Geneva"
-        },
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": "1995-11-01",
-          "id": "murade-isaac-murargy-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Permanent Representative of Mozambique to UNESCO"
         }
       ],
       "sources": [
@@ -5384,6 +5382,35 @@
       ],
       "summary": "Politician in Mozambique.",
       "wikidataId": "Q111828648"
+    },
+    {
+      "aliases": [],
+      "countryCode": "MOZ",
+      "fullName": "Pedro Comissário Afonso",
+      "id": "pedro-comissario-afonso",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2020-09-15",
+          "id": "pedro-comissario-afonso-p1",
+          "ministry": null,
+          "portfolio": "foreign_affairs",
+          "startDate": "2020-02-06",
+          "title": "Deputy Minister of Foreign Affairs and Cooperation of Mozambique"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q111893339"
+        }
+      ],
+      "summary": "Mozambican diplomat and politician.",
+      "wikidataId": "Q111893339"
     },
     {
       "aliases": [],
@@ -5811,7 +5838,7 @@
           "url": "https://en.wikipedia.org/wiki/Tobias_Joaquim_Dai"
         }
       ],
-      "summary": "General Tobias Joaquim Dai (born November 25, 1950) was Minister of National Defence of Mozambique from 2000 to 2008. He took office on January 17, 2000 and was replaced by Filipe Nhussi in March 2008.",
+      "summary": "General Tobias Joaquim Dai (25 November 1950 – 2 November 2026) was a Mozambican politician who served as Minister of National Defence from 2000 to 2008. He took office on 17 January 2000 and was replaced by Filipe Nhussi on 26 March 2008.",
       "wikidataId": "Q7811637"
     },
     {
@@ -8695,21 +8722,10 @@
         },
         {
           "categories": [
-            "diplomat"
-          ],
-          "endDate": "2011-08-25",
-          "id": "daniel-antonio-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2009-08-28",
-          "title": "Permanent Representative of Mozambique to the United Nations in New York"
-        },
-        {
-          "categories": [
             "junior_minister"
           ],
           "endDate": "1995-11-01",
-          "id": "daniel-antonio-p5",
+          "id": "daniel-antonio-p4",
           "ministry": null,
           "portfolio": "foreign_affairs",
           "startDate": null,
@@ -8828,52 +8844,6 @@
       "wikidataId": null
     },
     {
-      "aliases": [
-        "Frances Rodrigues"
-      ],
-      "countryCode": "MOZ",
-      "fullName": "Frances Victória Velho Rodrigues",
-      "id": "frances-victoria-velho-rodrigues",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Frances_Rodrigues_of_Mozambique_(05310099).jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": "2012-09-14",
-          "id": "frances-victoria-velho-rodrigues-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2006-05-30",
-          "title": "Permanent Representative of Mozambique to the United Nations in Geneva"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2005-01-26",
-          "id": "frances-victoria-velho-rodrigues-p2",
-          "ministry": null,
-          "portfolio": "foreign_affairs",
-          "startDate": "1995-02-15",
-          "title": "Deputy Minister of Foreign Affairs and Cooperation of Mozambique"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q22669178"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Frances_Rodrigues"
-        }
-      ],
-      "summary": "Frances Victória Velho Rodrigues (born 1952) is a Mozambique Diplomat and ambassador for Mozambique. Rodrigues was born in 1952.",
-      "wikidataId": "Q22669178"
-    },
-    {
       "aliases": [],
       "countryCode": "MOZ",
       "fullName": "Hipólito Pereira Zózimo Patrício",
@@ -8967,68 +8937,6 @@
       ],
       "summary": "Mozambican diplomat and politician.",
       "wikidataId": "Q118613824"
-    },
-    {
-      "aliases": [],
-      "countryCode": "MOZ",
-      "fullName": "Pedro Comissário Afonso",
-      "id": "pedro-comissario-afonso",
-      "party": null,
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": null,
-          "id": "pedro-comissario-afonso-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2020-09-17",
-          "title": "Permanent Representative of Mozambique to the United Nations in New York"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2020-09-15",
-          "id": "pedro-comissario-afonso-p2",
-          "ministry": null,
-          "portfolio": "foreign_affairs",
-          "startDate": "2020-02-06",
-          "title": "Deputy Minister of Foreign Affairs and Cooperation of Mozambique"
-        },
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": "2018-07-16",
-          "id": "pedro-comissario-afonso-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2012-09-14",
-          "title": "Permanent Representative of Mozambique to the United Nations in Geneva"
-        },
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": "1995-12-27",
-          "id": "pedro-comissario-afonso-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1989-08-05",
-          "title": "Permanent Representative of Mozambique to the United Nations in New York"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q111893339"
-        }
-      ],
-      "summary": "Mozambican diplomat and politician.",
-      "wikidataId": "Q111893339"
     },
     {
       "aliases": [
@@ -10479,8 +10387,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -10928,6 +10836,33 @@
         }
       ],
       "startDate": "2005-11-09",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Valletta",
+        "coordinates": [
+          14.5125,
+          35.897777777
+        ],
+        "countryCode": "MLT",
+        "region": "Europe"
+      },
+      "endDate": "2005-11-27",
+      "engagements": [],
+      "eventName": "2005 Commonwealth Heads of Government Meeting",
+      "id": "armando-guebuza--2005-11-25--MLT",
+      "officialId": "armando-guebuza",
+      "purpose": "Attended the 2005 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2005_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2005-11-25",
       "statusHint": null,
       "type": "summit"
     },
@@ -14154,6 +14089,34 @@
       "type": "multilateral_meeting"
     },
     {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Moscow",
+        "coordinates": [
+          37.6175,
+          55.750555555
+        ],
+        "countryCode": "RUS",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2026-10-27",
+      "engagements": [],
+      "eventName": null,
+      "id": "daniel-chapo--2026-10-27--RUS",
+      "officialId": "daniel-chapo",
+      "purpose": "Conversation with President of Mozambique Daniel Francisco Chapo",
+      "sources": [
+        {
+          "label": "Kremlin (CC BY 4.0)",
+          "url": "http://en.kremlin.ru/events/president/news/81100"
+        }
+      ],
+      "startDate": "2026-10-27",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
       "datePrecision": "year",
       "destination": {
         "city": "Brasília",
@@ -14338,8 +14301,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -14363,6 +14326,33 @@
       "startDate": "2015-11-11",
       "statusHint": null,
       "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Valletta",
+        "coordinates": [
+          14.5125,
+          35.897777777
+        ],
+        "countryCode": "MLT",
+        "region": "Europe"
+      },
+      "endDate": "2015-11-29",
+      "engagements": [],
+      "eventName": "2015 Commonwealth Heads of Government Meeting",
+      "id": "filipe-nyusi--2015-11-27--MLT",
+      "officialId": "filipe-nyusi",
+      "purpose": "Attended the 2015 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2015-11-27",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -16494,8 +16484,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -16853,8 +16843,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -17215,8 +17205,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -17399,8 +17389,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -18913,8 +18903,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -19713,8 +19703,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -20236,8 +20226,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -20586,8 +20576,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -21034,8 +21024,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -23336,6 +23326,33 @@
       "startDate": "2024-09-24",
       "statusHint": null,
       "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "St. John's",
+        "coordinates": [
+          -61.844722222,
+          17.121111111
+        ],
+        "countryCode": "ATG",
+        "region": "Americas"
+      },
+      "endDate": "2026-11-04",
+      "engagements": [],
+      "eventName": "2026 Commonwealth Heads of Government Meeting",
+      "id": "maria-benvinda-levy--2026-11-03--ATG",
+      "officialId": "maria-benvinda-levy",
+      "purpose": "Attended the 2026 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2026-11-03",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "month",

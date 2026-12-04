@@ -705,90 +705,6 @@
       "wikidataId": "Q306"
     },
     {
-      "aliases": [
-        "Abdoulaye Bio Tchane",
-        "Abdoulaye Bio-Tchané"
-      ],
-      "countryCode": "CHL",
-      "fullName": "Abdoulaye Bio Tchané",
-      "id": "abdoulaye-bio-tchane",
-      "party": "Republican Bloc",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Richard_Odjrado_et_le_ministre_(cropped).jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "abdoulaye-bio-tchane-p1",
-          "ministry": "Ministry of Planning and Development",
-          "portfolio": null,
-          "startDate": "2016-04-07",
-          "title": "Minister of Planning and Development"
-        },
-        {
-          "categories": [
-            "junior_minister"
-          ],
-          "endDate": null,
-          "id": "abdoulaye-bio-tchane-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2016-04-07",
-          "title": "Minister of State for Development and Coordination of Government Action"
-        },
-        {
-          "categories": [
-            "junior_minister"
-          ],
-          "endDate": null,
-          "id": "abdoulaye-bio-tchane-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2016-04-07",
-          "title": "Minister of State in Charge of Development and Coordination of Government Action"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2026-01-01",
-          "id": "abdoulaye-bio-tchane-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2023-01-08",
-          "title": "Deputy"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2002-01-01",
-          "id": "abdoulaye-bio-tchane-p5",
-          "ministry": "Ministry of Finance of Chile",
-          "portfolio": "finance",
-          "startDate": "1998-05-01",
-          "title": "Minister of Finance of Chile"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q2821361"
-        },
-        {
-          "label": "CIA World Leaders",
-          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/benin/"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Abdoulaye_Bio_Tchan%C3%A9"
-        }
-      ],
-      "summary": "Abdoulaye Bio Tchané (born November 1952) is a Beninese economist and politician.",
-      "wikidataId": "Q2821361"
-    },
-    {
       "aliases": [],
       "countryCode": "CHL",
       "fullName": "Abraham Ortega Aguayo",
@@ -813,13 +729,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5682639"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Abraham_Ortega"
         }
       ],
-      "summary": "Abraham Ortega Aguayo (14 June 1891 – 20 September 1951) was a Chilean lawyer and politician, member of the Radical Party (PR). He served as Intendant of the province of Concepción under several provisional administrations, and as Minister of Foreign Affairs and Trade during the presidency of Pedro Aguirre Cerda.",
+      "summary": "Chilean politician.",
       "wikidataId": "Q5682639"
     },
     {
@@ -1009,13 +921,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q28042842"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Alberto_Coddou"
         }
       ],
-      "summary": "Alberto Coddou Ortíz (12 August 1875 – 19 February 1947) was a Chilean lawyer, academic, politician and public official. He was one of the founders of the University of Concepción and served as the first dean of its Faculty of Legal and Social Sciences, established in 1929.",
+      "summary": "Chilean lawyer.",
       "wikidataId": "Q28042842"
     },
     {
@@ -1105,13 +1013,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5663016"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Alberto_Etchegaray"
         }
       ],
-      "summary": "Juan Enrique Alberto Etchegaray Aubry (born 5 May 1945) is a Chilean politician who served as minister of State under Patricio Aylwin's government.",
+      "summary": "Chilean politician, businessperson.",
       "wikidataId": "Q5663016"
     },
     {
@@ -1374,13 +1278,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5665043"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Alejandro_Garret%C3%B3n"
         }
       ],
-      "summary": "Alejandro Garretón Silva (26 August 1900 – 30 July 1980) was a Chilean physician and academic. He served as a Minister of State in the portfolio of Public Education during the administration of President Jorge Alessandri from 1963 to 1964.",
+      "summary": "Chilean physician.",
       "wikidataId": "Q5665043"
     },
     {
@@ -1670,13 +1570,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q18676899"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Alfredo_Barros"
         }
       ],
-      "summary": "Alfredo Barros Errázuriz (11 May 1875 – 6 July 1968) was a Chilean lawyer, academic and politician. A prominent member of the Conservative Party, he served as deputy and senator of the Republic and held ministerial office during the presidency of Ramón Barros Luco.",
+      "summary": "Chilean politician.",
       "wikidataId": "Q18676899"
     },
     {
@@ -1704,13 +1600,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5667740"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Alfredo_Bravo_Zamora"
         }
       ],
-      "summary": "Alfredo Guillermo Bravo Zamora (5 February 1890 – February 1941) was a Chilean lawyer and politician of the Radical Party who served as a deputy and as Minister of Public Education.",
+      "summary": "Chilean politician and lawyer (1890-1941).",
       "wikidataId": "Q5667740"
     },
     {
@@ -1897,13 +1789,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5673551"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Am%C3%A9rico_Zorrilla"
         }
       ],
-      "summary": "Américo Zorrilla Rojas (22 February 1910 – 20 August 1992) was a Chilean linotypist, trade unionist and Communist politician. He was the first Minister of Finance of President Salvador Allende.",
+      "summary": "Chilean trade unionist.",
       "wikidataId": "Q5673551"
     },
     {
@@ -2127,13 +2015,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q59821999"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Andr%C3%A9s_Couve"
         }
       ],
-      "summary": "Andrés Oscar Couve Correa (born 23 October 1968) is a Chilean biologist, neuroscientist, academic and former government minister. He served as the first Minister of Science, Technology, Knowledge and Innovation from December 2018 to March 2022 under President Sebastián Piñera.",
+      "summary": "Chilean biologist and politician.",
       "wikidataId": "Q59821999"
     },
     {
@@ -2163,13 +2047,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5675697"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Andr%C3%A9s_Donoso"
         }
       ],
-      "summary": "Andrés Donoso Larraín (Santiago, 21 November 1927 – ibid., 13 March 2005) was a Chilean engineer, businessman and politician, member of the Christian Democratic Party (PDC). He served as Minister of Housing and Urbanism during the final part of the administration of president Eduardo Frei Montalva, from 1968 to 1970.",
+      "summary": "Chilean businessperson.",
       "wikidataId": "Q5675697"
     },
     {
@@ -2492,13 +2372,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5704854"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Arnaldo_Carrasco"
         }
       ],
-      "summary": "Arnaldo Carrasco Carrasco (10 May 1894 – 6 March 1987) was a Chilean military officer. He served as Minister of National Defense during the administrations of Juan Antonio Ríos and Alfredo Duhalde.",
+      "summary": "Chilean politician.",
       "wikidataId": "Q5704854"
     },
     {
@@ -2538,13 +2414,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5707358"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Arturo_Matte"
         }
       ],
-      "summary": "Arturo Matte Larraín (5 June 1893 – 9 April 1980) was a Chilean lawyer, educator, businessman, and politician affiliated with the Liberal Party. He served as Mayor of Buin (1918–1923), Minister of Finance (1943–1944) under President Juan Antonio Ríos, and Senator for Santiago (1951–1957).",
+      "summary": "Chilean politician (1893–1980).",
       "wikidataId": "Q5707358"
     },
     {
@@ -2679,13 +2551,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5726057"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Benjam%C3%ADn_Claro"
         }
       ],
-      "summary": "Benjamín Claro Velasco (31 March 1903 – ?) was a Chilean politician who served as deputy. Claro served as president of Compañía Recuperadora Metalúrgica S.A., vice president of Industria Nacional de Neumáticos S.A. (INSA), and director of Compañía Industrial and Compañía de Seguros La Chilena Consolidada.",
+      "summary": "Chilean politician.",
       "wikidataId": "Q5726057"
     },
     {
@@ -2715,13 +2583,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5726111"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Benjam%C3%ADn_Matte_Larra%C3%ADn"
         }
       ],
-      "summary": "Benjamín Matte Larraín (Santiago, 15 June 1902 – Santiago, 26 October 1982) was a Chilean farmer, businessman, and politician, and a member of the Liberal Party (PL). He served as a minister of state during the presidencies of Arturo Alessandri and Juan Antonio Ríos.",
+      "summary": "Chilean businessperson (1902-1982).",
       "wikidataId": "Q5726111"
     },
     {
@@ -2987,13 +2851,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5749893"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Carlos_Briones"
         }
       ],
-      "summary": "Carlos Octavio Briones Olivos (9 June 1914 – 19 January 2000) was a Chilean lawyer and politician, member of the Socialist Party of Chile (PS), of which he served as general secretary between 1985 and 1986. He twice served as Minister of the Interior in 1973 during the final months of President Salvador Allende’s government.",
+      "summary": "Chilean politician.",
       "wikidataId": "Q5749893"
     },
     {
@@ -3080,13 +2940,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5750093"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Carlos_Cort%C3%A9s_D%C3%ADaz"
         }
       ],
-      "summary": "Carlos Humberto Cortés Díaz (Taltal, 1923 – Santiago, 10 September 1971) was a Chilean worker, trade unionist in the construction and mining sectors, and politician. He served as Minister of Housing and Urbanism during the presidency of Salvador Allende from 1970 to 1971.",
+      "summary": "Chilean trade unionist.",
       "wikidataId": "Q5750093"
     },
     {
@@ -3098,7 +2954,7 @@
       "fullName": "Carlos Cruz Lorenzen",
       "id": "carlos-cruz-lorenzen",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Carlos_Cruz(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -3506,13 +3362,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5752076"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Carlos_Vial_Espantoso"
         }
       ],
-      "summary": "Carlos Augusto Vial Espantoso (22 February 1900 – 3 May 1995) was a Chilean lawyer, businessman, and conservative politician. He served as Minister of Finance under President Gabriel González Videla in 1950 and later as Senator of the Republic for the Sixth Provincial Group (Curicó, Talca, Linares and Maule) between 1957 and 1965.",
+      "summary": "Chilean politician.",
       "wikidataId": "Q5752076"
     },
     {
@@ -3550,13 +3402,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5752078"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Carlos_Vial_Infante"
         }
       ],
-      "summary": "Carlos Vial Infante (8 October 1892 – 6 March 1986) was a Chilean civil engineer, businessperson, politician and member of the Liberal Party.",
+      "summary": "Chilean businessperson.",
       "wikidataId": "Q5752078"
     },
     {
@@ -3621,13 +3469,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q87086583"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Carolina_Cuevas"
         }
       ],
-      "summary": "María Carolina Cuevas Merino (born 26 February 1966) is a Chilean politician. She was a founding member of Renovación Nacional.",
+      "summary": "Chilean politician.",
       "wikidataId": "Q87086583"
     },
     {
@@ -4004,7 +3848,7 @@
           "url": "https://en.wikipedia.org/wiki/Clarisa_Hardy"
         }
       ],
-      "summary": "Clarisa Rut Hardy Raskovan (born December 15, 1945, in Buenos Aires) is an Argentine-born psychologist, social anthropologist, writer, academic, and politician from Chile. A member of the Socialist Party, she served as Minister for Social Development and Planning during the first term of President Michelle Bachelet, from 2006 to 2008, and has since remained active in Chilean center-left politics as a think-tank leader and academic.",
+      "summary": "Clarisa Rut Hardy Raskovan (born December 15, 1945, in Buenos Aires) is an Argentinian-born psychologist, anthropologist, writer and politician from Chile, Minister for Social Development and Planning during the first term of Michelle Bachelet.",
       "wikidataId": "Q5771213"
     },
     {
@@ -4376,13 +4220,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q42119479"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Daniel_Martner"
         }
       ],
-      "summary": "Daniel Martner Urrutia (1880–1945) was a Chilean economist, academic and politician. He was an early figure in the development of economics as an academic discipline in Chile and held positions including rector of the University of Chile and Minister of Finance under President Arturo Alessandri.",
+      "summary": "Chilean economist.",
       "wikidataId": "Q42119479"
     },
     {
@@ -4424,13 +4264,9 @@
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/chile/"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Daniel_Mas"
         }
       ],
-      "summary": "Daniel Sebastián Mas Valdés (born 20 October 1970) is a Chilean agribusiness engineer, business leader, and politician who has been serving as both Minister of Economy and Minister of Mining since 11 March 2026 under the presidency of José Antonio Kast. Prior to his appointment, he served as vice president of the Confederation of Production and Commerce (CPC), where he was involved in discussions on regulatory reform and investment conditions for the Chilean economy.",
+      "summary": "Chilean politician (born 1965).",
       "wikidataId": "Q137883687"
     },
     {
@@ -4458,13 +4294,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q65159797"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Diego_Barros_Ortiz"
         }
       ],
-      "summary": "Diego Barros Ortiz (Vienna, 2 March 1908 – Santiago, 27 December 1990) was a Chilean aviator and poet.",
+      "summary": "Chilean military personnel.",
       "wikidataId": "Q65159797"
     },
     {
@@ -4529,13 +4361,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5812689"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Domingo_Amun%C3%A1tegui"
         }
       ],
-      "summary": "Domingo Amunategui Solar (20 October 1860 – 4 March 1946) was a Chilean politician who served as a minister. Amunátegui served as a minister of state, rector of the University of Chile, and a leading member of the Liberal Party.",
+      "summary": "Chilean lawyer (1860-1946).",
       "wikidataId": "Q5812689"
     },
     {
@@ -4565,13 +4393,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5812914"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Domingo_Santa_Mar%C3%ADa_Santa_Cruz"
         }
       ],
-      "summary": "Domingo Santa María Santa Cruz (8 August 1920 – 5 June 2006) was a Chilean civil engineer, academic, businessman, and politician, a member of the Christian Democratic Party. He served as Minister of Economy and later as Ambassador of Chile to the United States during the administration of President Eduardo Frei Montalva.",
+      "summary": "Chilean businessperson and politician.",
       "wikidataId": "Q5812914"
     },
     {
@@ -4606,7 +4430,7 @@
           "url": "https://en.wikipedia.org/wiki/Edgardo_B%C3%B6eninger"
         }
       ],
-      "summary": "Edgardo Boeninger Kausel (23 August 1925 − 13 September 2009) was a Chilean politician who served as minister. Between 1976 and 1978, he worked at the Inter-American Development Bank (IDB) as a specialist in higher education financing.",
+      "summary": "Edgardo Boeninger Kausel (23 August 1925 − 13 September 2009) was a Chilean politician who served as minister.",
       "wikidataId": "Q5817768"
     },
     {
@@ -4926,13 +4750,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5819786"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Eduardo_Urz%C3%BAa"
         }
       ],
-      "summary": "Eduardo Urzúa Merino (20 July 1916 – 31 May 1999) was a Chilean lawyer and politician who served as Minister of Finance and Minister of the Interior during the second government of President Carlos Ibáñez del Campo. He later served as a member of the Constitutional Court of Chile from 1985 to 1991.",
+      "summary": "Chilean lawyer (1916-1999).",
       "wikidataId": "Q5819786"
     },
     {
@@ -5204,7 +5024,7 @@
           "url": "https://en.wikipedia.org/wiki/Enrique_Montero_Marx"
         }
       ],
-      "summary": "Enrique José de la Cruz Montero Marx (28 February 1928 – 20 July 2022) was a Chilean lawyer and military officer who reached the rank of air brigadier general in the Chilean Air Force (FACh). He served as undersecretary of the interior (1973–1982) and minister of the interior (1982–1983) during the military dictatorship of Augusto Pinochet.",
+      "summary": "Chilean military officer (1928–2022).",
       "wikidataId": "Q17478163"
     },
     {
@@ -5255,13 +5075,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q3054696"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Enrique_Ort%C3%BAzar"
         }
       ],
-      "summary": "Enrique Cornelio Ortúzar Escobar (7 November 1914 – 26 February 2005) was a Chilean lawyer, academic and politician. He served as a minister of State during the government of President Jorge Alessandri Rodríguez (1958–1964).",
+      "summary": "Chilean judge.",
       "wikidataId": "Q3054696"
     },
     {
@@ -5392,13 +5208,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5837006"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Ernesto_Schiefelbein"
         }
       ],
-      "summary": "Ernesto Schifelbein Fuenzalida (19 August 1934 – 26 January 2024) was a Chilean politician who served as minister. Similarly, in 2007, he was awarded the National Education Prize.",
+      "summary": "Chilean politician (1934–2024).",
       "wikidataId": "Q5837006"
     },
     {
@@ -5785,13 +5597,9 @@
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/chile/"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Fernando_Barros"
         }
       ],
-      "summary": "Fernando Barros Tocornal (born 21 September 1957) is a Chilean lawyer and academic serving as the Minister of National Defense in the government of president José Antonio Kast since 2026. An independent without formal party affiliation, Barros has developed most of his professional career in the private sector, specializing in tax law, corporate law, and corporate governance.",
+      "summary": "Chilean lawyer.",
       "wikidataId": "Q137840663"
     },
     {
@@ -5818,13 +5626,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q108344757"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Fernando_Garc%C3%ADa_Oldini"
         }
       ],
-      "summary": "Fernando García Oldini (21 December 1898 – 1965) was a Chilean politician who served as a minister. A member of the 1925 Constituent Assembly, he served as Minister of Labour from 1932 to 1934 during the second administration of President Arturo Alessandri.",
+      "summary": "Minister of foreign affairs for Chile.",
       "wikidataId": "Q108344757"
     },
     {
@@ -5852,13 +5656,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5859809"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Fernando_L%C3%A9niz"
         }
       ],
-      "summary": "Fernando Léniz Cerda (30 July 1927 – 25 September 2013) was a Chilean civil engineer, academic, businessman and guild leader. After supporting the September 1973 coup d'etat, he was named the second Minister of Economy, Reconstruction and Development by Augusto Pinochet, head of the military junta.",
+      "summary": "Chilean engineer.",
       "wikidataId": "Q5859809"
     },
     {
@@ -5960,13 +5760,9 @@
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/chile/"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Francisca_Toledo"
         }
       ],
-      "summary": "Francisca Toledo (born 1985) is a Chilean economist who was appointed minister by José Antonio Kast. Toledo has been a researcher at the private think tank Libertad y Desarrollo (LyD), an institution focused on the promotion of individual liberty, free markets, property rights, and equal opportunities through economic development.",
+      "summary": "Chilean politician.",
       "wikidataId": "Q137883425"
     },
     {
@@ -5995,13 +5791,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5865428"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Francisco_Cereceda"
         }
       ],
-      "summary": "Francisco Cereceda Cisternas (15 July 1884 – ?) was a Chilean engineer and politician, a member of the Liberal Party (PL). He served as a minister of State under Presidents Carlos Ibáñez del Campo and Jorge Alessandri.",
+      "summary": "Chilean civil engineer; politician.",
       "wikidataId": "Q5865428"
     },
     {
@@ -6028,13 +5820,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q131756414"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Francisco_Figueroa_(politician)"
         }
       ],
-      "summary": "Francisco Figueroa Cerda (born 3 November 1986) is a Chilean journalist and politician.",
+      "summary": "Chilean politician.",
       "wikidataId": "Q131756414"
     },
     {
@@ -6043,7 +5831,7 @@
       "fullName": "Francisco Garcés Gana",
       "id": "francisco-garces-gana",
       "party": "Liberal Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Francisco_Garc%C3%A9s_Gana.png?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Francisco_Garc%C3%A9s_Gana_(2).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -6062,13 +5850,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q18285981"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Francisco_Garc%C3%A9s_Gana"
         }
       ],
-      "summary": "Francisco Javier Garcés Gana (Santiago, 1 September 1879 – 12 May 1948) was a Chilean lawyer and politician, and a member of the Liberal Party (PL). He served as a member of the National Congress and held several ministerial posts.",
+      "summary": "Chilean lawyer (1879-1948).",
       "wikidataId": "Q18285981"
     },
     {
@@ -6148,13 +5932,9 @@
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/chile/"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Francisco_P%C3%A9rez_Mackenna"
         }
       ],
-      "summary": "José Francisco Pérez Mackenna (born 16 March 1958) is a Chilean economist, business administrator, businessman, academic, consultant, researcher, and business association leader. He previously served as president of the Chilean Association of Pension Fund Administrators (Asociación de AFP), which represents the companies that manage the country’s private pension system.",
+      "summary": "Chief Executive Officer - Quiñenco SA.",
       "wikidataId": "Q5867158"
     },
     {
@@ -6295,13 +6075,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q38242503"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Gabriel_de_la_Fuente_Acu%C3%B1a"
         }
       ],
-      "summary": "Gabriel Ángel de la Fuente Acuña (born 29 November 1959) is a Chilean politician and law graduate. He is a member of the Socialist Party of Chile (PS).",
+      "summary": "Chilean politician.",
       "wikidataId": "Q38242503"
     },
     {
@@ -6376,13 +6152,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5874992"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Galvarino_Gallardo"
         }
       ],
-      "summary": "Galvarino Gallardo Nieto (30 August 1877 – 13 January 1957) was a Chilean lawyer, politician, diplomat and journalist. A member of the Radical Party, he served in the Chamber of Deputies of Chile from 1918 to 1921 and held the portfolios of Finance and Foreign Affairs, Worship and Colonization under President Arturo Alessandri.",
+      "summary": "Chilean journalist (1877-1957).",
       "wikidataId": "Q5874992"
     },
     {
@@ -6456,13 +6228,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5645444"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Gerardo_Espinoza_Carrillo"
         }
       ],
-      "summary": "Gerardo Espinoza Carrillo (23 July 1926 – 10 October 2001) was a Chilean history teacher, lawyer and politician. He served as Deputy for the Province of Concepción between 1969 and 1973 and as Minister of the Interior under President Salvador Allende in 1973, until his removal by a constitutional accusation.",
+      "summary": "Chilean politician.",
       "wikidataId": "Q5645444"
     },
     {
@@ -6555,7 +6323,7 @@
       "fullName": "Germán Ignacio Riesco",
       "id": "german-ignacio-riesco",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Germ%C3%A1n_Ignacio_Riesco.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -6735,13 +6503,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q4166327"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Germ%C3%A1n_Vergara_Donoso"
         }
       ],
-      "summary": "Germán Vergara Donoso (Constitución, 6 March 1902 – Santiago, 14 April 1987) was a Chilean lawyer, political scientist, diplomat, and politician. He served as a Minister of State — in the portfolio of Foreign Affairs — during the administrations of Presidents Gabriel González Videla and Jorge Alessandri.",
+      "summary": "Chilean diplomat and lawyer (1902-1987).",
       "wikidataId": "Q4166327"
     },
     {
@@ -7028,13 +6792,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5889053"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Guillermo_del_Pedregal"
         }
       ],
-      "summary": "Guillermo del Pedregal Herrera (19 June 1898 – 1981) was a Chilean civil engineer and politician who served as Minister of State during the governments of Pedro Aguirre Cerda, Juan Antonio Ríos and Carlos Ibáñez del Campo.",
+      "summary": "Chilean politician.",
       "wikidataId": "Q5889053"
     },
     {
@@ -7074,13 +6834,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q16573301"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Guillermo_Edwards_Matte"
         }
       ],
-      "summary": "Guillermo Edwards Matte (23 October 1889 – 16 August 1945) was a Chilean lawyer, businessman and politician. A member of the Liberal Party, he served in the Chamber of Deputies of Chile from 1918 to 1924 and briefly as its president in 1920.",
+      "summary": "Chilean politician and lawyer (1889-1945).",
       "wikidataId": "Q16573301"
     },
     {
@@ -7108,13 +6864,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5889861"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Gustavo_Ross"
         }
       ],
-      "summary": "Gustavo Ross Santa Maria (16 June 1879 – 5 April 1961) was a Chilean politician who served as a minister.",
+      "summary": "(1879-1961).",
       "wikidataId": "Q5889861"
     },
     {
@@ -7205,7 +6957,7 @@
       "fullName": "Herman Brady",
       "id": "herman-brady",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Herman_Brady_Roche-1979.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -7223,13 +6975,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5894896"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Herman_Brady"
         }
       ],
-      "summary": "Herman Brady Roche (1919 – 16 May 2011) was a Chilean military officer who reached the rank of lieutenant general in the Chilean Army. He served as Minister of National Defense during the early years of Augusto Pinochet’s military regime, and later as the first Minister-President of Chile’s National Energy Commission (CNE).",
+      "summary": "Chilean military personnel (1919–2011).",
       "wikidataId": "Q5894896"
     },
     {
@@ -7294,13 +7042,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5896107"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Hern%C3%A1n_Cubillos"
         }
       ],
-      "summary": "Hernán Cubillos Sallato (25 February 1936 – 11 April 2001) was a Chilean officer, entrepreneur and politician who served as Foreign Affairs Minister under Augusto Pinochet regime. Cubillos was part of the so-called «soft» sector of civilian supporters of the regime, along with Edwards Eastman and Jaime Guzmán.",
+      "summary": "Chilean politician.",
       "wikidataId": "Q5896107"
     },
     {
@@ -7339,13 +7083,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q11682457"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Hern%C3%A1n_del_Canto"
         }
       ],
-      "summary": "Hernán Marcelino del Canto Riquelme (21 January 1940 – 13 January 2013) was a Chilean political scientist, union leader and politician, member of the Socialist Party of Chile (PS). He served as Minister of the Interior and as Secretary General of Government under President Salvador Allende.",
+      "summary": "Chilean politician (1940-2013).",
       "wikidataId": "Q11682457"
     },
     {
@@ -7397,13 +7137,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5837490"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Hern%C3%A1n_Felipe_Err%C3%A1zuriz"
         }
       ],
-      "summary": "Hernán Felipe Errázuriz Correa (born 1945) is a Chilean lawyer, diplomat and politician. He served as Minister of Foreign Affairs, Minister Secretary General of Government and Minister of Mining under the military regime of Augusto Pinochet.",
+      "summary": "Chilean diplomat.",
       "wikidataId": "Q5837490"
     },
     {
@@ -7433,13 +7169,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5896136"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Hern%C3%A1n_Figueroa_Anguita"
         }
       ],
-      "summary": "Hernán Alfonso Figueroa Anguita (24 February 1897 – 8 February 1985) was a Chilean lawyer, diplomat and politician affiliated with the Radical movement. He served twice as Deputy (1924–1930), was Chile's chargé d'affaires in Spain (1940–1945), Minister of the Interior in 1945, and Senator for the south (1949–1957).",
+      "summary": "Chilean lawyer (1897-1985).",
       "wikidataId": "Q5896136"
     },
     {
@@ -7511,13 +7243,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q18418220"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Horacio_Ar%C3%A1nguiz_Donoso"
         }
       ],
-      "summary": "Horacio Aránguiz Donoso (born 1942 – 11 August 2020) was a Chilean historian and academic who held several public positions during the military government of Augusto Pinochet, including serving as Minister of Education from 1983 to 1985. As a historian, Aránguiz Donoso authored articles on rural and agrarian history, including studies on agricultural workers, the rural parish of Pelarco in the 18th century, and other topics related to Chilean agrarian society.",
+      "summary": "Chilean historian.",
       "wikidataId": "Q18418220"
     },
     {
@@ -7591,13 +7319,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q110103716"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Humberto_Magliocchetti"
         }
       ],
-      "summary": "Humberto Gonzalo Magliocchetti Barahona (13 May 1918 – 20 October 1993) was a Chilean aviator and General of Aviation who served as Minister of Public Works and Transport during the final month of President Salvador Allende’s government.",
+      "summary": "Chilean aviator.",
       "wikidataId": "Q110103716"
     },
     {
@@ -7660,13 +7384,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q6447435"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Ignacio_Lorca"
         }
       ],
-      "summary": "Ignacio Lorca Garnham (1897–1985) was a Chilean lawyer and politician. He served as Minister of Finance from July to November 1952 under President Gabriel González Videla.",
+      "summary": "Chilean lawyer.",
       "wikidataId": "Q6447435"
     },
     {
@@ -7866,7 +7586,7 @@
           "url": "https://www.wikidata.org/wiki/Q123367976"
         }
       ],
-      "summary": "Minister, Benin.",
+      "summary": "",
       "wikidataId": "Q123367976"
     },
     {
@@ -7928,13 +7648,9 @@
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/chile/"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Iv%C3%A1n_Poduje"
         }
       ],
-      "summary": "Iván Slavko Poduje Capdeville (born 22 April 1968) is a Chilean architect, urban planner, political commentator, and politician who has served as Minister of Housing and Urbanism since 11 March 2026 under President José Antonio Kast. Poduje is a founding partner of the urban-planning consultancy Atisba and has worked on urban development, regeneration, transportation, and public-space projects in Chile.",
+      "summary": "Chilean architect and politician.",
       "wikidataId": "Q127672419"
     },
     {
@@ -8024,7 +7740,7 @@
           "url": "https://en.wikipedia.org/wiki/Alfonso_Quintana"
         }
       ],
-      "summary": "Jaime Alfonso Quintana Burgos (31 December 1891 – 27 August 1972) was a Chilean lawyer, politician and diplomat.",
+      "summary": "Jaime Alfonso Quintana Burgos (December 31, 1891 – August 27, 1972) was a Chilean lawyer, politician and diplomat.",
       "wikidataId": "Q6123650"
     },
     {
@@ -8143,13 +7859,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5925464"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Jaime_del_Valle"
         }
       ],
-      "summary": "Jaime del Valle Alliende (Santiago, 2 July 1931 – 29 August 2016) was a Chilean lawyer and politician. He served as Minister of Justice (1983) and Minister of Foreign Affairs (1983–1987) during the military dictatorship of General Augusto Pinochet.",
+      "summary": "Chilean lawyer and politician (1931–2016).",
       "wikidataId": "Q5925464"
     },
     {
@@ -8674,13 +8386,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5931938"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Joaqu%C3%ADn_Fern%C3%A1ndez_Fern%C3%A1ndez"
         }
       ],
-      "summary": "Joaquín Fernández Fernández (24 October 1891 – 9 September 1979) was a Chilean lawyer, diplomat, businessman, and politician. Fernández was particularly notable in the latter capacity due to his service as a Minister of State in the governments of Presidents Juan Antonio Ríos and Jorge Alessandri.",
+      "summary": "Chilean diplomat.",
       "wikidataId": "Q5931938"
     },
     {
@@ -8764,13 +8472,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q48514206"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Jorge_Aravena_Carrasco"
         }
       ],
-      "summary": "Jorge Aravena Carrasco (10 December 1903 – 27 March 1983) was a Chilean farmer and politician. He served as Minister of Health, Minister of Agriculture, and Minister of the Interior during the second presidency of Carlos Ibáñez del Campo.",
+      "summary": "Chilean politician.",
       "wikidataId": "Q48514206"
     },
     {
@@ -8853,13 +8557,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q105508118"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Jorge_Ballerino"
         }
       ],
-      "summary": "Jorge Juan Ballerino Sandford (10 October 1938 – 13 February 2021) was a Chilean Army general and political adviser who served as Chief of the Presidential General Staff under the military government of Augusto Pinochet between 1988 and 1990. A key figure in the political-strategic advisory structure surrounding Pinochet, he played a significant role in military planning, internal security strategy and post-1988 transition maneuvers.",
+      "summary": "Chilean Army general and political adviser (1938–2021).",
       "wikidataId": "Q105508118"
     },
     {
@@ -9006,7 +8706,7 @@
           "url": "https://en.wikipedia.org/wiki/Jorge_Insunza_(politician%2C_born_1967)"
         }
       ],
-      "summary": "Jorge Insunza Gregorio de Las Heras (born 12 February 1967) is a Chilean politician and lobbyist. He was minister during the second government of Michelle Bachelet.",
+      "summary": "Chilean politician.",
       "wikidataId": "Q5935318"
     },
     {
@@ -9193,13 +8893,9 @@
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/chile/"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Jorge_Quiroz"
         }
       ],
-      "summary": "Jorge Antonio Quiroz Castro (born 14 April 1962) is a Chilean economist, academic, and economic consultant. In 2026, he was appointed Minister of Finance by President José Antonio Kast.",
+      "summary": "Chilean business engineer, economist, academic and economic consultant.",
       "wikidataId": "Q138034386"
     },
     {
@@ -9279,7 +8975,7 @@
           "url": "https://en.wikipedia.org/wiki/Jorge_Silva_Somarriva"
         }
       ],
-      "summary": "Jorge Silva Somarriva (7 March 1871 – 1963) was a Chilean farmer and politician affiliated with the Liberal Democratic Party. He served as a member of the Chamber of Deputies and as Minister of Finance in the first cabinet of President Emiliano Figueroa.",
+      "summary": "Jorge Silva Somarriva (born 7 March 1873) was a Chilean farmer and politician affiliated with the Liberal Democratic Party. He served as a member of the Chamber of Deputies and as Minister of Finance in the first cabinet of President Emiliano Figueroa.",
       "wikidataId": "Q5936055"
     },
     {
@@ -9721,7 +9417,7 @@
           "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Luis_Federici"
         }
       ],
-      "summary": "José Luis Federici Rojas (27 June 1934 — 3 March 2022) was a Chilean commercial engineer and independent politician who held several public offices during the military government of General Augusto Pinochet. He served as director of the Empresa de Ferrocarriles del Estado (EFE), Minister of Transport and Telecommunications from April 1978 to December 1979, and Minister of Economy between December 1979 and December 1980.",
+      "summary": "Chilean economist.",
       "wikidataId": "Q5941290"
     },
     {
@@ -9817,13 +9513,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q108344762"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Serrano_Palma"
         }
       ],
-      "summary": "José Serrano Palma was a Chilean politician who served as a minister.",
+      "summary": "Minister of foreign affairs for Chile.",
       "wikidataId": "Q108344762"
     },
     {
@@ -9999,7 +9691,7 @@
           "url": "https://en.wikipedia.org/wiki/Juan_Bautista_Rossetti"
         }
       ],
-      "summary": "Juan Bautista Rossetti Colombino (9 October 1903 – 23 October 1976) was a Chilean lawyer, diplomat and politician of Italian descent. He served as Member of the Chamber of Deputies for three consecutive terms (1937–1949) and later held several ministries under four Chilean presidents: Carlos Dávila Espinoza, Pedro Aguirre Cerda, Gabriel González Videla and Carlos Ibáñez del Campo.",
+      "summary": "Chilean politician and diplomat.",
       "wikidataId": "Q5947818"
     },
     {
@@ -10124,7 +9816,7 @@
           "url": "https://en.wikipedia.org/wiki/Juan_Carlos_Mu%C3%B1oz_(politician)"
         }
       ],
-      "summary": "Juan Carlos Muñoz Abogabir (born 22 June 1970) is a Chilean civil engineer, academic, and former government minister. He served as Minister of Transport and Telecommunications under President Gabriel Boric from 2022 to 2026.",
+      "summary": "Juan Carlos Muñoz Abogabir (born 22 June 1970) is a Chilean politician and civil engineer who served as Minister of Transportation and Telecommunications.",
       "wikidataId": "Q110636946"
     },
     {
@@ -10451,7 +10143,7 @@
       "countryCode": "CHL",
       "fullName": "Judith Marín",
       "id": "judith-marin",
-      "party": "Christian Social Party",
+      "party": "Christian Party of Chile",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Judith_Marin_Morales.jpg?width=160",
       "positions": [
         {
@@ -10539,13 +10231,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5487795"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Julio_Allard"
         }
       ],
-      "summary": "Julio Allard Pinto (11 June 1885 – 29 May 1975) was a Chilean naval officer who served as Commander-in-Chief of the Chilean Navy from 1938 to 1944. In 1944, he briefly served as Minister of the Interior under President Juan Antonio Ríos.",
+      "summary": "Chilean politician.",
       "wikidataId": "Q5487795"
     },
     {
@@ -10575,13 +10263,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5954990"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Julio_Ben%C3%ADtez_Castillo"
         }
       ],
-      "summary": "Julio Benítez Castillo (25 October 1910 – 1989) was a Chilean trade unionist and politician of the Socialist Party of Chile. He served as Undersecretary of Labour (1970–1972) and as Minister of Housing and Urbanism (1971–1972) in the administration of President Salvador Allende.",
+      "summary": "Chilean politician.",
       "wikidataId": "Q5954990"
     },
     {
@@ -10701,13 +10385,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q4204010"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Julio_Philippi"
         }
       ],
-      "summary": "Julio Philippi Izquierdo (Santiago, Chile, 26 December 1912 – 30 March 1997) was a Chilean lawyer, diplomat, writer, researcher, academic and politician of German descent, associated with conservatism. He served as a minister of State in four different portfolios during the government of President Jorge Alessandri (1958–1964), and later as a member of the Constitutional Court by appointment of General Augusto Pinochet in 1981.",
+      "summary": "Chilean judge (1912-1997).",
       "wikidataId": "Q4204010"
     },
     {
@@ -10734,13 +10414,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q108344761"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Kaare_Olsen"
         }
       ],
-      "summary": "Kaare Olsen Nielsen (14 June 1908 – 1985) was a Chilean politician who served as a minister.",
+      "summary": "Minister of foreign affairs for Chile.",
       "wikidataId": "Q108344761"
     },
     {
@@ -10836,13 +10512,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q16592613"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Lorenzo_Gotuzzo"
         }
       ],
-      "summary": "Tito Lorenzo Gotuzzo Borlando (1920 – 15 November 1979) was a Chilean naval officer and public accountant who served as Minister of Finance during the early phase of the military government led by General Augusto Pinochet. A career officer of the Chilean Navy, Gotuzzo was known for his administrative discipline and for implementing the first fiscal reorganisation following the 1973 coup d’état.",
+      "summary": "",
       "wikidataId": "Q16592613"
     },
     {
@@ -10973,13 +10645,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q115242698"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Luis_Alberto_Cuevas"
         }
       ],
-      "summary": "Luis Alberto Cuevas Contreras (23 March 1896 – 29 July 1973) was a Chilean lawyer and politician affiliated with the Radical Party. He served as presuntive deputy for Pisagua and Tarapacá in 1926, minister of the Interior (1946–1947), and vice president of the Republic (1947).",
+      "summary": "Chilean politician.",
       "wikidataId": "Q115242698"
     },
     {
@@ -11156,17 +10824,14 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5983695"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Luis_Izquierdo_Fredes"
         }
       ],
-      "summary": "Luis Izquierdo Fredes (13 August 1864 – 6 September 1949) was a Chilean politician who served as a minister. A member of the Liberal Party, Izquierdo was elected to the Chamber of Deputies for Lebu, Cañete and Arauco in 1906 and was reelected in 1909.",
+      "summary": "Chilean politician.",
       "wikidataId": "Q5983695"
     },
     {
       "aliases": [
+        "Luis Maira Aguirre",
         "Luis Osvaldo Maira Aguirre"
       ],
       "countryCode": "CHL",
@@ -11372,13 +11037,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5992485"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Manuel_Bulnes_Sanfuentes"
         }
       ],
-      "summary": "Manuel Bulnes Sanfuentes (1 May 1911 – 2 June 1975) was a Chilean politician who served as a minister.",
+      "summary": "Chilean politician.",
       "wikidataId": "Q5992485"
     },
     {
@@ -11438,13 +11099,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q133500387"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Mara_Sedini"
         }
       ],
-      "summary": "Mara Sedini Viancos (born 1 April 1985) is a Chilean actress, journalist, singer, and television personality. She also contributes to political writing and columns on current affairs.",
+      "summary": "Chilean actress.",
       "wikidataId": "Q133500387"
     },
     {
@@ -11697,7 +11354,7 @@
       "fullName": "María Jesús Wulf",
       "id": "maria-jesus-wulf",
       "party": "Republican Party of Chile",
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mar%C3%ADa_Jes%C3%BAs_Wulf.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -11715,13 +11372,9 @@
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/chile/"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Mar%C3%ADa_Jes%C3%BAs_Wulf"
         }
       ],
-      "summary": "María Jesús Wulf Le May (born 13 February 1990) is a Chilean sociologist and politician, and a member of the Republican Party of Chile. Her career has focused on civil society organizations, foundations linked to gremialism, and public policy program design.",
+      "summary": "Chilean sociologist and politician.",
       "wikidataId": "Q137847453"
     },
     {
@@ -11802,7 +11455,7 @@
           "url": "https://en.wikipedia.org/wiki/Mar%C3%ADa_Paz_Arzola"
         }
       ],
-      "summary": "María Paz Arzola González (Santiago, 5 December 1986) is a Chilean commercial engineer and politician. In January 2026, she was appointed Minister of Education by president-elect José Antonio Kast, assuming office on 11 March of the same year.",
+      "summary": "María Paz Arzola González (Santiago, 5 December 1986) is a Chilean economist and politician. In January 2026, she was announced as the next Minister of Education by president-elect José Antonio Kast.",
       "wikidataId": "Q137883414"
     },
     {
@@ -11983,13 +11636,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q59161785"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Mario_Astorga"
         }
       ],
-      "summary": "Mario Hugo Astorga Gutiérrez (born 22 April 1931) is a Chilean professor and politician, member of the Radical Party (PR). He served as Minister of Public Education in the administration of the socialist president Salvador Allende.",
+      "summary": "Chilean professor and politician.",
       "wikidataId": "Q59161785"
     },
     {
@@ -12193,13 +11842,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5473523"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Mart%C3%ADn_Costabal"
         }
       ],
-      "summary": "Martín Ignacio Costabal Llona (born 28 July 1949) is a Chilean economist, academic and politician, member of the Independent Democratic Union (UDI). He served as the last Minister of Finance under General Augusto Pinochet between December 1989 and March 1990.",
+      "summary": "Chilean economist.",
       "wikidataId": "Q5473523"
     },
     {
@@ -12272,13 +11917,9 @@
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/chile/"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/May_Chomal%C3%AD"
         }
       ],
-      "summary": "May Paulina Chomali Garib (born 18 June 1958) is a Chilean physician and public health specialist. She was nominated in January 2026 as Minister of Health in the incoming cabinet of President-elect José Antonio Kast.",
+      "summary": "Chilean surgeon.",
       "wikidataId": "Q137832165"
     },
     {
@@ -12320,13 +11961,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q6015798"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Miguel_%C3%81ngel_Poduje"
         }
       ],
-      "summary": "Miguel Ángel Poduje Sapiaín (5 January 1948 – 11 September 2011) was a Chilean lawyer, academic, consultant, and businessperson. He served as Minister of Housing and Urbanism and later as Minister Secretary-General of Government during the military regime of Augusto Pinochet.",
+      "summary": "Chilean lawyer (1948-2011).",
       "wikidataId": "Q6015798"
     },
     {
@@ -12474,13 +12111,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q9033943"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Modesto_Collados"
         }
       ],
-      "summary": "Modesto Collados Núñez (13 December 1916 – 20 May 2012) was a Chilean civil engineer, academic, trade association leader, writer and politician. He served as cabinet minister during the government of president Eduardo Frei Montalva, and later under the military dictatorship of general Augusto Pinochet.",
+      "summary": "Chilean engineer, writer, politician, businessperson (1916-2012).",
       "wikidataId": "Q9033943"
     },
     {
@@ -12913,13 +12546,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q16298114"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Orlando_Cantuarias"
         }
       ],
-      "summary": "Gustavo Orlando Octaviano Cantuarias Zepeda (18 December 1929 – 6 November 2014) was a Chilean lawyer and politician, member of the Radical Party of Chile (PR) and later of the Social Democrat Radical Party (PRSD). He served as Minister of Mining and later as Minister of Housing and Urbanism under President Salvador Allende.",
+      "summary": "Chilean politician.",
       "wikidataId": "Q16298114"
     },
     {
@@ -12976,7 +12605,7 @@
           "url": "https://en.wikipedia.org/wiki/Orlando_Letelier"
         }
       ],
-      "summary": "Marcos Orlando Letelier del Solar (13 April 1932 – 21 September 1976) was a Chilean economist, lawyer, and diplomat who served in the cabinet of President Salvador Allende. A member of the Socialist Party of Chile, Letelier was Chile's ambassador to the United States and later, in rapid succession, foreign minister, interior minister, and defense minister during the final months of Allende's Popular Unity government.",
+      "summary": "Marcos Orlando Letelier del Solar (13 April 1932 – 21 September 1976) was a Chilean Marxist and diplomat during the presidency of Salvador Allende. A member of the Socialist Party of Chile, he fled from the military dictatorship of General Augusto Pinochet, and accepted several academic positions in Washington D.C. after his exile from Chile.",
       "wikidataId": "Q443777"
     },
     {
@@ -13027,13 +12656,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q6053079"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Orlando_Millas"
         }
       ],
-      "summary": "José Orlando Millas Correa (14 December 1918 – 26 December 1991) was a Chilean lawyer, journalist, writer and politician. He served three consecutive terms as Deputy for the 7th Departamental Group (Santiago, Third District) between 1961 and 1972, and later became Minister of Finance and Minister of Economy, Development and Reconstruction under President Salvador Allende.",
+      "summary": "Chilean journalist.",
       "wikidataId": "Q6053079"
     },
     {
@@ -13061,13 +12686,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q6053111"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Orlando_Poblete_Iturrate"
         }
       ],
-      "summary": "Orlando Poblete Iturrate (born 7 January 1955) is a Chilean lawyer and academic who served as Minister Secretary-General of Government between 1987 and 1988. He later became Rector of the University of the Andes, Chile, a position he held from 2004 to 2014.",
+      "summary": "Chilean lawyer.",
       "wikidataId": "Q6053111"
     },
     {
@@ -13107,13 +12728,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q6174741"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/%C3%93scar_Bonilla_Bradanovic"
         }
       ],
-      "summary": "Óscar Bonilla Bradanovic (Iquique, 24 December 1918 – Curicó, 3 March 1975) was a Chilean military officer and politician of Croatian descent. He served as Minister of the Interior and later as Minister of National Defense during the military dictatorship headed by Augusto Pinochet.",
+      "summary": "Chilean politician (1918-1975).",
       "wikidataId": "Q6174741"
     },
     {
@@ -13141,13 +12758,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q16614374"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Oscar_Fenner"
         }
       ],
-      "summary": "Oscar Fenner Marín (10 April 1892 – 25 January 1982) was a Chilean politician and military officer who served as a minister.",
+      "summary": "Chilean politician.",
       "wikidataId": "Q16614374"
     },
     {
@@ -13222,13 +12835,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q6054246"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Osvaldo_Hiriart"
         }
       ],
-      "summary": "Osvaldo Hiriart Corvalán (18 February 1895 – 2 November 1982) was a Chilean lawyer and radical politician. He served as a Senator between 1937 and 1945 and as Minister of the Interior during the presidency of Juan Antonio Ríos.",
+      "summary": "Chilean politician.",
       "wikidataId": "Q6054246"
     },
     {
@@ -13256,13 +12865,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q2036274"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Osvaldo_Koch"
         }
       ],
-      "summary": "Osvaldo Koch Krefft (30 December 1896 – 15 April 1963) was a Chilean lawyer and politician of German descent who served on numerous occasions as a minister of state during both administrations of President Carlos Ibáñez del Campo, his father-in-law.",
+      "summary": "",
       "wikidataId": "Q2036274"
     },
     {
@@ -13326,13 +12931,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q13461069"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Osvaldo_Sainte_Marie"
         }
       ],
-      "summary": "Osvaldo Sainte Marie Soruco (8 September 1913 – 25 September 1998) was a Chilean politician who served as a minister.",
+      "summary": "",
       "wikidataId": "Q13461069"
     },
     {
@@ -13360,13 +12961,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q6054338"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Osvaldo_Vial"
         }
       ],
-      "summary": "Osvaldo Vial Vial (29 October 1890 – 14 September 1978) was a Chilean politician who served as a minister of state and ambassador under several administrations.",
+      "summary": "Chilean politician (1890-1978).",
       "wikidataId": "Q6054338"
     },
     {
@@ -13624,13 +13221,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q6066652"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Patricio_Barros_Alemparte"
         }
       ],
-      "summary": "Patricio Barros Alemparte (4 November 1920 – 22 September 1986) was a Chilean lawyer and politician. A member of the Liberal Party (PL), he served as a Minister of State — in the portfolio of Public Education — during the administration of President Jorge Alessandri between 1961 and 1963.",
+      "summary": "Chilean lawyer (1920-1986).",
       "wikidataId": "Q6066652"
     },
     {
@@ -13788,6 +13381,39 @@
       ],
       "summary": "Patricio Rojas (28 January 1933 – 27 May 2021) was a Chilean physician, surgeon and politician. As a politician he was minister of the interior (1969–1970) and national defence (1990–1994).",
       "wikidataId": "Q6066774"
+    },
+    {
+      "aliases": [],
+      "countryCode": "CHL",
+      "fullName": "Paula Narváez",
+      "id": "paula-narvaez",
+      "party": "Socialist Party of Chile",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Paula_Narv%C3%A1ez_oficial.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2018-03-11",
+          "id": "paula-narvaez-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2016-11-18",
+          "title": "Minister Secretary General of Government of Chile"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q27885412"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Paula_Narv%C3%A1ez"
+        }
+      ],
+      "summary": "Paula Narváez Ojeda (born 22 May 1972) is a Chilean politician and psychologist who is the United Nations Population Fund (UNFPA) Regional Director for Latin American and the Caribbean. She was Chile ambassador to the United Nations under President Gabriel Boric.",
+      "wikidataId": "Q27885412"
     },
     {
       "aliases": [],
@@ -13982,13 +13608,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q6068333"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Pedro_Blanquier"
         }
       ],
-      "summary": "Pedro Blanquier Teylletche (7 May 1885 – 15 January 1948) was a Chilean economist and civil engineer who served twice as Minister of Finance in 1931.",
+      "summary": "Chilean economist.",
       "wikidataId": "Q6068333"
     },
     {
@@ -14027,13 +13649,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q6068666"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Pedro_Enrique_Alfonso"
         }
       ],
-      "summary": "Pedro Enrique Alfonso Barrios (Ovalle, 25 March 1903 – Santiago, 10 September 1977) was a Chilean lawyer, professor, and politician. A member of the Radical Party (PR), he served as its president between 1934 and 1936 and again in 1959.",
+      "summary": "Chilean lawyer (1903-1977).",
       "wikidataId": "Q6068666"
     },
     {
@@ -14061,13 +13679,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5413993"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Pedro_Ewing"
         }
       ],
-      "summary": "Pedro Ewing Hodar (23 July 1927 – 7 November 1989) was a Chilean brigadier general and government minister. He served as Minister Secretary General of Government during the military regime led by General Augusto Pinochet.",
+      "summary": "Chilean military personnel.",
       "wikidataId": "Q5413993"
     },
     {
@@ -14162,13 +13776,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q6069300"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Pedro_Larrondo"
         }
       ],
-      "summary": "Pedro Larrondo Jara (12 May 1927 – 14 October 2007) was a Chilean naval officer and political figure who held several senior economic positions during the military regime of General Augusto Pinochet.",
+      "summary": "Chilean sailor (1927-2007).",
       "wikidataId": "Q6069300"
     },
     {
@@ -14332,13 +13942,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q6101327"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Ra%C3%BAl_Montero"
         }
       ],
-      "summary": "Raúl Montero Cornejo (11 April 1914 in Santiago – 24 April 2000 in Viña del Mar) was a Chilean admiral who served as Commander-in-chief of the Chilean Navy during the government of President Salvador Allende. He was also briefly Minister of Finance in August 1973.",
+      "summary": "Chilean politician and admiral (1914–2000).",
       "wikidataId": "Q6101327"
     },
     {
@@ -14607,13 +14213,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q6109832"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Roberto_Kelly_(politician)"
         }
       ],
-      "summary": "Roberto Tomás Kelly Vásquez (20 June 1920 – 7 December 2012) was a Chilean naval officer, businessperson, consultant and political figure who served as a senior civilian collaborator of the military government led by General Augusto Pinochet. He was a leading organiser of the group of liberal economists who drafted El ladrillo, the influential document that shaped Chile's market-oriented economic reforms from the mid-1970s onward.",
+      "summary": "Chilean businessperson.",
       "wikidataId": "Q6109832"
     },
     {
@@ -14738,13 +14340,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q6110050"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Roberto_Vergara"
         }
       ],
-      "summary": "Roberto Vergara Herrera (30 August 1902 – 1987) was a Chilean engineer, economist, academic, and politician. He served as a minister of state – holding simultaneously the portfolios of finance, economy and trade, and mining – during the administration of President Jorge Alessandri, between 1958 and 1960.",
+      "summary": "Chilean economist and civil engineer.",
       "wikidataId": "Q6110050"
     },
     {
@@ -14772,13 +14370,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q6110058"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Roberto_Wachholtz"
         }
       ],
-      "summary": "Francisco Alejandro Roberto Wachholtz Araya (19 July 1899 – 21 May 1980) was a Chilean civil engineer and politician, member of the Radical Party of Chile. He served as Minister of Finance under Presidents Pedro Aguirre Cerda and Gabriel González Videla, and later as Senator of the Republic for Santiago between 1959 and 1965.",
+      "summary": "Chilean politician (1899-1980).",
       "wikidataId": "Q6110058"
     },
     {
@@ -15071,13 +14665,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q6120969"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Santiago_Labarca"
         }
       ],
-      "summary": "Santiago Labarca Labarca (1 March 1893 – 1968) was a Chilean civil engineer and politician who served as member of the Chamber of Deputies.",
+      "summary": "Chilean politician.",
       "wikidataId": "Q6120969"
     },
     {
@@ -15308,13 +14898,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q6125441"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Sergio_Gaete"
         }
       ],
-      "summary": "Sergio Carlos Gaete Rojas (9 September 1939 – 21 December 2005) was a Chilean lawyer, academic, and right-leaning independent politician who served as Minister of Public Education during the military regime of General Augusto Pinochet. He later served as Chilean ambassador to Argentina from 1987 to 1990.",
+      "summary": "Chilean lawyer (1939-2005).",
       "wikidataId": "Q6125441"
     },
     {
@@ -15409,13 +14995,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q6125570"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Sergio_Ossa"
         }
       ],
-      "summary": "Jaime Sergio Ossa Pretot (Viña del Mar, 8 November 1919 – Santiago, 22 September 2012) was a Chilean civil engineer, businessman, and Christian Democratic politician. He served as minister of state during the last part of the administration of President Eduardo Frei Montalva.",
+      "summary": "Chilean businessperson (1919-2012).",
       "wikidataId": "Q6125570"
     },
     {
@@ -15572,14 +15154,40 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q2379576"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/S%C3%B3tero_del_R%C3%ADo"
         }
       ],
-      "summary": "Sótero del Río Gundián (29 March 1900 – 10 May 1969) was a Chilean physician and surgeon, academic, researcher, businessman, professional association leader, and politician. He served as a minister of State under the presidents Juan Esteban Montero, Juan Antonio Ríos, Gabriel González Videla (all of the Radical Party), and the independent Jorge Alessandri.",
+      "summary": "Chilean politician and surgeon (1900–1969).",
       "wikidataId": "Q2379576"
+    },
+    {
+      "aliases": [],
+      "countryCode": "CHL",
+      "fullName": "Stanislas Yédomon Kpognon",
+      "id": "stanislas-yedomon-kpognon",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "stanislas-yedomon-kpognon-p1",
+          "ministry": "Ministry of Finance of Chile",
+          "portfolio": "finance",
+          "startDate": null,
+          "title": "Minister of Finance of Chile",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142033673"
+        }
+      ],
+      "summary": "",
+      "wikidataId": "Q142033673"
     },
     {
       "aliases": [
@@ -15704,13 +15312,9 @@
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/chile/"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Tom%C3%A1s_Rau"
         }
       ],
-      "summary": "Tomás Andrés Rau Binder (born 18 April 1973) is a Chilean economist, academic, consultant, and researcher of German descent who serves as Minister of Labor and Social Welfare since 11 March 2026 under President José Antonio Kast. Previously he served as director of the Institute of Economics at the Pontifical Catholic University of Chile (PUC).",
+      "summary": "Chilean economist.",
       "wikidataId": "Q137880868"
     },
     {
@@ -15738,13 +15342,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q6153749"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Tulio_Marambio"
         }
       ],
-      "summary": "Tulio Manuel Marambio Marchant (10 April 1911 – 29 April 1999) was a Chilean military officer and academic. He served as Minister of Defense during the administration of President Eduardo Frei Montalva from 1968 to 1969.",
+      "summary": "Chilean military personnel.",
       "wikidataId": "Q6153749"
     },
     {
@@ -15913,13 +15513,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q6165773"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/V%C3%ADctor_Vicente_Robles"
         }
       ],
-      "summary": "Víctor Vicente Robles Valenzuela (20 July 1879 – ?) was a Chilean lawyer, diplomat, and Radical Party politician. He served four consecutive terms in the Chamber of Deputies of Chile between 1909 and 1921 and later held diplomatic appointments in East Asia.",
+      "summary": "Chilean politician (1879-1961).",
       "wikidataId": "Q6165773"
     },
     {
@@ -16125,6 +15721,93 @@
       "wikidataId": "Q6169262"
     },
     {
+      "aliases": [
+        "Abdoulaye Bio Tchane",
+        "Abdoulaye Bio-Tchané"
+      ],
+      "countryCode": "CHL",
+      "fullName": "Abdoulaye Bio Tchané",
+      "id": "abdoulaye-bio-tchane",
+      "party": "Republican Bloc",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Richard_Odjrado_et_le_ministre_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "junior_minister"
+          ],
+          "endDate": null,
+          "id": "abdoulaye-bio-tchane-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2016-04-07",
+          "title": "Minister of State in Charge of Development and Coordination of Government Action"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "countryCode": "BEN",
+          "endDate": "2026-01-01",
+          "id": "abdoulaye-bio-tchane-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2023-01-08",
+          "title": "Deputy"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2002-01-01",
+          "id": "abdoulaye-bio-tchane-p3",
+          "ministry": "Ministry of Finance of Chile",
+          "portfolio": "finance",
+          "startDate": "1998-05-01",
+          "title": "Minister of Finance of Chile"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "countryCode": "BEN",
+          "endDate": null,
+          "id": "abdoulaye-bio-tchane-p4",
+          "ministry": "Ministry of Planning and Development",
+          "portfolio": null,
+          "startDate": "2016-04-07",
+          "title": "Minister of Planning and Development"
+        },
+        {
+          "categories": [
+            "junior_minister"
+          ],
+          "countryCode": "BEN",
+          "endDate": null,
+          "id": "abdoulaye-bio-tchane-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2016-04-07",
+          "title": "Minister of State for Development and Coordination of Government Action"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q2821361"
+        },
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/benin/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Abdoulaye_Bio_Tchan%C3%A9"
+        }
+      ],
+      "summary": "Abdoulaye Bio Tchané (born November 1952) is a Beninese economist and politician.",
+      "wikidataId": "Q2821361"
+    },
+    {
       "aliases": [],
       "countryCode": "CHL",
       "fullName": "Arturo Maschke",
@@ -16160,13 +15843,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5707356"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Arturo_Maschke"
         }
       ],
-      "summary": "Arturo Maschke Tornero (18 January 1902 – 4 November 2001) was a Chilean politician who served as a minister.",
+      "summary": "Chilean lawyer and economist (1902-2001).",
       "wikidataId": "Q5707356"
     },
     {
@@ -16262,13 +15941,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q2939398"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Carlos_Matus_(politician)"
         }
       ],
-      "summary": "Carlos Tulio Matus Romo (Santiago, 19 November 1931 – Caracas, 21 December 1998) was a Chilean economist and socialist politician. He served as Minister of Economy and later as President of the Central Bank of Chile during the government of President Salvador Allende.",
+      "summary": "Chilean economist (1931-1998).",
       "wikidataId": "Q2939398"
     },
     {
@@ -16307,13 +15982,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5819221"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Eduardo_Figueroa_Geisse"
         }
       ],
-      "summary": "Eduardo Figueroa Geisse (12 February 1916 – 2 December 2000) was a Chilean engineer, economist, businessman, and consultant. He served as Minister of Finance under President Jorge Alessandri and as president of the Central Bank of his country for a two-year period between 1959 and 1961.",
+      "summary": "Chilean economist.",
       "wikidataId": "Q5819221"
     },
     {
@@ -16378,13 +16049,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5833678"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Enrique_Oyarz%C3%BAn"
         }
       ],
-      "summary": "Enrique Oyarzún Mondaca (born 20 June 1860 – 19 August 1849) was a Chilean politician, lawyer and teacher of Spanish language who served as President of the Senate of Chile.",
+      "summary": "Chilean politician.",
       "wikidataId": "Q5833678"
     },
     {
@@ -16423,13 +16090,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5833797"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Enrique_Seguel"
         }
       ],
-      "summary": "Pedro Enrique Seguel Morel (born 22 August 1938) is a Chilean military officer and economist. He served as Undersecretary and Minister of Finance during the military dictatorship of General Augusto Pinochet, and as president of the Central Bank of Chile from 1985 to 1989.",
+      "summary": "Chilean businessperson.",
       "wikidataId": "Q5833797"
     },
     {
@@ -16519,7 +16182,7 @@
           "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_De_Gregorio"
         }
       ],
-      "summary": "José De Gregorio Rebeco (born August 17, 1959) is a Chilean economist, academic, researcher, consultant and politician. He has been the Governor of the Central Bank of Chile, Minister of the Economy, Mining and Energy during the administration of Ricardo Lagos and is currently the Dean of the School of Economics and Business of the Universidad de Chile.",
+      "summary": "José De Gregorio Rebeco (born August 17, 1959) is a Chilean economist, academic, researcher, consultant and politician. He has been the Governor of the Central Bank of Chile, Minister of the Economy, Mining and Energy during the administration of Ricardo Lagos and served for eight years as dean of the Faculty of Economics and Business at the University of Chile.",
       "wikidataId": "Q9014921"
     },
     {
@@ -16558,13 +16221,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5983835"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Luis_Mackenna_Shiell"
         }
       ],
-      "summary": "Luis Mackenna Shiell (Santiago, 10 September 1916 – Santiago, 8 May 2001) was a Chilean lawyer, businessman, and politician. He served as a minister during the administration of Jorge Alessandri, as well as president of the Central Bank of Chile.",
+      "summary": "Chilean businessperson.",
       "wikidataId": "Q5983835"
     },
     {
@@ -16603,13 +16262,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q41421135"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Pablo_Baraona"
         }
       ],
-      "summary": "Pablo Antonio Baraona Urzúa (22 June 1935 – 28 September 2017) was a Chilean economist and politician, regarded as one of the main promoters of the free market model implemented during the military regime of General Augusto Pinochet. He served as Minister of Economy (1976–1978) and Minister of Mining (1988–1989).",
+      "summary": "Chilean economist.",
       "wikidataId": "Q41421135"
     },
     {
@@ -16699,7 +16354,7 @@
           "url": "https://en.wikipedia.org/wiki/Sergio_Badiola"
         }
       ],
-      "summary": "Sergio Osvaldo Badiola Broberg (25 August 1930 – 9 March 2021) was a Chilean army general and government official. He also served as Minister Secretary-General of Government and Intendant of the Santiago Metropolitan Region during the military regime of Augusto Pinochet.",
+      "summary": "Sergio Badiola (25 August 1930 – 9 March 2021) was a Chilean Army general. He served as minister secretary-general of government of Chile.",
       "wikidataId": "Q125448503"
     },
     {
@@ -16738,13 +16393,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q6125689"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Sergio_de_la_Cuadra"
         }
       ],
-      "summary": "Sergio de la Cuadra Fabres (5 January 1942 – 5 October 2021) was a Chilean economist and politician, a member of the Independent Democratic Union (UDI). He served as President of the Central Bank of Chile and as Minister of Finance during the military dictatorship of General Augusto Pinochet.",
+      "summary": "Chilean economist (1942–2021).",
       "wikidataId": "Q6125689"
     },
     {
@@ -16775,50 +16426,6 @@
       ],
       "summary": "",
       "wikidataId": null
-    },
-    {
-      "aliases": [],
-      "countryCode": "CHL",
-      "fullName": "Paula Narváez",
-      "id": "paula-narvaez",
-      "party": "Socialist Party of Chile",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Paula_Narv%C3%A1ez_oficial.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": null,
-          "id": "paula-narvaez-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2022-06-08",
-          "title": "Permanent Representative of Chile to the United Nations"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2018-03-11",
-          "id": "paula-narvaez-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2016-11-18",
-          "title": "Minister Secretary General of Government of Chile"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q27885412"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Paula_Narv%C3%A1ez"
-        }
-      ],
-      "summary": "Paula Narváez Ojeda (born 22 May 1972) is a Chilean politician and psychologist who is the United Nations Population Fund (UNFPA) Regional Director for Latin American and the Caribbean. She was Chile ambassador to the United Nations under President Gabriel Boric.",
-      "wikidataId": "Q27885412"
     },
     {
       "aliases": [],
@@ -16962,13 +16569,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5664137"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Alcib%C3%ADades_Rold%C3%A1n"
         }
       ],
-      "summary": "Alcibíades Roldán Álvarez (1859 – 20 June 1947) was a Chilean lawyer and politician who served as a deputy and later in ministerial posts in the early 20th-century.",
+      "summary": "Chilean politician and lawyer (1859-1947).",
       "wikidataId": "Q5664137"
     },
     {
@@ -17008,13 +16611,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5406435"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Alfonso_Vargas"
         }
       ],
-      "summary": "Alfonso Vargas Lyng (born 16 December 1951) is a Chilean politician who served as deputy from 1994 to 2010. He also was undersecretary under Sebastián Piñera's second government.",
+      "summary": "Chilean politician.",
       "wikidataId": "Q5406435"
     },
     {
@@ -17126,13 +16725,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5667996"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Alfredo_Rosende"
         }
       ],
-      "summary": "Carlos Alfredo Rosende Verdugo (30 December 1898 – January 1951) was a Chilean lawyer, agriculturist, diplomat and Radical Party politician who served three consecutive terms as a member of the Chamber of Deputies and held office as Minister of the Interior and Ambassador to Italy.",
+      "summary": "Chilean politician.",
       "wikidataId": "Q5667996"
     },
     {
@@ -17307,8 +16902,21 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "DEU",
           "endDate": null,
           "id": "arturo-olavarria-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "German Minister of State",
+          "undated": true
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "arturo-olavarria-p3",
           "ministry": "Ministry of the Interior of Chile",
           "portfolio": "home_affairs",
           "startDate": null,
@@ -17320,13 +16928,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5707386"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Arturo_Olavarr%C3%ADa_Bravo"
         }
       ],
-      "summary": "Arturo Olavarría Bravo (2 April 1900 – 12 January 1977) was a Chilean lawyer and politician, a member of the Radical Party. He served as a deputy and as a minister of State during the governments of Presidents Pedro Aguirre Cerda and Carlos Ibáñez del Campo.",
+      "summary": "Chilean politician (1900–1977).",
       "wikidataId": "Q5707386"
     },
     {
@@ -17524,13 +17128,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5788607"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Cornelio_Saavedra_Montt"
         }
       ],
-      "summary": "Cornelio Saavedra Montt (20 May 1884 – 24 March 1946) was a Chilean politician who served as a minister. Alongside his parliamentary career, Saavedra held several cabinet positions.",
+      "summary": "Chilean politician.",
       "wikidataId": "Q5788607"
     },
     {
@@ -17649,6 +17249,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "CMR",
           "endDate": null,
           "id": "eduardo-frei-montalva-p3",
           "ministry": null,
@@ -18214,13 +17815,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5925379"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Jaime_Su%C3%A1rez_Bastidas"
         }
       ],
-      "summary": "Jaime León Suárez Bastidas (23 August 1931 – 28 October 1993) was a Chilean lawyer, sociologist and socialist politician. He served as Minister Secretary General of Government and Minister of the Interior during the presidency of Salvador Allende (1970–1973).",
+      "summary": "Chilean politician.",
       "wikidataId": "Q5925379"
     },
     {
@@ -18538,13 +18135,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5955630"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Julio_Pereira_Larra%C3%ADn"
         }
       ],
-      "summary": "Julio Luis Pereira Larraín (Santiago, 11 September 1907 – Santiago, 28 January 1978) was a Chilean lawyer, businessman and conservative politician. He served as Deputy (1933–1949), Senator (1949–1957), and Minister of National Defense (1961–1963) under President Jorge Alessandri Rodríguez.",
+      "summary": "Chilean politician (1907-1978).",
       "wikidataId": "Q5955630"
     },
     {
@@ -18586,13 +18179,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5957056"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Juvenal_Hern%C3%A1ndez"
         }
       ],
-      "summary": "Juvenal Hernández Jaque (6 September 1899 – 24 April 1979) was a Chilean lawyer, academic, diplomat and politician. He served as rector of the University of Chile from 1932 to 1953, minister of national defense on two occasions, ambassador of Chile to Venezuela between 1959 and 1963, and deputy during the XXXVI Legislative Period of the National Congress of Chile.",
+      "summary": "Chilean lawyer.",
       "wikidataId": "Q5957056"
     },
     {
@@ -18644,13 +18233,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q16590160"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Leonardo_Guzm%C3%A1n_Cort%C3%A9s"
         }
       ],
-      "summary": "Leonardo Guzmán Cortés (6 February 1890 – 6 May 1971) was a Chilean physician and radical politician. He served as a member of the Chamber of Deputies, a Senator, and as Minister of Education and Minister of the Interior.",
+      "summary": "Chilean politician (1890-1971).",
       "wikidataId": "Q16590160"
     },
     {
@@ -18704,13 +18289,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5984614"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Luis_%C3%81lamos_Barros"
         }
       ],
-      "summary": "Luis Álamos Barros (8 February 1893 – 6 January 1960) was a Chilean lawyer and politician of the Radical Party. He served as senator for the Seventh Provincial Grouping of Ñuble and Concepción during the 1933–1937 legislative period and held several ministerial offices during the administrations of Arturo Alessandri Palma, Juan Antonio Ríos and interim governments.",
+      "summary": "Chilean politician.",
       "wikidataId": "Q5984614"
     },
     {
@@ -19106,7 +18687,7 @@
           "url": "https://en.wikipedia.org/wiki/Maya_Fern%C3%A1ndez"
         }
       ],
-      "summary": "Maya Alejandra Fernández Allende (born 27 September 1971) is a Chilean biologist, veterinarian and politician, a member of the Socialist Party of Chile (PS) who served as Minister of National Defense of Chile between 2022 and 2025. Since March 2018, she has served as a deputy of the Republic, representing the 10th district, Metropolitan Region.",
+      "summary": "Maya Alejandra Fernández Allende (born 27 September 1971) is a Chilean biologist, veterinarian, politician, and a member of the Socialist Party of Chile (PS) who served as Minister of National Defense of Chile between 2022 and 2025. She has served as a deputy of the Republic, representing the 10th district, Metropolitan Region, since March 2018.",
       "wikidataId": "Q5818156"
     },
     {
@@ -19353,13 +18934,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q22680034"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Rolando_Merino_Reyes"
         }
       ],
-      "summary": "Rolando Merino Reyes (3 April 1898 – 1957) was a Chilean lawyer, academic and politician. He served as Minister of the Interior from 6 to 13 June 1932 during the first Government Junta of the Socialist Republic of Chile, and subsequently as a member of the second Socialist Government Junta between 13 and 16 June 1932.",
+      "summary": "Chilean lawyer and professor (1898-1957).",
       "wikidataId": "Q22680034"
     },
     {
@@ -19399,13 +18976,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q6121195"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Santiago_Wilson"
         }
       ],
-      "summary": "Santiago Wilson Hernández (10 April 1898 – 25 January 1978) was a Chilean politician who served as Minister of Lands and Colonization, Minister of Agriculture, Minister of Justice, Minister of Social Welfare, and Minister of Economy, across two non-consecutive terms.",
+      "summary": "Chilean lawyer (1898-1978).",
       "wikidataId": "Q6121195"
     },
     {
@@ -19707,13 +19280,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5791602"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Cristi%C3%A1n_Labb%C3%A9_Galilea"
         }
       ],
-      "summary": "Cristián Labbé Galilea (born 6 March 1948) is a Chilean retired army officer, academic, and politician. He served as the mayor of Providencia, a commune of Santiago, from 1996 to 2012.",
+      "summary": "Chilean politician.",
       "wikidataId": "Q5791602"
     },
     {
@@ -21082,6 +20651,10 @@
       "officialId": "eduardo-frei-ruiz-tagle",
       "purpose": "Visit to China",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Chile%E2%80%93China_relations"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -23398,6 +22971,10 @@
       "purpose": "Attended Community of Latin American and Caribbean States (CELAC) Foreign Ministers Meeting",
       "sources": [
         {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Chile%E2%80%93China_relations"
+        },
+        {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
@@ -23801,6 +23378,62 @@
       "type": "other"
     },
     {
+      "datePrecision": "year",
+      "destination": {
+        "city": "Madrid",
+        "coordinates": [
+          -3.703333333,
+          40.416944444
+        ],
+        "countryCode": "ESP",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2026-12-31",
+      "engagements": [],
+      "eventName": null,
+      "id": "jose-antonio-kast--2026-01-01--ESP",
+      "officialId": "jose-antonio-kast",
+      "purpose": "Visit to Spain",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Chile%E2%80%93Spain_relations"
+        }
+      ],
+      "startDate": "2026-01-01",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "year",
+      "destination": {
+        "city": "Tokyo",
+        "coordinates": [
+          139.6917,
+          35.6895
+        ],
+        "countryCode": "JPN",
+        "precision": "country",
+        "region": "Asia"
+      },
+      "endDate": "2026-12-31",
+      "engagements": [],
+      "eventName": null,
+      "id": "jose-antonio-kast--2026-01-01--JPN",
+      "officialId": "jose-antonio-kast",
+      "purpose": "Visit to Japan",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Chile%E2%80%93Japan_relations"
+        }
+      ],
+      "startDate": "2026-01-01",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
       "datePrecision": "day",
       "destination": {
         "city": "New York City",
@@ -23830,6 +23463,34 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Vatican City",
+        "coordinates": [
+          12.453,
+          41.904
+        ],
+        "countryCode": "VAT",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2026-11-04",
+      "engagements": [],
+      "eventName": null,
+      "id": "jose-antonio-kast--2026-11-04--VAT",
+      "officialId": "jose-antonio-kast",
+      "purpose": "Visit to Vatican City",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_Holy_See_under_Pope_Leo_XIV"
+        }
+      ],
+      "startDate": "2026-11-04",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Shenzhen",
         "coordinates": [
           114.054444444,
@@ -23851,7 +23512,7 @@
         }
       ],
       "startDate": "2026-11-18",
-      "statusHint": "planned",
+      "statusHint": null,
       "type": "summit"
     },
     {
@@ -26752,8 +26413,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -27501,7 +27162,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Michelle_Bachelet"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Carl_XVI_Gustaf"
         },
         {
           "label": "COLT dataset",
@@ -28425,7 +28086,7 @@
       "eventName": null,
       "id": "michelle-bachelet--2017-11-16--VNM",
       "officialId": "michelle-bachelet",
-      "purpose": "Four-day visit to attend the 2006 APEC Summit.",
+      "purpose": "Four-day visit to attend the 2017 APEC Summit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -28455,7 +28116,7 @@
       "eventName": null,
       "id": "michelle-bachelet--2018-01-07--CUB",
       "officialId": "michelle-bachelet",
-      "purpose": "Two-day official visit, the penultimate trip abroad of her presidency.",
+      "purpose": "Official visit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -28475,23 +28136,26 @@
       "destination": {
         "city": "Tokyo",
         "coordinates": [
-          139.6917,
-          35.6895
+          139.691666666,
+          35.689444444
         ],
         "countryCode": "JPN",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2018-02-26",
       "engagements": [
-        "Met Prime Minister Abe Shinzo",
-        "Signed agreements"
+        "Held a summit meeting with Prime Minister Shinzo Abe, attended a signing ceremony for bilateral cooperation memoranda, and attended a dinner banquet hosted in her honour.",
+        "She also made a state call on Emperor Akihito and visited Nagasaki."
       ],
       "eventName": null,
       "id": "michelle-bachelet--2018-02-22--JPN",
       "officialId": "michelle-bachelet",
-      "purpose": "Visit to Japan",
+      "purpose": "Official working visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Michelle_Bachelet"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -28499,7 +28163,7 @@
       ],
       "startDate": "2018-02-22",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -29521,6 +29185,10 @@
       "officialId": "patricio-aylwin",
       "purpose": "Visit to China",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Chile%E2%80%93China_relations"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -33612,6 +33280,10 @@
       "officialId": "sebastian-pinera",
       "purpose": "Visit to China",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Chile%E2%80%93China_relations"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"

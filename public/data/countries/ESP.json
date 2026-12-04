@@ -74,9 +74,9 @@
     {
       "aliases": [
         "El Caudillo",
-        "Francisco Franco Bahamonde",
         "Francisco Franco y Bahamonde",
         "Francisco Paulino Hermenegildo Teodulo Franco y Bahamonde",
+        "Francisco Paulino Hermenegildo Teódulo Franco y Bahamonde Salgado Pardo de Andrade",
         "Franco",
         "General Franco",
         "Generalisimo",
@@ -172,6 +172,212 @@
       ],
       "summary": "Carmen Geannina Dinarte Romero (born October 19, 1982) is a Costa Rican politician who served as the minister of the Presidency of Costa Rica from 2020 to 2022. A member of the Citizens' Action Party, she served as vice minister of SMEs and Entrepreneurship between 2014 and 2017 and as minister of Economy, Industry and Commerce between 2017 and 2018 in the Solís Rivera administration, and as minister of Labor and Social Security in the Alvarado Quesada administration from 2018 to 2020.",
       "wikidataId": "Q104720906"
+    },
+    {
+      "aliases": [],
+      "countryCode": "ESP",
+      "fullName": "Adolfo Artalejo Campos",
+      "id": "adolfo-artalejo-campos",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": "1965-11-30",
+          "id": "adolfo-artalejo-campos-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1965-11-17",
+          "title": "Governor General of the Sahara Province"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141882865"
+        }
+      ],
+      "summary": "",
+      "wikidataId": "Q141882865"
+    },
+    {
+      "aliases": [],
+      "countryCode": "ESP",
+      "fullName": "Ángel Enríquez Larrondo",
+      "id": "angel-enriquez-larrondo",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": "1967-01-27",
+          "id": "angel-enriquez-larrondo-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1965-12-09",
+          "title": "Governor General of the Sahara Province"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q117600965"
+        }
+      ],
+      "summary": "",
+      "wikidataId": "Q117600965"
+    },
+    {
+      "aliases": [
+        "Dwight Davis",
+        "Dwight F. Davis",
+        "Dwight Filley Davis",
+        "Hon. Dwight Filley Davis"
+      ],
+      "countryCode": "ESP",
+      "fullName": "Dwight Filley Davis Sr.",
+      "id": "dwight-filley-davis-sr",
+      "party": "Republican Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dwight_Davis%2C_Bain_bw_photo_portrait.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": null,
+          "id": "dwight-filley-davis-sr-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Governor-General of the Philippines",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q53403"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dwight_F._Davis"
+        }
+      ],
+      "summary": "Dwight Filley Davis Sr. (July 5, 1879 – November 28, 1945) was an American tennis player and politician.",
+      "wikidataId": "Q53403"
+    },
+    {
+      "aliases": [],
+      "countryCode": "ESP",
+      "fullName": "Eugene Allen Gilmore",
+      "id": "eugene-allen-gilmore",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eugene_Allen_Gilmore_in_%22The_badger%22_(1916).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": null,
+          "id": "eugene-allen-gilmore-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Governor-General of the Philippines",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q343576"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Eugene_Allen_Gilmore"
+        }
+      ],
+      "summary": "Eugene Allen Gilmore (July 4, 1871 – November 4, 1953) was Vice Governor-General of the Philippine Islands from 1922 to 1929, serving twice as acting Governor-General of the Philippines in 1927 and again in 1929. He also held positions as the Dean of the College of Law at the University of Iowa from 1930 to 1934, the twelfth President of the University of Iowa from 1934 to 1940, and the law dean at the University of Pittsburgh School of Law from 1940 to 1942.",
+      "wikidataId": "Q343576"
+    },
+    {
+      "aliases": [
+        "Federico Gomez de Salazar y Nieto"
+      ],
+      "countryCode": "ESP",
+      "fullName": "Federico Gómez de Salazar y Nieto",
+      "id": "federico-gomez-de-salazar-y-nieto",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sahara_Occidental_Federico_Gomez_de_Salazar-kHUH--1240x698%40abc.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": "1976-02-06",
+          "id": "federico-gomez-de-salazar-y-nieto-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1974-05-31",
+          "title": "Governor General of the Sahara Province"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1400489"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Federico_G%C3%B3mez_de_Salazar"
+        }
+      ],
+      "summary": "Federico Gómez de Salazar y Nieto (September 29, 1912 – January 24, 2006) was a Spanish military officer who fought for the Nationalist faction in the Spanish Civil War. He was Governor-General of Spanish Sahara when Morocco organized the Green March in 1975, and chaired the Supreme Council of Military Justice which tried the Spanish Armed Forces personnel who participated in the 1981 coup attempt.",
+      "wikidataId": "Q1400489"
+    },
+    {
+      "aliases": [
+        "H. C. Hoover",
+        "H. Hoover",
+        "Herbert C. Hoover",
+        "Herbert Clark Hoover",
+        "President Hoover"
+      ],
+      "countryCode": "ESP",
+      "fullName": "Herbert Hoover",
+      "id": "herbert-c-hoover",
+      "party": "Republican Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/President_Hoover_portrait.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": null,
+          "id": "herbert-c-hoover-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Governor-General of the Philippines",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q35236"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Herbert_Hoover"
+        }
+      ],
+      "summary": "Herbert Clark Hoover (August 10, 1874 – October 20, 1964) was the 31st president of the United States from 1929 to 1933. A member of the Republican Party, his presidency was dominated by the Great Depression, and his ineffectual response to the growing economic crisis made him widely unpopular.",
+      "wikidataId": "Q35236"
     },
     {
       "aliases": [
@@ -408,11 +614,62 @@
           "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Aznar"
         }
       ],
-      "summary": "José María Aznar López is a Spanish politician who was the prime minister of Spain from 1996 to 2004. He led the People's Party (PP), the dominant centre-right political party in Spain.",
+      "summary": "José María Aznar López is a Spanish politician who served as Prime Minister of Spain from 1996 to 2004. He led the People's Party (PP), the dominant centre-right political party in Spain.",
       "wikidataId": "Q55637"
     },
     {
       "aliases": [
+        "Paul Vories McNutt",
+        "Paul Vories Mcnutt"
+      ],
+      "countryCode": "ESP",
+      "fullName": "Paul V. McNutt",
+      "id": "paul-v-mcnutt",
+      "party": "Democratic Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul_V_McNutt_Oct_1941.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": null,
+          "id": "paul-v-mcnutt-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Governor-General of the Philippines",
+          "undated": true
+        },
+        {
+          "categories": [
+            "diplomat"
+          ],
+          "countryCode": "USA",
+          "endDate": null,
+          "id": "paul-v-mcnutt-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "High Commissioner to the Philippines",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q887892"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Paul_V._McNutt"
+        }
+      ],
+      "summary": "Paul Vories McNutt (July 19, 1891 – March 24, 1955) was an American diplomat and politician who served as the 34th governor of Indiana, high commissioner to the Philippines, administrator of the Federal Security Agency, chairman of the War Manpower Commission and ambassador to the Philippines.",
+      "wikidataId": "Q887892"
+    },
+    {
+      "aliases": [
+        "Pedro Sánchez Castejón",
         "Pedro Sánchez Pérez-Castejón"
       ],
       "countryCode": "ESP",
@@ -440,7 +697,7 @@
           "id": "pedro-sanchez-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
+          "startDate": "2022-11-25",
           "title": "President of the Govt."
         },
         {
@@ -500,10 +757,21 @@
         },
         {
           "categories": [
+            "party_leader"
+          ],
+          "endDate": "2018-06-02",
+          "id": "pedro-sanchez-p8",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2017-06-18",
+          "title": "Leader of the Opposition"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": "2016-10-29",
-          "id": "pedro-sanchez-p8",
+          "id": "pedro-sanchez-p9",
           "ministry": null,
           "portfolio": null,
           "startDate": "2016-07-18",
@@ -511,10 +779,21 @@
         },
         {
           "categories": [
+            "party_leader"
+          ],
+          "endDate": "2016-10-01",
+          "id": "pedro-sanchez-p10",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2014-07-26",
+          "title": "Leader of the Opposition"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": "2016-07-19",
-          "id": "pedro-sanchez-p9",
+          "id": "pedro-sanchez-p11",
           "ministry": null,
           "portfolio": null,
           "startDate": "2016-01-12",
@@ -525,7 +804,7 @@
             "legislator"
           ],
           "endDate": "2016-01-13",
-          "id": "pedro-sanchez-p10",
+          "id": "pedro-sanchez-p12",
           "ministry": null,
           "portfolio": null,
           "startDate": "2013-01-15",
@@ -536,7 +815,7 @@
             "legislator"
           ],
           "endDate": "2011-09-27",
-          "id": "pedro-sanchez-p11",
+          "id": "pedro-sanchez-p13",
           "ministry": null,
           "portfolio": null,
           "startDate": "2009-09-15",
@@ -547,7 +826,7 @@
             "senior_official"
           ],
           "endDate": "2009-09-15",
-          "id": "pedro-sanchez-p12",
+          "id": "pedro-sanchez-p14",
           "ministry": null,
           "portfolio": null,
           "startDate": "2004-05-31",
@@ -568,8 +847,142 @@
           "url": "https://en.wikipedia.org/wiki/Pedro_S%C3%A1nchez"
         }
       ],
-      "summary": "Pedro Sánchez Pérez-Castejón is a Spanish politician who has been the prime minister of Spain since 2018. A member of the Spanish Socialist Workers' Party (PSOE), he is also Secretary-General of the party since 2017, having previously held that office from 2014 to 2016, and is the ninth president of Socialist International since 2022.",
+      "summary": "Pedro Sánchez Pérez-Castejón is a Spanish politician who has been the prime minister of Spain since 2018. A member of the Spanish Socialist Workers' Party (PSOE), he also served as Secretary-General of the party from 2017 to 2026, having previously held that office from 2014 to 2016, and is the ninth president of the Socialist International from 2022 to 2026.",
       "wikidataId": "Q6070218"
+    },
+    {
+      "aliases": [],
+      "countryCode": "ESP",
+      "fullName": "Shigenori Kuroda",
+      "id": "shigenori-kuroda",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E9%BB%92%E7%94%B0_%E9%87%8D%E5%BE%B3.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": null,
+          "id": "shigenori-kuroda-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Governor-General of the Philippines",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q5307583"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Shigenori_Kuroda"
+        }
+      ],
+      "summary": "Shigenori Kuroda was a Japanese lieutenant general of the Imperial Japanese Army and the Japanese Governor-General of the Philippines during World War II.",
+      "wikidataId": "Q5307583"
+    },
+    {
+      "aliases": [],
+      "countryCode": "ESP",
+      "fullName": "Shizuichi Tanaka",
+      "id": "shizuichi-tanaka",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tanaka_Shizuichi.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": null,
+          "id": "shizuichi-tanaka-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Governor-General of the Philippines",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q952763"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Shizuichi_Tanaka"
+        }
+      ],
+      "summary": "Shizuichi Tanaka was a general in the Imperial Japanese Army and Japanese Military Governor of the Philippines during World War II.",
+      "wikidataId": "Q952763"
+    },
+    {
+      "aliases": [
+        "Yamashita Tomoyuki"
+      ],
+      "countryCode": "ESP",
+      "fullName": "Tomoyuki Yamashita",
+      "id": "tomoyuki-yamashita",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Yamashita_Tomoyuki.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": "1945-09-02",
+          "id": "tomoyuki-yamashita-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1944-09-26",
+          "title": "Governor-General of the Philippines"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q254004"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tomoyuki_Yamashita"
+        }
+      ],
+      "summary": "Tomoyuki Yamashita was a general in the Imperial Japanese Army during World War II. Yamashita led Japanese forces during the invasion of Malaya and Battle of Singapore. His conquest of Malaya and Singapore in 70 days earned him the sobriquet \"The Tiger of Malaya\".",
+      "wikidataId": "Q254004"
+    },
+    {
+      "aliases": [
+        "Alejandro Sanchez Garcia"
+      ],
+      "countryCode": "ESP",
+      "fullName": "Alejandro Sánchez García",
+      "id": "alejandro-sanchez-garcia",
+      "party": "People's Party",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2012-10-16",
+          "id": "alejandro-sanchez-garcia-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2011-07-12",
+          "title": "Vice president of the provincial council of cadiz"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q5665534"
+        }
+      ],
+      "summary": "Spanish politician.",
+      "wikidataId": "Q5665534"
     },
     {
       "aliases": [],
@@ -702,7 +1115,7 @@
           "url": "https://en.wikipedia.org/wiki/Carlos_Cuerpo"
         }
       ],
-      "summary": "Carlos Cuerpo Caballero (born 26 September 1980) is a Spanish economist and politician who has been serving as minister of Economy, Trade and Enterprise in the government of Pedro Sánchez since 2023. He succeeded Nadia Calviño after she was elected as president of the European Investment Bank.",
+      "summary": "Carlos Cuerpo Caballero (born 26 September 1980) is a Spanish economist and politician who has been serving as minister of Economy, Trade and Enterprise in the government of Pedro Sánchez since 2023, succeeding Nadia Calviño after she was elected as president of the European Investment Bank; and as acting Minister of Transport since November 2026 following the resignation of Óscar Puente. Since 2008, he is a high-ranking civil servant in the High Corps of Spanish State Economists and Trade Experts.",
       "wikidataId": "Q124040442"
     },
     {
@@ -1004,7 +1417,7 @@
           "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Cobo_Cano"
         }
       ],
-      "summary": "José Cobo Cano (born 20 September 1965) is a Spanish Catholic prelate who served as Archbishop of Madrid since 2023. He previously served as auxiliary bishop of the archdiocese.",
+      "summary": "José Cobo Cano (born 20 September 1965) is a Spanish Catholic prelate who has served as Archbishop of Madrid since 2023. He previously served as auxiliary bishop of the archdiocese.",
       "wikidataId": "Q47001634"
     },
     {
@@ -2249,7 +2662,7 @@
           "url": "https://www.wikidata.org/wiki/Q61994544"
         }
       ],
-      "summary": "Lawyer, Spain.",
+      "summary": "",
       "wikidataId": "Q61994544"
     },
     {
@@ -3599,7 +4012,7 @@
           "url": "https://www.wikidata.org/wiki/Q120513728"
         }
       ],
-      "summary": "Politician, Spain.",
+      "summary": "",
       "wikidataId": "Q120513728"
     },
     {
@@ -3986,6 +4399,41 @@
       "wikidataId": "Q13048432"
     },
     {
+      "aliases": [
+        "Augusto Barcia y Trelles"
+      ],
+      "countryCode": "ESP",
+      "fullName": "Augusto Barcia Trelles",
+      "id": "augusto-barcia-trelles",
+      "party": "Reformist Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Augusto_Barcia_Trelles_1936.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1947-01-01",
+          "id": "augusto-barcia-trelles-p1",
+          "ministry": "Ministry of the Treasury of Spain",
+          "portfolio": "finance",
+          "startDate": "1945-08-01",
+          "title": "Minister of the Treasury of Spain"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q769111"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Augusto_Barcia_Trelles"
+        }
+      ],
+      "summary": "Augusto Barcia y Trelles (5 March 1881 – 19 June 1961) was a Spanish politician, several times member of the Congress of Deputies, who served as acting Prime Minister of Spain from 10 May 1936 to 13 May 1936 due to former PM Manuel Azaña being elected as President of the Republic. He was also a lawyer and a Freemason.",
+      "wikidataId": "Q769111"
+    },
+    {
       "aliases": [],
       "countryCode": "ESP",
       "fullName": "Bàrbara Galmés Chicón",
@@ -4242,8 +4690,43 @@
           "url": "https://en.wikipedia.org/wiki/Bibiana_A%C3%ADdo"
         }
       ],
-      "summary": "Bibiana Aído Almagro (born 2 February 1977) is a Spanish politician who served as minister of equality. She became the first person to hold the post on 14 April 2008, at the beginning of José Luis Rodríguez Zapatero's second term as Prime Minister of Spain.",
+      "summary": "Bibiana Aído Almagro (born 2 February 1977) is a Spanish politician and United Nations official who has served as regional director of UN Women for the Americas and the Caribbean since September 2025. A member of the Spanish Socialist Workers' Party (PSOE), she served as Spain's first minister of equality from 2008 to 2010 and as Secretary of State for Equality from 2010 to 2011.",
       "wikidataId": "Q260819"
+    },
+    {
+      "aliases": [
+        "Bingen Zupiria Gorostidi"
+      ],
+      "countryCode": "ESP",
+      "fullName": "Bingen Zupiria",
+      "id": "bingen-zupiria",
+      "party": "Basque Nationalist Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Entrega_de_los_premios_Euskadi_de_Literatura_2017_21_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2024-06-25",
+          "id": "bingen-zupiria-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2016-11-28",
+          "title": "Basque Counsilor for Language and Culture"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q12255259"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bingen_Zupiria"
+        }
+      ],
+      "summary": "Bingen Zupiria (born 1961) is a Spanish politician affiliated with the Basque National Party. As of 25 June 2024, he serves as Minister of Security in the Basque Government led by Imanol Pradales.",
+      "wikidataId": "Q12255259"
     },
     {
       "aliases": [
@@ -4651,7 +5134,7 @@
           "url": "https://www.wikidata.org/wiki/Q20875679"
         }
       ],
-      "summary": "Physician, Spain.",
+      "summary": "",
       "wikidataId": "Q20875679"
     },
     {
@@ -5396,7 +5879,7 @@
           "url": "https://en.wikipedia.org/wiki/Eduardo_Serra_Rexach"
         }
       ],
-      "summary": "Eduardo Serra Rexach is a Spanish politician and businessman, who served as the Minister of Defence from 1996 to 2000 during the government of José María Aznar. He is the only person to have held public office with all three governing parties in democratic Spain, having served in senior roles in the UCD, the Spanish Socialist Workers' Party, and the Partido Popular.",
+      "summary": "Eduardo Serra Rexach is a Spanish politician and businessman who served as the Minister of Defence from 1996 to 2000 during the government of José María Aznar. He is the only person to have held public office with all three governing parties in democratic Spain, having served in senior roles in the UCD, the Spanish Socialist Workers' Party, and the Partido Popular.",
       "wikidataId": "Q11681292"
     },
     {
@@ -5477,10 +5960,10 @@
     },
     {
       "aliases": [
-        "Elma Saiz"
+        "Elma Saiz Delgado"
       ],
       "countryCode": "ESP",
-      "fullName": "Elma Saiz Delgado",
+      "fullName": "Elma Saiz",
       "id": "elma-saiz-delgado",
       "party": "Spanish Socialist Workers' Party",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Elma_Saiz_in_2024_(cropped).jpg?width=160",
@@ -5542,6 +6025,35 @@
       ],
       "summary": "Elma Saiz Delgado is a Spanish politician who is serving as minister of Inclusion, Social Security and Migration since 2023. Before her incumbency, she was Regional Minister of Economy and Finance of Navarre between 2019 and 2023, and a member of the Pamplona City Council.",
       "wikidataId": "Q8775044"
+    },
+    {
+      "aliases": [],
+      "countryCode": "ESP",
+      "fullName": "Eloy Ybáñez Bueno",
+      "id": "eloy-ybanez-bueno",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1982-01-01",
+          "id": "eloy-ybanez-bueno-p1",
+          "ministry": null,
+          "portfolio": "tourism",
+          "startDate": "1981-01-01",
+          "title": "Secretary of State for Tourism"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q5829943"
+        }
+      ],
+      "summary": "Spanish diplomat (born 1930).",
+      "wikidataId": "Q5829943"
     },
     {
       "aliases": [],
@@ -5609,7 +6121,7 @@
           "url": "https://www.wikidata.org/wiki/Q112109703"
         }
       ],
-      "summary": "Politician, Spain.",
+      "summary": "",
       "wikidataId": "Q112109703"
     },
     {
@@ -5726,7 +6238,7 @@
       "countryCode": "ESP",
       "fullName": "Ernest Urtasun",
       "id": "ernest-urtasun",
-      "party": "Catalunya en Comú",
+      "party": "Comuns",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ernest_Urtasun_2023_(cropped).jpg?width=160",
       "positions": [
         {
@@ -5901,7 +6413,7 @@
           "url": "https://www.wikidata.org/wiki/Q106907752"
         }
       ],
-      "summary": "Professor, Spain.",
+      "summary": "",
       "wikidataId": "Q106907752"
     },
     {
@@ -6090,7 +6602,7 @@
           "url": "https://en.wikipedia.org/wiki/Felipe_D%C3%ADaz_Sandino"
         }
       ],
-      "summary": "Felipe Díaz Sandino (1891–1960) was a Spanish aviator and Air Force Officer from Catalonia who fought in the Spanish Civil War. He supported the Republic during the Army Coup attempt in July 1936, and was Minister of Defense of Catalonia between July and December 1936.",
+      "summary": "Felipe Díaz Sandino (25 September 1892–1957) was a Spanish aviator and Air Force Officer from Catalonia who fought in the Spanish Civil War. He supported the Republic during the Army Coup attempt in July 1936.",
       "wikidataId": "Q4891567"
     },
     {
@@ -6248,76 +6760,6 @@
       ],
       "summary": "",
       "wikidataId": "Q65205029"
-    },
-    {
-      "aliases": [
-        "Fernando Grande Marlasca",
-        "Fernando Grande Marlaska",
-        "Fernando Grande-Marlaska Gomez"
-      ],
-      "countryCode": "ESP",
-      "fullName": "Fernando Grande-Marlaska",
-      "id": "fernando-grande-marlaska",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fernando_Grande-Marlaska_2023_(cropped).jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "fernando-grande-marlaska-p1",
-          "ministry": "Ministry of Home Affairs",
-          "portfolio": "home_affairs",
-          "startDate": null,
-          "title": "Minister of Home Affairs"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "fernando-grande-marlaska-p2",
-          "ministry": "Ministry of the Interior of Spain",
-          "portfolio": "home_affairs",
-          "startDate": "2018-06-07",
-          "title": "Minister of the Interior of Spain"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2020-02-21",
-          "id": "fernando-grande-marlaska-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2019-12-03",
-          "title": "Member of the Congress of Deputies"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2019-09-24",
-          "id": "fernando-grande-marlaska-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2019-05-16",
-          "title": "Member of the Congress of Deputies"
-        }
-      ],
-      "sources": [
-        {
-          "label": "CIA World Leaders",
-          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/spain/"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Fernando_Grande-Marlaska"
-        }
-      ],
-      "summary": "Fernando Grande-Marlaska Gómez is a Spanish judge and politician who has served as minister of the Interior since June 2018. An independent politician close to the Spanish Socialist Workers' Party, he was a Member of the Congress of Deputies from 2019 to 2020, and briefly from August to December 2023, representing Cádiz.",
-      "wikidataId": "Q6746375"
     },
     {
       "aliases": [],
@@ -6542,6 +6984,39 @@
           "portfolio": null,
           "startDate": "2007-07-09",
           "title": "Counselor of Tourism of the Government of the Balearic Islands"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2007-04-02",
+          "id": "francesc-buils-huguet-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2004-02-05",
+          "title": "Insular Councilor for the Presidency"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2004-02-05",
+          "id": "francesc-buils-huguet-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2003-07-23",
+          "title": "Island Director of Public Administration"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2003-07-23",
+          "id": "francesc-buils-huguet-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2001-10-01",
+          "title": "Insular director of Environment"
         }
       ],
       "sources": [
@@ -6928,6 +7403,37 @@
     },
     {
       "aliases": [
+        "Ibone Bengoetxea Otaolea"
+      ],
+      "countryCode": "ESP",
+      "fullName": "Ibone Bengoetxea",
+      "id": "ibone-bengoetxea",
+      "party": "Basque Nationalist Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ibone_Bengoetxea_2024.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "ibone-bengoetxea-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2024-06-25",
+          "title": "Basque Counsilor for Language and Culture"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q126872293"
+        }
+      ],
+      "summary": "Spanish psychologist, cultural manager and politician.",
+      "wikidataId": "Q126872293"
+    },
+    {
+      "aliases": [
         "Ildefonso Castro López"
       ],
       "countryCode": "ESP",
@@ -7232,48 +7738,8 @@
           "url": "https://en.wikipedia.org/wiki/Irene_Montero"
         }
       ],
-      "summary": "Irene María Montero Gil is a Spanish politician, member of the Podemos party. She most recently served as the Minister of Equality of Spain from 13 January 2020 to 20 November 2023.",
+      "summary": "Irene María Montero Gil is a Spanish politician, member of the Podemos party. She was the Minister of Equality of Spain from 13 January 2020 to 20 November 2023.",
       "wikidataId": "Q21706297"
-    },
-    {
-      "aliases": [],
-      "countryCode": "ESP",
-      "fullName": "Isabel Castro Fernández",
-      "id": "isabel-castro-fernandez",
-      "party": "Socialist Party of the Balearic Islands",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Isabel_Castro_Fern%C3%A1ndez.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2021-02-01",
-          "id": "isabel-castro-fernandez-p1",
-          "ministry": "Ministry of Public Administrations and Modernization",
-          "portfolio": null,
-          "startDate": "2019-07-02",
-          "title": "Minister of Public Administrations and Modernization"
-        },
-        {
-          "categories": [
-            "senior_official"
-          ],
-          "endDate": "2019-06-14",
-          "id": "isabel-castro-fernandez-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2015-07-03",
-          "title": "Director General of Labor, Social Economy and Occupational Health"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q105585568"
-        }
-      ],
-      "summary": "Spanish politician.",
-      "wikidataId": "Q105585568"
     },
     {
       "aliases": [],
@@ -7614,7 +8080,7 @@
           "url": "https://www.wikidata.org/wiki/Q117084656"
         }
       ],
-      "summary": "Teacher, Spain.",
+      "summary": "",
       "wikidataId": "Q117084656"
     },
     {
@@ -8026,6 +8492,77 @@
       "wikidataId": "Q154855"
     },
     {
+      "aliases": [
+        "Fernando Grande Marlasca",
+        "Fernando Grande-Marlaska",
+        "Fernando Grande-Marlaska Gomez",
+        "Jessica Fernández Arias ska"
+      ],
+      "countryCode": "ESP",
+      "fullName": "Jessica Fernández Arias",
+      "id": "fernando-grande-marlaska",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fernando_Grande-Marlaska_2023_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "fernando-grande-marlaska-p1",
+          "ministry": "Ministry of Home Affairs",
+          "portfolio": "home_affairs",
+          "startDate": null,
+          "title": "Minister of Home Affairs"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "fernando-grande-marlaska-p2",
+          "ministry": "Ministry of the Interior of Spain",
+          "portfolio": "home_affairs",
+          "startDate": "2018-06-07",
+          "title": "Minister of the Interior of Spain"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2020-02-21",
+          "id": "fernando-grande-marlaska-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2019-12-03",
+          "title": "Member of the Congress of Deputies"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2019-09-24",
+          "id": "fernando-grande-marlaska-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2019-05-16",
+          "title": "Member of the Congress of Deputies"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/spain/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Fernando_Grande-Marlaska"
+        }
+      ],
+      "summary": "Fernando Grande-Marlaska Gómez is a Spanish judge and politician who has served as minister of the Interior since June 2018. An independent politician close to the Spanish Socialist Workers' Party, he was a Member of the Congress of Deputies from 2019 to 2020, and briefly from August to December 2023, representing Cádiz.",
+      "wikidataId": "Q6746375"
+    },
+    {
       "aliases": [],
       "countryCode": "ESP",
       "fullName": "Jesús Javier Agirre",
@@ -8080,8 +8617,59 @@
           "url": "https://www.wikidata.org/wiki/Q58007028"
         }
       ],
-      "summary": "Nurse, Spain.",
+      "summary": "",
       "wikidataId": "Q58007028"
+    },
+    {
+      "aliases": [],
+      "countryCode": "ESP",
+      "fullName": "Joan Boned Roig",
+      "id": "joan-boned-roig",
+      "party": "Pacte Progressista",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2016-04-07",
+          "id": "joan-boned-roig-p1",
+          "ministry": "Ministry of Territory, Energy and Mobility",
+          "portfolio": "energy",
+          "startDate": "2015-07-02",
+          "title": "Minister of Territory, Energy and Mobility"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2015-03-31",
+          "id": "joan-boned-roig-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2003-06-19",
+          "title": "Member of the Parliament of the Balearic Islands"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2007-01-01",
+          "id": "joan-boned-roig-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2003-01-01",
+          "title": "Insular Councilor of Ibiza and Formentera"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q20877098"
+        }
+      ],
+      "summary": "Spanish politician.",
+      "wikidataId": "Q20877098"
     },
     {
       "aliases": [],
@@ -8226,7 +8814,7 @@
           "url": "https://www.wikidata.org/wiki/Q20876116"
         }
       ],
-      "summary": "Economist, Spain.",
+      "summary": "",
       "wikidataId": "Q20876116"
     },
     {
@@ -8392,7 +8980,7 @@
       "countryCode": "ESP",
       "fullName": "Joan Subirats",
       "id": "joan-subirats",
-      "party": "Catalunya en Comú",
+      "party": "Comuns",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Joan_Subirats_2021_(cropped).jpg?width=160",
       "positions": [
         {
@@ -8533,7 +9121,7 @@
           "url": "https://www.wikidata.org/wiki/Q16183871"
         }
       ],
-      "summary": "Lawyer, Spain.",
+      "summary": "",
       "wikidataId": "Q16183871"
     },
     {
@@ -9341,6 +9929,64 @@
       ],
       "summary": "Spanish politician.",
       "wikidataId": "Q17329529"
+    },
+    {
+      "aliases": [
+        "Jose Ignacio Wert",
+        "José Ignacio Wert Ortega"
+      ],
+      "countryCode": "ESP",
+      "fullName": "José Ignacio Wert",
+      "id": "jose-ignacio-wert",
+      "party": "Union of the Democratic Centre",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jos%C3%A9_Ignacio_Wert_2012_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2015-06-26",
+          "id": "jose-ignacio-wert-p1",
+          "ministry": "Ministry of Education, Culture and Sport",
+          "portfolio": "education",
+          "startDate": "2011-12-22",
+          "title": "Minister of Education, Culture and Sport"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1987-09-30",
+          "id": "jose-ignacio-wert-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1986-07-09",
+          "title": "Member of the Congress of Deputies"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "1986-07-15",
+          "id": "jose-ignacio-wert-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1983-05-07",
+          "title": "Madrid municipal councillor"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q705911"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Ignacio_Wert"
+        }
+      ],
+      "summary": "José Ignacio Wert Ortega (born 18 February 1950) is a Spanish politician. On 22 December 2011, he was appointed Minister of Education, Culture and Sport by the Prime Minister of Spain, Mariano Rajoy.",
+      "wikidataId": "Q705911"
     },
     {
       "aliases": [],
@@ -10549,7 +11195,7 @@
           "url": "https://www.wikidata.org/wiki/Q56167664"
         }
       ],
-      "summary": "Military personnel, Spain.",
+      "summary": "",
       "wikidataId": "Q56167664"
     },
     {
@@ -10636,17 +11282,6 @@
           "portfolio": "foreign_affairs",
           "startDate": "2010-01-01",
           "title": "Secretary of State for Foreign Affairs"
-        },
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": "2010-01-01",
-          "id": "juan-antonio-yanez-barnuevo-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2004-01-01",
-          "title": "Permanent Representative of Spain to the United Nations"
         }
       ],
       "sources": [
@@ -11332,6 +11967,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "PER",
           "endDate": "1977-01-01",
           "id": "luis-arias-graziani-p1",
           "ministry": "Ministry of Foreign Commerce and Tourism of Peru",
@@ -11593,10 +12229,21 @@
         },
         {
           "categories": [
+            "diplomat"
+          ],
+          "endDate": "2011-12-31",
+          "id": "luis-planas-puchades-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2010-10-05",
+          "title": "Permanent representative of Spain to the European Union"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": "1996-06-13",
-          "id": "luis-planas-puchades-p5",
+          "id": "luis-planas-puchades-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": "1996-04-17",
@@ -11607,7 +12254,7 @@
             "legislator"
           ],
           "endDate": "1987-06-23",
-          "id": "luis-planas-puchades-p6",
+          "id": "luis-planas-puchades-p7",
           "ministry": null,
           "portfolio": null,
           "startDate": "1986-07-09",
@@ -11618,7 +12265,7 @@
             "legislator"
           ],
           "endDate": "1986-04-23",
-          "id": "luis-planas-puchades-p7",
+          "id": "luis-planas-puchades-p8",
           "ministry": null,
           "portfolio": null,
           "startDate": "1982-11-15",
@@ -11987,8 +12634,19 @@
           "categories": [
             "minister"
           ],
-          "endDate": "2016-04-07",
+          "endDate": "2019-07-03",
           "id": "marc-pons-pons-p3",
+          "ministry": "Ministry of Territory, Energy and Mobility",
+          "portfolio": "energy",
+          "startDate": "2016-04-07",
+          "title": "Minister of Territory, Energy and Mobility"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2016-04-07",
+          "id": "marc-pons-pons-p4",
           "ministry": "Ministry of the Presidency of the Balearic Islands",
           "portfolio": null,
           "startDate": "2015-07-02",
@@ -11999,7 +12657,7 @@
             "legislator"
           ],
           "endDate": "2015-03-31",
-          "id": "marc-pons-pons-p4",
+          "id": "marc-pons-pons-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "2010-02-02",
@@ -12010,7 +12668,7 @@
             "minister"
           ],
           "endDate": "2008-09-18",
-          "id": "marc-pons-pons-p5",
+          "id": "marc-pons-pons-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": "2007-07-16",
@@ -12021,7 +12679,7 @@
             "senior_official"
           ],
           "endDate": "2007-07-16",
-          "id": "marc-pons-pons-p6",
+          "id": "marc-pons-pons-p7",
           "ministry": null,
           "portfolio": null,
           "startDate": "2004-09-23",
@@ -12031,8 +12689,19 @@
           "categories": [
             "senior_official"
           ],
+          "endDate": "2007-07-16",
+          "id": "marc-pons-pons-p8",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2004-11-05",
+          "title": "Second vice-president of the council of Menorca"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
           "endDate": "2004-09-22",
-          "id": "marc-pons-pons-p7",
+          "id": "marc-pons-pons-p9",
           "ministry": null,
           "portfolio": null,
           "startDate": "2004-08-03",
@@ -12043,7 +12712,7 @@
             "senior_official"
           ],
           "endDate": "2004-04-01",
-          "id": "marc-pons-pons-p8",
+          "id": "marc-pons-pons-p10",
           "ministry": null,
           "portfolio": null,
           "startDate": "2003-07-21",
@@ -12264,8 +12933,68 @@
           "url": "https://en.wikipedia.org/wiki/Margarita_Robles"
         }
       ],
-      "summary": "María Margarita Robles Fernández is a Spanish judge and politician, serving as Minister of Defence since June 2018. From November 2019 to January 2020, she served as Acting Minister of Foreign Affairs.",
+      "summary": "María Margarita Robles Fernández is a Spanish judge and politician, serving as Minister of Defence since June 2018, the longest-serving female minister of Spain. From November 2019 to January 2020, she served as Acting Minister of Foreign Affairs.",
       "wikidataId": "Q5997107"
+    },
+    {
+      "aliases": [],
+      "countryCode": "ESP",
+      "fullName": "Mari Karmen Garmendia",
+      "id": "mari-karmen-garmendia",
+      "party": "Basque Nationalist Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/MariKarmenGarmendia1999Egunkariarenhemeroteka_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2001-01-01",
+          "id": "mari-karmen-garmendia-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1995-01-01",
+          "title": "Basque Counsilor for Language and Culture"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q12263040"
+        }
+      ],
+      "summary": "Teacher and politician. Head of the Culture Department of the Govern of the Basque Country (1995-2001).",
+      "wikidataId": "Q12263040"
+    },
+    {
+      "aliases": [
+        "Amparo López Senovilla"
+      ],
+      "countryCode": "ESP",
+      "fullName": "María Amparo López Senovilla",
+      "id": "maria-amparo-lopez-senovilla",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mar%C3%ADa_Amparo_L%C3%B3pez_Senovilla_FAC_22May2026.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "maria-amparo-lopez-senovilla-p1",
+          "ministry": null,
+          "portfolio": "trade",
+          "startDate": "2024-05-14",
+          "title": "Secretary of State for Trade in Spain"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q139892010"
+        }
+      ],
+      "summary": "Spanish civil servant and lawyer.",
+      "wikidataId": "Q139892010"
     },
     {
       "aliases": [],
@@ -12467,7 +13196,7 @@
           "url": "https://www.wikidata.org/wiki/Q29438421"
         }
       ],
-      "summary": "University teacher, Spain.",
+      "summary": "",
       "wikidataId": "Q29438421"
     },
     {
@@ -13141,10 +13870,21 @@
         },
         {
           "categories": [
+            "diplomat"
+          ],
+          "endDate": "2021-03-09",
+          "id": "meritxell-serret-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2018-06-26",
+          "title": "Delegate of the Government of the Generalitat de Catalunya to the European Union"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": "2018-01-29",
-          "id": "meritxell-serret-p3",
+          "id": "meritxell-serret-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2018-01-17",
@@ -13155,7 +13895,7 @@
             "minister"
           ],
           "endDate": "2017-10-27",
-          "id": "meritxell-serret-p4",
+          "id": "meritxell-serret-p5",
           "ministry": "Ministry of Agriculture, Livestock, Fisheries and Food",
           "portfolio": "agriculture",
           "startDate": "2016-01-14",
@@ -13166,7 +13906,7 @@
             "senior_official"
           ],
           "endDate": "2011-01-01",
-          "id": "meritxell-serret-p5",
+          "id": "meritxell-serret-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": "2007-01-01",
@@ -13751,7 +14491,7 @@
           "url": "https://www.wikidata.org/wiki/Q62070535"
         }
       ],
-      "summary": "University teacher, Spain.",
+      "summary": "",
       "wikidataId": "Q62070535"
     },
     {
@@ -13809,7 +14549,7 @@
           "url": "https://www.wikidata.org/wiki/Q121886722"
         }
       ],
-      "summary": "Chief executive officer, Spain.",
+      "summary": "",
       "wikidataId": "Q121886722"
     },
     {
@@ -14243,14 +14983,14 @@
           "id": "oscar-puente-santiago-p1",
           "ministry": "Ministry of Transport and Sustainable Mobility",
           "portfolio": "transport",
-          "startDate": "2023-11-21",
+          "startDate": null,
           "title": "Minister of Transport and Sustainable Mobility"
         },
         {
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2026-11-04",
           "id": "oscar-puente-santiago-p2",
           "ministry": "Ministry of Transports and Urban Mobility",
           "portfolio": "transport",
@@ -14279,7 +15019,7 @@
           "url": "https://en.wikipedia.org/wiki/%C3%93scar_Puente"
         }
       ],
-      "summary": "Óscar Puente Santiago is a Spanish Socialist Workers' Party (PSOE) politician who has served as Minister of Transport and Sustainable Mobility since 2023. He served as a city councillor in Valladolid from 2007 to 2023 and as the city's mayor from 2015 to 2023.",
+      "summary": "Óscar Puente Santiago is a Spanish Socialist Workers' Party (PSOE) politician who served as Minister of Transport and Sustainable Mobility between 2023 and his resignation after the deadly train accidents of Adamuz and Urda in 2026. He served as a city councillor in Valladolid from 2007 to 2023 and as the city's mayor from 2015 to 2023.",
       "wikidataId": "Q6174903"
     },
     {
@@ -15906,46 +16646,6 @@
       "wikidataId": "Q113274679"
     },
     {
-      "aliases": [],
-      "countryCode": "ESP",
-      "fullName": "Sara Ramón Rosselló",
-      "id": "sara-ramon-rossello",
-      "party": null,
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2023-06-20",
-          "id": "sara-ramon-rossello-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2019-07-10",
-          "title": "Third vice-president and councilor for Culture, Education and Heritage"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2019-04-02",
-          "id": "sara-ramon-rossello-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2015-06-18",
-          "title": "Member of the Parliament of the Balearic Islands"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q21075429"
-        }
-      ],
-      "summary": "Spanish politician.",
-      "wikidataId": "Q21075429"
-    },
-    {
       "aliases": [
         "Sira Abed Rego"
       ],
@@ -16072,7 +16772,7 @@
         },
         {
           "categories": [
-            "senior_official"
+            "deputy_leader"
           ],
           "endDate": "2021-07-12",
           "id": "teresa-ribera-p3",
@@ -16215,6 +16915,37 @@
       ],
       "summary": "Spanish politician.",
       "wikidataId": "Q44905473"
+    },
+    {
+      "aliases": [
+        "Víctor Marín"
+      ],
+      "countryCode": "ESP",
+      "fullName": "Víctor Marín Navarro",
+      "id": "victor-marin-navarro",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "victor-marin-navarro-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2024-07-01",
+          "title": "Consejero de Educación y Formación Profesional de la Región de Murcia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q113811009"
+        }
+      ],
+      "summary": "",
+      "wikidataId": "Q113811009"
     },
     {
       "aliases": [],
@@ -16409,61 +17140,6 @@
       ],
       "summary": "Agustín Rodríguez Sahagún (Ávila, 27 March 1932 – Paris, 13 October 1991) was a Spanish politician and businessman as well as being a doctor in economics and law who was best known as being the mayor of Madrid from 1989 to 1991. He studied law at the University of Deusto in Bilbao, a city in which for some time he devoted to various activities in the publishing business.",
       "wikidataId": "Q2827364"
-    },
-    {
-      "aliases": [],
-      "countryCode": "ESP",
-      "fullName": "Alberto Núñez Feijóo",
-      "id": "alberto-nunez-feijoo",
-      "party": "People's Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o_2025.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "senior_official"
-          ],
-          "endDate": "2022-05-12",
-          "id": "alberto-nunez-feijoo-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2009-04-18",
-          "title": "President of the Xunta of Galicia"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2016-01-26",
-          "id": "alberto-nunez-feijoo-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2005-07-18",
-          "title": "Member of the Parliament of Galicia"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2004-09-10",
-          "id": "alberto-nunez-feijoo-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2003-01-18",
-          "title": "Consejero autonómico"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q2457783"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o"
-        }
-      ],
-      "summary": "Alberto Núñez Feijóo (Spanish: [alˈβeɾto ˈnuɲeθ fejˈxo(o)]; born 10 September 1961) is a Spanish politician who has been leader of the Spanish opposition and president of the People's Party since 2022. He served as the President of the Autonomous Government of Galicia from 2009 to 2022.",
-      "wikidataId": "Q2457783"
     },
     {
       "aliases": [
@@ -17591,21 +18267,10 @@
         },
         {
           "categories": [
-            "diplomat"
-          ],
-          "endDate": "1987-01-01",
-          "id": "fernando-moran-lopez-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1986-01-01",
-          "title": "Permanent Representative of Spain to the United Nations"
-        },
-        {
-          "categories": [
             "legislator"
           ],
           "endDate": "1986-04-23",
-          "id": "fernando-moran-lopez-p3",
+          "id": "fernando-moran-lopez-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "1982-11-18",
@@ -17616,7 +18281,7 @@
             "minister"
           ],
           "endDate": "1985-07-05",
-          "id": "fernando-moran-lopez-p4",
+          "id": "fernando-moran-lopez-p3",
           "ministry": null,
           "portfolio": "foreign_affairs",
           "startDate": "1982-12-02",
@@ -17627,7 +18292,7 @@
             "legislator"
           ],
           "endDate": "1982-08-31",
-          "id": "fernando-moran-lopez-p5",
+          "id": "fernando-moran-lopez-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "1979-03-01",
@@ -17638,7 +18303,7 @@
             "legislator"
           ],
           "endDate": "1979-01-02",
-          "id": "fernando-moran-lopez-p6",
+          "id": "fernando-moran-lopez-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "1978-05-17",
@@ -17880,6 +18545,57 @@
       ],
       "summary": "Politician.",
       "wikidataId": "Q16183892"
+    },
+    {
+      "aliases": [],
+      "countryCode": "ESP",
+      "fullName": "Isabel Castro Fernández",
+      "id": "isabel-castro-fernandez",
+      "party": "Socialist Party of the Balearic Islands",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Isabel_Castro_Fern%C3%A1ndez.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": null,
+          "id": "isabel-castro-fernandez-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2021-02-01",
+          "title": "Director-General for Coordination, Relations with Parliament, Rights and Diversity"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2021-02-01",
+          "id": "isabel-castro-fernandez-p2",
+          "ministry": "Ministry of Public Administrations and Modernization",
+          "portfolio": null,
+          "startDate": "2019-07-02",
+          "title": "Minister of Public Administrations and Modernization"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2019-06-14",
+          "id": "isabel-castro-fernandez-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2015-07-03",
+          "title": "Director General of Labor, Social Economy and Occupational Health"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q105585568"
+        }
+      ],
+      "summary": "Spanish politician.",
+      "wikidataId": "Q105585568"
     },
     {
       "aliases": [
@@ -18229,122 +18945,6 @@
     },
     {
       "aliases": [
-        "José Antonio Griñán Martínez"
-      ],
-      "countryCode": "ESP",
-      "fullName": "José Antonio Griñán",
-      "id": "jose-antonio-grinan",
-      "party": "Spanish Socialist Workers' Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jos%C3%A9_Antonio_Gri%C3%B1%C3%A1n_2012_(cropped).jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "senior_official"
-          ],
-          "endDate": "2013-09-05",
-          "id": "jose-antonio-grinan-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2009-04-23",
-          "title": "President of the Junta of Andalusia"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2004-01-20",
-          "id": "jose-antonio-grinan-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2000-03-27",
-          "title": "Member of the Congress of Deputies"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2000-04-05",
-          "id": "jose-antonio-grinan-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1996-03-14",
-          "title": "Member of the Congress of Deputies"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1996-01-09",
-          "id": "jose-antonio-grinan-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1993-06-18",
-          "title": "Member of the Congress of Deputies"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "jose-antonio-grinan-p5",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the Parliament of Andalusia",
-          "undated": true
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "jose-antonio-grinan-p6",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the Senate of Spain",
-          "undated": true
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "jose-antonio-grinan-p7",
-          "ministry": "Ministry of Health and Consumer Affairs of Spain",
-          "portfolio": "health",
-          "startDate": null,
-          "title": "Minister of Health and Consumer Affairs of Spain",
-          "undated": true
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "jose-antonio-grinan-p8",
-          "ministry": "Ministry of Labour and Social Security",
-          "portfolio": "labour",
-          "startDate": null,
-          "title": "Minister of Labour and Social Security",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q924499"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Antonio_Gri%C3%B1%C3%A1n"
-        }
-      ],
-      "summary": "José Antonio Griñán Martínez (born 7 June 1946) is a Spanish politician. He was the chairman of the centre-left Spanish Socialist Workers' Party (PSOE), and from 23 April 2009 until 7 September 2013 he held the position of President of the Regional Government of Andalusia.",
-      "wikidataId": "Q924499"
-    },
-    {
-      "aliases": [
         "Jose Bueno y Monreal"
       ],
       "countryCode": "ESP",
@@ -18467,6 +19067,57 @@
       ],
       "summary": "José Delicado Baeza (18 January 1927 – 17 March 2014) was a Roman Catholic archbishop. Ordained to the priesthood in 1951, Baeza was appointed bishop of the Roman Catholic Diocese of Tui-Vigo, Spain in 1969 and then archbishop of the Roman Catholic Archdiocese of Valladolid in 1975 and retired in 2002.",
       "wikidataId": "Q1534708"
+    },
+    {
+      "aliases": [],
+      "countryCode": "ESP",
+      "fullName": "José Ignacio Aguiló Fuster",
+      "id": "jose-ignacio-aguilo-fuster",
+      "party": "People's Party",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2019-01-01",
+          "id": "jose-ignacio-aguilo-fuster-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2015-01-01",
+          "title": "City councillor of Palma"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2013-05-02",
+          "id": "jose-ignacio-aguilo-fuster-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2011-06-20",
+          "title": "Vice President of Economic Affairs, Business Promotion and Employment"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2011-06-20",
+          "id": "jose-ignacio-aguilo-fuster-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2011-06-07",
+          "title": "Member of the Parliament of the Balearic Islands"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q11769644"
+        }
+      ],
+      "summary": "Spanish economist and politician.",
+      "wikidataId": "Q11769644"
     },
     {
       "aliases": [
@@ -18936,6 +19587,7 @@
     {
       "aliases": [
         "Juan Carlos Alfonso Víctor María de Borbón y Borbón-Dos Sicilias",
+        "Juan Carlos Alfonso Víctor María de Todos los Santos",
         "Juan Carlos I"
       ],
       "countryCode": "ESP",
@@ -19129,7 +19781,7 @@
         },
         {
           "categories": [
-            "senior_official"
+            "deputy_leader"
           ],
           "endDate": "2023-12-29",
           "id": "maria-jesus-montero-cuadrado-p4",
@@ -19504,6 +20156,70 @@
     },
     {
       "aliases": [
+        "Paula Sanchez de Leon Guardiola"
+      ],
+      "countryCode": "ESP",
+      "fullName": "Paula Sánchez de León Guardiola",
+      "id": "paula-sanchez-de-leon-guardiola",
+      "party": "People's Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Paula_S%C3%A1nchez_de_Le%C3%B3n_se_re%C3%BAne_en_Novelda._28_Febrero_2011_(5509016904)_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2014-06-14",
+          "id": "paula-sanchez-de-leon-guardiola-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2011-12-31",
+          "title": "Delegate of the Government in the Valencian Community"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2012-01-01",
+          "id": "paula-sanchez-de-leon-guardiola-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2011-06-10",
+          "title": "Member of the Corts Valencianes"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2011-12-30",
+          "id": "paula-sanchez-de-leon-guardiola-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2011-06-22",
+          "title": "Vice-president of the Council"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2011-06-22",
+          "id": "paula-sanchez-de-leon-guardiola-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2009-08-31",
+          "title": "Spokesperson for the Council of the Generalitat Valenciana"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q3372570"
+        }
+      ],
+      "summary": "Spanish politician and professor.",
+      "wikidataId": "Q3372570"
+    },
+    {
+      "aliases": [
         "Pere Aragonès i Garcia"
       ],
       "countryCode": "ESP",
@@ -19652,7 +20368,7 @@
           "id": "pilar-costa-serra-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2011-06-07",
+          "startDate": "2023-01-01",
           "title": "Member of the Parliament of the Balearic Islands"
         },
         {
@@ -19663,7 +20379,7 @@
           "id": "pilar-costa-serra-p3",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2023-01-01",
+          "startDate": "2011-06-07",
           "title": "Member of the Parliament of the Balearic Islands"
         },
         {
@@ -20149,25 +20865,25 @@
         },
         {
           "categories": [
-            "party_leader"
+            "legislator"
           ],
           "endDate": null,
           "id": "salvador-illa-roca-p3",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2021-01-01",
-          "title": "Leader of the Opposition in Catalonia"
+          "startDate": "2024-06-10",
+          "title": "Member of the Parliament of Catalonia"
         },
         {
           "categories": [
-            "legislator"
+            "party_leader"
           ],
-          "endDate": null,
+          "endDate": "2024-08-08",
           "id": "salvador-illa-roca-p4",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2024-06-10",
-          "title": "Member of the Parliament of Catalonia"
+          "startDate": "2021-01-01",
+          "title": "Leader of the Opposition in Catalonia"
         },
         {
           "categories": [
@@ -20215,6 +20931,110 @@
       ],
       "summary": "Salvador Illa i Roca is a Spanish politician serving as the President of the Government of Catalonia since 2024. He also served as Minister of Health of Spain from 2020 to 2021.",
       "wikidataId": "Q64577417"
+    },
+    {
+      "aliases": [],
+      "countryCode": "ESP",
+      "fullName": "Sara Ramón Rosselló",
+      "id": "sara-ramon-rossello",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2023-06-20",
+          "id": "sara-ramon-rossello-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2019-07-05",
+          "title": "Ibiza Island Councilor"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2023-06-20",
+          "id": "sara-ramon-rossello-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2019-07-10",
+          "title": "Third vice-president and councilor for Culture, Education and Heritage"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2019-04-02",
+          "id": "sara-ramon-rossello-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2015-06-18",
+          "title": "Member of the Parliament of the Balearic Islands"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q21075429"
+        }
+      ],
+      "summary": "Spanish politician.",
+      "wikidataId": "Q21075429"
+    },
+    {
+      "aliases": [
+        "Serafín Castellano"
+      ],
+      "countryCode": "ESP",
+      "fullName": "Serafín Castellano Gómez",
+      "id": "serafin-castellano-gomez",
+      "party": "People's Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/S.Castellano.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2015-05-30",
+          "id": "serafin-castellano-gomez-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2014-06-14",
+          "title": "Delegate of the Government in the Valencian Community"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2014-06-13",
+          "id": "serafin-castellano-gomez-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1991-06-18",
+          "title": "Member of the Corts Valencianes"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2003-06-21",
+          "id": "serafin-castellano-gomez-p3",
+          "ministry": "Ministry of Public Health of Valencia",
+          "portfolio": "health",
+          "startDate": "2000-05-22",
+          "title": "Minister of Public Health of Valencia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q17029013"
+        }
+      ],
+      "summary": "Spanish politician, lawyer, mayor and syndic.",
+      "wikidataId": "Q17029013"
     },
     {
       "aliases": [],
@@ -20468,6 +21288,72 @@
       "wikidataId": "Q16190802"
     },
     {
+      "aliases": [],
+      "countryCode": "ESP",
+      "fullName": "Alberto Núñez Feijóo",
+      "id": "alberto-nunez-feijoo",
+      "party": "People's Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o_2025a_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "2022-05-12",
+          "id": "alberto-nunez-feijoo-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2006-01-15",
+          "title": "President of the People's Party of Galicia"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2022-05-12",
+          "id": "alberto-nunez-feijoo-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2009-04-18",
+          "title": "President of the Xunta of Galicia"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2016-01-26",
+          "id": "alberto-nunez-feijoo-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2005-07-18",
+          "title": "Member of the Parliament of Galicia"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2004-09-10",
+          "id": "alberto-nunez-feijoo-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2003-01-18",
+          "title": "Consejero autonómico"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q2457783"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o"
+        }
+      ],
+      "summary": "Alberto Núñez Feijóo (Spanish: [alˈβeɾto ˈnuɲeθ fejˈxo(o)]; born 10 September 1961) is a Spanish politician who has been leader of the Spanish opposition and president of the People's Party since 2022. He served as the President of the Autonomous Government of Galicia from 2009 to 2022.",
+      "wikidataId": "Q2457783"
+    },
+    {
       "aliases": [
         "Alfonso María Dastis Quecedo"
       ],
@@ -20498,6 +21384,17 @@
           "portfolio": "foreign_affairs",
           "startDate": "2016-11-04",
           "title": "Minister of Foreign Affairs and Cooperation of Spain"
+        },
+        {
+          "categories": [
+            "diplomat"
+          ],
+          "endDate": "2016-11-04",
+          "id": "alfonso-dastis-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2011-12-21",
+          "title": "Permanent representative of Spain to the European Union"
         }
       ],
       "sources": [
@@ -20628,8 +21525,19 @@
           "categories": [
             "party_leader"
           ],
-          "endDate": "2010-12-27",
+          "endDate": "2012-01-01",
           "id": "artur-mas-p7",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2000-01-01",
+          "title": "General secretary of Convergència"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "2010-12-27",
+          "id": "artur-mas-p8",
           "ministry": null,
           "portfolio": null,
           "startDate": "2003-12-20",
@@ -20640,7 +21548,7 @@
             "legislator"
           ],
           "endDate": "2010-10-05",
-          "id": "artur-mas-p8",
+          "id": "artur-mas-p9",
           "ministry": null,
           "portfolio": null,
           "startDate": "2006-11-17",
@@ -20651,7 +21559,7 @@
             "legislator"
           ],
           "endDate": "2006-09-08",
-          "id": "artur-mas-p9",
+          "id": "artur-mas-p10",
           "ministry": null,
           "portfolio": null,
           "startDate": "2003-12-05",
@@ -20662,7 +21570,7 @@
             "legislator"
           ],
           "endDate": "2003-09-23",
-          "id": "artur-mas-p10",
+          "id": "artur-mas-p11",
           "ministry": null,
           "portfolio": null,
           "startDate": "1999-11-05",
@@ -20673,7 +21581,7 @@
             "minister"
           ],
           "endDate": "2001-01-19",
-          "id": "artur-mas-p11",
+          "id": "artur-mas-p12",
           "ministry": "Ministry of Economy and Finance",
           "portfolio": "finance",
           "startDate": "1997-07-30",
@@ -20684,7 +21592,7 @@
             "legislator"
           ],
           "endDate": "1999-08-24",
-          "id": "artur-mas-p12",
+          "id": "artur-mas-p13",
           "ministry": null,
           "portfolio": null,
           "startDate": "1995-12-05",
@@ -20695,7 +21603,7 @@
             "minister"
           ],
           "endDate": "1997-07-20",
-          "id": "artur-mas-p13",
+          "id": "artur-mas-p14",
           "ministry": "Ministry of Territorial Policy and Public Works",
           "portfolio": null,
           "startDate": "1995-06-15",
@@ -20706,7 +21614,7 @@
             "legislator"
           ],
           "endDate": "1995-07-05",
-          "id": "artur-mas-p14",
+          "id": "artur-mas-p15",
           "ministry": null,
           "portfolio": null,
           "startDate": "1991-07-18",
@@ -20727,44 +21635,128 @@
       "wikidataId": "Q8015"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Cristina Narbona Ruiz",
+        "madrildar ekonomialaria , unibertsitateko irakaslea eta politikaria"
+      ],
       "countryCode": "ESP",
-      "fullName": "Eloy Ybáñez Bueno",
-      "id": "eloy-ybanez-bueno",
-      "party": null,
-      "photoUrl": null,
+      "fullName": "Cristina Narbona",
+      "id": "cristina-narbona",
+      "party": "Spanish Socialist Workers' Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fern%C3%A1ndez_de_la_Vega_preside_la_toma_de_posesi%C3%B3n_de_la_ministra_de_Medio_Ambiente_y_Medio_Rural_y_Marino_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
-            "diplomat"
+            "party_leader"
           ],
-          "endDate": "1995-01-01",
-          "id": "eloy-ybanez-bueno-p1",
+          "endDate": null,
+          "id": "cristina-narbona-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1994-01-01",
-          "title": "Ambassador of Spain to Estonia"
+          "startDate": "2017-06-18",
+          "title": "President of the Spanish Socialist Workers' Party"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2023-05-29",
+          "id": "cristina-narbona-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2019-10-22",
+          "title": "Member of the Senate of Spain"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2019-12-02",
+          "id": "cristina-narbona-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2019-04-28",
+          "title": "Member of the Senate of Spain"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2012-12-28",
+          "id": "cristina-narbona-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2011-12-01",
+          "title": "Member of the Congress of Deputies"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2008-04-30",
+          "id": "cristina-narbona-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2008-03-28",
+          "title": "Member of the Congress of Deputies"
         },
         {
           "categories": [
             "minister"
           ],
-          "endDate": "1982-01-01",
-          "id": "eloy-ybanez-bueno-p2",
+          "endDate": "2008-04-14",
+          "id": "cristina-narbona-p6",
+          "ministry": "Ministry of the Environment",
+          "portfolio": "environment",
+          "startDate": "2004-04-18",
+          "title": "Minister of the Environment"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2008-01-15",
+          "id": "cristina-narbona-p7",
           "ministry": null,
-          "portfolio": "tourism",
-          "startDate": "1981-01-01",
-          "title": "Secretary of State for Tourism"
+          "portfolio": null,
+          "startDate": "2004-04-01",
+          "title": "Member of the Congress of Deputies"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2004-01-01",
+          "id": "cristina-narbona-p8",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1999-01-01",
+          "title": "Madrid municipal councillor"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2000-04-05",
+          "id": "cristina-narbona-p9",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1996-03-21",
+          "title": "Member of the Congress of Deputies"
         }
       ],
       "sources": [
         {
           "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q5829943"
+          "url": "https://www.wikidata.org/wiki/Q2984396"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Cristina_Narbona"
         }
       ],
-      "summary": "Spanish diplomat (born 1930).",
-      "wikidataId": "Q5829943"
+      "summary": "María Cristina Narbona Ruiz (born 29 July 1951) is a Spanish politician who served as First Vice President of the Senate. She also presides over the Spanish Socialist Workers' Party (PSOE).",
+      "wikidataId": "Q2984396"
     },
     {
       "aliases": [
@@ -20868,21 +21860,10 @@
         },
         {
           "categories": [
-            "diplomat"
-          ],
-          "endDate": "2025-01-20",
-          "id": "hector-gomez-hernandez-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2023-12-06",
-          "title": "Permanent Representative of Spain to the United Nations"
-        },
-        {
-          "categories": [
             "legislator"
           ],
           "endDate": "2023-12-06",
-          "id": "hector-gomez-hernandez-p3",
+          "id": "hector-gomez-hernandez-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "2023-08-17",
@@ -20893,7 +21874,7 @@
             "minister"
           ],
           "endDate": "2023-11-21",
-          "id": "hector-gomez-hernandez-p4",
+          "id": "hector-gomez-hernandez-p3",
           "ministry": "Ministry of Industry, Commerce and Tourism",
           "portfolio": "trade",
           "startDate": "2023-03-28",
@@ -20904,7 +21885,7 @@
             "legislator"
           ],
           "endDate": "2023-08-17",
-          "id": "hector-gomez-hernandez-p5",
+          "id": "hector-gomez-hernandez-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2019-12-03",
@@ -20915,7 +21896,7 @@
             "legislator"
           ],
           "endDate": "2019-12-03",
-          "id": "hector-gomez-hernandez-p6",
+          "id": "hector-gomez-hernandez-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "2019-05-21",
@@ -20926,7 +21907,7 @@
             "legislator"
           ],
           "endDate": "2018-06-30",
-          "id": "hector-gomez-hernandez-p7",
+          "id": "hector-gomez-hernandez-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": "2015-06-23",
@@ -21323,10 +22304,21 @@
         },
         {
           "categories": [
+            "party_leader"
+          ],
+          "endDate": "1989-02-01",
+          "id": "jordi-pujol-p7",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1976-01-01",
+          "title": "General secretary of Convergència"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": "1988-04-04",
-          "id": "jordi-pujol-p7",
+          "id": "jordi-pujol-p8",
           "ministry": null,
           "portfolio": null,
           "startDate": "1984-05-17",
@@ -21337,7 +22329,7 @@
             "legislator"
           ],
           "endDate": "1984-03-20",
-          "id": "jordi-pujol-p8",
+          "id": "jordi-pujol-p9",
           "ministry": null,
           "portfolio": null,
           "startDate": "1980-04-10",
@@ -21348,7 +22340,7 @@
             "minister"
           ],
           "endDate": "1980-04-24",
-          "id": "jordi-pujol-p9",
+          "id": "jordi-pujol-p10",
           "ministry": null,
           "portfolio": null,
           "startDate": "1977-12-05",
@@ -21359,7 +22351,7 @@
             "legislator"
           ],
           "endDate": "1980-03-12",
-          "id": "jordi-pujol-p10",
+          "id": "jordi-pujol-p11",
           "ministry": null,
           "portfolio": null,
           "startDate": "1979-03-20",
@@ -21370,7 +22362,7 @@
             "legislator"
           ],
           "endDate": "1979-01-02",
-          "id": "jordi-pujol-p11",
+          "id": "jordi-pujol-p12",
           "ministry": null,
           "portfolio": null,
           "startDate": "1977-07-01",
@@ -21389,6 +22381,133 @@
       ],
       "summary": "Jordi Pujol i Soley (Catalan pronunciation: [ˈʒɔɾði puˈʒɔl i suˈlɛj], born 9 June 1930) is a retired Catalan politician who was the leader of the party Convergència Democràtica de Catalunya (CDC) from 1974 to 2003, and President of the Generalitat de Catalunya from 1980 to 2003. He was tried in 2025 for corruption, suspected of having received illegal commissions worth hundreds of million euros in exchange for political favors during his terms in office.",
       "wikidataId": "Q458702"
+    },
+    {
+      "aliases": [
+        "José Antonio Griñán Martínez"
+      ],
+      "countryCode": "ESP",
+      "fullName": "José Antonio Griñán",
+      "id": "jose-antonio-grinan",
+      "party": "Spanish Socialist Workers' Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jos%C3%A9_Antonio_Gri%C3%B1%C3%A1n_2012_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "2014-07-27",
+          "id": "jose-antonio-grinan-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2012-02-05",
+          "title": "President of the Spanish Socialist Workers' Party"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2013-09-05",
+          "id": "jose-antonio-grinan-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2009-04-23",
+          "title": "President of the Junta of Andalusia"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2004-01-20",
+          "id": "jose-antonio-grinan-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2000-03-27",
+          "title": "Member of the Congress of Deputies"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2000-04-05",
+          "id": "jose-antonio-grinan-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1996-03-14",
+          "title": "Member of the Congress of Deputies"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1996-01-09",
+          "id": "jose-antonio-grinan-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1993-06-18",
+          "title": "Member of the Congress of Deputies"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "jose-antonio-grinan-p6",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the Parliament of Andalusia",
+          "undated": true
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "jose-antonio-grinan-p7",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the Senate of Spain",
+          "undated": true
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "jose-antonio-grinan-p8",
+          "ministry": "Ministry of Health and Consumer Affairs of Spain",
+          "portfolio": "health",
+          "startDate": null,
+          "title": "Minister of Health and Consumer Affairs of Spain",
+          "undated": true
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "jose-antonio-grinan-p9",
+          "ministry": "Ministry of Labour and Social Security",
+          "portfolio": "labour",
+          "startDate": null,
+          "title": "Minister of Labour and Social Security",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q924499"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Antonio_Gri%C3%B1%C3%A1n"
+        }
+      ],
+      "summary": "José Antonio Griñán Martínez (born 7 June 1946) is a Spanish politician. He was the chairman of the centre-left Spanish Socialist Workers' Party (PSOE), and from 23 April 2009 until 7 September 2013 he held the position of President of the Regional Government of Andalusia.",
+      "wikidataId": "Q924499"
     },
     {
       "aliases": [
@@ -21536,75 +22655,6 @@
       "wikidataId": "Q5655149"
     },
     {
-      "aliases": [
-        "Jose Ignacio Wert",
-        "José Ignacio Wert Ortega"
-      ],
-      "countryCode": "ESP",
-      "fullName": "José Ignacio Wert",
-      "id": "jose-ignacio-wert",
-      "party": "Union of the Democratic Centre",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jos%C3%A9_Ignacio_Wert_2012_(cropped).jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": "2018-06-30",
-          "id": "jose-ignacio-wert-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2015-01-01",
-          "title": "Permanent representative of Spain to the OECD"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2015-06-26",
-          "id": "jose-ignacio-wert-p2",
-          "ministry": "Ministry of Education, Culture and Sport",
-          "portfolio": "education",
-          "startDate": "2011-12-22",
-          "title": "Minister of Education, Culture and Sport"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1987-09-30",
-          "id": "jose-ignacio-wert-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1986-07-09",
-          "title": "Member of the Congress of Deputies"
-        },
-        {
-          "categories": [
-            "senior_official"
-          ],
-          "endDate": "1986-07-15",
-          "id": "jose-ignacio-wert-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1983-05-07",
-          "title": "Madrid municipal councillor"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q705911"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Ignacio_Wert"
-        }
-      ],
-      "summary": "José Ignacio Wert Ortega (born 18 February 1950) is a Spanish politician. On 22 December 2011, he was appointed Minister of Education, Culture and Sport by the Prime Minister of Spain, Mariano Rajoy.",
-      "wikidataId": "Q705911"
-    },
-    {
       "aliases": [],
       "countryCode": "ESP",
       "fullName": "José Vicente Marí Bosó",
@@ -21747,8 +22797,109 @@
           "url": "https://en.wikipedia.org/wiki/Joan_Comorera"
         }
       ],
-      "summary": "Joan Comorera i Soler, was a Spanish Communist politician, journalist and writer from Catalonia who spent several years in Argentina before returning to Spain in 1931 at the start of the Second Spanish Republic. He was a Catalan nationalist, and was elected chairman of the Socialist Union of Catalonia in 1933.",
+      "summary": "Joan Comorera i Soler was a Spanish Communist politician, journalist and writer from Catalonia who spent several years in Argentina before returning to Spain in 1931 at the start of the Second Spanish Republic. He was a Catalan nationalist, and was elected chairman of the Socialist Union of Catalonia in 1933.",
       "wikidataId": "Q2500336"
+    },
+    {
+      "aliases": [
+        "Laura Borras"
+      ],
+      "countryCode": "ESP",
+      "fullName": "Laura Borràs i Castanyer",
+      "id": "laura-borras-i-castanyer",
+      "party": "Junts per Catalunya",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/LauraBorras.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "2024-10-26",
+          "id": "laura-borras-i-castanyer-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-06-04",
+          "title": "President of Junts per Catalunya"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2023-06-01",
+          "id": "laura-borras-i-castanyer-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2021-03-12",
+          "title": "Member of the Parliament of Catalonia"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2022-07-28",
+          "id": "laura-borras-i-castanyer-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2021-03-12",
+          "title": "President of the Parliament of Catalonia"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2021-03-11",
+          "id": "laura-borras-i-castanyer-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2019-12-03",
+          "title": "Member of the Congress of Deputies"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2019-12-03",
+          "id": "laura-borras-i-castanyer-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2019-05-17",
+          "title": "Member of the Congress of Deputies"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2019-05-20",
+          "id": "laura-borras-i-castanyer-p6",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2018-01-17",
+          "title": "Member of the Parliament of Catalonia"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2019-03-24",
+          "id": "laura-borras-i-castanyer-p7",
+          "ministry": "Ministry of Culture of the Generalitat of Catalonia",
+          "portfolio": "culture",
+          "startDate": "2018-05-29",
+          "title": "Minister of Culture of the Generalitat of Catalonia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q16179626"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Laura_Borr%C3%A0s"
+        }
+      ],
+      "summary": "Laura Borràs i Castanyer is a Spanish philologist, academic and politician from Catalonia who was the President of the Parliament of Catalonia between 2021 and 2022, when she was suspended as member of the Parliament of Catalonia under allegations of corruption. Born in 1970 in Spain in the city of Barcelona, Borràs studied Catalan philology at the University of Barcelona (UB) before becoming an academic.",
+      "wikidataId": "Q16179626"
     },
     {
       "aliases": [
@@ -21916,7 +23067,7 @@
           "url": "https://en.wikipedia.org/wiki/Miquel_Iceta"
         }
       ],
-      "summary": "Miquel Iceta Llorens (born 17 August 1960) is a Spanish politician who served as minister of Culture and Sport from July 2021 to November 2023 and as minister of Territorial Policy and Civil Service from January to July 2021. He's one of the first openly gay politicians from Spain.",
+      "summary": "Miquel Iceta Llorens (born 17 August 1960) is a Spanish politician who served as minister of Culture and Sport from July 2021 to November 2023 and as minister of Territorial Policy and Civil Service from January to July 2021, currently serving as permanent delegate of Spain to UNESCO since 6 December 2023. He's one of the first openly gay politicians from Spain.",
       "wikidataId": "Q3315737"
     },
     {
@@ -22041,6 +23192,63 @@
       ],
       "summary": "Oriol Junqueras i Vies is a Catalan politician and historian from Spain. A former mayor of the municipality of Sant Vicenç dels Horts in Catalonia, Junqueras served as Vice President of Catalonia from January 2016 to October 2017, when he was removed from office following the Catalan declaration of independence and was imprisoned until June 2021 for his role in organizing the 2017 Catalan independence referendum.",
       "wikidataId": "Q116812"
+    },
+    {
+      "aliases": [],
+      "countryCode": "ESP",
+      "fullName": "Pere Esteve i Abad",
+      "id": "pere-esteve-i-abad",
+      "party": "Republican Left of Catalonia",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "2000-01-01",
+          "id": "pere-esteve-i-abad-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1996-01-01",
+          "title": "General secretary of Convergència"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "pere-esteve-i-abad-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the Parliament of Catalonia",
+          "undated": true
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "pere-esteve-i-abad-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Regional Minister of the Government of Catalonia",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q3813658"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pere_Esteve"
+        }
+      ],
+      "summary": "Pere Esteve i Abad (26 December 1942 – 10 June 2005) was a Catalan Spanish politician, belonging to the political organisation Catalunya 2003 (now dissolved), who became Deputy of Trade, Tourism and Consumer Affairs at the Catalan regional Government proposed by the Republican Left of Catalonia (ERC) party, with which he ran to the autonomic elections of the 2003. He resigned in October 2004 for health reasons.",
+      "wikidataId": "Q3813658"
     },
     {
       "aliases": [],
@@ -22564,9 +23772,13 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q11904529"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Aitana_Mas"
         }
       ],
-      "summary": "Valencian politician.",
+      "summary": "Aitana Mas (born 2 July 1990) is a Spanish politician. A member of the Valencian People's Initiative, she has served in the Valencian Corts since 2019, representing Alicante.",
       "wikidataId": "Q11904529"
     },
     {
@@ -23910,8 +25122,19 @@
           "categories": [
             "senior_official"
           ],
-          "endDate": "2010-01-01",
+          "endDate": "2011-12-31",
           "id": "ana-botella-gomez-p6",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2010-12-24",
+          "title": "Delegate of the Government in the Valencian Community"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2010-01-01",
+          "id": "ana-botella-gomez-p7",
           "ministry": null,
           "portfolio": null,
           "startDate": "2007-01-01",
@@ -24340,7 +25563,7 @@
           "id": "andoni-monforte-arregui-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1982-11-12",
+          "startDate": "1977-07-15",
           "title": "Member of the Congress of Deputies"
         },
         {
@@ -24351,7 +25574,7 @@
           "id": "andoni-monforte-arregui-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1977-07-15",
+          "startDate": "1982-11-12",
           "title": "Member of the Congress of Deputies"
         },
         {
@@ -25432,19 +26655,8 @@
           "categories": [
             "legislator"
           ],
-          "endDate": "1977-01-01",
-          "id": "antonio-barroso-y-sanchez-guerra-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1967-01-01",
-          "title": "Procurador en Cortes"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
           "endDate": "1971-11-12",
-          "id": "antonio-barroso-y-sanchez-guerra-p3",
+          "id": "antonio-barroso-y-sanchez-guerra-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "1967-11-06",
@@ -25455,7 +26667,7 @@
             "legislator"
           ],
           "endDate": "1962-07-14",
-          "id": "antonio-barroso-y-sanchez-guerra-p4",
+          "id": "antonio-barroso-y-sanchez-guerra-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "1961-05-31",
@@ -25466,7 +26678,7 @@
             "minister"
           ],
           "endDate": "1962-07-10",
-          "id": "antonio-barroso-y-sanchez-guerra-p5",
+          "id": "antonio-barroso-y-sanchez-guerra-p4",
           "ministry": "Ministry of the Army of Spain",
           "portfolio": null,
           "startDate": "1957-02-25",
@@ -25476,19 +26688,8 @@
           "categories": [
             "legislator"
           ],
-          "endDate": "1962-01-01",
-          "id": "antonio-barroso-y-sanchez-guerra-p6",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1957-01-01",
-          "title": "Procurador en Cortes"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
           "endDate": "1961-04-18",
-          "id": "antonio-barroso-y-sanchez-guerra-p7",
+          "id": "antonio-barroso-y-sanchez-guerra-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "1958-05-16",
@@ -25499,7 +26700,7 @@
             "legislator"
           ],
           "endDate": "1958-04-14",
-          "id": "antonio-barroso-y-sanchez-guerra-p8",
+          "id": "antonio-barroso-y-sanchez-guerra-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": "1957-04-26",
@@ -25510,11 +26711,22 @@
             "regional_leader"
           ],
           "endDate": "1955-06-03",
-          "id": "antonio-barroso-y-sanchez-guerra-p9",
+          "id": "antonio-barroso-y-sanchez-guerra-p7",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1953-01-01",
+          "startDate": "1953-11-02",
           "title": "Captain general of the IX Military Region"
+        },
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": "1953-11-02",
+          "id": "antonio-barroso-y-sanchez-guerra-p8",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1951-04-02",
+          "title": "Military governor"
         }
       ],
       "sources": [
@@ -26364,7 +27576,7 @@
           "id": "blas-perez-gonzalez-p11",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1943-03-16",
+          "startDate": "1946-05-12",
           "title": "Procurador en Cortes"
         },
         {
@@ -26375,7 +27587,7 @@
           "id": "blas-perez-gonzalez-p12",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1946-05-12",
+          "startDate": "1943-03-16",
           "title": "Procurador en Cortes"
         }
       ],
@@ -26635,14 +27847,25 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "1960-02-25",
-          "title": "Captain General of the 8th Military Region"
+          "title": "Captain General of the VIII Military Region"
+        },
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": "1959-12-10",
+          "id": "camilo-menendez-tolosa-p6",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1957-02-27",
+          "title": "Military governor"
         },
         {
           "categories": [
             "legislator"
           ],
           "endDate": "1952-04-05",
-          "id": "camilo-menendez-tolosa-p6",
+          "id": "camilo-menendez-tolosa-p7",
           "ministry": null,
           "portfolio": null,
           "startDate": "1949-05-13",
@@ -27064,10 +28287,21 @@
         },
         {
           "categories": [
+            "senior_official"
+          ],
+          "endDate": "1948-11-12",
+          "id": "carlos-asensio-cabanillas-p9",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1945-11-07",
+          "title": "Capitán general de las Islas Baleares"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": "1946-04-24",
-          "id": "carlos-asensio-cabanillas-p9",
+          "id": "carlos-asensio-cabanillas-p10",
           "ministry": null,
           "portfolio": null,
           "startDate": "1943-03-16",
@@ -27078,7 +28312,7 @@
             "minister"
           ],
           "endDate": "1945-07-18",
-          "id": "carlos-asensio-cabanillas-p10",
+          "id": "carlos-asensio-cabanillas-p11",
           "ministry": "Ministry of the Army of Spain",
           "portfolio": null,
           "startDate": "1942-09-03",
@@ -27252,6 +28486,17 @@
           "portfolio": "foreign_affairs",
           "startDate": "1995-12-18",
           "title": "Foreign Minister"
+        },
+        {
+          "categories": [
+            "diplomat"
+          ],
+          "endDate": "1991-03-16",
+          "id": "carlos-westendorp-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1985-12-31",
+          "title": "Permanent representative of Spain to the European Union"
         }
       ],
       "sources": [
@@ -27812,10 +29057,21 @@
         },
         {
           "categories": [
+            "senior_official"
+          ],
+          "endDate": "2007-01-01",
+          "id": "catalina-palau-costa-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1995-07-13",
+          "title": "Insular Councilor of Ibiza and Formentera"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": "2003-06-27",
-          "id": "catalina-palau-costa-p3",
+          "id": "catalina-palau-costa-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2003-06-19",
@@ -27826,7 +29082,7 @@
             "legislator"
           ],
           "endDate": "2000-03-03",
-          "id": "catalina-palau-costa-p4",
+          "id": "catalina-palau-costa-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "1995-06-21",
@@ -27837,7 +29093,7 @@
             "minister"
           ],
           "endDate": "1999-01-01",
-          "id": "catalina-palau-costa-p5",
+          "id": "catalina-palau-costa-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": "1995-07-13",
@@ -28509,119 +29765,6 @@
       ],
       "summary": "Cristina Alberdi (22 February 1946 – 27 June 2024) was a Spanish politician and lawyer. She served as minister of social affairs from 1993 to 1996.",
       "wikidataId": "Q3002877"
-    },
-    {
-      "aliases": [
-        "Cristina Narbona Ruiz",
-        "madrildar ekonomialaria , unibertsitateko irakaslea eta politikaria"
-      ],
-      "countryCode": "ESP",
-      "fullName": "Cristina Narbona",
-      "id": "cristina-narbona",
-      "party": "Spanish Socialist Workers' Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fern%C3%A1ndez_de_la_Vega_preside_la_toma_de_posesi%C3%B3n_de_la_ministra_de_Medio_Ambiente_y_Medio_Rural_y_Marino_(cropped).jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2023-05-29",
-          "id": "cristina-narbona-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2019-10-22",
-          "title": "Member of the Senate of Spain"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2019-12-02",
-          "id": "cristina-narbona-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2019-04-28",
-          "title": "Member of the Senate of Spain"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2012-12-28",
-          "id": "cristina-narbona-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2011-12-01",
-          "title": "Member of the Congress of Deputies"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2008-04-30",
-          "id": "cristina-narbona-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2008-03-28",
-          "title": "Member of the Congress of Deputies"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2008-04-14",
-          "id": "cristina-narbona-p5",
-          "ministry": "Ministry of the Environment",
-          "portfolio": "environment",
-          "startDate": "2004-04-18",
-          "title": "Minister of the Environment"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2008-01-15",
-          "id": "cristina-narbona-p6",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2004-04-01",
-          "title": "Member of the Congress of Deputies"
-        },
-        {
-          "categories": [
-            "senior_official"
-          ],
-          "endDate": "2004-01-01",
-          "id": "cristina-narbona-p7",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1999-01-01",
-          "title": "Madrid municipal councillor"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2000-04-05",
-          "id": "cristina-narbona-p8",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1996-03-21",
-          "title": "Member of the Congress of Deputies"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q2984396"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Cristina_Narbona"
-        }
-      ],
-      "summary": "María Cristina Narbona Ruiz (born 29 July 1951) is a Spanish politician who served as First Vice President of the Senate. She also presides over the Spanish Socialist Workers' Party (PSOE).",
-      "wikidataId": "Q2984396"
     },
     {
       "aliases": [
@@ -30628,7 +31771,7 @@
       "fullName": "Fátima Báñez",
       "id": "fatima-banez",
       "party": "People's Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fatima_Ba%C3%B1ez.JPG?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/F%C3%A1tima_B%C3%A1%C3%B1ez_en_2026.png?width=160",
       "positions": [
         {
           "categories": [
@@ -30729,7 +31872,7 @@
           "url": "https://en.wikipedia.org/wiki/F%C3%A1tima_B%C3%A1%C3%B1ez"
         }
       ],
-      "summary": "María Fátima Báñez García (born 6 January 1967), better known as Fátima Báñez, is a Spanish politician, economist and jurist. She was Minister of Employment and Social Security from December 2011 until June 2018, when a vote of no-confidence against Mariano Rajoy ousted the government.",
+      "summary": "María Fátima Báñez García (6 January 1967 – 28 October 2026) was a Spanish politician, economist and jurist. A member of the People's Party, she was Minister of Employment and Social Security from 2011 until 2018.",
       "wikidataId": "Q453730"
     },
     {
@@ -31840,10 +32983,21 @@
         },
         {
           "categories": [
-            "regional_leader"
+            "senior_official"
+          ],
+          "endDate": "1974-08-30",
+          "id": "fernando-de-santiago-y-diaz-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1974-06-01",
+          "title": "Capitán general de las Islas Baleares"
+        },
+        {
+          "categories": [
+            "governor_general"
           ],
           "endDate": "1974-06-06",
-          "id": "fernando-de-santiago-y-diaz-p4",
+          "id": "fernando-de-santiago-y-diaz-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "1971-03-04",
@@ -33355,8 +34509,59 @@
           "url": "https://en.wikipedia.org/wiki/Francisco_Fern%C3%A1ndez_Ord%C3%B3%C3%B1ez"
         }
       ],
-      "summary": "Francisco Fernández Ordóñez (22 June 1930 – 7 August 1992) was a Spanish politician who served as minister of foreign affairs under Felipe González from 1985 until shortly before his death from a terminal illness in 1992.",
+      "summary": "Francisco Fernández Ordóñez (22 June 1930 – 7 August 1992) was a Spanish politician who served as Spain's Minister of Foreign Affairs, under former Spanish Prime Minister Felipe González, from 1985 until shortly before his death from a terminal illness in 1992.",
       "wikidataId": "Q1441961"
+    },
+    {
+      "aliases": [],
+      "countryCode": "ESP",
+      "fullName": "Francisco González Cabaña",
+      "id": "francisco-gonzalez-cabana",
+      "party": "Spanish Socialist Workers' Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Francisco_Gonz%C3%A1lez_Caba%C3%B1a.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2016-02-05",
+          "id": "francisco-gonzalez-cabana-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2015-12-20",
+          "title": "Member of the Senate of Spain"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2015-10-27",
+          "id": "francisco-gonzalez-cabana-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2011-11-30",
+          "title": "Member of the Congress of Deputies"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2003-07-14",
+          "id": "francisco-gonzalez-cabana-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1995-09-01",
+          "title": "Vice president of the provincial council of cadiz"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q5865869"
+        }
+      ],
+      "summary": "Spanish politician.",
+      "wikidataId": "Q5865869"
     },
     {
       "aliases": [],
@@ -34323,46 +35528,6 @@
     },
     {
       "aliases": [
-        "H. C. Hoover",
-        "H. Hoover",
-        "Herbert C. Hoover",
-        "Herbert Clark Hoover",
-        "President Hoover"
-      ],
-      "countryCode": "ESP",
-      "fullName": "Herbert Hoover",
-      "id": "herbert-c-hoover",
-      "party": "Republican Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/President_Hoover_portrait.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "regional_leader"
-          ],
-          "endDate": null,
-          "id": "herbert-c-hoover-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Governor-General of the Philippines",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q35236"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Herbert_Hoover"
-        }
-      ],
-      "summary": "Herbert Clark Hoover (August 10, 1874 – October 20, 1964) was the 31st president of the United States, serving from 1929 to 1933. Hoover's term as president was dominated by the Great Depression.",
-      "wikidataId": "Q35236"
-    },
-    {
-      "aliases": [
         "Ignacio Astarloa Huarte-Mendicoa"
       ],
       "countryCode": "ESP",
@@ -35226,7 +36391,10 @@
       "wikidataId": "Q606779"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "J. Mayor Oreja",
+        "Mayor Oreja, Jaime"
+      ],
       "countryCode": "ESP",
       "fullName": "Jaime Mayor Oreja",
       "id": "jaime-mayor-oreja",
@@ -37496,7 +38664,7 @@
           "id": "joan-majo-i-cruzate-p2",
           "ministry": "Ministry of Industry and Energy",
           "portfolio": "trade",
-          "startDate": "1985-05-07",
+          "startDate": "1985-07-05",
           "title": "Minister of Industry and Energy"
         },
         {
@@ -37514,11 +38682,11 @@
           "categories": [
             "local_leader"
           ],
-          "endDate": "1983-01-01",
+          "endDate": "1983-01-07",
           "id": "joan-majo-i-cruzate-p4",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1979-01-01",
+          "startDate": "1979-04-19",
           "title": "Mayor of Mataró"
         }
       ],
@@ -37739,10 +38907,21 @@
         },
         {
           "categories": [
+            "senior_official"
+          ],
+          "endDate": "2006-04-28",
+          "id": "joan-mesquida-ferrando-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2004-04-30",
+          "title": "General Director of Infrastructure"
+        },
+        {
+          "categories": [
             "minister"
           ],
           "endDate": "2003-06-30",
-          "id": "joan-mesquida-ferrando-p5",
+          "id": "joan-mesquida-ferrando-p6",
           "ministry": "Ministry of Finance and Budgets",
           "portfolio": "finance",
           "startDate": "2000-03-16",
@@ -37753,7 +38932,7 @@
             "minister"
           ],
           "endDate": "2000-03-16",
-          "id": "joan-mesquida-ferrando-p6",
+          "id": "joan-mesquida-ferrando-p7",
           "ministry": "Ministry of Finance, Budgets, Energy and Technological Innovation",
           "portfolio": "finance",
           "startDate": "1999-07-27",
@@ -37764,7 +38943,7 @@
             "legislator"
           ],
           "endDate": "1999-04-19",
-          "id": "joan-mesquida-ferrando-p7",
+          "id": "joan-mesquida-ferrando-p8",
           "ministry": null,
           "portfolio": null,
           "startDate": "1996-02-26",
@@ -38743,6 +39922,46 @@
       "wikidataId": "Q523024"
     },
     {
+      "aliases": [],
+      "countryCode": "ESP",
+      "fullName": "Joaquín Agulla Jiménez-Coronado",
+      "id": "joaquin-agulla-jimenez-coronado",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": "1966-09-28",
+          "id": "joaquin-agulla-jimenez-coronado-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1965-10-22",
+          "title": "Captain general of the IX Military Region"
+        },
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": "1965-10-22",
+          "id": "joaquin-agulla-jimenez-coronado-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1964-03-06",
+          "title": "Governor General of the Sahara Province"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141623882"
+        }
+      ],
+      "summary": "",
+      "wikidataId": "Q141623882"
+    },
+    {
       "aliases": [
         "Joaquin Almunia",
         "Joaquin Almunia Amann",
@@ -39213,18 +40432,6 @@
           "portfolio": null,
           "startDate": "1951-12-18",
           "title": "Procurador en Cortes"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "joaquin-planell-riera-p8",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the Congress of Deputies",
-          "undated": true
         }
       ],
       "sources": [
@@ -40476,7 +41683,7 @@
           "id": "jose-bono-p3",
           "ministry": null,
           "portfolio": "defence",
-          "startDate": "2004-04-18",
+          "startDate": "2004-04-17",
           "title": "Defence Minister of Spain"
         },
         {
@@ -40715,21 +41922,10 @@
         },
         {
           "categories": [
-            "diplomat"
-          ],
-          "endDate": "1963-06-09",
-          "id": "jose-felix-de-lequerica-y-erquiza-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1955-12-23",
-          "title": "Permanent Representative of Spain to the United Nations"
-        },
-        {
-          "categories": [
             "legislator"
           ],
           "endDate": "1961-04-18",
-          "id": "jose-felix-de-lequerica-y-erquiza-p3",
+          "id": "jose-felix-de-lequerica-y-erquiza-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "1958-05-16",
@@ -40740,7 +41936,7 @@
             "legislator"
           ],
           "endDate": "1958-04-14",
-          "id": "jose-felix-de-lequerica-y-erquiza-p4",
+          "id": "jose-felix-de-lequerica-y-erquiza-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "1955-05-14",
@@ -40751,7 +41947,7 @@
             "legislator"
           ],
           "endDate": "1955-04-13",
-          "id": "jose-felix-de-lequerica-y-erquiza-p5",
+          "id": "jose-felix-de-lequerica-y-erquiza-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "1954-12-02",
@@ -40762,7 +41958,7 @@
             "legislator"
           ],
           "endDate": "1951-10-18",
-          "id": "jose-felix-de-lequerica-y-erquiza-p6",
+          "id": "jose-felix-de-lequerica-y-erquiza-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "1949-05-13",
@@ -40773,7 +41969,7 @@
             "legislator"
           ],
           "endDate": "1949-05-04",
-          "id": "jose-felix-de-lequerica-y-erquiza-p7",
+          "id": "jose-felix-de-lequerica-y-erquiza-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": "1946-05-12",
@@ -40784,7 +41980,7 @@
             "legislator"
           ],
           "endDate": "1946-04-24",
-          "id": "jose-felix-de-lequerica-y-erquiza-p8",
+          "id": "jose-felix-de-lequerica-y-erquiza-p7",
           "ministry": null,
           "portfolio": null,
           "startDate": "1943-03-16",
@@ -40795,7 +41991,7 @@
             "minister"
           ],
           "endDate": "1945-07-20",
-          "id": "jose-felix-de-lequerica-y-erquiza-p9",
+          "id": "jose-felix-de-lequerica-y-erquiza-p8",
           "ministry": null,
           "portfolio": "foreign_affairs",
           "startDate": "1944-08-11",
@@ -41109,6 +42305,61 @@
       ],
       "summary": "José Guirao Cabrera (9 June 1959 – 11 July 2022) was a Spanish cultural manager and art expert who served as Minister of Culture and Sport in the government of Pedro Sánchez between 2018 and 2020. He was also Member of the Congress of Deputies.",
       "wikidataId": "Q6454317"
+    },
+    {
+      "aliases": [],
+      "countryCode": "ESP",
+      "fullName": "José Héctor Vázquez",
+      "id": "jose-hector-vazquez",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": "1969-07-07",
+          "id": "jose-hector-vazquez-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1962-11-10",
+          "title": "Capitán General de Canarias"
+        },
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": "1962-11-10",
+          "id": "jose-hector-vazquez-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1962-02-02",
+          "title": "Captain general of the IX Military Region"
+        },
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": "1958-07-22",
+          "id": "jose-hector-vazquez-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1958-01-10",
+          "title": "Governor General of the Sahara Province"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q25432308"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_H%C3%A9ctor_V%C3%A1zquez"
+        }
+      ],
+      "summary": "José Héctor Vázquez (Seville, 2 July 1903 – Madrid, 11 June 1977) was a Spanish military officer and colonial administrator, governor-general of Spanish Sahara.",
+      "wikidataId": "Q25432308"
     },
     {
       "aliases": [
@@ -42105,7 +43356,7 @@
           "id": "jose-maria-maravall-herrero-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1986-07-09",
+          "startDate": "1986-07-08",
           "title": "Member of the Congress of Deputies"
         },
         {
@@ -42116,7 +43367,7 @@
           "id": "jose-maria-maravall-herrero-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1986-07-08",
+          "startDate": "1986-07-09",
           "title": "Member of the Congress of Deputies"
         },
         {
@@ -42343,8 +43594,52 @@
           "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Michavila"
         }
       ],
-      "summary": "José María Michavila Núñez (Madrid, Spain, 28 March 1960) is a lawyer, entrepreneur, professor and former Spanish politician for the People's Party (PP). He is the founding partner of the law firm \"MA ABOGADOS\" and also of the wealth advisory company \"MDF (Michavila de Fernando) Family Partners\".",
+      "summary": "José María Michavila Núñez (Madrid, Spain, 28 March 1960) is a Spanish lawyer, entrepreneur, professor and former politician for the People's Party (PP). He is the founding partner of the law firm \"MA ABOGADOS\" and also of the wealth advisory company \"MDF (Michavila de Fernando) Family Partners\".",
       "wikidataId": "Q2749842"
+    },
+    {
+      "aliases": [],
+      "countryCode": "ESP",
+      "fullName": "José María Pérez de Lema",
+      "id": "jose-maria-perez-de-lema",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": "1974-10-25",
+          "id": "jose-maria-perez-de-lema-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1972-01-07",
+          "title": "Capitán General de Canarias"
+        },
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": "1971-03-04",
+          "id": "jose-maria-perez-de-lema-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1967-02-17",
+          "title": "Governor General of the Sahara Province"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q24279111"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_P%C3%A9rez_de_Lema"
+        }
+      ],
+      "summary": "José María Pérez de Lema y Tejero (died on 12 February 1984) was a Spanish military officer and colonial administrator, governor of Spanish Sahara, and Captain General of the Canary Islands during the Francoist regime.",
+      "wikidataId": "Q24279111"
     },
     {
       "aliases": [
@@ -43324,8 +44619,19 @@
           "categories": [
             "minister"
           ],
-          "endDate": "1999-07-09",
+          "endDate": "2007-07-09",
           "id": "josep-juan-cardona-p3",
+          "ministry": "Ministry of Trade, Industry and Energy",
+          "portfolio": "trade",
+          "startDate": "2003-06-30",
+          "title": "Minister of Trade, Industry and Energy"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1999-07-09",
+          "id": "josep-juan-cardona-p4",
           "ministry": "Ministry of Agriculture, Trade and Industry",
           "portfolio": "trade",
           "startDate": "1996-06-18",
@@ -43336,7 +44642,7 @@
             "legislator"
           ],
           "endDate": "1996-01-09",
-          "id": "josep-juan-cardona-p4",
+          "id": "josep-juan-cardona-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "1993-06-06",
@@ -43541,7 +44847,7 @@
           "url": "https://www.wikidata.org/wiki/Q16189989"
         }
       ],
-      "summary": "Lawyer, Spain.",
+      "summary": "",
       "wikidataId": "Q16189989"
     },
     {
@@ -44121,8 +45427,19 @@
           "categories": [
             "senior_official"
           ],
-          "endDate": "2011-05-22",
+          "endDate": "2011-07-01",
           "id": "josep-torres-cardona-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2007-07-09",
+          "title": "Ibiza Island Councilor"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2011-05-22",
+          "id": "josep-torres-cardona-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "1987-06-10",
@@ -44133,7 +45450,7 @@
             "minister"
           ],
           "endDate": "2007-07-09",
-          "id": "josep-torres-cardona-p3",
+          "id": "josep-torres-cardona-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2004-03-27",
@@ -45067,7 +46384,7 @@
           "id": "juan-rovira-tarazona-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1986-07-14",
+          "startDate": "1986-07-10",
           "title": "Member of the Congress of Deputies"
         },
         {
@@ -45078,7 +46395,7 @@
           "id": "juan-rovira-tarazona-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1986-07-10",
+          "startDate": "1986-07-14",
           "title": "Member of the Congress of Deputies"
         },
         {
@@ -45089,7 +46406,7 @@
           "id": "juan-rovira-tarazona-p3",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1979-03-13",
+          "startDate": "1977-06-30",
           "title": "Member of the Congress of Deputies"
         },
         {
@@ -45100,7 +46417,7 @@
           "id": "juan-rovira-tarazona-p4",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1977-06-30",
+          "startDate": "1979-03-13",
           "title": "Member of the Congress of Deputies"
         },
         {
@@ -45744,96 +47061,6 @@
       ],
       "summary": "Landelino Lavilla Alsina (6 August 1934 – 13 April 2020) was a Spanish lawyer and politician who served as the minister of justice from 1976 to 1979. He also served as member of parliament and as senator.",
       "wikidataId": "Q2748845"
-    },
-    {
-      "aliases": [
-        "Laura Borras"
-      ],
-      "countryCode": "ESP",
-      "fullName": "Laura Borràs i Castanyer",
-      "id": "laura-borras-i-castanyer",
-      "party": "Junts per Catalunya",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/LauraBorras.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2023-06-01",
-          "id": "laura-borras-i-castanyer-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2021-03-12",
-          "title": "Member of the Parliament of Catalonia"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2022-07-28",
-          "id": "laura-borras-i-castanyer-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2021-03-12",
-          "title": "President of the Parliament of Catalonia"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2021-03-11",
-          "id": "laura-borras-i-castanyer-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2019-12-03",
-          "title": "Member of the Congress of Deputies"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2019-12-03",
-          "id": "laura-borras-i-castanyer-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2019-05-17",
-          "title": "Member of the Congress of Deputies"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2019-05-20",
-          "id": "laura-borras-i-castanyer-p5",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2018-01-17",
-          "title": "Member of the Parliament of Catalonia"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2019-03-24",
-          "id": "laura-borras-i-castanyer-p6",
-          "ministry": "Ministry of Culture of the Generalitat of Catalonia",
-          "portfolio": "culture",
-          "startDate": "2018-05-29",
-          "title": "Minister of Culture of the Generalitat of Catalonia"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q16179626"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Laura_Borr%C3%A0s"
-        }
-      ],
-      "summary": "Laura Borràs i Castanyer is a Spanish philologist, academic and politician from Catalonia who was the President of the Parliament of Catalonia between 2021 and 2022, when she was suspended as member of the Parliament of Catalonia under allegations of corruption. Born in 1970 in Spain in the city of Barcelona, Borràs studied Catalan philology at the University of Barcelona (UB) before becoming an academic.",
-      "wikidataId": "Q16179626"
     },
     {
       "aliases": [
@@ -46797,6 +48024,64 @@
     },
     {
       "aliases": [
+        "Luis Maria Bandres"
+      ],
+      "countryCode": "ESP",
+      "fullName": "Luis María Bandrés Unanue",
+      "id": "luis-maria-bandres-unanue",
+      "party": "Basque Nationalist Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Luismari_Bandres_UEU85.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1994-08-30",
+          "id": "luis-maria-bandres-unanue-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1990-12-18",
+          "title": "Deputy of the Basque Parliament"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1990-09-03",
+          "id": "luis-maria-bandres-unanue-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1987-04-15",
+          "title": "Deputy of the Basque Parliament"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "luis-maria-bandres-unanue-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Basque Counsilor for Language and Culture",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q3755944"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Luis_Mar%C3%ADa_Bandr%C3%A9s"
+        }
+      ],
+      "summary": "Luis María Bandrés (Basque: Luis Mari Bandrés) (18 February 1944 Pasaia - 2 December 2009) was a Spanish politician who served as the leader of the Basque Nationalist Party (PNV). Bandrés was born on 18 February 1944 and was a native of Pasaia, Guipúzcoa.",
+      "wikidataId": "Q3755944"
+    },
+    {
+      "aliases": [
         "Luis Ortiz Gonzalez"
       ],
       "countryCode": "ESP",
@@ -47510,10 +48795,21 @@
         },
         {
           "categories": [
+            "party_leader"
+          ],
+          "endDate": "2012-02-05",
+          "id": "manuel-chaves-gonzalez-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2000-01-01",
+          "title": "President of the Spanish Socialist Workers' Party"
+        },
+        {
+          "categories": [
             "minister"
           ],
           "endDate": "2011-12-21",
-          "id": "manuel-chaves-gonzalez-p2",
+          "id": "manuel-chaves-gonzalez-p3",
           "ministry": "Ministry of Territorial Policy",
           "portfolio": null,
           "startDate": "2010-10-20",
@@ -47524,7 +48820,7 @@
             "deputy_leader"
           ],
           "endDate": "2011-12-21",
-          "id": "manuel-chaves-gonzalez-p3",
+          "id": "manuel-chaves-gonzalez-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2011-07-11",
@@ -47535,7 +48831,7 @@
             "minister"
           ],
           "endDate": "2010-10-20",
-          "id": "manuel-chaves-gonzalez-p4",
+          "id": "manuel-chaves-gonzalez-p5",
           "ministry": "Ministry of Territorial Policy",
           "portfolio": null,
           "startDate": "2009-04-07",
@@ -47546,7 +48842,7 @@
             "senior_official"
           ],
           "endDate": "2009-04-07",
-          "id": "manuel-chaves-gonzalez-p5",
+          "id": "manuel-chaves-gonzalez-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": "1990-07-27",
@@ -47557,7 +48853,7 @@
             "legislator"
           ],
           "endDate": "1990-06-12",
-          "id": "manuel-chaves-gonzalez-p6",
+          "id": "manuel-chaves-gonzalez-p7",
           "ministry": null,
           "portfolio": null,
           "startDate": "1989-11-16",
@@ -47568,7 +48864,7 @@
             "legislator"
           ],
           "endDate": "1989-09-02",
-          "id": "manuel-chaves-gonzalez-p7",
+          "id": "manuel-chaves-gonzalez-p8",
           "ministry": null,
           "portfolio": null,
           "startDate": "1986-07-09",
@@ -47579,7 +48875,7 @@
             "legislator"
           ],
           "endDate": "1986-07-15",
-          "id": "manuel-chaves-gonzalez-p8",
+          "id": "manuel-chaves-gonzalez-p9",
           "ministry": null,
           "portfolio": null,
           "startDate": "1982-11-11",
@@ -47590,7 +48886,7 @@
             "legislator"
           ],
           "endDate": "1982-08-31",
-          "id": "manuel-chaves-gonzalez-p9",
+          "id": "manuel-chaves-gonzalez-p10",
           "ministry": null,
           "portfolio": null,
           "startDate": "1979-03-15",
@@ -47601,7 +48897,7 @@
             "legislator"
           ],
           "endDate": "1979-01-02",
-          "id": "manuel-chaves-gonzalez-p10",
+          "id": "manuel-chaves-gonzalez-p11",
           "ministry": null,
           "portfolio": null,
           "startDate": "1977-07-02",
@@ -47612,7 +48908,7 @@
             "legislator"
           ],
           "endDate": null,
-          "id": "manuel-chaves-gonzalez-p11",
+          "id": "manuel-chaves-gonzalez-p12",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -48751,6 +50047,61 @@
     {
       "aliases": [],
       "countryCode": "ESP",
+      "fullName": "Mariano Alonso Alonso",
+      "id": "mariano-alonso-alonso",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": "1964-10-30",
+          "id": "mariano-alonso-alonso-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1962-12-22",
+          "title": "Captain General of the 5th Military Region"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "1962-12-22",
+          "id": "mariano-alonso-alonso-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1961-10-07",
+          "title": "Capitán general de las Islas Baleares"
+        },
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": "1961-10-06",
+          "id": "mariano-alonso-alonso-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1958-07-27",
+          "title": "Governor General of the Sahara Province"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q56402141"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mariano_Alonso_Alonso"
+        }
+      ],
+      "summary": "Mariano Alonso Alonso (Madrid, 11 October 1899 – 3 July 1974) was a Spanish military officer and colonial administrator, governor of Spanish Guinea and Spanish Sahara, and Captain General of the Balearic Islands during the Francoist regime.",
+      "wikidataId": "Q56402141"
+    },
+    {
+      "aliases": [],
+      "countryCode": "ESP",
       "fullName": "Mariano Cuadra Medina",
       "id": "mariano-cuadra-medina",
       "party": null,
@@ -49761,7 +51112,7 @@
       "fullName": "Miguel Ángel Moratinos",
       "id": "miguel-angel-moratinos",
       "party": "Spanish Socialist Workers' Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Miguel_Angel_Moratinos-04-2008.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Miguel_%C3%81ngel_Moratinos_in_October_2026.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -50502,6 +51853,17 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "1999-07-23",
+          "title": "Councilor for Education, Language Policy and Youth"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2003-01-01",
+          "id": "nel-marti-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1999-07-23",
           "title": "Councilor of Ciutadella City Council"
         }
       ],
@@ -50901,59 +52263,6 @@
     },
     {
       "aliases": [
-        "Paula Sanchez de Leon Guardiola"
-      ],
-      "countryCode": "ESP",
-      "fullName": "Paula Sánchez de León Guardiola",
-      "id": "paula-sanchez-de-leon-guardiola",
-      "party": "People's Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Paula_S%C3%A1nchez_de_Le%C3%B3n_se_re%C3%BAne_en_Novelda._28_Febrero_2011_(5509016904)_(cropped).jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2012-01-01",
-          "id": "paula-sanchez-de-leon-guardiola-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2011-06-10",
-          "title": "Member of the Corts Valencianes"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2011-12-30",
-          "id": "paula-sanchez-de-leon-guardiola-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2011-06-22",
-          "title": "Vice-president of the Council"
-        },
-        {
-          "categories": [
-            "senior_official"
-          ],
-          "endDate": "2011-06-22",
-          "id": "paula-sanchez-de-leon-guardiola-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2009-08-31",
-          "title": "Spokesperson for the Council of the Generalitat Valenciana"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q3372570"
-        }
-      ],
-      "summary": "Spanish politician and professor.",
-      "wikidataId": "Q3372570"
-    },
-    {
-      "aliases": [
         "Pedro Cortina Mauri"
       ],
       "countryCode": "ESP",
@@ -51008,6 +52317,46 @@
       ],
       "summary": "Pedro Cortina y Mauri (18 March 1908 in La Pobla de Segur – 14 February 1993 in Madrid) was a Spanish politician and diplomat who served as the last Minister of Foreign Affairs under Francisco Franco between 1970 and 1975 and the first one with democracy until 1980. He had been Ambassador to France.",
       "wikidataId": "Q1364187"
+    },
+    {
+      "aliases": [],
+      "countryCode": "ESP",
+      "fullName": "Pedro Latorre Alcubierre",
+      "id": "pedro-latorre-alcubierre",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": "1966-08-13",
+          "id": "pedro-latorre-alcubierre-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1964-07-03",
+          "title": "Governor of Spanish Guinea"
+        },
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": "1964-02-21",
+          "id": "pedro-latorre-alcubierre-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1961-10-13",
+          "title": "Governor General of the Sahara Province"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q107978277"
+        }
+      ],
+      "summary": "",
+      "wikidataId": "Q107978277"
     },
     {
       "aliases": [
@@ -51316,52 +52665,6 @@
       ],
       "summary": "Spanish politician and lawyer (1892-1969).",
       "wikidataId": "Q11698858"
-    },
-    {
-      "aliases": [],
-      "countryCode": "ESP",
-      "fullName": "Pere Esteve i Abad",
-      "id": "pere-esteve-i-abad",
-      "party": "Republican Left of Catalonia",
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "pere-esteve-i-abad-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the Parliament of Catalonia",
-          "undated": true
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "pere-esteve-i-abad-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Regional Minister of the Government of Catalonia",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q3813658"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Pere_Esteve"
-        }
-      ],
-      "summary": "Pere Esteve i Abad (26 December 1942 – 10 June 2005) was a Catalan Spanish politician, belonging to the political organisation Catalunya 2003 (now dissolved), who became Deputy of Trade, Tourism and Consumer Affairs at the Catalan regional Government proposed by the Republican Left of Catalonia (ERC) party, with which he ran to the autonomic elections of the 2003. He resigned in October 2004 for health reasons.",
-      "wikidataId": "Q3813658"
     },
     {
       "aliases": [
@@ -52153,7 +53456,7 @@
           "id": "rafael-cabello-de-alba-p5",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1961-05-31",
+          "startDate": "1957-10-02",
           "title": "Procurador en Cortes"
         },
         {
@@ -52164,7 +53467,7 @@
           "id": "rafael-cabello-de-alba-p6",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1957-10-02",
+          "startDate": "1961-05-31",
           "title": "Procurador en Cortes"
         },
         {
@@ -53680,7 +54983,9 @@
       "wikidataId": "Q433345"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Rosa Gutiérrez del Álamo Conde"
+      ],
       "countryCode": "ESP",
       "fullName": "Rosa Conde",
       "id": "rosa-conde",
@@ -54280,48 +55585,6 @@
       ],
       "summary": "Sebastián Ricardo Martín-Retortillo Baquer (7 February 1931 – 19 October 2002) was a Spanish politician from the Union of the Democratic Centre (UCD) who served as Deputy Minister to the Prime Minister, Responsible for Public Administration from May 1980 to February 1981.",
       "wikidataId": "Q6122937"
-    },
-    {
-      "aliases": [
-        "Serafín Castellano"
-      ],
-      "countryCode": "ESP",
-      "fullName": "Serafín Castellano Gómez",
-      "id": "serafin-castellano-gomez",
-      "party": "People's Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/S.Castellano.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2014-06-13",
-          "id": "serafin-castellano-gomez-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1991-06-18",
-          "title": "Member of the Corts Valencianes"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2003-06-21",
-          "id": "serafin-castellano-gomez-p2",
-          "ministry": "Ministry of Public Health of Valencia",
-          "portfolio": "health",
-          "startDate": "2000-05-22",
-          "title": "Minister of Public Health of Valencia"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q17029013"
-        }
-      ],
-      "summary": "Spanish politician, lawyer, mayor and syndic.",
-      "wikidataId": "Q17029013"
     },
     {
       "aliases": [],
@@ -61259,6 +62522,34 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Ottawa",
+        "coordinates": [
+          -75.6972,
+          45.4215
+        ],
+        "countryCode": "CAN",
+        "precision": "country",
+        "region": "Americas"
+      },
+      "endDate": "2024-05-21",
+      "engagements": [],
+      "eventName": null,
+      "id": "felipe-vi-of-spain--2024-05-19--CAN",
+      "officialId": "felipe-vi-of-spain",
+      "purpose": "Visit to Canada",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Anexo%3AVisitas_oficiales_al_exterior_del_rey_Felipe_VI_de_Espa%C3%B1a"
+        }
+      ],
+      "startDate": "2024-05-19",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "London",
         "coordinates": [
           -0.1276,
@@ -61567,6 +62858,34 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Lima",
+        "coordinates": [
+          -77.0375,
+          -12.06
+        ],
+        "countryCode": "PER",
+        "precision": "country",
+        "region": "Americas"
+      },
+      "endDate": "2024-06-28",
+      "engagements": [],
+      "eventName": null,
+      "id": "felipe-vi-of-spain--2024-06-27--PER",
+      "officialId": "felipe-vi-of-spain",
+      "purpose": "Visit to Peru",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Anexo%3AVisitas_oficiales_al_exterior_del_rey_Felipe_VI_de_Espa%C3%B1a"
+        }
+      ],
+      "startDate": "2024-06-27",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Panama City",
         "coordinates": [
           -79.534722222,
@@ -61707,6 +63026,34 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Bogotá",
+        "coordinates": [
+          -74.08175,
+          4.60971
+        ],
+        "countryCode": "COL",
+        "precision": "country",
+        "region": "Americas"
+      },
+      "endDate": "2024-08-07",
+      "engagements": [],
+      "eventName": null,
+      "id": "felipe-vi-of-spain--2024-08-07--COL",
+      "officialId": "felipe-vi-of-spain",
+      "purpose": "Visit to Colombia",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Anexo%3AVisitas_oficiales_al_exterior_del_rey_Felipe_VI_de_Espa%C3%B1a"
+        }
+      ],
+      "startDate": "2024-08-07",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Santo Domingo",
         "coordinates": [
           -69.936111111,
@@ -61813,6 +63160,34 @@
         }
       ],
       "startDate": "2024-09-23",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Helsinki",
+        "coordinates": [
+          24.9375,
+          60.170833333
+        ],
+        "countryCode": "FIN",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2024-10-07",
+      "engagements": [],
+      "eventName": null,
+      "id": "felipe-vi-of-spain--2024-10-05--FIN",
+      "officialId": "felipe-vi-of-spain",
+      "purpose": "Visit to Finland",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Anexo%3AVisitas_oficiales_al_exterior_del_rey_Felipe_VI_de_Espa%C3%B1a"
+        }
+      ],
+      "startDate": "2024-10-05",
       "statusHint": null,
       "type": "other"
     },
@@ -66369,8 +67744,8 @@
       "destination": {
         "city": "Sharm el-Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -79137,6 +80512,7 @@
           59.913333333
         ],
         "countryCode": "NOR",
+        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2012-12-10",
@@ -79146,10 +80522,6 @@
       "officialId": "mariano-rajoy",
       "purpose": "Visit to Norway",
       "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://es.wikipedia.org/wiki/Anexo%3AVisitas_oficiales_al_exterior_del_presidente_del_Gobierno_Mariano_Rajoy"
-        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -80620,10 +81992,9 @@
           17.121111111
         ],
         "countryCode": "ATG",
-        "precision": "country",
         "region": "Americas"
       },
-      "endDate": "2014-07-04",
+      "endDate": "2014-07-02",
       "engagements": [
         "Met Prime Minister Gaston Browne",
         "Gave a public address"
@@ -80633,6 +82004,10 @@
       "officialId": "mariano-rajoy",
       "purpose": "Attended Caribbean Community (CARICOM) Summit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Anexo%3AVisitas_oficiales_al_exterior_del_presidente_del_Gobierno_Mariano_Rajoy"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -83840,10 +85215,10 @@
       },
       "endDate": "2018-07-12",
       "engagements": [],
-      "eventName": "2018 Brussels NATO summit",
+      "eventName": "NATO Summit",
       "id": "pedro-sanchez--2018-07-11--BEL",
       "officialId": "pedro-sanchez",
-      "purpose": "Attended the 2018 Brussels NATO summit",
+      "purpose": "Sánchez attended the NATO summit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -84450,7 +85825,7 @@
       },
       "endDate": "2018-12-01",
       "engagements": [],
-      "eventName": "2018 G20 Buenos Aires summit",
+      "eventName": "G20 Summit",
       "id": "pedro-sanchez--2018-11-30--ARG",
       "officialId": "pedro-sanchez",
       "purpose": "Participation in the G-20 Summit in Buenos Aires",
@@ -84564,7 +85939,7 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Marrakech",
+        "city": "Marrakesh",
         "coordinates": [
           -7.98108,
           31.62947
@@ -85104,7 +86479,7 @@
       },
       "endDate": "2019-06-29",
       "engagements": [],
-      "eventName": "2019 G20 Osaka summit",
+      "eventName": "G20 Summit",
       "id": "pedro-sanchez--2019-06-28--JPN",
       "officialId": "pedro-sanchez",
       "purpose": "Sánchez attended the G20 summit.",
@@ -85165,19 +86540,19 @@
         "countryCode": "FRA",
         "region": "Europe"
       },
-      "endDate": "2019-08-26",
+      "endDate": "2019-08-25",
       "engagements": [],
-      "eventName": "45th G7 summit",
-      "id": "pedro-sanchez--2019-08-24--FRA",
+      "eventName": null,
+      "id": "pedro-sanchez--2019-08-25--FRA",
       "officialId": "pedro-sanchez",
-      "purpose": "Attended the 45th G7 summit",
+      "purpose": "Sánchez attended the G7 summit.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/45th_G7_summit"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Pedro_S%C3%A1nchez"
         }
       ],
-      "startDate": "2019-08-24",
+      "startDate": "2019-08-25",
       "statusHint": null,
       "type": "summit"
     },
@@ -85282,7 +86657,7 @@
       },
       "endDate": "2019-12-04",
       "engagements": [],
-      "eventName": "2019 London NATO summit",
+      "eventName": "NATO Summit",
       "id": "pedro-sanchez--2019-12-03--GBR",
       "officialId": "pedro-sanchez",
       "purpose": "Sánchez travelled to Watford to attend the 30th NATO summit.",
@@ -85966,11 +87341,11 @@
       "eventName": null,
       "id": "pedro-sanchez--2020-10-24--VAT",
       "officialId": "pedro-sanchez",
-      "purpose": "Audience with Pope Francis.",
+      "purpose": "Pope Francis met Spain’s Prime Minister Pedro Sánchez to discuss bilateral ties, Church–State dialogue, the health crisis, European integra…",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Pedro_S%C3%A1nchez"
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_Holy_See_under_Pope_Francis"
         },
         {
           "label": "COLT dataset",
@@ -86084,8 +87459,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -86392,10 +87767,10 @@
       },
       "endDate": "2021-06-14",
       "engagements": [],
-      "eventName": "2021 Brussels NATO summit",
+      "eventName": null,
       "id": "pedro-sanchez--2021-06-14--BEL",
       "officialId": "pedro-sanchez",
-      "purpose": "Attended the 2021 Brussels NATO summit",
+      "purpose": "Sánchez attended the 31st NATO summit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -86749,7 +88124,7 @@
       "engagements": [
         "Met Prime Minister Mario Draghi"
       ],
-      "eventName": "2021 G20 Rome summit",
+      "eventName": "G20 Summit",
       "id": "pedro-sanchez--2021-10-29--ITA",
       "officialId": "pedro-sanchez",
       "purpose": "Sánchez attended the G20 summit.",
@@ -87319,10 +88694,10 @@
       "engagements": [
         "He also attended the European Council."
       ],
-      "eventName": "2022 Brussels extraordinary NATO summit",
+      "eventName": "NATO Summit",
       "id": "pedro-sanchez--2022-03-24--BEL",
       "officialId": "pedro-sanchez",
-      "purpose": "Attended the 2022 Brussels extraordinary NATO summit",
+      "purpose": "Sánchez travelled to Brussels to attend an extraordinary NATO summit to discuss the Russian invasion of Ukraine.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -88161,10 +89536,10 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Sharm el-Sheikh",
+        "city": "Sharm El Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -88177,7 +89552,7 @@
       "eventName": "Conference of the Parties (COP)",
       "id": "pedro-sanchez--2022-11-07--EGY",
       "officialId": "pedro-sanchez",
-      "purpose": "Sánchez travelled to Sharm el-Sheikh to attend the 2022 United Nations Climate Change Conference.",
+      "purpose": "Sánchez travelled to Sharm El Sheikh to attend the 2022 United Nations Climate Change Conference.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -88208,7 +89583,7 @@
         "Met President Joko Widodo",
         "Gave a public address"
       ],
-      "eventName": "2022 G20 Bali summit",
+      "eventName": "G20 Summit",
       "id": "pedro-sanchez--2022-11-14--IDN",
       "officialId": "pedro-sanchez",
       "purpose": "Sánchez attended the G20 summit.",
@@ -89010,7 +90385,7 @@
       },
       "endDate": "2023-07-12",
       "engagements": [],
-      "eventName": "2023 Vilnius NATO summit",
+      "eventName": "North Atlantic Treaty Organization (NATO) Summit",
       "id": "pedro-sanchez--2023-07-11--LTU",
       "officialId": "pedro-sanchez",
       "purpose": "Sánchez travelled to Vilnius to attend the 33rd NATO summit.",
@@ -89466,7 +90841,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_Iraq"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Pedro_S%C3%A1nchez"
         },
         {
           "label": "COLT dataset",
@@ -90518,11 +91893,11 @@
       "eventName": null,
       "id": "pedro-sanchez--2024-10-11--VAT",
       "officialId": "pedro-sanchez",
-      "purpose": "Audience with Pope Francis",
+      "purpose": "Pope Francis met Spanish PM Sánchez.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Pedro_S%C3%A1nchez"
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_Holy_See_under_Pope_Francis"
         },
         {
           "label": "COLT dataset",
@@ -90680,21 +92055,21 @@
         "Met President Luiz Inacio Lula da Silva",
         "Gave a public address"
       ],
-      "eventName": "2024 G20 Rio de Janeiro summit",
-      "id": "pedro-sanchez--2024-11-16--BRA",
+      "eventName": "G20 Summit",
+      "id": "pedro-sanchez--2024-11-18--BRA",
       "officialId": "pedro-sanchez",
-      "purpose": "Attended the 2024 G20 Rio de Janeiro summit",
+      "purpose": "Sánchez attended the 2024 G20 Rio de Janeiro summit",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/2024_G20_Rio_de_Janeiro_summit"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Pedro_S%C3%A1nchez"
         },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2024-11-16",
+      "startDate": "2024-11-18",
       "statusHint": null,
       "type": "summit"
     },
@@ -90985,7 +92360,7 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Luxembourg City",
+        "city": "Luxembourg",
         "coordinates": [
           6.13,
           49.611388888
@@ -91202,7 +92577,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_Iraq"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Pedro_S%C3%A1nchez"
         },
         {
           "label": "COLT dataset",
@@ -91351,7 +92726,7 @@
       },
       "endDate": "2025-06-25",
       "engagements": [],
-      "eventName": "2025 The Hague NATO summit",
+      "eventName": "North Atlantic Treaty Organization (NATO) Summit",
       "id": "pedro-sanchez--2025-06-24--NLD",
       "officialId": "pedro-sanchez",
       "purpose": "Sánchez attended the 2025 NATO summit.",
@@ -91735,8 +93110,8 @@
       "destination": {
         "city": "Sharm El Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -91932,7 +93307,7 @@
       },
       "endDate": "2025-11-23",
       "engagements": [],
-      "eventName": "2025 G20 Johannesburg summit",
+      "eventName": "G20 Summit",
       "id": "pedro-sanchez--2025-11-22--ZAF",
       "officialId": "pedro-sanchez",
       "purpose": "Sánchez attended the 2025 G20 Johannesburg summit.",
@@ -91955,8 +93330,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -92494,7 +93869,7 @@
       },
       "endDate": "2026-07-08",
       "engagements": [],
-      "eventName": "2026 Ankara NATO summit",
+      "eventName": null,
       "id": "pedro-sanchez--2026-07-07--TUR",
       "officialId": "pedro-sanchez",
       "purpose": "Sánchez attended the 2026 Ankara NATO summit.",
@@ -92632,7 +94007,7 @@
       "eventName": null,
       "id": "pedro-sanchez--2026-10-07--HRV",
       "officialId": "pedro-sanchez",
-      "purpose": "Sanchez is scheduled to attend the 13th EU Med Summit.",
+      "purpose": "Attended the 13th EU Med Summit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -92640,89 +94015,35 @@
         }
       ],
       "startDate": "2026-10-07",
-      "statusHint": "planned",
+      "statusHint": null,
       "type": "summit"
     },
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Budapest",
+        "city": "Brussels",
         "coordinates": [
-          19.040833333,
-          47.498333333
+          4.3525,
+          50.846666666
         ],
-        "countryCode": "HUN",
+        "countryCode": "BEL",
         "region": "Europe"
       },
-      "endDate": "2026-10-23",
+      "endDate": "2026-10-16",
       "engagements": [],
       "eventName": null,
-      "id": "pedro-sanchez--2026-10-22--HUN",
+      "id": "pedro-sanchez--2026-10-15--BEL",
       "officialId": "pedro-sanchez",
-      "purpose": "Sanchez is plan to attend the 70th Anniversary Commemoration Ceremony Hungarian Revolution of 1956.",
+      "purpose": "Attended the European Council.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Pedro_S%C3%A1nchez"
         }
       ],
-      "startDate": "2026-10-22",
-      "statusHint": "planned",
+      "startDate": "2026-10-15",
+      "statusHint": null,
       "type": "other"
-    },
-    {
-      "datePrecision": "month",
-      "destination": {
-        "city": "Antalya",
-        "coordinates": [
-          30.69556,
-          36.90812
-        ],
-        "countryCode": "TUR",
-        "region": "Asia"
-      },
-      "endDate": "2026-11-30",
-      "engagements": [],
-      "eventName": null,
-      "id": "pedro-sanchez--2026-11-01--TUR",
-      "officialId": "pedro-sanchez",
-      "purpose": "Sanchez is scheduled to attend the 2026 United Nations Climate Change Conference.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Pedro_S%C3%A1nchez"
-        }
-      ],
-      "startDate": "2026-11-01",
-      "statusHint": "planned",
-      "type": "conference"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
-        "city": "Dublin",
-        "coordinates": [
-          -6.260277777,
-          53.349722222
-        ],
-        "countryCode": "IRL",
-        "region": "Europe"
-      },
-      "endDate": "2026-11-12",
-      "engagements": [],
-      "eventName": null,
-      "id": "pedro-sanchez--2026-11-12--IRL",
-      "officialId": "pedro-sanchez",
-      "purpose": "Sanchez is plan to attend the 9th European Political Community Summit.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Pedro_S%C3%A1nchez"
-        }
-      ],
-      "startDate": "2026-11-12",
-      "statusHint": "planned",
-      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -92737,7 +94058,7 @@
       },
       "endDate": "2026-12-15",
       "engagements": [],
-      "eventName": "2026 G20 Miami summit",
+      "eventName": null,
       "id": "pedro-sanchez--2026-12-14--USA",
       "officialId": "pedro-sanchez",
       "purpose": "Sanchez is scheduled to attend the G20 summit.",
@@ -92748,33 +94069,6 @@
         }
       ],
       "startDate": "2026-12-14",
-      "statusHint": "planned",
-      "type": "summit"
-    },
-    {
-      "datePrecision": "year",
-      "destination": {
-        "city": "Tirana",
-        "coordinates": [
-          19.818055555,
-          41.328333333
-        ],
-        "countryCode": "ALB",
-        "region": "Europe"
-      },
-      "endDate": "2027-12-31",
-      "engagements": [],
-      "eventName": "2027 Tirana NATO summit",
-      "id": "pedro-sanchez--2027-01-01--ALB",
-      "officialId": "pedro-sanchez",
-      "purpose": "Attended the 2027 Tirana NATO summit",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/2027_Tirana_NATO_summit"
-        }
-      ],
-      "startDate": "2027-01-01",
       "statusHint": "planned",
       "type": "summit"
     },

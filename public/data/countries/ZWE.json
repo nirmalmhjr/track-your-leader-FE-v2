@@ -719,7 +719,7 @@
       "fullName": "Kembo Mohadi",
       "id": "kembo-mohadi",
       "party": "Zimbabwe African National Union – Patriotic Front",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vice_President_of_Zimbabwe%2C_Mr._Kembo_Mohadi%2C_at_the_Munhumutapa_Building%2C_in_Harare%2C_Zimbabwe_on_November_03%2C_2018_(cropped).JPG?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vice_President_of_Zimbabwe%2C_Mr._Kembo_Mohadi%2C_on_November_03%2C_2018_(cropped).JPG?width=160",
       "positions": [
         {
           "categories": [
@@ -1355,7 +1355,7 @@
           "url": "https://en.wikipedia.org/wiki/Cain_Mathema"
         }
       ],
-      "summary": "Cain Ginyilitshe Ndabazekhaya Mathema (born 25 January 1947) is a Zimbabwean politician and writer. He has held various cabinet roles in the Zimbabwean government.",
+      "summary": "Cain Ginyilitshe Ndabazekhaya Mathema (born 28 January 1948) is a Zimbabwean politician and writer. He has held various cabinet roles in the Zimbabwean government.",
       "wikidataId": "Q5017585"
     },
     {
@@ -3231,6 +3231,35 @@
     {
       "aliases": [],
       "countryCode": "ZWE",
+      "fullName": "Kudakwashe Tagwirei",
+      "id": "kudakwashe-tagwirei",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "kudakwashe-tagwirei-p1",
+          "ministry": "Ministry of Economic Development and Investment Promotion",
+          "portfolio": null,
+          "startDate": "2026-12-01",
+          "title": "Minister of Economic Development and Investment Promotion"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/zimbabwe/"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
+    },
+    {
+      "aliases": [],
+      "countryCode": "ZWE",
       "fullName": "Kumbirai Kangai",
       "id": "kumbirai-kangai",
       "party": null,
@@ -3455,9 +3484,20 @@
           ],
           "endDate": null,
           "id": "mthuli-ncube-p2",
+          "ministry": "Ministry of Finance",
+          "portfolio": "finance",
+          "startDate": "2026-12-01",
+          "title": "Minister of Finance"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-12-01",
+          "id": "mthuli-ncube-p3",
           "ministry": "Ministry of Finance and Investment Promotion",
           "portfolio": "finance",
-          "startDate": "2018-09-10",
+          "startDate": null,
           "title": "Minister of Finance and Investment Promotion"
         }
       ],
@@ -4871,7 +4911,7 @@
           "url": "https://en.wikipedia.org/wiki/Simbarashe_Mumbengegwi"
         }
       ],
-      "summary": "Simbarashe Simbanenduku Mumbengegwi (born 20 July 1945) is a Zimbabwean politician and diplomat currently serving as Minister of State for Presidential Affairs and Monitoring Government Programmes. Previously he was acting Foreign Minister for a few days following the resignation of former President Robert Mugabe He had previously served as Zimbabwe's Minister of Foreign Affairs from 2005 to 2017.",
+      "summary": "Simbarashe Simbanenduku Mumbengegwi (born 20 July 1945) is a Zimbabwean politician and diplomat currently serving as Minister of State for Presidential Affairs and Monitoring Government Programmes. Previously he was acting Foreign Minister for a few days following the resignation of former President Robert Mugabe.",
       "wikidataId": "Q514464"
     },
     {
@@ -6098,6 +6138,35 @@
     {
       "aliases": [],
       "countryCode": "ZWE",
+      "fullName": "David Hamadziripi",
+      "id": "david-hamadziripi",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "diplomat"
+          ],
+          "endDate": null,
+          "id": "david-hamadziripi-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-12-01",
+          "title": "Ambassador to the US"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/zimbabwe/"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
+    },
+    {
+      "aliases": [],
+      "countryCode": "ZWE",
       "fullName": "Taonga Mushayavanhu",
       "id": "taonga-mushayavanhu",
       "party": null,
@@ -6136,7 +6205,7 @@
           "categories": [
             "diplomat"
           ],
-          "endDate": null,
+          "endDate": "2026-12-01",
           "id": "vacant-zwe-p1",
           "ministry": null,
           "portfolio": null,
@@ -6219,7 +6288,7 @@
       "fullName": "David Karimanzira",
       "id": "david-karimanzira",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Aston_Webb_Hall%2C_Birmingham_University.jpg?width=160",
+      "photoUrl": null,
       "positions": [
         {
           "categories": [
@@ -6950,8 +7019,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -8918,12 +8987,12 @@
         "countryCode": "ARE",
         "region": "Asia"
       },
-      "endDate": "2022-03-17",
+      "endDate": "2022-03-15",
       "engagements": [
         "Gave a public address"
       ],
       "eventName": null,
-      "id": "emmerson-mnangagwa--2022-03-14--ARE",
+      "id": "emmerson-mnangagwa--2022-03-13--ARE",
       "officialId": "emmerson-mnangagwa",
       "purpose": "Participated in business and investment events held alongside Expo 2020 Dubai.",
       "sources": [
@@ -8936,7 +9005,7 @@
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2022-03-14",
+      "startDate": "2022-03-13",
       "statusHint": null,
       "type": "conference"
     },
@@ -9089,8 +9158,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -9241,8 +9310,8 @@
       "destination": {
         "city": "Sharm El-Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -9254,7 +9323,7 @@
       "eventName": "Conference of the Parties (COP)",
       "id": "emmerson-mnangagwa--2022-11-06--EGY",
       "officialId": "emmerson-mnangagwa",
-      "purpose": "Attended Conference of the Parties (COP)",
+      "purpose": "Attended the 2022 United Nations Climate Change Conference (COP27).",
       "sources": [
         {
           "label": "Wikipedia",
@@ -9360,8 +9429,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -9382,33 +9451,6 @@
         }
       ],
       "startDate": "2022-12-08",
-      "statusHint": null,
-      "type": "summit"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
-        "city": "Washington, D.C.",
-        "coordinates": [
-          -77.036666666,
-          38.895
-        ],
-        "countryCode": "USA",
-        "region": "Americas"
-      },
-      "endDate": "2022-12-15",
-      "engagements": [],
-      "eventName": null,
-      "id": "emmerson-mnangagwa--2022-12-13--USA",
-      "officialId": "emmerson-mnangagwa",
-      "purpose": "Attended the United States–Africa Leaders Summit 2022.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Emmerson_Mnangagwa"
-        }
-      ],
-      "startDate": "2022-12-13",
       "statusHint": null,
       "type": "summit"
     },
@@ -9628,8 +9670,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -9723,8 +9765,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -9784,8 +9826,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -9812,8 +9854,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -10017,14 +10059,13 @@
       "destination": {
         "city": "Rome",
         "coordinates": [
-          12.4964,
-          41.9028
+          12.482777777,
+          41.893055555
         ],
         "countryCode": "ITA",
-        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2024-01-31",
+      "endDate": "2024-01-29",
       "engagements": [
         "Met Prime Minister Giorgia Meloni",
         "Gave a public address"
@@ -10032,8 +10073,12 @@
       "eventName": "Italy-Africa Summit",
       "id": "emmerson-mnangagwa--2024-01-28--ITA",
       "officialId": "emmerson-mnangagwa",
-      "purpose": "Attended Italy-Africa Summit",
+      "purpose": "Participated in the inaugural Italy–Africa Summit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Emmerson_Mnangagwa"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -11395,8 +11440,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -11501,6 +11546,64 @@
       "startDate": "2026-09-19",
       "statusHint": null,
       "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Moscow",
+        "coordinates": [
+          37.6175,
+          55.750555555
+        ],
+        "countryCode": "RUS",
+        "region": "Europe"
+      },
+      "endDate": "2026-10-29",
+      "engagements": [
+        "He sought Russian investment in energy, mining, agriculture and digital technology."
+      ],
+      "eventName": null,
+      "id": "emmerson-mnangagwa--2026-10-28--RUS",
+      "officialId": "emmerson-mnangagwa",
+      "purpose": "Attended the third Russia–Africa Summit as chairperson of the Common Market for Eastern and Southern Africa (COMESA).",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Emmerson_Mnangagwa"
+        }
+      ],
+      "startDate": "2026-10-28",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Nairobi",
+        "coordinates": [
+          36.817222222,
+          -1.286388888
+        ],
+        "countryCode": "KEN",
+        "region": "Africa"
+      },
+      "endDate": "2026-11-27",
+      "engagements": [
+        "Attended the inaugural Zimbabwe–Kenya Bi-National Commission, aimed at strengthening bilateral relations and cooperation between the two countries."
+      ],
+      "eventName": null,
+      "id": "emmerson-mnangagwa--2026-11-26--KEN",
+      "officialId": "emmerson-mnangagwa",
+      "purpose": "State visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Emmerson_Mnangagwa"
+        }
+      ],
+      "startDate": "2026-11-26",
+      "statusHint": null,
+      "type": "state_visit"
     },
     {
       "datePrecision": "year",
@@ -11811,6 +11914,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Melbourne",
+        "coordinates": [
+          144.963055555,
+          -37.814166666
+        ],
+        "countryCode": "AUS",
+        "region": "Oceania"
+      },
+      "endDate": "1981-10-07",
+      "engagements": [],
+      "eventName": "1981 Commonwealth Heads of Government Meeting",
+      "id": "robert-mugabe--1981-09-30--AUS",
+      "officialId": "robert-mugabe",
+      "purpose": "Attended the 1981 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1981_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1981-09-30",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Washington",
         "coordinates": [
           -77.0369,
@@ -11839,6 +11969,33 @@
       "startDate": "1983-09-12",
       "statusHint": null,
       "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "New Delhi",
+        "coordinates": [
+          77.208888888,
+          28.613888888
+        ],
+        "countryCode": "IND",
+        "region": "Asia"
+      },
+      "endDate": "1983-11-29",
+      "engagements": [],
+      "eventName": "1983 Commonwealth Heads of Government Meeting",
+      "id": "robert-mugabe--1983-11-23--IND",
+      "officialId": "robert-mugabe",
+      "purpose": "Attended the 1983 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1983_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1983-11-23",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -15052,8 +15209,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -15194,8 +15351,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -16254,8 +16411,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -16284,8 +16441,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -17189,8 +17346,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -20036,8 +20193,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -22265,8 +22422,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -22640,8 +22797,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",

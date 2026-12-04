@@ -78,7 +78,7 @@
           "url": "https://en.wikipedia.org/wiki/Albulena_Haxhiu"
         }
       ],
-      "summary": "Albulena Haxhiu (born 11 May 1987) is a Kosovar politician who has served as the acting president of Kosovo in 2026. She has previously served as the Minister of Justice of Kosovo, and as a member of parliament for Vetëvendosje in the Assembly of Kosovo.",
+      "summary": "Albulena Haxhiu (born 11 May 1987) is a Kosovar politician who served as the acting president of Kosovo from April 2026 until October 2026. She has previously served as the Minister of Justice of Kosovo, and as a member of parliament for Vetëvendosje in the Assembly of Kosovo.",
       "wikidataId": "Q13036897"
     },
     {
@@ -237,7 +237,7 @@
           "url": "https://en.wikipedia.org/wiki/Hashim_Tha%C3%A7i"
         }
       ],
-      "summary": "Hashim Thaçi (born 24 April 1968) is a Kosovan politician who was the first prime minister of Kosovo (2008–2014) and the foreign minister and deputy prime minister (2014–2016) in the cabinet led by Isa Mustafa. He also served as president of Kosovo from 2016 until his resignation in 2020.",
+      "summary": "Hashim Thaçi (born 24 April 1968) is a Kosovan politician and convicted war criminal who was the first prime minister of Kosovo (2008–2014) and the foreign minister and deputy prime minister (2014–2016) in the cabinet led by Isa Mustafa. He also served as president of Kosovo from 2016 until his resignation in 2020.",
       "wikidataId": "Q57634"
     },
     {
@@ -437,7 +437,7 @@
       "fullName": "Albin Kurti",
       "id": "albin-kurti",
       "party": "Vetëvendosje!",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Albin_Kurti_2022.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Albin_Kurti_2026_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -733,7 +733,7 @@
           "url": "https://en.wikipedia.org/wiki/Ramush_Haradinaj"
         }
       ],
-      "summary": "Ramush Haradinaj is a Kosovar politician who served as prime minister of Kosovo from 2004 to 2005 and from 2017 to 2020. He was the leader of the AAK party from its founding in 2000 until May 2026, and is a former officer and leader of the Kosovo Liberation Army (KLA).",
+      "summary": "Ramush Haradinaj is a Kosovar Albanian politician who served as prime minister of Kosovo from 2004 to 2005 and from 2017 to 2020. He was the leader of the AAK party from its founding in 2000 until May 2026, and is a former officer and leader of the Kosovo Liberation Army (KLA).",
       "wikidataId": "Q316553"
     },
     {
@@ -2157,6 +2157,7 @@
     },
     {
       "aliases": [
+        "Fitore Pacolli",
         "Fitore Pacolli Dalipi"
       ],
       "countryCode": "XKX",
@@ -2181,9 +2182,13 @@
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/kosovo/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Fitore_Pacolli"
         }
       ],
-      "summary": "Kosovar politician.",
+      "summary": "Fitore Pacolli Dalipi (born 27 April 1982) is a Kosovar Albanian politician who currently serves as the Minister of Environment and Spatial Planning of the Republic of Kosovo. A long-term member of the Vetëvendosje movement and its leadership, she previously served multiple terms as a Member of the Assembly of Kosovo with a focus on environmental protection and agriculture.",
       "wikidataId": "Q61079963"
     },
     {
@@ -2585,24 +2590,55 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Skopje",
+        "coordinates": [
+          21.431666666,
+          41.996111111
+        ],
+        "countryCode": "MKD",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2019-11-04",
+      "engagements": [],
+      "eventName": null,
+      "id": "albin-kurti--2019-11-04--MKD",
+      "officialId": "albin-kurti",
+      "purpose": "Visit to North Macedonia",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_Macedonia"
+        }
+      ],
+      "startDate": "2019-11-04",
+      "statusHint": null,
+      "type": "state_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Tirana",
         "coordinates": [
           19.818055555,
           41.328333333
         ],
         "countryCode": "ALB",
-        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2020-02-12",
+      "endDate": "2020-02-11",
       "engagements": [
         "Met Prime Minister Edi Rama"
       ],
       "eventName": null,
       "id": "albin-kurti--2020-02-11--ALB",
       "officialId": "albin-kurti",
-      "purpose": "Visit to Albania",
+      "purpose": "Official visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -2615,16 +2651,15 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Berlin",
+        "city": "Munich",
         "coordinates": [
-          13.405,
-          52.52
+          11.575,
+          48.1375
         ],
         "countryCode": "DEU",
-        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2020-02-17",
+      "endDate": "2020-02-14",
       "engagements": [
         "Signed agreements",
         "Gave a public address"
@@ -2632,8 +2667,12 @@
       "eventName": "Munich Security Conference",
       "id": "albin-kurti--2020-02-14--DEU",
       "officialId": "albin-kurti",
-      "purpose": "Attended Munich Security Conference",
+      "purpose": "Munich Security Conference",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -2648,20 +2687,23 @@
       "destination": {
         "city": "London",
         "coordinates": [
-          -0.1276,
-          51.5072
+          -0.1275,
+          51.507222222
         ],
         "countryCode": "GBR",
-        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2020-02-25",
+      "endDate": "2020-02-24",
       "engagements": [],
       "eventName": "Western Balkans Investment Summit",
       "id": "albin-kurti--2020-02-24--GBR",
       "officialId": "albin-kurti",
-      "purpose": "Attended Western Balkans Investment Summit",
+      "purpose": "European Bank for Reconstruction and Development",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -2676,14 +2718,13 @@
       "destination": {
         "city": "Brussels",
         "coordinates": [
-          4.351666666,
+          4.3525,
           50.846666666
         ],
         "countryCode": "BEL",
-        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2021-04-29",
+      "endDate": "2021-04-28",
       "engagements": [
         "Met Prime Minister Alexander De Croo",
         "Gave a public address"
@@ -2691,8 +2732,12 @@
       "eventName": null,
       "id": "albin-kurti--2021-04-28--BEL",
       "officialId": "albin-kurti",
-      "purpose": "Visit to Belgium",
+      "purpose": "Official visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -2763,11 +2808,10 @@
       "destination": {
         "city": "Brussels",
         "coordinates": [
-          4.351666666,
+          4.3525,
           50.846666666
         ],
         "countryCode": "BEL",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2021-06-15",
@@ -2778,8 +2822,12 @@
       "eventName": "NATO Summit",
       "id": "albin-kurti--2021-06-15--BEL",
       "officialId": "albin-kurti",
-      "purpose": "Attended NATO Summit",
+      "purpose": "Belgrade–Pristina negotiations",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -2825,11 +2873,10 @@
       "destination": {
         "city": "Paris",
         "coordinates": [
-          2.3522,
-          48.8566
+          2.352222222,
+          48.856666666
         ],
         "countryCode": "FRA",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2021-06-23",
@@ -2837,11 +2884,15 @@
         "Met President Emmanuel Macron",
         "Gave a public address"
       ],
-      "eventName": null,
+      "eventName": "Meeting with Emmanuel Macron",
       "id": "albin-kurti--2021-06-23--FRA",
       "officialId": "albin-kurti",
-      "purpose": "Visit to France",
+      "purpose": "Meeting with Emmanuel Macron",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -2849,7 +2900,7 @@
       ],
       "startDate": "2021-06-23",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
@@ -2948,18 +2999,21 @@
           45.813055555
         ],
         "countryCode": "HRV",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2021-07-25",
       "engagements": [
         "Met Prime Minister Andrej Plenkovic"
       ],
-      "eventName": null,
+      "eventName": "Meeting the wounded on the bus crash on Slavonski Brod",
       "id": "albin-kurti--2021-07-25--HRV",
       "officialId": "albin-kurti",
-      "purpose": "Visit to Croatia",
+      "purpose": "Meeting the wounded on the bus crash on Slavonski Brod",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -3000,24 +3054,27 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Ljubljana",
+        "city": "Bled",
         "coordinates": [
-          14.506111111,
-          46.051388888
+          14.114722222,
+          46.368333333
         ],
         "countryCode": "SVN",
-        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2021-09-02",
+      "endDate": "2021-09-01",
       "engagements": [
         "Met Prime Minister Janez Jansa"
       ],
-      "eventName": "Bled Strategic Forum (BSF)",
+      "eventName": "16th Bled Strategic Forum",
       "id": "albin-kurti--2021-09-01--SVN",
       "officialId": "albin-kurti",
-      "purpose": "Attended Bled Strategic Forum (BSF)",
+      "purpose": "16th Bled Strategic Forum",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -3064,7 +3121,6 @@
           41.996111111
         ],
         "countryCode": "MKD",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2021-09-16",
@@ -3074,8 +3130,12 @@
       "eventName": null,
       "id": "albin-kurti--2021-09-16--MKD",
       "officialId": "albin-kurti",
-      "purpose": "Visit to North Macedonia",
+      "purpose": "Official visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -3216,7 +3276,6 @@
           48.208333333
         ],
         "countryCode": "AUT",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2021-11-23",
@@ -3224,16 +3283,20 @@
         "Met Chancellor Alexander Schallenberg"
       ],
       "eventName": null,
-      "id": "albin-kurti--2021-11-22--AUT",
+      "id": "albin-kurti--2021-11-23--AUT",
       "officialId": "albin-kurti",
-      "purpose": "Visit to Austria",
+      "purpose": "Official visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2021-11-22",
+      "startDate": "2021-11-23",
       "statusHint": null,
       "type": "official_visit"
     },
@@ -3301,22 +3364,25 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Berlin",
+        "city": "Munich",
         "coordinates": [
-          13.405,
-          52.52
+          11.575,
+          48.1375
         ],
         "countryCode": "DEU",
-        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2022-02-20",
+      "endDate": "2022-02-21",
       "engagements": [],
       "eventName": "Munich Security Conference",
       "id": "albin-kurti--2022-02-18--DEU",
       "officialId": "albin-kurti",
-      "purpose": "Attended Munich Security Conference",
+      "purpose": "Munich Security Conference",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -3342,11 +3408,15 @@
       "engagements": [
         "Met Prime Minister Boris Johnson"
       ],
-      "eventName": "Western Balkans Summit",
+      "eventName": "Western Balkans Investment Summit 2022",
       "id": "albin-kurti--2022-02-28--GBR",
       "officialId": "albin-kurti",
-      "purpose": "Attended Western Balkans Summit",
+      "purpose": "Western Balkans Investment Summit 2022",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -3359,13 +3429,12 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Ankara",
+        "city": "Antalya",
         "coordinates": [
-          32.8597,
-          39.9334
+          30.69556,
+          36.90812
         ],
         "countryCode": "TUR",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2022-03-12",
@@ -3375,8 +3444,12 @@
       "eventName": "Antalya Diplomacy Forum",
       "id": "albin-kurti--2022-03-12--TUR",
       "officialId": "albin-kurti",
-      "purpose": "Attended Antalya Diplomacy Forum",
+      "purpose": "Antalya Diplomacy Forum",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -3395,24 +3468,27 @@
           59.913333333
         ],
         "countryCode": "NOR",
-        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2022-03-30",
+      "endDate": "2022-03-29",
       "engagements": [
         "Met Prime Minister Jonas Gahr Store"
       ],
       "eventName": null,
-      "id": "albin-kurti--2022-03-28--NOR",
+      "id": "albin-kurti--2022-03-27--NOR",
       "officialId": "albin-kurti",
-      "purpose": "Visit to Norway",
+      "purpose": "Official visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2022-03-28",
+      "startDate": "2022-03-27",
       "statusHint": null,
       "type": "official_visit"
     },
@@ -3425,7 +3501,6 @@
           37.984166666
         ],
         "countryCode": "GRC",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2022-04-09",
@@ -3433,16 +3508,20 @@
         "Met Prime Minister Kyriakos Mitsotakis"
       ],
       "eventName": "Delphi Economic Forum",
-      "id": "albin-kurti--2022-04-07--GRC",
+      "id": "albin-kurti--2022-04-06--GRC",
       "officialId": "albin-kurti",
-      "purpose": "Attended Delphi Economic Forum",
+      "purpose": "Delphi Economic Forum",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2022-04-07",
+      "startDate": "2022-04-06",
       "statusHint": null,
       "type": "conference"
     },
@@ -3477,22 +3556,25 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Washington",
+        "city": "Washington, D.C.",
         "coordinates": [
-          -77.0369,
-          38.9072
+          -77.036666666,
+          38.895
         ],
         "countryCode": "USA",
-        "precision": "country",
         "region": "Americas"
       },
-      "endDate": "2022-04-27",
+      "endDate": "2022-04-29",
       "engagements": [],
-      "eventName": null,
+      "eventName": "Funeral ceremony of Madeleine Albright",
       "id": "albin-kurti--2022-04-26--USA",
       "officialId": "albin-kurti",
-      "purpose": "Visit to United States",
+      "purpose": "Funeral ceremony of Madeleine Albright",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -3507,22 +3589,25 @@
       "destination": {
         "city": "Berlin",
         "coordinates": [
-          13.405,
-          52.52
+          13.383333333,
+          52.516666666
         ],
         "countryCode": "DEU",
-        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2022-05-05",
+      "endDate": "2022-05-04",
       "engagements": [
         "Met Chancellor Olaf Scholz"
       ],
       "eventName": null,
       "id": "albin-kurti--2022-05-04--DEU",
       "officialId": "albin-kurti",
-      "purpose": "Visit to Germany",
+      "purpose": "Official visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -3535,24 +3620,27 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Washington",
+        "city": "San Francisco",
         "coordinates": [
-          -77.0369,
-          38.9072
+          -122.419444444,
+          37.775
         ],
         "countryCode": "USA",
-        "precision": "country",
         "region": "Americas"
       },
-      "endDate": "2022-05-22",
+      "endDate": "2022-05-23",
       "engagements": [
         "Gave a public address"
       ],
       "eventName": null,
       "id": "albin-kurti--2022-05-06--USA",
       "officialId": "albin-kurti",
-      "purpose": "Visit to United States",
+      "purpose": "Official visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -3560,7 +3648,7 @@
       ],
       "startDate": "2022-05-06",
       "statusHint": null,
-      "type": "other"
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
@@ -3694,23 +3782,27 @@
         "precision": "country",
         "region": "Americas"
       },
-      "endDate": "2022-07-28",
+      "endDate": "2022-07-26",
       "engagements": [
         "Signed agreements"
       ],
       "eventName": null,
-      "id": "albin-kurti--2022-07-27--USA",
+      "id": "albin-kurti--2022-07-25--USA",
       "officialId": "albin-kurti",
-      "purpose": "Visit to United States",
+      "purpose": "Working visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2022-07-27",
+      "startDate": "2022-07-25",
       "statusHint": null,
-      "type": "other"
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
@@ -3741,30 +3833,29 @@
       "type": "multilateral_meeting"
     },
     {
-      "datePrecision": "month",
+      "datePrecision": "day",
       "destination": {
         "city": "Tokyo",
         "coordinates": [
-          139.6917,
-          35.6895
+          139.691666666,
+          35.689444444
         ],
         "countryCode": "JPN",
-        "precision": "country",
         "region": "Asia"
       },
-      "endDate": "2022-09-30",
+      "endDate": "2022-09-28",
       "engagements": [],
-      "eventName": null,
-      "id": "albin-kurti--2022-09-01--JPN",
+      "eventName": "State Funeral of Shinzo Abe",
+      "id": "albin-kurti--2022-09-26--JPN",
       "officialId": "albin-kurti",
-      "purpose": "Visit to Japan",
+      "purpose": "State Funeral of Shinzo Abe",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Japan%E2%80%93Kosovo_relations"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
         }
       ],
-      "startDate": "2022-09-01",
+      "startDate": "2022-09-26",
       "statusHint": null,
       "type": "other"
     },
@@ -3829,11 +3920,10 @@
       "destination": {
         "city": "Berlin",
         "coordinates": [
-          13.405,
-          52.52
+          13.383333333,
+          52.516666666
         ],
         "countryCode": "DEU",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2022-11-03",
@@ -3843,8 +3933,12 @@
       "eventName": "Berlin Process Summit",
       "id": "albin-kurti--2022-11-03--DEU",
       "officialId": "albin-kurti",
-      "purpose": "Attended Berlin Process Summit",
+      "purpose": "Berlin Process",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -3866,7 +3960,7 @@
         "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2022-11-11",
+      "endDate": "2022-11-10",
       "engagements": [
         "Met President Emmanuel Macron",
         "Gave a public address"
@@ -3874,8 +3968,12 @@
       "eventName": "Paris Peace Forum",
       "id": "albin-kurti--2022-11-10--FRA",
       "officialId": "albin-kurti",
-      "purpose": "Attended Paris Peace Forum",
+      "purpose": "Paris Peace Forum",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -3894,7 +3992,6 @@
           59.437222222
         ],
         "countryCode": "EST",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2022-11-18",
@@ -3902,16 +3999,20 @@
         "Met Prime Minister Kaja Kallas"
       ],
       "eventName": null,
-      "id": "albin-kurti--2022-11-17--EST",
+      "id": "albin-kurti--2022-11-18--EST",
       "officialId": "albin-kurti",
-      "purpose": "Visit to Estonia",
+      "purpose": "Official visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2022-11-17",
+      "startDate": "2022-11-18",
       "statusHint": null,
       "type": "official_visit"
     },
@@ -4075,7 +4176,6 @@
           50.0875
         ],
         "countryCode": "CZE",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2022-12-15",
@@ -4083,8 +4183,12 @@
       "eventName": null,
       "id": "albin-kurti--2022-12-15--CZE",
       "officialId": "albin-kurti",
-      "purpose": "Visit to Czechia",
+      "purpose": "Working visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -4092,7 +4196,7 @@
       ],
       "startDate": "2022-12-15",
       "statusHint": null,
-      "type": "other"
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
@@ -4114,8 +4218,12 @@
       "eventName": null,
       "id": "albin-kurti--2023-01-12--AUT",
       "officialId": "albin-kurti",
-      "purpose": "Visit to Austria",
+      "purpose": "Official visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -4158,13 +4266,12 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Ankara",
+        "city": "Istanbul",
         "coordinates": [
-          32.8597,
-          39.9334
+          28.960277777,
+          41.01
         ],
         "countryCode": "TUR",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2023-02-03",
@@ -4174,8 +4281,12 @@
       "eventName": null,
       "id": "albin-kurti--2023-02-03--TUR",
       "officialId": "albin-kurti",
-      "purpose": "Visit to Türkiye",
+      "purpose": "Working visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -4202,16 +4313,20 @@
         "Met Chancellor Olaf Scholz"
       ],
       "eventName": "Munich Security Conference",
-      "id": "albin-kurti--2023-02-17--DEU",
+      "id": "albin-kurti--2023-02-18--DEU",
       "officialId": "albin-kurti",
-      "purpose": "Attended Munich Security Conference",
+      "purpose": "Munich Security Conference",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2023-02-17",
+      "startDate": "2023-02-18",
       "statusHint": null,
       "type": "conference"
     },
@@ -4276,43 +4391,45 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Paris",
+        "city": "Strasbourg",
         "coordinates": [
-          2.3522,
-          48.8566
+          7.752222222,
+          48.573333333
         ],
         "countryCode": "FRA",
-        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2023-03-16",
+      "endDate": "2023-03-15",
       "engagements": [
         "Gave a public address"
       ],
       "eventName": null,
-      "id": "albin-kurti--2023-03-14--FRA",
+      "id": "albin-kurti--2023-03-15--FRA",
       "officialId": "albin-kurti",
-      "purpose": "Visit to France",
+      "purpose": "Working visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2023-03-14",
+      "startDate": "2023-03-15",
       "statusHint": null,
-      "type": "other"
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Skopje",
+        "city": "Ohrid",
         "coordinates": [
-          21.431666666,
-          41.996111111
+          20.801944444,
+          41.116944444
         ],
         "countryCode": "MKD",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2023-03-18",
@@ -4322,8 +4439,12 @@
       "eventName": "European Council-Kosovo-Serbia Trilateral Meeting",
       "id": "albin-kurti--2023-03-18--MKD",
       "officialId": "albin-kurti",
-      "purpose": "Attended European Council-Kosovo-Serbia Trilateral Meeting",
+      "purpose": "Belgrade–Pristina negotiations",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -4331,7 +4452,7 @@
       ],
       "startDate": "2023-03-18",
       "statusHint": null,
-      "type": "multilateral_meeting"
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
@@ -4392,6 +4513,60 @@
       "startDate": "2023-04-28",
       "statusHint": null,
       "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Seoul",
+        "coordinates": [
+          126.99,
+          37.56
+        ],
+        "countryCode": "KOR",
+        "region": "Asia"
+      },
+      "endDate": "2023-05-05",
+      "engagements": [],
+      "eventName": null,
+      "id": "albin-kurti--2023-05-04--KOR",
+      "officialId": "albin-kurti",
+      "purpose": "Working visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        }
+      ],
+      "startDate": "2023-05-04",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Bratislava",
+        "coordinates": [
+          17.1093063,
+          48.1516988
+        ],
+        "countryCode": "SVK",
+        "region": "Europe"
+      },
+      "endDate": "2023-05-31",
+      "engagements": [],
+      "eventName": "Globsec Forum",
+      "id": "albin-kurti--2023-05-31--SVK",
+      "officialId": "albin-kurti",
+      "purpose": "Globsec Forum",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        }
+      ],
+      "startDate": "2023-05-31",
+      "statusHint": null,
+      "type": "conference"
     },
     {
       "datePrecision": "day",
@@ -4500,8 +4675,12 @@
       "eventName": null,
       "id": "albin-kurti--2023-06-22--VAT",
       "officialId": "albin-kurti",
-      "purpose": "Visit to Vatican City",
+      "purpose": "Official visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -4528,8 +4707,12 @@
       "eventName": null,
       "id": "albin-kurti--2023-06-26--GBR",
       "officialId": "albin-kurti",
-      "purpose": "Visit to United Kingdom",
+      "purpose": "Official visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -4537,7 +4720,7 @@
       ],
       "startDate": "2023-06-26",
       "statusHint": null,
-      "type": "other"
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
@@ -4616,8 +4799,12 @@
       "eventName": null,
       "id": "albin-kurti--2023-08-21--GRC",
       "officialId": "albin-kurti",
-      "purpose": "Visit to Greece",
+      "purpose": "Working visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -4630,13 +4817,12 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Ljubljana",
+        "city": "Bled",
         "coordinates": [
-          14.506111111,
-          46.051388888
+          14.114722222,
+          46.368333333
         ],
         "countryCode": "SVN",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2023-08-28",
@@ -4647,8 +4833,12 @@
       "eventName": "Bled Strategic Forum",
       "id": "albin-kurti--2023-08-27--SVN",
       "officialId": "albin-kurti",
-      "purpose": "Attended Bled Strategic Forum",
+      "purpose": "Bled Strategic Forum",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -4754,10 +4944,9 @@
           46.94798
         ],
         "countryCode": "CHE",
-        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2023-09-23",
+      "endDate": "2023-09-22",
       "engagements": [
         "Met President Alain Berset",
         "Gave a public address"
@@ -4765,8 +4954,12 @@
       "eventName": null,
       "id": "albin-kurti--2023-09-22--CHE",
       "officialId": "albin-kurti",
-      "purpose": "Visit to Switzerland",
+      "purpose": "Official visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -4779,13 +4972,12 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "London",
+        "city": "Liverpool",
         "coordinates": [
-          -0.1276,
-          51.5072
+          -2.991666666,
+          53.407222222
         ],
         "countryCode": "GBR",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2023-10-09",
@@ -4793,18 +4985,22 @@
         "Gave a public address"
       ],
       "eventName": null,
-      "id": "albin-kurti--2023-10-08--GBR",
+      "id": "albin-kurti--2023-10-09--GBR",
       "officialId": "albin-kurti",
-      "purpose": "Visit to United Kingdom",
+      "purpose": "Working visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2023-10-08",
+      "startDate": "2023-10-09",
       "statusHint": null,
-      "type": "other"
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
@@ -4824,16 +5020,20 @@
         "Gave a public address"
       ],
       "eventName": "Berlin Process Summit",
-      "id": "albin-kurti--2023-10-15--ALB",
+      "id": "albin-kurti--2023-10-16--ALB",
       "officialId": "albin-kurti",
-      "purpose": "Attended Berlin Process Summit",
+      "purpose": "Berlin Process",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2023-10-15",
+      "startDate": "2023-10-16",
       "statusHint": null,
       "type": "summit"
     },
@@ -4909,22 +5109,26 @@
         "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2023-11-11",
+      "endDate": "2023-11-09",
       "engagements": [
         "Met President Emmanuel Macron",
         "Gave a public address"
       ],
       "eventName": "Paris Peace Forum",
-      "id": "albin-kurti--2023-11-08--FRA",
+      "id": "albin-kurti--2023-11-09--FRA",
       "officialId": "albin-kurti",
-      "purpose": "Attended Paris Peace Forum",
+      "purpose": "Paris Peace Forum",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2023-11-08",
+      "startDate": "2023-11-09",
       "statusHint": null,
       "type": "conference"
     },
@@ -4968,15 +5172,19 @@
         "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2023-11-13",
+      "endDate": "2023-11-12",
       "engagements": [
         "Gave a public address"
       ],
       "eventName": "Vienna Economic Forum",
       "id": "albin-kurti--2023-11-12--AUT",
       "officialId": "albin-kurti",
-      "purpose": "Attended Vienna Economic Forum",
+      "purpose": "Vienna Economic Forum",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -5066,8 +5274,12 @@
       "eventName": null,
       "id": "albin-kurti--2023-12-14--BEL",
       "officialId": "albin-kurti",
-      "purpose": "Visit to Belgium",
+      "purpose": "Working visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -5075,35 +5287,38 @@
       ],
       "startDate": "2023-12-14",
       "statusHint": null,
-      "type": "other"
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Bern",
+        "city": "Davos",
         "coordinates": [
-          7.44743,
-          46.94798
+          9.839833333,
+          46.809055555
         ],
         "countryCode": "CHE",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2024-01-19",
       "engagements": [
         "Gave a public address"
       ],
-      "eventName": "World Economic Forum (WEF) Davos",
-      "id": "albin-kurti--2024-01-15--CHE",
+      "eventName": "World Economic Forum",
+      "id": "albin-kurti--2024-01-16--CHE",
       "officialId": "albin-kurti",
-      "purpose": "Attended World Economic Forum (WEF) Davos",
+      "purpose": "World Economic Forum",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2024-01-15",
+      "startDate": "2024-01-16",
       "statusHint": null,
       "type": "conference"
     },
@@ -5123,11 +5338,15 @@
       "engagements": [
         "Met Prime Minister Dimitar Kovacevski"
       ],
-      "eventName": null,
+      "eventName": "Western Balkan Summit",
       "id": "albin-kurti--2024-01-21--MKD",
       "officialId": "albin-kurti",
-      "purpose": "Visit to North Macedonia",
+      "purpose": "Western Balkan Summit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -5135,35 +5354,38 @@
       ],
       "startDate": "2024-01-21",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "summit"
     },
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Washington",
+        "city": "New York City",
         "coordinates": [
-          -77.0369,
-          38.9072
+          -74.006111111,
+          40.712777777
         ],
         "countryCode": "USA",
-        "precision": "country",
         "region": "Americas"
       },
-      "endDate": "2024-02-09",
+      "endDate": "2024-02-08",
       "engagements": [
         "Gave a public address"
       ],
-      "eventName": "United Nations (UN) Security Council Meeting",
-      "id": "albin-kurti--2024-02-07--USA",
+      "eventName": "UNSC Meeting",
+      "id": "albin-kurti--2024-02-08--USA",
       "officialId": "albin-kurti",
-      "purpose": "Attended United Nations (UN) Security Council Meeting",
+      "purpose": "UNSC Meeting",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2024-02-07",
+      "startDate": "2024-02-08",
       "statusHint": null,
       "type": "multilateral_meeting"
     },
@@ -5242,29 +5464,32 @@
       "endDate": "2024-02-16",
       "engagements": [],
       "eventName": "Munich Security Conference",
-      "id": "albin-kurti--2024-02-15--DEU",
+      "id": "albin-kurti--2024-02-16--DEU",
       "officialId": "albin-kurti",
-      "purpose": "Attended Munich Security Conference",
+      "purpose": "Munich Security Conference",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2024-02-15",
+      "startDate": "2024-02-16",
       "statusHint": null,
       "type": "conference"
     },
     {
       "datePrecision": "day",
       "destination": {
-        "city": "London",
+        "city": "Belfast",
         "coordinates": [
-          -0.1276,
-          51.5072
+          -5.93,
+          54.596666666
         ],
         "countryCode": "GBR",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2024-02-29",
@@ -5275,8 +5500,12 @@
       "eventName": null,
       "id": "albin-kurti--2024-02-23--GBR",
       "officialId": "albin-kurti",
-      "purpose": "Visit to United Kingdom",
+      "purpose": "Working visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -5284,7 +5513,7 @@
       ],
       "startDate": "2024-02-23",
       "statusHint": null,
-      "type": "other"
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
@@ -5295,7 +5524,6 @@
           53.349722222
         ],
         "countryCode": "IRL",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2024-03-01",
@@ -5305,8 +5533,12 @@
       "eventName": null,
       "id": "albin-kurti--2024-02-29--IRL",
       "officialId": "albin-kurti",
-      "purpose": "Visit to Ireland",
+      "purpose": "Official visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -5321,11 +5553,10 @@
       "destination": {
         "city": "Rome",
         "coordinates": [
-          12.4964,
-          41.9028
+          12.482777777,
+          41.893055555
         ],
         "countryCode": "ITA",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2024-03-02",
@@ -5333,8 +5564,12 @@
       "eventName": "Party of European Socialist (PES) Congress",
       "id": "albin-kurti--2024-03-02--ITA",
       "officialId": "albin-kurti",
-      "purpose": "Attended Party of European Socialist (PES) Congress",
+      "purpose": "Working visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -5342,7 +5577,7 @@
       ],
       "startDate": "2024-03-02",
       "statusHint": null,
-      "type": "conference"
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
@@ -5381,25 +5616,28 @@
           42.697886
         ],
         "countryCode": "BGR",
-        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2024-04-22",
+      "endDate": "2024-04-23",
       "engagements": [
         "Met Prime Minister Nikolai Denkov",
         "Gave a public address"
       ],
       "eventName": null,
-      "id": "albin-kurti--2024-04-21--BGR",
+      "id": "albin-kurti--2024-04-22--BGR",
       "officialId": "albin-kurti",
-      "purpose": "Visit to Bulgaria",
+      "purpose": "Official visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2024-04-21",
+      "startDate": "2024-04-22",
       "statusHint": null,
       "type": "official_visit"
     },
@@ -5464,24 +5702,27 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Podgorica",
+        "city": "Kotor",
         "coordinates": [
-          19.262777777,
-          42.441388888
+          18.771191,
+          42.42539
         ],
         "countryCode": "MNE",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2024-05-16",
       "engagements": [
         "Gave a public address"
       ],
-      "eventName": "Western Balkans Summit",
+      "eventName": "EU–Western Balkan Summit",
       "id": "albin-kurti--2024-05-15--MNE",
       "officialId": "albin-kurti",
-      "purpose": "Attended Western Balkans Summit",
+      "purpose": "EU–Western Balkan Summit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -5508,18 +5749,22 @@
         "Gave a public address"
       ],
       "eventName": null,
-      "id": "albin-kurti--2024-05-22--GBR",
+      "id": "albin-kurti--2024-05-23--GBR",
       "officialId": "albin-kurti",
-      "purpose": "Visit to United Kingdom",
+      "purpose": "Working visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2024-05-22",
+      "startDate": "2024-05-23",
       "statusHint": null,
-      "type": "other"
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
@@ -5533,50 +5778,57 @@
         "precision": "country",
         "region": "Asia"
       },
-      "endDate": "2024-06-04",
+      "endDate": "2024-06-03",
       "engagements": [
         "Met President Recep Tayyip Erdogan",
         "Gave a public address"
       ],
       "eventName": null,
-      "id": "albin-kurti--2024-05-30--TUR",
+      "id": "albin-kurti--2024-05-31--TUR",
       "officialId": "albin-kurti",
-      "purpose": "Visit to Türkiye",
+      "purpose": "Official visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2024-05-30",
+      "startDate": "2024-05-31",
       "statusHint": null,
       "type": "official_visit"
     },
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Berlin",
+        "city": "Hamburg",
         "coordinates": [
-          13.405,
-          52.52
+          10,
+          53.55
         ],
         "countryCode": "DEU",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2024-06-19",
       "engagements": [],
       "eventName": null,
-      "id": "albin-kurti--2024-06-18--DEU",
+      "id": "albin-kurti--2024-06-19--DEU",
       "officialId": "albin-kurti",
-      "purpose": "Visit to Germany",
+      "purpose": "UEFA Euro 2024",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2024-06-18",
+      "startDate": "2024-06-19",
       "statusHint": null,
       "type": "other"
     },
@@ -5669,22 +5921,25 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Ankara",
+        "city": "İzmir",
         "coordinates": [
-          32.8597,
-          39.9334
+          27.13838,
+          38.41273
         ],
         "countryCode": "TUR",
-        "precision": "country",
         "region": "Asia"
       },
-      "endDate": "2024-07-06",
+      "endDate": "2024-07-04",
       "engagements": [],
       "eventName": null,
       "id": "albin-kurti--2024-07-04--TUR",
       "officialId": "albin-kurti",
-      "purpose": "Visit to Türkiye",
+      "purpose": "Working visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -5692,7 +5947,7 @@
       ],
       "startDate": "2024-07-04",
       "statusHint": null,
-      "type": "other"
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
@@ -5727,28 +5982,31 @@
       "destination": {
         "city": "Paris",
         "coordinates": [
-          2.3522,
-          48.8566
+          2.352222222,
+          48.856666666
         ],
         "countryCode": "FRA",
-        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2024-07-27",
+      "endDate": "2024-07-26",
       "engagements": [],
-      "eventName": null,
-      "id": "albin-kurti--2024-07-26--FRA",
+      "eventName": "2024 Summer Olympics opening ceremony",
+      "id": "albin-kurti--2024-07-25--FRA",
       "officialId": "albin-kurti",
-      "purpose": "Visit to France",
+      "purpose": "2024 Summer Olympics opening ceremony",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2024-07-26",
+      "startDate": "2024-07-25",
       "statusHint": null,
-      "type": "other"
+      "type": "conference"
     },
     {
       "datePrecision": "day",
@@ -5783,24 +6041,27 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Washington",
+        "city": "Chicago",
         "coordinates": [
-          -77.0369,
-          38.9072
+          -87.627777777,
+          41.881944444
         ],
         "countryCode": "USA",
-        "precision": "country",
         "region": "Americas"
       },
-      "endDate": "2024-08-21",
+      "endDate": "2024-08-22",
       "engagements": [
         "Gave a public address"
       ],
       "eventName": null,
       "id": "albin-kurti--2024-08-19--USA",
       "officialId": "albin-kurti",
-      "purpose": "Visit to United States",
+      "purpose": "2024 Democratic National Convention",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -5843,22 +6104,25 @@
       "destination": {
         "city": "Brussels",
         "coordinates": [
-          4.351666666,
+          4.3525,
           50.846666666
         ],
         "countryCode": "BEL",
-        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2024-09-20",
+      "endDate": "2024-09-19",
       "engagements": [
         "Gave a public address"
       ],
-      "eventName": null,
+      "eventName": "Berlin Process Summit",
       "id": "albin-kurti--2024-09-19--BEL",
       "officialId": "albin-kurti",
-      "purpose": "Visit to Belgium",
+      "purpose": "Berlin Process Summit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -5866,7 +6130,41 @@
       ],
       "startDate": "2024-09-19",
       "statusHint": null,
-      "type": "other"
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Washington",
+        "coordinates": [
+          -77.0369,
+          38.9072
+        ],
+        "countryCode": "USA",
+        "precision": "country",
+        "region": "Americas"
+      },
+      "endDate": "2024-09-26",
+      "engagements": [
+        "Gave a public address"
+      ],
+      "eventName": "United Nations (UN) General Assembly",
+      "id": "albin-kurti--2024-09-20--USA",
+      "officialId": "albin-kurti",
+      "purpose": "Working visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
+        {
+          "label": "COLT dataset",
+          "url": "https://doi.org/10.7910/DVN/HJK7DN"
+        }
+      ],
+      "startDate": "2024-09-20",
+      "statusHint": null,
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
@@ -5901,54 +6199,27 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Washington",
-        "coordinates": [
-          -77.0369,
-          38.9072
-        ],
-        "countryCode": "USA",
-        "precision": "country",
-        "region": "Americas"
-      },
-      "endDate": "2024-10-01",
-      "engagements": [
-        "Gave a public address"
-      ],
-      "eventName": "United Nations (UN) General Assembly",
-      "id": "albin-kurti--2024-09-25--USA",
-      "officialId": "albin-kurti",
-      "purpose": "Attended United Nations (UN) General Assembly",
-      "sources": [
-        {
-          "label": "COLT dataset",
-          "url": "https://doi.org/10.7910/DVN/HJK7DN"
-        }
-      ],
-      "startDate": "2024-09-25",
-      "statusHint": null,
-      "type": "conference"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
         "city": "Warsaw",
         "coordinates": [
           21.011111111,
           52.23
         ],
         "countryCode": "POL",
-        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2024-10-03",
+      "endDate": "2024-10-02",
       "engagements": [
         "Gave a public address"
       ],
       "eventName": "Warsaw Security Forum",
       "id": "albin-kurti--2024-10-01--POL",
       "officialId": "albin-kurti",
-      "purpose": "Attended Warsaw Security Forum",
+      "purpose": "Warsaw Security Forum",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -5963,11 +6234,10 @@
       "destination": {
         "city": "Berlin",
         "coordinates": [
-          13.405,
-          52.52
+          13.383333333,
+          52.516666666
         ],
         "countryCode": "DEU",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2024-10-14",
@@ -5976,16 +6246,20 @@
         "Signed agreements"
       ],
       "eventName": "Berlin Process Summit",
-      "id": "albin-kurti--2024-10-12--DEU",
+      "id": "albin-kurti--2024-10-14--DEU",
       "officialId": "albin-kurti",
-      "purpose": "Attended Berlin Process Summit",
+      "purpose": "Berlin Process",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2024-10-12",
+      "startDate": "2024-10-14",
       "statusHint": null,
       "type": "summit"
     },
@@ -6028,26 +6302,29 @@
           46.94798
         ],
         "countryCode": "CHE",
-        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2024-10-31",
+      "endDate": "2024-11-02",
       "engagements": [
         "Gave a public address"
       ],
       "eventName": null,
-      "id": "albin-kurti--2024-10-31--CHE",
+      "id": "albin-kurti--2024-11-01--CHE",
       "officialId": "albin-kurti",
-      "purpose": "Visit to Switzerland",
+      "purpose": "Working visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2024-10-31",
+      "startDate": "2024-11-01",
       "statusHint": null,
-      "type": "other"
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
@@ -6178,24 +6455,27 @@
           43.856388888
         ],
         "countryCode": "BIH",
-        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2024-12-06",
+      "endDate": "2024-12-05",
       "engagements": [],
       "eventName": null,
-      "id": "albin-kurti--2024-12-06--BIH",
+      "id": "albin-kurti--2024-12-05--BIH",
       "officialId": "albin-kurti",
-      "purpose": "Visit to Bosnia and Herzegovina",
+      "purpose": "Working visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2024-12-06",
+      "startDate": "2024-12-05",
       "statusHint": null,
-      "type": "other"
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
@@ -6206,25 +6486,28 @@
           45.813055555
         ],
         "countryCode": "HRV",
-        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2024-12-12",
+      "endDate": "2024-12-13",
       "engagements": [
         "Met Prime Minister Andrej Plenkovic",
         "Signed agreements"
       ],
       "eventName": null,
-      "id": "albin-kurti--2024-12-12--HRV",
+      "id": "albin-kurti--2024-12-13--HRV",
       "officialId": "albin-kurti",
-      "purpose": "Visit to Croatia",
+      "purpose": "Official visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2024-12-12",
+      "startDate": "2024-12-13",
       "statusHint": null,
       "type": "official_visit"
     },
@@ -6267,22 +6550,26 @@
         "countryCode": "CHE",
         "region": "Europe"
       },
-      "endDate": "2025-01-23",
+      "endDate": "2025-01-24",
       "engagements": [
         "Signed agreements",
         "Gave a public address"
       ],
-      "eventName": "World Economic Forum (WEF) Davos",
-      "id": "albin-kurti--2025-01-21--CHE",
+      "eventName": "World Economic Forum",
+      "id": "albin-kurti--2025-01-20--CHE",
       "officialId": "albin-kurti",
-      "purpose": "Attended World Economic Forum (WEF) Davos",
+      "purpose": "World Economic Forum",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2025-01-21",
+      "startDate": "2025-01-20",
       "statusHint": null,
       "type": "conference"
     },
@@ -6355,11 +6642,15 @@
       },
       "endDate": "2025-04-26",
       "engagements": [],
-      "eventName": null,
+      "eventName": "Death and funeral of Pope Francis",
       "id": "albin-kurti--2025-04-26--VAT",
       "officialId": "albin-kurti",
-      "purpose": "Visit to Vatican City",
+      "purpose": "Death and funeral of Pope Francis",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -6745,6 +7036,142 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Munich",
+        "coordinates": [
+          11.575,
+          48.1375
+        ],
+        "countryCode": "DEU",
+        "region": "Europe"
+      },
+      "endDate": "2026-02-14",
+      "engagements": [],
+      "eventName": "62nd Munich Security Conference",
+      "id": "albin-kurti--2026-02-14--DEU",
+      "officialId": "albin-kurti",
+      "purpose": "62nd Munich Security Conference",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        }
+      ],
+      "startDate": "2026-02-14",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Paris",
+        "coordinates": [
+          2.352222222,
+          48.856666666
+        ],
+        "countryCode": "FRA",
+        "region": "Europe"
+      },
+      "endDate": "2026-03-27",
+      "engagements": [],
+      "eventName": null,
+      "id": "albin-kurti--2026-03-27--FRA",
+      "officialId": "albin-kurti",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        }
+      ],
+      "startDate": "2026-03-27",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Yerevan",
+        "coordinates": [
+          44.514444444,
+          40.181388888
+        ],
+        "countryCode": "ARM",
+        "region": "Asia"
+      },
+      "endDate": "2026-05-04",
+      "engagements": [],
+      "eventName": "8th European Political Community Summit",
+      "id": "albin-kurti--2026-05-03--ARM",
+      "officialId": "albin-kurti",
+      "purpose": "8th European Political Community Summit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        }
+      ],
+      "startDate": "2026-05-03",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Dublin",
+        "coordinates": [
+          -6.260277777,
+          53.349722222
+        ],
+        "countryCode": "IRL",
+        "region": "Europe"
+      },
+      "endDate": "2026-11-09",
+      "engagements": [],
+      "eventName": "9th European Political Community Summit",
+      "id": "albin-kurti--2026-11-09--IRL",
+      "officialId": "albin-kurti",
+      "purpose": "9th European Political Community Summit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Albin_Kurti"
+        }
+      ],
+      "startDate": "2026-11-09",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Skopje",
+        "coordinates": [
+          21.431666666,
+          41.996111111
+        ],
+        "countryCode": "MKD",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2011-07-12",
+      "engagements": [],
+      "eventName": null,
+      "id": "atifete-jahjaga--2011-07-11--MKD",
+      "officialId": "atifete-jahjaga",
+      "purpose": "Visit to North Macedonia",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Gjorge_Ivanov"
+        }
+      ],
+      "startDate": "2011-07-11",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Zagreb",
         "coordinates": [
           15.977222222,
@@ -6914,6 +7341,10 @@
           "url": "https://history.state.gov/departmenthistory/visits"
         },
         {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_United_States%3A_Europe"
+        },
+        {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
@@ -7034,13 +7465,17 @@
       "purpose": "Visit to North Macedonia",
       "sources": [
         {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_Macedonia"
+        },
+        {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
       "startDate": "2020-10-23",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
@@ -7130,6 +7565,34 @@
       "type": "other"
     },
     {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Skopje",
+        "coordinates": [
+          21.431666666,
+          41.996111111
+        ],
+        "countryCode": "MKD",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2011-03-24",
+      "engagements": [],
+      "eventName": null,
+      "id": "behgjet-pacolli--2011-03-23--MKD",
+      "officialId": "behgjet-pacolli",
+      "purpose": "Visit to North Macedonia",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Gjorge_Ivanov"
+        }
+      ],
+      "startDate": "2011-03-23",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
       "datePrecision": "month",
       "destination": {
         "city": "Tokyo",
@@ -7207,6 +7670,10 @@
         {
           "label": "US Office of the Historian",
           "url": "https://history.state.gov/departmenthistory/visits"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_United_States%3A_Europe"
         }
       ],
       "startDate": "2008-07-17",
@@ -7561,6 +8028,10 @@
         {
           "label": "US Office of the Historian",
           "url": "https://history.state.gov/departmenthistory/visits"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_United_States%3A_Europe"
         },
         {
           "label": "COLT dataset",
@@ -8862,8 +9333,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -10456,6 +10927,34 @@
         }
       ],
       "startDate": "2017-06-01",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Skopje",
+        "coordinates": [
+          21.431666666,
+          41.996111111
+        ],
+        "countryCode": "MKD",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2018-04-27",
+      "engagements": [],
+      "eventName": null,
+      "id": "hashim-thaci--2018-04-27--MKD",
+      "officialId": "hashim-thaci",
+      "purpose": "Visit to North Macedonia",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Gjorge_Ivanov"
+        }
+      ],
+      "startDate": "2018-04-27",
       "statusHint": null,
       "type": "other"
     },
@@ -12869,30 +13368,3700 @@
       "type": "other"
     },
     {
-      "datePrecision": "month",
+      "datePrecision": "day",
       "destination": {
-        "city": "Tokyo",
+        "city": "Tirana",
         "coordinates": [
-          139.6917,
-          35.6895
+          19.818055555,
+          41.328333333
         ],
-        "countryCode": "JPN",
-        "precision": "country",
-        "region": "Asia"
+        "countryCode": "ALB",
+        "region": "Europe"
       },
-      "endDate": "2021-07-31",
+      "endDate": "2020-12-17",
       "engagements": [],
       "eventName": null,
-      "id": "vjosa-osmani--2021-07-01--JPN",
+      "id": "vjosa-osmani--2020-12-17--ALB",
       "officialId": "vjosa-osmani",
-      "purpose": "Visit to Japan",
+      "purpose": "Official visit",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Japan%E2%80%93Kosovo_relations"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
         }
       ],
-      "startDate": "2021-07-01",
+      "startDate": "2020-12-17",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2021-01-13",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2021-01-12--BEL",
+      "officialId": "vjosa-osmani",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2021-01-12",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Bern",
+        "coordinates": [
+          7.44743,
+          46.94798
+        ],
+        "countryCode": "CHE",
+        "region": "Europe"
+      },
+      "endDate": "2021-03-05",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2021-03-02--CHE",
+      "officialId": "vjosa-osmani",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2021-03-02",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Kranj",
+        "coordinates": [
+          14.35561,
+          46.23887
+        ],
+        "countryCode": "SVN",
+        "region": "Europe"
+      },
+      "endDate": "2021-05-17",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2021-05-17--SVN",
+      "officialId": "vjosa-osmani",
+      "purpose": "Brdo-Brijuni Process",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2021-05-17",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Tallinn",
+        "coordinates": [
+          24.745,
+          59.437222222
+        ],
+        "countryCode": "EST",
+        "region": "Europe"
+      },
+      "endDate": "2021-06-11",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2021-06-10--EST",
+      "officialId": "vjosa-osmani",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2021-06-10",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Antalya",
+        "coordinates": [
+          30.69556,
+          36.90812
+        ],
+        "countryCode": "TUR",
+        "region": "Asia"
+      },
+      "endDate": "2021-06-18",
+      "engagements": [],
+      "eventName": "SEECP Summit",
+      "id": "vjosa-osmani--2021-06-17--TUR",
+      "officialId": "vjosa-osmani",
+      "purpose": "SEECP Summit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2021-06-17",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Vienna",
+        "coordinates": [
+          16.3725,
+          48.208333333
+        ],
+        "countryCode": "AUT",
+        "region": "Europe"
+      },
+      "endDate": "2021-06-22",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2021-06-22--AUT",
+      "officialId": "vjosa-osmani",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2021-06-22",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Tokyo",
+        "coordinates": [
+          139.691666666,
+          35.689444444
+        ],
+        "countryCode": "JPN",
+        "region": "Asia"
+      },
+      "endDate": "2021-07-23",
+      "engagements": [],
+      "eventName": "2020 Summer Olympics opening ceremony",
+      "id": "vjosa-osmani--2021-07-23--JPN",
+      "officialId": "vjosa-osmani",
+      "purpose": "2020 Summer Olympics opening ceremony",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2021-07-23",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Interlaken",
+        "coordinates": [
+          7.86487,
+          46.68715
+        ],
+        "countryCode": "CHE",
+        "region": "Europe"
+      },
+      "endDate": "2021-09-01",
+      "engagements": [],
+      "eventName": "Swiss Economic Forum",
+      "id": "vjosa-osmani--2021-09-01--CHE",
+      "officialId": "vjosa-osmani",
+      "purpose": "Swiss Economic Forum",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2021-09-01",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Berlin",
+        "coordinates": [
+          13.383333333,
+          52.516666666
+        ],
+        "countryCode": "DEU",
+        "region": "Europe"
+      },
+      "endDate": "2021-09-14",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2021-09-14--DEU",
+      "officialId": "vjosa-osmani",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2021-09-14",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "New York City",
+        "coordinates": [
+          -74.006111111,
+          40.712777777
+        ],
+        "countryCode": "USA",
+        "region": "Americas"
+      },
+      "endDate": "2021-09-25",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2021-09-19--USA",
+      "officialId": "vjosa-osmani",
+      "purpose": "Working visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2021-09-19",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "New York City",
+        "coordinates": [
+          -74.006111111,
+          40.712777777
+        ],
+        "countryCode": "USA",
+        "region": "Americas"
+      },
+      "endDate": "2021-10-16",
+      "engagements": [],
+      "eventName": "United Nations Security Council Meeting",
+      "id": "vjosa-osmani--2021-10-15--USA",
+      "officialId": "vjosa-osmani",
+      "purpose": "United Nations Security Council Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2021-10-15",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Lisbon",
+        "coordinates": [
+          -9.139016,
+          38.708042
+        ],
+        "countryCode": "PRT",
+        "region": "Europe"
+      },
+      "endDate": "2021-10-29",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2021-10-28--PRT",
+      "officialId": "vjosa-osmani",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2021-10-28",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Ottawa",
+        "coordinates": [
+          -75.695,
+          45.424722222
+        ],
+        "countryCode": "CAN",
+        "region": "Americas"
+      },
+      "endDate": "2021-11-24",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2021-11-19--CAN",
+      "officialId": "vjosa-osmani",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2021-11-19",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Munich",
+        "coordinates": [
+          11.575,
+          48.1375
+        ],
+        "countryCode": "DEU",
+        "region": "Europe"
+      },
+      "endDate": "2022-02-18",
+      "engagements": [],
+      "eventName": "Munich Security Conference",
+      "id": "vjosa-osmani--2022-02-18--DEU",
+      "officialId": "vjosa-osmani",
+      "purpose": "Munich Security Conference",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2022-02-18",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Ankara",
+        "coordinates": [
+          32.83869,
+          39.93576
+        ],
+        "countryCode": "TUR",
+        "region": "Asia"
+      },
+      "endDate": "2022-03-01",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2022-02-26--TUR",
+      "officialId": "vjosa-osmani",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2022-02-26",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Valletta",
+        "coordinates": [
+          14.5125,
+          35.897777777
+        ],
+        "countryCode": "MLT",
+        "region": "Europe"
+      },
+      "endDate": "2022-03-03",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2022-03-02--MLT",
+      "officialId": "vjosa-osmani",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2022-03-02",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Ankara",
+        "coordinates": [
+          32.8597,
+          39.9334
+        ],
+        "countryCode": "TUR",
+        "precision": "country",
+        "region": "Asia"
+      },
+      "endDate": "2022-03-13",
+      "engagements": [],
+      "eventName": "Antalya Diplomacy Forum",
+      "id": "vjosa-osmani--2022-03-11--TUR",
+      "officialId": "vjosa-osmani",
+      "purpose": "Antalya Diplomacy Forum",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2022-03-11",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Doha",
+        "coordinates": [
+          51.529444444,
+          25.286111111
+        ],
+        "countryCode": "QAT",
+        "region": "Asia"
+      },
+      "endDate": "2022-03-29",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2022-03-25--QAT",
+      "officialId": "vjosa-osmani",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2022-03-25",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Washington, D.C.",
+        "coordinates": [
+          -77.036666666,
+          38.895
+        ],
+        "countryCode": "USA",
+        "region": "Americas"
+      },
+      "endDate": "2022-04-30",
+      "engagements": [],
+      "eventName": "Funeral ceremony of Madeleine Albright",
+      "id": "vjosa-osmani--2022-04-26--USA",
+      "officialId": "vjosa-osmani",
+      "purpose": "Funeral ceremony of Madeleine Albright",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2022-04-26",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Panama City",
+        "coordinates": [
+          -79.534722222,
+          8.971111111
+        ],
+        "countryCode": "PAN",
+        "region": "Americas"
+      },
+      "endDate": "2022-05-06",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2022-05-04--PAN",
+      "officialId": "vjosa-osmani",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2022-05-04",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "San José",
+        "coordinates": [
+          -84.079613888,
+          9.932738888
+        ],
+        "countryCode": "CRI",
+        "region": "Americas"
+      },
+      "endDate": "2022-05-09",
+      "engagements": [],
+      "eventName": "Inauguration of President Rodrigo Chaves Robles",
+      "id": "vjosa-osmani--2022-05-07--CRI",
+      "officialId": "vjosa-osmani",
+      "purpose": "Inauguration of President Rodrigo Chaves Robles",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2022-05-07",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Washington",
+        "coordinates": [
+          -77.0369,
+          38.9072
+        ],
+        "countryCode": "USA",
+        "precision": "country",
+        "region": "Americas"
+      },
+      "endDate": "2022-05-11",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2022-05-10--USA",
+      "officialId": "vjosa-osmani",
+      "purpose": "Munich Leaders Meetings",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2022-05-10",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Vilnius",
+        "coordinates": [
+          25.28,
+          54.687222222
+        ],
+        "countryCode": "LTU",
+        "region": "Europe"
+      },
+      "endDate": "2022-05-13",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2022-05-12--LTU",
+      "officialId": "vjosa-osmani",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2022-05-12",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Athens",
+        "coordinates": [
+          23.728055555,
+          37.984166666
+        ],
+        "countryCode": "GRC",
+        "region": "Europe"
+      },
+      "endDate": "2022-06-11",
+      "engagements": [],
+      "eventName": "SEECP Summit",
+      "id": "vjosa-osmani--2022-06-10--GRC",
+      "officialId": "vjosa-osmani",
+      "purpose": "SEECP Summit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2022-06-10",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Skopje",
+        "coordinates": [
+          21.431666666,
+          41.996111111
+        ],
+        "countryCode": "MKD",
+        "region": "Europe"
+      },
+      "endDate": "2022-06-17",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2022-06-16--MKD",
+      "officialId": "vjosa-osmani",
+      "purpose": "Official visit and Prespa Forum Dialogue",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Stevo_Pendarovski"
+        }
+      ],
+      "startDate": "2022-06-16",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2022-06-23",
+      "engagements": [],
+      "eventName": "EU-Western Balkans Summit",
+      "id": "vjosa-osmani--2022-06-23--BEL",
+      "officialId": "vjosa-osmani",
+      "purpose": "EU-Western Balkans Summit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2022-06-23",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Bangkok",
+        "coordinates": [
+          100.516666666,
+          13.75
+        ],
+        "countryCode": "THA",
+        "precision": "country",
+        "region": "Asia"
+      },
+      "endDate": "2022-06-26",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2022-06-24--THA",
+      "officialId": "vjosa-osmani",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2022-06-24",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Singapore",
+        "coordinates": [
+          103.8,
+          1.3
+        ],
+        "countryCode": "SGP",
+        "precision": "country",
+        "region": "Asia"
+      },
+      "endDate": "2022-06-28",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2022-06-27--SGP",
+      "officialId": "vjosa-osmani",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2022-06-27",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Ljubljana",
+        "coordinates": [
+          14.506111111,
+          46.051388888
+        ],
+        "countryCode": "SVN",
+        "region": "Europe"
+      },
+      "endDate": "2022-07-05",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2022-07-04--SVN",
+      "officialId": "vjosa-osmani",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2022-07-04",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Tirana",
+        "coordinates": [
+          19.818055555,
+          41.328333333
+        ],
+        "countryCode": "ALB",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2022-07-24",
+      "engagements": [],
+      "eventName": "Inauguration of President Bajram Begaj",
+      "id": "vjosa-osmani--2022-07-24--ALB",
+      "officialId": "vjosa-osmani",
+      "purpose": "Inauguration of President Bajram Begaj",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2022-07-24",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Washington",
+        "coordinates": [
+          -77.0369,
+          38.9072
+        ],
+        "countryCode": "USA",
+        "precision": "country",
+        "region": "Americas"
+      },
+      "endDate": "2022-07-27",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2022-07-25--USA",
+      "officialId": "vjosa-osmani",
+      "purpose": "Working visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2022-07-25",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Prague",
+        "coordinates": [
+          14.421388888,
+          50.0875
+        ],
+        "countryCode": "CZE",
+        "region": "Europe"
+      },
+      "endDate": "2022-09-02",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2022-08-30--CZE",
+      "officialId": "vjosa-osmani",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2022-08-30",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Kranj",
+        "coordinates": [
+          14.35561,
+          46.23887
+        ],
+        "countryCode": "SVN",
+        "region": "Europe"
+      },
+      "endDate": "2022-09-12",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2022-09-12--SVN",
+      "officialId": "vjosa-osmani",
+      "purpose": "Brdo-Brijuni Process",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2022-09-12",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Potsdam",
+        "coordinates": [
+          13.0591397,
+          52.4009309
+        ],
+        "countryCode": "DEU",
+        "region": "Europe"
+      },
+      "endDate": "2022-09-15",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2022-09-15--DEU",
+      "officialId": "vjosa-osmani",
+      "purpose": "Working visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2022-09-15",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "London",
+        "coordinates": [
+          -0.1275,
+          51.507222222
+        ],
+        "countryCode": "GBR",
+        "region": "Europe"
+      },
+      "endDate": "2022-09-19",
+      "engagements": [],
+      "eventName": "State funeral of Elizabeth II",
+      "id": "vjosa-osmani--2022-09-19--GBR",
+      "officialId": "vjosa-osmani",
+      "purpose": "State funeral of Elizabeth II",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2022-09-19",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Washington",
+        "coordinates": [
+          -77.0369,
+          38.9072
+        ],
+        "countryCode": "USA",
+        "precision": "country",
+        "region": "Americas"
+      },
+      "endDate": "2022-09-27",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2022-09-20--USA",
+      "officialId": "vjosa-osmani",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2022-09-20",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Prague",
+        "coordinates": [
+          14.421388888,
+          50.0875
+        ],
+        "countryCode": "CZE",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2022-10-07",
+      "engagements": [],
+      "eventName": "1st European Political Community Summit",
+      "id": "vjosa-osmani--2022-10-06--CZE",
+      "officialId": "vjosa-osmani",
+      "purpose": "1st European Political Community Summit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2022-10-06",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Paris",
+        "coordinates": [
+          2.352222222,
+          48.856666666
+        ],
+        "countryCode": "FRA",
+        "region": "Europe"
+      },
+      "endDate": "2022-11-10",
+      "engagements": [],
+      "eventName": "Paris Peace Forum",
+      "id": "vjosa-osmani--2022-11-10--FRA",
+      "officialId": "vjosa-osmani",
+      "purpose": "Paris Peace Forum",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2022-11-10",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Vienna",
+        "coordinates": [
+          16.3725,
+          48.208333333
+        ],
+        "countryCode": "AUT",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2022-11-16",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2022-11-16--AUT",
+      "officialId": "vjosa-osmani",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2022-11-16",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Djerba",
+        "coordinates": [
+          10.8833,
+          33.7837
+        ],
+        "countryCode": "TUN",
+        "region": "Africa"
+      },
+      "endDate": "2022-11-20",
+      "engagements": [],
+      "eventName": "OIF Summit",
+      "id": "vjosa-osmani--2022-11-19--TUN",
+      "officialId": "vjosa-osmani",
+      "purpose": "OIF Summit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2022-11-19",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Sofia",
+        "coordinates": [
+          23.321726,
+          42.697886
+        ],
+        "countryCode": "BGR",
+        "region": "Europe"
+      },
+      "endDate": "2022-12-01",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2022-11-30--BGR",
+      "officialId": "vjosa-osmani",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2022-11-30",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Tirana",
+        "coordinates": [
+          19.818055555,
+          41.328333333
+        ],
+        "countryCode": "ALB",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2022-12-06",
+      "engagements": [],
+      "eventName": "2022 EU-Western Balkans summit",
+      "id": "vjosa-osmani--2022-12-06--ALB",
+      "officialId": "vjosa-osmani",
+      "purpose": "2022 EU-Western Balkans summit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2022-12-06",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Rome",
+        "coordinates": [
+          12.482777777,
+          41.893055555
+        ],
+        "countryCode": "ITA",
+        "region": "Europe"
+      },
+      "endDate": "2023-01-23",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2023-01-23--ITA",
+      "officialId": "vjosa-osmani",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2023-01-23",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Vatican City",
+        "coordinates": [
+          12.453,
+          41.904
+        ],
+        "countryCode": "VAT",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2023-01-23",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2023-01-23--VAT",
+      "officialId": "vjosa-osmani",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2023-01-23",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Reykjavík",
+        "coordinates": [
+          -21.935,
+          64.1475
+        ],
+        "countryCode": "ISL",
+        "region": "Europe"
+      },
+      "endDate": "2023-02-03",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2023-02-02--ISL",
+      "officialId": "vjosa-osmani",
+      "purpose": "Working visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2023-02-02",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Podgorica",
+        "coordinates": [
+          19.262777777,
+          42.441388888
+        ],
+        "countryCode": "MNE",
+        "region": "Europe"
+      },
+      "endDate": "2023-02-07",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2023-02-07--MNE",
+      "officialId": "vjosa-osmani",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2023-02-07",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Berlin",
+        "coordinates": [
+          13.405,
+          52.52
+        ],
+        "countryCode": "DEU",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2023-02-18",
+      "engagements": [],
+      "eventName": "Munich Security Conference",
+      "id": "vjosa-osmani--2023-02-18--DEU",
+      "officialId": "vjosa-osmani",
+      "purpose": "Munich Security Conference",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2023-02-18",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Frascineto",
+        "coordinates": [
+          16.266666666,
+          39.833333333
+        ],
+        "countryCode": "ITA",
+        "region": "Europe"
+      },
+      "endDate": "2023-04-11",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2023-04-11--ITA",
+      "officialId": "vjosa-osmani",
+      "purpose": "Working visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2023-04-11",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Skopje",
+        "coordinates": [
+          21.431666666,
+          41.996111111
+        ],
+        "countryCode": "MKD",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2023-04-26",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2023-04-26--MKD",
+      "officialId": "vjosa-osmani",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_Macedonia"
+        }
+      ],
+      "startDate": "2023-04-26",
+      "statusHint": null,
+      "type": "state_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "London",
+        "coordinates": [
+          -0.1275,
+          51.507222222
+        ],
+        "countryCode": "GBR",
+        "region": "Europe"
+      },
+      "endDate": "2023-05-06",
+      "engagements": [],
+      "eventName": "Coronation of King Charles III",
+      "id": "vjosa-osmani--2023-05-05--GBR",
+      "officialId": "vjosa-osmani",
+      "purpose": "Coronation of King Charles III",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2023-05-05",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Podgorica",
+        "coordinates": [
+          19.262777777,
+          42.441388888
+        ],
+        "countryCode": "MNE",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2023-05-20",
+      "engagements": [],
+      "eventName": "Inauguration of President Jakov Milatović",
+      "id": "vjosa-osmani--2023-05-20--MNE",
+      "officialId": "vjosa-osmani",
+      "purpose": "Inauguration of President Jakov Milatović",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2023-05-20",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Chișinău",
+        "coordinates": [
+          28.835277777,
+          47.022777777
+        ],
+        "countryCode": "MDA",
+        "region": "Europe"
+      },
+      "endDate": "2023-06-01",
+      "engagements": [],
+      "eventName": "2nd European Political Community Summit",
+      "id": "vjosa-osmani--2023-06-01--MDA",
+      "officialId": "vjosa-osmani",
+      "purpose": "2nd European Political Community Summit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2023-06-01",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Ankara",
+        "coordinates": [
+          32.8597,
+          39.9334
+        ],
+        "countryCode": "TUR",
+        "precision": "country",
+        "region": "Asia"
+      },
+      "endDate": "2023-06-03",
+      "engagements": [],
+      "eventName": "Inauguration of President Recep Tayyip Erdoğan",
+      "id": "vjosa-osmani--2023-06-03--TUR",
+      "officialId": "vjosa-osmani",
+      "purpose": "Inauguration of President Recep Tayyip Erdoğan",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2023-06-03",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Strasbourg",
+        "coordinates": [
+          7.752222222,
+          48.573333333
+        ],
+        "countryCode": "FRA",
+        "region": "Europe"
+      },
+      "endDate": "2023-06-14",
+      "engagements": [],
+      "eventName": "The plenary session of the European Parliament",
+      "id": "vjosa-osmani--2023-06-14--FRA",
+      "officialId": "vjosa-osmani",
+      "purpose": "The plenary session of the European Parliament",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2023-06-14",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Luxembourg",
+        "coordinates": [
+          6.13,
+          49.611388888
+        ],
+        "countryCode": "LUX",
+        "region": "Europe"
+      },
+      "endDate": "2023-06-15",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2023-06-15--LUX",
+      "officialId": "vjosa-osmani",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2023-06-15",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Berlin",
+        "coordinates": [
+          13.383333333,
+          52.516666666
+        ],
+        "countryCode": "DEU",
+        "region": "Europe"
+      },
+      "endDate": "2023-06-16",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2023-06-16--DEU",
+      "officialId": "vjosa-osmani",
+      "purpose": "Working visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2023-06-16",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Podgorica",
+        "coordinates": [
+          19.262777777,
+          42.441388888
+        ],
+        "countryCode": "MNE",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2023-06-27",
+      "engagements": [],
+      "eventName": "SEECP Summit",
+      "id": "vjosa-osmani--2023-06-27--MNE",
+      "officialId": "vjosa-osmani",
+      "purpose": "SEECP Summit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2023-06-27",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Alpbach",
+        "coordinates": [
+          11.943888888,
+          47.398611111
+        ],
+        "countryCode": "AUT",
+        "region": "Europe"
+      },
+      "endDate": "2023-08-27",
+      "engagements": [],
+      "eventName": "2023 European Forum Alpbach",
+      "id": "vjosa-osmani--2023-08-27--AUT",
+      "officialId": "vjosa-osmani",
+      "purpose": "2023 European Forum Alpbach",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2023-08-27",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Tirana",
+        "coordinates": [
+          19.818055555,
+          41.328333333
+        ],
+        "countryCode": "ALB",
+        "region": "Europe"
+      },
+      "endDate": "2023-09-06",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2023-09-05--ALB",
+      "officialId": "vjosa-osmani",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2023-09-05",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Skopje",
+        "coordinates": [
+          21.431666666,
+          41.996111111
+        ],
+        "countryCode": "MKD",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2023-09-11",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2023-09-11--MKD",
+      "officialId": "vjosa-osmani",
+      "purpose": "Brdo-Brijuni Process",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_Macedonia"
+        }
+      ],
+      "startDate": "2023-09-11",
+      "statusHint": null,
+      "type": "state_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Washington",
+        "coordinates": [
+          -77.0369,
+          38.9072
+        ],
+        "countryCode": "USA",
+        "precision": "country",
+        "region": "Americas"
+      },
+      "endDate": "2023-09-23",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2023-09-17--USA",
+      "officialId": "vjosa-osmani",
+      "purpose": "Working visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2023-09-17",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Granada",
+        "coordinates": [
+          -3.6,
+          37.175
+        ],
+        "countryCode": "ESP",
+        "region": "Europe"
+      },
+      "endDate": "2023-10-05",
+      "engagements": [],
+      "eventName": "3rd European Political Community Summit",
+      "id": "vjosa-osmani--2023-10-05--ESP",
+      "officialId": "vjosa-osmani",
+      "purpose": "3rd European Political Community Summit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2023-10-05",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Zagreb",
+        "coordinates": [
+          15.977222222,
+          45.813055555
+        ],
+        "countryCode": "HRV",
+        "region": "Europe"
+      },
+      "endDate": "2023-10-10",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2023-10-10--HRV",
+      "officialId": "vjosa-osmani",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2023-10-10",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Des Moines",
+        "coordinates": [
+          -93.620833333,
+          41.590833333
+        ],
+        "countryCode": "USA",
+        "region": "Americas"
+      },
+      "endDate": "2023-10-23",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2023-10-23--USA",
+      "officialId": "vjosa-osmani",
+      "purpose": "Working visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2023-10-23",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Singapore",
+        "coordinates": [
+          103.8,
+          1.3
+        ],
+        "countryCode": "SGP",
+        "precision": "country",
+        "region": "Asia"
+      },
+      "endDate": "2023-11-06",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2023-11-06--SGP",
+      "officialId": "vjosa-osmani",
+      "purpose": "Working visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2023-11-06",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Helsinki",
+        "coordinates": [
+          24.9375,
+          60.170833333
+        ],
+        "countryCode": "FIN",
+        "region": "Europe"
+      },
+      "endDate": "2023-11-09",
+      "engagements": [],
+      "eventName": "Funeral ceremony of Martti Ahtisaari",
+      "id": "vjosa-osmani--2023-11-09--FIN",
+      "officialId": "vjosa-osmani",
+      "purpose": "Funeral ceremony of Martti Ahtisaari",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2023-11-09",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Lisbon",
+        "coordinates": [
+          -9.139016,
+          38.708042
+        ],
+        "countryCode": "PRT",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2023-11-15",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2023-11-15--PRT",
+      "officialId": "vjosa-osmani",
+      "purpose": "Working visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2023-11-15",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Dubai",
+        "coordinates": [
+          55.309444444,
+          25.269722222
+        ],
+        "countryCode": "ARE",
+        "region": "Asia"
+      },
+      "endDate": "2023-12-04",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2023-12-02--ARE",
+      "officialId": "vjosa-osmani",
+      "purpose": "Working visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2023-12-02",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Istanbul",
+        "coordinates": [
+          28.960277777,
+          41.01
+        ],
+        "countryCode": "TUR",
+        "region": "Asia"
+      },
+      "endDate": "2023-12-08",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2023-12-08--TUR",
+      "officialId": "vjosa-osmani",
+      "purpose": "Working visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2023-12-08",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Doha",
+        "coordinates": [
+          51.529444444,
+          25.286111111
+        ],
+        "countryCode": "QAT",
+        "precision": "country",
+        "region": "Asia"
+      },
+      "endDate": "2023-12-11",
+      "engagements": [],
+      "eventName": "Doha Forum",
+      "id": "vjosa-osmani--2023-12-10--QAT",
+      "officialId": "vjosa-osmani",
+      "purpose": "Doha Forum",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2023-12-10",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.351666666,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2023-12-13",
+      "engagements": [],
+      "eventName": "EU–Western Balkan Summit",
+      "id": "vjosa-osmani--2023-12-13--BEL",
+      "officialId": "vjosa-osmani",
+      "purpose": "EU–Western Balkan Summit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2023-12-13",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Doha",
+        "coordinates": [
+          51.529444444,
+          25.286111111
+        ],
+        "countryCode": "QAT",
+        "precision": "country",
+        "region": "Asia"
+      },
+      "endDate": "2024-02-27",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2024-02-25--QAT",
+      "officialId": "vjosa-osmani",
+      "purpose": "Working visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2024-02-25",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Tirana",
+        "coordinates": [
+          19.818055555,
+          41.328333333
+        ],
+        "countryCode": "ALB",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2024-02-28",
+      "engagements": [],
+      "eventName": "Ukraine–Southeast Europe Summit",
+      "id": "vjosa-osmani--2024-02-28--ALB",
+      "officialId": "vjosa-osmani",
+      "purpose": "Ukraine–Southeast Europe Summit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2024-02-28",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Ankara",
+        "coordinates": [
+          32.8597,
+          39.9334
+        ],
+        "countryCode": "TUR",
+        "precision": "country",
+        "region": "Asia"
+      },
+      "endDate": "2024-03-01",
+      "engagements": [],
+      "eventName": "Antalya Diplomacy Forum",
+      "id": "vjosa-osmani--2024-03-01--TUR",
+      "officialId": "vjosa-osmani",
+      "purpose": "Antalya Diplomacy Forum",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2024-03-01",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Dallas",
+        "coordinates": [
+          -96.808888888,
+          32.779166666
+        ],
+        "countryCode": "USA",
+        "region": "Americas"
+      },
+      "endDate": "2024-05-09",
+      "engagements": [],
+      "eventName": "2024 US-Africa Business Summit",
+      "id": "vjosa-osmani--2024-05-06--USA",
+      "officialId": "vjosa-osmani",
+      "purpose": "2024 US-Africa Business Summit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2024-05-06",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Copenhagen",
+        "coordinates": [
+          12.568888888,
+          55.676111111
+        ],
+        "countryCode": "DNK",
+        "region": "Europe"
+      },
+      "endDate": "2024-05-15",
+      "engagements": [],
+      "eventName": "Copenhagen Democracy Summit 2024",
+      "id": "vjosa-osmani--2024-05-14--DNK",
+      "officialId": "vjosa-osmani",
+      "purpose": "Copenhagen Democracy Summit 2024",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2024-05-14",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Sofia",
+        "coordinates": [
+          23.321726,
+          42.697886
+        ],
+        "countryCode": "BGR",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2024-05-18",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2024-05-18--BGR",
+      "officialId": "vjosa-osmani",
+      "purpose": "Clinton Global Initiative",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2024-05-18",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "San Salvador",
+        "coordinates": [
+          -89.191155555,
+          13.697597222
+        ],
+        "countryCode": "SLV",
+        "region": "Americas"
+      },
+      "endDate": "2024-06-01",
+      "engagements": [],
+      "eventName": "Inauguration of President Nayib Bukele",
+      "id": "vjosa-osmani--2024-05-31--SLV",
+      "officialId": "vjosa-osmani",
+      "purpose": "Inauguration of President Nayib Bukele",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2024-05-31",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Skopje",
+        "coordinates": [
+          21.431666666,
+          41.996111111
+        ],
+        "countryCode": "MKD",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2024-06-13",
+      "engagements": [],
+      "eventName": "SEECP Summit 2024",
+      "id": "vjosa-osmani--2024-06-13--MKD",
+      "officialId": "vjosa-osmani",
+      "purpose": "SEECP Summit 2024",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_Macedonia"
+        }
+      ],
+      "startDate": "2024-06-13",
+      "statusHint": null,
+      "type": "state_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Lucerne",
+        "coordinates": [
+          8.3059,
+          47.0523
+        ],
+        "countryCode": "CHE",
+        "region": "Europe"
+      },
+      "endDate": "2024-06-16",
+      "engagements": [],
+      "eventName": "June 2024 Ukraine peace summit",
+      "id": "vjosa-osmani--2024-06-15--CHE",
+      "officialId": "vjosa-osmani",
+      "purpose": "June 2024 Ukraine peace summit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2024-06-15",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Bellagio",
+        "coordinates": [
+          9.261944444,
+          45.9875
+        ],
+        "countryCode": "ITA",
+        "region": "Europe"
+      },
+      "endDate": "2024-06-28",
+      "engagements": [],
+      "eventName": "Global Women Leaders Summit",
+      "id": "vjosa-osmani--2024-06-28--ITA",
+      "officialId": "vjosa-osmani",
+      "purpose": "Global Women Leaders Summit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2024-06-28",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Washington, D.C.",
+        "coordinates": [
+          -77.036666666,
+          38.895
+        ],
+        "countryCode": "USA",
+        "region": "Americas"
+      },
+      "endDate": "2024-07-11",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2024-07-09--USA",
+      "officialId": "vjosa-osmani",
+      "purpose": "NATO Women, Peace and Security (WPS)",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2024-07-09",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Woodstock",
+        "coordinates": [
+          -1.354,
+          51.845
+        ],
+        "countryCode": "GBR",
+        "region": "Europe"
+      },
+      "endDate": "2024-07-18",
+      "engagements": [],
+      "eventName": "4th European Political Community Summit",
+      "id": "vjosa-osmani--2024-07-18--GBR",
+      "officialId": "vjosa-osmani",
+      "purpose": "4th European Political Community Summit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2024-07-18",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Paris",
+        "coordinates": [
+          2.352222222,
+          48.856666666
+        ],
+        "countryCode": "FRA",
+        "region": "Europe"
+      },
+      "endDate": "2024-08-01",
+      "engagements": [],
+      "eventName": "2024 Summer Olympics opening ceremony",
+      "id": "vjosa-osmani--2024-07-26--FRA",
+      "officialId": "vjosa-osmani",
+      "purpose": "2024 Summer Olympics opening ceremony",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2024-07-26",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Sinj",
+        "coordinates": [
+          16.636944444,
+          43.701666666
+        ],
+        "countryCode": "HRV",
+        "region": "Europe"
+      },
+      "endDate": "2024-08-04",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2024-08-04--HRV",
+      "officialId": "vjosa-osmani",
+      "purpose": "Working visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2024-08-04",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Vienna",
+        "coordinates": [
+          16.3725,
+          48.208333333
+        ],
+        "countryCode": "AUT",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2024-08-26",
+      "engagements": [],
+      "eventName": "2024 European Forum Alpbach",
+      "id": "vjosa-osmani--2024-08-26--AUT",
+      "officialId": "vjosa-osmani",
+      "purpose": "2024 European Forum Alpbach",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2024-08-26",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Prague",
+        "coordinates": [
+          14.421388888,
+          50.0875
+        ],
+        "countryCode": "CZE",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2024-08-30",
+      "engagements": [],
+      "eventName": "Globsec Forum",
+      "id": "vjosa-osmani--2024-08-30--CZE",
+      "officialId": "vjosa-osmani",
+      "purpose": "Globsec Forum",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2024-08-30",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Warsaw",
+        "coordinates": [
+          21.011111111,
+          52.23
+        ],
+        "countryCode": "POL",
+        "region": "Europe"
+      },
+      "endDate": "2024-09-11",
+      "engagements": [],
+      "eventName": "Vital Voices Summit",
+      "id": "vjosa-osmani--2024-09-11--POL",
+      "officialId": "vjosa-osmani",
+      "purpose": "Vital Voices Summit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2024-09-11",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Potsdam",
+        "coordinates": [
+          13.0591397,
+          52.4009309
+        ],
+        "countryCode": "DEU",
+        "region": "Europe"
+      },
+      "endDate": "2024-09-12",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2024-09-12--DEU",
+      "officialId": "vjosa-osmani",
+      "purpose": "M100 Sanssouci Colloquium",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2024-09-12",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Washington",
+        "coordinates": [
+          -77.0369,
+          38.9072
+        ],
+        "countryCode": "USA",
+        "precision": "country",
+        "region": "Americas"
+      },
+      "endDate": "2024-09-26",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2024-09-20--USA",
+      "officialId": "vjosa-osmani",
+      "purpose": "Working visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2024-09-20",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Berlin",
+        "coordinates": [
+          13.383333333,
+          52.516666666
+        ],
+        "countryCode": "DEU",
+        "region": "Europe"
+      },
+      "endDate": "2024-10-02",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2024-10-02--DEU",
+      "officialId": "vjosa-osmani",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2024-10-02",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Villers-Cotterêts",
+        "coordinates": [
+          3.090277777,
+          49.253055555
+        ],
+        "countryCode": "FRA",
+        "region": "Europe"
+      },
+      "endDate": "2024-10-05",
+      "engagements": [],
+      "eventName": "OIF Summit 2024",
+      "id": "vjosa-osmani--2024-10-04--FRA",
+      "officialId": "vjosa-osmani",
+      "purpose": "OIF Summit 2024",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2024-10-04",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Tivat",
+        "coordinates": [
+          18.7,
+          42.43
+        ],
+        "countryCode": "MNE",
+        "region": "Europe"
+      },
+      "endDate": "2024-10-07",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2024-10-07--MNE",
+      "officialId": "vjosa-osmani",
+      "purpose": "Brdo-Brijuni Process",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2024-10-07",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Dubrovnik",
+        "coordinates": [
+          18.108333333,
+          42.640277777
+        ],
+        "countryCode": "HRV",
+        "region": "Europe"
+      },
+      "endDate": "2024-10-09",
+      "engagements": [],
+      "eventName": "Ukraine-Southeast Europe Summit",
+      "id": "vjosa-osmani--2024-10-09--HRV",
+      "officialId": "vjosa-osmani",
+      "purpose": "Ukraine-Southeast Europe Summit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2024-10-09",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Washington",
+        "coordinates": [
+          -77.0369,
+          38.9072
+        ],
+        "countryCode": "USA",
+        "precision": "country",
+        "region": "Americas"
+      },
+      "endDate": "2024-10-23",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2024-10-18--USA",
+      "officialId": "vjosa-osmani",
+      "purpose": "Working visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2024-10-18",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Doha",
+        "coordinates": [
+          51.529444444,
+          25.286111111
+        ],
+        "countryCode": "QAT",
+        "precision": "country",
+        "region": "Asia"
+      },
+      "endDate": "2024-10-31",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2024-10-30--QAT",
+      "officialId": "vjosa-osmani",
+      "purpose": "Working visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2024-10-30",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Budapest",
+        "coordinates": [
+          19.040833333,
+          47.498333333
+        ],
+        "countryCode": "HUN",
+        "region": "Europe"
+      },
+      "endDate": "2024-11-07",
+      "engagements": [],
+      "eventName": "5th European Political Community Summit",
+      "id": "vjosa-osmani--2024-11-07--HUN",
+      "officialId": "vjosa-osmani",
+      "purpose": "5th European Political Community Summit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2024-11-07",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Ottawa",
+        "coordinates": [
+          -75.6972,
+          45.4215
+        ],
+        "countryCode": "CAN",
+        "precision": "country",
+        "region": "Americas"
+      },
+      "endDate": "2024-11-24",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2024-11-23--CAN",
+      "officialId": "vjosa-osmani",
+      "purpose": "Working visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2024-11-23",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Bogotá",
+        "coordinates": [
+          -74.08175,
+          4.60971
+        ],
+        "countryCode": "COL",
+        "region": "Americas"
+      },
+      "endDate": "2024-11-27",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2024-11-26--COL",
+      "officialId": "vjosa-osmani",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2024-11-26",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.351666666,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2024-12-05",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2024-12-04--BEL",
+      "officialId": "vjosa-osmani",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2024-12-04",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Paris",
+        "coordinates": [
+          2.3522,
+          48.8566
+        ],
+        "countryCode": "FRA",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2024-12-07",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2024-12-07--FRA",
+      "officialId": "vjosa-osmani",
+      "purpose": "Reopening of Notre-Dame de Paris",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2024-12-07",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Washington",
+        "coordinates": [
+          -77.0369,
+          38.9072
+        ],
+        "countryCode": "USA",
+        "precision": "country",
+        "region": "Americas"
+      },
+      "endDate": "2024-12-14",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2024-12-12--USA",
+      "officialId": "vjosa-osmani",
+      "purpose": "Working visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2024-12-12",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.351666666,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2024-12-18",
+      "engagements": [],
+      "eventName": "EU-Western Balkan Summit",
+      "id": "vjosa-osmani--2024-12-18--BEL",
+      "officialId": "vjosa-osmani",
+      "purpose": "EU-Western Balkan Summit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2024-12-18",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Auschwitz",
+        "coordinates": [
+          19.178333333,
+          50.035833333
+        ],
+        "countryCode": "POL",
+        "region": "Europe"
+      },
+      "endDate": "2025-01-27",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2025-01-27--POL",
+      "officialId": "vjosa-osmani",
+      "purpose": "80th Anniversary / Auschwitz-Birkenau",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2025-01-27",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Washington",
+        "coordinates": [
+          -77.0369,
+          38.9072
+        ],
+        "countryCode": "USA",
+        "precision": "country",
+        "region": "Americas"
+      },
+      "endDate": "2025-02-06",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2025-02-06--USA",
+      "officialId": "vjosa-osmani",
+      "purpose": "Working visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2025-02-06",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Paris",
+        "coordinates": [
+          2.3522,
+          48.8566
+        ],
+        "countryCode": "FRA",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2025-02-11",
+      "engagements": [],
+      "eventName": "AI Action Summit 2025",
+      "id": "vjosa-osmani--2025-02-11--FRA",
+      "officialId": "vjosa-osmani",
+      "purpose": "AI Action Summit 2025",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2025-02-11",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Berlin",
+        "coordinates": [
+          13.405,
+          52.52
+        ],
+        "countryCode": "DEU",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2025-02-14",
+      "engagements": [],
+      "eventName": "61st Munich Security Conference",
+      "id": "vjosa-osmani--2025-02-14--DEU",
+      "officialId": "vjosa-osmani",
+      "purpose": "61st Munich Security Conference",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2025-02-14",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Sofia",
+        "coordinates": [
+          23.321726,
+          42.697886
+        ],
+        "countryCode": "BGR",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2025-04-04",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2025-04-04--BGR",
+      "officialId": "vjosa-osmani",
+      "purpose": "Aqaba Process",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2025-04-04",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Ankara",
+        "coordinates": [
+          32.8597,
+          39.9334
+        ],
+        "countryCode": "TUR",
+        "precision": "country",
+        "region": "Asia"
+      },
+      "endDate": "2025-04-11",
+      "engagements": [],
+      "eventName": "Antalya Diplomacy Forum 2025",
+      "id": "vjosa-osmani--2025-04-11--TUR",
+      "officialId": "vjosa-osmani",
+      "purpose": "Antalya Diplomacy Forum 2025",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2025-04-11",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Helsinki",
+        "coordinates": [
+          24.9375,
+          60.170833333
+        ],
+        "countryCode": "FIN",
+        "region": "Europe"
+      },
+      "endDate": "2025-04-23",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2025-04-23--FIN",
+      "officialId": "vjosa-osmani",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2025-04-23",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Vatican City",
+        "coordinates": [
+          12.453,
+          41.904
+        ],
+        "countryCode": "VAT",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2025-04-26",
+      "engagements": [],
+      "eventName": "Death and funeral of Pope Francis",
+      "id": "vjosa-osmani--2025-04-26--VAT",
+      "officialId": "vjosa-osmani",
+      "purpose": "Death and funeral of Pope Francis",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2025-04-26",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Kuala Lumpur",
+        "coordinates": [
+          101.695277777,
+          3.147777777
+        ],
+        "countryCode": "MYS",
+        "region": "Asia"
+      },
+      "endDate": "2025-05-03",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2025-05-01--MYS",
+      "officialId": "vjosa-osmani",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2025-05-01",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Bandar Seri Begawan",
+        "coordinates": [
+          114.916666666,
+          4.916666666
+        ],
+        "countryCode": "BRN",
+        "region": "Asia"
+      },
+      "endDate": "2025-05-05",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2025-05-04--BRN",
+      "officialId": "vjosa-osmani",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2025-05-04",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Mauthausen",
+        "coordinates": [
+          14.500430555,
+          48.257519444
+        ],
+        "countryCode": "AUT",
+        "region": "Europe"
+      },
+      "endDate": "2025-05-12",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2025-05-11--AUT",
+      "officialId": "vjosa-osmani",
+      "purpose": "Working visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2025-05-11",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Tirana",
+        "coordinates": [
+          19.818055555,
+          41.328333333
+        ],
+        "countryCode": "ALB",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2025-05-16",
+      "engagements": [],
+      "eventName": "6th European Political Community Summit",
+      "id": "vjosa-osmani--2025-05-16--ALB",
+      "officialId": "vjosa-osmani",
+      "purpose": "6th European Political Community Summit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2025-05-16",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Vatican City",
+        "coordinates": [
+          12.453,
+          41.904
+        ],
+        "countryCode": "VAT",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2025-05-17",
+      "engagements": [],
+      "eventName": "Papal inauguration of Pope Leo XIV",
+      "id": "vjosa-osmani--2025-05-17--VAT",
+      "officialId": "vjosa-osmani",
+      "purpose": "Papal inauguration of Pope Leo XIV",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2025-05-17",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Geneva",
+        "coordinates": [
+          6.15,
+          46.2
+        ],
+        "countryCode": "CHE",
+        "region": "Europe"
+      },
+      "endDate": "2025-05-22",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2025-05-21--CHE",
+      "officialId": "vjosa-osmani",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2025-05-21",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Dayton",
+        "coordinates": [
+          -84.2,
+          39.766666666
+        ],
+        "countryCode": "USA",
+        "region": "Americas"
+      },
+      "endDate": "2025-05-27",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2025-05-24--USA",
+      "officialId": "vjosa-osmani",
+      "purpose": "Working visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2025-05-24",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Osaka",
+        "coordinates": [
+          135.502111111,
+          34.69375
+        ],
+        "countryCode": "JPN",
+        "region": "Asia"
+      },
+      "endDate": "2025-06-14",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2025-06-10--JPN",
+      "officialId": "vjosa-osmani",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2025-06-10",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Tirana",
+        "coordinates": [
+          19.818055555,
+          41.328333333
+        ],
+        "countryCode": "ALB",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2025-06-16",
+      "engagements": [],
+      "eventName": "SEECP Summit 2025",
+      "id": "vjosa-osmani--2025-06-16--ALB",
+      "officialId": "vjosa-osmani",
+      "purpose": "SEECP Summit 2025",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2025-06-16",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Budapest",
+        "coordinates": [
+          19.040833333,
+          47.498333333
+        ],
+        "countryCode": "HUN",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2025-06-17",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2025-06-17--HUN",
+      "officialId": "vjosa-osmani",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2025-06-17",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Washington",
+        "coordinates": [
+          -77.0369,
+          38.9072
+        ],
+        "countryCode": "USA",
+        "precision": "country",
+        "region": "Americas"
+      },
+      "endDate": "2025-07-14",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2025-07-11--USA",
+      "officialId": "vjosa-osmani",
+      "purpose": "Working visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2025-07-11",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Riga",
+        "coordinates": [
+          24.106944444,
+          56.9475
+        ],
+        "countryCode": "LVA",
+        "region": "Europe"
+      },
+      "endDate": "2025-07-15",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2025-07-14--LVA",
+      "officialId": "vjosa-osmani",
+      "purpose": "Working visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2025-07-14",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Washington",
+        "coordinates": [
+          -77.0369,
+          38.9072
+        ],
+        "countryCode": "USA",
+        "precision": "country",
+        "region": "Americas"
+      },
+      "endDate": "2025-09-30",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2025-09-21--USA",
+      "officialId": "vjosa-osmani",
+      "purpose": "Working visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2025-09-21",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Copenhagen",
+        "coordinates": [
+          12.568888888,
+          55.676111111
+        ],
+        "countryCode": "DNK",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2025-10-02",
+      "engagements": [],
+      "eventName": "7th European Political Community Summit",
+      "id": "vjosa-osmani--2025-10-02--DNK",
+      "officialId": "vjosa-osmani",
+      "purpose": "7th European Political Community Summit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2025-10-02",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Durrës",
+        "coordinates": [
+          19.445833333,
+          41.313333333
+        ],
+        "countryCode": "ALB",
+        "region": "Europe"
+      },
+      "endDate": "2025-10-06",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2025-10-06--ALB",
+      "officialId": "vjosa-osmani",
+      "purpose": "Brdo-Brijuni Process",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2025-10-06",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Ljubljana",
+        "coordinates": [
+          14.506111111,
+          46.051388888
+        ],
+        "countryCode": "SVN",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2025-10-13",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2025-10-13--SVN",
+      "officialId": "vjosa-osmani",
+      "purpose": "Working visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2025-10-13",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Riyadh",
+        "coordinates": [
+          46.715,
+          24.638333333
+        ],
+        "countryCode": "SAU",
+        "region": "Asia"
+      },
+      "endDate": "2025-10-28",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2025-10-28--SAU",
+      "officialId": "vjosa-osmani",
+      "purpose": "Working visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2025-10-28",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Vatican City",
+        "coordinates": [
+          12.453,
+          41.904
+        ],
+        "countryCode": "VAT",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2025-12-12",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2025-12-12--VAT",
+      "officialId": "vjosa-osmani",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_Holy_See_under_Pope_Leo_XIV"
+        }
+      ],
+      "startDate": "2025-12-12",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.351666666,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2025-12-16",
+      "engagements": [],
+      "eventName": "EU-Western Balkan Summit",
+      "id": "vjosa-osmani--2025-12-16--BEL",
+      "officialId": "vjosa-osmani",
+      "purpose": "EU-Western Balkan Summit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2025-12-16",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Nassau",
+        "coordinates": [
+          -77.338611111,
+          25.078055555
+        ],
+        "countryCode": "BHS",
+        "region": "Americas"
+      },
+      "endDate": "2025-12-19",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2025-12-19--BHS",
+      "officialId": "vjosa-osmani",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2025-12-19",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Davos",
+        "coordinates": [
+          9.839833333,
+          46.809055555
+        ],
+        "countryCode": "CHE",
+        "region": "Europe"
+      },
+      "endDate": "2026-01-22",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2026-01-22--CHE",
+      "officialId": "vjosa-osmani",
+      "purpose": "Board of Peace",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2026-01-22",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Abu Dhabi",
+        "coordinates": [
+          54.396944444,
+          24.451111111
+        ],
+        "countryCode": "ARE",
+        "region": "Asia"
+      },
+      "endDate": "2026-02-03",
+      "engagements": [],
+      "eventName": "World Governments Summit",
+      "id": "vjosa-osmani--2026-02-03--ARE",
+      "officialId": "vjosa-osmani",
+      "purpose": "World Governments Summit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2026-02-03",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Washington, D.C.",
+        "coordinates": [
+          -77.036666666,
+          38.895
+        ],
+        "countryCode": "USA",
+        "region": "Americas"
+      },
+      "endDate": "2026-02-19",
+      "engagements": [],
+      "eventName": null,
+      "id": "vjosa-osmani--2026-02-19--USA",
+      "officialId": "vjosa-osmani",
+      "purpose": "Board of Peace",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Vjosa_Osmani"
+        }
+      ],
+      "startDate": "2026-02-19",
       "statusHint": null,
       "type": "other"
     }

@@ -3326,6 +3326,30 @@
           "portfolio": null,
           "startDate": "1972-05-14",
           "title": "Governor of the Bahamas"
+        },
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "countryCode": "GBR",
+          "endDate": "1972-01-26",
+          "id": "john-warburton-paul-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1966-07-11",
+          "title": "Governor of British Honduras"
+        },
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "countryCode": "GMB",
+          "endDate": "1965-02-18",
+          "id": "john-warburton-paul-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1962-03-29",
+          "title": "Governor of the Gambia"
         }
       ],
       "sources": [
@@ -3474,6 +3498,67 @@
       ],
       "summary": "Sir Roland Theodore Symonette, NH (16 December 1898 – 12 March 1980) was a Bahamian politician and the first Premier of the Bahamas after self-government was achieved in 1964. He was leader of the United Bahamian Party (UBP), which was the ruling party between 1958 and 1967.",
       "wikidataId": "Q2064259"
+    },
+    {
+      "aliases": [
+        "Guy William McLintock Henderson",
+        "Guy Wilmot McLintock Henderson",
+        "Sir Guy William McLintock Henderson"
+      ],
+      "countryCode": "BHS",
+      "fullName": "Guy Henderson",
+      "id": "guy-henderson",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "judiciary"
+          ],
+          "endDate": "1960-01-01",
+          "id": "guy-henderson-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1951-01-01",
+          "title": "Chief Justice of the Bahamas"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "countryCode": "UGA",
+          "endDate": "1951-01-01",
+          "id": "guy-henderson-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1948-01-01",
+          "title": "Attorney General of Uganda"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "countryCode": "GBR",
+          "endDate": "1948-01-01",
+          "id": "guy-henderson-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1946-01-01",
+          "title": "Solicitor-General of British Singapore"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q108047659"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Guy_Wilmot_McLintock_Henderson"
+        }
+      ],
+      "summary": "Sir Guy Wilmot McLintock Henderson (13 July 1887 – 21 May 1987) was a British barrister and colonial judge who was Attorney-General of the Protectorate of Uganda from 1948 to 1951, and Chief Justice of the Bahamas from 1951 to 1960.",
+      "wikidataId": "Q108047659"
     }
   ],
   "trips": [
@@ -5720,6 +5805,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "New Delhi",
+        "coordinates": [
+          77.208888888,
+          28.613888888
+        ],
+        "countryCode": "IND",
+        "region": "Asia"
+      },
+      "endDate": "1983-11-29",
+      "engagements": [],
+      "eventName": "1983 Commonwealth Heads of Government Meeting",
+      "id": "lynden-pindling--1983-11-23--IND",
+      "officialId": "lynden-pindling",
+      "purpose": "Attended the 1983 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1983_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1983-11-23",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "London",
         "coordinates": [
           -0.1275,
@@ -6241,6 +6353,33 @@
         }
       ],
       "startDate": "2005-11-21",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Valletta",
+        "coordinates": [
+          14.5125,
+          35.897777777
+        ],
+        "countryCode": "MLT",
+        "region": "Europe"
+      },
+      "endDate": "2005-11-27",
+      "engagements": [],
+      "eventName": "2005 Commonwealth Heads of Government Meeting",
+      "id": "perry-christie--2005-11-25--MLT",
+      "officialId": "perry-christie",
+      "purpose": "Attended the 2005 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2005_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2005-11-25",
       "statusHint": null,
       "type": "summit"
     },
@@ -6997,6 +7136,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Valletta",
+        "coordinates": [
+          14.5125,
+          35.897777777
+        ],
+        "countryCode": "MLT",
+        "region": "Europe"
+      },
+      "endDate": "2015-11-29",
+      "engagements": [],
+      "eventName": "2015 Commonwealth Heads of Government Meeting",
+      "id": "perry-christie--2015-11-27--MLT",
+      "officialId": "perry-christie",
+      "purpose": "Attended the 2015 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2015-11-27",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Washington",
         "coordinates": [
           -77.0369,
@@ -7743,8 +7909,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -8332,8 +8498,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -8746,25 +8912,28 @@
           -13.833333333
         ],
         "countryCode": "WSM",
-        "precision": "country",
         "region": "Oceania"
       },
-      "endDate": "2024-10-25",
+      "endDate": "2024-10-26",
       "engagements": [
         "Met Prime Minister Fiame Naomi Mata'afa",
         "Gave a public address"
       ],
-      "eventName": "Commonwealth Heads of Government Meeting (CHOGM)",
-      "id": "philip-brave-davis--2024-10-21--WSM",
+      "eventName": "2024 Commonwealth Heads of Government Meeting",
+      "id": "philip-brave-davis--2024-10-25--WSM",
       "officialId": "philip-brave-davis",
-      "purpose": "Attended Commonwealth Heads of Government Meeting (CHOGM)",
+      "purpose": "Attended the 2024 Commonwealth Heads of Government Meeting",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024_Commonwealth_Heads_of_Government_Meeting"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2024-10-21",
+      "startDate": "2024-10-25",
       "statusHint": null,
       "type": "summit"
     },
@@ -9116,6 +9285,33 @@
       "startDate": "2026-09-25",
       "statusHint": null,
       "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "St. John's",
+        "coordinates": [
+          -61.844722222,
+          17.121111111
+        ],
+        "countryCode": "ATG",
+        "region": "Americas"
+      },
+      "endDate": "2026-11-04",
+      "engagements": [],
+      "eventName": "2026 Commonwealth Heads of Government Meeting",
+      "id": "philip-brave-davis--2026-11-03--ATG",
+      "officialId": "philip-brave-davis",
+      "purpose": "Attended the 2026 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2026-11-03",
+      "statusHint": null,
+      "type": "summit"
     }
   ]
 }

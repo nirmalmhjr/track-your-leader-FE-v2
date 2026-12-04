@@ -271,7 +271,7 @@
       "fullName": "Irfaan Ali",
       "id": "irfaan-ali",
       "party": "People's Progressive Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2025_Irfaan_Ali_(cropped).jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Irfaan_Ali_(2026-10-29)_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -342,7 +342,7 @@
           "url": "https://en.wikipedia.org/wiki/Janet_Jagan"
         }
       ],
-      "summary": "Janet Rosenberg Jagan was an American-born Guyanese politician who served as the 6th President of Guyana from 1997 to 1999. She was the first female president of Guyana, and the first American-born woman to serve as a head of state.",
+      "summary": "Janet Rosenberg Jagan was an American-born Guyanese politician who served as the president of Guyana from 1997 to 1999. She was the first female president of Guyana, and the first American-born woman to serve as a head of state.",
       "wikidataId": "Q239709"
     },
     {
@@ -1879,17 +1879,6 @@
           "portfolio": "foreign_affairs",
           "startDate": "1978-01-01",
           "title": "Minister of Foreign Affairs"
-        },
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": "1979-01-01",
-          "id": "rashleigh-jackson-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1973-01-30",
-          "title": "Permanent Representative of Guyana to the United Nations"
         }
       ],
       "sources": [
@@ -2349,7 +2338,7 @@
           "url": "https://en.wikipedia.org/wiki/Carolyn_Rodrigues"
         }
       ],
-      "summary": "Carolyn Allison Farida Rodrigues-Birkett (born 16 September 1973) is a Guyanese politician and former foreign minister who has served as her country's Permanent Representative to the United Nations since 2020.",
+      "summary": "Carolyn Allison Rodrigues-Birkett (born 16 September 1973) is a Guyanese politician and former foreign minister who has served as her country's Permanent Representative to the United Nations since 2020.",
       "wikidataId": "Q58238"
     },
     {
@@ -4166,22 +4155,25 @@
           35.897777777
         ],
         "countryCode": "MLT",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2005-11-27",
       "engagements": [],
-      "eventName": "Commonwealth Heads of Government Meeting (CHOGM)",
-      "id": "bharrat-jagdeo--2005-11-24--MLT",
+      "eventName": "2005 Commonwealth Heads of Government Meeting",
+      "id": "bharrat-jagdeo--2005-11-25--MLT",
       "officialId": "bharrat-jagdeo",
-      "purpose": "Attended Commonwealth Heads of Government Meeting (CHOGM)",
+      "purpose": "Attended the 2005 Commonwealth Heads of Government Meeting",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2005_Commonwealth_Heads_of_Government_Meeting"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2005-11-24",
+      "startDate": "2005-11-25",
       "statusHint": null,
       "type": "summit"
     },
@@ -8194,8 +8186,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -8228,22 +8220,25 @@
           35.897777777
         ],
         "countryCode": "MLT",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2015-11-29",
       "engagements": [],
-      "eventName": "Commonwealth Heads of Government Meeting (CHOGM)",
-      "id": "david-a-granger--2015-11-26--MLT",
+      "eventName": "2015 Commonwealth Heads of Government Meeting",
+      "id": "david-a-granger--2015-11-27--MLT",
       "officialId": "david-a-granger",
-      "purpose": "Attended Commonwealth Heads of Government Meeting (CHOGM)",
+      "purpose": "Attended the 2015 Commonwealth Heads of Government Meeting",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015_Commonwealth_Heads_of_Government_Meeting"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2015-11-26",
+      "startDate": "2015-11-27",
       "statusHint": null,
       "type": "summit"
     },
@@ -8751,8 +8746,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -9454,6 +9449,33 @@
       "startDate": "2019-10-18",
       "statusHint": null,
       "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Nassau",
+        "coordinates": [
+          -77.338611111,
+          25.078055555
+        ],
+        "countryCode": "BHS",
+        "region": "Americas"
+      },
+      "endDate": "1985-10-22",
+      "engagements": [],
+      "eventName": "1985 Commonwealth Heads of Government Meeting",
+      "id": "desmond-hoyte--1985-10-16--BHS",
+      "officialId": "desmond-hoyte",
+      "purpose": "Attended the 1985 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1985-10-16",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -11090,6 +11112,60 @@
       "type": "other"
     },
     {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Melbourne",
+        "coordinates": [
+          144.963055555,
+          -37.814166666
+        ],
+        "countryCode": "AUS",
+        "region": "Oceania"
+      },
+      "endDate": "1981-10-07",
+      "engagements": [],
+      "eventName": "1981 Commonwealth Heads of Government Meeting",
+      "id": "forbes-burnham--1981-09-30--AUS",
+      "officialId": "forbes-burnham",
+      "purpose": "Attended the 1981 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1981_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1981-09-30",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "New Delhi",
+        "coordinates": [
+          77.208888888,
+          28.613888888
+        ],
+        "countryCode": "IND",
+        "region": "Asia"
+      },
+      "endDate": "1983-11-29",
+      "engagements": [],
+      "eventName": "1983 Commonwealth Heads of Government Meeting",
+      "id": "forbes-burnham--1983-11-23--IND",
+      "officialId": "forbes-burnham",
+      "purpose": "Attended the 1983 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1983_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1983-11-23",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
       "datePrecision": "month",
       "destination": {
         "city": "Geneva",
@@ -12047,8 +12123,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -12376,24 +12452,27 @@
           -13.833333333
         ],
         "countryCode": "WSM",
-        "precision": "country",
         "region": "Oceania"
       },
-      "endDate": "2024-10-25",
+      "endDate": "2024-10-26",
       "engagements": [
         "Gave a public address"
       ],
-      "eventName": "Commonwealth Heads of Government Meeting (CHOGM)",
-      "id": "irfaan-ali--2024-10-24--WSM",
+      "eventName": "2024 Commonwealth Heads of Government Meeting",
+      "id": "irfaan-ali--2024-10-25--WSM",
       "officialId": "irfaan-ali",
-      "purpose": "Attended Commonwealth Heads of Government Meeting (CHOGM)",
+      "purpose": "Attended the 2024 Commonwealth Heads of Government Meeting",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024_Commonwealth_Heads_of_Government_Meeting"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2024-10-24",
+      "startDate": "2024-10-25",
       "statusHint": null,
       "type": "summit"
     },
@@ -12774,6 +12853,33 @@
       "startDate": "2026-09-24",
       "statusHint": null,
       "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "St. John's",
+        "coordinates": [
+          -61.844722222,
+          17.121111111
+        ],
+        "countryCode": "ATG",
+        "region": "Americas"
+      },
+      "endDate": "2026-11-04",
+      "engagements": [],
+      "eventName": "2026 Commonwealth Heads of Government Meeting",
+      "id": "irfaan-ali--2026-11-03--ATG",
+      "officialId": "irfaan-ali",
+      "purpose": "Attended the 2026 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2026-11-03",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",

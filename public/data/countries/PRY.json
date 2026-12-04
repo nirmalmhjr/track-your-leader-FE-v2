@@ -46,7 +46,7 @@
       "fullName": "Andrés Rodríguez",
       "id": "andres-rodriguez",
       "party": "Colorado Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Andres_Rodriguez_Portrait.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Andr%C3%A9s_Rodr%C3%ADguez_1990.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -116,7 +116,7 @@
       "countryCode": "PRY",
       "fullName": "Federico Franco",
       "id": "federico-franco",
-      "party": "Partido Liberal Intercontinental del Paraguay (PLIP)",
+      "party": "Authentic Radical Liberal Party",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Federico_Franco.jpg?width=160",
       "positions": [
         {
@@ -239,7 +239,7 @@
           "url": "https://en.wikipedia.org/wiki/Fernando_Lugo"
         }
       ],
-      "summary": "Fernando Armindo Lugo Méndez (born 30 May 1951) is a Paraguayan politician and laicized Catholic bishop who was President of Paraguay from 2008 to 2012. Previously, he was a Roman Catholic priest and bishop, serving as Bishop of the Diocese of San Pedro from 1994 to 2005.",
+      "summary": "Fernando Armindo Lugo Méndez (born 30 May 1951) is a Paraguayan politician and former Catholic bishop who was President of Paraguay from 2008 to 2012. Previously, he was a Roman Catholic priest and bishop, serving as Bishop of the Diocese of San Pedro from 1994 to 2005.",
       "wikidataId": "Q151879"
     },
     {
@@ -358,8 +358,7 @@
       "positions": [
         {
           "categories": [
-            "head_of_state",
-            "head_of_government"
+            "head_of_state"
           ],
           "endDate": "1948-08-15",
           "id": "juan-manuel-frutos-p1",
@@ -506,6 +505,82 @@
     },
     {
       "aliases": [
+        "Hércules Pedro Lorenzo Alliana Rodríguez",
+        "Pedro Alliana Rodríguez",
+        "Pedro Lorenzo Alliana Rodríguez"
+      ],
+      "countryCode": "PRY",
+      "fullName": "Pedro Alliana",
+      "id": "pedro-lorenzo-alliana-rodriguez",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pedro_Alliana_2026.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "head_of_state",
+            "head_of_government"
+          ],
+          "endDate": null,
+          "id": "pedro-lorenzo-alliana-rodriguez-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-11-06",
+          "title": "President of Paraguay"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": null,
+          "id": "pedro-lorenzo-alliana-rodriguez-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-11-06",
+          "title": "Vice President"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": null,
+          "id": "pedro-lorenzo-alliana-rodriguez-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2023-08-15",
+          "title": "Vice President of Paraguay"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "pedro-lorenzo-alliana-rodriguez-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-11-06",
+          "title": "Deputy of Paraguay",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q51885479"
+        },
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/paraguay/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pedro_Alliana"
+        }
+      ],
+      "summary": "Hércules Pedro Lorenzo Alliana Rodríguez (born 19 February 1974) is a Paraguayan politician serving as the president of Paraguay since 6 November 2026. A former national deputy from 2013 to 2023, he previously served as president of the Chamber of Deputies from 2019 to 2022, president of the Colorado Party from 2015 to 2023, and governor of Ñeembucú Department from 2008 to 2013.",
+      "wikidataId": "Q51885479"
+    },
+    {
+      "aliases": [
         "Raimundo Rolon",
         "Raimundo Rolón Villasanti"
       ],
@@ -579,13 +654,10 @@
     },
     {
       "aliases": [
-        "President Peña",
-        "President Santi Peña",
-        "President Santiago Peña",
-        "President Santiago Peña Palacios"
+        "Santiago Peña Palacios"
       ],
       "countryCode": "PRY",
-      "fullName": "Santiago Peña Palacios",
+      "fullName": "Santiago Peña",
       "id": "santiago-pena-palacios",
       "party": "Colorado Party",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Santiago_Pe%C3%B1a_junio_2026.jpg?width=160",
@@ -595,7 +667,7 @@
             "head_of_state",
             "head_of_government"
           ],
-          "endDate": null,
+          "endDate": "2026-11-05",
           "id": "santiago-pena-palacios-p1",
           "ministry": null,
           "portfolio": null,
@@ -624,7 +696,7 @@
           "url": "https://en.wikipedia.org/wiki/Santiago_Pe%C3%B1a"
         }
       ],
-      "summary": "Santiago Peña Palacios is a Paraguayan politician and economist who has served as the 52nd president of Paraguay since 2023. Peña served on leadership boards for the Central Bank of Paraguay and Banco Amambay.",
+      "summary": "Santiago Peña Palacios (born 16 November 1978) is a Paraguayan politician and economist who served as the 52nd president of Paraguay from 2023 until his arrest, dismissal, and prosecution in 2026. Peña served on leadership boards for the Central Bank of Paraguay and Banco Amambay.",
       "wikidataId": "Q22695687"
     },
     {
@@ -639,8 +711,7 @@
       "positions": [
         {
           "categories": [
-            "head_of_state",
-            "head_of_government"
+            "head_of_state"
           ],
           "endDate": "1954-08-15",
           "id": "tomas-romero-pereira-p1",
@@ -842,7 +913,7 @@
       "countryCode": "PRY",
       "fullName": "Julio César Franco",
       "id": "julio-cesar-franco",
-      "party": "Partido Liberal Intercontinental del Paraguay (PLIP)",
+      "party": "Authentic Radical Liberal Party",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Julio_C%C3%A9sar_Franco.jpg?width=160",
       "positions": [
         {
@@ -912,7 +983,7 @@
       "countryCode": "PRY",
       "fullName": "Manuel Burgos",
       "id": "manuel-burgos",
-      "party": "Partido Liberal Intercontinental del Paraguay (PLIP)",
+      "party": "Authentic Radical Liberal Party",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vice_Manuel_Burgos.jpg?width=160",
       "positions": [
         {
@@ -950,7 +1021,7 @@
       "countryCode": "PRY",
       "fullName": "Óscar Denis",
       "id": "oscar-denis",
-      "party": "Partido Liberal Intercontinental del Paraguay (PLIP)",
+      "party": "Authentic Radical Liberal Party",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Oscar_Denis.jpg?width=160",
       "positions": [
         {
@@ -1013,71 +1084,12 @@
     },
     {
       "aliases": [
-        "Pedro Alliana",
-        "Pedro Alliana Rodríguez"
-      ],
-      "countryCode": "PRY",
-      "fullName": "Pedro Lorenzo Alliana Rodríguez",
-      "id": "pedro-lorenzo-alliana-rodriguez",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/08.16_%E5%89%AF%E7%B8%BD%E7%B5%B1%E7%89%B9%E4%BD%BF%E5%9C%98%E5%87%BA%E5%B8%AD%E5%B7%B4%E6%8B%89%E5%85%B1%E5%92%8C%E5%9C%8B%E6%96%B0%E4%BB%BB%E7%B8%BD%E7%B5%B1%E8%B2%9D%E5%B0%BC%E4%BA%9E%E5%B0%B1%E8%81%B7%E5%85%B8%E7%A6%AE%E5%8F%8A%E7%9B%B8%E9%97%9C%E6%85%B6%E7%A5%9D%E6%B4%BB%E5%8B%95_(cropped).jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "deputy_leader"
-          ],
-          "endDate": null,
-          "id": "pedro-lorenzo-alliana-rodriguez-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2023-08-15",
-          "title": "Vice President"
-        },
-        {
-          "categories": [
-            "deputy_leader"
-          ],
-          "endDate": null,
-          "id": "pedro-lorenzo-alliana-rodriguez-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2023-08-15",
-          "title": "Vice President of Paraguay"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "pedro-lorenzo-alliana-rodriguez-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2023-08-15",
-          "title": "Deputy of Paraguay",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "CIA World Leaders",
-          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/paraguay/"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Pedro_Alliana"
-        }
-      ],
-      "summary": "Hércules Pedro Lorenzo Alliana Rodríguez (born 19 February 1974) is a Paraguayan politician who is the 31st and current vice president of Paraguay since 2023. A former National Deputy of Paraguay from 2013 to 2023, he previously served as president of the Chamber of Deputies of Paraguay from 2019 to 2022, president of the Colorado Party from 2015 to 2023, and governor of the Ñeembucú department from 2008 to 2013.",
-      "wikidataId": "Q51885479"
-    },
-    {
-      "aliases": [
         "Raul Casal Ribeiro"
       ],
       "countryCode": "PRY",
       "fullName": "Raúl Casal Ribeiro",
       "id": "raul-casal-ribeiro",
-      "party": "Partido Liberal Intercontinental del Paraguay (PLIP)",
+      "party": "Authentic Radical Liberal Party",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ra%C3%BAl_Casal_Ribeiro.jpg?width=160",
       "positions": [
         {
@@ -2545,9 +2557,11 @@
       "wikidataId": "Q84562352"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Carlos Carvallo Spalding"
+      ],
       "countryCode": "PRY",
-      "fullName": "Carlos Carvallo Spalding",
+      "fullName": "Carlos Carvallo",
       "id": "carlos-carvallo-spalding",
       "party": null,
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Carlos_Carvallo_Spalding_2025.jpg?width=160",
@@ -2684,8 +2698,8 @@
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/paraguay/"
         }
       ],
-      "summary": "",
-      "wikidataId": null
+      "summary": "Diplomat from Paraguay and Permanent Representative of Paraguay to the United Nations in New York.",
+      "wikidataId": "Q142288840"
     },
     {
       "aliases": [],

@@ -78,7 +78,7 @@
       "fullName": "Mohammed V of Morocco",
       "id": "mohammed-v-of-morocco",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%85%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D9%8A%D9%88%D8%B3%D9%81_%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%8A.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mohammed_v_of_morocco_1927.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -442,7 +442,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": null,
-          "title": "Ambassador of Morocco to the United-States",
+          "title": "Ambassador of Morocco to the United States",
           "undated": true
         }
       ],
@@ -622,7 +622,7 @@
       "fullName": "Fatima Ezzahra El Mansouri",
       "id": "fatima-ezzahra-el-mansouri",
       "party": "Authenticity and Modernity Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Official_Pressroom_portrait_of_Moroccan_Head_of_Government_Fatima_Ezzahra_El_Mansouri.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fatima_Ezzahra_El_Mansouri_Moscow_2026.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -641,6 +641,17 @@
           ],
           "endDate": null,
           "id": "fatima-ezzahra-el-mansouri-p2",
+          "ministry": "Ministry of National Lands, Housing and Urban Planning and Policy",
+          "portfolio": "social_affairs",
+          "startDate": "2021-10-07",
+          "title": "Minister of National Lands, Housing and Urban Planning and Policy"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "fatima-ezzahra-el-mansouri-p3",
           "ministry": "Ministry of National Territory Planning, Land Planning, Housing and City Policy",
           "portfolio": "social_affairs",
           "startDate": "2021-10-07",
@@ -651,18 +662,18 @@
             "party_leader"
           ],
           "endDate": null,
-          "id": "fatima-ezzahra-el-mansouri-p3",
+          "id": "fatima-ezzahra-el-mansouri-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2024-02-10",
-          "title": "General Secretary of the Original and Contemporary Party"
+          "title": "General Secretary of the Authenticity and Modernity Party"
         },
         {
           "categories": [
             "local_leader"
           ],
           "endDate": null,
-          "id": "fatima-ezzahra-el-mansouri-p4",
+          "id": "fatima-ezzahra-el-mansouri-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "2021-09-17",
@@ -673,7 +684,7 @@
             "legislator"
           ],
           "endDate": "2021-07-15",
-          "id": "fatima-ezzahra-el-mansouri-p5",
+          "id": "fatima-ezzahra-el-mansouri-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": "2016-10-14",
@@ -684,7 +695,7 @@
             "legislator"
           ],
           "endDate": "2016-01-01",
-          "id": "fatima-ezzahra-el-mansouri-p6",
+          "id": "fatima-ezzahra-el-mansouri-p7",
           "ministry": null,
           "portfolio": null,
           "startDate": "2011-01-01",
@@ -695,7 +706,7 @@
             "local_leader"
           ],
           "endDate": "2015-09-04",
-          "id": "fatima-ezzahra-el-mansouri-p7",
+          "id": "fatima-ezzahra-el-mansouri-p8",
           "ministry": null,
           "portfolio": null,
           "startDate": "2009-06-23",
@@ -706,6 +717,10 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q3067221"
+        },
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/morocco/"
         },
         {
           "label": "Wikipedia",
@@ -774,7 +789,7 @@
           "url": "https://en.wikipedia.org/wiki/Maati_Bouabid"
         }
       ],
-      "summary": "Maati Bouabid was a politician and a lawyer who served as the Prime Minister of Morocco between March 22, 1979, and November 30, 1983. He was the ninth Prime Minister of Morocco and served under king Hassan II. He also served as the Minister of Labor and Social Affairs from 1968 to 1970 and Minister of Justice.",
+      "summary": "Maati Bouabid was a Moroccan lawyer and politician who served as the Prime Minister of Morocco from 1979 to 1983. He was the ninth Prime Minister of Morocco and served under king Hassan II. He also served as the Minister of Labor and Social Affairs from 1968 to 1970 and Minister of Justice.",
       "wikidataId": "Q1394004"
     },
     {
@@ -841,7 +856,7 @@
           "url": "https://en.wikipedia.org/wiki/Mohammed_Karim_Lamrani"
         }
       ],
-      "summary": "Mohammed Karim Lamrani was a Moroccan politician who was the Prime Minister of Morocco for three separate terms. He served his first term for one year which started in 1971 and ended in 1972, then from November 1983 to September 1986, and finally from August 1992 to May 1994.",
+      "summary": "Mohammed Karim Lamrani was a Moroccan businessman and politician who was the Prime Minister of Morocco for three separate terms. He served his first term for one year which started in 1971 and ended in 1972, then from November 1983 to September 1986, and finally from August 1992 to May 1994.",
       "wikidataId": "Q1392535"
     },
     {
@@ -1270,12 +1285,27 @@
           "portfolio": "defence",
           "startDate": "2010-12-02",
           "title": "Defence minister of Morocco"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "abdellatif-loudiyi-p2",
+          "ministry": null,
+          "portfolio": "defence",
+          "startDate": null,
+          "title": "Minister-Del. for National Defense Administration"
         }
       ],
       "sources": [
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q2821151"
+        },
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/morocco/"
         },
         {
           "label": "Wikipedia",
@@ -1351,8 +1381,8 @@
       ],
       "sources": [
         {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q96758677"
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/morocco/"
         },
         {
           "label": "Wikipedia",
@@ -1406,6 +1436,17 @@
           ],
           "endDate": null,
           "id": "abdelouafi-laftit-p1",
+          "ministry": "Ministry of Interior",
+          "portfolio": "home_affairs",
+          "startDate": "2017-04-05",
+          "title": "Minister of Interior"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "abdelouafi-laftit-p2",
           "ministry": "Ministry of the Interior of Morocco",
           "portfolio": "home_affairs",
           "startDate": "2017-04-05",
@@ -1414,8 +1455,8 @@
       ],
       "sources": [
         {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q30308949"
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/morocco/"
         },
         {
           "label": "Wikipedia",
@@ -1654,6 +1695,35 @@
     {
       "aliases": [],
       "countryCode": "MAR",
+      "fullName": "Abdessamad Kayouh",
+      "id": "abdessamad-kayouh",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "abdessamad-kayouh-p1",
+          "ministry": "Ministry of Transport and Logistics",
+          "portfolio": "transport",
+          "startDate": null,
+          "title": "Minister of Transport and Logistics"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/morocco/"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
+    },
+    {
+      "aliases": [],
+      "countryCode": "MAR",
       "fullName": "Ahmed Akhchichine",
       "id": "ahmed-akhchichine",
       "party": "Authenticity and Modernity Party",
@@ -1792,14 +1862,13 @@
           "ministry": "Ministry of Agriculture, Fisheries, Rural Development and Water and Forests",
           "portfolio": "agriculture",
           "startDate": null,
-          "title": "Minister of Agriculture, Fisheries, Rural Development and Water and Forests",
-          "undated": true
+          "title": "Minister of Agriculture, Fisheries, Rural Development and Water and Forests"
         }
       ],
       "sources": [
         {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q137855934"
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/morocco/"
         }
       ],
       "summary": "Moroccan politician.",
@@ -1887,7 +1956,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": null,
-          "title": "Ambassador of Morocco to the United-States",
+          "title": "Ambassador of Morocco to the United States",
           "undated": true
         }
       ],
@@ -2103,12 +2172,23 @@
           "portfolio": null,
           "startDate": "2002-11-07",
           "title": "Minister of Endowment and Islamic Affairs"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "ahmed-toufiq-p2",
+          "ministry": "Ministry of Habous and Islamic Affairs",
+          "portfolio": null,
+          "startDate": "2002-11-07",
+          "title": "Minister of Habous and Islamic Affairs"
         }
       ],
       "sources": [
         {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q2827677"
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/morocco/"
         },
         {
           "label": "Wikipedia",
@@ -2117,6 +2197,68 @@
       ],
       "summary": "Ahmed Toufiq (born 22 June 1943) is a Moroccan historian and novelist who has been serving as Minister for Islamic Affairs in the government of Morocco since 2002.",
       "wikidataId": "Q2827677"
+    },
+    {
+      "aliases": [],
+      "countryCode": "MAR",
+      "fullName": "Amal El Fallah Seghrouchni",
+      "id": "amal-el-fallah-seghrouchni",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Amal_El_Fallah_Seghrouchni_in_the_2024_Web_Summit_(Cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "amal-el-fallah-seghrouchni-p1",
+          "ministry": null,
+          "portfolio": "science",
+          "startDate": null,
+          "title": "Minister-Del. for Digital Transition and Administrative Reform"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/morocco/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Amal_El_Fallah_Seghrouchni"
+        }
+      ],
+      "summary": "Amal El Fallah Seghrouchni is a Moroccan expert in artificial intelligence, appointed in October 2024 as Minister Delegate to the Head of Government, in charge of Digital Transition and Administrative Reform in Morocco.",
+      "wikidataId": "Q89497869"
+    },
+    {
+      "aliases": [],
+      "countryCode": "MAR",
+      "fullName": "Amine Tahraoui",
+      "id": "amine-tahraoui",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "amine-tahraoui-p1",
+          "ministry": "Ministry of Health and Social Services",
+          "portfolio": "health",
+          "startDate": null,
+          "title": "Minister of Health and Social Services"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/morocco/"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
     },
     {
       "aliases": [
@@ -2194,6 +2336,35 @@
       ],
       "summary": "Anas Doukkali is a professor and a Moroccan politician. He served as the Minister of Health from 2018 to 2019.",
       "wikidataId": "Q60647937"
+    },
+    {
+      "aliases": [],
+      "countryCode": "MAR",
+      "fullName": "Azzedine El Midaoui",
+      "id": "azzedine-el-midaoui",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "azzedine-el-midaoui-p1",
+          "ministry": "Ministry of Higher Education, Scientific Research and Innovation",
+          "portfolio": "education",
+          "startDate": null,
+          "title": "Minister of Higher Education, Scientific Research and Innovation"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/morocco/"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
     },
     {
       "aliases": [
@@ -2487,7 +2658,8 @@
       "aliases": [
         "Fatim-Zahra Ammour",
         "Fatima Zahra Ammor",
-        "Fatima Zahra Ammour"
+        "Fatima Zahra Ammour",
+        "Fatima-Zahra Ammor"
       ],
       "countryCode": "MAR",
       "fullName": "Fatim-Zahra Ammor",
@@ -2505,12 +2677,23 @@
           "portfolio": "trade",
           "startDate": "2021-10-01",
           "title": "Minister of Tourism, Handicrafts and Social Economy of Morocco"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "fatim-zahra-ammor-p2",
+          "ministry": "Ministry of Tourism, Handicrafts, Social Economy and Solidarity",
+          "portfolio": "trade",
+          "startDate": "2021-10-01",
+          "title": "Minister of Tourism, Handicrafts, Social Economy and Solidarity"
         }
       ],
       "sources": [
         {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q108842763"
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/morocco/"
         },
         {
           "label": "Wikipedia",
@@ -2541,12 +2724,23 @@
           "portfolio": "finance",
           "startDate": "2021-10-07",
           "title": "Minister Delegate to the Minister of Economy and Finance, in charge of the Budget"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "fouzi-lekjaa-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2021-10-07",
+          "title": "Minister-Del. for the Budget"
         }
       ],
       "sources": [
         {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q19365724"
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/morocco/"
         },
         {
           "label": "Wikipedia",
@@ -2668,6 +2862,35 @@
       ],
       "summary": "Ismail Alaoui, also known as Moulay Ismail Alaoui, is a Moroccan academic, geographer, and politician. A longstanding member of the Party of Progress and Socialism (PPS), he served as its secretary-general from 1997 to 2010, succeeding Ali Yata.",
       "wikidataId": "Q3325546"
+    },
+    {
+      "aliases": [],
+      "countryCode": "MAR",
+      "fullName": "Karim Zidane",
+      "id": "karim-zidane",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "karim-zidane-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Minister-Del. for Investment, Convergence and Policy Evaluation"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/morocco/"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
     },
     {
       "aliases": [],
@@ -2842,6 +3065,7 @@
     },
     {
       "aliases": [
+        "Leila Benali",
         "Leïlla Benali"
       ],
       "countryCode": "MAR",
@@ -2860,12 +3084,23 @@
           "portfolio": "energy",
           "startDate": "2021-10-07",
           "title": "Minister of Energy of Morocco"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "leila-benali-p2",
+          "ministry": "Ministry of Energy Transition and Sustainable Development",
+          "portfolio": "energy",
+          "startDate": "2021-10-07",
+          "title": "Minister of Energy Transition and Sustainable Development"
         }
       ],
       "sources": [
         {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q108846334"
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/morocco/"
         },
         {
           "label": "Wikipedia",
@@ -2905,7 +3140,7 @@
           "url": "https://en.wikipedia.org/wiki/M'hamed_Boucetta"
         }
       ],
-      "summary": "M'hamed Boucetta (in Arabic: امحمد بوستة – Born 23 December 1925 in Marrakech – Dead 17 February 2017 in Rabat) was a Moroccan politician and lawyer. Boucetta held several top political position in post-independent Morocco, including: Minister of Justice (1961–1963), Minister of Foreign Affairs (1977–1979, 1979–1983) and co-founder and secretary general of the Istiqlal Party (1974–1998).",
+      "summary": "M'hamed Boucetta was a Moroccan politician and lawyer.",
       "wikidataId": "Q3272330"
     },
     {
@@ -3172,21 +3407,10 @@
         },
         {
           "categories": [
-            "diplomat"
-          ],
-          "endDate": "2017-04-05",
-          "id": "mohamed-aujjar-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2014-10-17",
-          "title": "Permanent Representative of Morocco to the United Nations in Geneva"
-        },
-        {
-          "categories": [
             "legislator"
           ],
           "endDate": null,
-          "id": "mohamed-aujjar-p3",
+          "id": "mohamed-aujjar-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -3264,7 +3488,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "1993-01-01",
-          "title": "Ambassador of Morocco to the United-States"
+          "title": "Ambassador of Morocco to the United States"
         },
         {
           "categories": [
@@ -3484,41 +3708,6 @@
       "wikidataId": "Q3318483"
     },
     {
-      "aliases": [
-        "Mohamed ElHajoui"
-      ],
-      "countryCode": "MAR",
-      "fullName": "Mohamed El Hajjoui",
-      "id": "mohamed-el-hajjoui",
-      "party": null,
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "mohamed-el-hajjoui-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2017-04-05",
-          "title": "Secretary General of the Government"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q60647407"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Mohamed_Hajoui"
-        }
-      ],
-      "summary": "Mohamed Hajoui (sometimes translated as Mohamed el-Hajoui, born 19 September 1945) is the Secretary General of the Government of Morocco. He was appointed as secretary on 5 April 2017 under prime minister Saadeddine Othmani, and retained his position under prime minister Aziz Akhannouch in 2021.",
-      "wikidataId": "Q60647407"
-    },
-    {
       "aliases": [],
       "countryCode": "MAR",
       "fullName": "Mohamed El Ouafa",
@@ -3596,6 +3785,54 @@
       ],
       "summary": "Mohamed Haddou Chiguer was a Moroccan politician. A member of the National Rally of Independents, he served as Minister of the Interior from 1975 to 1977.",
       "wikidataId": "Q110966665"
+    },
+    {
+      "aliases": [
+        "Mohamed El Hajoui",
+        "Muhammad al-Hajawi",
+        "Muhammad al-Hajwi"
+      ],
+      "countryCode": "MAR",
+      "fullName": "Mohamed Hajoui",
+      "id": "mohamed-el-hajjoui",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "mohamed-el-hajjoui-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2017-04-05",
+          "title": "Secretary General of the Government"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": null,
+          "id": "mohamed-el-hajjoui-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2017-04-05",
+          "title": "Secretary General of the Govt."
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/morocco/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mohamed_Hajoui"
+        }
+      ],
+      "summary": "Mohamed Hajoui (sometimes translated as Mohamed el-Hajoui, born 19 September 1945) is the Secretary General of the Government of Morocco. He was appointed as secretary on 5 April 2017 under prime minister Saadeddine Othmani, and retained his position under prime minister Aziz Akhannouch in 2021.",
+      "wikidataId": "Q60647407"
     },
     {
       "aliases": [],
@@ -3703,7 +3940,7 @@
           "url": "https://www.wikidata.org/wiki/Q127785383"
         }
       ],
-      "summary": "Dean, Morocco.",
+      "summary": "",
       "wikidataId": "Q127785383"
     },
     {
@@ -3758,84 +3995,33 @@
       "wikidataId": "Q52827075"
     },
     {
-      "aliases": [
-        "Mohamed ben Mizziam",
-        "Mohamed ben Mizzian"
-      ],
+      "aliases": [],
       "countryCode": "MAR",
-      "fullName": "Mohamed Meziane",
-      "id": "mohamed-meziane-mar",
+      "fullName": "Mohamed Mehdi Bensaid",
+      "id": "mohamed-mehdi-bensaid",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mohhamed_Meziane_in_November_1924.png?width=160",
+      "photoUrl": null,
       "positions": [
         {
           "categories": [
             "minister"
           ],
-          "endDate": "1971-08-04",
-          "id": "mohamed-meziane-mar-p1",
-          "ministry": null,
-          "portfolio": "defence",
-          "startDate": "1968-06-17",
-          "title": "Defence minister of Morocco"
-        },
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": "1970-01-01",
-          "id": "mohamed-meziane-mar-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1966-01-01",
-          "title": "Ambassador of Morocco to Spain"
-        },
-        {
-          "categories": [
-            "regional_leader"
-          ],
-          "endDate": "1956-09-01",
-          "id": "mohamed-meziane-mar-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1955-06-03",
-          "title": "Capitán General de Canarias"
-        },
-        {
-          "categories": [
-            "regional_leader"
-          ],
-          "endDate": "1955-06-03",
-          "id": "mohamed-meziane-mar-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1953-06-23",
-          "title": "Captain General of the 8th Military Region"
-        },
-        {
-          "categories": [
-            "military_leader"
-          ],
-          "endDate": "1953-06-23",
-          "id": "mohamed-meziane-mar-p5",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1950-03-25",
-          "title": "General Commander of Ceuta"
+          "endDate": null,
+          "id": "mohamed-mehdi-bensaid-p1",
+          "ministry": "Ministry of Youth, Culture and Communication",
+          "portfolio": "culture",
+          "startDate": null,
+          "title": "Minister of Youth, Culture and Communication"
         }
       ],
       "sources": [
         {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q3143081"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Mohamed_Meziane"
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/morocco/"
         }
       ],
-      "summary": "Mohammed ben Mizzian was a Moroccan senior military officer and prominent military figure in Francoist Spain and Morocco. During the Spanish Civil War he commanded a unit of the Regulares Indígenas (Indigenous Regular Forces) troops, who formed the shock troops of the Nationalist faction.",
-      "wikidataId": "Q3143081"
+      "summary": "",
+      "wikidataId": null
     },
     {
       "aliases": [],
@@ -3899,12 +4085,23 @@
           "portfolio": "education",
           "startDate": "2024-10-23",
           "title": "Minister of Education"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "mohamed-saad-berrada-p2",
+          "ministry": "Ministry of National Education, Preschool and Sports",
+          "portfolio": "education",
+          "startDate": "2024-10-23",
+          "title": "Minister of National Education, Preschool and Sports"
         }
       ],
       "sources": [
         {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q131677643"
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/morocco/"
         }
       ],
       "summary": "Moroccan Minister of National Education, Preschool, and Sports since 2024.",
@@ -4047,7 +4244,7 @@
           "url": "https://en.wikipedia.org/wiki/Mohamed_Mehdi_Bensaid"
         }
       ],
-      "summary": "Mohamed Mehdi Bensaid (born 26 October 1984) is a Moroccan politician serving as Minister of Youth, Culture and Communication since 7 October 2021.",
+      "summary": "Mohamed Mehdi Bensaid (born 26 October 1984) is a Moroccan politician serving as Minister of Youth, Culture and Communication since 7 October 2021. He is one of the three official leaders of the PAM party.",
       "wikidataId": "Q65499406"
     },
     {
@@ -4197,6 +4394,61 @@
     {
       "aliases": [],
       "countryCode": "MAR",
+      "fullName": "Mustapha Baitas",
+      "id": "mustapha-baitas",
+      "party": "National Rally of Independents",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_RNI_de_Mustapha_Ba%C3%AFtas.webp?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "mustapha-baitas-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2021-10-07",
+          "title": "Minister-Del. for Parliamentary Relations and Government Spokesperson"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": null,
+          "id": "mustapha-baitas-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2021-10-07",
+          "title": "Spokesperson of the Government of Morocco"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2021-07-15",
+          "id": "mustapha-baitas-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2016-10-14",
+          "title": "Member of the House of Representatives of Morocco"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/morocco/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mustapha_Baitas"
+        }
+      ],
+      "summary": "Mustapha Baitas (born 7 May 1977) is a Moroccan lawyer and politician who is serving as First Vice-President of the House of Representatives since 2026. A member of the National Rally of Independents, he previously served as Government Spokesman from 2021 to 2026.",
+      "wikidataId": "Q96758942"
+    },
+    {
+      "aliases": [],
+      "countryCode": "MAR",
       "fullName": "Mustapha El Khalfi",
       "id": "mustapha-el-khalfi",
       "party": "Justice and Development Party",
@@ -4313,6 +4565,17 @@
           "portfolio": "finance",
           "startDate": "2021-10-07",
           "title": "Finance Minister of Morocco"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "nadia-fettah-alaoui-p2",
+          "ministry": "Ministry of Economy and Finance",
+          "portfolio": "finance",
+          "startDate": "2021-10-07",
+          "title": "Minister of Economy and Finance"
         }
       ],
       "sources": [
@@ -4321,12 +4584,49 @@
           "url": "https://www.wikidata.org/wiki/Q79351303"
         },
         {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/morocco/"
+        },
+        {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Nadia_Fettah_Alaoui"
         }
       ],
       "summary": "Nadia Fettah Alaoui (born 1971) is a Moroccan entrepreneur and politician who has served as Minister of Economy and Finance since October 2021 in the cabinet of Aziz Akhannouch. She previously served as Minister of Tourism, Handicrafts, Air Transport and Social Economy from 2019 to 2021.",
       "wikidataId": "Q79351303"
+    },
+    {
+      "aliases": [],
+      "countryCode": "MAR",
+      "fullName": "Naima Ben Yahia",
+      "id": "naima-ben-yahia",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "naima-ben-yahia-p1",
+          "ministry": "Ministry of Solidarity, Social Integration and Family",
+          "portfolio": "social_affairs",
+          "startDate": null,
+          "title": "Minister of Solidarity, Social Integration and Family"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/morocco/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Naima_Ben_Yahia"
+        }
+      ],
+      "summary": "Naima Ben Yahia is the Moroccan Minister of Solidarity, Social Integration and the Family since 2024.",
+      "wikidataId": "Q137831320"
     },
     {
       "aliases": [],
@@ -4346,12 +4646,27 @@
           "portfolio": "foreign_affairs",
           "startDate": "2017-04-05",
           "title": "Minister of Foreign Affairs"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "nasser-bourita-p2",
+          "ministry": "Ministry of Foreign Affairs, African Cooperation and Expatriates",
+          "portfolio": "foreign_affairs",
+          "startDate": "2017-04-05",
+          "title": "Minister of Foreign Affairs, African Cooperation and Expatriates"
         }
       ],
       "sources": [
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q26036628"
+        },
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/morocco/"
         },
         {
           "label": "Wikipedia",
@@ -4386,6 +4701,17 @@
           ],
           "endDate": null,
           "id": "nizar-baraka-p2",
+          "ministry": "Ministry of Public Works and Water",
+          "portfolio": null,
+          "startDate": "2021-10-07",
+          "title": "Minister of Public Works and Water"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "nizar-baraka-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -4395,8 +4721,8 @@
       ],
       "sources": [
         {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q562410"
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/morocco/"
         },
         {
           "label": "Wikipedia",
@@ -4468,12 +4794,23 @@
           "portfolio": "trade",
           "startDate": "2021-10-07",
           "title": "Minister of Industry"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "riad-mezzour-p2",
+          "ministry": "Ministry of Industry and Trade",
+          "portfolio": "trade",
+          "startDate": "2021-10-07",
+          "title": "Minister of Industry and Trade"
         }
       ],
       "sources": [
         {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q108841948"
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/morocco/"
         },
         {
           "label": "Wikipedia",
@@ -4667,7 +5004,7 @@
           "url": "https://en.wikipedia.org/wiki/Taieb_Fassi_Fihri"
         }
       ],
-      "summary": "Taieb Fassi Fihri (born 9 April 1958) is a Moroccan politician who is Counselor to King Mohammed VI since January 2, 2012. Previously, he served in all successive governments between 1993 and 2012, first as Secretary of State and subsequently as Minister of Foreign Affairs.",
+      "summary": "Taieb Fassi Fihri (born 9 April 1958) is a Moroccan politician who is Counselor to King Mohammed VI since 2 January 2012. Previously, he served in all successive governments between 1993 and 2012, first as Secretary of State and subsequently as Minister of Foreign Affairs.",
       "wikidataId": "Q2585447"
     },
     {
@@ -4721,8 +5058,8 @@
       ],
       "sources": [
         {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q108839644"
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/morocco/"
         },
         {
           "label": "Wikipedia",
@@ -4912,7 +5249,7 @@
           "url": "https://en.wikipedia.org/wiki/Prince_Moulay_Abdallah_of_Morocco"
         }
       ],
-      "summary": "Prince Moulay Abdallah of Morocco (31 May 1935 – 20 December 1983) was the brother of Moulay Hassan, later King Hassan II of Morocco and the son of King Mohammed V of Morocco (1909–1961), and his second wife Princess Abla bint Tahar (1909–1992).",
+      "summary": "Prince Moulay Abdallah of Morocco (31 May 1935 – 20 December 1983) was the brother of King Hassan II of Morocco, and the son of Mohammed V and his second wife Princess Abla bint Tahar.",
       "wikidataId": "Q3325528"
     },
     {
@@ -5027,7 +5364,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "1984-01-01",
-          "title": "Ambassador of Morocco to the United-States"
+          "title": "Ambassador of Morocco to the United States"
         },
         {
           "categories": [
@@ -5182,6 +5519,89 @@
       "wikidataId": "Q3318435"
     },
     {
+      "aliases": [
+        "Mohamed ben Mizziam",
+        "Mohamed ben Mizzian"
+      ],
+      "countryCode": "MAR",
+      "fullName": "Mohamed Meziane",
+      "id": "mohamed-meziane-mar",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mohhamed_Meziane_in_November_1924.png?width=160",
+      "positions": [
+        {
+          "categories": [
+            "diplomat"
+          ],
+          "endDate": "1970-01-01",
+          "id": "mohamed-meziane-mar-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1966-02-22",
+          "title": "Ambassador of Morocco to Spain"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1967-11-11",
+          "id": "mohamed-meziane-mar-p2",
+          "ministry": null,
+          "portfolio": "defence",
+          "startDate": "1965-06-08",
+          "title": "Defence minister of Morocco"
+        },
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "countryCode": "ESP",
+          "endDate": "1956-09-26",
+          "id": "mohamed-meziane-mar-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1955-06-03",
+          "title": "Capitán General de Canarias"
+        },
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "countryCode": "ESP",
+          "endDate": "1955-06-03",
+          "id": "mohamed-meziane-mar-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1953-06-23",
+          "title": "Captain General of the VIII Military Region"
+        },
+        {
+          "categories": [
+            "military_leader"
+          ],
+          "countryCode": "ESP",
+          "endDate": "1953-06-23",
+          "id": "mohamed-meziane-mar-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1950-03-25",
+          "title": "General Commander of Ceuta"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q3143081"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mohamed_Meziane"
+        }
+      ],
+      "summary": "Mohammed ben Mizzian was a Moroccan senior military officer and prominent military figure in Francoist Spain and Morocco. During the Spanish Civil War he commanded a unit of the Regulares Indígenas (Indigenous Regular Forces) troops, who formed the shock troops of the Nationalist faction.",
+      "wikidataId": "Q3143081"
+    },
+    {
       "aliases": [],
       "countryCode": "MAR",
       "fullName": "Mostapha Sahel",
@@ -5284,29 +5704,18 @@
           "categories": [
             "diplomat"
           ],
-          "endDate": "2014-04-14",
+          "endDate": null,
           "id": "omar-hilale-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2008-11-07",
-          "title": "Permanent Representative of Morocco to the United Nations in Geneva"
-        },
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": "2005-05-23",
-          "id": "omar-hilale-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2001-12-07",
-          "title": "Permanent Representative of Morocco to the United Nations in Geneva"
+          "startDate": "2014-04-14",
+          "title": "Permanent Representative to the UN, New York"
         }
       ],
       "sources": [
         {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q16729820"
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/morocco/"
         },
         {
           "label": "Wikipedia",
@@ -5315,6 +5724,39 @@
       ],
       "summary": "Omar Hilale is a Moroccan career diplomat. He has been Morocco's Permanent Representative to the United Nations in New York since he was appointed in this position in April 2014.",
       "wikidataId": "Q16729820"
+    },
+    {
+      "aliases": [],
+      "countryCode": "MAR",
+      "fullName": "Youssef Amrani",
+      "id": "youssef-amrani",
+      "party": "Istiqlal Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Youssef_Amrani_cropped.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "diplomat"
+          ],
+          "endDate": null,
+          "id": "youssef-amrani-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Ambassador to the US"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/morocco/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Youssef_Amrani"
+        }
+      ],
+      "summary": "Youssef Amrani is a Moroccan diplomat and politician of the Istiqlal Party. He has served as the Ambassador of Morocco to the United States since his nomination in October 2023, and presented his letters of credence to President Joe Biden on 7 March 2024.",
+      "wikidataId": "Q3572927"
     },
     {
       "aliases": [
@@ -5380,10 +5822,21 @@
         },
         {
           "categories": [
+            "regional_leader"
+          ],
+          "endDate": null,
+          "id": "abdellatif-jouahri-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2003-04-23",
+          "title": "Governor, Bank al-Magrib"
+        },
+        {
+          "categories": [
             "minister"
           ],
           "endDate": "1986-01-01",
-          "id": "abdellatif-jouahri-p2",
+          "id": "abdellatif-jouahri-p3",
           "ministry": null,
           "portfolio": "finance",
           "startDate": "1981-01-01",
@@ -5394,6 +5847,10 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q11956778"
+        },
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/morocco/"
         },
         {
           "label": "Wikipedia",
@@ -6276,8 +6733,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -6495,8 +6952,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -6579,8 +7036,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -6937,8 +7394,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -7511,8 +7968,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -8028,8 +8485,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -8706,8 +9163,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -9314,8 +9771,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -9342,8 +9799,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -9586,8 +10043,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -10903,8 +11360,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -11318,8 +11775,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -11841,8 +12298,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -11987,8 +12444,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -12199,8 +12656,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -12441,8 +12898,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -14234,8 +14691,8 @@
       "destination": {
         "city": "Sharm El Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"

@@ -14,15 +14,15 @@
       "positions": [
         {
           "categories": [
-            "head_of_state"
+            "head_of_state",
+            "head_of_government"
           ],
-          "endDate": null,
+          "endDate": "1979-03-23",
           "id": "felix-malloum-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
-          "title": "President of Chad",
-          "undated": true
+          "startDate": "1975-04-15",
+          "title": "President of Chad"
         }
       ],
       "sources": [
@@ -104,6 +104,18 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "1979-09-03",
+          "title": "President of Chad"
+        },
+        {
+          "categories": [
+            "head_of_state",
+            "head_of_government"
+          ],
+          "endDate": "1979-04-29",
+          "id": "goukouni-oueddei-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1979-03-23",
           "title": "President of Chad"
         }
       ],
@@ -204,7 +216,7 @@
           "url": "https://en.wikipedia.org/wiki/Idriss_D%C3%A9by"
         }
       ],
-      "summary": "Idriss Déby Itno was a Chadian politician and military officer who was the sixth president of Chad from 1991 until his death in 2021 during the Northern Chad offensive. His term of 30 years makes him Chad's longest-serving president.",
+      "summary": "Idriss Déby Itno was a Chadian politician and military officer who was the president of Chad from 1991 until his death in 2021 during the Northern Chad offensive. His term of 30 years makes him Chad's longest-serving president.",
       "wikidataId": "Q57350"
     },
     {
@@ -287,7 +299,7 @@
           "url": "https://en.wikipedia.org/wiki/Mahamat_D%C3%A9by"
         }
       ],
-      "summary": "Mahamat Idriss Déby Itno (born 4 April 1984), also known by the nickname Kaka, is a Chadian politician and military officer who has led Chad under various titles since 2021. Since 2024, he has served as the seventh president of Chad.",
+      "summary": "Mahamat Idriss Déby Itno (born 4 April 1984), also known by the nickname Kaka, is a Chadian politician and military officer who, under various titles, has been the leader of Chad since 2021. He is the son of Idriss Déby, who served as the sixth president of Chad from 1990 to 2021.",
       "wikidataId": "Q16206405"
     },
     {
@@ -477,7 +489,7 @@
       "countryCode": "TCD",
       "fullName": "Allamaye Halina former Prime Minister of Chad",
       "id": "allamaye-halina-former-prime-minister-of-chad",
-      "party": null,
+      "party": "independent politician",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Premier_Ministre%2C_Allamaye_Halina.jpg?width=160",
       "positions": [
         {
@@ -1600,6 +1612,51 @@
       "wikidataId": "Q75004649"
     },
     {
+      "aliases": [],
+      "countryCode": "TCD",
+      "fullName": "Acyl Ahmat Akhabach",
+      "id": "ahmat-acyl",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1982-06-01",
+          "id": "ahmat-acyl-p1",
+          "ministry": "Ministry of Foreign Affairs",
+          "portfolio": "foreign_affairs",
+          "startDate": "1979-01-01",
+          "title": "Minister of Foreign Affairs"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "ahmat-acyl-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the National Assembly of Chad",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4695685"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Acyl_Ahmat_Akhabach"
+        }
+      ],
+      "summary": "Acyl Ahmat Akhabach (1944–1982) was a Chadian Arab rebel leader during the First Chadian Civil War. He was the head of the Democratic Revolutionary Council until his death in 1982, and served as the foreign minister of Chad under Goukouni Oueddei's government.",
+      "wikidataId": "Q4695685"
+    },
+    {
       "aliases": [
         "Mme. ADJINE MAHAMAT GARFA"
       ],
@@ -1658,53 +1715,6 @@
       ],
       "summary": "Chadian politician.",
       "wikidataId": "Q99470390"
-    },
-    {
-      "aliases": [
-        "Acyl Ahmat Akhabach"
-      ],
-      "countryCode": "TCD",
-      "fullName": "Ahmat Acyl",
-      "id": "ahmat-acyl",
-      "party": null,
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1982-06-01",
-          "id": "ahmat-acyl-p1",
-          "ministry": "Ministry of Foreign Affairs",
-          "portfolio": "foreign_affairs",
-          "startDate": "1979-01-01",
-          "title": "Minister of Foreign Affairs"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "ahmat-acyl-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the National Assembly of Chad",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q4695685"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Ahmat_Acyl"
-        }
-      ],
-      "summary": "Acyl Ahmat Akhabach (1944–1982) was a Chadian Arab rebel leader during the First Chadian Civil War. He was the head of the Democratic Revolutionary Council until his death in 1982, and served as the foreign minister of Chad under Goukouni Oueddei's government.",
-      "wikidataId": "Q4695685"
     },
     {
       "aliases": [],
@@ -2079,6 +2089,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "TON",
           "endDate": null,
           "id": "amir-idriss-kourda-p2",
           "ministry": "Ministry of Infrastructure of Tonga",
@@ -2868,18 +2879,19 @@
           "ministry": null,
           "portfolio": "finance",
           "startDate": "2024-05-27",
-          "title": "Minister Delegate for Finance"
+          "title": "Minister Delegate to the Minister of Finance, Budget, Economy, Planning and International Cooperation"
         },
         {
           "categories": [
             "minister"
           ],
+          "countryCode": "CAF",
           "endDate": null,
           "id": "fatime-haram-acyl-p2",
           "ministry": null,
           "portfolio": "finance",
           "startDate": "2024-05-27",
-          "title": "Minister Delegate to the Minister of Finance, Budget, Economy, Planning and International Cooperation"
+          "title": "Minister Delegate for Finance"
         }
       ],
       "sources": [
@@ -5678,7 +5690,7 @@
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/chad/"
         }
       ],
-      "summary": "Magistrate, Chad.",
+      "summary": "",
       "wikidataId": "Q132773712"
     },
     {
@@ -8548,8 +8560,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -8607,8 +8619,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -11855,8 +11867,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -12519,8 +12531,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -13269,8 +13281,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -13897,8 +13909,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -14018,8 +14030,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -14619,8 +14631,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -14857,8 +14869,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -15122,8 +15134,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -15699,8 +15711,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -16387,8 +16399,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -16880,8 +16892,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -17436,8 +17448,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -17610,8 +17622,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -18204,8 +18216,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -18410,8 +18422,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -18560,8 +18572,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -18883,8 +18895,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -19273,8 +19285,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -19417,8 +19429,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -19746,8 +19758,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -20139,8 +20151,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -20198,8 +20210,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",

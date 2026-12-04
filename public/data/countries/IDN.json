@@ -140,7 +140,7 @@
           "url": "https://en.wikipedia.org/wiki/Joko_Widodo"
         }
       ],
-      "summary": "Joko Widodo, often known mononymously as Jokowi (Indonesian: [d͡ʒoˈkowi]), is an Indonesian politician and businessman who served as the seventh president of Indonesia from 2014 to 2024. Previously a member of the Indonesian Democratic Party of Struggle (PDI-P), he was the country's first president not to emerge from the political or military elite.",
+      "summary": "Joko Widodo, often known mononymously as Jokowi (Indonesian: [d͡ʒoˈkowi]), is an Indonesian politician and businessman who served as the seventh President of Indonesia from 2014 to 2024. Previously a member of the Indonesian Democratic Party of Struggle (PDI-P), he was the country's first president not to emerge from the political or military elite.",
       "wikidataId": "Q3318231"
     },
     {
@@ -215,12 +215,12 @@
         },
         {
           "categories": [
-            "deputy_leader"
+            "minister"
           ],
           "endDate": "2024-10-20",
           "id": "prabowo-subianto-p2",
           "ministry": "Ministry of Defence",
-          "portfolio": null,
+          "portfolio": "defence",
           "startDate": "2019-10-23",
           "title": "Minister of Defence"
         }
@@ -263,12 +263,12 @@
         },
         {
           "categories": [
-            "deputy_leader"
+            "minister"
           ],
           "endDate": "1971-09-09",
           "id": "suharto-p2",
           "ministry": "Ministry of Defence",
-          "portfolio": null,
+          "portfolio": "defence",
           "startDate": "1966-03-28",
           "title": "Minister of Defence"
         }
@@ -283,7 +283,7 @@
           "url": "https://en.wikipedia.org/wiki/Suharto"
         }
       ],
-      "summary": "Suharto (8 June 1921 – 27 January 2008) was an Indonesian general and politician who served as the second and longest-serving president of Indonesia from 1967 to 1998. Suharto was born in Kemusuk, near the city of Yogyakarta, during the Dutch colonial era.",
+      "summary": "Suharto (8 June 1921 – 27 January 2008) was an Indonesian military general and politician who served as the second and longest-serving president of Indonesia from 1967 to 1998. Suharto was born in Kemusuk, near the city of Yogyakarta, during the Dutch colonial era.",
       "wikidataId": "Q44819"
     },
     {
@@ -291,7 +291,8 @@
         "Achmed Soekarno",
         "Bung Karno",
         "Ir. Soekarno",
-        "Kusno Sosrodihardjo"
+        "Kusno Sosrodihardjo",
+        "Soekarno"
       ],
       "countryCode": "IDN",
       "fullName": "Sukarno",
@@ -333,7 +334,7 @@
           "url": "https://en.wikipedia.org/wiki/Sukarno"
         }
       ],
-      "summary": "Sukarno was an Indonesian statesman, activist, and revolutionary who served as the first president of Indonesia from 1945 to 1967. Sukarno was the leader of the Indonesian struggle for independence from the Dutch colonialists.",
+      "summary": "Sukarno was an Indonesian politician, activist, and revolutionary who served as the first president of Indonesia from 1945 to 1967. Born in Surabaya, Sukarno was a major figure of the Indonesian struggle for independence from the Dutch colonialists.",
       "wikidataId": "Q76127"
     },
     {
@@ -395,23 +396,34 @@
         },
         {
           "categories": [
-            "deputy_leader"
+            "minister"
           ],
           "endDate": "1948-01-23",
           "id": "amir-sjarifuddin-p2",
           "ministry": "Ministry of Defence",
-          "portfolio": null,
+          "portfolio": "defence",
           "startDate": "1947-07-03",
           "title": "Minister of Defence"
         },
         {
           "categories": [
-            "deputy_leader"
+            "head_of_government"
+          ],
+          "endDate": "1947-11-11",
+          "id": "amir-sjarifuddin-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1947-07-03",
+          "title": "Prime Minister of Indonesia"
+        },
+        {
+          "categories": [
+            "minister"
           ],
           "endDate": "1947-06-26",
-          "id": "amir-sjarifuddin-p3",
+          "id": "amir-sjarifuddin-p4",
           "ministry": "Ministry of Defence",
-          "portfolio": null,
+          "portfolio": "defence",
           "startDate": "1945-11-14",
           "title": "Minister of Defence"
         }
@@ -518,7 +530,29 @@
           "id": "sutan-sjahrir-p1",
           "ministry": null,
           "portfolio": null,
+          "startDate": "1946-10-02",
+          "title": "Prime Minister of Indonesia"
+        },
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "1947-07-03",
+          "id": "sutan-sjahrir-p2",
+          "ministry": null,
+          "portfolio": null,
           "startDate": "1945-11-14",
+          "title": "Prime Minister of Indonesia"
+        },
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "1946-10-02",
+          "id": "sutan-sjahrir-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1946-03-12",
           "title": "Prime Minister of Indonesia"
         },
         {
@@ -526,7 +560,7 @@
             "minister"
           ],
           "endDate": null,
-          "id": "sutan-sjahrir-p2",
+          "id": "sutan-sjahrir-p4",
           "ministry": "Ministry of Foreign Affairs",
           "portfolio": "foreign_affairs",
           "startDate": null,
@@ -538,7 +572,7 @@
             "minister"
           ],
           "endDate": null,
-          "id": "sutan-sjahrir-p3",
+          "id": "sutan-sjahrir-p5",
           "ministry": "Ministry of Home Affairs",
           "portfolio": "home_affairs",
           "startDate": null,
@@ -558,134 +592,6 @@
       ],
       "summary": "Sutan Sjahrir (5 March 1909 – 9 April 1966) was an Indonesian statesman and independence leader who served as the first prime minister of Indonesia from 1945 until 1947. He played a key role during the Indonesian National Revolution and was active in the nationalist movement during the 1930s.",
       "wikidataId": "Q2470857"
-    },
-    {
-      "aliases": [],
-      "countryCode": "IDN",
-      "fullName": "Abdul Halim",
-      "id": "abdul-halim",
-      "party": "independent politician",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Abdul_Halim.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "deputy_leader"
-          ],
-          "endDate": "1951-01-01",
-          "id": "abdul-halim-p1",
-          "ministry": "Ministry of Defence",
-          "portfolio": null,
-          "startDate": "1950-01-01",
-          "title": "Minister of Defence"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q2978474"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Abdul_Halim_(Indonesian_politician)"
-        }
-      ],
-      "summary": "Abdul Halim (27 December 1911 – 4 July 1987) was an Indonesian politician, who served as the 4th prime minister of Indonesia.",
-      "wikidataId": "Q2978474"
-    },
-    {
-      "aliases": [
-        "A.H. Nasution",
-        "AH Nasution",
-        "Pak Nas"
-      ],
-      "countryCode": "IDN",
-      "fullName": "Abdul Haris Nasution",
-      "id": "abdul-haris-nasution",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Abdul_Haris_Nasution.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "deputy_leader"
-          ],
-          "endDate": "1966-02-24",
-          "id": "abdul-haris-nasution-p1",
-          "ministry": "Ministry of Defence",
-          "portfolio": null,
-          "startDate": "1959-07-10",
-          "title": "Minister of Defence"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q317291"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Abdul_Haris_Nasution"
-        }
-      ],
-      "summary": "Abdul Haris Nasution was a high-ranking Indonesian general and politician. He served in the military during the Indonesian National Revolution and remained in the military during the subsequent turmoil of the Parliamentary democracy and Guided Democracy.",
-      "wikidataId": "Q317291"
-    },
-    {
-      "aliases": [
-        "Ali Sastroamijoyo",
-        "Mr. Raden Ali Sastroamidjojo"
-      ],
-      "countryCode": "IDN",
-      "fullName": "Ali Sastroamidjojo",
-      "id": "ali-sastroamidjojo",
-      "party": "Indonesian National Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ali_Sastroamidjojo%2C_Duta_Besar_RI_untuk_Amerika_Serikat.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "deputy_leader"
-          ],
-          "endDate": "1957-04-09",
-          "id": "ali-sastroamidjojo-p1",
-          "ministry": "Ministry of Defence",
-          "portfolio": null,
-          "startDate": "1956-03-24",
-          "title": "Minister of Defence"
-        },
-        {
-          "categories": [
-            "head_of_government"
-          ],
-          "endDate": "1957-04-09",
-          "id": "ali-sastroamidjojo-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1956-03-24",
-          "title": "Prime Minister of Indonesia"
-        },
-        {
-          "categories": [
-            "head_of_government"
-          ],
-          "endDate": "1955-08-12",
-          "id": "ali-sastroamidjojo-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1953-07-30",
-          "title": "Prime Minister of Indonesia"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q2669326"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Ali_Sastroamidjojo"
-        }
-      ],
-      "summary": "Ali Sastroamidjojo was an Indonesian politician and diplomat. He served in various political and diplomatic roles during the presidency of Sukarno, most notably as a cabinet minister, prime minister, chairman of the Indonesian National Party (PNI), and permanent representative to the United Nations.",
-      "wikidataId": "Q2669326"
     },
     {
       "aliases": [
@@ -724,50 +630,6 @@
       "wikidataId": "Q76362"
     },
     {
-      "aliases": [],
-      "countryCode": "IDN",
-      "fullName": "Burhanuddin Harahap",
-      "id": "burhanuddin-harahap",
-      "party": "Masyumi Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Burhanuddin_Harahap.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "deputy_leader"
-          ],
-          "endDate": "1956-03-24",
-          "id": "burhanuddin-harahap-p1",
-          "ministry": "Ministry of Defence",
-          "portfolio": null,
-          "startDate": "1955-08-12",
-          "title": "Minister of Defence"
-        },
-        {
-          "categories": [
-            "head_of_government"
-          ],
-          "endDate": "1956-03-24",
-          "id": "burhanuddin-harahap-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1955-08-12",
-          "title": "Prime Minister of Indonesia"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q2669297"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Burhanuddin_Harahap"
-        }
-      ],
-      "summary": "Burhanuddin Harahap was an Indonesian politician and lawyer who served as prime minister of Indonesia from August 1955 until March 1956. He was a member of the Masyumi Party and served as Minister of Defense concurrently with his tenure as prime minister.",
-      "wikidataId": "Q2669297"
-    },
-    {
       "aliases": [
         "Gibran Rakabuming"
       ],
@@ -785,14 +647,14 @@
           "id": "gibran-rakabuming-raka-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2024-10-20",
+          "startDate": null,
           "title": "Vice President"
         },
         {
           "categories": [
             "deputy_leader"
           ],
-          "endDate": null,
+          "endDate": "2026-11-11",
           "id": "gibran-rakabuming-raka-p2",
           "ministry": null,
           "portfolio": null,
@@ -825,7 +687,7 @@
           "url": "https://en.wikipedia.org/wiki/Gibran_Rakabuming_Raka"
         }
       ],
-      "summary": "Gibran Rakabuming Raka (born 1 October 1987) is an Indonesian politician and businessman who is serving as the 14th vice president of Indonesia since 2024. Previously the 18th mayor of Surakarta from 2021 to 2024, he is the eldest child of the seventh president of Indonesia, Joko Widodo.",
+      "summary": "Gibran Rakabuming Raka (born 1 October 1987) is an Indonesian politician and businessman who served as the 14th vice president of Indonesia from 20 October 2024 until his resignation on 12 November 2026. Previously, he served as the 18th mayor of Surakarta from February 2021 to July 2024.",
       "wikidataId": "Q18342893"
     },
     {
@@ -863,41 +725,6 @@
     },
     {
       "aliases": [
-        "Kusuma Sumantri"
-      ],
-      "countryCode": "IDN",
-      "fullName": "Iwa Koesoemasoemantri",
-      "id": "iwa-koesoemasoemantri",
-      "party": "Indonesian National Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Iwa_Kusumasumantri.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "deputy_leader"
-          ],
-          "endDate": "1955-07-13",
-          "id": "iwa-koesoemasoemantri-p1",
-          "ministry": "Ministry of Defence",
-          "portfolio": null,
-          "startDate": "1953-07-30",
-          "title": "Minister of Defence"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q10975733"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Iwa_Koesoemasoemantri"
-        }
-      ],
-      "summary": "Iwa Koesoemasoemantri was an Indonesian politician. Born in Ciamis, West Java, Iwa graduated from legal school in the Dutch East Indies (now Indonesia) and Netherlands before spending time at a school in the Soviet Union.",
-      "wikidataId": "Q10975733"
-    },
-    {
-      "aliases": [
         "JK",
         "Muhammad Jusuf Kalla"
       ],
@@ -931,117 +758,6 @@
       ],
       "summary": "Muhammad Jusuf Kalla, commonly referred to by his initials JK, is an Indonesian politician and businessman who served as the 10th and 12th Vice President of Indonesia from 2004 to 2019, the only Vice President to serve two non-consecutive terms in office. He was the Golkar Party's presidential nominee in the 2009 presidential election.",
       "wikidataId": "Q76354"
-    },
-    {
-      "aliases": [],
-      "countryCode": "IDN",
-      "fullName": "Juwono Sudarsono",
-      "id": "juwono-sudarsono",
-      "party": "Independent",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Menteri_Pertahanan_Juwono_Sudarsono.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "deputy_leader"
-          ],
-          "endDate": "2009-10-20",
-          "id": "juwono-sudarsono-p1",
-          "ministry": "Ministry of Defence",
-          "portfolio": null,
-          "startDate": "2004-10-21",
-          "title": "Minister of Defence"
-        },
-        {
-          "categories": [
-            "deputy_leader"
-          ],
-          "endDate": "2000-08-26",
-          "id": "juwono-sudarsono-p2",
-          "ministry": "Ministry of Defence",
-          "portfolio": null,
-          "startDate": "1999-10-29",
-          "title": "Minister of Defence"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1999-10-20",
-          "id": "juwono-sudarsono-p3",
-          "ministry": "Ministry of Education, Culture, Research and Technology",
-          "portfolio": "education",
-          "startDate": "1998-05-23",
-          "title": "Minister of Education, Culture, Research and Technology"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1998-05-21",
-          "id": "juwono-sudarsono-p4",
-          "ministry": "Ministry of the Environment and Forestry",
-          "portfolio": "environment",
-          "startDate": "1998-03-16",
-          "title": "Minister of the Environment and Forestry"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q3107476"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Juwono_Sudarsono"
-        }
-      ],
-      "summary": "Juwono Sudarsono (5 March 1942 – 28 March 2026) was an Indonesian diplomat and the author of works on political science and international relations. He was educated at the University of Indonesia, Jakarta (B.A., M.S.); The Institute of Social Studies, The Hague, the Netherlands; the University of California, Berkeley, USA (M.A.); and the London School of Economics, UK (Ph.D.).",
-      "wikidataId": "Q3107476"
-    },
-    {
-      "aliases": [],
-      "countryCode": "IDN",
-      "fullName": "Leonardus Benjamin Moerdani",
-      "id": "leonardus-benjamin-moerdani",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardus_Benyamin_Moerdani.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "deputy_leader"
-          ],
-          "endDate": "1993-03-17",
-          "id": "leonardus-benjamin-moerdani-p1",
-          "ministry": "Ministry of Defence",
-          "portfolio": null,
-          "startDate": "1988-03-21",
-          "title": "Minister of Defence"
-        },
-        {
-          "categories": [
-            "military_leader"
-          ],
-          "endDate": null,
-          "id": "leonardus-benjamin-moerdani-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Commander of the Indonesian National Armed Forces",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q402998"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/L._B._Moerdani"
-        }
-      ],
-      "summary": "General Leonardus Benjamin Moerdani was the Commander of the Indonesian National Armed Forces and Commander of the Kopkamtib from 1983 to 1988, and the Minister of Defense of the Republic of Indonesia from 1988 to 1993. During this time, he played an important role in Indonesian political and social life.",
-      "wikidataId": "Q402998"
     },
     {
       "aliases": [],
@@ -1086,35 +802,6 @@
       ],
       "summary": "Ma'ruf Amin (born 11 March 1943) is an Indonesian politician, Islamic cleric, and lecturer who served as the 13th vice president of Indonesia from 2019 to 2024. Aged nearly 77 years old when inaugurated, he is the oldest Indonesian vice president to ever be sworn in.",
       "wikidataId": "Q12497177"
-    },
-    {
-      "aliases": [],
-      "countryCode": "IDN",
-      "fullName": "Matori Abdul Jalil",
-      "id": "matori-abdul-jalil",
-      "party": null,
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "deputy_leader"
-          ],
-          "endDate": "2004-10-20",
-          "id": "matori-abdul-jalil-p1",
-          "ministry": "Ministry of Defence",
-          "portfolio": null,
-          "startDate": "2001-08-10",
-          "title": "Minister of Defence"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q112150094"
-        }
-      ],
-      "summary": "Indonesian politician.",
-      "wikidataId": "Q112150094"
     },
     {
       "aliases": [
@@ -1170,12 +857,12 @@
         },
         {
           "categories": [
-            "deputy_leader"
+            "minister"
           ],
           "endDate": "1948-07-15",
           "id": "mohammad-hatta-p4",
           "ministry": "Ministry of Defence",
-          "portfolio": null,
+          "portfolio": "defence",
           "startDate": "1948-01-29",
           "title": "Minister of Defence"
         }
@@ -1192,386 +879,6 @@
       ],
       "summary": "Mohammad Hatta was an Indonesian statesman, nationalist, and independence activist who served as the country's first vice president as well as the third prime minister. Known as \"The Proclamator\", he and a number of Indonesians, including the first president of Indonesia, Sukarno, fought for the independence of Indonesia from the Netherlands.",
       "wikidataId": "Q29050"
-    },
-    {
-      "aliases": [
-        "Andi Mohammad Jusuf Amir"
-      ],
-      "countryCode": "IDN",
-      "fullName": "Mohammad Jusuf",
-      "id": "mohammad-jusuf",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/MJusuf.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "deputy_leader"
-          ],
-          "endDate": "1983-03-19",
-          "id": "mohammad-jusuf-p1",
-          "ministry": "Ministry of Defence",
-          "portfolio": null,
-          "startDate": "1978-03-31",
-          "title": "Minister of Defence"
-        },
-        {
-          "categories": [
-            "military_leader"
-          ],
-          "endDate": null,
-          "id": "mohammad-jusuf-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Commander of the Indonesian National Armed Forces",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q4535417"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Mohammad_Jusuf"
-        }
-      ],
-      "summary": "General Andi Mohammad Jusuf Amir (23 June 1928 – 8 September 2004), more commonly known as M. Jusuf, was an Indonesian military general and a witness to the signing of the Supersemar document transferring power from President Sukarno to General Suharto.",
-      "wikidataId": "Q4535417"
-    },
-    {
-      "aliases": [
-        "M. Natsir",
-        "Mohammad Natsir bin Idris Sutan Saripado",
-        "Muhammad Natsir"
-      ],
-      "countryCode": "IDN",
-      "fullName": "Mohammad Natsir",
-      "id": "mohammad-natsir",
-      "party": "Masyumi Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mohammad_Natsir_1950s.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "deputy_leader"
-          ],
-          "endDate": "1951-04-27",
-          "id": "mohammad-natsir-p1",
-          "ministry": "Ministry of Defence",
-          "portfolio": null,
-          "startDate": "1950-12-17",
-          "title": "Minister of Defence"
-        },
-        {
-          "categories": [
-            "head_of_government"
-          ],
-          "endDate": "1951-04-27",
-          "id": "mohammad-natsir-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1950-09-06",
-          "title": "Prime Minister of Indonesia"
-        },
-        {
-          "categories": [
-            "head_of_government"
-          ],
-          "endDate": "1951-04-27",
-          "id": "mohammad-natsir-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1950-09-05",
-          "title": "Prime Minister of Indonesia"
-        },
-        {
-          "categories": [
-            "head_of_government"
-          ],
-          "endDate": "1951-04-26",
-          "id": "mohammad-natsir-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1950-09-06",
-          "title": "Prime Minister of Indonesia"
-        },
-        {
-          "categories": [
-            "head_of_government"
-          ],
-          "endDate": "1951-04-26",
-          "id": "mohammad-natsir-p5",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1950-09-05",
-          "title": "Prime Minister of Indonesia"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q2327343"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Mohammad_Natsir"
-        }
-      ],
-      "summary": "Mohammad Natsir (17 July 1908 – 6 February 1993) was an Islamic scholar and politician. He was Indonesia's fifth prime minister.",
-      "wikidataId": "Q2327343"
-    },
-    {
-      "aliases": [
-        "Prof. Dr. Purnomo",
-        "Prof. Dr. Purnomo Yusgiantoro",
-        "Prof. Ir. Purnomo Yusgiantoro"
-      ],
-      "countryCode": "IDN",
-      "fullName": "Purnomo Yusgiantoro",
-      "id": "purnomo-yusgiantoro",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Purnomo_Yusgiantoro_2011.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "deputy_leader"
-          ],
-          "endDate": "2014-10-20",
-          "id": "purnomo-yusgiantoro-p1",
-          "ministry": "Ministry of Defence",
-          "portfolio": null,
-          "startDate": "2009-10-22",
-          "title": "Minister of Defence"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2009-01-01",
-          "id": "purnomo-yusgiantoro-p2",
-          "ministry": "Ministry of Energy and Mineral Resources",
-          "portfolio": "energy",
-          "startDate": "2004-01-01",
-          "title": "Minister of Energy and Mineral Resources"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2004-01-01",
-          "id": "purnomo-yusgiantoro-p3",
-          "ministry": "Ministry of Energy and Mineral Resources",
-          "portfolio": "energy",
-          "startDate": "2001-01-01",
-          "title": "Minister of Energy and Mineral Resources"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2001-01-01",
-          "id": "purnomo-yusgiantoro-p4",
-          "ministry": "Ministry of Energy and Mineral Resources",
-          "portfolio": "energy",
-          "startDate": "2000-01-01",
-          "title": "Minister of Energy and Mineral Resources"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q4251398"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Purnomo_Yusgiantoro"
-        }
-      ],
-      "summary": "Purnomo Yusgiantoro (born 16 June 1951 in Semarang, Central Java) is an Indonesian politician. He served as Minister of Defense in the Second United Indonesia Cabinet from 2009 to 2014.",
-      "wikidataId": "Q4251398"
-    },
-    {
-      "aliases": [],
-      "countryCode": "IDN",
-      "fullName": "Ryamizard Ryacudu",
-      "id": "ryamizard-ryacudu",
-      "party": "independent politician",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ryamizard_Ryacudu_2015.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "deputy_leader"
-          ],
-          "endDate": "2019-10-20",
-          "id": "ryamizard-ryacudu-p1",
-          "ministry": "Ministry of Defence",
-          "portfolio": null,
-          "startDate": "2014-10-27",
-          "title": "Minister of Defence"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q7419814"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Ryamizard_Ryacudu"
-        }
-      ],
-      "summary": "General (Ret.) Ryamizard Ryacudu id (21 April 1950 – 31 May 2026) was an Indonesian politician who served as the Minister of Defense of Indonesia from 2014 until 2019. He previously served as Chief of Staff of the Indonesian Army from 2002 to 2005, and was Commander of Army Strategic Command from 2000 to 2002.",
-      "wikidataId": "Q7419814"
-    },
-    {
-      "aliases": [],
-      "countryCode": "IDN",
-      "fullName": "Sjafrie Sjamsoeddin",
-      "id": "sjafrie-sjamsoeddin",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2025_Sjafrie_Sjamsoeddin_(cropped).jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "deputy_leader"
-          ],
-          "endDate": null,
-          "id": "sjafrie-sjamsoeddin-p1",
-          "ministry": "Ministry of Defence",
-          "portfolio": null,
-          "startDate": "2024-10-21",
-          "title": "Minister of Defence"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "sjafrie-sjamsoeddin-p2",
-          "ministry": "Ministry of Defense",
-          "portfolio": "defence",
-          "startDate": null,
-          "title": "Minister of Defense"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q12515621"
-        },
-        {
-          "label": "CIA World Leaders",
-          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/indonesia/"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Sjafrie_Sjamsoeddin"
-        }
-      ],
-      "summary": "General (Hon.) (Ret.) Sjafrie Sjamsoeddin (born 30 October 1952) is an Indonesian army officer and politician serving as the 27th minister of defense since 2024. From 2010 to 2014, he served as deputy minister of defense.",
-      "wikidataId": "Q12515621"
-    },
-    {
-      "aliases": [
-        "Imam Muhammad Suliyoadikusumo",
-        "Raden Imam Mochammad Soeljoadikoesoemo",
-        "Soelijoadikoesoemo",
-        "Soeljadikoesoemo",
-        "Suliyadikusumo",
-        "Sulyadikusumo",
-        "Sulyoadikusumo"
-      ],
-      "countryCode": "IDN",
-      "fullName": "Soeljoadikoesoemo",
-      "id": "soeljoadikoesoemo",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sulyoadikusumo_at_the_wedding_of_Mohammad_Roem%2C_1932.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "deputy_leader"
-          ],
-          "endDate": "1945-11-14",
-          "id": "soeljoadikoesoemo-p1",
-          "ministry": "Ministry of Defence",
-          "portfolio": null,
-          "startDate": "1945-10-20",
-          "title": "Minister of Defence"
-        },
-        {
-          "categories": [
-            "junior_minister"
-          ],
-          "endDate": "1945-11-14",
-          "id": "soeljoadikoesoemo-p2",
-          "ministry": null,
-          "portfolio": "defence",
-          "startDate": "1945-09-02",
-          "title": "Vice Minister of Defense"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q137844189"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Sulyoadikusumo"
-        }
-      ],
-      "summary": "Raden Mas Imam Muhammad Sulyoadikusumo (18 April 1903 – after 3 July 1946) was an Indonesian judge and military officer. He briefly served as ad interim defense minister in the country's first cabinet between October and November 1945.",
-      "wikidataId": "Q137844189"
-    },
-    {
-      "aliases": [
-        "Priyambodo",
-        "Soeprijadi",
-        "Suprijadi"
-      ],
-      "countryCode": "IDN",
-      "fullName": "Supriyadi",
-      "id": "supriyadi",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Supriyadi.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "deputy_leader"
-          ],
-          "endDate": "1945-10-20",
-          "id": "supriyadi-p1",
-          "ministry": "Ministry of Defence",
-          "portfolio": null,
-          "startDate": "1945-09-02",
-          "title": "Minister of Defence"
-        },
-        {
-          "categories": [
-            "military_leader"
-          ],
-          "endDate": null,
-          "id": "supriyadi-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Commander of the Indonesian National Armed Forces",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q7645143"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Supriyadi"
-        }
-      ],
-      "summary": "Fransiskus Xaverius Soeprijadi, also known as Supriyadi or Soeprijadi (born 13 April 1923 – disappeared 14 February 1945, declared dead 9 August 1975), was an Indonesian national hero who rebelled against the occupying Japanese in 1945.",
-      "wikidataId": "Q7645143"
     },
     {
       "aliases": [
@@ -1640,64 +947,8 @@
           "url": "https://en.wikipedia.org/wiki/Umar_Wirahadikusumah"
         }
       ],
-      "summary": "Umar Wirahadikusumah was an Indonesian politician and former army general, who served as the fourth vice president of Indonesia, serving from 1983 until 1988. Previously, he was chair of the Audit Board of Indonesia from 1973 until 1983, and Chief of Staff of the Indonesian Army from 1969 until 1973.",
+      "summary": "Umar Wirahadikusumah was an Indonesian general and politician who served as the fourth vice president of Indonesia from 1983 until 1988, under president Suharto. He was previously chairman of the Audit Board of Indonesia from 1973 until 1983 and chief of staff of the Indonesian Army from 1969 until 1973.",
       "wikidataId": "Q76306"
-    },
-    {
-      "aliases": [],
-      "countryCode": "IDN",
-      "fullName": "Wiranto",
-      "id": "wiranto",
-      "party": "Golkar",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Menteri_Koordinator_Politik%2C_Hukum%2C_dan_Keamanan_Wiranto%2C_2018.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "deputy_leader"
-          ],
-          "endDate": "1999-10-20",
-          "id": "wiranto-p1",
-          "ministry": "Ministry of Defence",
-          "portfolio": null,
-          "startDate": "1998-05-23",
-          "title": "Minister of Defence"
-        },
-        {
-          "categories": [
-            "deputy_leader"
-          ],
-          "endDate": "1998-05-21",
-          "id": "wiranto-p2",
-          "ministry": "Ministry of Defence",
-          "portfolio": null,
-          "startDate": "1998-03-14",
-          "title": "Minister of Defence"
-        },
-        {
-          "categories": [
-            "military_leader"
-          ],
-          "endDate": null,
-          "id": "wiranto-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Commander of the Indonesian National Armed Forces",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q731740"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Wiranto"
-        }
-      ],
-      "summary": "Wiranto (born 4 April 1947) is an Indonesian politician and retired army general, who was the chairman of the Presidential Advisory Council, from December 2019 to October 2024. Previously, he was the Commander of the Indonesian Armed Forces from February 1998 to October 1999 during Indonesia's transition from authoritarian rule to democracy.",
-      "wikidataId": "Q731740"
     },
     {
       "aliases": [],
@@ -1725,8 +976,52 @@
           "url": "https://www.wikidata.org/wiki/Q12470435"
         }
       ],
-      "summary": "Entrepreneur, Indonesia.",
+      "summary": "",
       "wikidataId": "Q12470435"
+    },
+    {
+      "aliases": [],
+      "countryCode": "IDN",
+      "fullName": "Abdul Halim",
+      "id": "abdul-halim",
+      "party": "independent politician",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Abdul_Halim.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1951-01-01",
+          "id": "abdul-halim-p1",
+          "ministry": "Ministry of Defence",
+          "portfolio": "defence",
+          "startDate": "1950-01-01",
+          "title": "Minister of Defence"
+        },
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "1950-09-07",
+          "id": "abdul-halim-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1950-01-21",
+          "title": "Prime Minister of Indonesia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q2978474"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Abdul_Halim_(Indonesian_politician)"
+        }
+      ],
+      "summary": "Abdul Halim (27 December 1911 – 4 July 1987) was an Indonesian politician, who served as the 4th prime minister of Indonesia.",
+      "wikidataId": "Q2978474"
     },
     {
       "aliases": [],
@@ -1760,6 +1055,43 @@
       ],
       "summary": "Abdul Halim Iskandar (born 14 July 1962), often nicknamed Gus Halim, is an Indonesian politician who is the 7th and former Minister of Villages, Development of Disadvantaged Regions, and Transmigration in President Joko Widodo's Onward Indonesia Cabinet since 2019-2024. A member of the National Awakening Party (PKB), he previously served as the speaker of the East Java Regional People's Representative Council from 2014 to 2019.",
       "wikidataId": "Q72061441"
+    },
+    {
+      "aliases": [
+        "A.H. Nasution",
+        "AH Nasution",
+        "Pak Nas"
+      ],
+      "countryCode": "IDN",
+      "fullName": "Abdul Haris Nasution",
+      "id": "abdul-haris-nasution",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Abdul_Haris_Nasution.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1966-02-24",
+          "id": "abdul-haris-nasution-p1",
+          "ministry": "Ministry of Defence",
+          "portfolio": "defence",
+          "startDate": "1959-07-10",
+          "title": "Minister of Defence"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q317291"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Abdul_Haris_Nasution"
+        }
+      ],
+      "summary": "Abdul Haris Nasution was a high-ranking Indonesian general and politician. He served in the military during the Indonesian National Revolution and remained in the military during the subsequent turmoil of the Parliamentary democracy and Guided Democracy.",
+      "wikidataId": "Q317291"
     },
     {
       "aliases": [],
@@ -1811,7 +1143,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "2009-10-01",
-          "title": "Member of Regional Representative Council"
+          "title": "Member of the Regional Representative Council of the Republic of Indonesia"
         }
       ],
       "sources": [
@@ -1839,6 +1171,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "IRQ",
           "endDate": "1952-11-21",
           "id": "abdul-majeed-allawi-p1",
           "ministry": "Ministry of Transport and Works",
@@ -2014,6 +1347,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "IRQ",
           "endDate": "1952-12-21",
           "id": "abdul-rasoul-al-khalesi-p2",
           "ministry": "Ministry of Transport and Works",
@@ -2162,6 +1496,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "LBN",
           "endDate": "1984-04-30",
           "id": "adnan-mroueh-p1",
           "ministry": "Ministry of Public Health of Lebanon",
@@ -2215,12 +1550,12 @@
         },
         {
           "categories": [
-            "deputy_leader"
+            "minister"
           ],
           "endDate": "2001-07-23",
           "id": "agum-gumelar-p2",
           "ministry": "Ministry of Defence",
-          "portfolio": null,
+          "portfolio": "defence",
           "startDate": "2001-07-20",
           "title": "Minister of Defence"
         },
@@ -2342,7 +1677,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "2009-10-01",
-          "title": "Member of Regional Representative Council"
+          "title": "Member of the Regional Representative Council of the Republic of Indonesia"
         }
       ],
       "sources": [
@@ -2586,7 +1921,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "2009-10-01",
-          "title": "Member of Regional Representative Council"
+          "title": "Member of the Regional Representative Council of the Republic of Indonesia"
         }
       ],
       "sources": [
@@ -2620,17 +1955,6 @@
           "portfolio": "foreign_affairs",
           "startDate": "1988-03-21",
           "title": "Minister of Foreign Affairs"
-        },
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": "1988-01-01",
-          "id": "ali-alatas-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1982-01-01",
-          "title": "Permanent Representative of Indonesia to the United Nations"
         }
       ],
       "sources": [
@@ -2674,6 +1998,64 @@
       ],
       "summary": "",
       "wikidataId": "Q12471480"
+    },
+    {
+      "aliases": [
+        "Ali Sastroamijoyo",
+        "Mr. Raden Ali Sastroamidjojo"
+      ],
+      "countryCode": "IDN",
+      "fullName": "Ali Sastroamidjojo",
+      "id": "ali-sastroamidjojo",
+      "party": "Indonesian National Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ali_Sastroamidjojo%2C_Duta_Besar_RI_untuk_Amerika_Serikat.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1957-04-09",
+          "id": "ali-sastroamidjojo-p1",
+          "ministry": "Ministry of Defence",
+          "portfolio": "defence",
+          "startDate": "1956-03-24",
+          "title": "Minister of Defence"
+        },
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "1957-04-09",
+          "id": "ali-sastroamidjojo-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1956-03-24",
+          "title": "Prime Minister of Indonesia"
+        },
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "1955-08-12",
+          "id": "ali-sastroamidjojo-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1953-07-30",
+          "title": "Prime Minister of Indonesia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q2669326"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ali_Sastroamidjojo"
+        }
+      ],
+      "summary": "Ali Sastroamidjojo was an Indonesian politician and diplomat. He served in various political and diplomatic roles during the presidency of Sukarno, most notably as a cabinet minister, prime minister, chairman of the Indonesian National Party (PNI), and permanent representative to the United Nations.",
+      "wikidataId": "Q2669326"
     },
     {
       "aliases": [],
@@ -2777,7 +2159,7 @@
           "url": "https://en.wikipedia.org/wiki/Amran_Sulaiman"
         }
       ],
-      "summary": "Andi Amran Sulaiman (born 27 April 1968) is an Indonesian businessman and Minister of Agriculture, who has served under Joko Widodo and Prabowo Subianto's governments from 27 October 2014 to 23 October 2019 and again since 25 October 2023. Prior to becoming minister, he was the leader of Tiran Group, a Makassar-based conglomerate operating mostly in Eastern Indonesia making him the wealthiest minister appointed to the new cabinet.",
+      "summary": "Andi Amran Sulaiman (born 27 April 1968) is an Indonesian businessman and Minister of Agriculture, who has served under Joko Widodo and Prabowo Subianto's governments from 27 October 2014 to 23 October 2019 and again since 25 October 2023. And a member of United Development Party.",
       "wikidataId": "Q19752868"
     },
     {
@@ -2912,21 +2294,10 @@
         },
         {
           "categories": [
-            "diplomat"
-          ],
-          "endDate": null,
-          "id": "arrmanatha-nasir-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2021-10-01",
-          "title": "Permanent Representative of Indonesia to the United Nations"
-        },
-        {
-          "categories": [
             "minister"
           ],
           "endDate": "2026-10-01",
-          "id": "arrmanatha-nasir-p3",
+          "id": "arrmanatha-nasir-p2",
           "ministry": null,
           "portfolio": "foreign_affairs",
           "startDate": "2024-10-21",
@@ -2937,7 +2308,7 @@
             "diplomat"
           ],
           "endDate": "2021-01-01",
-          "id": "arrmanatha-nasir-p4",
+          "id": "arrmanatha-nasir-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2019-01-01",
@@ -3675,6 +3046,50 @@
     {
       "aliases": [],
       "countryCode": "IDN",
+      "fullName": "Burhanuddin Harahap",
+      "id": "burhanuddin-harahap",
+      "party": "Masyumi Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Burhanuddin_Harahap.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1956-03-24",
+          "id": "burhanuddin-harahap-p1",
+          "ministry": "Ministry of Defence",
+          "portfolio": "defence",
+          "startDate": "1955-08-12",
+          "title": "Minister of Defence"
+        },
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "1956-03-24",
+          "id": "burhanuddin-harahap-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1955-08-12",
+          "title": "Prime Minister of Indonesia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q2669297"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Burhanuddin_Harahap"
+        }
+      ],
+      "summary": "Burhanuddin Harahap was an Indonesian politician and lawyer who served as prime minister of Indonesia from August 1955 until March 1956. He was a member of the Masyumi Party and served as Minister of Defense concurrently with his tenure as prime minister.",
+      "wikidataId": "Q2669297"
+    },
+    {
+      "aliases": [],
+      "countryCode": "IDN",
       "fullName": "Cornelia Rundt",
       "id": "cornelia-rundt",
       "party": "Social Democratic Party of Germany",
@@ -3798,12 +3213,12 @@
         },
         {
           "categories": [
-            "deputy_leader"
+            "minister"
           ],
           "endDate": "1959-07-10",
           "id": "djuanda-kartawidjaja-p2",
           "ministry": "Ministry of Defence",
-          "portfolio": null,
+          "portfolio": "defence",
           "startDate": "1957-04-09",
           "title": "Minister of Defence"
         },
@@ -3811,19 +3226,8 @@
           "categories": [
             "head_of_government"
           ],
-          "endDate": "1959-07-10",
+          "endDate": "1959-07-09",
           "id": "djuanda-kartawidjaja-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1957-04-09",
-          "title": "Prime Minister of Indonesia"
-        },
-        {
-          "categories": [
-            "head_of_government"
-          ],
-          "endDate": "1959-07-06",
-          "id": "djuanda-kartawidjaja-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "1957-04-09",
@@ -3834,7 +3238,7 @@
             "minister"
           ],
           "endDate": "1949-08-04",
-          "id": "djuanda-kartawidjaja-p5",
+          "id": "djuanda-kartawidjaja-p4",
           "ministry": "Ministry of Transport",
           "portfolio": "transport",
           "startDate": "1946-10-02",
@@ -3955,7 +3359,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "2009-10-01",
-          "title": "Member of Regional Representative Council"
+          "title": "Member of the Regional Representative Council of the Republic of Indonesia"
         }
       ],
       "sources": [
@@ -4034,7 +3438,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "2009-10-01",
-          "title": "Member of Regional Representative Council"
+          "title": "Member of the Regional Representative Council of the Republic of Indonesia"
         }
       ],
       "sources": [
@@ -4242,7 +3646,7 @@
           "url": "https://www.wikidata.org/wiki/Q19746108"
         }
       ],
-      "summary": "Civil servant, Indonesia.",
+      "summary": "",
       "wikidataId": "Q19746108"
     },
     {
@@ -4502,6 +3906,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "IRQ",
           "endDate": "1963-11-18",
           "id": "hameed-khikhal-p1",
           "ministry": "Ministry of Public Works and Housing",
@@ -4571,7 +3976,7 @@
           "url": "https://en.wikipedia.org/wiki/Hanif_Faisol_Nurofiq"
         }
       ],
-      "summary": "Hanif Faisol Nurofiq (born 21 March 1971) is an Indonesian politician serving as the Minister of Environment since 2024 in the Red and White Cabinet of Indonesian President Prabowo Subianto. From 2023 to 2024, he served as the Director General of Forestry Planning and Environmental Management under the previous Ministry of Environment and Forestry.",
+      "summary": "Hanif Faisol Nurofiq (born 21 March 1971) is an Indonesian politician and career civil servant serving as Deputy Coordinating Minister for Food Affairs since April 2026. He previously served as the 11th Minister of Environment and Head of the Environmental Control Agency from October 2024 to April 2026 in the Red and White Cabinet.",
       "wikidataId": "Q130603476"
     },
     {
@@ -4688,6 +4093,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "IRQ",
           "endDate": "1959-07-13",
           "id": "hasan-talbani-p2",
           "ministry": "Ministry of Transport and Works",
@@ -4840,6 +4246,54 @@
     },
     {
       "aliases": [
+        "Hadja Mémounatou Ibrahima",
+        "Mémounatou Ibrahima"
+      ],
+      "countryCode": "IDN",
+      "fullName": "Ibrahima Mémounatou",
+      "id": "ibrahima-memounatou",
+      "party": "Union for the Republic",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2012-07-31",
+          "id": "ibrahima-memounatou-p1",
+          "ministry": "Ministry of social affairs",
+          "portfolio": "social_affairs",
+          "startDate": "2006-12-20",
+          "title": "Minister of social affairs"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "countryCode": "TGO",
+          "endDate": null,
+          "id": "ibrahima-memounatou-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2018-12-20",
+          "title": "Member of the National Assembly of Togo"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q125487468"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hadja_M%C3%A9mounatou_Ibrahima"
+        }
+      ],
+      "summary": "Hadja Mémounatou Ibrahima, also known as Mémounatou Ibrahima, is a Togolese politician, minister, and parliamentarian. Since 23 May 2024, she is the first female Speaker of the ECOWAS Parliament.",
+      "wikidataId": "Q125487468"
+    },
+    {
+      "aliases": [
         "Dr. Hj. Ida Fauziyah, M.Si."
       ],
       "countryCode": "IDN",
@@ -4879,7 +4333,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "2009-10-01",
-          "title": "Member of Regional Representative Council"
+          "title": "Member of the Regional Representative Council of the Republic of Indonesia"
         }
       ],
       "sources": [
@@ -5119,6 +4573,41 @@
     },
     {
       "aliases": [
+        "Kusuma Sumantri"
+      ],
+      "countryCode": "IDN",
+      "fullName": "Iwa Koesoemasoemantri",
+      "id": "iwa-koesoemasoemantri",
+      "party": "Indonesian National Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Iwa_Kusumasumantri.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1955-07-13",
+          "id": "iwa-koesoemasoemantri-p1",
+          "ministry": "Ministry of Defence",
+          "portfolio": "defence",
+          "startDate": "1953-07-30",
+          "title": "Minister of Defence"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q10975733"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Iwa_Koesoemasoemantri"
+        }
+      ],
+      "summary": "Iwa Koesoemasoemantri was an Indonesian politician. Born in Ciamis, West Java, Iwa graduated from legal school in the Dutch East Indies (now Indonesia) and Netherlands before spending time at a school in the Soviet Union.",
+      "wikidataId": "Q10975733"
+    },
+    {
+      "aliases": [
         "Johnny Gerard Plate",
         "Johnny Plate"
       ],
@@ -5210,6 +4699,72 @@
       ],
       "summary": "Juliari Peter Batubara (born 22 July 1972) is an Indonesian politician, who served as Minister of Social Affairs in the 41st Cabinet of Indonesia from 23 October 2019 until his arrest in December 2020 for alleged corruption. He is a member of the Indonesian Democratic Party of Struggle (PDI-P).",
       "wikidataId": "Q72061436"
+    },
+    {
+      "aliases": [],
+      "countryCode": "IDN",
+      "fullName": "Juwono Sudarsono",
+      "id": "juwono-sudarsono",
+      "party": "Independent",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Menteri_Pertahanan_Juwono_Sudarsono.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2009-10-20",
+          "id": "juwono-sudarsono-p1",
+          "ministry": "Ministry of Defence",
+          "portfolio": "defence",
+          "startDate": "2004-10-21",
+          "title": "Minister of Defence"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2000-08-26",
+          "id": "juwono-sudarsono-p2",
+          "ministry": "Ministry of Defence",
+          "portfolio": "defence",
+          "startDate": "1999-10-29",
+          "title": "Minister of Defence"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1999-10-20",
+          "id": "juwono-sudarsono-p3",
+          "ministry": "Ministry of Education, Culture, Research and Technology",
+          "portfolio": "education",
+          "startDate": "1998-05-23",
+          "title": "Minister of Education, Culture, Research and Technology"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1998-05-21",
+          "id": "juwono-sudarsono-p4",
+          "ministry": "Ministry of the Environment and Forestry",
+          "portfolio": "environment",
+          "startDate": "1998-03-16",
+          "title": "Minister of the Environment and Forestry"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q3107476"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Juwono_Sudarsono"
+        }
+      ],
+      "summary": "Juwono Sudarsono (5 March 1942 – 28 March 2026) was an Indonesian diplomat and the author of works on political science and international relations. He was educated at the University of Indonesia, Jakarta (B.A., M.S.); The Institute of Social Studies, The Hague, the Netherlands; the University of California, Berkeley, USA (M.A.); and the London School of Economics, UK (Ph.D.).",
+      "wikidataId": "Q3107476"
     },
     {
       "aliases": [],
@@ -5392,6 +4947,51 @@
       ],
       "summary": "Laksana Tri Handoko (born 7 May 1968, in Malang) is an Indonesian scientist and public official specializing in theoretical and particle physics. He formerly served as the deputy head of science and technology for the Indonesian Institute of Sciences (Indonesian: Lembaga Ilmu Pengetahuan Indonesia, LIPI) from 2014 to 2018.",
       "wikidataId": "Q16179761"
+    },
+    {
+      "aliases": [],
+      "countryCode": "IDN",
+      "fullName": "Leonardus Benjamin Moerdani",
+      "id": "leonardus-benjamin-moerdani",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardus_Benyamin_Moerdani.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1993-03-17",
+          "id": "leonardus-benjamin-moerdani-p1",
+          "ministry": "Ministry of Defence",
+          "portfolio": "defence",
+          "startDate": "1988-03-21",
+          "title": "Minister of Defence"
+        },
+        {
+          "categories": [
+            "military_leader"
+          ],
+          "endDate": null,
+          "id": "leonardus-benjamin-moerdani-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Commander of the Indonesian National Armed Forces",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q402998"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/L._B._Moerdani"
+        }
+      ],
+      "summary": "General Leonardus Benjamin Moerdani was the Commander of the Indonesian National Armed Forces and Commander of the Kopkamtib from 1983 to 1988, and the Minister of Defense of the Republic of Indonesia from 1988 to 1993. During this time, he played an important role in Indonesian political and social life.",
+      "wikidataId": "Q402998"
     },
     {
       "aliases": [],
@@ -5602,12 +5202,12 @@
         },
         {
           "categories": [
-            "deputy_leader"
+            "minister"
           ],
           "endDate": "2001-07-20",
           "id": "mahfud-md-p5",
           "ministry": "Ministry of Defence",
-          "portfolio": null,
+          "portfolio": "defence",
           "startDate": "2000-08-26",
           "title": "Minister of Defence"
         }
@@ -5637,6 +5237,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "IRQ",
           "endDate": "1953-09-15",
           "id": "maijd-mustafa-p1",
           "ministry": "Ministry of Labor and Social Affairs",
@@ -5759,7 +5360,9 @@
     {
       "aliases": [
         "Maria Ulfah Soebadio Sastrosatomo",
-        "Maria Ulfah Subadio Sastrosatomo"
+        "Maria Ulfah Subadio Sastrosatomo",
+        "Maria ulfah santoso",
+        "Raden Ayu Maria Ulfah"
       ],
       "countryCode": "IDN",
       "fullName": "Maria Ulfah Santoso",
@@ -5846,17 +5449,6 @@
           "portfolio": "foreign_affairs",
           "startDate": "2009-10-22",
           "title": "Minister of Foreign Affairs"
-        },
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": "2009-10-22",
-          "id": "marty-natalegawa-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2007-09-05",
-          "title": "Permanent Representative of Indonesia to the United Nations"
         }
       ],
       "sources": [
@@ -5902,7 +5494,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "2009-10-01",
-          "title": "Member of Regional Representative Council"
+          "title": "Member of the Regional Representative Council of the Republic of Indonesia"
         }
       ],
       "sources": [
@@ -5950,6 +5542,35 @@
       ],
       "summary": "Marzuki Darusman (born 26 January 1945) is an Indonesian lawyer and human rights campaigner who served as the Attorney General of Indonesia from 1999 to 2001. He currently serves as the chairman of an UN Human Rights Council mission on Myanmar since July 2017.",
       "wikidataId": "Q6781884"
+    },
+    {
+      "aliases": [],
+      "countryCode": "IDN",
+      "fullName": "Matori Abdul Jalil",
+      "id": "matori-abdul-jalil",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2004-10-20",
+          "id": "matori-abdul-jalil-p1",
+          "ministry": "Ministry of Defence",
+          "portfolio": "defence",
+          "startDate": "2001-08-10",
+          "title": "Minister of Defence"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q112150094"
+        }
+      ],
+      "summary": "Indonesian politician.",
+      "wikidataId": "Q112150094"
     },
     {
       "aliases": [
@@ -6016,7 +5637,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "2009-10-01",
-          "title": "Member of Regional Representative Council"
+          "title": "Member of the Regional Representative Council of the Republic of Indonesia"
         }
       ],
       "sources": [
@@ -6121,6 +5742,53 @@
       "wikidataId": "Q12498731"
     },
     {
+      "aliases": [
+        "Andi Mohammad Jusuf Amir"
+      ],
+      "countryCode": "IDN",
+      "fullName": "Mohammad Jusuf",
+      "id": "mohammad-jusuf",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/MJusuf.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1983-03-19",
+          "id": "mohammad-jusuf-p1",
+          "ministry": "Ministry of Defence",
+          "portfolio": "defence",
+          "startDate": "1978-03-31",
+          "title": "Minister of Defence"
+        },
+        {
+          "categories": [
+            "military_leader"
+          ],
+          "endDate": null,
+          "id": "mohammad-jusuf-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Commander of the Indonesian National Armed Forces",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4535417"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mohammad_Jusuf"
+        }
+      ],
+      "summary": "General Andi Mohammad Jusuf Amir (23 June 1928 – 8 September 2004), more commonly known as M. Jusuf, was an Indonesian military general and a witness to the signing of the Supersemar document transferring power from President Sukarno to General Suharto.",
+      "wikidataId": "Q4535417"
+    },
+    {
       "aliases": [],
       "countryCode": "IDN",
       "fullName": "Mohammad Ma'ruf",
@@ -6146,8 +5814,56 @@
           "url": "https://www.wikidata.org/wiki/Q11042774"
         }
       ],
-      "summary": "Civil servant, Indonesia.",
+      "summary": "",
       "wikidataId": "Q11042774"
+    },
+    {
+      "aliases": [
+        "M. Natsir",
+        "Mohammad Natsir bin Idris Sutan Saripado",
+        "Muhammad Natsir"
+      ],
+      "countryCode": "IDN",
+      "fullName": "Mohammad Natsir",
+      "id": "mohammad-natsir",
+      "party": "Masyumi Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mohammad_Natsir_1950s.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1951-04-27",
+          "id": "mohammad-natsir-p1",
+          "ministry": "Ministry of Defence",
+          "portfolio": "defence",
+          "startDate": "1950-12-17",
+          "title": "Minister of Defence"
+        },
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "1951-04-27",
+          "id": "mohammad-natsir-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1950-09-07",
+          "title": "Prime Minister of Indonesia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q2327343"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mohammad_Natsir"
+        }
+      ],
+      "summary": "Mohammad Natsir (17 July 1908 – 6 February 1993) was an Islamic scholar and politician. He was Indonesia's fifth prime minister.",
+      "wikidataId": "Q2327343"
     },
     {
       "aliases": [
@@ -6738,7 +6454,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "2009-10-01",
-          "title": "Member of Regional Representative Council"
+          "title": "Member of the Regional Representative Council of the Republic of Indonesia"
         }
       ],
       "sources": [
@@ -6770,17 +6486,6 @@
           ],
           "endDate": "1946-10-02",
           "id": "pandji-soerachman-tjokroadisoerjo-p1",
-          "ministry": "Ministry of Finance",
-          "portfolio": "finance",
-          "startDate": "1946-03-12",
-          "title": "Minister of Finance"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1946-03-12",
-          "id": "pandji-soerachman-tjokroadisoerjo-p2",
           "ministry": "Ministry of Finance",
           "portfolio": "finance",
           "startDate": "1945-11-14",
@@ -6886,17 +6591,6 @@
           "portfolio": "culture",
           "startDate": null,
           "title": "Coordinating Minister for Human Development and Culture"
-        },
-        {
-          "categories": [
-            "junior_minister"
-          ],
-          "endDate": null,
-          "id": "pratikno-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2014-10-27",
-          "title": "Minister of State Secretariat"
         }
       ],
       "sources": [
@@ -6938,7 +6632,7 @@
           "url": "https://www.wikidata.org/wiki/Q17410941"
         }
       ],
-      "summary": "Civil servant, Indonesia.",
+      "summary": "",
       "wikidataId": "Q17410941"
     },
     {
@@ -6984,6 +6678,76 @@
       ],
       "summary": "Purbaya Yudhi Sadewa (born 7 July 1964) is an Indonesian economist and engineer who served as minister of finance from 2025 to 2026 under President Prabowo Subianto. He previously served as head of the Indonesia Deposit Insurance Corporation from 2020 to 2025.",
       "wikidataId": "Q117349989"
+    },
+    {
+      "aliases": [
+        "Prof. Dr. Purnomo",
+        "Prof. Dr. Purnomo Yusgiantoro",
+        "Prof. Ir. Purnomo Yusgiantoro"
+      ],
+      "countryCode": "IDN",
+      "fullName": "Purnomo Yusgiantoro",
+      "id": "purnomo-yusgiantoro",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Purnomo_Yusgiantoro_2011.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2014-10-20",
+          "id": "purnomo-yusgiantoro-p1",
+          "ministry": "Ministry of Defence",
+          "portfolio": "defence",
+          "startDate": "2009-10-22",
+          "title": "Minister of Defence"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2009-01-01",
+          "id": "purnomo-yusgiantoro-p2",
+          "ministry": "Ministry of Energy and Mineral Resources",
+          "portfolio": "energy",
+          "startDate": "2004-01-01",
+          "title": "Minister of Energy and Mineral Resources"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2004-01-01",
+          "id": "purnomo-yusgiantoro-p3",
+          "ministry": "Ministry of Energy and Mineral Resources",
+          "portfolio": "energy",
+          "startDate": "2001-01-01",
+          "title": "Minister of Energy and Mineral Resources"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2001-01-01",
+          "id": "purnomo-yusgiantoro-p4",
+          "ministry": "Ministry of Energy and Mineral Resources",
+          "portfolio": "energy",
+          "startDate": "2000-01-01",
+          "title": "Minister of Energy and Mineral Resources"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4251398"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Purnomo_Yusgiantoro"
+        }
+      ],
+      "summary": "Purnomo Yusgiantoro (born 16 June 1951 in Semarang, Central Java) is an Indonesian politician. He served as Minister of Defense in the Second United Indonesia Cabinet from 2009 to 2014.",
+      "wikidataId": "Q4251398"
     },
     {
       "aliases": [],
@@ -7340,6 +7104,78 @@
     {
       "aliases": [],
       "countryCode": "IDN",
+      "fullName": "Ryamizard Ryacudu",
+      "id": "ryamizard-ryacudu",
+      "party": "independent politician",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ryamizard_Ryacudu_2015.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2019-10-20",
+          "id": "ryamizard-ryacudu-p1",
+          "ministry": "Ministry of Defence",
+          "portfolio": "defence",
+          "startDate": "2014-10-27",
+          "title": "Minister of Defence"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q7419814"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ryamizard_Ryacudu"
+        }
+      ],
+      "summary": "General (Ret.) Ryamizard Ryacudu id (21 April 1950 – 31 May 2026) was an Indonesian politician who served as the Minister of Defense of Indonesia from 2014 until 2019. He previously served as Chief of Staff of the Indonesian Army from 2002 to 2005, and was Commander of Army Strategic Command from 2000 to 2002.",
+      "wikidataId": "Q7419814"
+    },
+    {
+      "aliases": [
+        "S. K. Trimurty",
+        "S.K. Trimoerti",
+        "Soerastri Karma Trimurti",
+        "Surastri Karma Trimurti"
+      ],
+      "countryCode": "IDN",
+      "fullName": "S. K. Trimurti",
+      "id": "s-k-trimurti",
+      "party": "Labour Party of Indonesia",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/S_K_Trimurti_12_July_1947_KR.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "s-k-trimurti-p1",
+          "ministry": "Ministry of Manpower",
+          "portfolio": "energy",
+          "startDate": null,
+          "title": "Minister of Manpower",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q7387595"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/S._K._Trimurti"
+        }
+      ],
+      "summary": "Soerastri Karma Trimurti (11 May 1912 – 20 May 2008), who was known as S. K. Trimurti, was an Indonesian journalist, writer and teacher, who took part in the Indonesian independence movement against colonial rule by the Netherlands. She later served as Indonesia's first labor minister from 1947 until 1948 under Indonesian Prime Minister Amir Sjarifuddin.",
+      "wikidataId": "Q7387595"
+    },
+    {
+      "aliases": [],
+      "countryCode": "IDN",
       "fullName": "Saad Omar Al-Alwan",
       "id": "saad-omar-al-alwan",
       "party": null,
@@ -7349,6 +7185,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "IRQ",
           "endDate": "1950-09-15",
           "id": "saad-omar-al-alwan-p1",
           "ministry": "Ministry of Knowledges",
@@ -7400,6 +7237,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "TUR",
           "endDate": "1954-02-27",
           "id": "sadiq-kammuna-p2",
           "ministry": "Ministry of Economy",
@@ -7522,7 +7360,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "2009-10-01",
-          "title": "Member of Regional Representative Council"
+          "title": "Member of the Regional Representative Council of the Republic of Indonesia"
         }
       ],
       "sources": [
@@ -7590,6 +7428,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "IRQ",
           "endDate": "1954-09-03",
           "id": "sami-fattah-p2",
           "ministry": "Ministry of Construction",
@@ -7863,8 +7702,56 @@
           "url": "https://en.wikipedia.org/wiki/Siti_Nurbaya_Bakar"
         }
       ],
-      "summary": "Siti Nurbaya Bakar (born 28 July 1956) is the Minister of Environment and Forestry in Indonesian President Joko Widodo's Working Cabinet.",
+      "summary": "Siti Nurbaya Bakar (born 28 July 1956) is the Minister of Environment and Forestry In Indonesian President Joko Widodo's Working Cabinet.",
       "wikidataId": "Q18421248"
+    },
+    {
+      "aliases": [],
+      "countryCode": "IDN",
+      "fullName": "Sjafrie Sjamsoeddin",
+      "id": "sjafrie-sjamsoeddin",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2025_Sjafrie_Sjamsoeddin_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "sjafrie-sjamsoeddin-p1",
+          "ministry": "Ministry of Defence",
+          "portfolio": "defence",
+          "startDate": "2024-10-21",
+          "title": "Minister of Defence"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "sjafrie-sjamsoeddin-p2",
+          "ministry": "Ministry of Defense",
+          "portfolio": "defence",
+          "startDate": null,
+          "title": "Minister of Defense"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q12515621"
+        },
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/indonesia/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sjafrie_Sjamsoeddin"
+        }
+      ],
+      "summary": "Sjafrie Sjamsoeddin (born 30 October 1952) is an Indonesian army officer and politician serving as the 27th minister of defense since 2024. From 2010 to 2014, he served as deputy minister of defense.",
+      "wikidataId": "Q12515621"
     },
     {
       "aliases": [
@@ -7884,28 +7771,17 @@
           "id": "sjafruddin-prawiranegara-p1",
           "ministry": "Ministry of Finance",
           "portfolio": "finance",
-          "startDate": "1950-09-06",
+          "startDate": "1949-12-20",
           "title": "Minister of Finance"
         },
         {
           "categories": [
             "minister"
           ],
-          "endDate": "1950-09-06",
-          "id": "sjafruddin-prawiranegara-p2",
-          "ministry": "Ministry of Finance",
-          "portfolio": "finance",
-          "startDate": "1949-12-20",
-          "title": "Minister of Finance"
-        },
-        {
-          "categories": [
-            "deputy_leader"
-          ],
           "endDate": "1949-07-13",
-          "id": "sjafruddin-prawiranegara-p3",
+          "id": "sjafruddin-prawiranegara-p2",
           "ministry": "Ministry of Defence",
-          "portfolio": null,
+          "portfolio": "defence",
           "startDate": "1948-12-19",
           "title": "Minister of Defence"
         },
@@ -7915,7 +7791,7 @@
             "head_of_government"
           ],
           "endDate": "1949-07-13",
-          "id": "sjafruddin-prawiranegara-p4",
+          "id": "sjafruddin-prawiranegara-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "1948-12-19",
@@ -7926,7 +7802,7 @@
             "head_of_government"
           ],
           "endDate": "1949-07-13",
-          "id": "sjafruddin-prawiranegara-p5",
+          "id": "sjafruddin-prawiranegara-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "1948-12-19",
@@ -7937,7 +7813,7 @@
             "minister"
           ],
           "endDate": "1947-07-03",
-          "id": "sjafruddin-prawiranegara-p6",
+          "id": "sjafruddin-prawiranegara-p5",
           "ministry": "Ministry of Finance",
           "portfolio": "finance",
           "startDate": "1946-10-02",
@@ -8018,6 +7894,58 @@
       ],
       "summary": "",
       "wikidataId": "Q12515749"
+    },
+    {
+      "aliases": [
+        "Imam Muhammad Suliyoadikusumo",
+        "Raden Imam Mochammad Soeljoadikoesoemo",
+        "Soelijoadikoesoemo",
+        "Soeljadikoesoemo",
+        "Suliyadikusumo",
+        "Sulyadikusumo",
+        "Sulyoadikusumo"
+      ],
+      "countryCode": "IDN",
+      "fullName": "Soeljoadikoesoemo",
+      "id": "soeljoadikoesoemo",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sulyoadikusumo_at_the_wedding_of_Mohammad_Roem%2C_1932.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1945-11-14",
+          "id": "soeljoadikoesoemo-p1",
+          "ministry": "Ministry of Defence",
+          "portfolio": "defence",
+          "startDate": "1945-10-20",
+          "title": "Minister of Defence"
+        },
+        {
+          "categories": [
+            "junior_minister"
+          ],
+          "endDate": "1945-11-14",
+          "id": "soeljoadikoesoemo-p2",
+          "ministry": null,
+          "portfolio": "defence",
+          "startDate": "1945-09-02",
+          "title": "Vice Minister of Defense"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q137844189"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sulyoadikusumo"
+        }
+      ],
+      "summary": "Raden Mas Imam Muhammad Sulyoadikusumo (18 April 1903 – after 3 July 1946) was an Indonesian judge and military officer. He briefly served as ad interim defense minister in the country's first cabinet between October and November 1945.",
+      "wikidataId": "Q137844189"
     },
     {
       "aliases": [
@@ -8322,8 +8250,30 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2025-09-08",
           "id": "sri-mulyani-indrawati-p2",
+          "ministry": "Ministry of Finance",
+          "portfolio": "finance",
+          "startDate": "2016-07-27",
+          "title": "Minister of Finance"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2010-05-20",
+          "id": "sri-mulyani-indrawati-p3",
+          "ministry": "Ministry of Finance",
+          "portfolio": "finance",
+          "startDate": "2005-12-07",
+          "title": "Minister of Finance"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "sri-mulyani-indrawati-p4",
           "ministry": "Ministry of National Development Planning of Indonesia",
           "portfolio": null,
           "startDate": null,
@@ -8332,6 +8282,10 @@
         }
       ],
       "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q3177708"
+        },
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/indonesia/"
@@ -8684,8 +8638,19 @@
           "categories": [
             "legislator"
           ],
-          "endDate": "2019-09-30",
+          "endDate": "2024-08-19",
           "id": "supratman-andi-agtas-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2014-10-01",
+          "title": "Member of the People's Representative Council of Indonesia"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2019-09-30",
+          "id": "supratman-andi-agtas-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "2014-10-01",
@@ -8704,6 +8669,55 @@
       ],
       "summary": "Supratman Andi Agtas (born 28 September 1969) is an Indonesian politician of the Gerindra Party who has served as Minister of Law since 2024. From August to October 2024, he served as Minister of Law and Human Rights.",
       "wikidataId": "Q123290568"
+    },
+    {
+      "aliases": [
+        "Priyambodo",
+        "Soeprijadi",
+        "Suprijadi"
+      ],
+      "countryCode": "IDN",
+      "fullName": "Supriyadi",
+      "id": "supriyadi",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Supriyadi.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1945-10-20",
+          "id": "supriyadi-p1",
+          "ministry": "Ministry of Defence",
+          "portfolio": "defence",
+          "startDate": "1945-09-02",
+          "title": "Minister of Defence"
+        },
+        {
+          "categories": [
+            "military_leader"
+          ],
+          "endDate": null,
+          "id": "supriyadi-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Commander of the Indonesian National Armed Forces",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q7645143"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Supriyadi"
+        }
+      ],
+      "summary": "Fransiskus Xaverius Soeprijadi, also known as Supriyadi or Soeprijadi (born 13 April 1923 – disappeared 14 February 1945, declared dead 9 August 1975), was an Indonesian national hero who rebelled against the occupying Japanese in 1945.",
+      "wikidataId": "Q7645143"
     },
     {
       "aliases": [],
@@ -8762,7 +8776,7 @@
           "url": "https://www.wikidata.org/wiki/Q115400990"
         }
       ],
-      "summary": "Official, Indonesia.",
+      "summary": "",
       "wikidataId": "Q115400990"
     },
     {
@@ -8961,7 +8975,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "2009-10-01",
-          "title": "Member of Regional Representative Council"
+          "title": "Member of the Regional Representative Council of the Republic of Indonesia"
         }
       ],
       "sources": [
@@ -9008,6 +9022,7 @@
     },
     {
       "aliases": [
+        "Jenderal Polisi (Purn) Prof. Drs. H. Muhammad Tito Karnavian., M.A., Ph.D.",
         "Muhammad Tito Karnavian",
         "Prof. Drs. H. Muhammad Tito Karnavian, M.A., Ph.D"
       ],
@@ -9089,35 +9104,6 @@
     {
       "aliases": [],
       "countryCode": "IDN",
-      "fullName": "Walter Hiller",
-      "id": "walter-hiller",
-      "party": "Social Democratic Party of Germany",
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1996-10-14",
-          "id": "walter-hiller-p1",
-          "ministry": "Ministry of social affairs",
-          "portfolio": "social_affairs",
-          "startDate": "1990-06-21",
-          "title": "Minister of social affairs"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q2544766"
-        }
-      ],
-      "summary": "German politician.",
-      "wikidataId": "Q2544766"
-    },
-    {
-      "aliases": [],
-      "countryCode": "IDN",
       "fullName": "Widiyandti Putri Wardhana",
       "id": "widiyandti-putri-wardhana",
       "party": null,
@@ -9186,7 +9172,7 @@
           "url": "https://en.wikipedia.org/wiki/Widodo_Adi_Sutjipto"
         }
       ],
-      "summary": "Admiral Widodo Adi Sutjipto (born 1 August 1944) is a former Commander of the National Armed Forces (TNI) of Indonesia. He served as the 10th Coordinating Minister for Political, Legal, and Security Affairs of Indonesia from 2004 to 2009.",
+      "summary": "Admiral Widodo Adi Sutjipto (1 August 1944 – 24 October 2026) was a Commander of the National Armed Forces (TNI) of Indonesia. He served as the 10th Coordinating Minister for Political, Legal, and Security Affairs of Indonesia from 2004 to 2009.",
       "wikidataId": "Q4902218"
     },
     {
@@ -9221,6 +9207,64 @@
       ],
       "summary": "Wihaji (born 22 August 1976) is an Indonesian politician serving as minister of population and family development since 2024. From 2017 to 2022, he served as regent of Batang.",
       "wikidataId": "Q65213607"
+    },
+    {
+      "aliases": [
+        "Laksma TNI Wiranto"
+      ],
+      "countryCode": "IDN",
+      "fullName": "Wiranto",
+      "id": "wiranto",
+      "party": "Golkar",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Menteri_Koordinator_Politik%2C_Hukum%2C_dan_Keamanan_Wiranto%2C_2018.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1999-10-20",
+          "id": "wiranto-p1",
+          "ministry": "Ministry of Defence",
+          "portfolio": "defence",
+          "startDate": "1998-05-23",
+          "title": "Minister of Defence"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1998-05-21",
+          "id": "wiranto-p2",
+          "ministry": "Ministry of Defence",
+          "portfolio": "defence",
+          "startDate": "1998-03-14",
+          "title": "Minister of Defence"
+        },
+        {
+          "categories": [
+            "military_leader"
+          ],
+          "endDate": null,
+          "id": "wiranto-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Commander of the Indonesian National Armed Forces",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q731740"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Wiranto"
+        }
+      ],
+      "summary": "Wiranto (born 4 April 1947) is an Indonesian politician and retired army general, who was the chairman of the Presidential Advisory Council, from December 2019 to October 2024. Previously, he was the Commander of the Indonesian Armed Forces from February 1998 to October 1999 during Indonesia's transition from authoritarian rule to democracy.",
+      "wikidataId": "Q731740"
     },
     {
       "aliases": [
@@ -9338,7 +9382,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "2009-10-01",
-          "title": "Member of Regional Representative Council"
+          "title": "Member of the Regional Representative Council of the Republic of Indonesia"
         }
       ],
       "sources": [
@@ -9466,7 +9510,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "2009-10-01",
-          "title": "Member of Regional Representative Council"
+          "title": "Member of the Regional Representative Council of the Republic of Indonesia"
         }
       ],
       "sources": [
@@ -9596,7 +9640,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "2009-10-01",
-          "title": "Member of Regional Representative Council"
+          "title": "Member of the Regional Representative Council of the Republic of Indonesia"
         }
       ],
       "sources": [
@@ -9619,7 +9663,7 @@
       ],
       "countryCode": "IDN",
       "fullName": "Zulkifli Hasan",
-      "id": "zulkifli-hasan",
+      "id": "zulkifli-hasan-idn",
       "party": "Partai Amanat Nasional",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Zulkifli_Hasan_MPR_cropped.jpg?width=160",
       "positions": [
@@ -9628,7 +9672,7 @@
             "minister"
           ],
           "endDate": null,
-          "id": "zulkifli-hasan-p1",
+          "id": "zulkifli-hasan-idn-p1",
           "ministry": null,
           "portfolio": "agriculture",
           "startDate": null,
@@ -9639,7 +9683,7 @@
             "minister"
           ],
           "endDate": null,
-          "id": "zulkifli-hasan-p2",
+          "id": "zulkifli-hasan-idn-p2",
           "ministry": "Ministry of Trade",
           "portfolio": "trade",
           "startDate": "2022-06-15",
@@ -9650,7 +9694,7 @@
             "legislator"
           ],
           "endDate": "2024-09-30",
-          "id": "zulkifli-hasan-p3",
+          "id": "zulkifli-hasan-idn-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2019-10-01",
@@ -9661,7 +9705,7 @@
             "legislator"
           ],
           "endDate": "2019-09-30",
-          "id": "zulkifli-hasan-p4",
+          "id": "zulkifli-hasan-idn-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2014-10-01",
@@ -9739,6 +9783,38 @@
       ],
       "summary": "Palestinian lawyer.",
       "wikidataId": "Q70745000"
+    },
+    {
+      "aliases": [
+        "Ir. Afriansyah Noor"
+      ],
+      "countryCode": "IDN",
+      "fullName": "Afriansyah Noor",
+      "id": "afriansyah-noor",
+      "party": "Partai Bulan Bintang",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Afriansyah_Noor.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "junior_minister"
+          ],
+          "endDate": null,
+          "id": "afriansyah-noor-p1",
+          "ministry": null,
+          "portfolio": "energy",
+          "startDate": null,
+          "title": "Deputy Minister of Manpower",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q108889808"
+        }
+      ],
+      "summary": "Indonesian politician (born 1972).",
+      "wikidataId": "Q108889808"
     },
     {
       "aliases": [],
@@ -10154,6 +10230,42 @@
       "wikidataId": "Q105969652"
     },
     {
+      "aliases": [
+        "Dr. Ribka Haluk"
+      ],
+      "countryCode": "IDN",
+      "fullName": "Ribka Haluk",
+      "id": "ribka-haluk",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ribka_Haluk_2.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "junior_minister"
+          ],
+          "endDate": null,
+          "id": "ribka-haluk-p1",
+          "ministry": null,
+          "portfolio": "home_affairs",
+          "startDate": null,
+          "title": "Deputy Minister of Home Affairs",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q115165788"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ribka_Haluk"
+        }
+      ],
+      "summary": "Ribka Haluk (born 10 January 1971) is an Indonesian bureaucrat and deputy minister of home affairs since 21 October 2024. She previously held office as acting governor of Central Papua from 2022 to 2024 and head of Women Emancipation Office of Jayawijaya Regency in 2004 and then become acting regent of Mappi Regency in 2017 and also acting regent of Yalimo Regency in 2021.",
+      "wikidataId": "Q115165788"
+    },
+    {
       "aliases": [],
       "countryCode": "IDN",
       "fullName": "Rini Widyantini",
@@ -10361,7 +10473,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "2009-10-01",
-          "title": "Member of Regional Representative Council"
+          "title": "Member of the Regional Representative Council of the Republic of Indonesia"
         }
       ],
       "sources": [
@@ -10401,12 +10513,12 @@
         },
         {
           "categories": [
-            "deputy_leader"
+            "minister"
           ],
           "endDate": "1978-03-29",
           "id": "maraden-saur-halomoan-panggabean-p2",
           "ministry": "Ministry of Defence",
-          "portfolio": null,
+          "portfolio": "defence",
           "startDate": "1971-09-09",
           "title": "Minister of Defence"
         }
@@ -10570,22 +10682,10 @@
         },
         {
           "categories": [
-            "diplomat"
-          ],
-          "endDate": null,
-          "id": "adam-malik-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Permanent Representative of Indonesia to the United Nations",
-          "undated": true
-        },
-        {
-          "categories": [
             "deputy_leader"
           ],
           "endDate": null,
-          "id": "adam-malik-p4",
+          "id": "adam-malik-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -10603,7 +10703,7 @@
           "url": "https://en.wikipedia.org/wiki/Adam_Malik"
         }
       ],
-      "summary": "Hawaik (22 July 1917 – 5 September 1984) was an Indonesian politician, diplomat, and journalist, who served as the third vice president of Indonesia from 1978 until 1983, under President Suharto. Previously, he served in a number of diplomatic and governmental positions, including Speaker of the People's Consultative Assembly from 1977 to 1978, Speaker of the People's Representative Council from 1977 to 1978, Foreign Minister of Indonesia from 1966 until 1977, and president of the United Nations General Assembly from 1971 until 1972.",
+      "summary": "Adam Malik Batubara (22 July 1917 – 5 September 1984) was an Indonesian politician, diplomat, and journalist, who served as the third vice president of Indonesia from 1978 until 1983, under President Suharto. Previously, he served in a number of diplomatic and governmental positions, including Speaker of the People's Consultative Assembly from 1977 to 1978, Speaker of the People's Representative Council from 1977 to 1978, Foreign Minister of Indonesia from 1966 until 1977, and president of the United Nations General Assembly from 1971 until 1972.",
       "wikidataId": "Q76297"
     },
     {
@@ -10874,7 +10974,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "2009-10-01",
-          "title": "Member of Regional Representative Council"
+          "title": "Member of the Regional Representative Council of the Republic of Indonesia"
         }
       ],
       "sources": [
@@ -10948,6 +11048,7 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "ZAF",
           "endDate": "2019-09-13",
           "id": "bavelile-gloria-hlongwa-p1",
           "ministry": null,
@@ -11125,34 +11226,34 @@
         },
         {
           "categories": [
-            "deputy_leader"
+            "minister"
           ],
           "endDate": "1953-06-02",
           "id": "hamengkubuwono-ix-p4",
           "ministry": "Ministry of Defence",
-          "portfolio": null,
+          "portfolio": "defence",
           "startDate": "1952-04-03",
           "title": "Minister of Defence"
         },
         {
           "categories": [
-            "deputy_leader"
+            "minister"
           ],
           "endDate": "1950-06-06",
           "id": "hamengkubuwono-ix-p5",
           "ministry": "Ministry of Defence",
-          "portfolio": null,
+          "portfolio": "defence",
           "startDate": "1949-08-09",
           "title": "Minister of Defence"
         },
         {
           "categories": [
-            "deputy_leader"
+            "minister"
           ],
           "endDate": "1949-08-04",
           "id": "hamengkubuwono-ix-p6",
           "ministry": "Ministry of Defence",
-          "portfolio": null,
+          "portfolio": "defence",
           "startDate": "1948-07-15",
           "title": "Minister of Defence"
         }
@@ -11169,53 +11270,6 @@
       ],
       "summary": "Hamengkubuwono IX, 9th Sri Sultan of Yogyakarta, often abbreviated as HB IX, was an Indonesian politician and Javanese royal who was the second vice president of Indonesia, the ninth sultan of Yogyakarta, and the first governor of the Special Region of Yogyakarta. Hamengkubuwono IX was also the chairman of the first National Scout Movement Quarter and was known as the Father of the Indonesian Scouts.",
       "wikidataId": "Q76227"
-    },
-    {
-      "aliases": [
-        "Hadja Mémounatou Ibrahima",
-        "Mémounatou Ibrahima"
-      ],
-      "countryCode": "IDN",
-      "fullName": "Ibrahima Mémounatou",
-      "id": "ibrahima-memounatou",
-      "party": "Union for the Republic",
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "ibrahima-memounatou-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2018-12-20",
-          "title": "Member of the National Assembly of Togo"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2012-07-31",
-          "id": "ibrahima-memounatou-p2",
-          "ministry": "Ministry of social affairs",
-          "portfolio": "social_affairs",
-          "startDate": "2006-12-20",
-          "title": "Minister of social affairs"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q125487468"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Hadja_M%C3%A9mounatou_Ibrahima"
-        }
-      ],
-      "summary": "Hadja Mémounatou Ibrahima, also known as Mémounatou Ibrahima, is a Togolese politician, minister, and parliamentarian. Since 23 May 2024, she is the first female Speaker of the ECOWAS Parliament.",
-      "wikidataId": "Q125487468"
     },
     {
       "aliases": [
@@ -11348,7 +11402,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "2009-10-01",
-          "title": "Member of Regional Representative Council"
+          "title": "Member of the Regional Representative Council of the Republic of Indonesia"
         }
       ],
       "sources": [
@@ -11381,7 +11435,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "2004-10-01",
-          "title": "Member of the Regional Representative Council of Indonesia"
+          "title": "Member of the Regional Representative Council of the Republic of Indonesia"
         },
         {
           "categories": [
@@ -11515,12 +11569,12 @@
         },
         {
           "categories": [
-            "deputy_leader"
+            "minister"
           ],
           "endDate": "1953-07-30",
           "id": "wilopo-p2",
           "ministry": "Ministry of Defence",
-          "portfolio": null,
+          "portfolio": "defence",
           "startDate": "1953-06-02",
           "title": "Minister of Defence"
         },
@@ -11569,7 +11623,7 @@
           "url": "https://en.wikipedia.org/wiki/Wilopo"
         }
       ],
-      "summary": "Wilopo (21 October 1909 – 20 January 1981) was an Indonesian statesman, politician, and lawyer who held various roles in government during his career, most notably as the prime minister of Indonesia from 1952 to 1953. He later served as the speaker of the Constitutional Assembly from 1956 to 1959 and the chair of the Supreme Advisory Council from 1968 to 1978.",
+      "summary": "Wilopo (21 October 1909 – 20 January 1981) was an Indonesian statesman and lawyer who served as the prime minister of Indonesia from April 1952 to August 1953. He served in various other positions during his career, including as speaker of the Constitutional Assembly from 1956 to 1959 and as chair of the Supreme Advisory Council from 1968 to 1978.",
       "wikidataId": "Q2091244"
     },
     {
@@ -12021,8 +12075,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -12942,8 +12996,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -14893,8 +14947,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -15648,8 +15702,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -17149,8 +17203,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -17182,8 +17236,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -20703,8 +20757,8 @@
       "destination": {
         "city": "Sharm El Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -20779,13 +20833,13 @@
       },
       "endDate": "2025-11-01",
       "engagements": [
-        "Met President Lee Jae-myung",
-        "Gave a public address"
+        "He also held a bilateral meeting with New Zealand prime minister Christopher Luxon and South Korean president Lee Jae Myung, reaffirming their commitment to working together to de…",
+        "Met President Lee Jae-myung"
       ],
       "eventName": "APEC South Korea 2025",
       "id": "prabowo-subianto--2025-10-30--KOR",
       "officialId": "prabowo-subianto",
-      "purpose": "Prabowo attended the APEC South Korea 2025 He also held a bilateral meeting with New Zealand prime minister Christopher Luxon and South Kor…",
+      "purpose": "Prabowo attended the APEC South Korea 2025.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -21259,21 +21313,21 @@
         "countryCode": "PHL",
         "region": "Asia"
       },
-      "endDate": "2026-05-09",
+      "endDate": "2026-05-08",
       "engagements": [
         "He also attended the BIMP-EAGA Special Summit on Thursday."
       ],
-      "eventName": null,
-      "id": "prabowo-subianto--2026-05-07--PHL",
+      "eventName": "2026 ASEAN Summits",
+      "id": "prabowo-subianto--2026-05-06--PHL",
       "officialId": "prabowo-subianto",
-      "purpose": "Prabowo attended the 48th ASEAN Summit at Mactan Expo, reflecting Indonesia's dedication to bolstering ASEAN solidarity and unity.",
+      "purpose": "Attended the 2026 ASEAN Summits",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_the_Philippines"
+          "url": "https://en.wikipedia.org/wiki/2026_ASEAN_Summits"
         }
       ],
-      "startDate": "2026-05-07",
+      "startDate": "2026-05-06",
       "statusHint": null,
       "type": "summit"
     },
@@ -21372,6 +21426,35 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Manila",
+        "coordinates": [
+          120.977222222,
+          14.595833333
+        ],
+        "countryCode": "PHL",
+        "region": "Asia"
+      },
+      "endDate": "2026-11-18",
+      "engagements": [
+        "Summit at Solaire Resort."
+      ],
+      "eventName": null,
+      "id": "prabowo-subianto--2026-11-14--PHL",
+      "officialId": "prabowo-subianto",
+      "purpose": "Prabowo attended the 49th ASEAN Summit, the 29th ASEAN-China Summit, the 6th ASEAN-Australia Summit, the 27th ASEAN-Republic of Korea Summi…",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Prabowo_Subianto"
+        }
+      ],
+      "startDate": "2026-11-14",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Shenzhen",
         "coordinates": [
           114.054444444,
@@ -21381,19 +21464,21 @@
         "region": "Asia"
       },
       "endDate": "2026-11-19",
-      "engagements": [],
+      "engagements": [
+        "He also attended a gala dinner, where he was warmly welcomed by Chinese President Xi Jinping and participated in a group photo with fellow world leaders."
+      ],
       "eventName": "APEC China 2026",
       "id": "prabowo-subianto--2026-11-18--CHN",
       "officialId": "prabowo-subianto",
-      "purpose": "Attended the APEC China 2026",
+      "purpose": "Prabowo attended the APEC China 2026 at the Shenzhen International Communication Center, showcasing Indonesia's commitment to enhancing eco…",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/APEC_China_2026"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Prabowo_Subianto"
         }
       ],
       "startDate": "2026-11-18",
-      "statusHint": "planned",
+      "statusHint": null,
       "type": "summit"
     },
     {
@@ -22151,8 +22236,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -23257,8 +23342,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -24875,8 +24960,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -26522,8 +26607,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -27391,8 +27476,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -27843,8 +27928,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",

@@ -586,7 +586,7 @@
       "fullName": "Navin Ramgoolam",
       "id": "navin-ramgoolam",
       "party": "Labour Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Navinchandra_Ramgoolam_portrait_2.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Navin_Ramgoolam%2C_2025.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -689,7 +689,7 @@
       ],
       "countryCode": "MUS",
       "fullName": "Seewoosagur Ramgoolam",
-      "id": "seewoosagur-ramgoolam",
+      "id": "seewoosagur-ramgoolam-gbr",
       "party": "Labour Party",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Seewoosagur_Ramgoolam.jpg?width=160",
       "positions": [
@@ -698,7 +698,7 @@
             "head_of_government"
           ],
           "endDate": "1982-06-30",
-          "id": "seewoosagur-ramgoolam-p1",
+          "id": "seewoosagur-ramgoolam-gbr-p1",
           "ministry": null,
           "portfolio": null,
           "startDate": "1968-03-12",
@@ -708,8 +708,9 @@
           "categories": [
             "regional_leader"
           ],
+          "countryCode": "GBR",
           "endDate": "1968-03-12",
-          "id": "seewoosagur-ramgoolam-p2",
+          "id": "seewoosagur-ramgoolam-gbr-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "1961-09-26",
@@ -726,7 +727,7 @@
           "url": "https://en.wikipedia.org/wiki/Seewoosagur_Ramgoolam"
         }
       ],
-      "summary": "Sir Seewoosagur Ramgoolam (18 September 1900 – 15 December 1985), often referred to as Chacha \"Uncle\" Ramgoolam or SSR, was a Mauritian physician, politician, and statesman. He served as the island's only chief minister and premier and then becoming its first prime minister, and eventually served as governor-general.",
+      "summary": "Sir Seewoosagur Ramgoolam (18 September 1900 – 15 December 1985), often known as SSR or Chacha (\"uncle\"), was a Mauritian physician and statesman who led Mauritius to independence from the United Kingdom. He was the colony's chief minister from 1961 and premier from 1964, the first prime minister of independent Mauritius from 1968 to 1982, and governor-general from 1983 until his death.",
       "wikidataId": "Q2166580"
     },
     {
@@ -1705,7 +1706,7 @@
           "url": "https://www.wikidata.org/wiki/Q98228558"
         }
       ],
-      "summary": "Notary public, Mauritius.",
+      "summary": "",
       "wikidataId": "Q98228558"
     },
     {
@@ -2916,6 +2917,60 @@
       "startDate": "2015-12-06",
       "statusHint": null,
       "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "New Delhi",
+        "coordinates": [
+          77.208888888,
+          28.613888888
+        ],
+        "countryCode": "IND",
+        "region": "Asia"
+      },
+      "endDate": "1983-11-29",
+      "engagements": [],
+      "eventName": "1983 Commonwealth Heads of Government Meeting",
+      "id": "anerood-jugnauth--1983-11-23--IND",
+      "officialId": "anerood-jugnauth",
+      "purpose": "Attended the 1983 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1983_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1983-11-23",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Nassau",
+        "coordinates": [
+          -77.338611111,
+          25.078055555
+        ],
+        "countryCode": "BHS",
+        "region": "Americas"
+      },
+      "endDate": "1985-10-22",
+      "engagements": [],
+      "eventName": "1985 Commonwealth Heads of Government Meeting",
+      "id": "anerood-jugnauth--1985-10-16--BHS",
+      "officialId": "anerood-jugnauth",
+      "purpose": "Attended the 1985 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1985-10-16",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -4152,7 +4207,6 @@
           35.897777777
         ],
         "countryCode": "MLT",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2015-11-29",
@@ -4160,17 +4214,21 @@
         "Signed agreements",
         "Gave a public address"
       ],
-      "eventName": "Commonwealth Heads of Government Meeting (CHOGM)",
-      "id": "anerood-jugnauth--2015-11-26--MLT",
+      "eventName": "2015 Commonwealth Heads of Government Meeting",
+      "id": "anerood-jugnauth--2015-11-27--MLT",
       "officialId": "anerood-jugnauth",
-      "purpose": "Attended Commonwealth Heads of Government Meeting (CHOGM)",
+      "purpose": "Attended the 2015 Commonwealth Heads of Government Meeting",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015_Commonwealth_Heads_of_Government_Meeting"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2015-11-26",
+      "startDate": "2015-11-27",
       "statusHint": null,
       "type": "summit"
     },
@@ -5387,22 +5445,25 @@
           35.897777777
         ],
         "countryCode": "MLT",
-        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2005-11-26",
+      "endDate": "2005-11-27",
       "engagements": [],
-      "eventName": "Commonwealth Heads of Government Meeting (CHOGM)",
-      "id": "navin-ramgoolam--2005-11-26--MLT",
+      "eventName": "2005 Commonwealth Heads of Government Meeting",
+      "id": "navin-ramgoolam--2005-11-25--MLT",
       "officialId": "navin-ramgoolam",
-      "purpose": "Attended Commonwealth Heads of Government Meeting (CHOGM)",
+      "purpose": "Attended the 2005 Commonwealth Heads of Government Meeting",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2005_Commonwealth_Heads_of_Government_Meeting"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2005-11-26",
+      "startDate": "2005-11-25",
       "statusHint": null,
       "type": "summit"
     },
@@ -7439,6 +7500,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "St. John's",
+        "coordinates": [
+          -61.844722222,
+          17.121111111
+        ],
+        "countryCode": "ATG",
+        "region": "Americas"
+      },
+      "endDate": "2026-11-04",
+      "engagements": [],
+      "eventName": "2026 Commonwealth Heads of Government Meeting",
+      "id": "navin-ramgoolam--2026-11-03--ATG",
+      "officialId": "navin-ramgoolam",
+      "purpose": "Attended the 2026 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2026-11-03",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "New Delhi",
         "coordinates": [
           77.209,
@@ -8108,8 +8196,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -8923,8 +9011,8 @@
       "endDate": "1968-05-09",
       "engagements": [],
       "eventName": null,
-      "id": "seewoosagur-ramgoolam--1968-05-08--USA",
-      "officialId": "seewoosagur-ramgoolam",
+      "id": "seewoosagur-ramgoolam-gbr--1968-05-08--USA",
+      "officialId": "seewoosagur-ramgoolam-gbr",
       "purpose": "Informal visit. Afterwards visited Cape Kennedy. Departed U.S. May 10.",
       "sources": [
         {
@@ -8955,8 +9043,8 @@
       "endDate": "1969-09-18",
       "engagements": [],
       "eventName": "Met with President Nixon in New York City while attending a U.N. General Assembly session.",
-      "id": "seewoosagur-ramgoolam--1969-09-18--USA",
-      "officialId": "seewoosagur-ramgoolam",
+      "id": "seewoosagur-ramgoolam-gbr--1969-09-18--USA",
+      "officialId": "seewoosagur-ramgoolam-gbr",
       "purpose": "Met with President Nixon in New York City while attending a U.N. General Assembly session.",
       "sources": [
         {
@@ -8987,8 +9075,8 @@
       "endDate": "1970-10-24",
       "engagements": [],
       "eventName": null,
-      "id": "seewoosagur-ramgoolam--1970-10-24--USA",
-      "officialId": "seewoosagur-ramgoolam",
+      "id": "seewoosagur-ramgoolam-gbr--1970-10-24--USA",
+      "officialId": "seewoosagur-ramgoolam-gbr",
       "purpose": "Attended White House dinner on 25th Anniversary of the U.N.",
       "sources": [
         {
@@ -9019,8 +9107,8 @@
       "endDate": "1971-01-22",
       "engagements": [],
       "eventName": "1971 Commonwealth Heads of Government Meeting",
-      "id": "seewoosagur-ramgoolam--1971-01-14--SGP",
-      "officialId": "seewoosagur-ramgoolam",
+      "id": "seewoosagur-ramgoolam-gbr--1971-01-14--SGP",
+      "officialId": "seewoosagur-ramgoolam-gbr",
       "purpose": "Attended the 1971 Commonwealth Heads of Government Meeting",
       "sources": [
         {
@@ -9046,8 +9134,8 @@
       "endDate": "1973-08-10",
       "engagements": [],
       "eventName": "1973 Commonwealth Heads of Government Meeting",
-      "id": "seewoosagur-ramgoolam--1973-08-02--CAN",
-      "officialId": "seewoosagur-ramgoolam",
+      "id": "seewoosagur-ramgoolam-gbr--1973-08-02--CAN",
+      "officialId": "seewoosagur-ramgoolam-gbr",
       "purpose": "Attended the 1973 Commonwealth Heads of Government Meeting",
       "sources": [
         {
@@ -9073,8 +9161,8 @@
       "endDate": "1975-05-06",
       "engagements": [],
       "eventName": "1975 Commonwealth Heads of Government Meeting",
-      "id": "seewoosagur-ramgoolam--1975-04-29--JAM",
-      "officialId": "seewoosagur-ramgoolam",
+      "id": "seewoosagur-ramgoolam-gbr--1975-04-29--JAM",
+      "officialId": "seewoosagur-ramgoolam-gbr",
       "purpose": "Attended the 1975 Commonwealth Heads of Government Meeting",
       "sources": [
         {
@@ -9101,8 +9189,8 @@
       "endDate": "1975-09-30",
       "engagements": [],
       "eventName": "Private visit while attending U.N. General Assembly session.",
-      "id": "seewoosagur-ramgoolam--1975-09-30--USA",
-      "officialId": "seewoosagur-ramgoolam",
+      "id": "seewoosagur-ramgoolam-gbr--1975-09-30--USA",
+      "officialId": "seewoosagur-ramgoolam-gbr",
       "purpose": "Private visit while attending U.N. General Assembly session.",
       "sources": [
         {
@@ -9132,8 +9220,8 @@
       "endDate": "1977-06-15",
       "engagements": [],
       "eventName": "1977 Commonwealth Heads of Government Meeting",
-      "id": "seewoosagur-ramgoolam--1977-06-08--GBR",
-      "officialId": "seewoosagur-ramgoolam",
+      "id": "seewoosagur-ramgoolam-gbr--1977-06-08--GBR",
+      "officialId": "seewoosagur-ramgoolam-gbr",
       "purpose": "Attended the 1977 Commonwealth Heads of Government Meeting",
       "sources": [
         {
@@ -9159,8 +9247,8 @@
       "endDate": "1979-08-07",
       "engagements": [],
       "eventName": "1979 Commonwealth Heads of Government Meeting",
-      "id": "seewoosagur-ramgoolam--1979-08-01--ZMB",
-      "officialId": "seewoosagur-ramgoolam",
+      "id": "seewoosagur-ramgoolam-gbr--1979-08-01--ZMB",
+      "officialId": "seewoosagur-ramgoolam-gbr",
       "purpose": "Attended the 1979 Commonwealth Heads of Government Meeting",
       "sources": [
         {
@@ -9169,6 +9257,33 @@
         }
       ],
       "startDate": "1979-08-01",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Melbourne",
+        "coordinates": [
+          144.963055555,
+          -37.814166666
+        ],
+        "countryCode": "AUS",
+        "region": "Oceania"
+      },
+      "endDate": "1981-10-07",
+      "engagements": [],
+      "eventName": "1981 Commonwealth Heads of Government Meeting",
+      "id": "seewoosagur-ramgoolam-gbr--1981-09-30--AUS",
+      "officialId": "seewoosagur-ramgoolam-gbr",
+      "purpose": "Attended the 1981 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1981_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1981-09-30",
       "statusHint": null,
       "type": "summit"
     },
@@ -9187,8 +9302,8 @@
       "endDate": "1981-10-16",
       "engagements": [],
       "eventName": null,
-      "id": "seewoosagur-ramgoolam--1981-10-12--USA",
-      "officialId": "seewoosagur-ramgoolam",
+      "id": "seewoosagur-ramgoolam-gbr--1981-10-12--USA",
+      "officialId": "seewoosagur-ramgoolam-gbr",
       "purpose": "Private visit. Met with President Reagan October 16.",
       "sources": [
         {

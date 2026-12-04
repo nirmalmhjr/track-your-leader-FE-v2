@@ -43,7 +43,7 @@
       "fullName": "Salva Kiir Mayardit",
       "id": "salva-kiir-mayardit",
       "party": "Sudan People's Liberation Movement",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Salva_Kiir_Mayardit.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Salva_Kiir_at_the_Kremlin_(2026-10-30)_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -54,7 +54,7 @@
           "id": "salva-kiir-mayardit-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2011-07-09",
+          "startDate": "2005-07-09",
           "title": "President of South Sudan"
         },
         {
@@ -105,6 +105,7 @@
           "categories": [
             "senior_official"
           ],
+          "countryCode": "SDN",
           "endDate": "2011-07-09",
           "id": "salva-kiir-mayardit-p6",
           "ministry": null,
@@ -116,6 +117,7 @@
           "categories": [
             "deputy_leader"
           ],
+          "countryCode": "SDN",
           "endDate": "2011-07-09",
           "id": "salva-kiir-mayardit-p7",
           "ministry": null,
@@ -138,6 +140,7 @@
           "categories": [
             "senior_official"
           ],
+          "countryCode": "SDN",
           "endDate": "2005-08-11",
           "id": "salva-kiir-mayardit-p9",
           "ministry": null,
@@ -182,7 +185,7 @@
           "categories": [
             "deputy_leader"
           ],
-          "endDate": null,
+          "endDate": "2025-11-12",
           "id": "benjamin-bol-mel-p1",
           "ministry": null,
           "portfolio": null,
@@ -215,8 +218,19 @@
           "categories": [
             "deputy_leader"
           ],
-          "endDate": "2025-02-10",
+          "endDate": null,
           "id": "hussein-abdelbagi-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-02-26",
+          "title": "Vice President of South Sudan"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2025-02-10",
+          "id": "hussein-abdelbagi-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "2020-02-23",
@@ -233,7 +247,7 @@
           "url": "https://en.wikipedia.org/wiki/Hussein_Abdelbagi"
         }
       ],
-      "summary": "Hussein Abdelbagi Akol Agany (Arabic: حسين عبد الباقي أكول أجاني) is a South Sudanese politician and current vice president for service cluster in the unity government.",
+      "summary": "Hussein Abdelbagi Akol Agany is a South Sudanese politician and former vice president for service cluster in the unity government.",
       "wikidataId": "Q86281606"
     },
     {
@@ -293,6 +307,7 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "SDN",
           "endDate": null,
           "id": "james-wani-igga-p5",
           "ministry": null,
@@ -312,7 +327,7 @@
           "url": "https://en.wikipedia.org/wiki/James_Wani_Igga"
         }
       ],
-      "summary": "James Wani Igga (born 1949) is a South Sudanese politician who has been the secretary general of the Sudan People's Liberation Movement since 10 February 2025. He has been the second vice president of South Sudan and chair of the unity government's economic cluster from 21 February 2020 until 10 February 2025, and again since 17 November 2025.",
+      "summary": "James Wani Igga (born 1949) is a South Sudanese politician who has been the secretary general of the Sudan People's Liberation Movement since 10 February 2025. He has been the second vice president of South Sudan and chair of the unity government's economic cluster from 21 February 2020 until 10 February 2025, and again from 17 November 2025 until 21 September 2026.",
       "wikidataId": "Q6145116"
     },
     {
@@ -425,7 +440,7 @@
           "url": "https://en.wikipedia.org/wiki/Taban_Deng_Gai"
         }
       ],
-      "summary": "Taban Deng Gai is a South Sudanese politician who has been one of the Vice Presidents of South Sudan in the unity government since February 2020. He served as the First Vice President of South Sudan from 23 July 2016 to February 2020.",
+      "summary": "Taban Deng Gai is a South Sudanese politician who was one of the Vice Presidents of South Sudan in the unity government from February 2020 to September 2026. He served as the First Vice President of South Sudan from 23 July 2016 to February 2020.",
       "wikidataId": "Q7672883"
     },
     {
@@ -570,6 +585,7 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "SDN",
           "endDate": null,
           "id": "agnes-kwaje-lasuba-p4",
           "ministry": null,
@@ -1051,9 +1067,13 @@
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/south-sudan/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Awow_Daniel_Chuang"
         }
       ],
-      "summary": "Politician in South Sudan.",
+      "summary": "Awow Daniel Chuang (also spelled Awou Daniel Chuang) is a South Sudanese engineer and politician who currently serves as a caretaker Minister of Petroleum as of September 2026. He is a member of Sudan People's Liberation Movement (SPLM) and has held senior positions in South Sudan's petroleum and financial sectors.",
       "wikidataId": "Q112686279"
     },
     {
@@ -1148,6 +1168,7 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "SDN",
           "endDate": null,
           "id": "awut-deng-acuil-p8",
           "ministry": null,
@@ -1210,6 +1231,50 @@
       ],
       "summary": "",
       "wikidataId": null
+    },
+    {
+      "aliases": [],
+      "countryCode": "SSD",
+      "fullName": "Barnaba Bak Chol",
+      "id": "barnaba-bak-chol",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dr._Hon_Barnaba_Bak_Chol.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-02-24",
+          "id": "barnaba-bak-chol-p1",
+          "ministry": "Ministry of Finance and Economic Planning",
+          "portfolio": "finance",
+          "startDate": "2025-11-04",
+          "title": "Minister of Finance and Economic Planning"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2024-03-15",
+          "id": "barnaba-bak-chol-p2",
+          "ministry": "Ministry of Finance and Economic Planning",
+          "portfolio": "finance",
+          "startDate": "2023-08-03",
+          "title": "Minister of Finance and Economic Planning"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q130053355"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Barnaba_Bak_Chol"
+        }
+      ],
+      "summary": "Barnaba Bak Chol (born November 18, 1982) is a politician from South Sudan.",
+      "wikidataId": "Q130053355"
     },
     {
       "aliases": [
@@ -1859,7 +1924,7 @@
           "url": "https://en.wikipedia.org/wiki/Elizabeth_Acuei_Yol"
         }
       ],
-      "summary": "Elizabeth Acuei Yol is a South Sudanese politician, appointed as minister of health by President Salva Kiir Mayardit in 2020.",
+      "summary": "Elizabeth Acuei Yol is a South Sudanese politician, appointed as minister of health by President Salva Kiir in 2020.",
       "wikidataId": "Q112686371"
     },
     {
@@ -1903,7 +1968,7 @@
           "url": "https://en.wikipedia.org/wiki/Ezekiel_Lol_Gatkuoth"
         }
       ],
-      "summary": "Ambassador Ezekiel Lol Gatkuoth (2 December 1973) is a South Sudanese diplomat and politician and a former Minister of Petroleum of the Republic of South Sudan, after having been appointed by President Salva Kiir Mayardit on Tuesday 2 August 2016. Ezekiel was a former Southern Sudan Ambassador, and head of Government of South Sudan Mission in United States of America before South Sudan became the 193rd member of the United Nations General Assembly on 9 July 2011.",
+      "summary": "Ambassador Ezekiel Lol Gatkuoth (2 December 1973) is a South Sudanese diplomat and politician and a former Minister of Petroleum of the Republic of South Sudan, after having been appointed by President Salva Kiir on Tuesday 2 August 2016. Ezekiel was a former Southern Sudan Ambassador, and head of Government of South Sudan Mission in United States of America before South Sudan became the 193rd member of the United Nations General Assembly on 9 July 2011.",
       "wikidataId": "Q51959606"
     },
     {
@@ -2238,7 +2303,7 @@
           "url": "https://en.wikipedia.org/wiki/James_Ajongo_Mawut"
         }
       ],
-      "summary": "James Ajongo Mawut (1 January 1961 – 20 April 2018) was the Chief and top General of the South Sudanese Military, the South Sudanese Peoples Defence Force, (SSPDF). He was appointed on 9 May 2017 and took-over the office on 10 May 2017 after he was sworn in by the President Salva Kiir Mayardit in the presidential palace.",
+      "summary": "James Ajongo Mawut (1 January 1961 – 20 April 2018) was the Chief of Defense Forces of the South Sudanese Peoples Defence Force (SSPDF). He was appointed on 9 May 2017 and took-over the office on 10 May 2017 after he was sworn in by President Salva Kiir in the presidential palace.",
       "wikidataId": "Q29931027"
     },
     {
@@ -2350,6 +2415,50 @@
       ],
       "summary": "Politician in South Sudan.",
       "wikidataId": "Q112525649"
+    },
+    {
+      "aliases": [],
+      "countryCode": "SSD",
+      "fullName": "James Pitia Morgan",
+      "id": "james-pitia-morgan",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "james-pitia-morgan-p1",
+          "ministry": "Ministry of Foreign Affairs and International Cooperation",
+          "portfolio": "foreign_affairs",
+          "startDate": "2026-04-29",
+          "title": "Minister of Foreign Affairs and International Cooperation"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2024-04-25",
+          "id": "james-pitia-morgan-p2",
+          "ministry": "Ministry of Foreign Affairs and International Cooperation",
+          "portfolio": "foreign_affairs",
+          "startDate": "2023-08-31",
+          "title": "Minister of Foreign Affairs and International Cooperation"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q124610490"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/James_Pitia_Morgan"
+        }
+      ],
+      "summary": "James Pitia Morgan is a South Sudanese politician and diplomat who served as the Minister of Foreign Affairs and International Cooperation of South Sudan from 31 August 2023 until 25 April 2024, when he was appointed by President Salva Kiir as envoy to the African Great Lakes countries. He previously served as Ambassador to Ethiopia and Permanent Representative to the African Union.",
+      "wikidataId": "Q124610490"
     },
     {
       "aliases": [
@@ -2688,6 +2797,7 @@
           "categories": [
             "junior_minister"
           ],
+          "countryCode": "SDN",
           "endDate": null,
           "id": "john-luk-jok-p7",
           "ministry": null,
@@ -2844,7 +2954,7 @@
           "url": "https://en.wikipedia.org/wiki/Josephine_Joseph_Lagu"
         }
       ],
-      "summary": "Josephine Joseph Lagu (born in November 1953) is a South Sudanese politician. She is the eldest daughter of Joseph Lagu.",
+      "summary": "Josephine Joseph Lagu (born November 1953) is a South Sudanese politician. She is the eldest daughter of Joseph Lagu.",
       "wikidataId": "Q112685733"
     },
     {
@@ -2933,6 +3043,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "SDN",
           "endDate": "2010-06-16",
           "id": "kosti-manibe-p2",
           "ministry": "Ministry of Cabinet Affairs",
@@ -2944,6 +3055,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "SDN",
           "endDate": "2008-09-14",
           "id": "kosti-manibe-p3",
           "ministry": "Ministry of Investment",
@@ -2955,6 +3067,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "SDN",
           "endDate": "2007-12-26",
           "id": "kosti-manibe-p4",
           "ministry": "Ministry of Humanitarian Affairs",
@@ -2984,8 +3097,19 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2013-01-01",
           "id": "kosti-manubi-p1",
+          "ministry": "Ministry of Finance and Economic Planning",
+          "portfolio": "finance",
+          "startDate": "2011-08-01",
+          "title": "Minister of Finance and Economic Planning"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "kosti-manubi-p2",
           "ministry": "Ministry of Cabinet Affairs",
           "portfolio": null,
           "startDate": null,
@@ -3047,7 +3171,7 @@
           "url": "https://en.wikipedia.org/wiki/Kuel_Aguer"
         }
       ],
-      "summary": "Kuel Aguer Kuel (born 1 January 1958) is a South Sudanese politician who was born to a cattle—keeping and farming family in Ariath Village of Aweil North County. He also served as the caretaker governor of Northern Bahr el Ghazal in 2013.",
+      "summary": "Kuel Aguer Kuel (born 1st of January 1958) is a South Sudanese politician who was born to a cattle—keeping and farming family in Ariath Village of Aweil North County. He also served as the caretaker governor of Northern Bahr el Ghazal in 2013.",
       "wikidataId": "Q112686376"
     },
     {
@@ -3351,6 +3475,7 @@
           "categories": [
             "junior_minister"
           ],
+          "countryCode": "SDN",
           "endDate": null,
           "id": "marial-awou-p3",
           "ministry": null,
@@ -3581,6 +3706,7 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "SDN",
           "endDate": "2011-07-10",
           "id": "mayiik-ayii-deng-p5",
           "ministry": null,
@@ -3775,6 +3901,41 @@
       "wikidataId": "Q6833900"
     },
     {
+      "aliases": [
+        "Simaya Kumba"
+      ],
+      "countryCode": "SSD",
+      "fullName": "Monday Simaya Kumba",
+      "id": "monday-simaya-kumba",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Monday_Semaya_Kumba_Foreign_Minister_for_South_Sudan_in_2025_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-04-29",
+          "id": "monday-simaya-kumba-p1",
+          "ministry": "Ministry of Foreign Affairs and International Cooperation",
+          "portfolio": "foreign_affairs",
+          "startDate": "2025-04-10",
+          "title": "Minister of Foreign Affairs and International Cooperation"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q136298563"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Monday_Semaya_Kumba"
+        }
+      ],
+      "summary": "Monday Semaya Kumba is a South Sudanese politician. He was appointed Minister of Foreign Affairs and International Cooperation in April 2025, having succeeded Ramadan Mohamed Abdallah Goc.",
+      "wikidataId": "Q136298563"
+    },
+    {
       "aliases": [],
       "countryCode": "SSD",
       "fullName": "Morris Yel Akol",
@@ -3905,6 +4066,7 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "SDN",
           "endDate": "2011-07-10",
           "id": "nadia-arop-dudi-p3",
           "ministry": null,
@@ -4066,6 +4228,7 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "SDN",
           "endDate": null,
           "id": "nhial-deng-nhial-p7",
           "ministry": null,
@@ -4190,6 +4353,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "SDN",
           "endDate": "2008-09-14",
           "id": "pagan-amum-p3",
           "ministry": "Ministry of Cabinet Affairs",
@@ -4349,6 +4513,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "SDN",
           "endDate": "2011-12-27",
           "id": "peter-adwok-nyaba-p3",
           "ministry": "Ministry of Higher Education and Scientific Research",
@@ -4501,7 +4666,7 @@
           "url": "https://en.wikipedia.org/wiki/Peter_Mayen"
         }
       ],
-      "summary": "Peter Mayen Majongdit, commonly referred to as Peter Mayen, is a South Sudanese politician and the former minister of Humanitarian Affairs and Disaster Management between March 2020 and November 2022. President of South Sudan, Salva Kiir Mayardit fired him on the 16th of November 2022 amid rising hunger across the country's flood and conflict-affected areas.",
+      "summary": "Peter Mayen Majongdit, commonly referred to as Peter Mayen, is a South Sudanese politician and the former minister of Humanitarian Affairs and Disaster Management between March 2020 and November 2022. President of South Sudan, Salva Kiir fired him on the 16th of November 2022 amid rising hunger across the country's flood and conflict-affected areas.",
       "wikidataId": "Q112686617"
     },
     {
@@ -4550,6 +4715,39 @@
       ],
       "summary": "Puot Kang Chol (born 1 January 1985) is a South Sudanese politician who has served as the minister of petroleum in the Revitalized Transitional Government of National Unity (R-TGoNU) since 2021. He is a member of the Sudan People's Liberation Movement-in-Opposition (SPLM-IO).",
       "wikidataId": "Q112686280"
+    },
+    {
+      "aliases": [],
+      "countryCode": "SSD",
+      "fullName": "Ramadan Mohamed Abdallah Goc",
+      "id": "ramadan-mohamed-abdallah-goc",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2025-04-10",
+          "id": "ramadan-mohamed-abdallah-goc-p1",
+          "ministry": "Ministry of Foreign Affairs and International Cooperation",
+          "portfolio": "foreign_affairs",
+          "startDate": "2024-04-26",
+          "title": "Minister of Foreign Affairs and International Cooperation"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q137575224"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ramadan_Mohamed_Abdallah_Goc"
+        }
+      ],
+      "summary": "Ramadan Mohamed Abdallah Goc is a South Sudanese politician and diplomat who served as the Minister of Foreign Affairs and International Cooperation from April 26, 2024, until April 10, 2025. Before his appointment as foreign minister, he held senior diplomatic roles within the ministry and represented South Sudan in regional and international engagements.",
+      "wikidataId": "Q137575224"
     },
     {
       "aliases": [
@@ -4706,6 +4904,7 @@
           "categories": [
             "senior_official"
           ],
+          "countryCode": "SDN",
           "endDate": "2011-07-09",
           "id": "riek-machar-p5",
           "ministry": null,
@@ -4740,6 +4939,7 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "SDN",
           "endDate": null,
           "id": "riek-machar-p8",
           "ministry": null,
@@ -4759,7 +4959,7 @@
           "url": "https://en.wikipedia.org/wiki/Riek_Machar"
         }
       ],
-      "summary": "Riek Machar Teny Dhurgon (born 26 November 1952) is a South Sudanese politician who has served as the vice president of South Sudan on several occasions, most recently as the first vice president, since 2020. A member of the Nuer ethnic group, Machar earned degrees in engineering from Khartoum University and the University of Bradford.",
+      "summary": "Riek Machar Teny Dhurgon (born 26 November 1952) is a South Sudanese politician who served as the vice president of South Sudan on two occasions, first for a short time in 2016, and from 2020 to 2026. A member of the Nuer ethnic group, Machar earned degrees in engineering from Khartoum University and the University of Bradford.",
       "wikidataId": "Q444994"
     },
     {
@@ -5042,6 +5242,7 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "SDN",
           "endDate": "2011-07-10",
           "id": "wek-mamer-kuol-p2",
           "ministry": null,
@@ -7882,8 +8083,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -10313,8 +10514,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -10582,8 +10783,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -10954,6 +11155,34 @@
       "startDate": "2025-10-25",
       "statusHint": null,
       "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Moscow",
+        "coordinates": [
+          37.6175,
+          55.750555555
+        ],
+        "countryCode": "RUS",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2026-10-30",
+      "engagements": [],
+      "eventName": "Meeting with President of South Sudan Salva Kiir",
+      "id": "salva-kiir-mayardit--2026-10-30--RUS",
+      "officialId": "salva-kiir-mayardit",
+      "purpose": "Meeting with President of South Sudan Salva Kiir",
+      "sources": [
+        {
+          "label": "Kremlin (CC BY 4.0)",
+          "url": "http://en.kremlin.ru/events/president/news/81126"
+        }
+      ],
+      "startDate": "2026-10-30",
+      "statusHint": null,
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",

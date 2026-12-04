@@ -88,7 +88,7 @@
           "url": "https://en.wikipedia.org/wiki/Godfrey_Binaisa"
         }
       ],
-      "summary": "removed duplicate links Godfrey Lukongwa Binaisa QC (30 May 1920 – 5 August 2010) was a Ugandan lawyer and politician who served as the fifth president of Uganda from 20th June 1979 to 12th May 1980. He came to power following the overthrow of Idi Amin and the Uganda National Liberation Front (UNLF) transition period.",
+      "summary": "Godfrey Lukongwa Binaisa QC (30 May 1920 – 5 August 2010) was a Ugandan lawyer and politician who served as the fifth president of Uganda from 20th June 1979 to 12th May 1980. He came to power following the overthrow of Idi Amin and the Uganda National Liberation Front (UNLF) transition period.",
       "wikidataId": "Q433057"
     },
     {
@@ -124,7 +124,7 @@
           "url": "https://en.wikipedia.org/wiki/Idi_Amin"
         }
       ],
-      "summary": "Awon'go Idi Amin Dada Oumee (30 May 1928 – 16 August 2003) was a Ugandan military officer and dictator who served as the third president of Uganda from 1971 until his overthrow in 1979. He gained power after the 1971 Ugandan coup d'état.",
+      "summary": "Awon'go Idi Amin Dada Oumee (30 May 1928 – 16 August 2003) was a Ugandan military officer and dictator who served as the third president of Uganda from 1971 until his overthrow in 1979. He gained power after the 1971 Ugandan coup d'état and subsequently ruled the country under a regime characterized by rampant human rights abuses, economic mismanagement and corruption.",
       "wikidataId": "Q48231"
     },
     {
@@ -452,6 +452,7 @@
         "Saabalwaanyi",
         "Taata Muhoozi",
         "Taata Natasha",
+        "Tibuhaburwa",
         "Y2K",
         "Yoweri",
         "Yoweri Kaguta Museveni Tibuhaburwa",
@@ -485,7 +486,7 @@
           "url": "https://en.wikipedia.org/wiki/Yoweri_Museveni"
         }
       ],
-      "summary": "Yoweri Kaguta Museveni Tibuhaburwa (born 15 September 1944) is a Ugandan politician and former rebel leader who has served as the president of Uganda since 1986. Museveni has long been widely considered to be a dictator, with political parties being effectively banned from 1986 to 2005, and the use of political repression, lawfare and ballot stuffings to maintain power since the 2005 Ugandan multi-party referendum.",
+      "summary": "Yoweri Kaguta Museveni Tibuhaburwa (born 15 September 1944) is a Ugandan politician and former rebel leader who has served as the president of the republic of Uganda since 1986. Museveni has long been widely considered to be a dictator, with political parties being effectively banned from 1986 to 2005, and the use of political repression, lawfare and ballot stuffings to maintain power since the 2005 Ugandan multi-party referendum.",
       "wikidataId": "Q57274"
     },
     {
@@ -896,7 +897,7 @@
           "url": "https://en.wikipedia.org/wiki/Edward_Ssekandi"
         }
       ],
-      "summary": "Edward Kiwanuka Ssekandi (born 19 January 1943) is a Ugandan lawyer and politician who has served as the 8th Vice President of Uganda until 2021. He was a member of the Parliament of Uganda from 1996 to 2021, and Speaker from 2001 to 2011.",
+      "summary": "Edward Kiwanuka Ssekandi (born 19 January 1943) is a Ugandan lawyer and politician who served as the 8th Vice President of Uganda until 2021. He was a member of the Parliament of Uganda from 1996 to 2021, and Speaker from 2001 to 2011.",
       "wikidataId": "Q5345394"
     },
     {
@@ -910,7 +911,7 @@
       "fullName": "Gilbert Bukenya",
       "id": "gilbert-bukenya",
       "party": "National Resistance Movement",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dr._Gilbert_Balibaseka_Bukenya_(cropped).jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bukenya_Balibaseka_Gilbert.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -1486,6 +1487,7 @@
     },
     {
       "aliases": [
+        "Dr. Jane Ruth Aceng Ocero",
         "Jane Ocero",
         "Jane Ruth Aceng",
         "Jane Ruth Aceng Ocero"
@@ -1906,7 +1908,7 @@
           "url": "https://en.wikipedia.org/wiki/Chris_Baryomunsi"
         }
       ],
-      "summary": "Chris Baryomunsi (born 9 December 1969) is a Ugandan physician, public health specialist, demographer, and politician. He is the former Minister for ICT and National Guidance in the Cabinet of Uganda.",
+      "summary": "Chris Baryomunsi (born 9 December 1969) is a Ugandan physician, public health specialist, demographer, and politician who currently serves as the Minister of Health in the Cabinet of Uganda, a portfolio he was sworn into in June 2026. He is the former Minister for ICT and National Guidance.",
       "wikidataId": "Q16875907"
     },
     {
@@ -2083,14 +2085,14 @@
         "Elizabeth Bagaya",
         "Elizabeth Bagaya of Toro",
         "Elizabeth Christobel Edith Bagaya",
-        "Princess Elizabeth Christobel Edith Bagaaya Akiiki of Tooro",
+        "Princess Elizabeth Christobel Edith Bagaaya Akiiki of",
         "Princess Elizabeth of Tooro"
       ],
       "countryCode": "UGA",
       "fullName": "Elizabeth Nyabongo",
       "id": "elizabeth-nyabongo",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Aankomst_van_de_Koning_van_Oeganda_en_dochter_op_Centraal_Station%2C_de_Koning_en_%2C_Bestanddeelnr_910-6247_(cropped).jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Elizabeth_Rukidi_Nyabongo_Princess_Elizabeth_of_Toro.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -2595,7 +2597,7 @@
           "url": "https://en.wikipedia.org/wiki/Henry_Oryem_Okello"
         }
       ],
-      "summary": "Henry Oryem Okello (born 21 January 1960) is a Ugandan lawyer and politician. He is the former State Minister for Foreign Affairs (International Affairs),a position appointed to him in 2004 until the formation of cabinet 2026-2031 of May 2026.",
+      "summary": "Henry Oryem Okello (born 21 January 1960) is a Ugandan lawyer and politician. He is the former State Minister for Foreign Affairs (International Affairs), a position appointed to him in 2004 until the formation of cabinet 2026-2031 of May 2026.",
       "wikidataId": "Q3784984"
     },
     {
@@ -3219,7 +3221,7 @@
       "fullName": "Kamuntu Ephraim",
       "id": "kamuntu-ephraim",
       "party": "National Resistance Movement",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Tourism_Minister%2C_Uganda%2C_Prof._Ephraim_Kamuntu_and_the_Honorary_Consul_General_of_Uganda%2C_Shri_Madhusudan_Agarwal_meeting_the_Minister_of_State_for_Culture_and_Tourism_(Independent_Charge)%2C_Dr._Mahesh_Sharma.jpg?width=160",
+      "photoUrl": null,
       "positions": [
         {
           "categories": [
@@ -3697,7 +3699,7 @@
           "url": "https://en.wikipedia.org/wiki/Justine_Lumumba_Kasule"
         }
       ],
-      "summary": "Justine Lumumba Kasule (born 22 November 1972) is a Ugandan educator and politician serving as the chief whip in the cabinet of Uganda, since 26 May 2026. Before that, she was the Minister for General Duties in the Office of the Prime Minister between 2021-2026 and the Secretary General of the National Resistance Movement, the ruling political party in Uganda.",
+      "summary": "Justine Lumumba Kasule (born 22 November 1972) is a Ugandan educator and politician serving as the Minister of ICT and National Guidance in the Cabinet of Uganda, since 26 May 2026. Before that, she was the Minister for General Duties in the Office of the Prime Minister between 2021-2026 and the Secretary General of the National Resistance Movement, the ruling political party in Uganda.",
       "wikidataId": "Q6318370"
     },
     {
@@ -3755,7 +3757,7 @@
           "url": "https://en.wikipedia.org/wiki/Norbert_Mao"
         }
       ],
-      "summary": "Norbert Mao is a Ugandan political activist and lawyer. He has been the president of the Democratic Party since 2010, three time presidential candidate and served as the Local Council 5 chairman for Gulu District.",
+      "summary": "Norbert Mao is a Ugandan politician and lawyer. He has been the president of the Democratic Party since 2010, three time presidential candidate and served as the Local Council 5 chairman for Gulu District.",
       "wikidataId": "Q4280983"
     },
     {
@@ -4791,10 +4793,23 @@
         },
         {
           "categories": [
+            "minister"
+          ],
+          "countryCode": "DEU",
+          "endDate": null,
+          "id": "peter-nyombi-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "German Minister of State",
+          "undated": true
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": null,
-          "id": "peter-nyombi-p2",
+          "id": "peter-nyombi-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -5597,7 +5612,7 @@
       "fullName": "David Muhoozi",
       "id": "david-muhoozi",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/David_Muhoozi.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Muhoozi_R._David.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -6496,7 +6511,7 @@
           "url": "https://en.wikipedia.org/wiki/Amama_Mbabazi"
         }
       ],
-      "summary": "John Patrick Amama Mbabazi, SC (simply known as Amama Mbabazi, born 16 January 1949) is a Ugandan politician who served as the ninth Prime Minister of Uganda from 24 May 2011 to 19 September 2014. He played an instrumental role in Uganda's protracted liberation struggle from several tyrannical governments (1972-1986) and is a founding member of the National Resistance Movement, the ruling political party in Uganda.",
+      "summary": "John Patrick Amama Mbabazi, SC (simply known as Amama Mbabazi, born 16 January 1949) is a Ugandan politician who served as the ninth Prime Minister of Uganda from 24th May, 2011 to 19th September, 2014. He played an instrumental role in Uganda's protracted liberation struggle from several tyrannical governments (1972–1986) and is a founding member of the National Resistance Movement, the ruling political party in Uganda.",
       "wikidataId": "Q57873"
     },
     {
@@ -7177,7 +7192,7 @@
           "url": "https://en.wikipedia.org/wiki/Joyce_Moriku"
         }
       ],
-      "summary": "Joyce Moriku also known as Joyce Kaducu (born 21 April 1969), is a Ugandan pediatrician, academic and politician. In the 2021–26 cabinet, she is State Minister for Primary education, having succeeded Rosemary Seninde.",
+      "summary": "Joyce Moriku also known as Joyce Kaducu (born 21 April 1969), is a Ugandan pediatrician, academic and politician who served as the State minister for Primary Education in the 2021–26 cabinet, having succeeded Rosemary Seninde. Previously she was the Minister of State for Primary Health Care in the Ugandan Cabinet.",
       "wikidataId": "Q24572655"
     },
     {
@@ -7489,7 +7504,7 @@
       "fullName": "Mayanja Sam",
       "id": "mayanja-sam",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sam_Mayanja.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -7599,7 +7614,7 @@
           "url": "https://en.wikipedia.org/wiki/Grace_Mary_Mugasa"
         }
       ],
-      "summary": "Grace Mary Mugasa is a Ugandan politician who currently serves as the Minister of State, Office of the Prime Minister (in Charge of Bunyoro Affairs. She was appointed on 26 May 2026, by the President Yoweri Kaguta Museveni, assuming office on 8 June 2026.",
+      "summary": "Grace Mary Mugasa is a Ugandan politician who is the Minister of State, Office of the Prime Minister (in Charge of Bunyoro Affairs. She was appointed on 26 May 2026, by the President Yoweri Kaguta Museveni, assuming office on 8 June 2026.",
       "wikidataId": "Q111180875"
     },
     {
@@ -7609,7 +7624,7 @@
       ],
       "countryCode": "UGA",
       "fullName": "Musa Ecweru",
-      "id": "musa-ecweru",
+      "id": "musa-ecweru-fra",
       "party": "National Resistance Movement",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ecweru_Musa_Francis.jpg?width=160",
       "positions": [
@@ -7618,7 +7633,7 @@
             "legislator"
           ],
           "endDate": null,
-          "id": "musa-ecweru-p1",
+          "id": "musa-ecweru-fra-p1",
           "ministry": null,
           "portfolio": null,
           "startDate": "2011-01-01",
@@ -7629,7 +7644,7 @@
             "junior_minister"
           ],
           "endDate": "2009-02-16",
-          "id": "musa-ecweru-p2",
+          "id": "musa-ecweru-fra-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "2006-06-01",
@@ -7639,8 +7654,9 @@
           "categories": [
             "senior_official"
           ],
+          "countryCode": "FRA",
           "endDate": "2004-01-01",
-          "id": "musa-ecweru-p3",
+          "id": "musa-ecweru-fra-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "1993-01-01",
@@ -7651,7 +7667,7 @@
             "junior_minister"
           ],
           "endDate": null,
-          "id": "musa-ecweru-p4",
+          "id": "musa-ecweru-fra-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -7669,7 +7685,7 @@
           "url": "https://en.wikipedia.org/wiki/Musa_Ecweru"
         }
       ],
-      "summary": "Musa Francis Ecweru (born 25 November 1964), is an accountant and politician in Uganda. He is the immediate past Minister of State for Works and Transport (Works), in the Ugandan Cabinet (2021–2026).",
+      "summary": "Musa Francis Ecweru (born 25 November 1964) is an accountant and politician in Uganda. He served as a state minister for works in the Ministry of Works and Transport in the Ugandan Cabinet (2021–2026).",
       "wikidataId": "Q6939908"
     },
     {
@@ -7954,7 +7970,7 @@
           "url": "https://en.wikipedia.org/wiki/Bright_Rwamirama"
         }
       ],
-      "summary": "Bright Kanyontore Rwamirama (born 16 December 1954) is a Ugandan politician, Member of Parliament and retired army officer. He is the Minister of State for Animal Industry in the Ugandan cabinet.",
+      "summary": "Bright Kanyontore Rwamirama (born 16th December, 1954) is a Ugandan politician, Member of Parliament and retired army officer. He is the Minister of State for Animal Industry in the Ugandan cabinet.",
       "wikidataId": "Q16186459"
     },
     {
@@ -8176,6 +8192,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Nassau",
+        "coordinates": [
+          -77.338611111,
+          25.078055555
+        ],
+        "countryCode": "BHS",
+        "region": "Americas"
+      },
+      "endDate": "1985-10-22",
+      "engagements": [],
+      "eventName": "1985 Commonwealth Heads of Government Meeting",
+      "id": "abraham-waligo--1985-10-16--BHS",
+      "officialId": "abraham-waligo",
+      "purpose": "Attended the 1985 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1985-10-16",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Washington",
         "coordinates": [
           -77.0369,
@@ -8344,6 +8387,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Valletta",
+        "coordinates": [
+          14.5125,
+          35.897777777
+        ],
+        "countryCode": "MLT",
+        "region": "Europe"
+      },
+      "endDate": "2015-11-29",
+      "engagements": [],
+      "eventName": "2015 Commonwealth Heads of Government Meeting",
+      "id": "edward-ssekandi--2015-11-27--MLT",
+      "officialId": "edward-ssekandi",
+      "purpose": "Attended the 2015 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2015-11-27",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Lusaka",
         "coordinates": [
           28.283333333,
@@ -8448,6 +8518,33 @@
       "startDate": "2023-09-21",
       "statusHint": null,
       "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Apia",
+        "coordinates": [
+          -171.833333333,
+          -13.833333333
+        ],
+        "countryCode": "WSM",
+        "region": "Oceania"
+      },
+      "endDate": "2024-10-26",
+      "engagements": [],
+      "eventName": "2024 Commonwealth Heads of Government Meeting",
+      "id": "jessica-alupo--2024-10-25--WSM",
+      "officialId": "jessica-alupo",
+      "purpose": "Attended the 2024 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2024-10-25",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -8676,6 +8773,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "New Delhi",
+        "coordinates": [
+          77.208888888,
+          28.613888888
+        ],
+        "countryCode": "IND",
+        "region": "Asia"
+      },
+      "endDate": "1983-11-29",
+      "engagements": [],
+      "eventName": "1983 Commonwealth Heads of Government Meeting",
+      "id": "milton-obote--1983-11-23--IND",
+      "officialId": "milton-obote",
+      "purpose": "Attended the 1983 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1983_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1983-11-23",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Vatican City",
         "coordinates": [
           12.453,
@@ -8727,6 +8851,60 @@
       "startDate": "2024-09-24",
       "statusHint": null,
       "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "St. John's",
+        "coordinates": [
+          -61.844722222,
+          17.121111111
+        ],
+        "countryCode": "ATG",
+        "region": "Americas"
+      },
+      "endDate": "2026-11-04",
+      "engagements": [],
+      "eventName": "2026 Commonwealth Heads of Government Meeting",
+      "id": "nabbanja-robinah--2026-11-03--ATG",
+      "officialId": "nabbanja-robinah",
+      "purpose": "Attended the 2026 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2026-11-03",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Melbourne",
+        "coordinates": [
+          144.963055555,
+          -37.814166666
+        ],
+        "countryCode": "AUS",
+        "region": "Oceania"
+      },
+      "endDate": "1981-10-07",
+      "engagements": [],
+      "eventName": "1981 Commonwealth Heads of Government Meeting",
+      "id": "otema-allimadi--1981-09-30--AUS",
+      "officialId": "otema-allimadi",
+      "purpose": "Attended the 1981 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1981_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1981-09-30",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -13717,13 +13895,13 @@
         "countryCode": "BLR",
         "region": "Europe"
       },
-      "endDate": "2000-04-03",
+      "endDate": "2000-04-02",
       "engagements": [
-        "Met President Alyaksandr Lukashenka",
-        "Met with President Alexander Lukashenko to establish diplomatic ties and trade cooperation."
+        "Met with President Alexander Lukashenko to establish diplomatic ties and trade cooperation.",
+        "Met President Alyaksandr Lukashenka"
       ],
       "eventName": null,
-      "id": "yoweri-museveni--2000-04-01--BLR",
+      "id": "yoweri-museveni--2000-04-02--BLR",
       "officialId": "yoweri-museveni",
       "purpose": "Official state visit.",
       "sources": [
@@ -13736,9 +13914,9 @@
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2000-04-01",
+      "startDate": "2000-04-02",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
@@ -15471,8 +15649,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -16310,6 +16488,36 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Tripoli",
+        "coordinates": [
+          13.1875,
+          32.8875
+        ],
+        "countryCode": "LBY",
+        "precision": "country",
+        "region": "Africa"
+      },
+      "endDate": "2004-05-21",
+      "engagements": [
+        "Met with Libyan leader Muammar Gaddafi and presented him with Uganda's highest military decoration, the Order of Katonga, in recognition of his support for the National Resistance…"
+      ],
+      "eventName": null,
+      "id": "yoweri-museveni--2004-05-20--LBY",
+      "officialId": "yoweri-museveni",
+      "purpose": "Official visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Yoweri_Museveni"
+        }
+      ],
+      "startDate": "2004-05-20",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Beijing",
         "coordinates": [
           116.4074,
@@ -16985,22 +17193,25 @@
           35.897777777
         ],
         "countryCode": "MLT",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2005-11-27",
       "engagements": [],
-      "eventName": "Commonwealth Heads of Government Meeting (CHOGM)",
-      "id": "yoweri-museveni--2005-11-24--MLT",
+      "eventName": "2005 Commonwealth Heads of Government Meeting",
+      "id": "yoweri-museveni--2005-11-25--MLT",
       "officialId": "yoweri-museveni",
-      "purpose": "Attended Commonwealth Heads of Government Meeting (CHOGM)",
+      "purpose": "Attended the 2005 Commonwealth Heads of Government Meeting",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2005_Commonwealth_Heads_of_Government_Meeting"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2005-11-24",
+      "startDate": "2005-11-25",
       "statusHint": null,
       "type": "summit"
     },
@@ -19093,8 +19304,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -21179,8 +21390,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -21302,8 +21513,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -22931,8 +23142,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -22961,8 +23172,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -23315,8 +23526,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",

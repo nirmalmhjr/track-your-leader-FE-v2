@@ -112,7 +112,7 @@
       "fullName": "Mohamed al-Menfi",
       "id": "mohamed-al-menfi",
       "party": "independent politician",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mohamed_al-Menfi_(2023-07-23)_(cropped).jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mohamed_al-Menfi_Moscow_2026.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -1666,11 +1666,12 @@
         "Abdulhamid Dbeibah",
         "Abdulhamid Dbeibeh",
         "Abdulhamid Mohammed Al-Dabaiba",
+        "Abdulhamid Mohammed Dabiba",
         "Abdulhamid Mohammed Dbeibah",
         "Mohammed Dbaiba"
       ],
       "countryCode": "LBY",
-      "fullName": "Abd al-Hamid Dbeibeh",
+      "fullName": "Abd al-Hamid Al-Dabiba",
       "id": "abd-al-hamid-dbeibeh",
       "party": "independent politician",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Visit_of_Abdul_Hamid_Dbeibah%2C_Prime_Minister_of_the_Government_of_National_Unity_of_Libya%2C_to_the_European_Commission_04_(cropped).jpg?width=160",
@@ -1708,7 +1709,7 @@
           "url": "https://en.wikipedia.org/wiki/Abdul_Hamid_Dbeibeh"
         }
       ],
-      "summary": "Abdul Hamid Muhammad Abdul Rahman al-Dbeibeh is a Libyan politician and businessman who is the prime minister of Libya under the internationally recognised Government of National Unity (GNU) in Tripoli. Dbeibeh was appointed on 15 February 2021 through the Libyan Political Dialogue Forum (LPDF), and he was expected to hold the office until elections on 24 December 2021, which were later indefinitely postponed.",
+      "summary": "Abdul Hamid Muhammad Abdul Rahman al-Dbeibeh is a Libyan politician and businessman who is the prime minister of Libya under the internationally recognised Government of National Unity (GNU) in Tripoli. Dabiba was appointed on 15 February 2021 through the Libyan Political Dialogue Forum (LPDF), and he was expected to hold the office until elections on 24 December 2021, which were later indefinitely postponed.",
       "wikidataId": "Q105319569"
     },
     {
@@ -4807,7 +4808,7 @@
       "fullName": "Hasan as-Senussi",
       "id": "hasan-as-senussi",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/CP_Hassan_Reda.jpg?width=160",
+      "photoUrl": null,
       "positions": [
         {
           "categories": [
@@ -4825,14 +4826,10 @@
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/1965_Arab_League_summit"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Hasan_as-Senussi"
         }
       ],
-      "summary": "Sayyid Hasan ar-Rida al-Mahdi as-Senussi (August 1928 – 28 April 1992) was the Crown Prince of the Kingdom of Libya from 1956 to 1969, when the Libyan coup d'état resulted in the monarchy being abolished.",
-      "wikidataId": "Q948350"
+      "summary": "",
+      "wikidataId": null
     },
     {
       "aliases": [],
@@ -5223,8 +5220,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -5705,6 +5702,60 @@
       "type": "diplomatic_visit"
     },
     {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Antalya",
+        "coordinates": [
+          30.69556,
+          36.90812
+        ],
+        "countryCode": "TUR",
+        "region": "Asia"
+      },
+      "endDate": "2026-11-12",
+      "engagements": [],
+      "eventName": null,
+      "id": "abd-al-hamid-dbeibeh--2026-11-11--TUR",
+      "officialId": "abd-al-hamid-dbeibeh",
+      "purpose": "Met with President Recep Tayyip Erdoğan, attended the 31st United Nations Climate Change Conference and held bilateral meetings with Somali…",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abdul_Hamid_Dbeibeh"
+        }
+      ],
+      "startDate": "2026-11-11",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Cairo",
+        "coordinates": [
+          31.235833333,
+          30.044444444
+        ],
+        "countryCode": "EGY",
+        "region": "Africa"
+      },
+      "endDate": "2026-11-18",
+      "engagements": [],
+      "eventName": null,
+      "id": "abd-al-hamid-dbeibeh--2026-11-18--EGY",
+      "officialId": "abd-al-hamid-dbeibeh",
+      "purpose": "Met with President Abdel Fattah el-Sisi and Prime Minister Mostafa Madbouly.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abdul_Hamid_Dbeibeh"
+        }
+      ],
+      "startDate": "2026-11-18",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
       "datePrecision": "year",
       "destination": {
         "city": "Mexico City",
@@ -6054,8 +6105,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -6870,8 +6921,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -7375,8 +7426,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -7433,8 +7484,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -8177,8 +8228,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -9694,8 +9745,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -9831,7 +9882,7 @@
       "eventName": "Turkey-Africa Partnership Summit",
       "id": "mohamed-al-menfi--2021-12-17--TUR",
       "officialId": "mohamed-al-menfi",
-      "purpose": "Attended Turkey-Africa Partnership Summit",
+      "purpose": "Attended the third Turkey–Africa Partnership Summit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -10342,8 +10393,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -10789,8 +10840,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -11429,8 +11480,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -12097,7 +12148,34 @@
       "type": "conference"
     },
     {
-      "datePrecision": "month",
+      "datePrecision": "day",
+      "destination": {
+        "city": "New Alamein",
+        "coordinates": [
+          28.9056,
+          30.856
+        ],
+        "countryCode": "EGY",
+        "region": "Africa"
+      },
+      "endDate": "2026-10-04",
+      "engagements": [],
+      "eventName": null,
+      "id": "mohamed-al-menfi--2026-10-02--EGY",
+      "officialId": "mohamed-al-menfi",
+      "purpose": "Met with President Abdel Fattah el-Sisi and Foreign Minister Badr Abdelatty and attended the First African Business Forum and the African C…",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Mohamed_al-Menfi"
+        }
+      ],
+      "startDate": "2026-10-02",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
       "destination": {
         "city": "Moscow",
         "coordinates": [
@@ -12107,20 +12185,20 @@
         "countryCode": "RUS",
         "region": "Europe"
       },
-      "endDate": "2026-10-31",
+      "endDate": "2026-10-29",
       "engagements": [],
       "eventName": null,
-      "id": "mohamed-al-menfi--2026-10-01--RUS",
+      "id": "mohamed-al-menfi--2026-10-26--RUS",
       "officialId": "mohamed-al-menfi",
-      "purpose": "Menfi was invited by Russian President Vladimir Putin to attend the Russia–Africa summit.",
+      "purpose": "Met with President Vladimir Putin, attended the 8th heads of state and government summit of the Gas Exporting Countries Forum and the 3rd R…",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Mohamed_al-Menfi"
         }
       ],
-      "startDate": "2026-10-01",
-      "statusHint": "planned",
+      "startDate": "2026-10-26",
+      "statusHint": null,
       "type": "summit"
     },
     {
@@ -13392,7 +13470,7 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Marrakech",
+        "city": "Marrakesh",
         "coordinates": [
           -7.98108,
           31.62947
@@ -14498,8 +14576,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -14990,8 +15068,8 @@
       "destination": {
         "city": "Sharm El Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -17416,8 +17494,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",

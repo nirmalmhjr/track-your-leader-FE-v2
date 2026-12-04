@@ -136,7 +136,7 @@
           "url": "https://en.wikipedia.org/wiki/Ibrahim_Muhammad_Didi"
         }
       ],
-      "summary": "Ibrahim Muhammad Didi, also known as Velaanaagey Ibrahim Didi, was a Maldivian politician who served as the Vice President of Maldives from January 1, 1953 to September 2, 1953. He served as the acting president of the Maldives from September 2, 1953 to March 7, 1954, after the banishment of Mohamed Amin Didi.",
+      "summary": "Ibrahim Muhammad Didi, also known as Velaanaagey Ibrahim Didi, was a Maldivian politician who served as the Vice President of Maldives from January 1, 1953 to September 2, 1953. In a report, it was found that Didi along with Ibrahim Nasir, Mohamed Zaki, and Ibrahim Zaki planned and succeeded to overthrow Mohamed Amin Didi as President.",
       "wikidataId": "Q3279791"
     },
     {
@@ -354,17 +354,6 @@
           "portfolio": null,
           "startDate": "1975-03-10",
           "title": "Vice President of the Maldives"
-        },
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": "1970-01-01",
-          "id": "abdul-sattar-moosa-didi-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1967-01-01",
-          "title": "Permanent Representative of the Maldives to the United Nations"
         }
       ],
       "sources": [
@@ -656,7 +645,7 @@
           "url": "https://en.wikipedia.org/wiki/Hussain_Mohamed_Latheef"
         }
       ],
-      "summary": "Hussain Mohamed Latheef (Dhivehi: ހުސައިން މުހައްމަދު ލަތީފް), commonly known as Sembe (Dhivehi: ސެމްބެ), is a Maldivian politician who has been the 13th Vice President of the Maldives since 2023. He previously served as the Member of the People's Majlis for the Faresmaathodaa constituency from 2014 to 2023.",
+      "summary": "Hussain Mohamed Latheef (Dhivehi: ހުސައިން މުހައްމަދު ލަތީފް), commonly known as Sembe (Dhivehi: ސެމްބެ), is a Maldivian politician who has been the 13th Vice President of the Maldives since 2023. He previously served as the Member of the People's Majlis for the Faresmaathodaa constituency from 2014 until his resignation in 2023.",
       "wikidataId": "Q122380438"
     },
     {
@@ -1249,6 +1238,50 @@
     {
       "aliases": [],
       "countryCode": "MDV",
+      "fullName": "Ahmed Mahloof",
+      "id": "ahmed-mahloof",
+      "party": "People's National Congress",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ahmed_Mahloof_portrait_2025.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2023-11-17",
+          "id": "ahmed-mahloof-p1",
+          "ministry": "Ministry of Youth, Sports and Community Empowerment",
+          "portfolio": "energy",
+          "startDate": "2018-11-17",
+          "title": "Minister of Youth, Sports and Community Empowerment"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2018-11-17",
+          "id": "ahmed-mahloof-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2014-05-28",
+          "title": "Member of the People's Majlis"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q16146747"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ahmed_Mahloof"
+        }
+      ],
+      "summary": "Ahmed Mahloof is a Maldivian politician, diplomat, and former footballer who is currently serving as the Ambassador of the Maldives to Japan since 2026. He previously served as the Minister of Youth, Sports, and Community Empowerment from 2018 to 2023.",
+      "wikidataId": "Q16146747"
+    },
+    {
+      "aliases": [],
+      "countryCode": "MDV",
       "fullName": "Ahmed Munawar",
       "id": "ahmed-munawar",
       "party": null,
@@ -1809,17 +1842,6 @@
           "portfolio": "foreign_affairs",
           "startDate": "1978-03-14",
           "title": "Minister of Foreign Affairs"
-        },
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": "1978-01-01",
-          "id": "fathulla-jameel-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1977-04-14",
-          "title": "Permanent Representative of the Maldives to the United Nations"
         }
       ],
       "sources": [
@@ -2140,7 +2162,7 @@
           "url": "https://en.wikipedia.org/wiki/Imran_Abdulla"
         }
       ],
-      "summary": "Sheikh Imran Abdulla (Dhivehi: އިމްރާން ޢަބްދުالله) is a Maldivian politician and religious scholar who served as the minister of home affairs of the Maldives from 2018 to 2023. A member of the Adhaalath Party, he currently serves as the party's president since 2011.",
+      "summary": "Imran Abdulla (Dhivehi: އިމްރާން ޢަބްދުالله) is a Maldivian politician who served as the minister of home affairs of the Maldives from 2018 to 2023. A member of the Adhaalath Party, he currently serves as the party's president since 2011.",
       "wikidataId": "Q137707190"
     },
     {
@@ -3201,35 +3223,12 @@
           "categories": [
             "diplomat"
           ],
-          "endDate": "2016-01-01",
-          "id": "ahmed-khaleel-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2009-01-01",
-          "title": "Ambassador of the Maldives to Japan"
-        },
-        {
-          "categories": [
-            "diplomat"
-          ],
           "endDate": null,
-          "id": "ahmed-khaleel-p2",
+          "id": "ahmed-khaleel-p1",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
           "title": "Ambassador of the Maldives",
-          "undated": true
-        },
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": null,
-          "id": "ahmed-khaleel-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Permanent Representative of the Maldives to the United Nations",
           "undated": true
         }
       ],
@@ -3249,61 +3248,6 @@
     {
       "aliases": [],
       "countryCode": "MDV",
-      "fullName": "Ahmed Mahloof",
-      "id": "ahmed-mahloof",
-      "party": "People's National Congress",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ahmed_Mahloof_portrait_2025.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": null,
-          "id": "ahmed-mahloof-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2025-12-03",
-          "title": "Ambassador of the Maldives to Japan"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2023-11-17",
-          "id": "ahmed-mahloof-p2",
-          "ministry": "Ministry of Youth, Sports and Community Empowerment",
-          "portfolio": "energy",
-          "startDate": "2018-11-17",
-          "title": "Minister of Youth, Sports and Community Empowerment"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2018-11-17",
-          "id": "ahmed-mahloof-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2014-05-28",
-          "title": "Member of the People's Majlis"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q16146747"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Ahmed_Mahloof"
-        }
-      ],
-      "summary": "Ahmed Mahloof is a Maldivian politician, diplomat, and former footballer who is currently serving as the Ambassador of the Maldives to Japan since 2026. He previously served as the Minister of Youth, Sports, and Community Empowerment from 2018 to 2023.",
-      "wikidataId": "Q16146747"
-    },
-    {
-      "aliases": [],
-      "countryCode": "MDV",
       "fullName": "Ali Naseer Mohamed",
       "id": "ali-naseer-mohamed",
       "party": null,
@@ -3319,18 +3263,6 @@
           "portfolio": null,
           "startDate": "2026-10-05",
           "title": "Permanent Representative to the UN, New York"
-        },
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": null,
-          "id": "ali-naseer-mohamed-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Permanent Representative of the Maldives to the United Nations",
-          "undated": true
         }
       ],
       "sources": [
@@ -3892,8 +3824,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -4132,8 +4064,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -4277,8 +4209,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -4366,8 +4298,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -4552,8 +4484,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -4582,8 +4514,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -4890,6 +4822,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Apia",
+        "coordinates": [
+          -171.833333333,
+          -13.833333333
+        ],
+        "countryCode": "WSM",
+        "region": "Oceania"
+      },
+      "endDate": "2024-10-26",
+      "engagements": [],
+      "eventName": "2024 Commonwealth Heads of Government Meeting",
+      "id": "hussain-mohamed-latheef--2024-10-25--WSM",
+      "officialId": "hussain-mohamed-latheef",
+      "purpose": "Attended the 2024 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2024-10-25",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "New York City",
         "coordinates": [
           -74.006111111,
@@ -4913,6 +4872,33 @@
       "startDate": "2026-09-25",
       "statusHint": null,
       "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "St. John's",
+        "coordinates": [
+          -61.844722222,
+          17.121111111
+        ],
+        "countryCode": "ATG",
+        "region": "Americas"
+      },
+      "endDate": "2026-11-04",
+      "engagements": [],
+      "eventName": "2026 Commonwealth Heads of Government Meeting",
+      "id": "hussain-mohamed-latheef--2026-11-03--ATG",
+      "officialId": "hussain-mohamed-latheef",
+      "purpose": "Attended the 2026 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2026-11-03",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -6366,34 +6352,6 @@
         "precision": "country",
         "region": "Asia"
       },
-      "endDate": "2018-01-12",
-      "engagements": [],
-      "eventName": null,
-      "id": "iruthishaam-adam--2018-01-10--IND",
-      "officialId": "iruthishaam-adam",
-      "purpose": "Visit to India",
-      "sources": [
-        {
-          "label": "Ministry of External Affairs, India",
-          "url": "https://www.mea.gov.in/incoming-visit-info?1/1044/Visit_of_Minister_of_Foreign_Affairs__Special_Envoy_of_the_President_the_Republic_of_Maldives_to_India_January_1012_2018"
-        }
-      ],
-      "startDate": "2018-01-10",
-      "statusHint": null,
-      "type": "other"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
-        "city": "New Delhi",
-        "coordinates": [
-          77.209,
-          28.6139
-        ],
-        "countryCode": "IND",
-        "precision": "country",
-        "region": "Asia"
-      },
       "endDate": "2024-05-09",
       "engagements": [],
       "eventName": null,
@@ -6464,6 +6422,33 @@
       "startDate": "2013-10-01",
       "statusHint": null,
       "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Nassau",
+        "coordinates": [
+          -77.338611111,
+          25.078055555
+        ],
+        "countryCode": "BHS",
+        "region": "Americas"
+      },
+      "endDate": "1985-10-22",
+      "engagements": [],
+      "eventName": "1985 Commonwealth Heads of Government Meeting",
+      "id": "maumoon-abdul-gayoom--1985-10-16--BHS",
+      "officialId": "maumoon-abdul-gayoom",
+      "purpose": "Attended the 1985 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1985-10-16",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -7691,8 +7676,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -7781,24 +7766,27 @@
           35.897777777
         ],
         "countryCode": "MLT",
-        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2005-11-29",
+      "endDate": "2005-11-27",
       "engagements": [
         "Gave a public address"
       ],
-      "eventName": "Commonwealth Heads of Government Meeting (CHOGM)",
-      "id": "maumoon-abdul-gayoom--2005-11-22--MLT",
+      "eventName": "2005 Commonwealth Heads of Government Meeting",
+      "id": "maumoon-abdul-gayoom--2005-11-25--MLT",
       "officialId": "maumoon-abdul-gayoom",
-      "purpose": "Attended Commonwealth Heads of Government Meeting (CHOGM)",
+      "purpose": "Attended the 2005 Commonwealth Heads of Government Meeting",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2005_Commonwealth_Heads_of_Government_Meeting"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2005-11-22",
+      "startDate": "2005-11-25",
       "statusHint": null,
       "type": "summit"
     },
@@ -8077,8 +8065,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -8652,8 +8640,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -9299,6 +9287,60 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Islamabad",
+        "coordinates": [
+          73.036944444,
+          33.698888888
+        ],
+        "countryCode": "PAK",
+        "region": "Asia"
+      },
+      "endDate": "2026-10-22",
+      "engagements": [],
+      "eventName": null,
+      "id": "mohamed-muizzu--2026-10-20--PAK",
+      "officialId": "mohamed-muizzu",
+      "purpose": "Official visit on the invitation of Pakistani Prime Minister Shehbaz Sharif.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Mohamed_Muizzu"
+        }
+      ],
+      "startDate": "2026-10-20",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Antalya",
+        "coordinates": [
+          30.69556,
+          36.90812
+        ],
+        "countryCode": "TUR",
+        "region": "Asia"
+      },
+      "endDate": "2026-11-14",
+      "engagements": [],
+      "eventName": null,
+      "id": "mohamed-muizzu--2026-11-10--TUR",
+      "officialId": "mohamed-muizzu",
+      "purpose": "Official visit to attend the 2026 United Nations Climate Change Conference.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Mohamed_Muizzu"
+        }
+      ],
+      "startDate": "2026-11-10",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "New Delhi",
         "coordinates": [
           77.209,
@@ -9793,19 +9835,22 @@
           27.47135
         ],
         "countryCode": "BTN",
-        "precision": "country",
         "region": "Asia"
       },
-      "endDate": "2010-04-30",
+      "endDate": "2010-04-29",
       "engagements": [
         "Met King Jigme Khesar Namgyal Wangchuk",
         "Gave a public address"
       ],
-      "eventName": "South Asian Association for Regional Cooperation (SAARC) Summit",
+      "eventName": "16th SAARC summit",
       "id": "mohamed-nasheed--2010-04-28--BTN",
       "officialId": "mohamed-nasheed",
-      "purpose": "Attended South Asian Association for Regional Cooperation (SAARC) Summit",
+      "purpose": "Attended the 16th SAARC summit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/16th_SAARC_summit"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -10435,8 +10480,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",

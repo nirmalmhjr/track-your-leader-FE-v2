@@ -1,6 +1,41 @@
 {
   "officials": [
     {
+      "aliases": [
+        "Alexander Čupić"
+      ],
+      "countryCode": "SRB",
+      "fullName": "Aleksandar Čupić",
+      "id": "aleksandar-cupic",
+      "party": "Students' List",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Aleksandar_Cupic_19.11.2026.png?width=160",
+      "positions": [
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "endDate": null,
+          "id": "aleksandar-cupic-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-11-19",
+          "title": "President of Serbia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142195374"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Aleksandar_%C4%8Cupi%C4%87"
+        }
+      ],
+      "summary": "Aleksandar Čupić is a Serbian professor and politician who has been president of the National Assembly since 19 November 2026 and, in that capacity, acting president of Serbia. A docent at the University of Belgrade Faculty of Transport and Traffic Engineering, where he has worked since 2004, he supported the student protests and was elected to the National Assembly on the Student List in the 2026 parliamentary election.",
+      "wikidataId": "Q142195374"
+    },
+    {
       "aliases": [],
       "countryCode": "SRB",
       "fullName": "Aleksandar Vučić",
@@ -86,7 +121,7 @@
           "url": "https://en.wikipedia.org/wiki/Aleksandar_Vu%C4%8Di%C4%87"
         }
       ],
-      "summary": "Aleksandar Vučić (born 5 March 1970) is a Serbian politician who served as President of Serbia from 2017 to 2026. A founding member of the Serbian Progressive Party (SNS), he previously served as President of the SNS from 2012 to 2023, First Deputy Prime Minister from 2012 to 2014, and Prime Minister of Serbia from 2014 to 2017.",
+      "summary": "Aleksandar Vučić (born 5 March 1970) is a Serbian politician who led Serbia as prime minister from 2014 to 2017 and as president from 2017 to 2026. A founding member of the Serbian Progressive Party (SNS), he was its president from 2012 to 2023 and has since been described as its de facto leader.",
       "wikidataId": "Q222031"
     },
     {
@@ -103,7 +138,7 @@
           "categories": [
             "head_of_state"
           ],
-          "endDate": null,
+          "endDate": "2026-11-19",
           "id": "ana-brnabic-p1",
           "ministry": null,
           "portfolio": null,
@@ -165,7 +200,7 @@
           "url": "https://en.wikipedia.org/wiki/Ana_Brnabi%C4%87"
         }
       ],
-      "summary": "Ana Brnabić (born 28 September 1975) is a Serbian politician serving as acting President of Serbia since 28 September 2026 and president of the National Assembly of Serbia since 2024. A member of the Serbian Progressive Party, she previously served as Prime Minister of Serbia from 2017 to 2024.",
+      "summary": "Ana Brnabić (born 28 September 1975) is a Serbian politician who has been a member of the National Assembly since 2024. A member of the Serbian Progressive Party (SNS), she served as Prime Minister of Serbia from 2017 to 2024, as president of the National Assembly from 2024 to 2026 and, after Aleksandar Vučić's resignation, as acting president of Serbia from 27 September to 17 November 2026.",
       "wikidataId": "Q26258815"
     },
     {
@@ -385,6 +420,10 @@
         },
         {
           "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Algeria%E2%80%93Yugoslavia_relations"
+        },
+        {
+          "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Egypt%E2%80%93Yugoslavia_relations"
         },
         {
@@ -393,7 +432,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Sudan%E2%80%93Yugoslavia_relations"
+          "url": "https://en.wikipedia.org/wiki/Mexico%E2%80%93Yugoslavia_relations"
         },
         {
           "label": "Wikipedia",
@@ -401,11 +440,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Mexico%E2%80%93Yugoslavia_relations"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Algeria%E2%80%93Yugoslavia_relations"
+          "url": "https://en.wikipedia.org/wiki/Sudan%E2%80%93Yugoslavia_relations"
         },
         {
           "label": "Wikipedia",
@@ -446,7 +481,7 @@
           "url": "https://en.wikipedia.org/wiki/Jovan_Veselinov"
         }
       ],
-      "summary": "Jovan Veselinov Žarko (20 January 1906 in Kumane – 8 February 1982 in Belgrade) was a Serbian communist politician. He served as President of the National Assembly of Serbia, Prime Minister of Serbia and as a Chairman of the League of Communists of Serbia.",
+      "summary": "Jovan Veselinov Žarko (20 January 1906 in Kumane – 8 February 1982 in Belgrade) was a Serbian communist politician. He served as President of the People's Assembly of the People's Republic of Serbia (head of state), President of the Executive Council of the People's Republic of Serbia (prime minister) and Secretary of the League of Communists of Serbia (party chief).",
       "wikidataId": "Q1567407"
     },
     {
@@ -546,40 +581,6 @@
       ],
       "summary": "Miloš Minić was a Yugoslav Serbian communist politician.",
       "wikidataId": "Q1288802"
-    },
-    {
-      "aliases": [],
-      "countryCode": "SRB",
-      "fullName": "Mirko Marjanović",
-      "id": "mirko-marjanovic",
-      "party": "Socialist Party of Serbia",
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "head_of_state"
-          ],
-          "endDate": null,
-          "id": "mirko-marjanovic-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "President of Serbia",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q530945"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Mirko_Marjanovi%C4%87"
-        }
-      ],
-      "summary": "Mirko Marjanović (27 July 1937 – 21 February 2006) was a Serbian politician who served as the prime minister of Serbia from 1994 to 2000.",
-      "wikidataId": "Q530945"
     },
     {
       "aliases": [
@@ -819,7 +820,7 @@
       "fullName": "Slobodan Milošević",
       "id": "slobodan-milosevic",
       "party": "League of Communists of Yugoslavia",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Slobodan_Milosevic_in_French_delegation_2000.png?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Stevan_Kragujevi%C4%87%2C_Slobodan_Milo%C5%A1evi%C4%87%2C_portret.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -967,6 +968,39 @@
       "wikidataId": "Q526389"
     },
     {
+      "aliases": [],
+      "countryCode": "SRB",
+      "fullName": "Dragutin Zelenović",
+      "id": "dragutin-zelenovic",
+      "party": "Socialist Party of Serbia",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dragutin_Zelenovi%C4%87_1990s.JPG?width=160",
+      "positions": [
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "1991-12-23",
+          "id": "dragutin-zelenovic-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1991-02-11",
+          "title": "Prime Minister of Serbia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1756351"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dragutin_Zelenovi%C4%87"
+        }
+      ],
+      "summary": "Dragutin Zelenović was a Serbian politician who served as the prime minister of Serbia from February to December 1991. He was a professor at the University of Novi Sad, Faculty of Technical Sciences, served as rector of the University of Novi Sad (1987–89) and was in 1987 elected a corresponding member of Serbian Academy of Sciences and Arts.",
+      "wikidataId": "Q1756351"
+    },
+    {
       "aliases": [
         "Djuro Macut",
         "Macut, Djuro",
@@ -1063,6 +1097,39 @@
       "wikidataId": null
     },
     {
+      "aliases": [],
+      "countryCode": "SRB",
+      "fullName": "Milomir Minić",
+      "id": "milomir-minic",
+      "party": "Socialist Party of Serbia",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "2001-01-25",
+          "id": "milomir-minic-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2000-10-25",
+          "title": "Prime Minister of Serbia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1565725"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Milomir_Mini%C4%87"
+        }
+      ],
+      "summary": "Milomir Minić is a Serbian professor, scientist and former politician who served as the prime minister of Serbia from 2000 to 2001.",
+      "wikidataId": "Q1565725"
+    },
+    {
       "aliases": [
         "Milos Vucevic"
       ],
@@ -1116,8 +1183,53 @@
           "url": "https://en.wikipedia.org/wiki/Milo%C5%A1_Vu%C4%8Devi%C4%87"
         }
       ],
-      "summary": "Miloš Vučević is a Serbian politician and lawyer who served as Prime Minister of Serbia from 2024 to 2025. He has been the president of the Serbian Progressive Party (SNS) since 2023, and was previously the Mayor of Novi Sad from 2012 to 2022 and the Minister of Defence and Deputy Prime Minister of Serbia from 2022 to 2024.",
+      "summary": "Miloš Vučević is a Serbian politician and lawyer who served as Prime Minister of Serbia from 2024 to 2025. He has been the president of the Serbian Progressive Party (SNS) since 2023 and a member of the National Assembly since 2026, and was previously the Mayor of Novi Sad from 2012 to 2022 and the Minister of Defence and Deputy Prime Minister of Serbia from 2022 to 2024.",
       "wikidataId": "Q6860678"
+    },
+    {
+      "aliases": [],
+      "countryCode": "SRB",
+      "fullName": "Mirko Marjanović",
+      "id": "mirko-marjanovic",
+      "party": "Socialist Party of Serbia",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "2000-10-24",
+          "id": "mirko-marjanovic-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1994-03-18",
+          "title": "Prime Minister of Serbia"
+        },
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "endDate": null,
+          "id": "mirko-marjanovic-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "President of Serbia",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q530945"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mirko_Marjanovi%C4%87"
+        }
+      ],
+      "summary": "Mirko Marjanović (27 July 1937 – 21 February 2006) was a Serbian politician who served as the prime minister of Serbia from 1994 to 2000.",
+      "wikidataId": "Q530945"
     },
     {
       "aliases": [],
@@ -1202,6 +1314,39 @@
       ],
       "summary": "Nikola Šainović is a Serbian politician. A close associate of Slobodan Milošević, he held several important state functions of Serbia and FR Yugoslavia during the 1990s.",
       "wikidataId": "Q1644755"
+    },
+    {
+      "aliases": [],
+      "countryCode": "SRB",
+      "fullName": "Radoman Božović",
+      "id": "radoman-bozovic",
+      "party": "Socialist Party of Serbia",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "1993-02-10",
+          "id": "radoman-bozovic-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1991-12-23",
+          "title": "Prime Minister of Serbia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q972960"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Radoman_Bo%C5%BEovi%C4%87"
+        }
+      ],
+      "summary": "Radoman Božović is a Serbian former politician who served as the prime minister of Serbia from 1991 to 1993.",
+      "wikidataId": "Q972960"
     },
     {
       "aliases": [
@@ -1838,7 +1983,7 @@
           "url": "https://en.wikipedia.org/wiki/Mla%C4%91an_Dinki%C4%87"
         }
       ],
-      "summary": "Mlađan Dinkić (born 20 December 1964) is a Serbian economist, musician and former politician. He was the 1st Governor of the National Bank of Serbia, serving from 2000 to 2003.",
+      "summary": "Mlađan Dinkić (born 20 December 1964) is a Serbian economist, musician and former politician. He was the Governor of the National Bank of Yugoslavia in Serbia and Montenegro and later the National Bank of Serbia, serving from 2000 to 2003.",
       "wikidataId": "Q281233"
     },
     {
@@ -2120,7 +2265,7 @@
           "url": "https://en.wikipedia.org/wiki/Sini%C5%A1a_Mali"
         }
       ],
-      "summary": "Siniša Mali (born 25 August 1972) is a Serbian economist and politician serving as first deputy prime minister of Serbia since 2024 and as minister of finance since 2018. A member of the Serbian Progressive Party (SNS), he previously served as mayor of Belgrade from 2014 to 2018, and as the president of the Temporary Council of Belgrade from 2013 to 2014.",
+      "summary": "Siniša Mali (born 25 August 1972) is a Serbian economist and politician who has served as minister of finance since 2018 and as first deputy prime minister of Serbia since 2024. A member of the Serbian Progressive Party (SNS), he previously served as president of the Temporary Council of Belgrade from 2013 to 2014 and as mayor of Belgrade from 2014 to 2018.",
       "wikidataId": "Q16935101"
     },
     {
@@ -2205,7 +2350,7 @@
           "url": "https://en.wikipedia.org/wiki/Vojislav_%C5%A0e%C5%A1elj"
         }
       ],
-      "summary": "Vojislav Šešelj is a Serbian politician and war criminal. He is the founder and president of the far-right Serbian Radical Party (SRS).",
+      "summary": "Vojislav Šešelj is a Serbian politician and convicted war criminal. He is the founder and president of the far-right Serbian Radical Party (SRS).",
       "wikidataId": "Q298063"
     },
     {
@@ -2360,7 +2505,7 @@
           "url": "https://en.wikipedia.org/wiki/Zorana_Mihajlovi%C4%87"
         }
       ],
-      "summary": "Zorana Mihajlović (born 5 May 1970) is a Serbian politician who served as deputy prime minister of Serbia from 2014 to 2022 and as minister of mining and energy from 2012 to 2014, and again from 2020 to 2022. A former member of the Serbian Progressive Party (SNS), she previously served as minister of construction, transport and infrastructure from 2014 to 2020.",
+      "summary": "Zorana Mihajlović (born 5 May 1970) is a Serbian politician and economist who served as deputy prime minister of Serbia from 2014 to 2022. She was minister of energy, development and environmental protection from 2012 to 2014, minister of construction, transport and infrastructure from 2014 to 2020, and minister of mining and energy from 2020 to 2022.",
       "wikidataId": "Q10843366"
     },
     {
@@ -2395,7 +2540,7 @@
           "url": "https://en.wikipedia.org/wiki/Adrijana_Mesarovi%C4%87"
         }
       ],
-      "summary": "Adrijana Mesarović is a Serbian politician, economist and local government activist. A member of the Serbian Progressive Party (SNS), she has served as minister of economy since May 2024 and deputy prime minister of Serbia since April 2025.",
+      "summary": "Adrijana Mesarović is a Serbian economist and politician who has been a member of the National Assembly since 2026. A member of the Serbian Progressive Party (SNS), she served as minister of economy from 2024 to 2026 and as deputy prime minister from 2025 to 2026.",
       "wikidataId": "Q125764350"
     },
     {
@@ -2873,7 +3018,7 @@
       "fullName": "Branko Ružić",
       "id": "branko-ruzic",
       "party": "Socialist Party of Serbia",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Branko_Ruzic_-_WIKI_GAP_BELGRAD_018.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Branko_Ru%C5%BEi%C4%87.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -2942,7 +3087,7 @@
           "url": "https://en.wikipedia.org/wiki/Branko_Ru%C5%BEi%C4%87_(politician)"
         }
       ],
-      "summary": "Branko Ružić is a Serbian politician who served as the minister of education from 2020 to 2023. A former member of the Socialist Party of Serbia (SPS), he previously served as minister without portfolio in charge of European Integration from 2013 to 2014, as minister of public administration and local self-government from 2017 to 2020, and as first deputy prime minister of Serbia from 2020 to 2022.",
+      "summary": "Branko Ružić is a Serbian politician who served as minister of education from 2020 to 2023 and as first deputy prime minister of Serbia from 2020 to 2022. He previously served as minister without portfolio in charge of European integration from 2013 to 2014 and as minister of public administration and local self-government from 2017 to 2020.",
       "wikidataId": "Q12749330"
     },
     {
@@ -4472,7 +4617,7 @@
       "fullName": "Mirko Cvetković",
       "id": "mirko-cvetkovic",
       "party": "independent politician",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mirko_Cvetkovi%C4%87.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mirko_Cvetkovi%C4%87_in_2010_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -4835,7 +4980,7 @@
           "url": "https://en.wikipedia.org/wiki/Nikola_Selakovi%C4%87"
         }
       ],
-      "summary": "Nikola Selaković (born 30 April 1983) is a Serbian politician serving as minister of culture since 2024. A member of the Serbian Progressive Party (SNS), he previously served as minister of justice from 2012 to 2016, minister of foreign affairs from 2020 to 2022 and as minister of labour, employment, veteran and social policy from 2022 to 2024.",
+      "summary": "Nikola Selaković (born 30 April 1983) is a Serbian lawyer and politician who has been a member of the National Assembly since 2026. A member of the Serbian Progressive Party (SNS), he served as minister of justice from 2012 to 2016, minister of foreign affairs from 2020 to 2022, minister of labour, employment, veteran and social policy from 2022 to 2024 and minister of culture from 2024 to 2026.",
       "wikidataId": "Q7438681"
     },
     {
@@ -6007,7 +6152,7 @@
           "url": "https://en.wikipedia.org/wiki/Vuk_Jeremi%C4%87"
         }
       ],
-      "summary": "Vuk Jeremić is a Serbian politician and diplomat who served as the president of the United Nations General Assembly from 2012 to 2013 and as the Minister of Foreign Affairs of Serbia from 2007 to 2012. In the early 1990s, Jeremić and his parents were forced to leave Yugoslavia after falling out with the country's communist government.",
+      "summary": "Vuk Jeremić is a Serbian politician and diplomat who served as the president of the United Nations General Assembly from 2012 to 2013 and as the Minister of Foreign Affairs of Serbia from 2007 to 2012. In the early 1990s, Jeremić and his parents left Yugoslavia.",
       "wikidataId": "Q722579"
     },
     {
@@ -6082,7 +6227,7 @@
           "url": "https://en.wikipedia.org/wiki/Zlatibor_Lon%C4%8Dar"
         }
       ],
-      "summary": "Zlatibor Lončar is a Serbian doctor and politician serving as minister of health since 2024, previously serving that role from 2014 to 2022.",
+      "summary": "Zlatibor Lončar is a Serbian surgeon and politician who has been minister of health since May 2024, a post he also held from 2014 to 2022. A member of the Serbian Progressive Party (SNS), he stayed in office in the caretaker government after the 2026 parliamentary election.",
       "wikidataId": "Q17350745"
     },
     {
@@ -6251,7 +6396,7 @@
           "url": "https://en.wikipedia.org/wiki/Jorgovanka_Tabakovi%C4%87"
         }
       ],
-      "summary": "Jorgovanka Tabaković is a Serbian politician who has been the governor of the National Bank of Serbia since 2012. A member of the Serbian Progressive Party (SNS), she has been the deputy president of the party since 2012.",
+      "summary": "Jorgovanka Tabaković is a Serbian politician who has been the Governor of the National Bank of Serbia since 2012. A member of the Serbian Progressive Party (SNS), she has been the deputy president of the party since 2012.",
       "wikidataId": "Q1263807"
     },
     {
@@ -9747,6 +9892,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Mitrovica",
+        "coordinates": [
+          20.866666666,
+          42.883333333
+        ],
+        "countryCode": "XKX",
+        "region": "Europe"
+      },
+      "endDate": "2018-01-21",
+      "engagements": [],
+      "eventName": null,
+      "id": "aleksandar-vucic--2018-01-20--XKX",
+      "officialId": "aleksandar-vucic",
+      "purpose": "Emergency visit to conflict zones.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Aleksandar_Vu%C4%8Di%C4%87"
+        }
+      ],
+      "startDate": "2018-01-20",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Davos",
         "coordinates": [
           9.839833333,
@@ -12889,8 +13061,8 @@
       "destination": {
         "city": "Sharm El Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -14952,8 +15124,8 @@
       "destination": {
         "city": "Odessa",
         "coordinates": [
-          30.73262,
-          46.47747
+          30.7325,
+          46.484166666
         ],
         "countryCode": "UKR",
         "region": "Europe"
@@ -15626,12 +15798,13 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Ivano-Frankivsk",
+        "city": "Kyiv",
         "coordinates": [
-          24.710555555,
-          48.922777777
+          30.5234,
+          50.4501
         ],
         "countryCode": "UKR",
+        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2026-09-18",
@@ -15780,7 +15953,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_Macedonia"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Stevo_Pendarovski"
         }
       ],
       "startDate": "2019-08-26",

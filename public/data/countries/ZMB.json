@@ -150,7 +150,7 @@
           "url": "https://en.wikipedia.org/wiki/Hakainde_Hichilema"
         }
       ],
-      "summary": "Hakainde Hichilema (born 4 June 1962), often known by his initials HH and the nickname \"Bally\", is a Zambian businessman, farmer, and politician who is the seventh and current president of Zambia since 24 August 2021. Since the death of Guy Scott in 2026, he is the only living person who has been president of Zambia.",
+      "summary": "Hakainde Hichilema (born 4 June 1962), often known by his initials HH and the nickname \"Bally\", is a Zambian businessman, farmer, and politician who is the seventh and current president of Zambia since 24 August 2021. Since the death of Guy Scott in 2026, he is the only living person who has served as president of Zambia.",
       "wikidataId": "Q717185"
     },
     {
@@ -721,7 +721,7 @@
           "url": "https://en.wikipedia.org/wiki/Nalumino_Mundia"
         }
       ],
-      "summary": "Nalumino Mundia (27 November 1927 – 9 November 1988) was a Zambian politician. He served as the 4th Prime Minister of the country from 18 February 1981 to 24 April 1985.",
+      "summary": "Nalumino Mundia (27 November 1927 – 9 November 1988) was a Zambian politician and diplomat. He was the 4th Prime Minister of Zambia, serving from 18 February 1981 to 24 April 1985 under President Kenneth Kaunda.",
       "wikidataId": "Q329514"
     },
     {
@@ -1159,24 +1159,23 @@
           "categories": [
             "minister"
           ],
-          "endDate": "1973-01-01",
+          "endDate": "2016-09-01",
           "id": "alexander-chikwanda-p1",
-          "ministry": "Ministry of Health of Zambia",
-          "portfolio": "health",
-          "startDate": "1972-01-01",
-          "title": "Minister of Health of Zambia"
+          "ministry": null,
+          "portfolio": "finance",
+          "startDate": "2011-10-01",
+          "title": "Finance Minister of Zambia"
         },
         {
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "1973-01-01",
           "id": "alexander-chikwanda-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Finance Minister of Zambia",
-          "undated": true
+          "ministry": "Ministry of Health of Zambia",
+          "portfolio": "health",
+          "startDate": "1972-01-01",
+          "title": "Minister of Health of Zambia"
         },
         {
           "categories": [
@@ -1494,7 +1493,7 @@
           "url": "https://en.wikipedia.org/wiki/Brenda_Tambatamba"
         }
       ],
-      "summary": "Brenda Mwika Tambatamba (born 29 April 1961) is a Zambian politician. She has been a member of the National Assembly of Zambia for Kasempa since 2016.",
+      "summary": "Brenda Mwika Tambatamba (born 29 April 1961) is a Zambian politician. She has been a member of the National Assembly of Zambia for Kasempa since 2016 and is the current Minister of Mines and Minerals Development.",
       "wikidataId": "Q45384153"
     },
     {
@@ -1578,10 +1577,6 @@
       ],
       "sources": [
         {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q98083567"
-        },
-        {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/zambia/"
         },
@@ -1590,7 +1585,7 @@
           "url": "https://en.wikipedia.org/wiki/Charles_Milupi"
         }
       ],
-      "summary": "Charles Milupi is a Zambian politician. He was the Minister of Infrastructure, Housing and Urban Development in the Zambian government from 17 September 2021 to 15 May 2026 and was a nominated member of parliament during this time.",
+      "summary": "Charles Milupi is a Zambian politician who currently serves as the Minister of Transport and Logistics. He was the Minister of Infrastructure, Housing and Urban Development in the Zambian government from 17 September 2021 to 15 May 2026 and was a nominated member of parliament during this time.",
       "wikidataId": "Q98083567"
     },
     {
@@ -1625,10 +1620,6 @@
         }
       ],
       "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q109935617"
-        },
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/zambia/"
@@ -1732,10 +1723,6 @@
       ],
       "sources": [
         {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q109935621"
-        },
-        {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/zambia/"
         },
@@ -1744,7 +1731,7 @@
           "url": "https://en.wikipedia.org/wiki/Collins_Nzovu"
         }
       ],
-      "summary": "Collins Nzovu is a Zambian politician. He is the current Minister of Water Development and Sanitation in Zambia and the current member of parliament for Nangoma.",
+      "summary": "Collins Nzovu is a Zambian politician. He is the current member of parliament for Nangoma and the current Minister of Infrastructure and Urban Development.",
       "wikidataId": "Q109935621"
     },
     {
@@ -1788,7 +1775,7 @@
           "url": "https://en.wikipedia.org/wiki/Cornelius_Mweetwa"
         }
       ],
-      "summary": "Cornelius Mweetwa is a Zambian politician. He is the current Minister of Information and Media of Zambia and the member of parliament for Choma Central.",
+      "summary": "Cornelius Mweetwa is a Zambian politician. He is the current member of parliament for Choma Central.",
       "wikidataId": "Q45384254"
     },
     {
@@ -1824,10 +1811,6 @@
       ],
       "sources": [
         {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q109935618"
-        },
-        {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/zambia/"
         },
@@ -1836,7 +1819,7 @@
           "url": "https://en.wikipedia.org/wiki/Doreen_Mwamba"
         }
       ],
-      "summary": "Doreen Sefuke Mwamba is a Zambian politician. She was the Minister of Community Development and Social Services in Zambia and a nominated member of parliament from 7 September 2021 to 15 May 2026.",
+      "summary": "Doreen Sefuke Mwamba (born 20 Marh 1966) is a Zambian politician. She was the Minister of Community Development and Social Services in Zambia and a nominated member of parliament from 7 September 2021 to 15 May 2026.",
       "wikidataId": "Q109935618"
     },
     {
@@ -1891,7 +1874,7 @@
           "url": "https://en.wikipedia.org/wiki/Douglas_Syakalima"
         }
       ],
-      "summary": "Douglas Munsaka Syakalima (born 25 March 1967) is a Zambian politician from the United Party for National Development. He has served as a member of the National Assembly of Zambia for both Siavonga and Chirundu and as the Minister of Education during his political career.",
+      "summary": "Douglas Munsaka Syakalima (born 25 March 1967) is a Zambian politician from the United Party for National Development who is currently serving as the Minister of Skills and Higher Education. He has served as a member of the National Assembly of Zambia for both Siavonga and Chirundu and as the Minister of Education during his political career.",
       "wikidataId": "Q45384330"
     },
     {
@@ -2071,38 +2054,16 @@
           "portfolio": "culture",
           "startDate": "2021-08-27",
           "title": "Minister - Youth, Sport and Arts"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q109935640"
         },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Elvis_Nkandu"
-        }
-      ],
-      "summary": "Elvis Chishala Nkandu (born 31 December 1971) is a Zambian politician who currently serves as Minister of Youth, Sport and Arts. In 2021, he was elected as member of parliament for Kaputa.",
-      "wikidataId": "Q109935640"
-    },
-    {
-      "aliases": [],
-      "countryCode": "ZMB",
-      "fullName": "Elvis Nkandu",
-      "id": "elvis-nkandu",
-      "party": null,
-      "photoUrl": null,
-      "positions": [
         {
           "categories": [
             "minister"
           ],
           "endDate": null,
-          "id": "elvis-nkandu-p1",
+          "id": "elvis-chishala-nkandu-p2",
           "ministry": "Ministry of Youth and Sport",
           "portfolio": "youth",
-          "startDate": null,
+          "startDate": "2021-08-27",
           "title": "Minister of Youth and Sport"
         }
       ],
@@ -2110,10 +2071,14 @@
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/zambia/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Elvis_Nkandu"
         }
       ],
-      "summary": "",
-      "wikidataId": null
+      "summary": "Elvis Chishala Nkandu (born 31 December 1971) is a Zambian politician who currently serves as the Minister of Information and Media and as the member of parliament for Kaputa. He served as Minister of Youth, Sport and Arts from September 2021 to May 2026.",
+      "wikidataId": "Q109935640"
     },
     {
       "aliases": [
@@ -2268,10 +2233,6 @@
         }
       ],
       "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q109935637"
-        },
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/zambia/"
@@ -2705,6 +2666,53 @@
       "wikidataId": "Q19560941"
     },
     {
+      "aliases": [
+        "Kabinga Jacus Pande"
+      ],
+      "countryCode": "ZMB",
+      "fullName": "Kabinga Pande",
+      "id": "kabinga-pande",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Minister_of_Foreign_Affairs_of_Zambia%2C_Mr._Kabinga_Pande_meeting_the_Vice_President%2C_Shri_Mohd._Hamid_Ansari%2C_in_Lusaka%2C_Zambia_on_January_07%2C_2010.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2011-01-01",
+          "id": "kabinga-pande-p1",
+          "ministry": "Ministry of Foreign Affairs",
+          "portfolio": "foreign_affairs",
+          "startDate": "2007-08-01",
+          "title": "Minister of Foreign Affairs"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "kabinga-pande-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the National Assembly of Zambia",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1720830"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kabinga_Pande"
+        }
+      ],
+      "summary": "Kabinga Jacus Pande (born 5 March 1952) is a Zambian politician. Pande was appointed to the position of foreign minister in August 2007, replacing Mundia Sikatana.",
+      "wikidataId": "Q1720830"
+    },
+    {
       "aliases": [],
       "countryCode": "ZMB",
       "fullName": "Kalombo Mwansa",
@@ -2995,7 +3003,7 @@
           "url": "https://en.wikipedia.org/wiki/Makozo_Chikote"
         }
       ],
-      "summary": "Makozo Chikote is a Zambian politician. He was the Minister of Energy in Zambia from 20 July 2024 to 15 May 2026 and the Minister of Fisheries and Livestock from 17 September 2021 to 19 July 2024.",
+      "summary": "Makozo Chikote (born 25 May 1975) is a Zambian politician who currently serves as the member of parliament for Luampa East. He was the Minister of Energy in Zambia from 20 July 2024 to 15 May 2026 and the Minister of Fisheries and Livestock from 17 September 2021 to 19 July 2024.",
       "wikidataId": "Q45384683"
     },
     {
@@ -3147,13 +3155,28 @@
           ],
           "endDate": null,
           "id": "mulambo-haimbe-p2",
+          "ministry": "Ministry of Foreign Affairs",
+          "portfolio": "foreign_affairs",
+          "startDate": "2026-09-14",
+          "title": "Minister of Foreign Affairs"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "mulambo-haimbe-p3",
           "ministry": "Ministry of Foreign Affairs and International Cooperation",
           "portfolio": "foreign_affairs",
-          "startDate": null,
+          "startDate": "2026-09-14",
           "title": "Minister of Foreign Affairs and International Cooperation"
         }
       ],
       "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q109935624"
+        },
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/zambia/"
@@ -3441,10 +3464,6 @@
       ],
       "sources": [
         {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q109935620"
-        },
-        {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/zambia/"
         },
@@ -3453,7 +3472,7 @@
           "url": "https://en.wikipedia.org/wiki/Peter_Kapala"
         }
       ],
-      "summary": "Peter Chibwe Kapala is a Zambian politician. He is the current member of parliament for Chifunabuli South.",
+      "summary": "Peter Chibwe Kapala (born in 28 March 1958) is a Zambian politician. He is the current Minister of Electricity and the current member of parliament for Chifunabuli South.",
       "wikidataId": "Q109935620"
     },
     {
@@ -3499,7 +3518,7 @@
           "url": "https://en.wikipedia.org/wiki/Princess_Kasune"
         }
       ],
-      "summary": "Princess Kasune Zulu (born 12 November 1975) is a Zambian politician and the current member of parliament for Keembe West. She was the member of parliament for Keembe from 2016 to 2026.",
+      "summary": "Princess Kasune Zulu (born 12 November 1975) is a Zambian politician who is serving as the current Minister of Tourism and member of parliament for Keembe West. She was the member of parliament for Keembe from 2016 to 2026.",
       "wikidataId": "Q45384901"
     },
     {
@@ -3534,7 +3553,9 @@
       "wikidataId": "Q108548968"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Reuben Phiri"
+      ],
       "countryCode": "ZMB",
       "fullName": "Reuben Mtolo Phiri",
       "id": "reuben-mtolo-phiri",
@@ -3551,12 +3572,23 @@
           "portfolio": "agriculture",
           "startDate": "2021-08-27",
           "title": "Minister - Agriculture"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "reuben-mtolo-phiri-p2",
+          "ministry": "Ministry of Agriculture",
+          "portfolio": "agriculture",
+          "startDate": "2021-08-27",
+          "title": "Minister of Agriculture"
         }
       ],
       "sources": [
         {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q109935616"
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/zambia/"
         },
         {
           "label": "Wikipedia",
@@ -3565,35 +3597,6 @@
       ],
       "summary": "Reuben Mtolo Phiri is a Zambian politician who served as the Minister of Agriculture from 2021 to 2026 and was the member of parliament for Chipata Central on two occasions (2011 to 2016 and 2021 to 2026). He is currently a member of the United Party for National Development (UPND) and previously associated with the Movement for Multi-Party Democracy.",
       "wikidataId": "Q109935616"
-    },
-    {
-      "aliases": [],
-      "countryCode": "ZMB",
-      "fullName": "Reuben Phiri",
-      "id": "reuben-phiri",
-      "party": null,
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "reuben-phiri-p1",
-          "ministry": "Ministry of Agriculture",
-          "portfolio": "agriculture",
-          "startDate": null,
-          "title": "Minister of Agriculture"
-        }
-      ],
-      "sources": [
-        {
-          "label": "CIA World Leaders",
-          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/zambia/"
-        }
-      ],
-      "summary": "",
-      "wikidataId": null
     },
     {
       "aliases": [],
@@ -4229,7 +4232,7 @@
           "url": "https://en.wikipedia.org/wiki/Ngosa_Simbyakula"
         }
       ],
-      "summary": "Robert Ngosa Simbyakula (born 13 May 1954) is a Zambian diplomat, the current and 17th Permanent Representative of the Republic of Zambia to the United Nations and a former ambassador to the United States of America in Washington DC, he succeeded Palan Mulonda, who served starting in 2013.",
+      "summary": "Robert Ngosa Simbyakula (born 13 May 1954) is a Zambian diplomat who was the 17th Permanent Representative of the Republic of Zambia to the United Nations. He was also formerly an ambassador to the United States of America in Washington DC, succeeding Palan Mulonda, who served starting in 2013.",
       "wikidataId": "Q94688094"
     },
     {
@@ -4585,7 +4588,7 @@
           "url": "https://en.wikipedia.org/wiki/David_Mabumba"
         }
       ],
-      "summary": "David Mabumba (born April 23, 1971) is a Zambian politician, a member of the Patriotic Front and the current Member of Parliament for Mwense.",
+      "summary": "David Mabumba (born April 23, 1971) is a Zambian politician and the current Member of Parliament for Mwense.",
       "wikidataId": "Q29556814"
     },
     {
@@ -4879,11 +4882,21 @@
         },
         {
           "categories": [
-            "head_of_state",
-            "head_of_government"
+            "head_of_state"
           ],
           "endDate": "2015-01-25",
           "id": "guy-scott-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2014-10-29",
+          "title": "Head of state"
+        },
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "endDate": "2015-01-25",
+          "id": "guy-scott-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2014-10-28",
@@ -4894,7 +4907,7 @@
             "deputy_leader"
           ],
           "endDate": "2014-10-28",
-          "id": "guy-scott-p3",
+          "id": "guy-scott-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2011-09-23",
@@ -4905,7 +4918,7 @@
             "legislator"
           ],
           "endDate": "1996-01-01",
-          "id": "guy-scott-p4",
+          "id": "guy-scott-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "1991-01-01",
@@ -5123,6 +5136,17 @@
           "portfolio": null,
           "startDate": "2016-08-11",
           "title": "Member of the National Assembly of Zambia"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2021-01-01",
+          "id": "joseph-malanji-p2",
+          "ministry": "Ministry of Foreign Affairs",
+          "portfolio": "foreign_affairs",
+          "startDate": "2018-01-01",
+          "title": "Minister of Foreign Affairs"
         }
       ],
       "sources": [
@@ -5181,42 +5205,6 @@
       ],
       "summary": "Joyce Nonde-Simukoko is a Zambian politician. She was appointed the Minister of Labour and Social Security in the Cabinet of Zambia by President Edgar Chagwa Lungu on 15 September 2016.",
       "wikidataId": "Q27063131"
-    },
-    {
-      "aliases": [
-        "Kabinga Jacus Pande"
-      ],
-      "countryCode": "ZMB",
-      "fullName": "Kabinga Pande",
-      "id": "kabinga-pande",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Minister_of_Foreign_Affairs_of_Zambia%2C_Mr._Kabinga_Pande_meeting_the_Vice_President%2C_Shri_Mohd._Hamid_Ansari%2C_in_Lusaka%2C_Zambia_on_January_07%2C_2010.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "kabinga-pande-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the National Assembly of Zambia",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q1720830"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Kabinga_Pande"
-        }
-      ],
-      "summary": "Kabinga Jacus Pande (born 5 March 1952) is a Zambian politician. Pande was appointed to the position of foreign minister in August 2007, replacing Mundia Sikatana.",
-      "wikidataId": "Q1720830"
     },
     {
       "aliases": [
@@ -5471,6 +5459,52 @@
       ],
       "summary": "Lupando Mwape (15 July 1950 – 21 January 2019) was a Zambian politician. He served as the ninth vice-president of Zambia from 2004 to 2006 under President Levy Mwanawasa, who indicated that, had Mwape not been defeated in the 2006 parliamentary election, he would almost certainly have been re-appointed vice-president.",
       "wikidataId": "Q6704660"
+    },
+    {
+      "aliases": [
+        "Margaret Mhango Mwanakatwe"
+      ],
+      "countryCode": "ZMB",
+      "fullName": "Margaret Mwanakatwe",
+      "id": "margaret-mwanakatwe",
+      "party": "Patriotic Front",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tenth_WTO_Ministerial_Conference_-_Day_3_Margaret_Mwanakatwe_(23182707544).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "margaret-mwanakatwe-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2016-08-11",
+          "title": "Member of the National Assembly of Zambia"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2019-07-14",
+          "id": "margaret-mwanakatwe-p2",
+          "ministry": null,
+          "portfolio": "finance",
+          "startDate": "2018-02-14",
+          "title": "Finance Minister of Zambia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q6759764"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Margaret_Mwanakatwe"
+        }
+      ],
+      "summary": "Margaret Mhango Mwanakatwe is a Zambian politician who was the Minister of Finance from 14 February 2018 to 14 July 2019. She worked previously as a businesswoman, accountant, and bank executive.",
+      "wikidataId": "Q6759764"
     },
     {
       "aliases": [],
@@ -6058,8 +6092,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -6310,8 +6344,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -6758,17 +6792,17 @@
       },
       "endDate": "2016-02-05",
       "engagements": [
-        "Lungu held talks with Pope Francis and discussed the involvement of the catholic church in Zambia.",
-        "President Lungu also received a tour of the St."
+        "Talks highlighted Church–state ties, the Church’s social role, peacebuilding, and shared concerns like migration, climate change, and conflict in Africa.",
+        "Lungu held talks with Pope Francis and discussed the involvement of the catholic church in Zambia."
       ],
       "eventName": null,
       "id": "edgar-lungu--2016-02-05--VAT",
       "officialId": "edgar-lungu",
-      "purpose": "State Visit",
+      "purpose": "On 5 Feb 2016, Pope Francis met Zambian President Edgar Lungu.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Edgar_Lungu"
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_Holy_See_under_Pope_Francis"
         },
         {
           "label": "COLT dataset",
@@ -6777,7 +6811,7 @@
       ],
       "startDate": "2016-02-05",
       "statusHint": null,
-      "type": "state_visit"
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
@@ -7008,8 +7042,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -7647,8 +7681,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -7776,8 +7810,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -7967,8 +8001,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -9083,8 +9117,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -11063,8 +11097,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -12017,11 +12051,11 @@
       "eventName": null,
       "id": "hakainde-hichilema--2022-02-19--VAT",
       "officialId": "hakainde-hichilema",
-      "purpose": "Official visit",
+      "purpose": "Pope Francis met Zambian President Hakainde Hichilema to discuss bilateral ties, the Church’s social role, Covid-19 vaccine access, and pro…",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Hakainde_Hichilema"
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_Holy_See_under_Pope_Francis"
         },
         {
           "label": "COLT dataset",
@@ -12030,7 +12064,7 @@
       ],
       "startDate": "2022-02-19",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "bilateral_meeting"
     },
     {
       "datePrecision": "day",
@@ -12274,8 +12308,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -12404,8 +12438,8 @@
       "destination": {
         "city": "Sharm El Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -12506,8 +12540,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -13120,8 +13154,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -13318,8 +13352,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -13351,8 +13385,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -13823,8 +13857,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -14225,6 +14259,35 @@
       "startDate": "2026-09-29",
       "statusHint": null,
       "type": "state_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Harare",
+        "coordinates": [
+          31.052222222,
+          -17.829166666
+        ],
+        "countryCode": "ZWE",
+        "region": "Africa"
+      },
+      "endDate": "2026-10-22",
+      "engagements": [
+        "Hakainde Hichilema traveled to Zimbabwe to attend the 25th COMESA Summit of Heads of State and Government."
+      ],
+      "eventName": "25th COMESA Summit of Heads of State and Government",
+      "id": "hakainde-hichilema--2026-10-22--ZWE",
+      "officialId": "hakainde-hichilema",
+      "purpose": "25th COMESA Summit of Heads of State and Government",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Hakainde_Hichilema"
+        }
+      ],
+      "startDate": "2026-10-22",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -14720,6 +14783,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Melbourne",
+        "coordinates": [
+          144.963055555,
+          -37.814166666
+        ],
+        "countryCode": "AUS",
+        "region": "Oceania"
+      },
+      "endDate": "1981-10-07",
+      "engagements": [],
+      "eventName": "1981 Commonwealth Heads of Government Meeting",
+      "id": "kenneth-kaunda--1981-09-30--AUS",
+      "officialId": "kenneth-kaunda",
+      "purpose": "Attended the 1981 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1981_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1981-09-30",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "London",
         "coordinates": [
           -0.1276,
@@ -14772,6 +14862,33 @@
       "startDate": "1983-03-29",
       "statusHint": null,
       "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "New Delhi",
+        "coordinates": [
+          77.208888888,
+          28.613888888
+        ],
+        "countryCode": "IND",
+        "region": "Asia"
+      },
+      "endDate": "1983-11-29",
+      "engagements": [],
+      "eventName": "1983 Commonwealth Heads of Government Meeting",
+      "id": "kenneth-kaunda--1983-11-23--IND",
+      "officialId": "kenneth-kaunda",
+      "purpose": "Attended the 1983 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1983_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1983-11-23",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "year",
@@ -14856,6 +14973,33 @@
       "startDate": "1985-02-14",
       "statusHint": null,
       "type": "state_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Nassau",
+        "coordinates": [
+          -77.338611111,
+          25.078055555
+        ],
+        "countryCode": "BHS",
+        "region": "Americas"
+      },
+      "endDate": "1985-10-22",
+      "engagements": [],
+      "eventName": "1985 Commonwealth Heads of Government Meeting",
+      "id": "kenneth-kaunda--1985-10-16--BHS",
+      "officialId": "kenneth-kaunda",
+      "purpose": "Attended the 1985 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1985-10-16",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -15098,8 +15242,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -15595,8 +15739,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -16467,22 +16611,25 @@
           35.897777777
         ],
         "countryCode": "MLT",
-        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2005-11-29",
+      "endDate": "2005-11-27",
       "engagements": [],
-      "eventName": "Commonwealth Heads of Government Meeting (CHOGM)",
-      "id": "levy-mwanawasa--2005-11-21--MLT",
+      "eventName": "2005 Commonwealth Heads of Government Meeting",
+      "id": "levy-mwanawasa--2005-11-25--MLT",
       "officialId": "levy-mwanawasa",
-      "purpose": "Attended Commonwealth Heads of Government Meeting (CHOGM)",
+      "purpose": "Attended the 2005 Commonwealth Heads of Government Meeting",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2005_Commonwealth_Heads_of_Government_Meeting"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2005-11-21",
+      "startDate": "2005-11-25",
       "statusHint": null,
       "type": "summit"
     },
@@ -17509,8 +17656,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -18149,6 +18296,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Apia",
+        "coordinates": [
+          -171.833333333,
+          -13.833333333
+        ],
+        "countryCode": "WSM",
+        "region": "Oceania"
+      },
+      "endDate": "2024-10-26",
+      "engagements": [],
+      "eventName": "2024 Commonwealth Heads of Government Meeting",
+      "id": "mulambo-haimbe--2024-10-25--WSM",
+      "officialId": "mulambo-haimbe",
+      "purpose": "Attended the 2024 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2024-10-25",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "New York City",
         "coordinates": [
           -74.006111111,
@@ -18199,6 +18373,33 @@
       "startDate": "2026-09-26",
       "statusHint": null,
       "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "St. John's",
+        "coordinates": [
+          -61.844722222,
+          17.121111111
+        ],
+        "countryCode": "ATG",
+        "region": "Americas"
+      },
+      "endDate": "2026-11-04",
+      "engagements": [],
+      "eventName": "2026 Commonwealth Heads of Government Meeting",
+      "id": "mulambo-haimbe--2026-11-03--ATG",
+      "officialId": "mulambo-haimbe",
+      "purpose": "Attended the 2026 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2026-11-03",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "month",

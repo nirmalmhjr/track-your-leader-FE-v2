@@ -32,18 +32,6 @@
           "portfolio": "foreign_affairs",
           "startDate": "1963-09-04",
           "title": "Minister of Foreign Affairs of Algeria"
-        },
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": null,
-          "id": "abd-al-aziz-boutafliqa-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Permanent Representative of Algeria to the United Nations",
-          "undated": true
         }
       ],
       "sources": [
@@ -170,7 +158,7 @@
       ],
       "countryCode": "DZA",
       "fullName": "Abderrahmane Farès",
-      "id": "abderrahmane-fares",
+      "id": "abderrahmane-fares-fra",
       "party": "National Liberation Front",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Abderrahmane_Far%C3%A8s.jpg?width=160",
       "positions": [
@@ -179,7 +167,7 @@
             "head_of_state"
           ],
           "endDate": "1962-09-20",
-          "id": "abderrahmane-fares-p1",
+          "id": "abderrahmane-fares-fra-p1",
           "ministry": null,
           "portfolio": null,
           "startDate": "1962-07-03",
@@ -189,8 +177,9 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "FRA",
           "endDate": "1946-06-10",
-          "id": "abderrahmane-fares-p2",
+          "id": "abderrahmane-fares-fra-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "1946-02-20",
@@ -354,10 +343,46 @@
       "wikidataId": null
     },
     {
+      "aliases": [
+        "Mustafa Said Al-Uali",
+        "Mustafà Said Al-Uali"
+      ],
+      "countryCode": "DZA",
+      "fullName": "El-Ouali Mustapha Sayed",
+      "id": "el-ouali-mustapha-sayed",
+      "party": "Polisario Front",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/40000pesetassaharauisoro1997_(cropped).JPG?width=160",
+      "positions": [
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "endDate": "1976-06-09",
+          "id": "el-ouali-mustapha-sayed-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1976-02-27",
+          "title": "President of Algeria"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q285662"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/El-Ouali_Mustapha_Sayed"
+        }
+      ],
+      "summary": "El-Ouali Mustapha Sayed (1948 – 9 June 1976) was a Sahrawi nationalist leader who was the co-founder and second secretary-general of the Polisario Front.",
+      "wikidataId": "Q285662"
+    },
+    {
       "aliases": [],
       "countryCode": "DZA",
       "fullName": "Ferhat Abbas",
-      "id": "ferhat-abbas",
+      "id": "ferhat-abbas-fra",
       "party": "National Liberation Front",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ferhat_Abbas_-_algerischer_Staatspr%C3%A4sident.jpg?width=160",
       "positions": [
@@ -366,7 +391,7 @@
             "head_of_state"
           ],
           "endDate": "1963-09-15",
-          "id": "ferhat-abbas-p1",
+          "id": "ferhat-abbas-fra-p1",
           "ministry": null,
           "portfolio": null,
           "startDate": "1962-09-25",
@@ -376,8 +401,9 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "FRA",
           "endDate": "1946-11-27",
-          "id": "ferhat-abbas-p2",
+          "id": "ferhat-abbas-fra-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "1946-06-02",
@@ -517,6 +543,7 @@
           "categories": [
             "head_of_state"
           ],
+          "countryCode": "ESP",
           "endDate": "1988-01-01",
           "id": "muhammad-ibn-ahmad-abd-al-ghani-p1",
           "ministry": null,
@@ -1376,7 +1403,7 @@
       "fullName": "Sifi Ghrieb",
       "id": "sifi-ghrieb",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sifi_Ghrieb%2C_August_2026.png?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sifi_Ghrieb_Moscow_2026.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -1588,7 +1615,7 @@
           "url": "https://www.wikidata.org/wiki/Q20109531"
         }
       ],
-      "summary": "Civil servant, Algeria.",
+      "summary": "",
       "wikidataId": "Q20109531"
     },
     {
@@ -1808,7 +1835,7 @@
       "aliases": [],
       "countryCode": "DZA",
       "fullName": "Abdelatif Rahal",
-      "id": "abdelatif-rahal",
+      "id": "abdelatif-rahal-fra",
       "party": null,
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/PHOTO_Rahal.jpg?width=160",
       "positions": [
@@ -1817,7 +1844,7 @@
             "minister"
           ],
           "endDate": "1991-10-15",
-          "id": "abdelatif-rahal-p1",
+          "id": "abdelatif-rahal-fra-p1",
           "ministry": "Ministry of the Interior of Algeria",
           "portfolio": "home_affairs",
           "startDate": "1991-06-05",
@@ -1827,8 +1854,9 @@
           "categories": [
             "regional_leader"
           ],
+          "countryCode": "FRA",
           "endDate": "1962-07-05",
-          "id": "abdelatif-rahal-p2",
+          "id": "abdelatif-rahal-fra-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "1962-06-20",
@@ -2880,7 +2908,7 @@
       "aliases": [],
       "countryCode": "DZA",
       "fullName": "Ahmed Francis",
-      "id": "ahmed-francis",
+      "id": "ahmed-francis-fra",
       "party": "Democratic Union of the Algerian Manifesto",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ahmed-francis.jpg?width=160",
       "positions": [
@@ -2889,7 +2917,7 @@
             "minister"
           ],
           "endDate": "1963-09-04",
-          "id": "ahmed-francis-p1",
+          "id": "ahmed-francis-fra-p1",
           "ministry": null,
           "portfolio": "finance",
           "startDate": "1962-09-27",
@@ -2899,13 +2927,13 @@
           "categories": [
             "legislator"
           ],
-          "endDate": null,
-          "id": "ahmed-francis-p2",
+          "countryCode": "FRA",
+          "endDate": "1946-11-27",
+          "id": "ahmed-francis-fra-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
-          "title": "Member of the French National Assembly",
-          "undated": true
+          "startDate": "1946-06-02",
+          "title": "Member of the French National Assembly"
         }
       ],
       "sources": [
@@ -2976,7 +3004,7 @@
           "url": "https://www.wikidata.org/wiki/Q65227731"
         }
       ],
-      "summary": "Civil servant, Algeria.",
+      "summary": "",
       "wikidataId": "Q65227731"
     },
     {
@@ -3280,6 +3308,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "EGY",
           "endDate": "1964-12-02",
           "id": "amar-ouzegane-p1",
           "ministry": null,
@@ -3291,8 +3320,20 @@
           "categories": [
             "legislator"
           ],
-          "endDate": null,
+          "countryCode": "FRA",
+          "endDate": "1946-06-10",
           "id": "amar-ouzegane-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1945-10-21",
+          "title": "Member of the French National Assembly"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "amar-ouzegane-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -3796,7 +3837,7 @@
           "url": "https://www.wikidata.org/wiki/Q2821765"
         }
       ],
-      "summary": "Docent, Algeria.",
+      "summary": "",
       "wikidataId": "Q2821765"
     },
     {
@@ -3829,7 +3870,7 @@
           "url": "https://en.wikipedia.org/wiki/Brahim_Merad"
         }
       ],
-      "summary": "Brahim Merad is an Algerian politician currently serving as Minister of State in charge of Inspection of State Services and Local Authorities, a position he has held since September 2025. He previously served as the Minister of Interior, Local Authorities and National Planning from 2022 to 2025.",
+      "summary": "Brahim Merad is an Algerian politician who has been serving as Minister of State, Minister of Interior and Local Authorities since October 2026. He previously held the portfolio from September 2022 to September 2025, before being appointed Minister of State in charge of Inspection of State Services and Local Authorities.",
       "wikidataId": "Q113947623"
     },
     {
@@ -4154,7 +4195,7 @@
           "url": "https://www.wikidata.org/wiki/Q19629326"
         }
       ],
-      "summary": "Civil servant, Algeria.",
+      "summary": "",
       "wikidataId": "Q19629326"
     },
     {
@@ -4578,7 +4619,7 @@
           "url": "https://www.wikidata.org/wiki/Q83875272"
         }
       ],
-      "summary": "Civil servant, Algeria.",
+      "summary": "",
       "wikidataId": "Q83875272"
     },
     {
@@ -5104,7 +5145,7 @@
           "url": "https://www.wikidata.org/wiki/Q97397923"
         }
       ],
-      "summary": "Civil servant, Algeria.",
+      "summary": "",
       "wikidataId": "Q97397923"
     },
     {
@@ -5144,7 +5185,7 @@
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/algeria/"
         }
       ],
-      "summary": "Judge, Algeria.",
+      "summary": "",
       "wikidataId": "Q131295734"
     },
     {
@@ -5806,7 +5847,7 @@
           "url": "https://www.wikidata.org/wiki/Q3318791"
         }
       ],
-      "summary": "Civil servant, Algeria.",
+      "summary": "",
       "wikidataId": "Q3318791"
     },
     {
@@ -6105,7 +6146,7 @@
       "aliases": [],
       "countryCode": "DZA",
       "fullName": "Muhammad al-Amin Dabbaghin",
-      "id": "muhammad-al-amin-dabbaghin",
+      "id": "muhammad-al-amin-dabbaghin-fra",
       "party": "Movement for the Triumph of Democratic Liberties",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mohamed_Lamine_Debaghine_(cropped).jpg?width=160",
       "positions": [
@@ -6114,7 +6155,7 @@
             "minister"
           ],
           "endDate": "1959-03-15",
-          "id": "muhammad-al-amin-dabbaghin-p1",
+          "id": "muhammad-al-amin-dabbaghin-fra-p1",
           "ministry": "Ministry of Foreign Affairs of Algeria",
           "portfolio": "foreign_affairs",
           "startDate": "1958-09-19",
@@ -6124,8 +6165,9 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "FRA",
           "endDate": "1951-04-01",
-          "id": "muhammad-al-amin-dabbaghin-p2",
+          "id": "muhammad-al-amin-dabbaghin-fra-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "1946-11-01",
@@ -6336,7 +6378,7 @@
           "url": "https://en.wikipedia.org/wiki/Mohammed_Seddik_Benyahia"
         }
       ],
-      "summary": "Mohammed Seddik Benyahia or Ben Yahia was an Algerian politician and a militant nationalist during the war in Algeria. After independence he was Minister of Information (1967–1971), Higher Education (1971–1977), Finance (1977–1979), and Foreign Affairs (1979–1982).",
+      "summary": "Mohammed Seddik Benyahia or Ben Yahia was an Algerian politician and a militant nationalist during the Algerian War. After independence he was Minister of Information (1967–1971), Higher Education (1971–1977), Finance (1977–1979), and Foreign Affairs (1979–1982).",
       "wikidataId": "Q510018"
     },
     {
@@ -7199,7 +7241,7 @@
           "url": "https://en.wikipedia.org/wiki/Sa%C3%AFd_Sayoud"
         }
       ],
-      "summary": "Saïd Sayoud (Arabic: سعيد سعيود) is an Algerian politician who has been serving as Minister of Interior, Local Authorities and Transport since September 2025. He was preceded by Mohamed El Habib Zahana.",
+      "summary": "Saïd Sayoud is an Algerian politician who has been serving as Minister of Transport from November 2024 to September 2025, before heading the combined Ministry of Interior, Local Authorities and Transport. Following the separation of the portfolios on 13 October 2026, he returned to the position of Minister of Transport.",
       "wikidataId": "Q131316901"
     },
     {
@@ -8428,17 +8470,6 @@
           "id": "amar-bendjama-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2023-04-01",
-          "title": "Permanent Representative of Algeria to the United Nations"
-        },
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": null,
-          "id": "amar-bendjama-p2",
-          "ministry": null,
-          "portfolio": null,
           "startDate": "2026-10-05",
           "title": "Permanent Representative to the UN, New York"
         }
@@ -8491,9 +8522,13 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q27554960"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Djamel_Ould_Abbes"
         }
       ],
-      "summary": "Algerian politician.",
+      "summary": "Djamel Ould Abbes was an Algerian doctor and politician.",
       "wikidataId": "Q27554960"
     },
     {
@@ -9106,8 +9141,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -9755,8 +9790,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -10503,8 +10538,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -12835,8 +12870,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -12953,8 +12988,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -14812,34 +14847,6 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "New Delhi",
-        "coordinates": [
-          77.209,
-          28.6139
-        ],
-        "countryCode": "IND",
-        "precision": "country",
-        "region": "Asia"
-      },
-      "endDate": "2019-02-01",
-      "engagements": [],
-      "eventName": null,
-      "id": "abdelkader-messahel--2019-01-30--IND",
-      "officialId": "abdelkader-messahel",
-      "purpose": "Visit to India",
-      "sources": [
-        {
-          "label": "Ministry of External Affairs, India",
-          "url": "https://www.mea.gov.in/incoming-visit-info?1/1147/Visit_of_Minister_of_Foreign_Affairs_of_the_Peoples_Democratic_Republic_of_Algeria_to_India_30_January__01_February_2019"
-        }
-      ],
-      "startDate": "2019-01-30",
-      "statusHint": null,
-      "type": "other"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
         "city": "Berlin",
         "coordinates": [
           13.383333333,
@@ -14906,8 +14913,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -15587,8 +15594,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -15852,6 +15859,33 @@
       "startDate": "2026-07-15",
       "statusHint": null,
       "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Antalya",
+        "coordinates": [
+          30.69556,
+          36.90812
+        ],
+        "countryCode": "TUR",
+        "region": "Asia"
+      },
+      "endDate": "2026-11-12",
+      "engagements": [],
+      "eventName": null,
+      "id": "abdelmadjid-tebboune--2026-11-12--TUR",
+      "officialId": "abdelmadjid-tebboune",
+      "purpose": "Attended the 2026 United Nations Climate Change Conference (COP31).",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Abdelmadjid_Tebboune"
+        }
+      ],
+      "startDate": "2026-11-12",
+      "statusHint": null,
+      "type": "conference"
     },
     {
       "datePrecision": "month",
@@ -16858,8 +16892,8 @@
       "endDate": "1959-06-09",
       "engagements": [],
       "eventName": null,
-      "id": "ferhat-abbas--1959-06-09--SRB",
-      "officialId": "ferhat-abbas",
+      "id": "ferhat-abbas-fra--1959-06-09--SRB",
+      "officialId": "ferhat-abbas-fra",
       "purpose": "Visit to Serbia",
       "sources": [
         {
@@ -17337,8 +17371,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",

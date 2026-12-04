@@ -199,50 +199,6 @@
     {
       "aliases": [],
       "countryCode": "BGD",
-      "fullName": "Abdus Sattar",
-      "id": "abdus-sattar",
-      "party": "Bangladesh Nationalist Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/President_Sattar_1981_(cropped).jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "head_of_state"
-          ],
-          "endDate": "1982-03-24",
-          "id": "abdus-sattar-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1981-05-30",
-          "title": "President of Bangladesh"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1956-09-12",
-          "id": "abdus-sattar-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1956-03-17",
-          "title": "Federal Minister for Interior"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q317969"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Abdus_Sattar_(president)"
-        }
-      ],
-      "summary": "Abdus Sattar (1 March 1906 – 5 October 1985) was a Bangladeshi statesman. A leader of the Bangladesh Nationalist Party (BNP), he served as the president of Bangladesh from 1981 to 1982, and earlier as the vice president.",
-      "wikidataId": "Q317969"
-    },
-    {
-      "aliases": [],
-      "countryCode": "BGD",
       "fullName": "Abu Sadat Mohammad Sayem",
       "id": "abu-sadat-mohammad-sayem",
       "party": "Bangladesh Awami League",
@@ -672,7 +628,7 @@
           "url": "https://en.wikipedia.org/wiki/Sheikh_Mujibur_Rahman"
         }
       ],
-      "summary": "Sheikh Mujibur Rahman (17 March 1920 – 15 August 1975) was a Bangladeshi politician, revolutionary, statesman, activist, and diarist who was the founding president of Bangladesh. As the leader of Bangladesh, he led the country as its president and prime minister from 1972 until his assassination in a coup d'état in 1975.",
+      "summary": "Sheikh Mujibur Rahman (17 March 1920 – 15 August 1975) was a Bangladeshi politician, revolutionary, statesman, activist, and diarist who was the founding president of Bangladesh. As the leader of Bangladesh, he led the country as its 1st and 3rd president, and 2nd prime minister, from 1971 until his assassination in a coup d'état in 1975.",
       "wikidataId": "Q191375"
     },
     {
@@ -718,66 +674,6 @@
       ],
       "summary": "Syed Nazrul Islam (1925 – 3 November 1975) was a Bangladeshi politician and a senior leader of the Awami League. During the Bangladesh War of Independence, he was declared as the Acting President of Bangladesh by the Provisional Government.",
       "wikidataId": "Q3346340"
-    },
-    {
-      "aliases": [
-        "General Zia",
-        "Major Zia",
-        "President Zia",
-        "Shahid Ziaur Rahman"
-      ],
-      "countryCode": "BGD",
-      "fullName": "Ziaur Rahman",
-      "id": "ziaur-rahman",
-      "party": "Bangladesh Nationalist Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bangladeshi_president_Ziaur_Rahman%2C_Bir_Uttom.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "head_of_state"
-          ],
-          "endDate": "1981-05-30",
-          "id": "ziaur-rahman-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1977-04-21",
-          "title": "President of Bangladesh"
-        },
-        {
-          "categories": [
-            "military_leader"
-          ],
-          "endDate": "1978-04-28",
-          "id": "ziaur-rahman-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1975-11-07",
-          "title": "Chief of Army Staff"
-        },
-        {
-          "categories": [
-            "military_leader"
-          ],
-          "endDate": "1975-11-03",
-          "id": "ziaur-rahman-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1975-08-24",
-          "title": "Chief of Army Staff"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q198313"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Ziaur_Rahman"
-        }
-      ],
-      "summary": "Ziaur Rahman (19 January 1936 – 30 May 1981) was a Bangladeshi military leader and politician who served as the sixth president of Bangladesh from 1977 until his assassination in 1981. One of the leading figures of the country's independence war, Zia broadcast the Bangladeshi declaration of independence in March 1971 from Chittagong.",
-      "wikidataId": "Q198313"
     },
     {
       "aliases": [
@@ -1264,6 +1160,17 @@
           "portfolio": "defence",
           "startDate": null,
           "title": "Minister of Defense"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": null,
+          "id": "tarique-rahman-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-01-09",
+          "title": "Chairman of the Bangladesh Nationalist Party"
         }
       ],
       "sources": [
@@ -1602,7 +1509,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/AK_Abdul_Momen"
+          "url": "https://en.wikipedia.org/wiki/A._K._Abdul_Momen"
         }
       ],
       "summary": "Abul Kalam Abdul Momen (born 23 August 1947), known as AK Abdul Momen, is a Bangladeshi economist, diplomat, and politician who served as minister of foreign affairs from January 2019 to January 2024. He served as permanent representative of Bangladesh to the United Nations from August 2009 until October 2015.",
@@ -1687,7 +1594,7 @@
           "url": "https://en.wikipedia.org/wiki/AKM_Mozammel_Haque_(politician)"
         }
       ],
-      "summary": "AKM Mozammel Haque is a BAL politician. He was the Minister for Liberation War Affairs from 2014 to 2024 and is also a former Jatiya Sangsad member representing the Gazipur-1 constituency.",
+      "summary": "AKM Mozammel Haque is a Bangladesh Awami League politician. He was the Minister for Liberation War Affairs from 2014 to 2024.",
       "wikidataId": "Q28225262"
     },
     {
@@ -1842,7 +1749,7 @@
           "url": "https://en.wikipedia.org/wiki/Andaleeve_Rahman"
         }
       ],
-      "summary": "Andaleeve Rahman Partho is a Bangladeshi barrister and politician who has served as the leader of the Bangladesh Jatiya Party since 2008 and minister for information and broadcasting since August 2026. A former chairman of the Parliamentary Standing Committee on the Ministry of Law, Justice and Parliamentary Affairs, Partha is also a member of parliament representing the Bhola-1 constituency.",
+      "summary": "Andaleeve Rahman Partho is a Bangladeshi barrister and politician who has served as the leader of the Bangladesh Jatiya Party since 2008 and minister for information and broadcasting since August 2026. A former chairman of the Parliamentary Standing Committee on the Ministry of Law, Justice and Parliamentary Affairs, Partho is also a member of parliament representing the Bhola-1 constituency.",
       "wikidataId": "Q16215057"
     },
     {
@@ -1971,7 +1878,7 @@
           "url": "https://en.wikipedia.org/wiki/Asadul_Habib_Dulu"
         }
       ],
-      "summary": "Asadul Habib Dulu (born 5 August 1960), also known as Engineer Dulu, is a politician of the Bangladesh Nationalist Party and the incumbent Jatiya Sangsad member representing the Lalmonirhat-3 constituency since February 2026. He has been the incumbent minister of disaster management and relief since February 2026.",
+      "summary": "Asadul Habib Dulu (born 5 August 1960) is a politician of the Bangladesh Nationalist Party and the incumbent Jatiya Sangsad member representing the Lalmonirhat-3 constituency since February 2026. He has been the incumbent minister of disaster management and relief since February 2026.",
       "wikidataId": "Q29943095"
     },
     {
@@ -3710,7 +3617,7 @@
           "url": "https://en.wikipedia.org/wiki/Osman_Faruk"
         }
       ],
-      "summary": "Osman Faruk is a Bangladesh Nationalist Party politician and a former minister of education of Bangladesh. He served as a Bangladesh Nationalist Party member representing the Kishoreganj-3 constituency.",
+      "summary": "Osman Faruk is a Bangladesh Nationalist Party (BNP) politician and a former minister of education of Bangladesh. He served as a BNP member representing the Kishoreganj-3 and Kishoreganj-4 constituencies.",
       "wikidataId": "Q28839572"
     },
     {
@@ -4814,7 +4721,7 @@
       "fullName": "Ahmed Azam Khan",
       "id": "ahmed-azam-khan",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2026-03-12_Ahmed_Azam_Khan%2C_Jatiya_Sangsad_Bhaban%2C_Dhaka_(cropped).jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ahmed_Azam_Khan_presenting_honorary_crests_to_Hafizuddin_Ahmad_at_the_July_Mass_Uprising_Day_reception%2C_Bangladesh-China_Friendship_Exhibition_Center%2C_Dhaka%2C_2026-08-05_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -4840,6 +4747,35 @@
       ],
       "summary": "Ahmed Azam Khan (born 14 January 1957) is a Bangladeshi lawyer, politician and a vice chairman of the Bangladesh Nationalist Party (BNP). He is the incumbent Jatiya Sangsad member respresenting the Tangail-8 constituency and the incumbent Minister for Liberation War Affairs since March 2026.",
       "wikidataId": "Q138653340"
+    },
+    {
+      "aliases": [],
+      "countryCode": "BGD",
+      "fullName": "Humaiun Kobir",
+      "id": "humaiun-kobir",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": null,
+          "id": "humaiun-kobir-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-11-03",
+          "title": "Acting Minister of Foreign Affairs"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
     },
     {
       "aliases": [],
@@ -4871,7 +4807,7 @@
           "url": "https://en.wikipedia.org/wiki/Md._Jashim_Uddin_(politician)"
         }
       ],
-      "summary": "Md. Jashim Uddin is a Bangladeshi politician of the Bangladesh Jamaat-e-Islami.",
+      "summary": "Md. Jashim Uddin is a Bangladeshi politician of the Bangladesh Nationalist Party.",
       "wikidataId": "Q138757785"
     },
     {
@@ -4935,6 +4871,97 @@
       ],
       "summary": "",
       "wikidataId": null
+    },
+    {
+      "aliases": [
+        "Md. Touhid Hossain"
+      ],
+      "countryCode": "BGD",
+      "fullName": "Muhammad Touhid Hossain",
+      "id": "md-touhid-hossain",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Md._Touhid_Hossain_at_CHOGM_2024_-_000173704_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2024-10-26",
+          "id": "md-touhid-hossain-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2024-10-25",
+          "title": "Adviser for Foreign Affairs"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024_Commonwealth_Heads_of_Government_Meeting"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Md._Touhid_Hossain"
+        }
+      ],
+      "summary": "Mohammad Touhid Hossain is the incumbent Adviser of Foreign Affairs to the Interim government of Bangladesh and a former foreign secretary of Bangladesh. He also served as a High commissioner of Bangladesh to South Africa.",
+      "wikidataId": "Q110471364"
+    },
+    {
+      "aliases": [],
+      "countryCode": "BGD",
+      "fullName": "Abdus Sattar",
+      "id": "abdus-sattar",
+      "party": "Bangladesh Nationalist Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/President_Sattar_1981_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "1984-05-01",
+          "id": "abdus-sattar-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1981-05-30",
+          "title": "Chairman of the Bangladesh Nationalist Party"
+        },
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "endDate": "1982-03-24",
+          "id": "abdus-sattar-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1981-05-30",
+          "title": "President of Bangladesh"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "countryCode": "PAK",
+          "endDate": "1956-09-12",
+          "id": "abdus-sattar-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1956-03-17",
+          "title": "Federal Minister for Interior"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q317969"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Abdus_Sattar_(president)"
+        }
+      ],
+      "summary": "Abdus Sattar (1 March 1906 – 5 October 1985) was a Bangladeshi statesman. A leader of the Bangladesh Nationalist Party (BNP), he served as the president of Bangladesh from 1981 to 1982, and earlier as the vice president.",
+      "wikidataId": "Q317969"
     },
     {
       "aliases": [],
@@ -5098,8 +5125,19 @@
           "categories": [
             "party_leader"
           ],
-          "endDate": "2014-01-24",
+          "endDate": "2025-01-30",
           "id": "khaleda-zia-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1984-05-01",
+          "title": "Chairman of the Bangladesh Nationalist Party"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "2014-01-24",
+          "id": "khaleda-zia-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "2009-01-25",
@@ -5110,7 +5148,7 @@
             "legislator"
           ],
           "endDate": "2014-01-24",
-          "id": "khaleda-zia-p2",
+          "id": "khaleda-zia-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2009-01-25",
@@ -5121,7 +5159,7 @@
             "head_of_government"
           ],
           "endDate": "2006-10-29",
-          "id": "khaleda-zia-p3",
+          "id": "khaleda-zia-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2001-10-10",
@@ -5132,7 +5170,7 @@
             "minister"
           ],
           "endDate": "2006-10-27",
-          "id": "khaleda-zia-p4",
+          "id": "khaleda-zia-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "2001-10-28",
@@ -5143,7 +5181,7 @@
             "legislator"
           ],
           "endDate": "2006-10-27",
-          "id": "khaleda-zia-p5",
+          "id": "khaleda-zia-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": "2001-10-28",
@@ -5154,7 +5192,7 @@
             "party_leader"
           ],
           "endDate": "2001-07-13",
-          "id": "khaleda-zia-p6",
+          "id": "khaleda-zia-p7",
           "ministry": null,
           "portfolio": null,
           "startDate": "1996-07-14",
@@ -5165,7 +5203,7 @@
             "legislator"
           ],
           "endDate": "2001-07-13",
-          "id": "khaleda-zia-p7",
+          "id": "khaleda-zia-p8",
           "ministry": null,
           "portfolio": null,
           "startDate": "1996-07-14",
@@ -5176,7 +5214,7 @@
             "minister"
           ],
           "endDate": "1996-03-30",
-          "id": "khaleda-zia-p8",
+          "id": "khaleda-zia-p9",
           "ministry": null,
           "portfolio": null,
           "startDate": "1996-03-19",
@@ -5187,7 +5225,7 @@
             "legislator"
           ],
           "endDate": "1996-03-30",
-          "id": "khaleda-zia-p9",
+          "id": "khaleda-zia-p10",
           "ministry": null,
           "portfolio": null,
           "startDate": "1996-03-19",
@@ -5198,7 +5236,7 @@
             "head_of_government"
           ],
           "endDate": "1996-03-30",
-          "id": "khaleda-zia-p10",
+          "id": "khaleda-zia-p11",
           "ministry": null,
           "portfolio": null,
           "startDate": "1991-03-20",
@@ -5209,7 +5247,7 @@
             "minister"
           ],
           "endDate": "1995-11-24",
-          "id": "khaleda-zia-p11",
+          "id": "khaleda-zia-p12",
           "ministry": null,
           "portfolio": null,
           "startDate": "1991-03-05",
@@ -5220,7 +5258,7 @@
             "legislator"
           ],
           "endDate": "1995-11-24",
-          "id": "khaleda-zia-p12",
+          "id": "khaleda-zia-p13",
           "ministry": null,
           "portfolio": null,
           "startDate": "1991-03-05",
@@ -5237,7 +5275,7 @@
           "url": "https://en.wikipedia.org/wiki/Khaleda_Zia"
         }
       ],
-      "summary": "Begum Khaleda Zia was a Bangladeshi politician who twice served as prime minister of Bangladesh, from 1991 to 1996 and again from 2001 to 2006. She was the first female prime minister of Bangladesh and the second female prime minister in the Muslim world after Benazir Bhutto.",
+      "summary": "Begum Khaleda Zia was a Bangladeshi politician who twice served as prime minister of Bangladesh, from 1991 to 1996 and again from 2001 to 2006. She was the first female prime minister of Bangladesh and the second female prime minister in the Muslim world.",
       "wikidataId": "Q234814"
     },
     {
@@ -5268,6 +5306,77 @@
       ],
       "summary": "",
       "wikidataId": null
+    },
+    {
+      "aliases": [
+        "General Zia",
+        "Major Zia",
+        "President Zia",
+        "Shahid Ziaur Rahman"
+      ],
+      "countryCode": "BGD",
+      "fullName": "Ziaur Rahman",
+      "id": "ziaur-rahman",
+      "party": "Bangladesh Nationalist Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bangladeshi_president_Ziaur_Rahman%2C_Bir_Uttom.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "1981-05-30",
+          "id": "ziaur-rahman-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1977-09-01",
+          "title": "Chairman of the Bangladesh Nationalist Party"
+        },
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "endDate": "1981-05-30",
+          "id": "ziaur-rahman-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1977-04-21",
+          "title": "President of Bangladesh"
+        },
+        {
+          "categories": [
+            "military_leader"
+          ],
+          "endDate": "1978-04-28",
+          "id": "ziaur-rahman-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1975-11-07",
+          "title": "Chief of Army Staff"
+        },
+        {
+          "categories": [
+            "military_leader"
+          ],
+          "endDate": "1975-11-03",
+          "id": "ziaur-rahman-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1975-08-24",
+          "title": "Chief of Army Staff"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q198313"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ziaur_Rahman"
+        }
+      ],
+      "summary": "Ziaur Rahman (19 January 1936 – 30 May 1981) was a Bangladeshi military leader and politician who served as the sixth president of Bangladesh from 1977 until his assassination in 1981. One of the leading figures of the country's independence war, Zia broadcast the Bangladeshi declaration of independence in March 1971 from Chittagong.",
+      "wikidataId": "Q198313"
     },
     {
       "aliases": [
@@ -5850,7 +5959,7 @@
           "id": "matia-chowdhury-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2009-01-01",
+          "startDate": "2014-01-05",
           "title": "Member of the Parliament of Bangladesh"
         },
         {
@@ -5861,7 +5970,7 @@
           "id": "matia-chowdhury-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2014-01-05",
+          "startDate": "2009-01-01",
           "title": "Member of the Parliament of Bangladesh"
         },
         {
@@ -6315,7 +6424,7 @@
           "url": "https://en.wikipedia.org/wiki/Muhammad_Jamiruddin_Sircar"
         }
       ],
-      "summary": "Muhammad Jamiruddin Sircar was a Bangladeshi barrister and politician who served as the acting President of Bangladesh. Prior to serving as president, he served as the Speaker and held ministerial offices.",
+      "summary": "Muhammad Jamiruddin Sircar was a Bangladeshi barrister and politician who served as the acting president of Bangladesh. Prior to serving as president, he served as the Speaker and held ministerial offices.",
       "wikidataId": "Q4159817"
     },
     {
@@ -7258,7 +7367,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Mohammad_Abdul_Hamid"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Shavkat_Mirziyoyev"
         }
       ],
       "startDate": "2019-06-16",
@@ -7296,6 +7405,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Valletta",
+        "coordinates": [
+          14.5125,
+          35.897777777
+        ],
+        "countryCode": "MLT",
+        "region": "Europe"
+      },
+      "endDate": "2015-11-29",
+      "engagements": [],
+      "eventName": "2015 Commonwealth Heads of Government Meeting",
+      "id": "abul-hassan-mahmood-ali--2015-11-27--MLT",
+      "officialId": "abul-hassan-mahmood-ali",
+      "purpose": "Attended the 2015 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2015-11-27",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "New Delhi",
         "coordinates": [
           77.209,
@@ -7318,34 +7454,6 @@
         }
       ],
       "startDate": "2016-03-01",
-      "statusHint": null,
-      "type": "other"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
-        "city": "New Delhi",
-        "coordinates": [
-          77.209,
-          28.6139
-        ],
-        "countryCode": "IND",
-        "precision": "country",
-        "region": "Asia"
-      },
-      "endDate": "2019-02-09",
-      "engagements": [],
-      "eventName": null,
-      "id": "abul-kalam-abdul-momen--2019-02-06--IND",
-      "officialId": "abul-kalam-abdul-momen",
-      "purpose": "Visit to India",
-      "sources": [
-        {
-          "label": "Ministry of External Affairs, India",
-          "url": "https://www.mea.gov.in/incoming-visit-info?1/1149/Visit_of_Minister_of_Foreign_Affairs_of_the_Peoples_Republic_of_Bangladesh_February_0609__2019"
-        }
-      ],
-      "startDate": "2019-02-06",
       "statusHint": null,
       "type": "other"
     },
@@ -7409,8 +7517,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -7647,6 +7755,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "St. John's",
+        "coordinates": [
+          -61.844722222,
+          17.121111111
+        ],
+        "countryCode": "ATG",
+        "region": "Americas"
+      },
+      "endDate": "2026-11-04",
+      "engagements": [],
+      "eventName": "2026 Commonwealth Heads of Government Meeting",
+      "id": "humaiun-kobir--2026-11-03--ATG",
+      "officialId": "humaiun-kobir",
+      "purpose": "Attended the 2026 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2026-11-03",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Washington",
         "coordinates": [
           -77.0369,
@@ -7671,6 +7806,33 @@
       "startDate": "1983-09-24",
       "statusHint": null,
       "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "New Delhi",
+        "coordinates": [
+          77.208888888,
+          28.613888888
+        ],
+        "countryCode": "IND",
+        "region": "Asia"
+      },
+      "endDate": "1983-11-29",
+      "engagements": [],
+      "eventName": "1983 Commonwealth Heads of Government Meeting",
+      "id": "hussain-muhammad-ershad--1983-11-23--IND",
+      "officialId": "hussain-muhammad-ershad",
+      "purpose": "Attended the 1983 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1983_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1983-11-23",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -7703,10 +7865,37 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Nassau",
+        "coordinates": [
+          -77.338611111,
+          25.078055555
+        ],
+        "countryCode": "BHS",
+        "region": "Americas"
+      },
+      "endDate": "1985-10-22",
+      "engagements": [],
+      "eventName": "1985 Commonwealth Heads of Government Meeting",
+      "id": "hussain-muhammad-ershad--1985-10-16--BHS",
+      "officialId": "hussain-muhammad-ershad",
+      "purpose": "Attended the 1985 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1985-10-16",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -7976,8 +8165,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -8192,8 +8381,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -8773,8 +8962,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -8831,8 +9020,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -9130,8 +9319,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -9563,8 +9752,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -9821,8 +10010,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -9930,10 +10119,6 @@
       "officialId": "khaleda-zia",
       "purpose": "State Visit",
       "sources": [
-        {
-          "label": "Ministry of External Affairs, India",
-          "url": "https://www.mea.gov.in/incoming-visit-info?1/536/State_Visit_of_HE_Begum_Khaleda_Zia_Prime_Minister_of_the_Peoples_Republic_of_Bangladesh_to_India2022_March_2006"
-        },
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Khaleda_Zia"
@@ -10070,8 +10255,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -10261,6 +10446,33 @@
       "startDate": "2015-01-01",
       "statusHint": null,
       "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Apia",
+        "coordinates": [
+          -171.833333333,
+          -13.833333333
+        ],
+        "countryCode": "WSM",
+        "region": "Oceania"
+      },
+      "endDate": "2024-10-26",
+      "engagements": [],
+      "eventName": "2024 Commonwealth Heads of Government Meeting",
+      "id": "md-touhid-hossain--2024-10-25--WSM",
+      "officialId": "md-touhid-hossain",
+      "purpose": "Attended the 2024 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2024-10-25",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "year",
@@ -10560,6 +10772,33 @@
       "startDate": "2018-05-01",
       "statusHint": null,
       "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Valletta",
+        "coordinates": [
+          14.5125,
+          35.897777777
+        ],
+        "countryCode": "MLT",
+        "region": "Europe"
+      },
+      "endDate": "2005-11-27",
+      "engagements": [],
+      "eventName": "2005 Commonwealth Heads of Government Meeting",
+      "id": "morshed-khan--2005-11-25--MLT",
+      "officialId": "morshed-khan",
+      "purpose": "Attended the 2005 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2005_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2005-11-25",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -11080,6 +11319,33 @@
       "startDate": "2024-05-01",
       "statusHint": null,
       "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Melbourne",
+        "coordinates": [
+          144.963055555,
+          -37.814166666
+        ],
+        "countryCode": "AUS",
+        "region": "Oceania"
+      },
+      "endDate": "1981-10-07",
+      "engagements": [],
+      "eventName": "1981 Commonwealth Heads of Government Meeting",
+      "id": "shah-azizur-rahman--1981-09-30--AUS",
+      "officialId": "shah-azizur-rahman",
+      "purpose": "Attended the 1981 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1981_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1981-09-30",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -11890,8 +12156,8 @@
       "destination": {
         "city": "Sharm el-Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -12385,7 +12651,6 @@
           27.47135
         ],
         "countryCode": "BTN",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2010-04-29",
@@ -12393,17 +12658,21 @@
         "Met Prime Minister Jigmi Thinley",
         "Gave a public address"
       ],
-      "eventName": "South Asia Association for Regional Cooperation (SAARC) Summit",
-      "id": "sheikh-hasina--2010-04-27--BTN",
+      "eventName": "16th SAARC summit",
+      "id": "sheikh-hasina--2010-04-28--BTN",
       "officialId": "sheikh-hasina",
-      "purpose": "Attended South Asia Association for Regional Cooperation (SAARC) Summit",
+      "purpose": "Attended the 16th SAARC summit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/16th_SAARC_summit"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2010-04-27",
+      "startDate": "2010-04-28",
       "statusHint": null,
       "type": "summit"
     },
@@ -13510,8 +13779,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -14064,8 +14333,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -14422,8 +14691,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -14912,8 +15181,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -16109,8 +16378,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -16646,7 +16915,7 @@
       "eventName": null,
       "id": "tarique-rahman--2026-06-21--MYS",
       "officialId": "tarique-rahman",
-      "purpose": "State Visit",
+      "purpose": "State visit",
       "sources": [
         {
           "label": "Wikipedia",
@@ -16676,7 +16945,7 @@
       "eventName": null,
       "id": "tarique-rahman--2026-06-23--CHN",
       "officialId": "tarique-rahman",
-      "purpose": "State Visit",
+      "purpose": "State visit",
       "sources": [
         {
           "label": "Wikipedia",
@@ -16699,11 +16968,14 @@
         "region": "Americas"
       },
       "endDate": "2026-09-25",
-      "engagements": [],
+      "engagements": [
+        "Tarique Rahman travelled to New York via Istanbul to attend the 81st session of the United Nations General Assembly, his first visit to the city as Prime Minister.",
+        "On 22 September he attended a welcome breakfast hosted by UN Secretary-General António Guterres and a reception hosted by US President Donald Trump for leaders attending the sessi…"
+      ],
       "eventName": "Eighty-first session of the United Nations General Assembly",
       "id": "tarique-rahman--2026-09-21--USA",
       "officialId": "tarique-rahman",
-      "purpose": "To attend Eighty-first session of the United Nations General Assembly",
+      "purpose": "To attend the Eighty-first session of the United Nations General Assembly",
       "sources": [
         {
           "label": "Wikipedia",
@@ -16711,6 +16983,60 @@
         }
       ],
       "startDate": "2026-09-21",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Tokyo",
+        "coordinates": [
+          139.691666666,
+          35.689444444
+        ],
+        "countryCode": "JPN",
+        "region": "Asia"
+      },
+      "endDate": "2026-10-29",
+      "engagements": [],
+      "eventName": null,
+      "id": "tarique-rahman--2026-10-26--JPN",
+      "officialId": "tarique-rahman",
+      "purpose": "State visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Tarique_Rahman"
+        }
+      ],
+      "startDate": "2026-10-26",
+      "statusHint": null,
+      "type": "state_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Antalya",
+        "coordinates": [
+          30.69556,
+          36.90812
+        ],
+        "countryCode": "TUR",
+        "region": "Asia"
+      },
+      "endDate": "2026-11-12",
+      "engagements": [],
+      "eventName": "To attend the 31st United Nations Climate Change Conference (COP31)",
+      "id": "tarique-rahman--2026-11-10--TUR",
+      "officialId": "tarique-rahman",
+      "purpose": "To attend the 31st United Nations Climate Change Conference (COP31)",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Tarique_Rahman"
+        }
+      ],
+      "startDate": "2026-11-10",
       "statusHint": null,
       "type": "conference"
     },

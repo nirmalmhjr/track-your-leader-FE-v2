@@ -71,7 +71,7 @@
           "url": "https://en.wikipedia.org/wiki/Bingu_wa_Mutharika"
         }
       ],
-      "summary": "Bingu wa Mutharika was a Malawian politician and economist who served as the third president of Malawi from 2004 until his death in 2012. A member of the Democratic Progressive Party (DPP), he served as the party's president from 2005 to 2012, and was also the eighth chairperson of the African Union from 2010 to 2011.",
+      "summary": "Bingu wa Mutharika was a Malawian politician and economist who served as the third president of Malawi from 2004 until his death in 2012 and brother of Malawian President Peter Mutharika. A member of the Democratic Progressive Party (DPP), he served as the party's president from 2005 to 2012, and was also the eighth chairperson of the African Union from 2010 to 2011.",
       "wikidataId": "Q181586"
     },
     {
@@ -202,7 +202,7 @@
           "url": "https://en.wikipedia.org/wiki/Joyce_Banda"
         }
       ],
-      "summary": "Joyce Hilda Banda is a Malawian politician, educator, and activist who served as Bingu wa Mutharika, under whom she served as ⠀⠀vice president death of Bingu wa Mutharika, under whom she served as the fourth vice president from 2009 to 2012. A member of the People's Party, Banda has led the party since its creation in 2011.",
+      "summary": "Joyce Hilda Banda is a Malawian politician, educator, and activist who served as the 4th President of Malawi from 2012-2014. She previously served as the vice-president under Bingu wa Mutharika from 2009 till his death in 2012 when she succeeded him as President.",
       "wikidataId": "Q57388"
     },
     {
@@ -971,7 +971,7 @@
           "url": "https://en.wikipedia.org/wiki/Aleke_Banda"
         }
       ],
-      "summary": "Aleke Kadonaphani Banda (1939 – 9 April 2010) was a Malawian politician who served as a Member of Parliament, as Minister of Finance, and as Minister of Agriculture in Malawi. He was also co-founder of 'the Nation Publications Limited'.",
+      "summary": "Aleke Kadonaphani Banda (1939 – 9 April 2010) was a Malawian politician who served as a Member of Parliament, as Minister of Finance, and as Minister of Agriculture in Malawi. He was also the founder of The Nation newspaper and the chairman of its publisher, Nation Publications Limited.",
       "wikidataId": "Q4714730"
     },
     {
@@ -3648,7 +3648,7 @@
           "url": "https://en.wikipedia.org/wiki/Peter_Mukhito"
         }
       ],
-      "summary": "Peter Mukhito Is the Malawi’s minister of Homeland Security since October 2025 , he is also the secretary general of the Democratic Progressive Party (DPP) and a former Inspector General of Police in Malawi. He comes from Chiradzulu District.",
+      "summary": "Peter Mukhito Is the Malawi’s minister of Homeland Security since October 2025 , he is also the secretary general of the Democratic Progressive Party (DPP) and a former Inspector General of Police in Malawi.",
       "wikidataId": "Q7175978"
     },
     {
@@ -5289,7 +5289,7 @@
           "url": "https://en.wikipedia.org/wiki/Monica_Chang'anamuno"
         }
       ],
-      "summary": "Monica Amon Chang’anamuno (born 1980) is a Malawian politician and educator who has bben the Minister of Mining and the Minister of Defence in Malawi. She is a Member of Parliament for Lilongwe North Constituency.",
+      "summary": "Monica Amon Chang’anamuno (born 1980) is a Malawian politician and educator who has been the Minister of Mining and the Minister of Defence in Malawi. She is a Member of Parliament for Lilongwe North Constituency.",
       "wikidataId": "Q110732685"
     },
     {
@@ -6273,8 +6273,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -7748,8 +7748,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -8131,8 +8131,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -9281,6 +9281,33 @@
       "startDate": "2005-11-02",
       "statusHint": null,
       "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Valletta",
+        "coordinates": [
+          14.5125,
+          35.897777777
+        ],
+        "countryCode": "MLT",
+        "region": "Europe"
+      },
+      "endDate": "2005-11-27",
+      "engagements": [],
+      "eventName": "2005 Commonwealth Heads of Government Meeting",
+      "id": "bingu-wa-mutharika--2005-11-25--MLT",
+      "officialId": "bingu-wa-mutharika",
+      "purpose": "Attended the 2005 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2005_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2005-11-25",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -12232,6 +12259,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "St. John's",
+        "coordinates": [
+          -61.844722222,
+          17.121111111
+        ],
+        "countryCode": "ATG",
+        "region": "Americas"
+      },
+      "endDate": "2026-11-04",
+      "engagements": [],
+      "eventName": "2026 Commonwealth Heads of Government Meeting",
+      "id": "george-chaponda--2026-11-03--ATG",
+      "officialId": "george-chaponda",
+      "purpose": "Attended the 2026 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2026-11-03",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Washington",
         "coordinates": [
           -77.0369,
@@ -12368,6 +12422,60 @@
         }
       ],
       "startDate": "1979-08-01",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Melbourne",
+        "coordinates": [
+          144.963055555,
+          -37.814166666
+        ],
+        "countryCode": "AUS",
+        "region": "Oceania"
+      },
+      "endDate": "1981-10-07",
+      "engagements": [],
+      "eventName": "1981 Commonwealth Heads of Government Meeting",
+      "id": "hastings-banda--1981-09-30--AUS",
+      "officialId": "hastings-banda",
+      "purpose": "Attended the 1981 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1981_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1981-09-30",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "New Delhi",
+        "coordinates": [
+          77.208888888,
+          28.613888888
+        ],
+        "countryCode": "IND",
+        "region": "Asia"
+      },
+      "endDate": "1983-11-29",
+      "engagements": [],
+      "eventName": "1983 Commonwealth Heads of Government Meeting",
+      "id": "hastings-banda--1983-11-23--IND",
+      "officialId": "hastings-banda",
+      "purpose": "Attended the 1983 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1983_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1983-11-23",
       "statusHint": null,
       "type": "summit"
     },
@@ -15080,8 +15188,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -15208,8 +15316,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -15885,6 +15993,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Apia",
+        "coordinates": [
+          -171.833333333,
+          -13.833333333
+        ],
+        "countryCode": "WSM",
+        "region": "Oceania"
+      },
+      "endDate": "2024-10-26",
+      "engagements": [],
+      "eventName": "2024 Commonwealth Heads of Government Meeting",
+      "id": "nancy-tembo--2024-10-25--WSM",
+      "officialId": "nancy-tembo",
+      "purpose": "Attended the 2024 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2024-10-25",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "New York City",
         "coordinates": [
           -74.006111111,
@@ -16344,22 +16479,25 @@
           35.897777777
         ],
         "countryCode": "MLT",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2015-11-29",
       "engagements": [],
-      "eventName": "Commonwealth Heads of Government Meeting (CHOGM)",
-      "id": "peter-mutharika--2015-11-21--MLT",
+      "eventName": "2015 Commonwealth Heads of Government Meeting",
+      "id": "peter-mutharika--2015-11-27--MLT",
       "officialId": "peter-mutharika",
-      "purpose": "Attended Commonwealth Heads of Government Meeting (CHOGM)",
+      "purpose": "Attended the 2015 Commonwealth Heads of Government Meeting",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015_Commonwealth_Heads_of_Government_Meeting"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2015-11-21",
+      "startDate": "2015-11-27",
       "statusHint": null,
       "type": "summit"
     },

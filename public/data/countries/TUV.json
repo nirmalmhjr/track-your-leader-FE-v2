@@ -336,7 +336,7 @@
           "url": "https://en.wikipedia.org/wiki/Koloa_Talake"
         }
       ],
-      "summary": "Koloa Fineaso Talake (7 June 1934 – 26 May 2008) was a political figure from the Pacific nation of Tuvalu. He represented the constituency of Vaitupu in the Parliament of Tuvalu from 1993.",
+      "summary": "Koloa Fineaso Talake was a Tuvaluan politician who served as the 7th Prime Minister of Tuvalu from 2001 to 2002. Prior to his tenure as prime minister he was the Minister of Finance of Tuvalu.",
       "wikidataId": "Q965221"
     },
     {
@@ -419,8 +419,8 @@
       ],
       "sources": [
         {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q141611139"
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/tuvalu/"
         },
         {
           "label": "Wikipedia",
@@ -1226,7 +1226,7 @@
           "id": "alesana-seluka-p3",
           "ministry": "Ministry of Finance of Tuvalu",
           "portfolio": "finance",
-          "startDate": "1993-12-10",
+          "startDate": "1989-10-16",
           "title": "Minister of Finance of Tuvalu"
         },
         {
@@ -1239,17 +1239,6 @@
           "portfolio": null,
           "startDate": "1989-10-16",
           "title": "Deputy Prime Minister of Tuvalu"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1993-12-10",
-          "id": "alesana-seluka-p5",
-          "ministry": "Ministry of Finance of Tuvalu",
-          "portfolio": "finance",
-          "startDate": "1989-10-16",
-          "title": "Minister of Finance of Tuvalu"
         }
       ],
       "sources": [
@@ -1452,17 +1441,6 @@
           "id": "bikenibeu-paeniu-p1",
           "ministry": "Ministry of Finance of Tuvalu",
           "portfolio": "finance",
-          "startDate": "2004-08-27",
-          "title": "Minister of Finance of Tuvalu"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2004-08-27",
-          "id": "bikenibeu-paeniu-p2",
-          "ministry": "Ministry of Finance of Tuvalu",
-          "portfolio": "finance",
           "startDate": "2002-08-02",
           "title": "Minister of Finance of Tuvalu"
         },
@@ -1471,7 +1449,7 @@
             "minister"
           ],
           "endDate": "1999-04-27",
-          "id": "bikenibeu-paeniu-p3",
+          "id": "bikenibeu-paeniu-p2",
           "ministry": "Ministry of Foreign Affairs",
           "portfolio": "foreign_affairs",
           "startDate": "1996-12-24",
@@ -1482,7 +1460,7 @@
             "head_of_government"
           ],
           "endDate": "1999-04-27",
-          "id": "bikenibeu-paeniu-p4",
+          "id": "bikenibeu-paeniu-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "1996-12-24",
@@ -1493,7 +1471,7 @@
             "minister"
           ],
           "endDate": "1993-12-10",
-          "id": "bikenibeu-paeniu-p5",
+          "id": "bikenibeu-paeniu-p4",
           "ministry": "Ministry of Foreign Affairs",
           "portfolio": "foreign_affairs",
           "startDate": "1989-10-16",
@@ -1504,7 +1482,7 @@
             "head_of_government"
           ],
           "endDate": "1993-12-10",
-          "id": "bikenibeu-paeniu-p6",
+          "id": "bikenibeu-paeniu-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "1989-10-16",
@@ -3864,8 +3842,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -4368,8 +4346,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -4627,8 +4605,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -4783,22 +4761,25 @@
           -13.833333333
         ],
         "countryCode": "WSM",
-        "precision": "country",
         "region": "Oceania"
       },
-      "endDate": "2024-10-25",
+      "endDate": "2024-10-26",
       "engagements": [],
-      "eventName": "Commonwealth Heads of Government Meeting (CHOGM)",
-      "id": "ben-do--2024-10-24--WSM",
+      "eventName": "2024 Commonwealth Heads of Government Meeting",
+      "id": "ben-do--2024-10-25--WSM",
       "officialId": "ben-do",
-      "purpose": "Attended Commonwealth Heads of Government Meeting (CHOGM)",
+      "purpose": "Attended the 2024 Commonwealth Heads of Government Meeting",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024_Commonwealth_Heads_of_Government_Meeting"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2024-10-24",
+      "startDate": "2024-10-25",
       "statusHint": null,
       "type": "summit"
     },
@@ -5269,6 +5250,33 @@
       "startDate": "2026-09-25",
       "statusHint": null,
       "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "St. John's",
+        "coordinates": [
+          -61.844722222,
+          17.121111111
+        ],
+        "countryCode": "ATG",
+        "region": "Americas"
+      },
+      "endDate": "2026-11-04",
+      "engagements": [],
+      "eventName": "2026 Commonwealth Heads of Government Meeting",
+      "id": "ben-do--2026-11-03--ATG",
+      "officialId": "ben-do",
+      "purpose": "Attended the 2026 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2026-11-03",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -5834,8 +5842,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -5884,6 +5892,33 @@
       "startDate": "2015-09-08",
       "statusHint": null,
       "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Valletta",
+        "coordinates": [
+          14.5125,
+          35.897777777
+        ],
+        "countryCode": "MLT",
+        "region": "Europe"
+      },
+      "endDate": "2015-11-29",
+      "engagements": [],
+      "eventName": "2015 Commonwealth Heads of Government Meeting",
+      "id": "enele-sopoaga--2015-11-27--MLT",
+      "officialId": "enele-sopoaga",
+      "purpose": "Attended the 2015 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2015-11-27",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -6583,6 +6618,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Valletta",
+        "coordinates": [
+          14.5125,
+          35.897777777
+        ],
+        "countryCode": "MLT",
+        "region": "Europe"
+      },
+      "endDate": "2005-11-27",
+      "engagements": [],
+      "eventName": "2005 Commonwealth Heads of Government Meeting",
+      "id": "filoimea-telito--2005-11-25--MLT",
+      "officialId": "filoimea-telito",
+      "purpose": "Attended the 2005 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2005_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2005-11-25",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Wellington",
         "coordinates": [
           174.7762,
@@ -7052,8 +7114,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -7082,8 +7144,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -7705,8 +7767,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -7791,8 +7853,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -8319,8 +8381,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -8433,8 +8495,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",

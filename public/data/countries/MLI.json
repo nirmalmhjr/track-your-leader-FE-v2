@@ -122,7 +122,7 @@
       "fullName": "Assimi Goïta",
       "id": "assimi-goita",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Assimi_Go%C3%AFta_in_July_2023.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Assimi_Goita_at_the_Kremlin_(2026-10-30)_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -180,10 +180,10 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Assimi_Go%C3%AFta"
+          "url": "https://en.wikipedia.org/wiki/Assimi_Goita"
         }
       ],
-      "summary": "Assimi Goïta (born 9 November 1983) is a Malian politician and military officer who has ruled Mali since 2021. He has served as the sixth president of Mali since 2025, previously serving as the interim vice president under Interim President Bah Ndaw from 2020 to 2021 and then as the interim president until 2025.",
+      "summary": "Assimi Goita (born 9 November 1983) is a Malian politician and military officer who has ruled Mali since 2021. He has served as the sixth president of Mali since 2025, previously serving as the interim vice president under Interim President Bah Ndaw from 2020 to 2021 and then as the interim president until 2025.",
       "wikidataId": "Q98497406"
     },
     {
@@ -364,7 +364,7 @@
       ],
       "countryCode": "MLI",
       "fullName": "Modibo Keïta",
-      "id": "modibo-keita",
+      "id": "modibo-keita-fra",
       "party": "Sudanese Union – African Democratic Rally",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/JFKWHP-KN-C18793-A_(cropped2).jpg?width=160",
       "positions": [
@@ -373,7 +373,7 @@
             "head_of_state"
           ],
           "endDate": "1968-11-19",
-          "id": "modibo-keita-p1",
+          "id": "modibo-keita-fra-p1",
           "ministry": null,
           "portfolio": null,
           "startDate": "1960-09-22",
@@ -383,8 +383,21 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "FRA",
+          "endDate": "1959-07-15",
+          "id": "modibo-keita-fra-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1958-12-09",
+          "title": "Member of the French National Assembly"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "countryCode": "FRA",
           "endDate": "1956-01-01",
-          "id": "modibo-keita-p2",
+          "id": "modibo-keita-fra-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "1956-01-01",
@@ -395,7 +408,7 @@
             "minister"
           ],
           "endDate": null,
-          "id": "modibo-keita-p3",
+          "id": "modibo-keita-fra-p4",
           "ministry": "Ministry of Foreign Affairs",
           "portfolio": "foreign_affairs",
           "startDate": null,
@@ -537,10 +550,10 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Abdoulaye_Ma%C3%AFga_(officer)"
+          "url": "https://en.wikipedia.org/wiki/Abdoulaye_Maiga_(officer)"
         }
       ],
-      "summary": "Lieutenant Colonel Abdoulaye Maïga (born 12 May 1981) is a Malian military officer currently serving as the government spokesman. He was temporarily appointed interim prime minister of Mali on 21 August 2022 to 5 December 2022, and again since 21 November 2024.",
+      "summary": "Abdoulaye Maiga (born 12 May 1981) is a Malian military officer and politician who is serving as the interim prime minister of Mali since November 2024, previously serving in the position from August to December 2022. Maiga is a lieutenant colonel in the Malian National Gendarmerie, which is a military force with law enforcement duties among the civilian population and is part of the Malian armed forces.",
       "wikidataId": "Q113577661"
     },
     {
@@ -3811,7 +3824,7 @@
           "url": "https://www.wikidata.org/wiki/Q107710573"
         }
       ],
-      "summary": "Statesperson, Mali.",
+      "summary": "",
       "wikidataId": "Q107710573"
     },
     {
@@ -11195,8 +11208,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -15240,8 +15253,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -15651,6 +15664,34 @@
       "startDate": "2025-06-22",
       "statusHint": null,
       "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Moscow",
+        "coordinates": [
+          37.6175,
+          55.750555555
+        ],
+        "countryCode": "RUS",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2026-10-30",
+      "engagements": [],
+      "eventName": null,
+      "id": "assimi-goita--2026-10-30--RUS",
+      "officialId": "assimi-goita",
+      "purpose": "Conversation with Interim President of the Republic of Mali Assimi Goita",
+      "sources": [
+        {
+          "label": "Kremlin (CC BY 4.0)",
+          "url": "http://en.kremlin.ru/events/president/news/81125"
+        }
+      ],
+      "startDate": "2026-10-30",
+      "statusHint": null,
+      "type": "other"
     },
     {
       "datePrecision": "day",
@@ -16614,8 +16655,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -19013,8 +19054,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -19132,8 +19173,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -19712,8 +19753,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -20209,8 +20250,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -20748,8 +20789,8 @@
       "endDate": "1961-09-06",
       "engagements": [],
       "eventName": "1st Summit of the Non-Aligned Movement",
-      "id": "modibo-keita--1961-09-01--SRB",
-      "officialId": "modibo-keita",
+      "id": "modibo-keita-fra--1961-09-01--SRB",
+      "officialId": "modibo-keita-fra",
       "purpose": "Attended the 1st Summit of the Non-Aligned Movement",
       "sources": [
         {
@@ -20776,8 +20817,8 @@
       "endDate": "1961-09-13",
       "engagements": [],
       "eventName": "Informal visit after attending Conference of Nonaligned Nations in Belgrade.",
-      "id": "modibo-keita--1961-09-12--USA",
-      "officialId": "modibo-keita",
+      "id": "modibo-keita-fra--1961-09-12--USA",
+      "officialId": "modibo-keita-fra",
       "purpose": "Informal visit after attending Conference of Nonaligned Nations in Belgrade.",
       "sources": [
         {

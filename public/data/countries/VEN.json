@@ -207,7 +207,7 @@
           "url": "https://en.wikipedia.org/wiki/Delcy_Rodr%C3%ADguez"
         }
       ],
-      "summary": "Delcy Eloína Rodríguez Gómez (born 18 May 1969) is a Venezuelan lawyer, politician, and diplomat who has been interim president of Venezuela since 2026, following the capture of Nicolás Maduro during the U.S. intervention in Venezuela. She is the first woman in Venezuelan history to perform the duties of the presidency.",
+      "summary": "Delcy Eloína Rodríguez Gómez (born 18 May 1969) is a Venezuelan lawyer, politician, and diplomat who has been the interim president of Venezuela since 2026, following the U.S. raid which led to the capture of Nicolás Maduro. She is the first woman in Venezuelan history to perform the duties of the presidency.",
       "wikidataId": "Q15081116"
     },
     {
@@ -296,7 +296,6 @@
     },
     {
       "aliases": [
-        "Hugo Chavez",
         "Hugo Rafael Chávez Frías"
       ],
       "countryCode": "VEN",
@@ -328,7 +327,7 @@
           "url": "https://en.wikipedia.org/wiki/Hugo_Ch%C3%A1vez"
         }
       ],
-      "summary": "Hugo Rafael Chávez Frías (28 July 1954 – 5 March 2013) was a Venezuelan politician, revolutionary, and military officer who was the president of Venezuela from 1999 until his death in 2013. Chávez changed the country's name from the Republic of Venezuela to the Bolivarian Republic of Venezuela, creating the fifth republic in Venezuelan history and led the Bolivarian revolution.",
+      "summary": "Hugo Rafael Chávez Frías (28 July 1954 – 5 March 2013) was a Venezuelan politician, revolutionary, and military officer who was the president of Venezuela from 1999 until his death in 2013. Chávez changed the country's name from the Republic of Venezuela to the Bolivarian Republic of Venezuela, creating the fifth republic in Venezuelan history and led the Bolivarian Revolution.",
       "wikidataId": "Q8440"
     },
     {
@@ -446,7 +445,7 @@
           "url": "https://en.wikipedia.org/wiki/Luis_Herrera_Campins"
         }
       ],
-      "summary": "Luis Antonio Herrera Campins (4 May 1925 – 9 November 2007) was a Venezulean politician who served as the 48th President of Venezuela from 1979 to 1984, as a member of Copei. Prior to his presidency he was a member of the Congress of Venezuela.",
+      "summary": "Luis Antonio Herrera Campins (4 May 1925 – 9 November 2007) was a Venezuelan politician who served as the 48th President of Venezuela from 1979 to 1984, as a member of Copei. Prior to his presidency, he was a member of the Congress of Venezuela.",
       "wikidataId": "Q455661"
     },
     {
@@ -565,7 +564,7 @@
           "url": "https://en.wikipedia.org/wiki/Nicol%C3%A1s_Maduro"
         }
       ],
-      "summary": "Nicolás Maduro Moros (born 23 November 1962) is a Venezuelan politician and former union leader who served as the 53rd president of Venezuela from 2013 until his capture during the United States intervention in Venezuela in 2026 for alleged drug trafficking to which he pleaded not guilty. Originally elected democratically following the death of Hugo Chávez, he shifted toward authoritarian rule, with political analysts eventually classifying his government as a dictatorship in 2017.",
+      "summary": "Nicolás Maduro Moros (born 23 November 1962) is a Venezuelan politician and former union leader who served as the 53rd president of Venezuela from 2013 until his capture by the United States in 2026 to face drug trafficking charges to which he pleaded not guilty. Originally elected democratically following the death of Hugo Chávez, he shifted toward authoritarian rule, with political analysts eventually classifying his government as a dictatorship in 2017.",
       "wikidataId": "Q58132"
     },
     {
@@ -884,7 +883,7 @@
           "url": "https://en.wikipedia.org/wiki/R%C3%B3mulo_Gallegos"
         }
       ],
-      "summary": "Rómulo Ángel del Monte Carmelo Gallegos Freire (2 August 1884 – 5 April 1969) was a Venezuelan novelist and politician. In 1948, he became the first freely elected president in Venezuela's history.",
+      "summary": "Rómulo Ángel del Monte Carmelo Gallegos y Freire (2 August 1884 – 5 April 1969) was a Venezuelan novelist and politician. In 1948, he became the first freely elected president in Venezuela's history.",
       "wikidataId": "Q311401"
     },
     {
@@ -1095,7 +1094,7 @@
           "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Vicente_Rangel"
         }
       ],
-      "summary": "José Vicente Rangel Vale (10 July 1929 – 18 December 2020) was a Venezuelan politician. He ran for president three times in the 1970s and 1980s and later supported Hugo Chávez.",
+      "summary": "José Vicente Rangel Vale (10 July 1929 – 18 December 2020) was a Venezuelan lawyer, journalist and politician. He ran for president three times in the 1970s and 1980s and later supported Hugo Chávez.",
       "wikidataId": "Q716294"
     },
     {
@@ -1998,46 +1997,6 @@
     },
     {
       "aliases": [
-        "\"Antonio \"El Potro\" Álvarez\"@en",
-        "Antonio Enrique Álvarez",
-        "Antonio Álvarez",
-        "Potro Álvarez",
-        "Tony Álvarez"
-      ],
-      "countryCode": "VEN",
-      "fullName": "Antonio \"El Potro\" Álvarez",
-      "id": "antonio-el-potro-alvarez-en",
-      "party": "United Socialist Party of Venezuela",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Potro_%C3%81lvarez.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "antonio-el-potro-alvarez-en-p1",
-          "ministry": "Ministry of sport of Venezuela",
-          "portfolio": "youth",
-          "startDate": null,
-          "title": "Minister of sport of Venezuela",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q701423"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/El_Potro_%C3%81lvarez"
-        }
-      ],
-      "summary": "Antonio Enrique Álvarez Cisneros is a Venezuelan political operative of the government of Nicolás Maduro and a former professional baseball player. Born in Caracas, he played professionally under the name Tony Álvarez.",
-      "wikidataId": "Q701423"
-    },
-    {
-      "aliases": [
         "Antonio Martín Araujo Carrillo"
       ],
       "countryCode": "VEN",
@@ -2588,11 +2547,13 @@
       "wikidataId": "Q5676142"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Carlos Castillo"
+      ],
       "countryCode": "VEN",
       "fullName": "Carlos Alexis Castillo",
       "id": "carlos-alexis-castillo",
-      "party": null,
+      "party": "United Socialist Party of Venezuela",
       "photoUrl": null,
       "positions": [
         {
@@ -2613,8 +2574,8 @@
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/venezuela/"
         }
       ],
-      "summary": "",
-      "wikidataId": null
+      "summary": "Venezuelan politician and lawyer.",
+      "wikidataId": "Q142248196"
     },
     {
       "aliases": [
@@ -3518,6 +3479,45 @@
     },
     {
       "aliases": [
+        "Antonio Enrique Álvarez",
+        "Antonio Álvarez",
+        "Potro Álvarez",
+        "Tony Álvarez"
+      ],
+      "countryCode": "VEN",
+      "fullName": "El Potro Álvarez",
+      "id": "antonio-el-potro-alvarez-en",
+      "party": "United Socialist Party of Venezuela",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Potro_%C3%81lvarez.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "antonio-el-potro-alvarez-en-p1",
+          "ministry": "Ministry of sport of Venezuela",
+          "portfolio": "youth",
+          "startDate": null,
+          "title": "Minister of sport of Venezuela",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q701423"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/El_Potro_%C3%81lvarez"
+        }
+      ],
+      "summary": "Antonio Enrique Álvarez Cisneros is a Venezuelan political operative of the government of Nicolás Maduro and a former professional baseball player. Born in Caracas, he played professionally under the name Tony Álvarez.",
+      "wikidataId": "Q701423"
+    },
+    {
+      "aliases": [
         "Elias Jaua"
       ],
       "countryCode": "VEN",
@@ -3618,7 +3618,7 @@
           "url": "https://en.wikipedia.org/wiki/El%C3%ADas_Jaua"
         }
       ],
-      "summary": "Elías José Jaua Milano (born 16 December 1969) is a Venezuelan politician and former university professor who served as the vice president of Venezuela from January 2010 to October 2012. He also served as Minister of Foreign Affairs from January 2013 until September 2014 and as Minister of Education from January 2017 to December 2018.",
+      "summary": "Elías José Jaua Milano (born 16 December 1969) is a Venezuelan politician and university professor who served as the vice president of Venezuela from January 2010 to October 2012. He also served as Minister of Foreign Affairs from January 2013 until September 2014 and as Minister of Education from January 2017 to December 2018.",
       "wikidataId": "Q1334512"
     },
     {
@@ -4086,7 +4086,7 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2026-12-01",
           "id": "felix-ramon-plasencia-p1",
           "ministry": "Ministry of Foreign Affairs and Trade",
           "portfolio": "foreign_affairs",
@@ -6364,7 +6364,7 @@
           "url": "https://www.wikidata.org/wiki/Q140283376"
         }
       ],
-      "summary": "",
+      "summary": "Venezuelan diplomat.",
       "wikidataId": "Q140283376"
     },
     {
@@ -6821,9 +6821,13 @@
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/venezuela/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Larry_Devoe"
         }
       ],
-      "summary": "Venezuelan lawyer.",
+      "summary": "Larry Daniel Devoe Márquez (born 9 August 1979) is a Venezuelan lawyer and politician who has served as Prosecutor General of Venezuela since 2026. A member of the United Socialist Party of Venezuela, he previously served as executive secretary of the National Human Rights Council, director general of legal consultancy in the Office of the Vice Presidency, and legal adviser to several Venezuelan government institutions.",
       "wikidataId": "Q112727957"
     },
     {
@@ -8516,6 +8520,41 @@
       ],
       "summary": "Venezuelan politician.",
       "wikidataId": "Q110983518"
+    },
+    {
+      "aliases": [
+        "Oliver Blanco Marcos"
+      ],
+      "countryCode": "VEN",
+      "fullName": "Oliver Blanco",
+      "id": "oliver-blanco-marcos",
+      "party": "Democratic Action",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Oliver_Blanco.png?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "oliver-blanco-marcos-p1",
+          "ministry": "Ministry of Foreign Affairs and Trade",
+          "portfolio": "foreign_affairs",
+          "startDate": "2026-12-01",
+          "title": "Minister of Foreign Affairs and Trade"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/venezuela/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Oliver_Blanco"
+        }
+      ],
+      "summary": "Oliver Blanco Marcos (born 13 March 1992) is a Venezuelan politician serving as minister of foreign affairs since 2026. From July to October 2026, he served as first deputy minister of foreign affairs.",
+      "wikidataId": "Q140695946"
     },
     {
       "aliases": [],
@@ -12831,7 +12870,7 @@
           "url": "https://en.wikipedia.org/wiki/Isa%C3%ADas_Rodr%C3%ADguez"
         }
       ],
-      "summary": "Julián Isaías Rodríguez Díaz (16 December 1942 – 12 January 2025) was a Venezuelan politician, diplomat, and lawyer. He was appointed the vice president of Venezuela on 29 January 2000 by Hugo Chávez, and served in the post until 26 December 2000.",
+      "summary": "Julián Isaías Rodríguez Díaz (16 December 1942 – 12 January 2025) was a Venezuelan politician, diplomat, and lawyer. A member of the United Socialist Party of Venezuela, he was appointed the vice president of Venezuela on 29 January 2000 by Hugo Chávez, and served in the post until 26 December 2000.",
       "wikidataId": "Q6310283"
     },
     {
@@ -14993,7 +15032,7 @@
       "type": "multilateral_meeting"
     },
     {
-      "datePrecision": "month",
+      "datePrecision": "day",
       "destination": {
         "city": "Netherlands",
         "coordinates": [
@@ -15003,10 +15042,10 @@
         "countryCode": "NLD",
         "region": "Europe"
       },
-      "endDate": "2026-05-31",
+      "endDate": "2026-05-10",
       "engagements": [],
       "eventName": null,
-      "id": "delcy-rodriguez--2026-05-01--NLD",
+      "id": "delcy-rodriguez--2026-05-10--NLD",
       "officialId": "delcy-rodriguez",
       "purpose": "Visit to Netherlands",
       "sources": [
@@ -15015,7 +15054,7 @@
           "url": "https://es.wikipedia.org/wiki/Anexo%3AViajes_internacionales_de_Delcy_Rodr%C3%ADguez"
         }
       ],
-      "startDate": "2026-05-01",
+      "startDate": "2026-05-10",
       "statusHint": null,
       "type": "other"
     },
@@ -16194,8 +16233,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -16806,8 +16845,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -17737,8 +17776,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -17835,6 +17874,39 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "London",
+        "coordinates": [
+          -0.1275,
+          51.507222222
+        ],
+        "countryCode": "GBR",
+        "region": "Europe"
+      },
+      "endDate": "2001-10-24",
+      "engagements": [
+        "Met Prime Minister Tony Blair"
+      ],
+      "eventName": null,
+      "id": "hugo-chavez--2001-10-23--GBR",
+      "officialId": "hugo-chavez",
+      "purpose": "Met with Queen Elizabeth II and Prime Minister Tony Blair at Buckingham Palace.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Hugo_Ch%C3%A1vez"
+        },
+        {
+          "label": "COLT dataset",
+          "url": "https://doi.org/10.7910/DVN/HJK7DN"
+        }
+      ],
+      "startDate": "2001-10-23",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Ottawa",
         "coordinates": [
           -75.6972,
@@ -17861,39 +17933,6 @@
       "startDate": "2001-10-24",
       "statusHint": null,
       "type": "official_visit"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
-        "city": "London",
-        "coordinates": [
-          -0.1275,
-          51.507222222
-        ],
-        "countryCode": "GBR",
-        "region": "Europe"
-      },
-      "endDate": "2001-10-24",
-      "engagements": [
-        "Met Prime Minister Tony Blair"
-      ],
-      "eventName": null,
-      "id": "hugo-chavez--2001-10-24--GBR",
-      "officialId": "hugo-chavez",
-      "purpose": "Met with Queen Elizabeth II and Prime Minister Tony Blair at Buckingham Palace.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Hugo_Ch%C3%A1vez"
-        },
-        {
-          "label": "COLT dataset",
-          "url": "https://doi.org/10.7910/DVN/HJK7DN"
-        }
-      ],
-      "startDate": "2001-10-24",
-      "statusHint": null,
-      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
@@ -21586,8 +21625,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -22631,8 +22670,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -22677,7 +22716,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_Iran"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Hugo_Ch%C3%A1vez"
         },
         {
           "label": "COLT dataset",
@@ -24291,7 +24330,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_Iran"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Hugo_Ch%C3%A1vez"
         },
         {
           "label": "COLT dataset",
@@ -27743,8 +27782,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -27913,8 +27952,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -28611,8 +28650,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -29140,8 +29179,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -30398,8 +30437,8 @@
       "destination": {
         "city": "Sharm El Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"

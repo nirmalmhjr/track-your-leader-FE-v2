@@ -20,7 +20,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "2008-02-28",
-          "title": "President of Cyprus"
+          "title": "Padre y esposo Coughlan"
         },
         {
           "categories": [
@@ -109,7 +109,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "1993-02-28",
-          "title": "President of Cyprus"
+          "title": "Padre y esposo Coughlan"
         },
         {
           "categories": [
@@ -220,7 +220,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "1960-08-16",
-          "title": "President of Cyprus"
+          "title": "Padre y esposo Coughlan"
         },
         {
           "categories": [
@@ -265,7 +265,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "2023-02-28",
-          "title": "President of Cyprus"
+          "title": "Padre y esposo Coughlan"
         },
         {
           "categories": [
@@ -321,7 +321,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "2013-02-28",
-          "title": "President of Cyprus"
+          "title": "Padre y esposo Coughlan"
         },
         {
           "categories": [
@@ -428,6 +428,51 @@
     {
       "aliases": [],
       "countryCode": "CYP",
+      "fullName": "Nikos Sampson",
+      "id": "nikos-sampson",
+      "party": "Progressive Front",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "head_of_state",
+            "head_of_government"
+          ],
+          "endDate": "1974-07-23",
+          "id": "nikos-sampson-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1974-07-15",
+          "title": "Padre y esposo Coughlan"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1974-07-15",
+          "id": "nikos-sampson-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1970-07-16",
+          "title": "Member of the House of Representatives of Cyprus"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q552189"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nikos_Sampson"
+        }
+      ],
+      "summary": "Nikos Sampson (Greek: Νίκος Σαμψών; born Nikolaos (Nikos) Georgiadis, Νίκολαος (Νίκος) Γεωργιάδης; 16 December 1935 – 9 May 2001) was a Greek-Cypriot journalist, militant and politician, who was installed as acting President of Cyprus during the 1974 coup. A former journalist and EOKA militant pardoned under the London and Zürich Agreements, Sampson was first elected Member of the House of Representatives in 1960 on a platform of Enosis (unification with Greece).",
+      "wikidataId": "Q552189"
+    },
+    {
+      "aliases": [],
+      "countryCode": "CYP",
       "fullName": "Tassos Papadopoulos",
       "id": "tassos-papadopoulos",
       "party": "Democratic Party (Cyprus)",
@@ -443,7 +488,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "2003-03-01",
-          "title": "President of Cyprus"
+          "title": "Padre y esposo Coughlan"
         },
         {
           "categories": [
@@ -909,9 +954,8 @@
           "id": "alexis-vafeades-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
-          "title": "Cyprus Minister of Transport, Communications and Works",
-          "undated": true
+          "startDate": "2023-03-01",
+          "title": "Cyprus Minister of Transport, Communications and Works"
         }
       ],
       "sources": [
@@ -1643,6 +1687,17 @@
           ],
           "endDate": null,
           "id": "athina-michailidou-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2023-03-01",
+          "title": "Cyprus Minister of Education, Culture, Sports and Youth"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "athina-michailidou-p2",
           "ministry": "Ministry of Education, Sport and Youth",
           "portfolio": "education",
           "startDate": null,
@@ -2254,6 +2309,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "GRC",
           "endDate": "2025-03-14",
           "id": "christos-stylianides-p1",
           "ministry": "Ministry of Marine and the Aegean",
@@ -2265,6 +2321,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "GRC",
           "endDate": "2023-05-26",
           "id": "christos-stylianides-p2",
           "ministry": "Ministry of Climate Crisis and Civil Protection of Greece",
@@ -2358,6 +2415,39 @@
       ],
       "summary": "Cypriot politician.",
       "wikidataId": "Q66733458"
+    },
+    {
+      "aliases": [],
+      "countryCode": "CYP",
+      "fullName": "Costas Fitiris",
+      "id": "costas-fitiris",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Costas_Fitiris_JRCC.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "costas-fitiris-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2025-12-01",
+          "title": "Cyprus Minister of Justice and Public Order"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q137312653"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Costas_Fitiris"
+        }
+      ],
+      "summary": "Costas Fitiris (born 28 December 1960) is a Cypriot politician and retired naval officer who has served as the Minister of Justice and Public Order of the Republic of Cyprus since December 2025. He previously served for nearly four decades in the Cyprus National Guard, retiring in 2018 with the rank of Rear Admiral.",
+      "wikidataId": "Q137312653"
     },
     {
       "aliases": [],
@@ -3677,39 +3767,6 @@
       ],
       "summary": "Cypriot politician.",
       "wikidataId": "Q50364732"
-    },
-    {
-      "aliases": [],
-      "countryCode": "CYP",
-      "fullName": "Giorgos Pamporides",
-      "id": "giorgos-pamporides",
-      "party": "Democratic Rally",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Informal_meeting_of_health_ministers_(iEPSCO)._Handshake_Jevgeni_Ossinovski_and_George_Pamboridis_(36002446356)_(cropped).jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2018-02-28",
-          "id": "giorgos-pamporides-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2015-07-27",
-          "title": "Cyprus Minister of Health"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q48232669"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/George_Pamboridis"
-        }
-      ],
-      "summary": "George Pamboridis (Greek: Γιώργος Παμπορίδης) is a Cypriot lawyer and politician. A member of the Democratic Rally, he has represented Nicosia in the House of Representatives since June 2026.",
-      "wikidataId": "Q48232669"
     },
     {
       "aliases": [
@@ -5208,6 +5265,68 @@
     {
       "aliases": [],
       "countryCode": "CYP",
+      "fullName": "Marinos Moushiouttas",
+      "id": "marinos-moushiouttas",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "marinos-moushiouttas-p1",
+          "ministry": "Ministry of Labour and Social Insurance of Cyprus",
+          "portfolio": "labour",
+          "startDate": "2025-12-08",
+          "title": "Minister of Labour and Social Insurance of Cyprus"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "marinos-moushiouttas-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2021-06-01",
+          "title": "Member of the House of Representatives of Cyprus"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2021-05-31",
+          "id": "marinos-moushiouttas-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2020-07-28",
+          "title": "Member of the House of Representatives of Cyprus"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2020-07-27",
+          "id": "marinos-moushiouttas-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2016-06-02",
+          "title": "Member of the House of Representatives of Cyprus"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q52774772"
+        }
+      ],
+      "summary": "Cypriot politician.",
+      "wikidataId": "Q52774772"
+    },
+    {
+      "aliases": [],
+      "countryCode": "CYP",
       "fullName": "Marinos Mousiouttas",
       "id": "marinos-mousiouttas",
       "party": null,
@@ -5564,6 +5683,42 @@
     },
     {
       "aliases": [
+        "Michalakis Antoniou Triantafyllides"
+      ],
+      "countryCode": "CYP",
+      "fullName": "Michalakis Triantafyllides",
+      "id": "michalakis-triantafyllides",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "michalakis-triantafyllides-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Attorney General of Cyprus",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q103880458"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Michalakis_Triantafyllides"
+        }
+      ],
+      "summary": "Michalakis Antoniou Triantafyllides was a Cypriot jurist who served as president of the Supreme Court of Cyprus (1971–1988) and Attorney General of Cyprus (1988–1995). He also served on the European Commission of Human Rights from 1963 to 1989.",
+      "wikidataId": "Q103880458"
+    },
+    {
+      "aliases": [
         "Michalis Hadjipantela"
       ],
       "countryCode": "CYP",
@@ -5611,10 +5766,32 @@
           ],
           "endDate": null,
           "id": "michalis-damianos-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2025-12-08",
+          "title": "Cyprus Minister of Energy, Commerce and Industry"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "michalis-damianos-p2",
           "ministry": "Ministry of Energy, Commerce and Industry",
           "portfolio": "trade",
-          "startDate": null,
+          "startDate": "2025-12-08",
           "title": "Minister of Energy, Commerce and Industry"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2025-12-08",
+          "id": "michalis-damianos-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2024-01-10",
+          "title": "Cyprus Minister of Health"
         }
       ],
       "sources": [
@@ -7489,12 +7666,15 @@
       "wikidataId": "Q9339154"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Sotiroulla Charalambous",
+        "Σωτηρούλα Χαραλάμπους"
+      ],
       "countryCode": "CYP",
       "fullName": "Sotiroula Charalambous",
       "id": "sotiroula-charalambous",
       "party": "Progressive Party of Working People",
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sotiroulla_Charalambous_(born_1963)_in_the_video_'%CE%A0%CE%B1%CE%BD%CE%B5%CE%BB%CE%BB%CE%B1%CE%B4%CE%B9%CE%BA%CE%AE_%CE%A3%CF%8D%CF%83%CE%BA%CE%B5%CF%88%CE%B7_%CE%A0%CE%91%CE%9C%CE%95_%E2%80%93_%CE%97_%CE%9A%CF%8D%CF%80%CF%81%CE%B9%CE%B1_%CE%A3%CF%89%CF%84%CE%B7%CF%81%CE%BF%CF%85%CE%BB%CE%B1_%CE%A7%CE%B1%CF%81%CE%B1%CE%BB%CE%AC%CE%BC%CF%80%CE%BF%CF%85%CF%82%2C_%CE%B3%CE%B5%CE%BD%CE%B9%CE%BA%CE%AE_%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%B1%CF%84%CE%AD%CE%B1%CF%82_%CF%84%CE%B7%CF%82_%CE%A0%CE%95%CE%9F'.png?width=160",
       "positions": [
         {
           "categories": [
@@ -7534,9 +7714,13 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q12885108"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sotiroulla_Charalambous"
         }
       ],
-      "summary": "Cypriot politician.",
+      "summary": "Sotiroulla Charalambous is a Cypriot politician and trade unionist who served as minister of labour and social insurance from 2008 to 2013. She served as a member of the House of Representatives from 2001 to 2008 as a member of the Progressive Party of Working People (AKEL).",
       "wikidataId": "Q12885108"
     },
     {
@@ -8271,6 +8455,17 @@
           "portfolio": null,
           "startDate": "2019-12-03",
           "title": "Cyprus Minister of Transport, Communications and Works"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2022-06-26",
+          "id": "yannis-karousos-p2",
+          "ministry": "Ministry of Labour and Social Insurance of Cyprus",
+          "portfolio": "labour",
+          "startDate": "2022-06-07",
+          "title": "Minister of Labour and Social Insurance of Cyprus"
         }
       ],
       "sources": [
@@ -8764,6 +8959,35 @@
     {
       "aliases": [],
       "countryCode": "CYP",
+      "fullName": "Nicholas A. Ioannides",
+      "id": "nicholas-a-ioannides",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicholas_A._IOANNIDES.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "junior_minister"
+          ],
+          "endDate": null,
+          "id": "nicholas-a-ioannides-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2024-06-19",
+          "title": "Deputy Minister of Migration and International Protection"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q133503994"
+        }
+      ],
+      "summary": "Cypriot politician, Deputy Ministry of Migration and International Protection.",
+      "wikidataId": "Q133503994"
+    },
+    {
+      "aliases": [],
+      "countryCode": "CYP",
       "fullName": "Nikodimos Damianou",
       "id": "nikodimos-damianou",
       "party": null,
@@ -9222,107 +9446,6 @@
       "wikidataId": "Q65581064"
     },
     {
-      "aliases": [
-        "NEOFYTOU Averof"
-      ],
-      "countryCode": "CYP",
-      "fullName": "Averof Neofytou",
-      "id": "averof-neofytou",
-      "party": "Democratic Rally",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Averof_Neofytou_2022_cropped.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "party_leader"
-          ],
-          "endDate": null,
-          "id": "averof-neofytou-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2013-05-11",
-          "title": "President of Democratic Rally"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "averof-neofytou-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2021-06-01",
-          "title": "Member of the House of Representatives of Cyprus"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2021-05-31",
-          "id": "averof-neofytou-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2016-06-02",
-          "title": "Member of the House of Representatives of Cyprus"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2016-06-01",
-          "id": "averof-neofytou-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2011-06-02",
-          "title": "Member of the House of Representatives of Cyprus"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2011-06-01",
-          "id": "averof-neofytou-p5",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2006-06-01",
-          "title": "Member of the House of Representatives of Cyprus"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2003-02-28",
-          "id": "averof-neofytou-p6",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1999-08-25",
-          "title": "Cyprus Minister of Communications and Works"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1999-10-06",
-          "id": "averof-neofytou-p7",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1996-06-06",
-          "title": "Member of the House of Representatives of Cyprus"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q15951474"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Averof_Neofytou"
-        }
-      ],
-      "summary": "Averof Neofytou is a Cypriot politician, who was the President of the then-ruling Democratic Rally (DISY) party from 2013 to 2023, and currently serves as Member of the House of Representatives since 2006, having previously served in the position from 1996 to 1999. Prior to his election to parliament, which he briefly left to serve as Minister of Communications and Works, he was active in local politics and served as Mayor of his hometown, Polis, from 1992 to 1996.",
-      "wikidataId": "Q15951474"
-    },
-    {
       "aliases": [],
       "countryCode": "CYP",
       "fullName": "Evangelos Savva",
@@ -9611,6 +9734,107 @@
       "wikidataId": "Q56010496"
     },
     {
+      "aliases": [
+        "NEOFYTOU Averof"
+      ],
+      "countryCode": "CYP",
+      "fullName": "Averof Neofytou",
+      "id": "averof-neofytou",
+      "party": "Democratic Rally",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Averof_Neofytou_2022_cropped.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "averof-neofytou-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2021-06-01",
+          "title": "Member of the House of Representatives of Cyprus"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "2023-03-11",
+          "id": "averof-neofytou-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2013-05-11",
+          "title": "President of Democratic Rally"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2021-05-31",
+          "id": "averof-neofytou-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2016-06-02",
+          "title": "Member of the House of Representatives of Cyprus"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2016-06-01",
+          "id": "averof-neofytou-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2011-06-02",
+          "title": "Member of the House of Representatives of Cyprus"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2011-06-01",
+          "id": "averof-neofytou-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2006-06-01",
+          "title": "Member of the House of Representatives of Cyprus"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2003-02-28",
+          "id": "averof-neofytou-p6",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1999-08-25",
+          "title": "Cyprus Minister of Communications and Works"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1999-10-06",
+          "id": "averof-neofytou-p7",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1996-06-06",
+          "title": "Member of the House of Representatives of Cyprus"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q15951474"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Averof_Neofytou"
+        }
+      ],
+      "summary": "Averof Neofytou is a Cypriot politician, who was the President of the then-ruling Democratic Rally (DISY) party from 2013 to 2023, and currently serves as Member of the House of Representatives since 2006, having previously served in the position from 1996 to 1999. Prior to his election to parliament, which he briefly left to serve as Minister of Communications and Works, he was active in local politics and served as Mayor of his hometown, Polis, from 1992 to 1996.",
+      "wikidataId": "Q15951474"
+    },
+    {
       "aliases": [],
       "countryCode": "CYP",
       "fullName": "Christodoulos Veniamin",
@@ -9863,6 +10087,50 @@
       "wikidataId": "Q66092488"
     },
     {
+      "aliases": [],
+      "countryCode": "CYP",
+      "fullName": "Giorgos Pamporides",
+      "id": "giorgos-pamporides",
+      "party": "Democratic Rally",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Informal_meeting_of_health_ministers_(iEPSCO)._Handshake_Jevgeni_Ossinovski_and_George_Pamboridis_(36002446356)_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "giorgos-pamporides-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-06-01",
+          "title": "Member of the House of Representatives of Cyprus"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2018-02-28",
+          "id": "giorgos-pamporides-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2015-07-27",
+          "title": "Cyprus Minister of Health"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q48232669"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/George_Pamboridis"
+        }
+      ],
+      "summary": "George Pamboridis (Greek: Γιώργος Παμπορίδης) is a Cypriot lawyer and politician. A member of the Democratic Rally, he has represented Nicosia in the House of Representatives since June 2026.",
+      "wikidataId": "Q48232669"
+    },
+    {
       "aliases": [
         "Giorgos Vasos Vassiliou"
       ],
@@ -9893,7 +10161,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "1988-02-28",
-          "title": "President of Cyprus"
+          "title": "Padre y esposo Coughlan"
         }
       ],
       "sources": [
@@ -10245,7 +10513,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "1977-09-01",
-          "title": "President of Cyprus"
+          "title": "Padre y esposo Coughlan"
         },
         {
           "categories": [
@@ -15627,7 +15895,7 @@
       "eventName": "European Council Summit",
       "id": "nicos-christodoulides--2023-06-29--BEL",
       "officialId": "nicos-christodoulides",
-      "purpose": "Attened European People's Party summit.",
+      "purpose": "Attended European People's Party summit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -16880,7 +17148,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Nikos_Christodoulides"
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_United_States%3A_Europe"
         },
         {
           "label": "COLT dataset",
@@ -18064,8 +18332,8 @@
       "destination": {
         "city": "Sharm El Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -18716,7 +18984,7 @@
       "eventName": null,
       "id": "nicos-christodoulides--2026-10-07--HRV",
       "officialId": "nicos-christodoulides",
-      "purpose": "Christodoulides is scheduled to attend the 13th EU Med Summit.",
+      "purpose": "Christodoulides attended the 13th EU Med Summit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -18724,62 +18992,36 @@
         }
       ],
       "startDate": "2026-10-07",
-      "statusHint": "planned",
+      "statusHint": null,
       "type": "summit"
     },
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Budapest",
+        "city": "Brussels",
         "coordinates": [
-          19.040833333,
-          47.498333333
+          4.351666666,
+          50.846666666
         ],
-        "countryCode": "HUN",
+        "countryCode": "BEL",
+        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2026-10-23",
+      "endDate": "2026-10-16",
       "engagements": [],
       "eventName": null,
-      "id": "nicos-christodoulides--2026-10-22--HUN",
+      "id": "nicos-christodoulides--2026-10-15--BEL",
       "officialId": "nicos-christodoulides",
-      "purpose": "Christodoulides is plan to attend the 70th Anniversary Commemoration Ceremony Hungarian Revolution of 1956.",
+      "purpose": "Christodoulides attended the European Council.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Nikos_Christodoulides"
         }
       ],
-      "startDate": "2026-10-22",
-      "statusHint": "planned",
+      "startDate": "2026-10-15",
+      "statusHint": null,
       "type": "other"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
-        "city": "St. John's",
-        "coordinates": [
-          -61.844722222,
-          17.121111111
-        ],
-        "countryCode": "ATG",
-        "region": "Americas"
-      },
-      "endDate": "2026-11-04",
-      "engagements": [],
-      "eventName": null,
-      "id": "nicos-christodoulides--2026-11-01--ATG",
-      "officialId": "nicos-christodoulides",
-      "purpose": "Christodoulides is expected to attend the 2026 Commonwealth Heads of Government Meeting.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Nikos_Christodoulides"
-        }
-      ],
-      "startDate": "2026-11-01",
-      "statusHint": "planned",
-      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -18797,7 +19039,7 @@
       "eventName": null,
       "id": "nicos-christodoulides--2026-11-12--IRL",
       "officialId": "nicos-christodoulides",
-      "purpose": "Christodoulides is plan to attend the 9th European Political Community Summit.",
+      "purpose": "Christodoulides attended the 9th European Political Community Summit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -18805,7 +19047,7 @@
         }
       ],
       "startDate": "2026-11-12",
-      "statusHint": "planned",
+      "statusHint": null,
       "type": "summit"
     },
     {
@@ -18819,10 +19061,10 @@
         "countryCode": "KHM",
         "region": "Asia"
       },
-      "endDate": "2026-11-16",
+      "endDate": "2027-11-16",
       "engagements": [],
       "eventName": null,
-      "id": "nicos-christodoulides--2026-11-15--KHM",
+      "id": "nicos-christodoulides--2027-11-15--KHM",
       "officialId": "nicos-christodoulides",
       "purpose": "Christodoulides is scheduled to attend the 20th Organisation internationale de la Francophonie summit.",
       "sources": [
@@ -18831,7 +19073,7 @@
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Nikos_Christodoulides"
         }
       ],
-      "startDate": "2026-11-15",
+      "startDate": "2027-11-15",
       "statusHint": "planned",
       "type": "summit"
     },
@@ -19811,8 +20053,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -20276,6 +20518,33 @@
       "startDate": "2015-11-21",
       "statusHint": null,
       "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Valletta",
+        "coordinates": [
+          14.5125,
+          35.897777777
+        ],
+        "countryCode": "MLT",
+        "region": "Europe"
+      },
+      "endDate": "2015-11-29",
+      "engagements": [],
+      "eventName": "2015 Commonwealth Heads of Government Meeting",
+      "id": "nikos-anastasiades--2015-11-27--MLT",
+      "officialId": "nikos-anastasiades",
+      "purpose": "Attended the 2015 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2015-11-27",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -21541,8 +21810,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -24047,8 +24316,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -25061,6 +25330,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Melbourne",
+        "coordinates": [
+          144.963055555,
+          -37.814166666
+        ],
+        "countryCode": "AUS",
+        "region": "Oceania"
+      },
+      "endDate": "1981-10-07",
+      "engagements": [],
+      "eventName": "1981 Commonwealth Heads of Government Meeting",
+      "id": "spiros-cyprianou--1981-09-30--AUS",
+      "officialId": "spiros-cyprianou",
+      "purpose": "Attended the 1981 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1981_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1981-09-30",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Washington",
         "coordinates": [
           -77.0369,
@@ -25089,6 +25385,60 @@
       "startDate": "1981-12-04",
       "statusHint": null,
       "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "New Delhi",
+        "coordinates": [
+          77.208888888,
+          28.613888888
+        ],
+        "countryCode": "IND",
+        "region": "Asia"
+      },
+      "endDate": "1983-11-29",
+      "engagements": [],
+      "eventName": "1983 Commonwealth Heads of Government Meeting",
+      "id": "spiros-cyprianou--1983-11-23--IND",
+      "officialId": "spiros-cyprianou",
+      "purpose": "Attended the 1983 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1983_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1983-11-23",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Nassau",
+        "coordinates": [
+          -77.338611111,
+          25.078055555
+        ],
+        "countryCode": "BHS",
+        "region": "Americas"
+      },
+      "endDate": "1985-10-22",
+      "engagements": [],
+      "eventName": "1985 Commonwealth Heads of Government Meeting",
+      "id": "spiros-cyprianou--1985-10-16--BHS",
+      "officialId": "spiros-cyprianou",
+      "purpose": "Attended the 1985 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1985-10-16",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -26259,6 +26609,33 @@
       "startDate": "2005-11-04",
       "statusHint": null,
       "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Valletta",
+        "coordinates": [
+          14.5125,
+          35.897777777
+        ],
+        "countryCode": "MLT",
+        "region": "Europe"
+      },
+      "endDate": "2005-11-27",
+      "engagements": [],
+      "eventName": "2005 Commonwealth Heads of Government Meeting",
+      "id": "tassos-papadopoulos--2005-11-25--MLT",
+      "officialId": "tassos-papadopoulos",
+      "purpose": "Attended the 2005 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2005_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2005-11-25",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",

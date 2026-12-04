@@ -396,6 +396,72 @@
       "wikidataId": "Q317449"
     },
     {
+      "aliases": [],
+      "countryCode": "ZAF",
+      "fullName": "Ernest George Jansen",
+      "id": "ernest-george-jansen",
+      "party": "South African Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/EG_Jansen_1949.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": "1959-11-25",
+          "id": "ernest-george-jansen-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1951-01-01",
+          "title": "Governor-General of the Union of South Africa"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1170739"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ernest_George_Jansen"
+        }
+      ],
+      "summary": "Ernest George Jansen (7 August 1881 – 25 November 1959) was the penultimate Governor-General of the Union of South Africa, holding office from 1951 until his death in 1959.",
+      "wikidataId": "Q1170739"
+    },
+    {
+      "aliases": [],
+      "countryCode": "ZAF",
+      "fullName": "Gideon Brand van Zyl",
+      "id": "gideon-brand-van-zyl",
+      "party": "Unionist Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gideon_Brand_van_Zyl.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": "1951-01-01",
+          "id": "gideon-brand-van-zyl-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1946-01-01",
+          "title": "Governor-General of the Union of South Africa"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q3764014"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gideon_Brand_van_Zyl"
+        }
+      ],
+      "summary": "Gideon Brand van Zyl, PC was Governor-General of the Union of South Africa from 1945 to 1950. Born in Cape Town, he was the son of a prominent attorney, and he joined the family firm after qualifying at the University of Cape Town.",
+      "wikidataId": "Q3764014"
+    },
+    {
       "aliases": [
         "H. F. Verwoerd",
         "Hendrik Verwoerd"
@@ -862,7 +928,7 @@
           "id": "phumzile-mlambo-ngcuka-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
+          "startDate": "2022-04-04",
           "title": "Member of the National Assembly of South Africa",
           "undated": true
         }
@@ -2339,7 +2405,7 @@
           "url": "https://en.wikipedia.org/wiki/Gayton_McKenzie"
         }
       ],
-      "summary": "Gayton McKenzie (born 10 March 1974) is a South African politician and businessman, who serves as Minister of Sports, Arts and Culture in the Government of National Unity (GNU) since July 2024. McKenzie was convicted of armed robbery in his early twenties and served eight years in prison.",
+      "summary": "Gayton McKenzie (born 10 March 1974) is a South African politician and businessman, who has served as Minister of Sports, Arts and Culture in the Government of National Unity (GNU) since July 2024. McKenzie was convicted of armed robbery in his early twenties and served eight years in prison.",
       "wikidataId": "Q22279143"
     },
     {
@@ -2612,7 +2678,7 @@
           "url": "https://en.wikipedia.org/wiki/Henry_Gluckman"
         }
       ],
-      "summary": "Henry Gluckman (1893-1987) was a South African politician. He served as Minister of Health from 1945 until 1948.",
+      "summary": "Henry Gluckman (1893–1987) was a South African politician. He served as Minister of Health from 1945 until 1948.",
       "wikidataId": "Q15731819"
     },
     {
@@ -2923,7 +2989,7 @@
           "url": "https://en.wikipedia.org/wiki/Joe_Modise"
         }
       ],
-      "summary": "Johannes \"Joe\" Modise (23 May 1929 – 26 November 2001) was a South African political figure. He helped to found uMkhonto we Sizwe, the military wing of the African National Congress, and was its longest serving Commander in Chief, deputised at different points in time by Joe Slovo and Chris Hani.",
+      "summary": "Johannes \"Joe\" Modise (23 May 1929 – 26 November 2001) was a South African politician and anti-apartheid activist. He helped founded uMkhonto we Sizwe, the paramilitary wing of the African National Congress, and was its longest serving Commander in Chief, deputised at different points in time by Joe Slovo and Chris Hani.",
       "wikidataId": "Q1691536"
     },
     {
@@ -5868,6 +5934,35 @@
       "wikidataId": "Q8073542"
     },
     {
+      "aliases": [],
+      "countryCode": "ZAF",
+      "fullName": "Thandi Moraka",
+      "id": "thandi-moraka",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "junior_minister"
+          ],
+          "endDate": "2024-10-26",
+          "id": "thandi-moraka-p1",
+          "ministry": null,
+          "portfolio": "foreign_affairs",
+          "startDate": "2024-10-25",
+          "title": "Deputy Minister of International Relations"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
+    },
+    {
       "aliases": [
         "Balthazar Johannes Vorster"
       ],
@@ -5934,7 +6029,7 @@
         },
         {
           "categories": [
-            "regional_leader"
+            "governor_general"
           ],
           "endDate": "1961-04-30",
           "id": "charles-robberts-swart-p2",
@@ -9667,8 +9762,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -9884,8 +9979,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -13070,8 +13165,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -13613,8 +13708,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -14879,6 +14974,33 @@
       "startDate": "2026-09-11",
       "statusHint": null,
       "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "San Jose",
+        "coordinates": [
+          -121.872777777,
+          37.304166666
+        ],
+        "countryCode": "USA",
+        "region": "Americas"
+      },
+      "endDate": "2026-11-21",
+      "engagements": [],
+      "eventName": null,
+      "id": "cyril-ramaphosa--2026-11-15--USA",
+      "officialId": "cyril-ramaphosa",
+      "purpose": "Working visit about Artificial intelligence.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Cyril_Ramaphosa"
+        }
+      ],
+      "startDate": "2026-11-15",
+      "statusHint": null,
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
@@ -16302,8 +16424,8 @@
       "destination": {
         "city": "Sharm El Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -16333,8 +16455,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -16663,8 +16785,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -18311,8 +18433,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -18856,8 +18978,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -19076,8 +19198,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -19601,8 +19723,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -19757,8 +19879,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -20204,8 +20326,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -20522,8 +20644,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -20648,8 +20770,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -20834,8 +20956,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -21253,8 +21375,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -21579,8 +21701,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -21986,8 +22108,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -22075,8 +22197,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -22326,8 +22448,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -22588,8 +22710,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -22931,8 +23053,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -23503,8 +23625,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -23664,8 +23786,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -24606,6 +24728,33 @@
       "startDate": "2013-01-01",
       "statusHint": null,
       "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Valletta",
+        "coordinates": [
+          14.5125,
+          35.897777777
+        ],
+        "countryCode": "MLT",
+        "region": "Europe"
+      },
+      "endDate": "2015-11-29",
+      "engagements": [],
+      "eventName": "2015 Commonwealth Heads of Government Meeting",
+      "id": "maite-nkoana-mashabane--2015-11-27--MLT",
+      "officialId": "maite-nkoana-mashabane",
+      "purpose": "Attended the 2015 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2015-11-27",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "month",
@@ -25583,8 +25732,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -26664,7 +26813,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://sv.wikipedia.org/wiki/Lista_%C3%B6ver_statsbes%C3%B6k_av_Carl_XVI_Gustaf_av_Sverige"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Carl_XVI_Gustaf"
         }
       ],
       "startDate": "1999-03-17",
@@ -28683,8 +28832,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -31674,16 +31823,19 @@
           35.897777777
         ],
         "countryCode": "MLT",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2005-11-27",
       "engagements": [],
-      "eventName": "Commonwealth Heads of Government Meeting (CHOGM)",
+      "eventName": "2005 Commonwealth Heads of Government Meeting",
       "id": "thabo-mbeki--2005-11-25--MLT",
       "officialId": "thabo-mbeki",
-      "purpose": "Attended Commonwealth Heads of Government Meeting (CHOGM)",
+      "purpose": "Attended the 2005 Commonwealth Heads of Government Meeting",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2005_Commonwealth_Heads_of_Government_Meeting"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -32909,8 +33061,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -34107,6 +34259,33 @@
       "startDate": "2025-06-26",
       "statusHint": null,
       "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Apia",
+        "coordinates": [
+          -171.833333333,
+          -13.833333333
+        ],
+        "countryCode": "WSM",
+        "region": "Oceania"
+      },
+      "endDate": "2024-10-26",
+      "engagements": [],
+      "eventName": "2024 Commonwealth Heads of Government Meeting",
+      "id": "thandi-moraka--2024-10-25--WSM",
+      "officialId": "thandi-moraka",
+      "purpose": "Attended the 2024 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2024-10-25",
+      "statusHint": null,
+      "type": "summit"
     }
   ]
 }

@@ -374,7 +374,7 @@
           "url": "https://en.wikipedia.org/wiki/Sergei_Sidorsky"
         }
       ],
-      "summary": "Sergei Sergeevich Sidorsky (born 13 March 1954) is a Belarusian politician who served as prime minister of Belarus from 11 July 2004 to 28 December 2010. He was appointed acting prime minister on July 11, 2004 to replace the dismissed Gennady Novitsky, and was confirmed as permanent Prime Minister on December 19, 2004.",
+      "summary": "Sergei Sergeevich Sidorsky (born 13 March 1954) is a Belarusian politician who served as prime minister of Belarus from 11 July 2004 to 28 December 2010. He was appointed acting prime minister on July 11, 2004, to replace the dismissed Gennady Novitsky, and was confirmed as permanent Prime Minister on December 19, 2004.",
       "wikidataId": "Q212953"
     },
     {
@@ -432,7 +432,7 @@
           "url": "https://en.wikipedia.org/wiki/Vladimir_Yermoshin"
         }
       ],
-      "summary": "Vladimir Vasilievich Yermoshin (born 26 October 1942) is a Belarusian politician who served as Prime Minister of Belarus from 2000 to 2001.",
+      "summary": "Vladimir Vasilievich Yermoshin (born 26 October 1942) is a Belarusian politician who served as Prime Minister of Belarus from 2000 to 2001. Previously, he served as the Mayor of Minsk from 1995 to 2000.",
       "wikidataId": "Q712434"
     },
     {
@@ -2545,7 +2545,7 @@
           "url": "https://www.wikidata.org/wiki/Q21091429"
         }
       ],
-      "summary": "Coach, Soviet Union.",
+      "summary": "",
       "wikidataId": "Q21091429"
     },
     {
@@ -3392,7 +3392,7 @@
           "url": "https://www.wikidata.org/wiki/Q137796398"
         }
       ],
-      "summary": "",
+      "summary": "Belarusian politician.",
       "wikidataId": "Q137796398"
     },
     {
@@ -3503,7 +3503,7 @@
           "url": "https://en.wikipedia.org/wiki/Artur_Karpovich"
         }
       ],
-      "summary": "Artur Borisovich Karpovich is a Belarusian politician serving as minister of antimonopoly regulation and trade since 2025. From 2020 to 2025, he served as advisor to the embassy branch office of Belarus in Ufa, Russia.",
+      "summary": "Artur Borisovich Karpovich is a Belarusian politician, who has been serving as Minister of Antimonopoly Regulation and Trade since 2025. From 2020 to 2025, he served as Advisor to the Embassy Branch Office of Belarus in Ufa, Russia.",
       "wikidataId": "Q131758363"
     },
     {
@@ -4029,7 +4029,7 @@
           "url": "https://www.wikidata.org/wiki/Q21029194"
         }
       ],
-      "summary": "",
+      "summary": "Belarusian physician.",
       "wikidataId": "Q21029194"
     },
     {
@@ -4764,6 +4764,35 @@
       "wikidataId": "Q48326359"
     },
     {
+      "aliases": [],
+      "countryCode": "BLR",
+      "fullName": "Maxim Ryzhenkov",
+      "id": "maxim-ryzhenkov",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "maxim-ryzhenkov-p1",
+          "ministry": null,
+          "portfolio": "foreign_affairs",
+          "startDate": "2026-11-15",
+          "title": "Minister of Foreign Affairs"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ministry of External Affairs, India",
+          "url": "https://www.mea.gov.in/incoming-visit-info?1/1622/Official_Visit_of_HE_Mr_Maxim_Ryzhenkov_Minister_of_Foreign_Affairs_of_the_Republic_of_Belarus_to_India_1518_November_2026"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
+    },
+    {
       "aliases": [
         "Maxim Leanidavich Yermalovich"
       ],
@@ -4917,7 +4946,7 @@
           "url": "https://www.wikidata.org/wiki/Q21091424"
         }
       ],
-      "summary": "Coach, Belarus.",
+      "summary": "",
       "wikidataId": "Q21091424"
     },
     {
@@ -7016,7 +7045,7 @@
       "fullName": "Yury Zakharanka",
       "id": "yury-zakharanka",
       "party": "United Civic Party of Belarus",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Znikn%C4%85%C4%87_03_-_Czarownik_ci%C4%85gnie_za_uszy.jpg?width=160",
+      "photoUrl": null,
       "positions": [
         {
           "categories": [
@@ -20990,11 +21019,11 @@
       "eventName": null,
       "id": "alexander-lukashenka--2024-11-25--PAK",
       "officialId": "alexander-lukashenka",
-      "purpose": "Official",
+      "purpose": "Official visit.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_Pakistan"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Alexander_Lukashenko"
         },
         {
           "label": "COLT dataset",
@@ -21676,7 +21705,7 @@
       },
       "endDate": "2026-05-29",
       "engagements": [
-        "Attended the EEU summit."
+        "Attended the EAEU summit."
       ],
       "eventName": "Meeting with President of Belarus Alexander Lukashenko",
       "id": "alexander-lukashenka--2026-05-29--KAZ",
@@ -21863,7 +21892,7 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Avaza",
+        "city": "Awaza",
         "coordinates": [
           52.966666666,
           40.016666666
@@ -21874,17 +21903,17 @@
       "endDate": "2026-10-09",
       "engagements": [],
       "eventName": null,
-      "id": "alexander-lukashenka--2026-10-09--TKM",
+      "id": "alexander-lukashenka--2026-10-08--TKM",
       "officialId": "alexander-lukashenka",
-      "purpose": "Lukashenko is plan to attend the 2026 CIS summit.",
+      "purpose": "Attended the CIS summit.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Alexander_Lukashenko"
         }
       ],
-      "startDate": "2026-10-09",
-      "statusHint": "planned",
+      "startDate": "2026-10-08",
+      "statusHint": null,
       "type": "summit"
     },
     {
@@ -21898,24 +21927,28 @@
         "countryCode": "RUS",
         "region": "Europe"
       },
-      "endDate": "2026-11-11",
+      "endDate": "2026-11-10",
       "engagements": [],
-      "eventName": null,
-      "id": "alexander-lukashenka--2026-11-11--RUS",
+      "eventName": "Meeting with President of Belarus Alexander Lukashenko",
+      "id": "alexander-lukashenka--2026-11-10--RUS",
       "officialId": "alexander-lukashenka",
-      "purpose": "Lukashenko is plan to attend the 2026 CSTO summit.",
+      "purpose": "Meeting with President of Belarus Alexander Lukashenko",
       "sources": [
+        {
+          "label": "Kremlin (CC BY 4.0)",
+          "url": "http://en.kremlin.ru/events/president/news/81227"
+        },
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Alexander_Lukashenko"
         }
       ],
-      "startDate": "2026-11-11",
-      "statusHint": "planned",
-      "type": "summit"
+      "startDate": "2026-11-10",
+      "statusHint": null,
+      "type": "diplomatic_visit"
     },
     {
-      "datePrecision": "month",
+      "datePrecision": "day",
       "destination": {
         "city": "Saint Petersburg",
         "coordinates": [
@@ -21925,10 +21958,10 @@
         "countryCode": "RUS",
         "region": "Europe"
       },
-      "endDate": "2026-12-31",
+      "endDate": "2026-12-22",
       "engagements": [],
       "eventName": null,
-      "id": "alexander-lukashenka--2026-12-01--RUS",
+      "id": "alexander-lukashenka--2026-12-21--RUS",
       "officialId": "alexander-lukashenka",
       "purpose": "Lukashenko is plan to attend the EAEU summit and informal CIS summit.",
       "sources": [
@@ -21937,7 +21970,7 @@
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Alexander_Lukashenko"
         }
       ],
-      "startDate": "2026-12-01",
+      "startDate": "2026-12-21",
       "statusHint": "planned",
       "type": "summit"
     },
@@ -22157,6 +22190,34 @@
       "startDate": "2026-09-26",
       "statusHint": null,
       "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "New Delhi",
+        "coordinates": [
+          77.209,
+          28.6139
+        ],
+        "countryCode": "IND",
+        "precision": "country",
+        "region": "Asia"
+      },
+      "endDate": "2026-11-18",
+      "engagements": [],
+      "eventName": null,
+      "id": "maxim-ryzhenkov--2026-11-15--IND",
+      "officialId": "maxim-ryzhenkov",
+      "purpose": "Visit to India",
+      "sources": [
+        {
+          "label": "Ministry of External Affairs, India",
+          "url": "https://www.mea.gov.in/incoming-visit-info?1/1622/Official_Visit_of_HE_Mr_Maxim_Ryzhenkov_Minister_of_Foreign_Affairs_of_the_Republic_of_Belarus_to_India_1518_November_2026"
+        }
+      ],
+      "startDate": "2026-11-15",
+      "statusHint": null,
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",

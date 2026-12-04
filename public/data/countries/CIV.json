@@ -55,7 +55,7 @@
       ],
       "countryCode": "CIV",
       "fullName": "Félix Houphouët-Boigny",
-      "id": "felix-houphouet-boigny",
+      "id": "felix-houphouet-boigny-fra",
       "party": "Democratic Party of Côte d'Ivoire – African Democratic Rally",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/F%C3%A9lix_Houphou%C3%ABt-Boigny_1962-07-16.jpg?width=160",
       "positions": [
@@ -64,7 +64,7 @@
             "head_of_state"
           ],
           "endDate": "1993-12-07",
-          "id": "felix-houphouet-boigny-p1",
+          "id": "felix-houphouet-boigny-fra-p1",
           "ministry": null,
           "portfolio": null,
           "startDate": "1960-11-03",
@@ -75,7 +75,7 @@
             "minister"
           ],
           "endDate": "1963-01-01",
-          "id": "felix-houphouet-boigny-p2",
+          "id": "felix-houphouet-boigny-fra-p2",
           "ministry": "Ministry of Foreign Affairs of the Republic of Côte d'Ivoire",
           "portfolio": "foreign_affairs",
           "startDate": "1960-01-01",
@@ -86,7 +86,7 @@
             "head_of_government"
           ],
           "endDate": "1960-11-27",
-          "id": "felix-houphouet-boigny-p3",
+          "id": "felix-houphouet-boigny-fra-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "1960-08-07",
@@ -96,8 +96,9 @@
           "categories": [
             "junior_minister"
           ],
+          "countryCode": "FRA",
           "endDate": "1959-05-20",
-          "id": "felix-houphouet-boigny-p4",
+          "id": "felix-houphouet-boigny-fra-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "1958-05-13",
@@ -107,13 +108,73 @@
           "categories": [
             "legislator"
           ],
-          "endDate": null,
-          "id": "felix-houphouet-boigny-p5",
+          "countryCode": "FRA",
+          "endDate": "1959-02-08",
+          "id": "felix-houphouet-boigny-fra-p5",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
-          "title": "Member of the French National Assembly",
-          "undated": true
+          "startDate": "1958-12-09",
+          "title": "Member of the French National Assembly"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "countryCode": "FRA",
+          "endDate": "1958-12-08",
+          "id": "felix-houphouet-boigny-fra-p6",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1956-01-02",
+          "title": "Member of the French National Assembly"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "countryCode": "FRA",
+          "endDate": "1955-12-01",
+          "id": "felix-houphouet-boigny-fra-p7",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1951-06-17",
+          "title": "Member of the French National Assembly"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "countryCode": "FRA",
+          "endDate": "1951-07-04",
+          "id": "felix-houphouet-boigny-fra-p8",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1946-11-10",
+          "title": "Member of the French National Assembly"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "countryCode": "FRA",
+          "endDate": "1946-11-27",
+          "id": "felix-houphouet-boigny-fra-p9",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1946-06-14",
+          "title": "Member of the French National Assembly"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "countryCode": "FRA",
+          "endDate": "1946-06-10",
+          "id": "felix-houphouet-boigny-fra-p10",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1945-10-21",
+          "title": "Member of the French National Assembly"
         }
       ],
       "sources": [
@@ -187,7 +248,7 @@
       "countryCode": "CIV",
       "fullName": "Laurent Gbagbo",
       "id": "laurent-gbagbo",
-      "party": "RHDP",
+      "party": "Parti des peuples africains-Côte d'Ivoire",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Laurent_Gbagbo_(2008).jpg?width=160",
       "positions": [
         {
@@ -605,7 +666,7 @@
           "url": "https://en.wikipedia.org/wiki/Ti%C3%A9moko_Meyliet_Kon%C3%A9"
         }
       ],
-      "summary": "Tiémoko Meyliet Koné (born 26 April 1949) is an Ivorian economist and politician. He has served as Vice-President of Ivory Coast since April 2022.",
+      "summary": "Tiémoko Meyliet Koné (born 26 April 1949) is an Ivorian economist and politician who has served as Vice-President of Ivory Coast since April 2022.",
       "wikidataId": "Q19392607"
     },
     {
@@ -1521,6 +1582,55 @@
       "wikidataId": "Q115125638"
     },
     {
+      "aliases": [
+        "Marcel Auguste Denise"
+      ],
+      "countryCode": "CIV",
+      "fullName": "Auguste Denise",
+      "id": "auguste-denise",
+      "party": "Democratic Party of Côte d'Ivoire – African Democratic Rally",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "countryCode": "DEU",
+          "endDate": null,
+          "id": "auguste-denise-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "German Minister of State",
+          "undated": true
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "auguste-denise-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the National Assembly of Cote d'Ivoire",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q2804030"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Auguste_Denise"
+        }
+      ],
+      "summary": "Marcel Auguste Denise (February 3, 1906 – 20 July 1990) was the head of state of Ivory Coast before its independence, after Ernest De Nattes, a colonial administrator who was stationed in Côte d'Ivoire. An Ivorian of West Indian origin (Martinique), he was the \"President of the provisional government\" of Côte d'Ivoire during the colonial and autonomous period.",
+      "wikidataId": "Q2804030"
+    },
+    {
       "aliases": [],
       "countryCode": "CIV",
       "fullName": "Bamba Mamadou",
@@ -2123,6 +2233,49 @@
       ],
       "summary": "Euphrasie Kouassi Yao (also Yao Kouassi, born 18 April 1964) is an Ivorian politician, who is the current special advisor to president Alassane Ouattara in charge of gender. She has also served as the Minister for the Promotion of Women, Family and Child Protection, and as a UNESCO chair on their committee on Water, Women and Decision-making.",
       "wikidataId": "Q25382778"
+    },
+    {
+      "aliases": [
+        "Félix Miézan Anoblé"
+      ],
+      "countryCode": "CIV",
+      "fullName": "Félix Anoblé",
+      "id": "felix-anoble",
+      "party": "Democratic Party of Côte d'Ivoire – African Democratic Rally",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/F%C3%A9lix_Mi%C3%A9zan_Anobl%C3%A9_1.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2022-04-20",
+          "id": "felix-anoble-p1",
+          "ministry": "Ministry of SMEs and the Artisanal and Informal Sectors",
+          "portfolio": null,
+          "startDate": "2021-04-06",
+          "title": "Minister of SMEs and the Artisanal and Informal Sectors"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "countryCode": "ESP",
+          "endDate": null,
+          "id": "felix-anoble-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2021-03-07",
+          "title": "Member of the Congress of Deputies"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q115125644"
+        }
+      ],
+      "summary": "Ivorian politician.",
+      "wikidataId": "Q115125644"
     },
     {
       "aliases": [
@@ -3565,7 +3718,7 @@
       "aliases": [],
       "countryCode": "CIV",
       "fullName": "Raphaël Saller",
-      "id": "raphael-saller",
+      "id": "raphael-saller-fra",
       "party": null,
       "photoUrl": null,
       "positions": [
@@ -3574,7 +3727,7 @@
             "minister"
           ],
           "endDate": "1966-01-01",
-          "id": "raphael-saller-p1",
+          "id": "raphael-saller-fra-p1",
           "ministry": "Ministry of the Economy and Finance of Ivory Coast",
           "portfolio": "finance",
           "startDate": "1959-04-01",
@@ -3584,8 +3737,9 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "FRA",
           "endDate": null,
-          "id": "raphael-saller-p2",
+          "id": "raphael-saller-fra-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -3596,8 +3750,9 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "FRA",
           "endDate": null,
-          "id": "raphael-saller-p3",
+          "id": "raphael-saller-fra-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -4058,7 +4213,7 @@
           "url": "https://en.wikipedia.org/wiki/T%C3%A9n%C3%A9_Birahima_Ouattara"
         }
       ],
-      "summary": "Téné Birahima Ouattara (born 12 February 1956) is an Ivorian politician who is currently the Minister of Defense of Ivory Coast. He has previously served as the country's Minister of Presidential Affairs and head of the national intelligence department.",
+      "summary": "Téné Birahima Ouattara (born 12 February 1956) at Sindou(Burkina Faso) is an Ivorian politician who is currently the Minister of Defense of Ivory Coast. He has previously served as the country's Minister of Presidential Affairs and head of the national intelligence department.",
       "wikidataId": "Q105833518"
     },
     {
@@ -4595,6 +4750,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "SWE",
           "endDate": null,
           "id": "dagobert-banzio-p2",
           "ministry": "Ministry of Sports",
@@ -4618,48 +4774,6 @@
       "wikidataId": "Q3011884"
     },
     {
-      "aliases": [
-        "Félix Miézan Anoblé"
-      ],
-      "countryCode": "CIV",
-      "fullName": "Félix Anoblé",
-      "id": "felix-anoble",
-      "party": "Democratic Party of Côte d'Ivoire – African Democratic Rally",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/F%C3%A9lix_Mi%C3%A9zan_Anobl%C3%A9_1.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "felix-anoble-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2021-03-07",
-          "title": "Member of the Congress of Deputies"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2022-04-20",
-          "id": "felix-anoble-p2",
-          "ministry": "Ministry of SMEs and the Artisanal and Informal Sectors",
-          "portfolio": null,
-          "startDate": "2021-04-06",
-          "title": "Minister of SMEs and the Artisanal and Informal Sectors"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q115125644"
-        }
-      ],
-      "summary": "Ivorian politician.",
-      "wikidataId": "Q115125644"
-    },
-    {
       "aliases": [],
       "countryCode": "CIV",
       "fullName": "Jeannot Ahoussou-Kouadio",
@@ -4671,6 +4785,7 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "CHN",
           "endDate": "2018-03-30",
           "id": "jeannot-ahoussou-kouadio-p1",
           "ministry": null,
@@ -4890,30 +5005,33 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Paris",
+        "city": "Deauville",
         "coordinates": [
-          2.3522,
-          48.8566
+          0.074444444,
+          49.359166666
         ],
         "countryCode": "FRA",
-        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2011-05-29",
+      "endDate": "2011-05-27",
       "engagements": [],
-      "eventName": "Lome Summi",
-      "id": "alassane-ouattara--2011-05-25--FRA",
+      "eventName": "37th G8 summit",
+      "id": "alassane-ouattara--2011-05-26--FRA",
       "officialId": "alassane-ouattara",
-      "purpose": "Attended Lome Summi",
+      "purpose": "Attended the 37th G8 summit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/37th_G8_summit"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2011-05-25",
+      "startDate": "2011-05-26",
       "statusHint": null,
-      "type": "multilateral_meeting"
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -5023,8 +5141,12 @@
       "eventName": null,
       "id": "alassane-ouattara--2011-07-29--USA",
       "officialId": "alassane-ouattara",
-      "purpose": "Working visit",
+      "purpose": "Working visit.",
       "sources": [
+        {
+          "label": "US Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/visits"
+        },
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_United_States%3A_Africa"
@@ -5936,8 +6058,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -6846,30 +6968,33 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Washington",
+        "city": "New York City",
         "coordinates": [
-          -77.0369,
-          38.9072
+          -74.006111111,
+          40.712777777
         ],
         "countryCode": "USA",
-        "precision": "country",
         "region": "Americas"
       },
-      "endDate": "2013-09-30",
+      "endDate": "2013-09-25",
       "engagements": [],
-      "eventName": "United Nations (UN) General Assembly",
-      "id": "alassane-ouattara--2013-09-22--USA",
+      "eventName": "UN General Assembly general debate",
+      "id": "alassane-ouattara--2013-09-25--USA",
       "officialId": "alassane-ouattara",
-      "purpose": "Attended United Nations (UN) General Assembly and African Union (AU) Summit",
+      "purpose": "Addressed the general debate of the sixty-eighth session of the UN General Assembly",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/General_debate_of_the_sixty-eighth_session_of_the_United_Nations_General_Assembly"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2013-09-22",
+      "startDate": "2013-09-25",
       "statusHint": null,
-      "type": "summit"
+      "type": "multilateral_meeting"
     },
     {
       "datePrecision": "day",
@@ -7522,8 +7647,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -7643,8 +7768,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -9076,8 +9201,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -9403,8 +9528,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -10254,8 +10379,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -11382,8 +11507,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -12048,8 +12173,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -12741,17 +12866,21 @@
       },
       "endDate": "2014-08-06",
       "engagements": [],
-      "eventName": "U.S.-Africa Leaders' Summit",
-      "id": "daniel-kablan-duncan--2014-08-04--USA",
+      "eventName": "Attended the U.S.-Africa Leaders Summit.",
+      "id": "daniel-kablan-duncan--2014-08-05--USA",
       "officialId": "daniel-kablan-duncan",
-      "purpose": "Attended the U.S.-Africa Leaders' Summit.",
+      "purpose": "Attended the U.S.-Africa Leaders Summit.",
       "sources": [
+        {
+          "label": "US Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/visits"
+        },
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_United_States%3A_Africa"
         }
       ],
-      "startDate": "2014-08-04",
+      "startDate": "2014-08-05",
       "statusHint": null,
       "type": "summit"
     },
@@ -12852,8 +12981,8 @@
       "endDate": "1962-05-25",
       "engagements": [],
       "eventName": null,
-      "id": "felix-houphouet-boigny--1962-05-22--USA",
-      "officialId": "felix-houphouet-boigny",
+      "id": "felix-houphouet-boigny-fra--1962-05-22--USA",
+      "officialId": "felix-houphouet-boigny-fra",
       "purpose": "State visit.",
       "sources": [
         {
@@ -12884,8 +13013,8 @@
       "endDate": "1967-12-31",
       "engagements": [],
       "eventName": null,
-      "id": "felix-houphouet-boigny--1967-01-01--CAN",
-      "officialId": "felix-houphouet-boigny",
+      "id": "felix-houphouet-boigny-fra--1967-01-01--CAN",
+      "officialId": "felix-houphouet-boigny-fra",
       "purpose": "Visit to Canada",
       "sources": [
         {
@@ -12912,8 +13041,8 @@
       "endDate": "1967-08-19",
       "engagements": [],
       "eventName": null,
-      "id": "felix-houphouet-boigny--1967-08-17--USA",
-      "officialId": "felix-houphouet-boigny",
+      "id": "felix-houphouet-boigny-fra--1967-08-17--USA",
+      "officialId": "felix-houphouet-boigny-fra",
       "purpose": "Official visit. Travelled to Canada August 22–26, and made a private visit to New York City, August 26– September 1.",
       "sources": [
         {
@@ -12944,8 +13073,8 @@
       "endDate": "1973-10-11",
       "engagements": [],
       "eventName": null,
-      "id": "felix-houphouet-boigny--1973-10-08--USA",
-      "officialId": "felix-houphouet-boigny",
+      "id": "felix-houphouet-boigny-fra--1973-10-08--USA",
+      "officialId": "felix-houphouet-boigny-fra",
       "purpose": "State visit. Afterwards visited Los Angeles, San Francisco, and New York City (private visit after October 15.). Departed U.S. October 18.",
       "sources": [
         {
@@ -12976,8 +13105,8 @@
       "endDate": "1983-06-09",
       "engagements": [],
       "eventName": null,
-      "id": "felix-houphouet-boigny--1983-06-06--USA",
-      "officialId": "felix-houphouet-boigny",
+      "id": "felix-houphouet-boigny-fra--1983-06-06--USA",
+      "officialId": "felix-houphouet-boigny-fra",
       "purpose": "State visit; visited New York City. Departed U.S. June 20.",
       "sources": [
         {
@@ -13008,8 +13137,8 @@
       "endDate": "1990-06-21",
       "engagements": [],
       "eventName": "Franco-African Summit",
-      "id": "felix-houphouet-boigny--1990-06-19--FRA",
-      "officialId": "felix-houphouet-boigny",
+      "id": "felix-houphouet-boigny-fra--1990-06-19--FRA",
+      "officialId": "felix-houphouet-boigny-fra",
       "purpose": "Attended Franco-African Summit",
       "sources": [
         {
@@ -13039,8 +13168,8 @@
         "Signed agreements"
       ],
       "eventName": null,
-      "id": "felix-houphouet-boigny--1992-02-04--FRA",
-      "officialId": "felix-houphouet-boigny",
+      "id": "felix-houphouet-boigny-fra--1992-02-04--FRA",
+      "officialId": "felix-houphouet-boigny-fra",
       "purpose": "A stay abroad of 61 days (such as exile, medical treatment or a posting), not an official visit.",
       "sources": [
         {
@@ -13069,8 +13198,8 @@
         "Signed agreements"
       ],
       "eventName": null,
-      "id": "felix-houphouet-boigny--1992-04-06--CHE",
-      "officialId": "felix-houphouet-boigny",
+      "id": "felix-houphouet-boigny-fra--1992-04-06--CHE",
+      "officialId": "felix-houphouet-boigny-fra",
       "purpose": "Visit to Switzerland",
       "sources": [
         {
@@ -13097,8 +13226,8 @@
       "endDate": "1992-06-21",
       "engagements": [],
       "eventName": null,
-      "id": "felix-houphouet-boigny--1992-04-07--FRA",
-      "officialId": "felix-houphouet-boigny",
+      "id": "felix-houphouet-boigny-fra--1992-04-07--FRA",
+      "officialId": "felix-houphouet-boigny-fra",
       "purpose": "A stay abroad of 75 days (such as exile, medical treatment or a posting), not an official visit.",
       "sources": [
         {
@@ -13125,8 +13254,8 @@
       "endDate": "1992-07-01",
       "engagements": [],
       "eventName": "Organization of African Unity (OAU) Summit",
-      "id": "felix-houphouet-boigny--1992-07-01--SEN",
-      "officialId": "felix-houphouet-boigny",
+      "id": "felix-houphouet-boigny-fra--1992-07-01--SEN",
+      "officialId": "felix-houphouet-boigny-fra",
       "purpose": "Attended Organization of African Unity (OAU) Summit",
       "sources": [
         {
@@ -13153,8 +13282,8 @@
       "endDate": "1992-10-06",
       "engagements": [],
       "eventName": "Franco-African Summit",
-      "id": "felix-houphouet-boigny--1992-10-06--GAB",
-      "officialId": "felix-houphouet-boigny",
+      "id": "felix-houphouet-boigny-fra--1992-10-06--GAB",
+      "officialId": "felix-houphouet-boigny-fra",
       "purpose": "Attended Franco-African Summit",
       "sources": [
         {
@@ -13181,8 +13310,8 @@
       "endDate": "1993-05-17",
       "engagements": [],
       "eventName": null,
-      "id": "felix-houphouet-boigny--1993-05-14--FRA",
-      "officialId": "felix-houphouet-boigny",
+      "id": "felix-houphouet-boigny-fra--1993-05-14--FRA",
+      "officialId": "felix-houphouet-boigny-fra",
       "purpose": "Visit to France",
       "sources": [
         {
@@ -13209,8 +13338,8 @@
       "endDate": "1993-05-19",
       "engagements": [],
       "eventName": null,
-      "id": "felix-houphouet-boigny--1993-05-18--NLD",
-      "officialId": "felix-houphouet-boigny",
+      "id": "felix-houphouet-boigny-fra--1993-05-18--NLD",
+      "officialId": "felix-houphouet-boigny-fra",
       "purpose": "Visit to Netherlands",
       "sources": [
         {
@@ -13237,8 +13366,8 @@
       "endDate": "1993-11-19",
       "engagements": [],
       "eventName": null,
-      "id": "felix-houphouet-boigny--1993-05-20--CHE",
-      "officialId": "felix-houphouet-boigny",
+      "id": "felix-houphouet-boigny-fra--1993-05-20--CHE",
+      "officialId": "felix-houphouet-boigny-fra",
       "purpose": "A stay abroad of 183 days (such as exile, medical treatment or a posting), not an official visit.",
       "sources": [
         {
@@ -14426,8 +14555,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -16256,8 +16385,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -16344,8 +16473,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -17918,11 +18047,15 @@
       },
       "endDate": "2022-12-15",
       "engagements": [],
-      "eventName": "U.S.-Africa Leaders' Summit",
+      "eventName": "Attended the U.S.-Africa Leaders' Summit.",
       "id": "patrick-achi--2022-12-13--USA",
       "officialId": "patrick-achi",
       "purpose": "Attended the U.S.-Africa Leaders' Summit.",
       "sources": [
+        {
+          "label": "US Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/visits"
+        },
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_United_States%3A_Africa"
@@ -17931,6 +18064,114 @@
       "startDate": "2022-12-13",
       "statusHint": null,
       "type": "summit"
+    },
+    {
+      "datePrecision": "month",
+      "destination": {
+        "city": "Geneva",
+        "coordinates": [
+          6.15,
+          46.2
+        ],
+        "countryCode": "CHE",
+        "region": "Europe"
+      },
+      "endDate": "2022-05-31",
+      "engagements": [],
+      "eventName": "World Health Assembly",
+      "id": "pierre-dimba--2022-05-01--CHE",
+      "officialId": "pierre-dimba",
+      "purpose": "Led or joined their country's delegation to the World Health Assembly (WHA75)",
+      "sources": [
+        {
+          "label": "World Health Organization",
+          "url": "https://apps.who.int/gb/ebwha/pdf_files/WHA75/A75_DIV1REV1-en.pdf"
+        }
+      ],
+      "startDate": "2022-05-01",
+      "statusHint": null,
+      "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "month",
+      "destination": {
+        "city": "Geneva",
+        "coordinates": [
+          6.15,
+          46.2
+        ],
+        "countryCode": "CHE",
+        "region": "Europe"
+      },
+      "endDate": "2023-05-31",
+      "engagements": [],
+      "eventName": "World Health Assembly",
+      "id": "pierre-dimba--2023-05-01--CHE",
+      "officialId": "pierre-dimba",
+      "purpose": "Led or joined their country's delegation to the World Health Assembly (WHA76)",
+      "sources": [
+        {
+          "label": "World Health Organization",
+          "url": "https://apps.who.int/gb/ebwha/pdf_files/WHA76/A76_DIV1-en.pdf"
+        }
+      ],
+      "startDate": "2023-05-01",
+      "statusHint": null,
+      "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "month",
+      "destination": {
+        "city": "Geneva",
+        "coordinates": [
+          6.15,
+          46.2
+        ],
+        "countryCode": "CHE",
+        "region": "Europe"
+      },
+      "endDate": "2024-05-31",
+      "engagements": [],
+      "eventName": "World Health Assembly",
+      "id": "pierre-dimba--2024-05-01--CHE",
+      "officialId": "pierre-dimba",
+      "purpose": "Led or joined their country's delegation to the World Health Assembly (WHA77)",
+      "sources": [
+        {
+          "label": "World Health Organization",
+          "url": "https://apps.who.int/gb/ebwha/pdf_files/WHA77/A77_DIV1REV1-en.pdf"
+        }
+      ],
+      "startDate": "2024-05-01",
+      "statusHint": null,
+      "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "month",
+      "destination": {
+        "city": "Geneva",
+        "coordinates": [
+          6.15,
+          46.2
+        ],
+        "countryCode": "CHE",
+        "region": "Europe"
+      },
+      "endDate": "2025-05-31",
+      "engagements": [],
+      "eventName": "World Health Assembly",
+      "id": "pierre-dimba--2025-05-01--CHE",
+      "officialId": "pierre-dimba",
+      "purpose": "Led or joined their country's delegation to the World Health Assembly (WHA78)",
+      "sources": [
+        {
+          "label": "World Health Organization",
+          "url": "https://apps.who.int/gb/ebwha/pdf_files/WHA78/A78_DIV1REV1-en.pdf"
+        }
+      ],
+      "startDate": "2025-05-01",
+      "statusHint": null,
+      "type": "multilateral_meeting"
     },
     {
       "datePrecision": "day",

@@ -19,7 +19,30 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "2009-04-15",
+          "title": "Head of state"
+        },
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "endDate": "2009-08-05",
+          "id": "ba-mamadou-mbare-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2009-04-15",
           "title": "President of Mauritania"
+        },
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "endDate": null,
+          "id": "ba-mamadou-mbare-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "President of Mauritania",
+          "undated": true
         }
       ],
       "sources": [
@@ -3060,7 +3083,7 @@
       "fullName": "Ismail Ould Cheikh Ahmed",
       "id": "ismail-ould-cheikh-ahmed",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ismail_Ould_Cheikh_Ahmed_cropped.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ismail_Ould_Cheikh_Ahmed_in_October_2026_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -3084,7 +3107,7 @@
           "url": "https://en.wikipedia.org/wiki/Ismail_Ould_Cheikh_Ahmed"
         }
       ],
-      "summary": "Ismaïl Ould Cheikh Ahmed is a Mauritanian diplomat and politician who is currently serving as 13th Secretary General of Organisation of Islamic Cooperation. He served as a United Nations Special Envoy for Yemen and was therefore head of the Office of the Special Envoy of the Secretary-General for Yemen from 25 April 2015 to 26 February 2018.",
+      "summary": "Ismail Ould Cheikh Ahmed is a Mauritanian diplomat and politician who is currently serving as 13th Secretary General of Organisation of Islamic Cooperation. He served as a United Nations Special Envoy for Yemen and was therefore head of the Office of the Special Envoy of the Secretary-General for Yemen from 25 April 2015 to 26 February 2018.",
       "wikidataId": "Q16733931"
     },
     {
@@ -6798,8 +6821,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -8032,8 +8055,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -8088,8 +8111,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -8768,8 +8791,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -8907,8 +8930,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -8998,8 +9021,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -9623,8 +9646,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -10211,8 +10234,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -10735,8 +10758,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -11058,8 +11081,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -11506,8 +11529,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -12485,8 +12508,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -12701,8 +12724,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -12948,8 +12971,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -14137,13 +14160,18 @@
       },
       "endDate": "2024-10-11",
       "engagements": [
+        "Met with Mohamed al-Menfi, Chairman of the Presidential Council, and Prime Minister Abdul Hamid Dbeibeh to discuss Libya's national reconciliation process and efforts to achieve p…",
         "Met Chairman of the Presidential Council Muhammad Younes Menfi"
       ],
       "eventName": null,
       "id": "mohamed-ould-ghazouani--2024-10-10--LBY",
       "officialId": "mohamed-ould-ghazouani",
-      "purpose": "Visit to Libya",
+      "purpose": "Working visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Mohamed_Ould_Ghazouani"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -14189,8 +14217,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -14335,8 +14363,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -14897,8 +14925,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -15142,6 +15170,116 @@
       "startDate": "2026-07-14",
       "statusHint": null,
       "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Moscow",
+        "coordinates": [
+          37.6175,
+          55.750555555
+        ],
+        "countryCode": "RUS",
+        "region": "Europe"
+      },
+      "endDate": "2026-10-29",
+      "engagements": [
+        "Took part in the opening plenary session and in the heads of state sessions a day early."
+      ],
+      "eventName": null,
+      "id": "mohamed-ould-ghazouani--2026-10-27--RUS",
+      "officialId": "mohamed-ould-ghazouani",
+      "purpose": "Attended the 3rd Russia–Africa Summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Mohamed_Ould_Ghazouani"
+        }
+      ],
+      "startDate": "2026-10-27",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Dakar",
+        "coordinates": [
+          -17.432,
+          14.672555555
+        ],
+        "countryCode": "SEN",
+        "region": "Africa"
+      },
+      "endDate": "2026-11-01",
+      "engagements": [],
+      "eventName": null,
+      "id": "mohamed-ould-ghazouani--2026-10-31--SEN",
+      "officialId": "mohamed-ould-ghazouani",
+      "purpose": "Attended the Dakar 2026 Summit on Sport and Sustainable Development.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Mohamed_Ould_Ghazouani"
+        }
+      ],
+      "startDate": "2026-10-31",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Antalya",
+        "coordinates": [
+          30.69556,
+          36.90812
+        ],
+        "countryCode": "TUR",
+        "region": "Asia"
+      },
+      "endDate": "2026-11-13",
+      "engagements": [],
+      "eventName": null,
+      "id": "mohamed-ould-ghazouani--2026-11-10--TUR",
+      "officialId": "mohamed-ould-ghazouani",
+      "purpose": "Attended the COP31 Leaders' Summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Mohamed_Ould_Ghazouani"
+        }
+      ],
+      "startDate": "2026-11-10",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Medina",
+        "coordinates": [
+          39.61,
+          24.47
+        ],
+        "countryCode": "SAU",
+        "region": "Asia"
+      },
+      "endDate": "2026-11-17",
+      "engagements": [],
+      "eventName": null,
+      "id": "mohamed-ould-ghazouani--2026-11-16--SAU",
+      "officialId": "mohamed-ould-ghazouani",
+      "purpose": "Official visit to the Prophet’s Mosque.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Mohamed_Ould_Ghazouani"
+        }
+      ],
+      "startDate": "2026-11-16",
+      "statusHint": null,
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",

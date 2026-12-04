@@ -862,7 +862,7 @@
           "url": "https://www.wikidata.org/wiki/Q4523575"
         }
       ],
-      "summary": "Political commissar, Montenegro.",
+      "summary": "",
       "wikidataId": "Q4523575"
     },
     {
@@ -1368,9 +1368,7 @@
       "wikidataId": "Q135455049"
     },
     {
-      "aliases": [
-        "Ervin Ibrahimovic"
-      ],
+      "aliases": [],
       "countryCode": "MNE",
       "fullName": "Ervin Ibrahimović",
       "id": "ervin-ibrahimovic",
@@ -1435,6 +1433,10 @@
         }
       ],
       "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q65499722"
+        },
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/montenegro/"
@@ -4025,9 +4027,7 @@
       "wikidataId": "Q104519289"
     },
     {
-      "aliases": [
-        "Vladimir Jokovic"
-      ],
+      "aliases": [],
       "countryCode": "MNE",
       "fullName": "Vladimir Joković",
       "id": "vladimir-jokovic",
@@ -4069,6 +4069,10 @@
         }
       ],
       "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q36384401"
+        },
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/montenegro/"
@@ -8156,8 +8160,8 @@
       "destination": {
         "city": "Odesa",
         "coordinates": [
-          30.73262,
-          46.47747
+          30.7325,
+          46.484166666
         ],
         "countryCode": "UKR",
         "region": "Europe"
@@ -8981,34 +8985,6 @@
       "type": "conference"
     },
     {
-      "datePrecision": "month",
-      "destination": {
-        "city": "Skopje",
-        "coordinates": [
-          21.431666666,
-          41.996111111
-        ],
-        "countryCode": "MKD",
-        "precision": "country",
-        "region": "Europe"
-      },
-      "endDate": "2026-10-31",
-      "engagements": [],
-      "eventName": null,
-      "id": "jakov-milatovic--2026-10-01--MKD",
-      "officialId": "jakov-milatovic",
-      "purpose": "Milatović is scheduled to attend the Brdo-Brijuni Process summit.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Jakov_Milatovi%C4%87"
-        }
-      ],
-      "startDate": "2026-10-01",
-      "statusHint": "planned",
-      "type": "summit"
-    },
-    {
       "datePrecision": "day",
       "destination": {
         "city": "Budapest",
@@ -9024,7 +9000,7 @@
       "eventName": null,
       "id": "jakov-milatovic--2026-10-22--HUN",
       "officialId": "jakov-milatovic",
-      "purpose": "Milatović is plan to attend the 70th Anniversary Commemoration Ceremony Hungarian Revolution of 1956.",
+      "purpose": "Milatović attended the commemoration of the 70th anniversary of the Hungarian Revolution of 1956.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -9032,11 +9008,11 @@
         }
       ],
       "startDate": "2026-10-22",
-      "statusHint": "planned",
+      "statusHint": null,
       "type": "other"
     },
     {
-      "datePrecision": "month",
+      "datePrecision": "day",
       "destination": {
         "city": "Antalya",
         "coordinates": [
@@ -9046,20 +9022,20 @@
         "countryCode": "TUR",
         "region": "Asia"
       },
-      "endDate": "2026-11-30",
+      "endDate": "2026-11-12",
       "engagements": [],
       "eventName": null,
-      "id": "jakov-milatovic--2026-11-01--TUR",
+      "id": "jakov-milatovic--2026-11-11--TUR",
       "officialId": "jakov-milatovic",
-      "purpose": "Milatović is scheduled to attend the 2026 United Nations Climate Change Conference.",
+      "purpose": "Milatović attended the 2026 United Nations Climate Change Conference, where he addressed leaders and outlined four priorities for Montenegr…",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Jakov_Milatovi%C4%87"
         }
       ],
-      "startDate": "2026-11-01",
-      "statusHint": "planned",
+      "startDate": "2026-11-11",
+      "statusHint": null,
       "type": "conference"
     },
     {
@@ -9078,7 +9054,7 @@
       "eventName": null,
       "id": "jakov-milatovic--2026-11-12--IRL",
       "officialId": "jakov-milatovic",
-      "purpose": "Milatović is plan to attend the 9th European Political Community Summit.",
+      "purpose": "Milatović attended the 9th European Political Community Summit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -9086,34 +9062,34 @@
         }
       ],
       "startDate": "2026-11-12",
-      "statusHint": "planned",
+      "statusHint": null,
       "type": "summit"
     },
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Phnom Penh",
+        "city": "Ohrid",
         "coordinates": [
-          104.921027777,
-          11.569583333
+          20.801944444,
+          41.116944444
         ],
-        "countryCode": "KHM",
-        "region": "Asia"
+        "countryCode": "MKD",
+        "region": "Europe"
       },
-      "endDate": "2026-11-16",
+      "endDate": "2026-11-27",
       "engagements": [],
       "eventName": null,
-      "id": "jakov-milatovic--2026-11-15--KHM",
+      "id": "jakov-milatovic--2026-11-27--MKD",
       "officialId": "jakov-milatovic",
-      "purpose": "Milatović is scheduled to attend the 20th Organisation internationale de la Francophonie summit.",
+      "purpose": "Milatović attended the Brdo-Brijuni Process summit.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Jakov_Milatovi%C4%87"
         }
       ],
-      "startDate": "2026-11-15",
-      "statusHint": "planned",
+      "startDate": "2026-11-27",
+      "statusHint": null,
       "type": "summit"
     },
     {

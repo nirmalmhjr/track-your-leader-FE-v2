@@ -444,7 +444,7 @@
         "King Saud of Saudi Arabia",
         "Saud bin Abdul Aziz",
         "Saud bin Abdulaziz Al Saud",
-        "Saʻūd ibn ʻAbd al-ʻAzīz Āl Saʻūd,"
+        "Saʻūd ibn ʻAbd al-ʻAzīz Āl Saʻūd"
       ],
       "countryCode": "SAU",
       "fullName": "Saud of Saudi Arabia",
@@ -1873,7 +1873,7 @@
           "url": "https://en.wikipedia.org/wiki/Bandar_Al_Hajjar"
         }
       ],
-      "summary": "Bandar Al Hajjar is a Saudi Arabian economist and former Hajj minister. He was removed from post over 2015 Hajj stampede.",
+      "summary": "Bandar Al Hajjar is a Saudi Arabian economist and former Hajj minister. He was removed from post over 2015 Mina disaster.",
       "wikidataId": "Q7182935"
     },
     {
@@ -2519,7 +2519,7 @@
       "fullName": "Hussein Abdul Razzaq Gezairy",
       "id": "hussein-abdul-razzaq-gezairy",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%85%D8%B9%D8%A7%D9%84%D9%8A_%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1_%D8%AD%D8%B3%D9%8A%D9%86_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B1%D8%B2%D8%A7%D9%82_%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A.png?width=160",
+      "photoUrl": null,
       "positions": [
         {
           "categories": [
@@ -2601,7 +2601,7 @@
           "url": "https://www.wikidata.org/wiki/Q12181708"
         }
       ],
-      "summary": "Civil servant, Saudi Arabia.",
+      "summary": "",
       "wikidataId": "Q12181708"
     },
     {
@@ -3995,10 +3995,10 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Tawfig_Al-Rabiah"
+          "url": "https://en.wikipedia.org/wiki/Tawfig_AlRabiah"
         }
       ],
-      "summary": "Tawfig F. Al-Rabiah is a Saudi politician and computer scientist who has served as the Minister of Hajj and Umrah since 2021. He served as Minister of Health from May 2016 until October 2021.",
+      "summary": "Tawfig AlRabiah is a Saudi politician and computer scientist who has served as the Minister of Hajj and Umrah since 2021. He served as Minister of Health from May 2016 until October 2021.",
       "wikidataId": "Q7689265"
     },
     {
@@ -4069,7 +4069,7 @@
           "url": "https://en.wikipedia.org/wiki/Walid_al-Samaani"
         }
       ],
-      "summary": "Dr. Walid bin Mohammed al-Samaani (born 1977) is a jurist and administrator who serves as the Justice Minister in the Government of Saudi Arabia.",
+      "summary": "Dr. Walid bin Mohammed al-Samaani (born 1977) is a jurist and administrator who has serves as the Justice Minister in the Government of Saudi Arabia.",
       "wikidataId": "Q22934750"
     },
     {
@@ -4969,7 +4969,7 @@
           "url": "https://www.wikidata.org/wiki/Q20422849"
         }
       ],
-      "summary": "Courtier, Saudi Arabia.",
+      "summary": "",
       "wikidataId": "Q20422849"
     },
     {
@@ -5347,7 +5347,7 @@
       "fullName": "محمد بن عبد اللطيف الملحم",
       "id": "q12240174",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%85%D8%B9%D8%A7%D9%84%D9%8A_%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1_%D9%85%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D8%B7%D9%8A%D9%81_%D8%A7%D9%84%D9%85%D9%84%D8%AD%D9%85.png?width=160",
+      "photoUrl": null,
       "positions": [
         {
           "categories": [
@@ -5379,7 +5379,7 @@
           "url": "https://www.wikidata.org/wiki/Q12240174"
         }
       ],
-      "summary": "Minister of state, Saudi Arabia.",
+      "summary": "",
       "wikidataId": "Q12240174"
     },
     {
@@ -5486,7 +5486,7 @@
           "url": "https://en.wikipedia.org/wiki/Abdullah_ibn_Muhammad_Al_ash-Sheikh"
         }
       ],
-      "summary": "Abdullah ibn Muhammad Al al-Sheikh is the chairman of the Majlis ash-Shura (Consultative Assembly) of Saudi Arabia since February 2009. He was the minister of Justice from February 1992 to February 2009.",
+      "summary": "Abdullah ibn Muhammad Al al-Sheikh is a Saudi jurist and politician who has served as Speaker of the Consultative Assembly since 2009. He previously served as the Minister of Justice from February 1992 to February 2009.",
       "wikidataId": "Q262597"
     },
     {
@@ -9310,8 +9310,8 @@
       "destination": {
         "city": "Sharm El-Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -9461,13 +9461,13 @@
       },
       "endDate": "2023-09-11",
       "engagements": [
-        "Crown Prince Mohammed bin Salman attended the G20 Summit in New Delhi and stayed on for a State Visit.",
-        "Second visit to India in his role as Crown Prince and de facto ruler of Saudi Arabia, the first being in February 2019."
+        "Strategic Partnership Council elevated bilateral relations to new level",
+        "Crown Prince Mohammed bin Salman attended the G20 Summit in New Delhi and stayed on for a State Visit."
       ],
-      "eventName": "2023 G20 New Delhi summit",
+      "eventName": "G20 Leaders Summit",
       "id": "mohammed-bin-salman-al-saud--2023-09-09--IND",
       "officialId": "mohammed-bin-salman-al-saud",
-      "purpose": "2023 G20 New Delhi summit, State Visit",
+      "purpose": "Led Saudi Arabia's delegation to G20 Leaders Summit.",
       "sources": [
         {
           "label": "Ministry of External Affairs, India",
@@ -9475,7 +9475,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_India"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_Mohammed_bin_Salman_as_Crown_Prince_of_Saudi_Arabia"
         }
       ],
       "startDate": "2023-09-09",

@@ -35,7 +35,7 @@
           "url": "https://en.wikipedia.org/wiki/Abdourahamane_Tiani"
         }
       ],
-      "summary": "Abdourahamane Tiani is a Nigerien military officer and politician who has served as the 11th president of Niger since 2025. Known for his anti-imperialist, pan-Africanist and Hausa nationalist views, Tiani served as the chief of the Nigerien presidential guard from 2011 to 2023 when he overthrew president Mohamed Bazoum in a coup, becoming the leader of a junta.",
+      "summary": "Abdourahamane Tiani (born 1 January 1964) is a Nigerien military officer and politician who has served as the 11th president of Niger since 2025. Known for his anti-imperialist, pan-Africanist and Hausa nationalist views, Tiani served as the chief of the Nigerien presidential guard from 2011 to 2023 when he overthrew president Mohamed Bazoum in a coup, becoming the leader of a junta.",
       "wikidataId": "Q120965176"
     },
     {
@@ -50,13 +50,12 @@
           "categories": [
             "head_of_state"
           ],
-          "endDate": null,
+          "endDate": "1993-04-16",
           "id": "ali-saibou-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
-          "title": "President of Niger",
-          "undated": true
+          "startDate": "1987-11-10",
+          "title": "President of Niger"
         }
       ],
       "sources": [
@@ -113,7 +112,7 @@
       ],
       "countryCode": "NER",
       "fullName": "Diori Hamani",
-      "id": "diori-hamani",
+      "id": "diori-hamani-fra",
       "party": "African Democratic Rally",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hamani_Diori_1968b.jpg?width=160",
       "positions": [
@@ -122,18 +121,43 @@
             "head_of_state"
           ],
           "endDate": "1974-04-15",
-          "id": "diori-hamani-p1",
+          "id": "diori-hamani-fra-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1960-11-10",
+          "startDate": "1958-10-10",
           "title": "President of Niger"
         },
         {
           "categories": [
             "legislator"
           ],
+          "countryCode": "FRA",
+          "endDate": "1959-07-15",
+          "id": "diori-hamani-fra-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1958-12-09",
+          "title": "Member of the French National Assembly"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "countryCode": "FRA",
+          "endDate": "1958-12-08",
+          "id": "diori-hamani-fra-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1956-01-02",
+          "title": "Member of the French National Assembly"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "countryCode": "FRA",
           "endDate": "1951-04-01",
-          "id": "diori-hamani-p2",
+          "id": "diori-hamani-fra-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "1946-11-10",
@@ -144,7 +168,7 @@
             "minister"
           ],
           "endDate": null,
-          "id": "diori-hamani-p3",
+          "id": "diori-hamani-fra-p5",
           "ministry": "Ministry of Foreign Affairs of Niger",
           "portfolio": "foreign_affairs",
           "startDate": null,
@@ -470,35 +494,6 @@
       "wikidataId": "Q356835"
     },
     {
-      "aliases": [],
-      "countryCode": "NER",
-      "fullName": "Seyni Kounche",
-      "id": "seyni-kounche",
-      "party": null,
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "head_of_state"
-          ],
-          "endDate": "1984-12-13",
-          "id": "seyni-kounche-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1984-12-10",
-          "title": "President"
-        }
-      ],
-      "sources": [
-        {
-          "label": "US Office of the Historian",
-          "url": "https://history.state.gov/departmenthistory/visits"
-        }
-      ],
-      "summary": "",
-      "wikidataId": null
-    },
-    {
       "aliases": [
         "Seyni Kountche"
       ],
@@ -512,13 +507,12 @@
           "categories": [
             "head_of_state"
           ],
-          "endDate": null,
+          "endDate": "1987-11-10",
           "id": "seyni-kountche-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
-          "title": "President of Niger",
-          "undated": true
+          "startDate": "1974-04-15",
+          "title": "President of Niger"
         }
       ],
       "sources": [
@@ -1383,13 +1377,15 @@
     },
     {
       "aliases": [
+        "Dr. Ahmat Jidoud",
+        "Jidoud, Ahmat",
         "M. Ahmat Jidoud"
       ],
       "countryCode": "NER",
       "fullName": "Ahmat Jidoud",
       "id": "ahmat-jidoud",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/AhmatJidoud.jpeg?width=160",
+      "photoUrl": null,
       "positions": [
         {
           "categories": [
@@ -1413,7 +1409,7 @@
           "url": "https://en.wikipedia.org/wiki/Ahmat_Jidoud"
         }
       ],
-      "summary": "Ahmat Jidoud (born 1 January 1980) is a Nigerien economist and former politician who served as Minister of Finance of Niger from 7 April 2021 to 26 July 2023. He previously served as Minister Delegate in charge of the Budget from May 2016 to April 2021.",
+      "summary": "Ahmat Jidoud (born 1 January 1980) is a Nigerien economist and politician who served as Minister of Finance of Niger from 7 April 2021 to 26 July 2023. He previously served as Minister Delegate in charge of the Budget from May 2016 to April 2021.",
       "wikidataId": "Q106424171"
     },
     {
@@ -2925,7 +2921,7 @@
       "aliases": [],
       "countryCode": "NER",
       "fullName": "Issoufou Saidou-Djermakoye",
-      "id": "issoufou-saidou-djermakoye",
+      "id": "issoufou-saidou-djermakoye-fra",
       "party": "Nigerien Progressive Party – African Democratic Rally",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/AR6520-A._President_John_F._Kennedy_Meets_with_Ambassador_of_Niger_Issoufou_Saidou_Djermakoye.jpg?width=160",
       "positions": [
@@ -2934,7 +2930,7 @@
             "minister"
           ],
           "endDate": "1965-11-23",
-          "id": "issoufou-saidou-djermakoye-p1",
+          "id": "issoufou-saidou-djermakoye-fra-p1",
           "ministry": "Ministry of Justice of Niger",
           "portfolio": "justice",
           "startDate": "1963-06-25",
@@ -2945,7 +2941,7 @@
             "minister"
           ],
           "endDate": "1960-12-31",
-          "id": "issoufou-saidou-djermakoye-p2",
+          "id": "issoufou-saidou-djermakoye-fra-p2",
           "ministry": "Ministry of Justice of Niger",
           "portfolio": "justice",
           "startDate": "1959-04-02",
@@ -2955,8 +2951,9 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "FRA",
           "endDate": null,
-          "id": "issoufou-saidou-djermakoye-p3",
+          "id": "issoufou-saidou-djermakoye-fra-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -3213,7 +3210,7 @@
       ],
       "countryCode": "NER",
       "fullName": "Mahamane Dandobi",
-      "id": "mahamane-dandobi",
+      "id": "mahamane-dandobi-fra",
       "party": "Nigerien Progressive Party – African Democratic Rally",
       "photoUrl": null,
       "positions": [
@@ -3222,7 +3219,7 @@
             "minister"
           ],
           "endDate": "1970-01-15",
-          "id": "mahamane-dandobi-p1",
+          "id": "mahamane-dandobi-fra-p1",
           "ministry": "Ministry of Justice of Niger",
           "portfolio": "justice",
           "startDate": "1965-11-23",
@@ -3233,7 +3230,7 @@
             "minister"
           ],
           "endDate": null,
-          "id": "mahamane-dandobi-p2",
+          "id": "mahamane-dandobi-fra-p2",
           "ministry": "Ministry of Public Health",
           "portfolio": "health",
           "startDate": null,
@@ -3244,8 +3241,9 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "FRA",
           "endDate": null,
-          "id": "mahamane-dandobi-p3",
+          "id": "mahamane-dandobi-fra-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -6020,8 +6018,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -6683,8 +6681,8 @@
       "endDate": "1967-09-27",
       "engagements": [],
       "eventName": null,
-      "id": "diori-hamani--1967-09-26--USA",
-      "officialId": "diori-hamani",
+      "id": "diori-hamani-fra--1967-09-26--USA",
+      "officialId": "diori-hamani-fra",
       "purpose": "Official visit. In U.S. September 25–October11; visited the Virgin Islands, Tucson, Chicago, New York City, and San Francisco.",
       "sources": [
         {
@@ -6938,8 +6936,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -7228,8 +7226,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -8295,8 +8293,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -9130,8 +9128,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -10640,8 +10638,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -11591,8 +11589,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -11709,8 +11707,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -19551,13 +19549,17 @@
       "endDate": "1984-12-13",
       "engagements": [],
       "eventName": null,
-      "id": "seyni-kounche--1984-12-10--USA",
-      "officialId": "seyni-kounche",
+      "id": "seyni-kountche--1984-12-10--USA",
+      "officialId": "seyni-kountche",
       "purpose": "Official Working Visit. Private visit afterwards to Columbus (Miss.).",
       "sources": [
         {
           "label": "US Office of the Historian",
           "url": "https://history.state.gov/departmenthistory/visits"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_United_States%3A_Africa"
         }
       ],
       "startDate": "1984-12-10",

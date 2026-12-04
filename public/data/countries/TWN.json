@@ -1034,7 +1034,7 @@
           "url": "https://en.wikipedia.org/wiki/Jiang_Yi-huah"
         }
       ],
-      "summary": "Jiang Yi-huah is a Taiwanese political scientist and politician who served as the premier of the Republic of China from 2013 to 2014. After graduating from National Taiwan University, Jiang earned his doctorate from Yale University and became a professor of political science and political philosophy.",
+      "summary": "Jiang Yi-huah is a Taiwanese political scientist and politician who served as the premier of Taiwan from 2013 to 2014. After graduating from National Taiwan University, Jiang earned his doctorate from Yale University and became a professor of political science and political philosophy.",
       "wikidataId": "Q4118817"
     },
     {
@@ -1228,7 +1228,7 @@
           "url": "https://en.wikipedia.org/wiki/Mao_Chi-kuo"
         }
       ],
-      "summary": "Mao Chi-kuo is a Taiwanese engineering professor and politician. A member of the Kuomintang (KMT), he served as the premier of the Republic of China from 2014 to 2016 and was previously the president of the Executive Yuan from 2014 to 2016.",
+      "summary": "Mao Chi-kuo is a Taiwanese engineering professor and politician. A member of the Kuomintang (KMT), he served as the premier of Taiwan from 2014 to 2016 and was previously the president of the Executive Yuan from 2014 to 2016.",
       "wikidataId": "Q6753581"
     },
     {
@@ -1902,7 +1902,7 @@
           "url": "https://en.wikipedia.org/wiki/Cheng_Wen-tsan"
         }
       ],
-      "summary": "Cheng Wen-tsan is a Taiwanese politician who served as the vice premier of the Republic of China (Taiwan) from 2023 to 2024 and chairman of the Straits Exchange Foundation briefly in 2024. A member of the Democratic Progressive Party (DPP), he was the first mayor of the newly established Taoyuan special municipality, serving from 2014 to 2022.",
+      "summary": "Cheng Wen-tsan is a Taiwanese politician who served as the Vice Premier of Taiwan from 2023 to 2024 and chairman of the Straits Exchange Foundation briefly in 2024. A member of the Democratic Progressive Party (DPP), he was the first mayor of the newly established Taoyuan special municipality, serving from 2014 to 2022.",
       "wikidataId": "Q8349465"
     },
     {
@@ -2432,7 +2432,7 @@
           "url": "https://en.wikipedia.org/wiki/Li_Zongren"
         }
       ],
-      "summary": "Li Zongren, also known as Li Tsung-jen, courtesy name Delin, was a Chinese warlord, military commander and politician. He was vice-president and acting president of the Republic of China under the 1947 Constitution.",
+      "summary": "Li Zongren, also known as Li Tsung-jen, courtesy name Delin (Te-lin, 德鄰, pinyin: Délín), was a Chinese warlord, military commander and politician. He was vice-president and acting president of the Republic of China under the 1947 Constitution.",
       "wikidataId": "Q20297"
     },
     {
@@ -2742,7 +2742,7 @@
           "url": "https://en.wikipedia.org/wiki/Shen_Jong-chin"
         }
       ],
-      "summary": "Shen Jong-chin is a Taiwanese politician who served as the vice premier of the Republic of China (Taiwan) from 2020 to 2023.",
+      "summary": "Shen Jong-chin is a Taiwanese politician who served as the Vice Premier of Taiwan from 2020 to 2023.",
       "wikidataId": "Q16150359"
     },
     {
@@ -2901,7 +2901,7 @@
           "url": "https://en.wikipedia.org/wiki/Woody_Duh"
         }
       ],
-      "summary": "Duh Tyzz-jiun, also known by his English name Woody, is a Taiwanese agricultural scientist and politician who served as Vice Premier of the Republic of China from February 2016 to May 2016. He was previously the governor of Fujian Province from 2014 to 2016 and Minister of Economic Affairs from August 2014 to December 2014.",
+      "summary": "Duh Tyzz-jiun, also known by his English name Woody, is a Taiwanese agricultural scientist and politician who served as Vice Premier of Taiwan from February 2016 to May 2016. He was previously the governor of Fuchien Province from 2014 to 2016 and Minister of Economic Affairs from August 2014 to December 2014.",
       "wikidataId": "Q11099334"
     },
     {
@@ -4432,7 +4432,7 @@
       "fullName": "Chen Ming-jen",
       "id": "chen-ming-jen",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E9%99%B3%E6%98%8E%E4%BB%81%E5%B8%B8%E5%8B%99%E6%AC%A1%E9%95%B7.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E9%99%B3%E6%98%8E%E4%BB%81%E9%83%A8%E9%95%B7_1.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -5128,9 +5128,7 @@
       "wikidataId": "Q9195350"
     },
     {
-      "aliases": [
-        "CHIU Kuo-cheng"
-      ],
+      "aliases": [],
       "countryCode": "TWN",
       "fullName": "Chiu Kuo-cheng",
       "id": "chiu-kuo-cheng",
@@ -5301,9 +5299,7 @@
       "wikidataId": "Q7982222"
     },
     {
-      "aliases": [
-        "CHOU Mei-wu"
-      ],
+      "aliases": [],
       "countryCode": "TWN",
       "fullName": "Chou Mei-wu",
       "id": "chou-mei-wu",
@@ -5328,7 +5324,7 @@
           "url": "https://www.wikidata.org/wiki/Q28416486"
         }
       ],
-      "summary": "Naval officer, Taiwan.",
+      "summary": "Taiwanese politician.",
       "wikidataId": "Q28416486"
     },
     {
@@ -5394,7 +5390,7 @@
           "url": "https://en.wikipedia.org/wiki/Chow_Shu-kai"
         }
       ],
-      "summary": "Chow Shu-kai was a Republic of China diplomat who served as Minister of Foreign Affairs of the Republic of China from 1971 to 1972. He subsequently served as Ambassador of the Republic of China to the United States, Spain and the Holy See.",
+      "summary": "Chow Shu-kai was a Taiwanese diplomat and politician who served as Minister of Foreign Affairs of the Republic of China from 1971 to 1972. He subsequently served as Ambassador of the Republic of China to the United States, Spain and the Holy See.",
       "wikidataId": "Q8279111"
     },
     {
@@ -7146,7 +7142,7 @@
       "fullName": "Huang Pi-twan",
       "id": "huang-pi-twan",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pthkwiki1.png?width=160",
+      "photoUrl": null,
       "positions": [
         {
           "categories": [
@@ -8521,7 +8517,7 @@
           "url": "https://en.wikipedia.org/wiki/Lee_Chung-wei"
         }
       ],
-      "summary": "Lee Chung-wei is a Taiwanese politician and naval Vice Admiral. He is the acting Chairperson of Ocean Affairs Council since 14 January 2019.",
+      "summary": "Lee Chung-wei is a Taiwanese politician and naval Vice Admiral. He served as the minister of the Ocean Affairs Council from 2019 to 2022.",
       "wikidataId": "Q24238270"
     },
     {
@@ -10012,7 +10008,7 @@
           "url": "https://en.wikipedia.org/wiki/Lu_Tien-lin"
         }
       ],
-      "summary": "Lu Tien-lin is a Taiwanese politician. He was the Minister of Council of Labor Affairs in 2007-2008.",
+      "summary": "Lu Tien-lin is a Taiwanese politician. He was the Minister of Council of Labor Affairs in 2007–2008.",
       "wikidataId": "Q8349957"
     },
     {
@@ -10059,7 +10055,7 @@
           "url": "https://en.wikipedia.org/wiki/Lung_Ying-tai"
         }
       ],
-      "summary": "Lung Ying-tai is a Taiwanese writer and public intellectual. She has written more than 30 books.",
+      "summary": "Lung Ying-tai is a Taiwanese writer, essayist, and public intellectual who has written more than 30 books. She served as Taiwan's first Minister of Culture from 2012 to 2014 under the Ma Ying-jeou administration.",
       "wikidataId": "Q516806"
     },
     {
@@ -11080,7 +11076,7 @@
           "url": "https://www.wikidata.org/wiki/Q8276380"
         }
       ],
-      "summary": "Admiral of the Republic of China Navy (ROCN) in Taiwan.",
+      "summary": "Admiral of the Republic of China Navy (ROCN) in Taiwan (1916-2002).",
       "wikidataId": "Q8276380"
     },
     {
@@ -12004,7 +12000,7 @@
           "url": "https://en.wikipedia.org/wiki/Wei_Tao-ming"
         }
       ],
-      "summary": "Wei Tao-ming was a Chinese diplomat and public servant. He was the Republic of China's Ambassador to the United States during the Second World War and foreign minister during the years when the People's Republic of China sought to oust the ROC from the United Nations.",
+      "summary": "Wei Tao-ming was a Chinese lawyer, diplomat and politician of the Republic of China. He served as minister of justice and as mayor of Nanjing in the early years of the Nationalist government, and as ambassador to the United States from 1942 to 1946, during the Second World War.",
       "wikidataId": "Q701051"
     },
     {
@@ -13185,7 +13181,7 @@
           "url": "https://en.wikipedia.org/wiki/Yeh_Kuang-shih"
         }
       ],
-      "summary": "Yeh Kuang-shih is a Taiwanese politician and management scientist. He was the Minister of the Ministry of Transportation and Communications from 18 February 2013 until 9 January 2015, and one of the three deputy mayors of Kaohsiung within the municipal administration of Han Kuo-yu from 25 December 2018 to 12 June 2020.",
+      "summary": "Yeh Kuang-shih is a Taiwanese politician and management scientist. He was the Minister of Transportation and Communications from 2013 to 2015, and served as the interim Mayor of Kaohsiung from 2019 to 2020 during Han Kuo-yu's presidential run.",
       "wikidataId": "Q6449461"
     },
     {
@@ -13730,7 +13726,7 @@
           "url": "https://www.wikidata.org/wiki/Q15903800"
         }
       ],
-      "summary": "Lawyer, Taiwan.",
+      "summary": "",
       "wikidataId": "Q15903800"
     },
     {
@@ -14222,7 +14218,7 @@
           "url": "https://en.wikipedia.org/wiki/Miguel_Tsao"
         }
       ],
-      "summary": "Miguel Tsao or Tsao Li-jey is a Taiwanese diplomat who has been ambassador to Saint Kitts and Nevis, Panama and Guatemala.",
+      "summary": "Miguel Tsao or Tsao Li-jey is a Taiwanese diplomat and politician.",
       "wikidataId": "Q64746237"
     },
     {
@@ -14797,7 +14793,7 @@
           "url": "https://en.wikipedia.org/wiki/Han_Kuo-yu"
         }
       ],
-      "summary": "Han Kuo-yu , also known by his English name Daniel Han, is a Taiwanese politician and retired army officer who has served as the president of the Legislative Yuan since 2024. He is a member of the Kuomintang (KMT).",
+      "summary": "Han Kuo-yu, also known by his English name Daniel Han, is a Taiwanese politician and retired army officer who has served as the president of the Legislative Yuan since 2024. He is a member of the Kuomintang (KMT).",
       "wikidataId": "Q8274095"
     },
     {
@@ -14955,11 +14951,11 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/APEC_Philippines_1996"
+          "url": "https://en.wikipedia.org/wiki/APEC_Canada_1997"
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/APEC_Canada_1997"
+          "url": "https://en.wikipedia.org/wiki/APEC_Philippines_1996"
         },
         {
           "label": "Wikipedia",
@@ -15196,15 +15192,11 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/APEC_Vietnam_2006"
+          "url": "https://en.wikipedia.org/wiki/APEC_Chile_2019"
         },
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/APEC_Papua_New_Guinea_2018"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/APEC_Chile_2019"
         },
         {
           "label": "Wikipedia",
@@ -15213,6 +15205,10 @@
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/APEC_United_States_2023"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/APEC_Vietnam_2006"
         }
       ],
       "summary": "",
@@ -15357,7 +15353,7 @@
           "url": "https://en.wikipedia.org/wiki/Stan_Shih"
         }
       ],
-      "summary": "Stan Chen-Jung Shih is a Taiwanese businessman and engineer who is the co-founder and honorary chairman of Acer Inc. Shih has also been involved in philanthropy and public service, including founding the Stan Shih Foundation and serving as Taiwan's Special Envoy at APEC in 2007.",
+      "summary": "Stan Chen-Jung Shih is a Taiwanese businessman and engineer who is the co-founder and honorary chairman of Acer Inc. Shih has also been involved in philanthropy and public service, including founding the Stan Shih Foundation and serving as Taiwan's Special Envoy at APEC in 2007 and 2026.",
       "wikidataId": "Q716952"
     },
     {
@@ -15629,10 +15625,10 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Chang_Tun-han"
+          "url": "https://en.wikipedia.org/wiki/Xavier_Chang"
         }
       ],
-      "summary": "Chang Tun-han is a Taiwanese politician who has served as Secretary-General of the Executive Yuan since 2025.",
+      "summary": "Chang Tun-han, also known as Xavier Chang, is a Taiwanese politician who has served as Secretary-General of the Executive Yuan since 2025.",
       "wikidataId": "Q15917881"
     },
     {
@@ -16415,7 +16411,7 @@
           "url": "https://en.wikipedia.org/wiki/Chiang_Kai-shek"
         }
       ],
-      "summary": "Chiang Kai-shek was a Chinese military commander, revolutionary, and statesman who was President of the Republic of China from 1948 to 1975 and the head of the Nationalist government from 1925 to 1948. As the de facto leader of the Republic of China (ROC), he ruled the country through World War II and oversaw the relocation of its government to Taiwan following defeat in the Chinese Civil War.",
+      "summary": "Chiang Kai-shek was a Chinese military commander, revolutionary, and statesman who was the president of the Republic of China from 1948 to 1975 and the head of the Nationalist government from 1925 to 1948. As the de facto leader of the Republic of China (ROC), he ruled the country through World War II and oversaw the relocation of its government to Taiwan following defeat in the Chinese Civil War.",
       "wikidataId": "Q16574"
     },
     {
@@ -16597,7 +16593,7 @@
           "url": "https://en.wikipedia.org/wiki/He_Yingqin"
         }
       ],
-      "summary": "He Yingqin also Ho Ying-chin, was a Chinese politician and one of the most senior generals of the Kuomintang (KMT) during Nationalist China, and a close ally of Chiang Kai-shek.",
+      "summary": "He Yingqin also Ho Ying-chin, was a Chinese politician and one of the most senior generals of the Kuomintang (KMT) during Nationalist China, and a close ally of Chiang Kai-shek. A graduate of the Imperial Japanese Army Academy and an early leader at the Whampoa Military Academy, he served as Chief of Staff, Minister of War (1930–1944), and Commander-in-Chief of the Chinese Army during World War II. He formally accepted Japan's surrender in Nanjing in 1945 and briefly served as Premier of the Republic of China in 1949 before retreating with the Nationlist government to Taiwan, where he served as a senior presidential advisor until his death.",
       "wikidataId": "Q705832"
     },
     {
@@ -17202,7 +17198,7 @@
       "fullName": "Wang Jin-pyng",
       "id": "wang-jin-pyng",
       "party": "Kuomintang",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2007NewYearHopeWalking_JPWang.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E7%8E%8B%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1%E9%87%91%E5%B9%B3_(%E7%AC%AC%E4%B9%9D%E5%B1%86).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -17441,7 +17437,9 @@
       "wikidataId": "Q759889"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Weng Wen-hao"
+      ],
       "countryCode": "TWN",
       "fullName": "Weng Wenhao",
       "id": "weng-wenhao",
@@ -17991,7 +17989,7 @@
           "url": "https://en.wikipedia.org/wiki/Chang_San-cheng"
         }
       ],
-      "summary": "Chang San-cheng, also known by his English name Simon Chang, is a Taiwanese civil engineer, academic, and politician who has served as the mayor of Taoyuan City since 2022. He previously served as the premier of the Republic of China from 1 February 2016 to 20 May 2016 after being appointed by President Ma Ying-jeou.",
+      "summary": "Chang San-cheng, also known as Simon Chang, is a Taiwanese civil engineer and politician who has served as Mayor of Taoyuan since December 2022. A member of the Kuomintang (KMT), he previously served as Premier of Taiwan in 2016.",
       "wikidataId": "Q10294207"
     },
     {
@@ -20232,33 +20230,6 @@
       "startDate": "2026-05-02",
       "statusHint": null,
       "type": "state_visit"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
-        "city": "Shenzhen",
-        "coordinates": [
-          114.054444444,
-          22.546666666
-        ],
-        "countryCode": "CHN",
-        "region": "Asia"
-      },
-      "endDate": "2026-11-19",
-      "engagements": [],
-      "eventName": "APEC China 2026",
-      "id": "lai-ching-te--2026-11-18--CHN",
-      "officialId": "lai-ching-te",
-      "purpose": "Attended the APEC China 2026",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/APEC_China_2026"
-        }
-      ],
-      "startDate": "2026-11-18",
-      "statusHint": "planned",
-      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -22860,22 +22831,59 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Washington",
+        "city": "Panama City",
         "coordinates": [
-          -77.0369,
-          38.9072
+          -79.534722222,
+          8.971111111
         ],
-        "countryCode": "USA",
-        "precision": "country",
+        "countryCode": "PAN",
         "region": "Americas"
       },
       "endDate": "2016-06-25",
+      "engagements": [
+        "Also attended a ceremony for donation of flu medicine to Panama, a ceremony of the signing of a cooperative agreement on immigration affairs and human trafficking prevention, and…",
+        "Met President Juan Carlos Varela"
+      ],
+      "eventName": null,
+      "id": "tsai-ing-wen--2016-06-24--PAN",
+      "officialId": "tsai-ing-wen",
+      "purpose": "Tsai made her first presidential visit to Panama to celebrate the Panama Canal Expansion.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Tsai_Ing-wen"
+        },
+        {
+          "label": "COLT dataset",
+          "url": "https://doi.org/10.7910/DVN/HJK7DN"
+        }
+      ],
+      "startDate": "2016-06-24",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Miami",
+        "coordinates": [
+          -80.193611111,
+          25.774166666
+        ],
+        "countryCode": "USA",
+        "region": "Americas"
+      },
+      "endDate": "2016-06-24",
       "engagements": [],
       "eventName": null,
       "id": "tsai-ing-wen--2016-06-24--USA",
       "officialId": "tsai-ing-wen",
-      "purpose": "Visit to United States",
+      "purpose": "Tsai stopped in Miami, Florida to deliver remarks at a banquet with Taiwanese expatriates.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Tsai_Ing-wen"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -22888,43 +22896,12 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Panama City",
-        "coordinates": [
-          -79.534722222,
-          8.971111111
-        ],
-        "countryCode": "PAN",
-        "precision": "country",
-        "region": "Americas"
-      },
-      "endDate": "2016-06-28",
-      "engagements": [
-        "Met President Juan Carlos Varela"
-      ],
-      "eventName": null,
-      "id": "tsai-ing-wen--2016-06-25--PAN",
-      "officialId": "tsai-ing-wen",
-      "purpose": "Visit to Panama",
-      "sources": [
-        {
-          "label": "COLT dataset",
-          "url": "https://doi.org/10.7910/DVN/HJK7DN"
-        }
-      ],
-      "startDate": "2016-06-25",
-      "statusHint": null,
-      "type": "official_visit"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
         "city": "Asunción",
         "coordinates": [
           -57.634444444,
           -25.28
         ],
         "countryCode": "PRY",
-        "precision": "country",
         "region": "Americas"
       },
       "endDate": "2016-07-01",
@@ -22933,29 +22910,32 @@
         "Signed agreements"
       ],
       "eventName": null,
-      "id": "tsai-ing-wen--2016-06-28--PRY",
+      "id": "tsai-ing-wen--2016-06-30--PRY",
       "officialId": "tsai-ing-wen",
-      "purpose": "Visit to Paraguay",
+      "purpose": "Tsai made her presidential visit to Paraguay, including delivering an address before the National Congress of Paraguay and a state banquet…",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Tsai_Ing-wen"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2016-06-28",
+      "startDate": "2016-06-30",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "conference"
     },
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Washington",
+        "city": "Los Angeles",
         "coordinates": [
-          -77.0369,
-          38.9072
+          -118.24368,
+          34.05223
         ],
         "countryCode": "USA",
-        "precision": "country",
         "region": "Americas"
       },
       "endDate": "2016-07-02",
@@ -22963,8 +22943,12 @@
       "eventName": null,
       "id": "tsai-ing-wen--2016-07-01--USA",
       "officialId": "tsai-ing-wen",
-      "purpose": "Visit to United States",
+      "purpose": "Held a telephone call with then-House Speaker Paul Ryan.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Tsai_Ing-wen"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -22977,28 +22961,31 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Washington",
+        "city": "Houston",
         "coordinates": [
-          -77.0369,
-          38.9072
+          -95.383055555,
+          29.762777777
         ],
         "countryCode": "USA",
-        "precision": "country",
         "region": "Americas"
       },
-      "endDate": "2017-01-09",
+      "endDate": "2017-01-08",
       "engagements": [],
       "eventName": null,
-      "id": "tsai-ing-wen--2017-01-08--USA",
+      "id": "tsai-ing-wen--2017-01-07--USA",
       "officialId": "tsai-ing-wen",
       "purpose": "Visit to United States",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Tsai_Ing-wen"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2017-01-08",
+      "startDate": "2017-01-07",
       "statusHint": null,
       "type": "other"
     },
@@ -23011,18 +22998,54 @@
           14.105783333
         ],
         "countryCode": "HND",
-        "precision": "country",
         "region": "Americas"
       },
-      "endDate": "2017-01-10",
+      "endDate": "2017-01-09",
       "engagements": [
         "Met President Juan Orlando Hernandez"
       ],
       "eventName": null,
-      "id": "tsai-ing-wen--2017-01-09--HND",
+      "id": "tsai-ing-wen--2017-01-08--HND",
       "officialId": "tsai-ing-wen",
-      "purpose": "Visit to Honduras",
+      "purpose": "State visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Tsai_Ing-wen"
+        },
+        {
+          "label": "COLT dataset",
+          "url": "https://doi.org/10.7910/DVN/HJK7DN"
+        }
+      ],
+      "startDate": "2017-01-08",
+      "statusHint": null,
+      "type": "state_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Managua",
+        "coordinates": [
+          -86.273725,
+          12.154680555
+        ],
+        "countryCode": "NIC",
+        "region": "Americas"
+      },
+      "endDate": "2017-01-11",
+      "engagements": [
+        "Met President Daniel Ortega"
+      ],
+      "eventName": null,
+      "id": "tsai-ing-wen--2017-01-09--NIC",
+      "officialId": "tsai-ing-wen",
+      "purpose": "Attended the presidential inauguration of Daniel Ortega.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Tsai_Ing-wen"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -23035,43 +23058,12 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Managua",
-        "coordinates": [
-          -86.273725,
-          12.154680555
-        ],
-        "countryCode": "NIC",
-        "precision": "country",
-        "region": "Americas"
-      },
-      "endDate": "2017-01-11",
-      "engagements": [
-        "Met President Daniel Ortega"
-      ],
-      "eventName": null,
-      "id": "tsai-ing-wen--2017-01-10--NIC",
-      "officialId": "tsai-ing-wen",
-      "purpose": "Visit to Nicaragua",
-      "sources": [
-        {
-          "label": "COLT dataset",
-          "url": "https://doi.org/10.7910/DVN/HJK7DN"
-        }
-      ],
-      "startDate": "2017-01-10",
-      "statusHint": null,
-      "type": "official_visit"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
         "city": "Guatemala City",
         "coordinates": [
           -90.513333333,
           14.641666666
         ],
         "countryCode": "GTM",
-        "precision": "country",
         "region": "Americas"
       },
       "endDate": "2017-01-12",
@@ -23081,8 +23073,12 @@
       "eventName": null,
       "id": "tsai-ing-wen--2017-01-11--GTM",
       "officialId": "tsai-ing-wen",
-      "purpose": "Visit to Guatemala",
+      "purpose": "State visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Tsai_Ing-wen"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -23090,7 +23086,7 @@
       ],
       "startDate": "2017-01-11",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
@@ -23101,18 +23097,21 @@
           13.697597222
         ],
         "countryCode": "SLV",
-        "precision": "country",
         "region": "Americas"
       },
-      "endDate": "2017-01-15",
+      "endDate": "2017-01-13",
       "engagements": [
         "Met President Salvador Sanchez Ceren"
       ],
       "eventName": null,
       "id": "tsai-ing-wen--2017-01-12--SLV",
       "officialId": "tsai-ing-wen",
-      "purpose": "Visit to El Salvador",
+      "purpose": "State visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Tsai_Ing-wen"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -23120,7 +23119,166 @@
       ],
       "startDate": "2017-01-12",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "state_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "San Francisco",
+        "coordinates": [
+          -122.419444444,
+          37.775
+        ],
+        "countryCode": "USA",
+        "region": "Americas"
+      },
+      "endDate": "2017-01-14",
+      "engagements": [],
+      "eventName": null,
+      "id": "tsai-ing-wen--2017-01-13--USA",
+      "officialId": "tsai-ing-wen",
+      "purpose": "Visit to United States",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Tsai_Ing-wen"
+        },
+        {
+          "label": "COLT dataset",
+          "url": "https://doi.org/10.7910/DVN/HJK7DN"
+        }
+      ],
+      "startDate": "2017-01-13",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Honolulu",
+        "coordinates": [
+          -157.857222222,
+          21.304722222
+        ],
+        "countryCode": "USA",
+        "region": "Americas"
+      },
+      "endDate": "2017-10-29",
+      "engagements": [],
+      "eventName": null,
+      "id": "tsai-ing-wen--2017-10-28--USA",
+      "officialId": "tsai-ing-wen",
+      "purpose": "Visit to United States",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Tsai_Ing-wen"
+        }
+      ],
+      "startDate": "2017-10-28",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Majuro",
+        "coordinates": [
+          171.3802,
+          7.0918
+        ],
+        "countryCode": "MHL",
+        "region": "Oceania"
+      },
+      "endDate": "2017-10-31",
+      "engagements": [
+        "Addressed the Marshall Islands parliament on 31 October.",
+        "Met President Hilda Heine"
+      ],
+      "eventName": null,
+      "id": "tsai-ing-wen--2017-10-30--MHL",
+      "officialId": "tsai-ing-wen",
+      "purpose": "State visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Tsai_Ing-wen"
+        },
+        {
+          "label": "COLT dataset",
+          "url": "https://doi.org/10.7910/DVN/HJK7DN"
+        }
+      ],
+      "startDate": "2017-10-30",
+      "statusHint": null,
+      "type": "state_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Honiara",
+        "coordinates": [
+          159.95,
+          -9.433333
+        ],
+        "countryCode": "SLB",
+        "region": "Oceania"
+      },
+      "endDate": "2017-11-03",
+      "engagements": [
+        "Addressed the national parliament and met with the country's leadership.",
+        "Met Prime Minister Manasseh Sogavare"
+      ],
+      "eventName": null,
+      "id": "tsai-ing-wen--2017-11-01--SLB",
+      "officialId": "tsai-ing-wen",
+      "purpose": "State visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Tsai_Ing-wen"
+        },
+        {
+          "label": "COLT dataset",
+          "url": "https://doi.org/10.7910/DVN/HJK7DN"
+        }
+      ],
+      "startDate": "2017-11-01",
+      "statusHint": null,
+      "type": "state_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Funafuti",
+        "coordinates": [
+          179.117361111,
+          -8.504777777
+        ],
+        "countryCode": "TUV",
+        "region": "Oceania"
+      },
+      "endDate": "2017-11-01",
+      "engagements": [
+        "Met Prime Minister Enele Sopoaga"
+      ],
+      "eventName": null,
+      "id": "tsai-ing-wen--2017-11-01--TUV",
+      "officialId": "tsai-ing-wen",
+      "purpose": "State visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Tsai_Ing-wen"
+        },
+        {
+          "label": "COLT dataset",
+          "url": "https://doi.org/10.7910/DVN/HJK7DN"
+        }
+      ],
+      "startDate": "2017-11-01",
+      "statusHint": null,
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
@@ -23134,133 +23292,46 @@
         "precision": "country",
         "region": "Americas"
       },
-      "endDate": "2017-01-15",
+      "endDate": "2017-11-04",
       "engagements": [],
       "eventName": null,
-      "id": "tsai-ing-wen--2017-01-15--USA",
+      "id": "tsai-ing-wen--2017-11-03--USA",
       "officialId": "tsai-ing-wen",
       "purpose": "Visit to United States",
       "sources": [
         {
-          "label": "COLT dataset",
-          "url": "https://doi.org/10.7910/DVN/HJK7DN"
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Tsai_Ing-wen"
         }
       ],
-      "startDate": "2017-01-15",
+      "startDate": "2017-11-03",
       "statusHint": null,
       "type": "other"
     },
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Majuro",
+        "city": "Mbabane",
         "coordinates": [
-          171.3802,
-          7.0918
-        ],
-        "countryCode": "MHL",
-        "precision": "country",
-        "region": "Oceania"
-      },
-      "endDate": "2017-11-01",
-      "engagements": [
-        "Met President Hilda Heine"
-      ],
-      "eventName": null,
-      "id": "tsai-ing-wen--2017-10-30--MHL",
-      "officialId": "tsai-ing-wen",
-      "purpose": "Visit to Marshall Islands",
-      "sources": [
-        {
-          "label": "COLT dataset",
-          "url": "https://doi.org/10.7910/DVN/HJK7DN"
-        }
-      ],
-      "startDate": "2017-10-30",
-      "statusHint": null,
-      "type": "official_visit"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
-        "city": "Honiara",
-        "coordinates": [
-          159.95,
-          -9.433333
-        ],
-        "countryCode": "SLB",
-        "precision": "country",
-        "region": "Oceania"
-      },
-      "endDate": "2017-11-04",
-      "engagements": [
-        "Met Prime Minister Manasseh Sogavare"
-      ],
-      "eventName": null,
-      "id": "tsai-ing-wen--2017-11-01--SLB",
-      "officialId": "tsai-ing-wen",
-      "purpose": "Visit to Solomon Islands",
-      "sources": [
-        {
-          "label": "COLT dataset",
-          "url": "https://doi.org/10.7910/DVN/HJK7DN"
-        }
-      ],
-      "startDate": "2017-11-01",
-      "statusHint": null,
-      "type": "official_visit"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
-        "city": "Funafuti",
-        "coordinates": [
-          179.117361111,
-          -8.504777777
-        ],
-        "countryCode": "TUV",
-        "precision": "country",
-        "region": "Oceania"
-      },
-      "endDate": "2017-11-01",
-      "engagements": [
-        "Met Prime Minister Enele Sopoaga"
-      ],
-      "eventName": null,
-      "id": "tsai-ing-wen--2017-11-01--TUV",
-      "officialId": "tsai-ing-wen",
-      "purpose": "Visit to Tuvalu",
-      "sources": [
-        {
-          "label": "COLT dataset",
-          "url": "https://doi.org/10.7910/DVN/HJK7DN"
-        }
-      ],
-      "startDate": "2017-11-01",
-      "statusHint": null,
-      "type": "official_visit"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
-        "city": "Lobamba",
-        "coordinates": [
-          31.206411,
-          -26.44648
+          31.133333333,
+          -26.316666666
         ],
         "countryCode": "SWZ",
-        "precision": "country",
         "region": "Africa"
       },
-      "endDate": "2018-04-21",
+      "endDate": "2018-04-20",
       "engagements": [
         "Met King Mswati III"
       ],
       "eventName": null,
       "id": "tsai-ing-wen--2018-04-17--SWZ",
       "officialId": "tsai-ing-wen",
-      "purpose": "Visit to Eswatini",
+      "purpose": "State visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Tsai_Ing-wen"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -23268,7 +23339,7 @@
       ],
       "startDate": "2018-04-17",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
@@ -23307,18 +23378,21 @@
           -25.28
         ],
         "countryCode": "PRY",
-        "precision": "country",
         "region": "Americas"
       },
-      "endDate": "2018-08-17",
+      "endDate": "2018-08-16",
       "engagements": [
         "Met President Mario Abdo Benitez"
       ],
       "eventName": null,
       "id": "tsai-ing-wen--2018-08-14--PRY",
       "officialId": "tsai-ing-wen",
-      "purpose": "Visit to Paraguay",
+      "purpose": "State visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Tsai_Ing-wen"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -23326,7 +23400,7 @@
       ],
       "startDate": "2018-08-14",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
@@ -23337,27 +23411,30 @@
           17.25
         ],
         "countryCode": "BLZ",
-        "precision": "country",
         "region": "Americas"
       },
-      "endDate": "2018-08-19",
+      "endDate": "2018-08-18",
       "engagements": [
         "Met Prime Minister Dean Barrow",
         "Gave a public address"
       ],
       "eventName": null,
-      "id": "tsai-ing-wen--2018-08-17--BLZ",
+      "id": "tsai-ing-wen--2018-08-16--BLZ",
       "officialId": "tsai-ing-wen",
-      "purpose": "Visit to Belize",
+      "purpose": "State visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Tsai_Ing-wen"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2018-08-17",
+      "startDate": "2018-08-16",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
@@ -23396,7 +23473,6 @@
           7.500556
         ],
         "countryCode": "PLW",
-        "precision": "country",
         "region": "Oceania"
       },
       "endDate": "2019-03-24",
@@ -23407,8 +23483,12 @@
       "eventName": null,
       "id": "tsai-ing-wen--2019-03-21--PLW",
       "officialId": "tsai-ing-wen",
-      "purpose": "Visit to Palau",
+      "purpose": "State visit, the first stop of the \"Oceans of Democracy\" tour.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Tsai_Ing-wen"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -23416,21 +23496,20 @@
       ],
       "startDate": "2019-03-21",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Yaren District",
+        "city": "Yaren",
         "coordinates": [
           166.920867,
           -0.5477
         ],
         "countryCode": "NRU",
-        "precision": "country",
         "region": "Oceania"
       },
-      "endDate": "2019-03-26",
+      "endDate": "2019-03-25",
       "engagements": [
         "Met President Baron Waqa",
         "Gave a public address"
@@ -23438,8 +23517,12 @@
       "eventName": null,
       "id": "tsai-ing-wen--2019-03-24--NRU",
       "officialId": "tsai-ing-wen",
-      "purpose": "Visit to Nauru",
+      "purpose": "State visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Tsai_Ing-wen"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -23447,7 +23530,7 @@
       ],
       "startDate": "2019-03-24",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
@@ -23458,7 +23541,6 @@
           7.0918
         ],
         "countryCode": "MHL",
-        "precision": "country",
         "region": "Oceania"
       },
       "endDate": "2019-03-27",
@@ -23467,18 +23549,22 @@
         "Gave a public address"
       ],
       "eventName": "Pacific Women Leaders' Coalition Conference",
-      "id": "tsai-ing-wen--2019-03-26--MHL",
+      "id": "tsai-ing-wen--2019-03-25--MHL",
       "officialId": "tsai-ing-wen",
-      "purpose": "Attended Pacific Women Leaders' Coalition Conference",
+      "purpose": "State visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Tsai_Ing-wen"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2019-03-26",
+      "startDate": "2019-03-25",
       "statusHint": null,
-      "type": "conference"
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
@@ -23513,13 +23599,12 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Washington",
+        "city": "New York City",
         "coordinates": [
-          -77.0369,
-          38.9072
+          -74.006111111,
+          40.712777777
         ],
         "countryCode": "USA",
-        "precision": "country",
         "region": "Americas"
       },
       "endDate": "2019-07-13",
@@ -23529,8 +23614,12 @@
       "eventName": null,
       "id": "tsai-ing-wen--2019-07-11--USA",
       "officialId": "tsai-ing-wen",
-      "purpose": "Visit to United States",
+      "purpose": "Transit on the outbound leg of the \"Journey of Freedom, Democracy, and Sustainability\" tour.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Tsai_Ing-wen"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -23549,7 +23638,6 @@
           18.546944444
         ],
         "countryCode": "HTI",
-        "precision": "country",
         "region": "Americas"
       },
       "endDate": "2019-07-13",
@@ -23560,8 +23648,12 @@
       "eventName": null,
       "id": "tsai-ing-wen--2019-07-13--HTI",
       "officialId": "tsai-ing-wen",
-      "purpose": "Visit to Haiti",
+      "purpose": "State visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Tsai_Ing-wen"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -23569,7 +23661,7 @@
       ],
       "startDate": "2019-07-13",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
@@ -23580,7 +23672,6 @@
           17.298333333
         ],
         "countryCode": "KNA",
-        "precision": "country",
         "region": "Americas"
       },
       "endDate": "2019-07-16",
@@ -23591,8 +23682,12 @@
       "eventName": null,
       "id": "tsai-ing-wen--2019-07-13--KNA",
       "officialId": "tsai-ing-wen",
-      "purpose": "Visit to Saint Kitts and Nevis",
+      "purpose": "State visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Tsai_Ing-wen"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -23600,7 +23695,7 @@
       ],
       "startDate": "2019-07-13",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
@@ -23611,7 +23706,6 @@
           13.15527
         ],
         "countryCode": "VCT",
-        "precision": "country",
         "region": "Americas"
       },
       "endDate": "2019-07-17",
@@ -23622,8 +23716,12 @@
       "eventName": null,
       "id": "tsai-ing-wen--2019-07-16--VCT",
       "officialId": "tsai-ing-wen",
-      "purpose": "Visit to Saint Vincent and the Grenadines",
+      "purpose": "State visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Tsai_Ing-wen"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -23631,7 +23729,7 @@
       ],
       "startDate": "2019-07-16",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
@@ -23642,7 +23740,6 @@
           14.010833333
         ],
         "countryCode": "LCA",
-        "precision": "country",
         "region": "Americas"
       },
       "endDate": "2019-07-19",
@@ -23653,8 +23750,12 @@
       "eventName": null,
       "id": "tsai-ing-wen--2019-07-17--LCA",
       "officialId": "tsai-ing-wen",
-      "purpose": "Visit to Saint Lucia",
+      "purpose": "State visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Tsai_Ing-wen"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -23662,59 +23763,66 @@
       ],
       "startDate": "2019-07-17",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Washington",
+        "city": "Denver",
         "coordinates": [
-          -77.0369,
-          38.9072
+          -104.984722222,
+          39.739166666
         ],
         "countryCode": "USA",
-        "precision": "country",
         "region": "Americas"
       },
-      "endDate": "2019-07-21",
+      "endDate": "2019-07-22",
       "engagements": [
         "Gave a public address"
       ],
       "eventName": null,
-      "id": "tsai-ing-wen--2019-07-19--USA",
+      "id": "tsai-ing-wen--2019-07-21--USA",
       "officialId": "tsai-ing-wen",
-      "purpose": "Visit to United States",
+      "purpose": "Transit on the return leg.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Tsai_Ing-wen"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2019-07-19",
+      "startDate": "2019-07-21",
       "statusHint": null,
       "type": "other"
     },
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Washington",
+        "city": "New York City",
         "coordinates": [
-          -77.0369,
-          38.9072
+          -74.006111111,
+          40.712777777
         ],
         "countryCode": "USA",
-        "precision": "country",
         "region": "Americas"
       },
       "endDate": "2023-03-31",
       "engagements": [
+        "Met with Hakeem Jeffries, the Minority Leader of the US House of Representatives, and a bipartisan group of US Senators: Joni Ernst, Mark Kelly, and Dan Sullivan.",
         "Gave a public address"
       ],
       "eventName": null,
       "id": "tsai-ing-wen--2023-03-29--USA",
       "officialId": "tsai-ing-wen",
-      "purpose": "Visit to United States",
+      "purpose": "Delivered remarks at a banquet with Taiwanese expatriates and accepted the Hudson Institute's Global Leadership Award.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Tsai_Ing-wen"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -23722,7 +23830,7 @@
       ],
       "startDate": "2023-03-29",
       "statusHint": null,
-      "type": "other"
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
@@ -23733,7 +23841,6 @@
           14.641666666
         ],
         "countryCode": "GTM",
-        "precision": "country",
         "region": "Americas"
       },
       "endDate": "2023-04-02",
@@ -23744,8 +23851,12 @@
       "eventName": null,
       "id": "tsai-ing-wen--2023-03-31--GTM",
       "officialId": "tsai-ing-wen",
-      "purpose": "Visit to Guatemala",
+      "purpose": "Attended a state banquet hosted by Guatemalan President Alejandro Giammattei, attended the signing of a Taiwan–Guatemala basic cooperation…",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Tsai_Ing-wen"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -23753,7 +23864,7 @@
       ],
       "startDate": "2023-03-31",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
@@ -23764,7 +23875,6 @@
           17.25
         ],
         "countryCode": "BLZ",
-        "precision": "country",
         "region": "Americas"
       },
       "endDate": "2023-04-04",
@@ -23775,8 +23885,12 @@
       "eventName": null,
       "id": "tsai-ing-wen--2023-04-02--BLZ",
       "officialId": "tsai-ing-wen",
-      "purpose": "Visit to Belize",
+      "purpose": "Delivered an address to the National Assembly of Belize, attended a state banquet hosted by Governor-General Froyla Tzalam, attended a banq…",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Tsai_Ing-wen"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -23789,24 +23903,28 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Washington",
+        "city": "Simi Valley",
         "coordinates": [
-          -77.0369,
-          38.9072
+          -118.739166666,
+          34.270833333
         ],
         "countryCode": "USA",
-        "precision": "country",
         "region": "Americas"
       },
-      "endDate": "2023-04-07",
+      "endDate": "2023-04-05",
       "engagements": [
+        "It was the first time a President of Taiwan had met a US House Speaker on American soil.",
         "Gave a public address"
       ],
       "eventName": null,
       "id": "tsai-ing-wen--2023-04-04--USA",
       "officialId": "tsai-ing-wen",
-      "purpose": "Visit to United States",
+      "purpose": "Stopped at the Ronald Reagan Presidential Library to meet with Kevin McCarthy, the Speaker of the US House of Representatives, and a bipart…",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Tsai_Ing-wen"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -23814,7 +23932,7 @@
       ],
       "startDate": "2023-04-04",
       "statusHint": null,
-      "type": "other"
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",

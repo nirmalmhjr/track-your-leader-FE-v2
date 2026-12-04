@@ -188,7 +188,7 @@
         "Bashshār"
       ],
       "countryCode": "SYR",
-      "fullName": "Bashar Donkey",
+      "fullName": "Bashar al-Assad",
       "id": "bashar-donkey",
       "party": "Arab Socialist Ba'ath Party – Syria Region",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/(cropped_2)_%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1_%D8%A8%D8%B4%D8%A7%D8%B1_%D8%A7%D8%B3%D8%AF_%D9%88_%D9%87%DB%8C%D8%A6%D8%AA_%D9%87%D9%85%D8%B1%D8%A7%D9%87_%D8%A8%D8%A7_%D8%B3%DB%8C%D8%AF_%D8%B9%D9%84%DB%8C_%D8%AE%D8%A7%D9%85%D9%86%D9%87_%D8%A7%DB%8C%D8%8C_%DB%B1%DB%B0_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF_%DB%B1%DB%B4%DB%B0%DB%B3_(05).jpg?width=160",
@@ -215,7 +215,7 @@
           "url": "https://en.wikipedia.org/wiki/Bashar_al-Assad"
         }
       ],
-      "summary": "Bashar Hafez al-Assad (born 11 September 1965) is a Syrian former politician, medical doctor, military officer, and dictator who served as the president of Syria from 2000 until his overthrow in 2024 after the Syrian civil war. He is the son of dictator Hafez al-Assad, who ruled Syria from 1970 to 2000.",
+      "summary": "Bashar Hafez al-Assad (born 11 September 1965) is a Syrian former politician, medical doctor, military officer, and dictator who served as the president of Syria from 2000 until his overthrow in 2024 after the Syrian civil war. He is the son of Hafez al-Assad, who ruled Syria from 1970 to 2000.",
       "wikidataId": "Q44329"
     },
     {
@@ -270,7 +270,7 @@
           "url": "https://en.wikipedia.org/wiki/Hafez_al-Assad"
         }
       ],
-      "summary": "Hafez al-Assad (6 October 1930 – 10 June 2000) was a Syrian politician, military officer, and dictator who served as the president of Syria from 1971 until his death in 2000. He was previously the prime minister from 1970 to 1971 as well as the regional secretary of the regional command of the Syrian regional branch of the Arab Socialist Ba'ath Party and secretary general of the National Command of the Ba'ath Party from 1970 until his death.",
+      "summary": "Hafez al-Assad (6 October 1930 – 10 June 2000) was a Syrian politician and military officer who served as the president of Syria from 1971 until his death in 2000. He was previously the prime minister from 1970 to 1971 as well as the regional secretary of the regional command of the Syrian regional branch of the Arab Socialist Ba'ath Party and secretary general of the National Command of the Ba'ath Party from 1970 until his death.",
       "wikidataId": "Q118725"
     },
     {
@@ -3291,12 +3291,14 @@
       "wikidataId": "Q108092707"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Anas Hasan Khattab"
+      ],
       "countryCode": "SYR",
-      "fullName": "Anas Hasan Khattab",
+      "fullName": "Anas Khattab",
       "id": "anas-hasan-khattab",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%A3%D9%86%D8%B3_%D8%AD%D8%B3%D8%A7%D9%86_%D8%AE%D8%B7%D8%A7%D8%A8.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -3314,10 +3316,14 @@
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/syria/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Anas_Khattab"
         }
       ],
-      "summary": "",
-      "wikidataId": null
+      "summary": "Anas Hasan Khattab, or known by his nom de guerre Abu Ahmad Hudood is a Syrian politician and former rebel commander who has served as the incumbent minister of Interior in the Syrian transitional government since 29 March 2025 and simultaneously the Director of the National Security Office since 19 July 2026. He was the deputy commander of Hay'at Tahrir al-Sham under Ahmed al-Sharaa, and the head of the General Security Apparatus within the group.",
+      "wikidataId": "Q131562821"
     },
     {
       "aliases": [],
@@ -3912,7 +3918,7 @@
           "url": "https://en.wikipedia.org/wiki/Farouk_al-Sharaa"
         }
       ],
-      "summary": "Farouk al-Sharaa (born 10 December 1938) is a Syrian politician and diplomat. He was one of the most prominent officials in the government of Ba'athist Syria and served as foreign minister from 1984 to 2006, then as vice president until 2013.",
+      "summary": "Farouk al-Sharaa (born 10 December 1938) is a Syrian politician and diplomat. He was one of the most prominent officials in the government of Ba'athist Syria and served as foreign minister from 1984 to 2006, then as vice president until 2014.",
       "wikidataId": "Q713715"
     },
     {
@@ -5288,7 +5294,7 @@
           "url": "https://en.wikipedia.org/wiki/Maher_al-Sharaa"
         }
       ],
-      "summary": "Maher al-Sharaa (born 1973) is a Syrian politician and physician who served as Secretary-General to the Presidency from 2025 to 2026. He previously served as Acting Minister of Health in the Syrian caretaker government from December 2024 to March 2025.",
+      "summary": "Maher al-Sharaa (born 1972) is a Syrian politician and physician who served as Secretary-General to the Presidency from 2025 to 2026. He previously served as Acting Minister of Health in the Syrian caretaker government from December 2024 to March 2025.",
       "wikidataId": "Q131480314"
     },
     {
@@ -5993,7 +5999,7 @@
           "url": "https://en.wikipedia.org/wiki/Mohammad_Nidal_al-Shaar"
         }
       ],
-      "summary": "Mohammad Nidal al-Shaar is a Syrian economist and politician who has served as Minister of Economy and Industry in the Syrian transitional government since 29 March 2025. He previously served as Minister of Economy and Foreign Trade in the Adel Safar government and a member of the People's Assembly from 2003 to 2007.",
+      "summary": "Mohammad Nidal al-Shaar is a Syrian economist and politician who has served as Minister of Economy in the Syrian transitional government since 29 March 2025. He previously served as Minister of Economy and Foreign Trade in the Adel Safar government and a member of the People's Assembly from 2003 to 2007.",
       "wikidataId": "Q6892259"
     },
     {
@@ -6022,7 +6028,7 @@
           "url": "https://www.wikidata.org/wiki/Q123375336"
         }
       ],
-      "summary": "Minister, Syria.",
+      "summary": "",
       "wikidataId": "Q123375336"
     },
     {
@@ -7099,7 +7105,7 @@
           "url": "https://en.wikipedia.org/wiki/Najah_al-Attar"
         }
       ],
-      "summary": "Najah al-Attar is a Syrian politician who served as the vice president of Syria from 2006 to 2024. She was the first Arab woman to have held the post.",
+      "summary": "Najah al-Attar is a Syrian politician who served as the vice president of Syria from 2006 to 2024. She was the only woman to have held the post.",
       "wikidataId": "Q686595"
     },
     {
@@ -8667,7 +8673,7 @@
           "url": "https://en.wikipedia.org/wiki/Fares_al-Khoury"
         }
       ],
-      "summary": "Fares al-Khoury was a Syrian politician whom served as the prime minister of Syria from October 14, 1944 to October 1, 1945 and again from November 3, 1954 until February 13, 1955, alongside having served as Minister of Finance under Ali al-Rikabi, the first Syrian Permanent Representative to the United Nations and as President of the Chamber of Deputies on four occasions, from November 21, 1938 until March 31, 1949. Fares Khoury's position as prime minister is, as of 2025, the highest political position a Syrian Christian has ever reached.",
+      "summary": "Fares al-Khoury was a Syrian politician who served as the prime minister of Syria from October 14, 1944 to October 1, 1945 and again from November 3, 1954 until February 13, 1955, alongside having served as Minister of Finance under Ali al-Rikabi, the first Syrian Permanent Representative to the United Nations and as President of the Chamber of Deputies on four occasions, from November 21, 1938 until March 31, 1949. As of 2026, al-Khoury's premiership is the highest political position reached by a Syrian Christian in Syria.",
       "wikidataId": "Q671162"
     },
     {
@@ -8735,6 +8741,7 @@
           "categories": [
             "deputy_leader"
           ],
+          "countryCode": "EGY",
           "endDate": null,
           "id": "akram-al-hawrani-p3",
           "ministry": null,
@@ -8851,8 +8858,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -9428,8 +9435,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -9935,7 +9942,61 @@
       "type": "conference"
     },
     {
-      "datePrecision": "month",
+      "datePrecision": "day",
+      "destination": {
+        "city": "Riyadh",
+        "coordinates": [
+          46.715,
+          24.638333333
+        ],
+        "countryCode": "SAU",
+        "region": "Asia"
+      },
+      "endDate": "2026-10-06",
+      "engagements": [],
+      "eventName": null,
+      "id": "ahmed-al-sharaa--2026-10-06--SAU",
+      "officialId": "ahmed-al-sharaa",
+      "purpose": "Saudi Crown Prince meets Syria's President Al Sharaa in Riyadh.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Ahmed_al-Sharaa"
+        }
+      ],
+      "startDate": "2026-10-06",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Riyadh",
+        "coordinates": [
+          46.715,
+          24.638333333
+        ],
+        "countryCode": "SAU",
+        "region": "Asia"
+      },
+      "endDate": "2026-11-04",
+      "engagements": [],
+      "eventName": null,
+      "id": "ahmed-al-sharaa--2026-11-04--SAU",
+      "officialId": "ahmed-al-sharaa",
+      "purpose": "Syria, Saudi Arabia sign defence deal.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Ahmed_al-Sharaa"
+        }
+      ],
+      "startDate": "2026-11-04",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
       "destination": {
         "city": "Antalya",
         "coordinates": [
@@ -9945,21 +10006,21 @@
         "countryCode": "TUR",
         "region": "Asia"
       },
-      "endDate": "2026-11-30",
+      "endDate": "2026-11-11",
       "engagements": [],
       "eventName": null,
-      "id": "ahmed-al-sharaa--2026-11-01--TUR",
+      "id": "ahmed-al-sharaa--2026-11-11--TUR",
       "officialId": "ahmed-al-sharaa",
-      "purpose": "Sharaa is scheduled to attend the 2026 United Nations Climate Change Conference.",
+      "purpose": "Syrian President arrives in Turkiye for COP31 Climate Summit.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Ahmed_al-Sharaa"
         }
       ],
-      "startDate": "2026-11-01",
-      "statusHint": "planned",
-      "type": "conference"
+      "startDate": "2026-11-11",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "month",
@@ -10134,8 +10195,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -10311,8 +10372,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -10463,8 +10524,8 @@
       "destination": {
         "city": "Sharm el-Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -10627,8 +10688,8 @@
       "destination": {
         "city": "Sharm el-Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -10790,8 +10851,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -10910,8 +10971,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -11188,8 +11249,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -11377,8 +11438,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -11693,8 +11754,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -11846,8 +11907,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -12029,8 +12090,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -12059,8 +12120,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -12303,8 +12364,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -12697,8 +12758,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -13182,8 +13243,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -13709,8 +13770,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -14059,7 +14120,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_Iran"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Bashar_al-Assad"
         },
         {
           "label": "COLT dataset",
@@ -14191,7 +14252,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_Iran"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Bashar_al-Assad"
         },
         {
           "label": "COLT dataset",
@@ -14380,8 +14441,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -14520,8 +14581,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -15240,8 +15301,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -15483,8 +15544,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -15650,8 +15711,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -16610,8 +16671,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",

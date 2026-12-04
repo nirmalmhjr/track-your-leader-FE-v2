@@ -34,6 +34,7 @@
           "categories": [
             "senior_official"
           ],
+          "countryCode": "ITA",
           "endDate": "1978-01-01",
           "id": "john-paul-i-p2",
           "ministry": null,
@@ -120,6 +121,7 @@
           "categories": [
             "senior_official"
           ],
+          "countryCode": "POL",
           "endDate": "1978-10-16",
           "id": "john-paul-ii-p2",
           "ministry": null,
@@ -131,6 +133,7 @@
           "categories": [
             "senior_official"
           ],
+          "countryCode": "POL",
           "endDate": "1978-01-01",
           "id": "john-paul-ii-p3",
           "ministry": null,
@@ -183,6 +186,7 @@
           "categories": [
             "senior_official"
           ],
+          "countryCode": "ITA",
           "endDate": "1958-10-28",
           "id": "john-xxiii-p2",
           "ministry": null,
@@ -221,7 +225,7 @@
       "fullName": "Leo XIV",
       "id": "leo-xiv",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Leo_XIV_in_2026.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Leo_XIV_(13_October_2025).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -238,6 +242,7 @@
           "categories": [
             "senior_official"
           ],
+          "countryCode": "ITA",
           "endDate": "2025-05-08",
           "id": "leo-xiv-p2",
           "ministry": null,
@@ -260,6 +265,7 @@
           "categories": [
             "senior_official"
           ],
+          "countryCode": "PER",
           "endDate": "2023-01-30",
           "id": "leo-xiv-p4",
           "ministry": null,
@@ -312,6 +318,7 @@
           "categories": [
             "senior_official"
           ],
+          "countryCode": "ITA",
           "endDate": "1963-06-21",
           "id": "paul-vi-p2",
           "ministry": null,
@@ -382,7 +389,7 @@
           "url": "https://en.wikipedia.org/wiki/Pope_Pius_XII"
         }
       ],
-      "summary": "Pope Pius XII was head of the Catholic Church and sovereign of Vatican City from 2 March 1939 until his death on 9 October 1958. Pius reigned as pope during a highly consequential 19 years that included the Second World War, the Holocaust and the beginning of the Cold War.",
+      "summary": "Pope Pius XII was head of the Catholic Church and sovereign of Vatican City from 2 March 1939 until his death in 1958. His pontificate spanned World War II, the Holocaust, and the first years of the Cold War.",
       "wikidataId": "Q2604"
     },
     {
@@ -844,7 +851,7 @@
           "url": "https://en.wikipedia.org/wiki/Giovanni_Angelo_Becciu"
         }
       ],
-      "summary": "Giovanni Angelo Becciu is a Sardinian Catholic prelate and convicted felon who was prefect of the Congregation for the Causes of Saints from 2018 until his resignation under duress in 2020. Pope Francis had made him a cardinal in 2018.",
+      "summary": "Giovanni Angelo Becciu is a Sardinian Catholic prelate and convicted criminal who was prefect of the Congregation for the Causes of Saints from 2018 until his resignation under duress in 2020. Pope Francis had made him a cardinal in 2018.",
       "wikidataId": "Q1355058"
     },
     {
@@ -1295,7 +1302,7 @@
           "url": "https://en.wikipedia.org/wiki/Paul_Gallagher_(bishop)"
         }
       ],
-      "summary": "Paul Richard Gallagher (born 23 January 1954) is a British prelate of the Catholic Church who has been Secretary for Relations with States within the Holy See's Secretariat of State since November 2014. He has worked in the diplomatic service of the Holy See since 1984 and has held the rank of archbishop and apostolic nuncio since 2004, serving as nuncio (papal ambassador) in Burundi, Guatemala, and Australia.",
+      "summary": "Sir Paul Richard Gallagher (born 23 January 1954) is a British prelate of the Catholic Church who has been Secretary for Relations with States within the Holy See's Secretariat of State since November 2014. He has worked in the diplomatic service of the Holy See since 1984 and has held the rank of archbishop and apostolic nuncio since 2004, serving as nuncio (papal ambassador) in Burundi, Guatemala, and Australia.",
       "wikidataId": "Q2059716"
     },
     {
@@ -1377,6 +1384,7 @@
           "categories": [
             "senior_official"
           ],
+          "countryCode": "ITA",
           "endDate": "2005-04-19",
           "id": "benedict-xvi-p3",
           "ministry": null,
@@ -1388,6 +1396,7 @@
           "categories": [
             "senior_official"
           ],
+          "countryCode": "ITA",
           "endDate": "2005-04-19",
           "id": "benedict-xvi-p4",
           "ministry": null,
@@ -1399,6 +1408,7 @@
           "categories": [
             "senior_official"
           ],
+          "countryCode": "DEU",
           "endDate": "1982-02-15",
           "id": "benedict-xvi-p5",
           "ministry": null,
@@ -1657,6 +1667,7 @@
           "categories": [
             "senior_official"
           ],
+          "countryCode": "ARG",
           "endDate": "2013-03-13",
           "id": "pope-francis-p3",
           "ministry": null,
@@ -1668,6 +1679,7 @@
           "categories": [
             "senior_official"
           ],
+          "countryCode": "ARG",
           "endDate": "2011-01-01",
           "id": "pope-francis-p4",
           "ministry": null,
@@ -1690,7 +1702,7 @@
           "url": "https://en.wikipedia.org/wiki/Pope_Francis"
         }
       ],
-      "summary": "Pope Francis was the head of the Catholic Church and sovereign of Vatican City from 13 March 2013 until his death in 2025. He was the first Jesuit pope, the first Latin American, and the first pope born or raised outside Europe since the 8th-century Syrian pope Gregory III. Born and raised in Buenos Aires, Argentina, to a family of Italian origin, Bergoglio was inspired to join the Jesuits in 1958 after recovering from a severe illness.",
+      "summary": "Pope Francis was the head of the Catholic Church and sovereign of Vatican City from his election in 2013 until his death in 2025. He was the first Jesuit pope, the first Latin American, and the first pope born or raised outside Europe since the 8th-century Syrian pope Gregory III. Born and raised in Buenos Aires, Argentina, to a family of Italian origin, Bergoglio was inspired to join the Jesuits in 1958 after recovering from a severe illness.",
       "wikidataId": "Q450675"
     },
     {
@@ -2429,8 +2441,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -4952,8 +4964,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -8113,6 +8125,34 @@
       "type": "other"
     },
     {
+      "datePrecision": "month",
+      "destination": {
+        "city": "Buenos Aires",
+        "coordinates": [
+          -58.381944444,
+          -34.599722222
+        ],
+        "countryCode": "ARG",
+        "precision": "country",
+        "region": "Americas"
+      },
+      "endDate": "1960-06-30",
+      "engagements": [],
+      "eventName": null,
+      "id": "john-xxiii--1960-06-01--ARG",
+      "officialId": "john-xxiii",
+      "purpose": "Visit to Argentina",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Argentina%E2%80%93Holy_See_relations"
+        }
+      ],
+      "startDate": "1960-06-01",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
       "datePrecision": "day",
       "destination": {
         "city": "Rome",
@@ -8863,6 +8903,34 @@
         }
       ],
       "startDate": "2025-12-13",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "year",
+      "destination": {
+        "city": "Buenos Aires",
+        "coordinates": [
+          -58.381944444,
+          -34.599722222
+        ],
+        "countryCode": "ARG",
+        "precision": "country",
+        "region": "Americas"
+      },
+      "endDate": "2026-12-31",
+      "engagements": [],
+      "eventName": null,
+      "id": "leo-xiv--2026-01-01--ARG",
+      "officialId": "leo-xiv",
+      "purpose": "Visit to Argentina",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Argentina%E2%80%93Holy_See_relations"
+        }
+      ],
+      "startDate": "2026-01-01",
       "statusHint": null,
       "type": "other"
     },

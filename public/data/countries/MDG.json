@@ -315,7 +315,7 @@
       "fullName": "Michael Randrianirina",
       "id": "michael-randrianirina",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael_Randrianirina_in_February_2026.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael_Randrianirina_at_the_Kremlin_(2026-10-30)_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -393,7 +393,7 @@
       "aliases": [],
       "countryCode": "MDG",
       "fullName": "Philibert Tsiranana",
-      "id": "philibert-tsiranana",
+      "id": "philibert-tsiranana-fra",
       "party": "Social Democratic Party of Madagascar and the Comoros",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Philibert_Tsiranana_1962.jpg?width=160",
       "positions": [
@@ -402,7 +402,7 @@
             "head_of_state"
           ],
           "endDate": "1972-10-11",
-          "id": "philibert-tsiranana-p1",
+          "id": "philibert-tsiranana-fra-p1",
           "ministry": null,
           "portfolio": null,
           "startDate": "1959-05-01",
@@ -412,8 +412,9 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "FRA",
           "endDate": "1959-07-15",
-          "id": "philibert-tsiranana-p2",
+          "id": "philibert-tsiranana-fra-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "1958-12-09",
@@ -423,8 +424,9 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "FRA",
           "endDate": "1958-12-08",
-          "id": "philibert-tsiranana-p3",
+          "id": "philibert-tsiranana-fra-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "1956-01-02",
@@ -435,7 +437,7 @@
             "head_of_government"
           ],
           "endDate": null,
-          "id": "philibert-tsiranana-p4",
+          "id": "philibert-tsiranana-fra-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -1519,7 +1521,7 @@
       "aliases": [],
       "countryCode": "MDG",
       "fullName": "Albert Sylla",
-      "id": "albert-sylla",
+      "id": "albert-sylla-fra",
       "party": null,
       "photoUrl": null,
       "positions": [
@@ -1528,7 +1530,7 @@
             "minister"
           ],
           "endDate": "1967-01-01",
-          "id": "albert-sylla-p1",
+          "id": "albert-sylla-fra-p1",
           "ministry": "Ministry of Foreign Affairs",
           "portfolio": "foreign_affairs",
           "startDate": "1960-01-01",
@@ -1539,7 +1541,7 @@
             "legislator"
           ],
           "endDate": null,
-          "id": "albert-sylla-p2",
+          "id": "albert-sylla-fra-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -1550,8 +1552,9 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "FRA",
           "endDate": null,
-          "id": "albert-sylla-p3",
+          "id": "albert-sylla-fra-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -2274,37 +2277,6 @@
     },
     {
       "aliases": [
-        "Madame ASSOUMACOU Elia Béatrice"
-      ],
-      "countryCode": "MDG",
-      "fullName": "Elia Béatrice Assoumacou",
-      "id": "elia-beatrice-assoumacou",
-      "party": null,
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "elia-beatrice-assoumacou-p1",
-          "ministry": "Ministry of Higher Education and Scientific Research",
-          "portfolio": "education",
-          "startDate": "2020-01-29",
-          "title": "Minister of Higher Education and Scientific Research"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q110634975"
-        }
-      ],
-      "summary": "Universitaire et femme politique malgache.",
-      "wikidataId": "Q110634975"
-    },
-    {
-      "aliases": [
         "Eloi Alphonse Maxime Dovo"
       ],
       "countryCode": "MDG",
@@ -2572,11 +2544,11 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2024-01-16",
           "id": "gabriella-vavitsara-rahantanirina-p1",
           "ministry": "Ministry of Technical Education and Vocational Training",
           "portfolio": "education",
-          "startDate": "2022-03-17",
+          "startDate": "2021-08-15",
           "title": "Minister of Technical Education and Vocational Training"
         }
       ],
@@ -3068,7 +3040,7 @@
       "aliases": [],
       "countryCode": "MDG",
       "fullName": "Jacques Rabemananjara",
-      "id": "jacques-rabemananjara",
+      "id": "jacques-rabemananjara-fra",
       "party": "Mouvement démocratique de la rénovation malgache",
       "photoUrl": null,
       "positions": [
@@ -3077,7 +3049,7 @@
             "minister"
           ],
           "endDate": "1972-01-01",
-          "id": "jacques-rabemananjara-p1",
+          "id": "jacques-rabemananjara-fra-p1",
           "ministry": "Ministry of Foreign Affairs",
           "portfolio": "foreign_affairs",
           "startDate": "1967-01-01",
@@ -3087,13 +3059,13 @@
           "categories": [
             "legislator"
           ],
-          "endDate": null,
-          "id": "jacques-rabemananjara-p2",
+          "countryCode": "FRA",
+          "endDate": "1951-07-04",
+          "id": "jacques-rabemananjara-fra-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
-          "title": "Member of the French National Assembly",
-          "undated": true
+          "startDate": "1946-11-10",
+          "title": "Member of the French National Assembly"
         }
       ],
       "sources": [
@@ -3789,7 +3761,7 @@
           "url": "https://en.wikipedia.org/wiki/Lydia_Aim%C3%A9e_Vololona_Rahantasoa"
         }
       ],
-      "summary": "Lydia Aimée Vololona Rahantasoa is a Malagasy politician. A member of the National Assembly of Madagascar, she was elected as a member of the Tiako I Madagasikara party; she represents the constituency of Manjakandriana.",
+      "summary": "Lydia Aimée Vololona Rahantasoa is a Malagasy politician. A member of Tiako i Madagasikara, she represented Manjakandriana in the National Assembly in 2011, being re-elected in 2014.",
       "wikidataId": "Q6707578"
     },
     {
@@ -4668,7 +4640,7 @@
       "fullName": "RAKOTONANDRASANA Hanitra Velonjara Tiaray",
       "id": "hanitra-velonjara-tiaray-rakotonandrasana",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Name.jpg?width=160",
+      "photoUrl": null,
       "positions": [
         {
           "categories": [
@@ -6720,8 +6692,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -6953,8 +6925,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -8932,8 +8904,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -11810,8 +11782,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -14863,7 +14835,7 @@
       },
       "endDate": "2026-09-09",
       "engagements": [
-        "Scheduled to hold talks with President Emmanuel Macron."
+        "Held talks with President Emmanuel Macron."
       ],
       "eventName": null,
       "id": "michael-randrianirina--2026-09-09--FRA",
@@ -14892,12 +14864,13 @@
       },
       "endDate": "2026-09-10",
       "engagements": [
-        "Planned topics included infrastructure investment, green energy and electoral support."
+        "Met European Union High Representative Kaja Kallas and Prime Minister Bart De Wever.",
+        "Topics discussed included infrastructure investment, green energy and electoral support."
       ],
       "eventName": null,
       "id": "michael-randrianirina--2026-09-10--BEL",
       "officialId": "michael-randrianirina",
-      "purpose": "Scheduled to meet European Union High Representative Kaja Kallas and Prime Minister Bart De Wever.",
+      "purpose": "Working visit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -14906,7 +14879,7 @@
       ],
       "startDate": "2026-09-10",
       "statusHint": null,
-      "type": "other"
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
@@ -14936,6 +14909,100 @@
       "startDate": "2026-09-22",
       "statusHint": null,
       "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Gaborone",
+        "coordinates": [
+          25.908611111,
+          -24.656944444
+        ],
+        "countryCode": "BWA",
+        "region": "Africa"
+      },
+      "endDate": "2026-10-03",
+      "engagements": [
+        "Met with President Duma Boko.",
+        "Boko announced that Botswana would remove visa requirements for Malagasy citizens and proposed cooperation in mining and mineral beneficiation, including sending experts to Madaga…"
+      ],
+      "eventName": null,
+      "id": "michael-randrianirina--2026-10-02--BWA",
+      "officialId": "michael-randrianirina",
+      "purpose": "Working visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Michael_Randrianirina"
+        }
+      ],
+      "startDate": "2026-10-02",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Moscow",
+        "coordinates": [
+          37.6175,
+          55.750555555
+        ],
+        "countryCode": "RUS",
+        "region": "Europe"
+      },
+      "endDate": "2026-10-30",
+      "engagements": [
+        "Held talks with President Vladimir Putin at the Kremlin on the sidelines of the summit.",
+        "Travelled on a plane chartered by the Kremlin."
+      ],
+      "eventName": null,
+      "id": "michael-randrianirina--2026-10-30--RUS",
+      "officialId": "michael-randrianirina",
+      "purpose": "Conversation with President for the Re-Foundation of the Republic of Madagascar Michael Randrianirina",
+      "sources": [
+        {
+          "label": "Kremlin (CC BY 4.0)",
+          "url": "http://en.kremlin.ru/events/president/news/81123"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Michael_Randrianirina"
+        }
+      ],
+      "startDate": "2026-10-30",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Djibouti City",
+        "coordinates": [
+          43.148055555,
+          11.595
+        ],
+        "countryCode": "DJI",
+        "region": "Africa"
+      },
+      "endDate": "2026-11-25",
+      "engagements": [
+        "Met with President Ismaïl Omar Guelleh at the presidential palace.",
+        "The two leaders signed three agreements: a general cooperation agreement, a memorandum of understanding creating a mechanism for political consultations, and a visa waiver for hol…"
+      ],
+      "eventName": null,
+      "id": "michael-randrianirina--2026-11-24--DJI",
+      "officialId": "michael-randrianirina",
+      "purpose": "Official visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Michael_Randrianirina"
+        }
+      ],
+      "startDate": "2026-11-24",
+      "statusHint": null,
+      "type": "official_visit"
     },
     {
       "datePrecision": "month",
@@ -14979,8 +15046,8 @@
       "endDate": "1964-07-29",
       "engagements": [],
       "eventName": null,
-      "id": "philibert-tsiranana--1964-07-27--USA",
-      "officialId": "philibert-tsiranana",
+      "id": "philibert-tsiranana-fra--1964-07-27--USA",
+      "officialId": "philibert-tsiranana-fra",
       "purpose": "Official visit.",
       "sources": [
         {
@@ -15011,8 +15078,8 @@
       "endDate": "1964-08-08",
       "engagements": [],
       "eventName": null,
-      "id": "philibert-tsiranana--1964-08-06--PHL",
-      "officialId": "philibert-tsiranana",
+      "id": "philibert-tsiranana-fra--1964-08-06--PHL",
+      "officialId": "philibert-tsiranana-fra",
       "purpose": "State visit, in reciprocation to a state visit of President Diosdado Macapagal to Madagascar in 1963",
       "sources": [
         {
@@ -15039,8 +15106,8 @@
       "endDate": "1965-11-23",
       "engagements": [],
       "eventName": null,
-      "id": "philibert-tsiranana--1965-11-15--JPN",
-      "officialId": "philibert-tsiranana",
+      "id": "philibert-tsiranana-fra--1965-11-15--JPN",
+      "officialId": "philibert-tsiranana-fra",
       "purpose": "Visit to Japan",
       "sources": [
         {

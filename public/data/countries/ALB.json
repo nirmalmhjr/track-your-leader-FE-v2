@@ -407,7 +407,7 @@
           "categories": [
             "head_of_state"
           ],
-          "endDate": "1992-04-09",
+          "endDate": "1992-04-03",
           "id": "ramiz-alia-p1",
           "ministry": null,
           "portfolio": null,
@@ -509,15 +509,61 @@
       "wikidataId": "Q357219"
     },
     {
+      "aliases": [],
+      "countryCode": "ALB",
+      "fullName": "Aleksandër Meksi",
+      "id": "aleksander-meksi",
+      "party": "Democratic Party of Albania",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Aleksand%C3%ABr_Meksi.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "1997-03-01",
+          "id": "aleksander-meksi-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1992-04-13",
+          "title": "Prime Minister of Albania"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "aleksander-meksi-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the Parliament of Albania",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1441888"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Aleksand%C3%ABr_Meksi"
+        }
+      ],
+      "summary": "Aleksandër Gabriel Meksi (born March 8, 1939) is an Albanian archaeologist and politician who served as the 28th Prime Minister of Albania from April 13, 1992, to March 11, 1997. A former archaeologist, he was the first person to be prime minister of Albania after the end of communist rule.",
+      "wikidataId": "Q1441888"
+    },
+    {
       "aliases": [
         "Edvin Kristaq Rama",
-        "Edvin Rama"
+        "Edvin Rama",
+        "Kari Rama"
       ],
       "countryCode": "ALB",
       "fullName": "Edi Rama",
       "id": "edi-rama",
       "party": "Socialist Party of Albania",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Edi_Rama_(2024-02-29).jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Edi_Rama_2026_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -2413,42 +2459,8 @@
           "url": "https://en.wikipedia.org/wiki/Gent_Cakaj"
         }
       ],
-      "summary": "Gent Cakaj (born 6 July 1990) is a Kosovo-born Albanian politician, who served as the Acting Minister of Foreign Affairs of Albania from 2019–2020.",
+      "summary": "Gent Cakaj (born 6 July 1990) is a Kosovo-born Albanian politician, who served as the Acting Minister of Foreign Affairs of Albania from 2019 to 2020.",
       "wikidataId": "Q60215495"
-    },
-    {
-      "aliases": [],
-      "countryCode": "ALB",
-      "fullName": "Ibrahim Biçakçiu",
-      "id": "ibrahim-bicakciu",
-      "party": "Balli Kombëtar",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ibrahim_Bicakciu.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "ibrahim-bicakciu-p1",
-          "ministry": "Ministry of Foreign Affairs",
-          "portfolio": "foreign_affairs",
-          "startDate": null,
-          "title": "Minister of Foreign Affairs",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q834937"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Ibrahim_Bi%C3%A7ak%C3%A7iu"
-        }
-      ],
-      "summary": "Ibrahim Aqif Biçakçiu (also known as Ibrahim Biçakçiu) (10 September 1905 – 4 January 1977) was an Albanian landowner and Axis collaborator, Chairman of the Provisional Executive Committee from 14 September to 24 October 1943, and Prime Minister of Albania from 29 August to 20 October 1944 during the Nazi occupation.",
-      "wikidataId": "Q834937"
     },
     {
       "aliases": [],
@@ -2527,7 +2539,7 @@
           "url": "https://en.wikipedia.org/wiki/Ilir_Beqaj"
         }
       ],
-      "summary": "Ilir Hqmit Beqaj (born 18 February 1968) is an Albanian IT engineer and politician with the Socialist Party of Albania, who served as the Minister of Health of Albania from 15 September 2013 to 12 March 2017. As of 2024, Beqaj is being held in prison due to two criminal cases against him.",
+      "summary": "Ilir Hamit Beqaj (born 18 February 1968) is an Albanian IT engineer and politician with the Socialist Party of Albania, who served as the Minister of Health of Albania from 15 September 2013 to 12 March 2017. As of 2024, Beqaj is being held in prison due to two criminal cases against him.",
       "wikidataId": "Q16735644"
     },
     {
@@ -4705,40 +4717,6 @@
     {
       "aliases": [],
       "countryCode": "ALB",
-      "fullName": "Aleksandër Meksi",
-      "id": "aleksander-meksi",
-      "party": "Democratic Party of Albania",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Aleksand%C3%ABr_Meksi.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "aleksander-meksi-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the Parliament of Albania",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q1441888"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Aleksand%C3%ABr_Meksi"
-        }
-      ],
-      "summary": "Aleksandër Gabriel Meksi (born March 8, 1939) is an Albanian archaeologist and politician who served as the 28th Prime Minister of Albania from April 13, 1992, to March 11, 1997. A former archaeologist, he was the first person to be prime minister of Albania after the end of communist rule.",
-      "wikidataId": "Q1441888"
-    },
-    {
-      "aliases": [],
-      "countryCode": "ALB",
       "fullName": "Arta Dade",
       "id": "arta-dade",
       "party": "Socialist Party of Albania",
@@ -4983,7 +4961,7 @@
           "url": "https://en.wikipedia.org/wiki/Gramoz_Ru%C3%A7i"
         }
       ],
-      "summary": "Gramoz Ruçi (born 6 December 1951) is an Albanian former politician, served as the head of the parliamentarian group of the ruling Socialist Party of Albania until 2017. In September 2017, he assumed the office of the Chairman of the Parliament of Albania for the new parliamentary session.",
+      "summary": "Gramoz Ruçi (born 6 December 1951) is an Albanian former politician who served as the head of the parliamentarian group of the ruling Socialist Party of Albania until 2017. In September 2017, he assumed the office of the Chairman of the Parliament of Albania for the new parliamentary session.",
       "wikidataId": "Q3304170"
     },
     {
@@ -5398,6 +5376,10 @@
         {
           "label": "US Office of the Historian",
           "url": "https://history.state.gov/departmenthistory/visits"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_United_States%3A_Europe"
         }
       ],
       "startDate": "1993-04-20",
@@ -5430,6 +5412,36 @@
       "startDate": "2007-06-24",
       "statusHint": null,
       "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Prekaz",
+        "coordinates": [
+          20.82898,
+          42.782274
+        ],
+        "countryCode": "XKX",
+        "region": "Europe"
+      },
+      "endDate": "2022-08-16",
+      "engagements": [
+        "A significant component of the agenda involved a tribute at the memorial dedicated to individuals who remain missing as a consequence of the Kosovo War.",
+        "In addition, Begaj paid homage to the memory of notable figures by visiting the gravesite of Ibrahim Rugova, alongside the graves and museum honoring the Jashari family in Prekaz."
+      ],
+      "eventName": null,
+      "id": "bajram-begaj--2022-08-15--XKX",
+      "officialId": "bajram-begaj",
+      "purpose": "President Begaj embarked on a two-day state visit to Kosovo at the invitation of President Vjosa Osmani, representing Begaj's inaugural dip…",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Bajram_Begaj"
+        }
+      ],
+      "startDate": "2022-08-15",
+      "statusHint": null,
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
@@ -5909,6 +5921,36 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Peja",
+        "coordinates": [
+          20.28828,
+          42.65913
+        ],
+        "countryCode": "XKX",
+        "region": "Europe"
+      },
+      "endDate": "2023-12-30",
+      "engagements": [
+        "He met with Colonel Gabriele Vacca, the base commander, commending KFOR as a successful model for maintaining peace and security in the region.",
+        "Begaj expressed gratitude to Italy for its leadership of the base and reaffirmed Albania's commitment to regional peace and security."
+      ],
+      "eventName": null,
+      "id": "bajram-begaj--2023-12-30--XKX",
+      "officialId": "bajram-begaj",
+      "purpose": "President Begaj visited Albanian troops stationed at Camp Villagio Italia in Peja, Kosovo, where he extended New Year greetings to the serv…",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Bajram_Begaj"
+        }
+      ],
+      "startDate": "2023-12-30",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Valletta",
         "coordinates": [
           14.5125,
@@ -6078,6 +6120,36 @@
       "startDate": "2024-06-19",
       "statusHint": null,
       "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Deçan",
+        "coordinates": [
+          20.283333333,
+          42.533333333
+        ],
+        "countryCode": "XKX",
+        "region": "Europe"
+      },
+      "endDate": "2024-06-23",
+      "engagements": [
+        "Throughout this visit, Begaj paid tribute to the fallen veterans of the Kosovo Liberation Army and honored their memory at the Memorial Complex for Martyrs in Gllogjan.",
+        "The municipality of Drenas conferred upon him the title of \"Honorary Citizen,\" a distinction that followed a similar honor awarded to him by the municipality of Deçan."
+      ],
+      "eventName": null,
+      "id": "bajram-begaj--2024-06-23--XKX",
+      "officialId": "bajram-begaj",
+      "purpose": "President Begaj undertook a two-day state visit to Kosovo, during which he engaged with three municipalities, including Deçan, Drenas, and…",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Bajram_Begaj"
+        }
+      ],
+      "startDate": "2024-06-23",
+      "statusHint": null,
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
@@ -6677,6 +6749,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Pristina",
+        "coordinates": [
+          21.166666666,
+          42.666666666
+        ],
+        "countryCode": "XKX",
+        "region": "Europe"
+      },
+      "endDate": "2012-08-30",
+      "engagements": [],
+      "eventName": null,
+      "id": "bujar-nishani--2012-08-30--XKX",
+      "officialId": "bujar-nishani",
+      "purpose": "Visit to Kosovo",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Bujar_Nishani"
+        }
+      ],
+      "startDate": "2012-08-30",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Skopje",
         "coordinates": [
           21.431666666,
@@ -6753,6 +6852,33 @@
         }
       ],
       "startDate": "2012-12-28",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Pristina",
+        "coordinates": [
+          21.166666666,
+          42.666666666
+        ],
+        "countryCode": "XKX",
+        "region": "Europe"
+      },
+      "endDate": "2013-02-17",
+      "engagements": [],
+      "eventName": null,
+      "id": "bujar-nishani--2013-02-17--XKX",
+      "officialId": "bujar-nishani",
+      "purpose": "Visit to Kosovo",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Bujar_Nishani"
+        }
+      ],
+      "startDate": "2013-02-17",
       "statusHint": null,
       "type": "other"
     },
@@ -7605,8 +7731,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -7624,6 +7750,33 @@
         }
       ],
       "startDate": "2017-04-21",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Pristina",
+        "coordinates": [
+          21.166666666,
+          42.666666666
+        ],
+        "countryCode": "XKX",
+        "region": "Europe"
+      },
+      "endDate": "2017-05-12",
+      "engagements": [],
+      "eventName": null,
+      "id": "bujar-nishani--2017-05-11--XKX",
+      "officialId": "bujar-nishani",
+      "purpose": "Visit to Kosovo",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Bujar_Nishani"
+        }
+      ],
+      "startDate": "2017-05-11",
       "statusHint": null,
       "type": "other"
     },
@@ -7795,6 +7948,36 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Pristina",
+        "coordinates": [
+          21.166666666,
+          42.666666666
+        ],
+        "countryCode": "XKX",
+        "region": "Europe"
+      },
+      "endDate": "2013-09-13",
+      "engagements": [
+        "Rama chose neighboring Kosovo as the first foreign trip of his office in a demonstration of the historic and strategic ties between the two countries.",
+        "Rama was welcomed by Prime Minister of Kosovo, Hashim Thaçi."
+      ],
+      "eventName": null,
+      "id": "edi-rama--2013-09-13--XKX",
+      "officialId": "edi-rama",
+      "purpose": "Prime Minister Rama state visit to Kosovo was his first trip outside Albania as Prime Minister.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Edi_Rama"
+        }
+      ],
+      "startDate": "2013-09-13",
+      "statusHint": null,
+      "type": "state_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Brussels",
         "coordinates": [
           4.3525,
@@ -7858,6 +8041,33 @@
       "startDate": "2013-09-28",
       "statusHint": null,
       "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Pristina",
+        "coordinates": [
+          21.166666666,
+          42.666666666
+        ],
+        "countryCode": "XKX",
+        "region": "Europe"
+      },
+      "endDate": "2013-10-23",
+      "engagements": [],
+      "eventName": null,
+      "id": "edi-rama--2013-10-23--XKX",
+      "officialId": "edi-rama",
+      "purpose": "Rama and Prime Minister of Turkey, Recep Tayyip Erdoğan was invited by the Prime Minister of Kosovo, Hashim Thaçi to attend the open ceremo…",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Edi_Rama"
+        }
+      ],
+      "startDate": "2013-10-23",
+      "statusHint": null,
+      "type": "other"
     },
     {
       "datePrecision": "day",
@@ -9826,6 +10036,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Pristina",
+        "coordinates": [
+          21.166666666,
+          42.666666666
+        ],
+        "countryCode": "XKX",
+        "region": "Europe"
+      },
+      "endDate": "2017-02-02",
+      "engagements": [],
+      "eventName": null,
+      "id": "edi-rama--2017-02-02--XKX",
+      "officialId": "edi-rama",
+      "purpose": "Rama travelled to Kosovo on his official state visit to the country where he met the Prime Minister of Kosovo, Isa Mustafa.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Edi_Rama"
+        }
+      ],
+      "startDate": "2017-02-02",
+      "statusHint": null,
+      "type": "state_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Berlin",
         "coordinates": [
           13.405,
@@ -10946,8 +11183,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -11492,8 +11729,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -12471,6 +12708,33 @@
       "startDate": "2021-09-24",
       "statusHint": null,
       "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Pristina",
+        "coordinates": [
+          21.166666666,
+          42.666666666
+        ],
+        "countryCode": "XKX",
+        "region": "Europe"
+      },
+      "endDate": "2021-09-27",
+      "engagements": [],
+      "eventName": null,
+      "id": "edi-rama--2021-09-27--XKX",
+      "officialId": "edi-rama",
+      "purpose": "Met with Prime Minister Albin Kurti and opposition party leaders, against the background of a dangerous escalation with Serbia over car pla…",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Edi_Rama"
+        }
+      ],
+      "startDate": "2021-09-27",
+      "statusHint": null,
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
@@ -17122,7 +17386,7 @@
       "eventName": "UN General Assembly general debate",
       "id": "edi-rama--2026-09-22--USA",
       "officialId": "edi-rama",
-      "purpose": "Rama is attended the 81th United Nations General Assembly.",
+      "purpose": "Rama attended the 81th United Nations General Assembly.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -17131,60 +17395,6 @@
       ],
       "startDate": "2026-09-22",
       "statusHint": null,
-      "type": "conference"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
-        "city": "Budapest",
-        "coordinates": [
-          19.040833333,
-          47.498333333
-        ],
-        "countryCode": "HUN",
-        "region": "Europe"
-      },
-      "endDate": "2026-10-23",
-      "engagements": [],
-      "eventName": null,
-      "id": "edi-rama--2026-10-22--HUN",
-      "officialId": "edi-rama",
-      "purpose": "Rama is plan to attend the 70th Anniversary Commemoration Ceremony Hungarian Revolution of 1956.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Edi_Rama"
-        }
-      ],
-      "startDate": "2026-10-22",
-      "statusHint": "planned",
-      "type": "other"
-    },
-    {
-      "datePrecision": "month",
-      "destination": {
-        "city": "Antalya",
-        "coordinates": [
-          30.69556,
-          36.90812
-        ],
-        "countryCode": "TUR",
-        "region": "Asia"
-      },
-      "endDate": "2026-11-30",
-      "engagements": [],
-      "eventName": null,
-      "id": "edi-rama--2026-11-01--TUR",
-      "officialId": "edi-rama",
-      "purpose": "Rama is scheduled to attend the 2026 United Nations Climate Change Conference.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Edi_Rama"
-        }
-      ],
-      "startDate": "2026-11-01",
-      "statusHint": "planned",
       "type": "conference"
     },
     {
@@ -17203,7 +17413,7 @@
       "eventName": null,
       "id": "edi-rama--2026-11-12--IRL",
       "officialId": "edi-rama",
-      "purpose": "Rama is plan to attend the 9th European Political Community Summit.",
+      "purpose": "Rama attended the 9th European Political Community Summit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -17211,8 +17421,35 @@
         }
       ],
       "startDate": "2026-11-12",
-      "statusHint": "planned",
+      "statusHint": null,
       "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Antalya",
+        "coordinates": [
+          30.69556,
+          36.90812
+        ],
+        "countryCode": "TUR",
+        "region": "Asia"
+      },
+      "endDate": "2027-11-12",
+      "engagements": [],
+      "eventName": null,
+      "id": "edi-rama--2027-11-11--TUR",
+      "officialId": "edi-rama",
+      "purpose": "Rama is scheduled to attend the 2026 United Nations Climate Change Conference.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Edi_Rama"
+        }
+      ],
+      "startDate": "2027-11-11",
+      "statusHint": "planned",
+      "type": "conference"
     },
     {
       "datePrecision": "day",
@@ -17225,10 +17462,10 @@
         "countryCode": "KHM",
         "region": "Asia"
       },
-      "endDate": "2026-11-16",
+      "endDate": "2027-11-16",
       "engagements": [],
       "eventName": null,
-      "id": "edi-rama--2026-11-15--KHM",
+      "id": "edi-rama--2027-11-15--KHM",
       "officialId": "edi-rama",
       "purpose": "Rama is scheduled to attend the 20th Organisation internationale de la Francophonie summit.",
       "sources": [
@@ -17237,7 +17474,7 @@
           "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Edi_Rama"
         }
       ],
-      "startDate": "2026-11-15",
+      "startDate": "2027-11-15",
       "statusHint": "planned",
       "type": "summit"
     },
@@ -20119,6 +20356,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Prizren",
+        "coordinates": [
+          20.74,
+          42.23
+        ],
+        "countryCode": "XKX",
+        "region": "Europe"
+      },
+      "endDate": "2018-06-10",
+      "engagements": [],
+      "eventName": null,
+      "id": "ilir-meta--2018-06-10--XKX",
+      "officialId": "ilir-meta",
+      "purpose": "President Meta traveled to Kosovo to attend celebrations regarding the 140th Anniversary of the national League of Prizren.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Ilir_Meta"
+        }
+      ],
+      "startDate": "2018-06-10",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Berlin",
         "coordinates": [
           13.383333333,
@@ -21929,8 +22193,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",

@@ -60,7 +60,7 @@
       "countryCode": "ROU",
       "fullName": "Emil Constantinescu",
       "id": "emil-constantinescu",
-      "party": "Romanian Communist Party",
+      "party": "Romanian Democratic Convention",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Emil_Constantinescu.jpg?width=160",
       "positions": [
         {
@@ -503,121 +503,8 @@
           "url": "https://en.wikipedia.org/wiki/Dacian_Ciolo%C8%99"
         }
       ],
-      "summary": "Dacian Julien Cioloș is a Romanian agronomist who served as Prime Minister of Romania from November 2015 to January 2017. He previously served as Agriculture Minister under Călin Popescu-Tăriceanu between October 2007 and December 2008.",
+      "summary": "Dacian Julien Cioloș (born 27 July 1969) is a Romanian agronomist who served as Prime Minister of Romania from November 2015 to January 2017. He previously served as Agriculture Minister under Călin Popescu-Tăriceanu between October 2007 and December 2008.",
       "wikidataId": "Q929248"
-    },
-    {
-      "aliases": [
-        "Ilie Gavril Bolojan",
-        "Ilie-Gavril Bolojan"
-      ],
-      "countryCode": "ROU",
-      "fullName": "Ilie Bolojan",
-      "id": "ilie-bolojan",
-      "party": "National Liberal Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ilie_Bolojan_(16_April_2026)_(cropped).jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "head_of_government"
-          ],
-          "endDate": null,
-          "id": "ilie-bolojan-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2025-06-23",
-          "title": "Prime Minister of Romania"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "ilie-bolojan-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2024-12-21",
-          "title": "Member of the Senate of Romania"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2025-06-23",
-          "id": "ilie-bolojan-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2024-12-23",
-          "title": "President of the Senate of Romania"
-        },
-        {
-          "categories": [
-            "head_of_state"
-          ],
-          "endDate": "2025-05-26",
-          "id": "ilie-bolojan-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2025-02-12",
-          "title": "Head of state"
-        },
-        {
-          "categories": [
-            "head_of_state"
-          ],
-          "endDate": "2025-05-26",
-          "id": "ilie-bolojan-p5",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2025-02-12",
-          "title": "President of Romania"
-        },
-        {
-          "categories": [
-            "local_leader"
-          ],
-          "endDate": "2020-01-01",
-          "id": "ilie-bolojan-p6",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2008-01-01",
-          "title": "Mayor of Oradea"
-        },
-        {
-          "categories": [
-            "local_leader"
-          ],
-          "endDate": "2012-01-01",
-          "id": "ilie-bolojan-p7",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2008-01-01",
-          "title": "Mayor of Oradea"
-        },
-        {
-          "categories": [
-            "regional_leader"
-          ],
-          "endDate": "2007-01-01",
-          "id": "ilie-bolojan-p8",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2005-01-01",
-          "title": "Prefect of Bihor county"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q18538164"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Ilie_Bolojan"
-        }
-      ],
-      "summary": "Ilie Gavril Bolojan (born 17 March 1969) is a Romanian politician who has served as Prime Minister of Romania since 23 June 2025 and in a caretaker capacity since 5 May 2026. He previously served as the acting president of Romania in 2025, in his capacity as President of the Senate from 2024 to 2025.",
-      "wikidataId": "Q18538164"
     },
     {
       "aliases": [
@@ -725,6 +612,74 @@
       ],
       "summary": "Ion Gheorghe Maurer (23 September [O.S. 9 September] 1902 – 8 February 2000) was a Romanian communist politician and lawyer, and the 49th Prime Minister of Romania. He is the longest serving Prime Minister in the history of Romania (having served for 12 years and 343 days).",
       "wikidataId": "Q362380"
+    },
+    {
+      "aliases": [
+        "Luca-Alexandru Niculescu"
+      ],
+      "countryCode": "ROU",
+      "fullName": "Luca Niculescu",
+      "id": "luca-niculescu",
+      "party": "independent politician",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/First_press_conference_of_PM_Luca_Niculescu_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": null,
+          "id": "luca-niculescu-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-10-20",
+          "title": "Prime Minister of Romania"
+        },
+        {
+          "categories": [
+            "diplomat"
+          ],
+          "endDate": "2022-01-01",
+          "id": "luca-niculescu-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2016-01-01",
+          "title": "Ambassador of Romania to Andorra"
+        },
+        {
+          "categories": [
+            "diplomat"
+          ],
+          "endDate": "2022-01-01",
+          "id": "luca-niculescu-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2016-01-01",
+          "title": "Ambassador of Romania to France"
+        },
+        {
+          "categories": [
+            "diplomat"
+          ],
+          "endDate": "2022-01-01",
+          "id": "luca-niculescu-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2016-01-01",
+          "title": "Ambassador of Romania to Monaco"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q121140873"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Luca_Niculescu"
+        }
+      ],
+      "summary": "Luca Alexandru Niculescu (born 25 April 1971) is a Romanian journalist and diplomat who has been serving as the Prime Minister of Romania since 20 October 2026. He previously worked as a journalist in Romanian and French media outlets for several years.",
+      "wikidataId": "Q121140873"
     },
     {
       "aliases": [],
@@ -1057,7 +1012,7 @@
           "id": "catalin-predoiu-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2023-06-15",
+          "startDate": null,
           "title": "Deputy Prime Minister and Minister of Internal Affairs"
         },
         {
@@ -1084,10 +1039,21 @@
         },
         {
           "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2026-10-20",
+          "id": "catalin-predoiu-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2023-06-15",
+          "title": "Deputy Prime-Minister of Romania"
+        },
+        {
+          "categories": [
             "head_of_government"
           ],
           "endDate": "2025-06-23",
-          "id": "catalin-predoiu-p4",
+          "id": "catalin-predoiu-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "2025-05-07",
@@ -1098,22 +1064,11 @@
             "head_of_government"
           ],
           "endDate": "2025-06-23",
-          "id": "catalin-predoiu-p5",
+          "id": "catalin-predoiu-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": "2025-05-06",
           "title": "Prime Minister of Romania"
-        },
-        {
-          "categories": [
-            "deputy_leader"
-          ],
-          "endDate": "2024-12-23",
-          "id": "catalin-predoiu-p6",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2023-06-15",
-          "title": "Deputy Prime-Minister of Romania"
         },
         {
           "categories": [
@@ -1234,21 +1189,10 @@
         },
         {
           "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "claudiu-nasui-rou-p2",
-          "ministry": "Ministry of the Economy of Moldova",
-          "portfolio": "trade",
-          "startDate": "2026-08-28",
-          "title": "Minister of the Economy of Moldova"
-        },
-        {
-          "categories": [
             "legislator"
           ],
           "endDate": "2026-09-21",
-          "id": "claudiu-nasui-rou-p3",
+          "id": "claudiu-nasui-rou-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "2020-12-21",
@@ -1259,7 +1203,7 @@
             "minister"
           ],
           "endDate": "2021-09-06",
-          "id": "claudiu-nasui-rou-p4",
+          "id": "claudiu-nasui-rou-p3",
           "ministry": "Ministry of the Economy, Digitalization, Entrepreneurship and Tourism",
           "portfolio": "finance",
           "startDate": "2020-12-23",
@@ -1270,11 +1214,23 @@
             "legislator"
           ],
           "endDate": "2020-12-18",
-          "id": "claudiu-nasui-rou-p5",
+          "id": "claudiu-nasui-rou-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2016-12-20",
           "title": "Member of the Chamber of Deputies of Romania"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "countryCode": "MDA",
+          "endDate": null,
+          "id": "claudiu-nasui-rou-p5",
+          "ministry": "Ministry of the Economy of Moldova",
+          "portfolio": "trade",
+          "startDate": "2026-08-28",
+          "title": "Minister of the Economy of Moldova"
         }
       ],
       "sources": [
@@ -1469,15 +1425,26 @@
           "id": "marian-neacsu-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
+          "startDate": "2026-10-20",
           "title": "Deputy Prime Minister"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": null,
+          "id": "marian-neacsu-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-10-20",
+          "title": "Deputy Prime-Minister of Romania"
         },
         {
           "categories": [
             "legislator"
           ],
           "endDate": null,
-          "id": "marian-neacsu-p2",
+          "id": "marian-neacsu-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2024-12-21",
@@ -1488,7 +1455,7 @@
             "deputy_leader"
           ],
           "endDate": "2026-04-25",
-          "id": "marian-neacsu-p3",
+          "id": "marian-neacsu-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2023-06-15",
@@ -1499,7 +1466,7 @@
             "legislator"
           ],
           "endDate": "2016-01-01",
-          "id": "marian-neacsu-p4",
+          "id": "marian-neacsu-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "2012-01-01",
@@ -1510,7 +1477,7 @@
             "legislator"
           ],
           "endDate": "2012-12-10",
-          "id": "marian-neacsu-p5",
+          "id": "marian-neacsu-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": "2008-12-12",
@@ -1581,7 +1548,7 @@
           "categories": [
             "deputy_leader"
           ],
-          "endDate": "2025-12-23",
+          "endDate": "2026-10-20",
           "id": "oana-gheorghiu-p1",
           "ministry": null,
           "portfolio": null,
@@ -1597,101 +1564,6 @@
       ],
       "summary": "Romanian politician (b. 1969).",
       "wikidataId": "Q136752288"
-    },
-    {
-      "aliases": [
-        "Dinel Miruță",
-        "Radu-Dinel Miruță"
-      ],
-      "countryCode": "ROU",
-      "fullName": "Radu Miruță",
-      "id": "radu-miruta",
-      "party": "Save Romania Union",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ambassador_Nirenberg_meeting_with_Minister_of_National_Defence_Radu_Miruta_(cropped).jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "deputy_leader"
-          ],
-          "endDate": null,
-          "id": "radu-miruta-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2025-12-23",
-          "title": "Deputy Prime-Minister of Romania"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "radu-miruta-p2",
-          "ministry": "Ministry of National Defence",
-          "portfolio": "defence",
-          "startDate": "2025-11-28",
-          "title": "Minister of National Defence"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "radu-miruta-p3",
-          "ministry": "Ministry of National Defense",
-          "portfolio": "defence",
-          "startDate": null,
-          "title": "Minister of National Defense"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "radu-miruta-p4",
-          "ministry": "Ministry of Transport and Infrastructure",
-          "portfolio": "transport",
-          "startDate": "2026-04-27",
-          "title": "Minister of Transport and Infrastructure"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "radu-miruta-p5",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2020-12-21",
-          "title": "Member of the Chamber of Deputies of Romania"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2025-12-23",
-          "id": "radu-miruta-p6",
-          "ministry": "Ministry of the Economy, Digitalization, Entrepreneurship and Tourism",
-          "portfolio": "finance",
-          "startDate": "2025-06-23",
-          "title": "Minister of the Economy, Digitalization, Entrepreneurship and Tourism"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q104537509"
-        },
-        {
-          "label": "CIA World Leaders",
-          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/romania/"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Radu_Miru%C8%9B%C4%83"
-        }
-      ],
-      "summary": "Radu Dinel Miruță (born 8 April 1985) is a Romanian politician and engineer, who serves as Minister of National Defence in the current government of Romania since 28 November 2025, first serving as interim Minister of National Defence between 28 November and 23 December 2025. Previously, he served as Minister of Economy, Digitalisation, Entrepreneurship and Tourism between 23 June 2025 and 23 December 2025.",
-      "wikidataId": "Q104537509"
     },
     {
       "aliases": [],
@@ -2301,7 +2173,7 @@
           "id": "alexandru-rogobete-p1",
           "ministry": "Ministry of Health",
           "portfolio": "health",
-          "startDate": null,
+          "startDate": "2026-10-20",
           "title": "Minister of Health"
         },
         {
@@ -2339,79 +2211,6 @@
       ],
       "summary": "Alexandru-Florin Rogobete (born 21 April 1991) is a Romanian politician serving as a member of the Chamber of Deputies since 2024. He has served as chairman of the health and family committee since 2024.",
       "wikidataId": "Q88011945"
-    },
-    {
-      "aliases": [
-        "Ambrozie Darău",
-        "Irineu Darău"
-      ],
-      "countryCode": "ROU",
-      "fullName": "Ambrozie-Irineu Darău",
-      "id": "ambrozie-irineu-darau",
-      "party": "Save Romania Union",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Irineu.darau.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "ambrozie-irineu-darau-p1",
-          "ministry": "Ministry of Economy, Digitization, Entrepreneurship and Tourism",
-          "portfolio": "trade",
-          "startDate": "2025-12-23",
-          "title": "Minister of Economy, Digitization, Entrepreneurship and Tourism"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "ambrozie-irineu-darau-p2",
-          "ministry": "Ministry of the Economy, Digitalization, Entrepreneurship and Tourism",
-          "portfolio": "finance",
-          "startDate": "2025-12-23",
-          "title": "Minister of the Economy, Digitalization, Entrepreneurship and Tourism"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "ambrozie-irineu-darau-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2024-12-21",
-          "title": "Member of the Senate of Romania"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2024-12-20",
-          "id": "ambrozie-irineu-darau-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2020-12-21",
-          "title": "Member of the Senate of Romania"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q104640794"
-        },
-        {
-          "label": "CIA World Leaders",
-          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/romania/"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Irineu_Dar%C4%83u"
-        }
-      ],
-      "summary": "Ambrozie-Irineu Darău (born 12 October 1986) is a Romanian politician serving as minister of economy since 2025. He has been a member of the Senate since 2020.",
-      "wikidataId": "Q104640794"
     },
     {
       "aliases": [],
@@ -2476,7 +2275,7 @@
           "id": "andras-istvan-demeter-p2",
           "ministry": "Ministry of Culture and National Identity",
           "portfolio": "culture",
-          "startDate": "2025-06-23",
+          "startDate": null,
           "title": "Minister of Culture and National Identity"
         }
       ],
@@ -2610,7 +2409,7 @@
           "id": "cseke-attila-p2",
           "ministry": "Ministry of Development, Public Works and Administration",
           "portfolio": null,
-          "startDate": "2024-12-23",
+          "startDate": null,
           "title": "Minister of Development, Public Works and Administration"
         },
         {
@@ -3157,7 +2956,7 @@
           "id": "ciprian-constantin-serban-p1",
           "ministry": "Ministry of Transport and Infrastructure",
           "portfolio": "transport",
-          "startDate": "2025-06-23",
+          "startDate": null,
           "title": "Minister of Transport and Infrastructure"
         },
         {
@@ -3612,6 +3411,41 @@
     },
     {
       "aliases": [
+        "Dănuț-Sebastian Neculăescu"
+      ],
+      "countryCode": "ROU",
+      "fullName": "Dan Neculăescu",
+      "id": "dan-neculaescu",
+      "party": "independent politician",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dan_Necul%C4%83escu_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "dan-neculaescu-p1",
+          "ministry": "Ministry of Foreign Affairs of Romania",
+          "portfolio": "foreign_affairs",
+          "startDate": "2026-10-01",
+          "title": "Minister of Foreign Affairs of Romania"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q130581225"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dan_Necul%C4%83escu"
+        }
+      ],
+      "summary": "Dănuț Sebastian Neculăescu is a Romanian career diplomat who has been serving as Minister of Foreign Affairs of Romania since 20 October 2026. He has previously served as the Permanent Representative of Romania to NATO from February 2022 until October 2026.",
+      "wikidataId": "Q130581225"
+    },
+    {
+      "aliases": [
         "Romanian diplomat"
       ],
       "countryCode": "ROU",
@@ -3781,6 +3615,71 @@
       "wikidataId": "Q3014068"
     },
     {
+      "aliases": [
+        "Cătălin Zamfir",
+        "Daniel-Cătălin Zamfir"
+      ],
+      "countryCode": "ROU",
+      "fullName": "Daniel Zamfir",
+      "id": "daniel-catalin-zamfir",
+      "party": "Social Democratic Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Daniel_Zamfir.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "daniel-catalin-zamfir-p1",
+          "ministry": "Ministry of the Economy, Digitalization, Entrepreneurship and Tourism",
+          "portfolio": "finance",
+          "startDate": "2026-10-20",
+          "title": "Minister of the Economy, Digitalization, Entrepreneurship and Tourism"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "daniel-catalin-zamfir-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2020-12-21",
+          "title": "Member of the Senate of Romania"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2020-12-21",
+          "id": "daniel-catalin-zamfir-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2016-12-20",
+          "title": "Member of the Senate of Romania"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2016-12-19",
+          "id": "daniel-catalin-zamfir-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2012-12-19",
+          "title": "Member of the Chamber of Deputies of Romania"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q18549337"
+        }
+      ],
+      "summary": "Romanian politician.",
+      "wikidataId": "Q18549337"
+    },
+    {
       "aliases": [],
       "countryCode": "ROU",
       "fullName": "Daniela Bartoș",
@@ -3935,7 +3834,7 @@
           "id": "diana-buzoianu-p1",
           "ministry": "Ministry of Environment, Water and Forests",
           "portfolio": "environment",
-          "startDate": "2025-06-23",
+          "startDate": null,
           "title": "Minister of Environment, Water and Forests"
         },
         {
@@ -3971,7 +3870,7 @@
           "url": "https://en.wikipedia.org/wiki/Diana_Buzoianu"
         }
       ],
-      "summary": "Diana Anda Buzoianu (born 16 May 1994) is a Romanian politician and lawyer who is serving as the Minister of Environment since 2025. A member of the Save Romania Union (USR), she represents Bucharest and is focused on environmental protection, digitalisation, and legislative transparency.",
+      "summary": "Diana Anda Buzoianu (born 16 May 1994) is a Romanian politician and lawyer who served as the Minister of Environment from 2025 to 2026. A member of the Save Romania Union (USR), she represents Bucharest and is focused on environmental protection, digitalisation, and legislative transparency.",
       "wikidataId": "Q104602986"
     },
     {
@@ -4063,7 +3962,7 @@
           "id": "dragos-pislaru-rou-p2",
           "ministry": "Ministry of Investments and European Projects",
           "portfolio": null,
-          "startDate": "2025-06-23",
+          "startDate": null,
           "title": "Minister of Investments and European Projects"
         },
         {
@@ -4163,7 +4062,7 @@
       "fullName": "Dumitru Alimănișteanu",
       "id": "dumitru-alimanisteanu",
       "party": "National Liberal Party",
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dumitru_Alim%C4%83ni%C8%99teanu.01.png?width=160",
       "positions": [
         {
           "categories": [
@@ -4183,7 +4082,7 @@
           "url": "https://www.wikidata.org/wiki/Q12727119"
         }
       ],
-      "summary": "Mining engineer, Romania.",
+      "summary": "Romanian politician.",
       "wikidataId": "Q12727119"
     },
     {
@@ -4524,6 +4423,75 @@
     },
     {
       "aliases": [
+        "Florin Petre Manole",
+        "Petre-Florin Manole"
+      ],
+      "countryCode": "ROU",
+      "fullName": "Florin Manole",
+      "id": "petre-florin-manole",
+      "party": "Social Democratic Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/30.05.2025_Petre-Florin_Manole.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "petre-florin-manole-p1",
+          "ministry": "Ministry of Labor, Family, Youth and Social Solidarity",
+          "portfolio": "labour",
+          "startDate": "2026-10-20",
+          "title": "Minister of Labor, Family, Youth and Social Solidarity"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "petre-florin-manole-p2",
+          "ministry": "Ministry of Labour, Family, Youth and Social Solidarity",
+          "portfolio": "labour",
+          "startDate": "2025-06-23",
+          "title": "Minister of Labour, Family, Youth and Social Solidarity"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "petre-florin-manole-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2023-12-04",
+          "title": "Member of the Chamber of Deputies of Romania"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2020-12-21",
+          "id": "petre-florin-manole-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2016-12-20",
+          "title": "Member of the Chamber of Deputies of Romania"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/romania/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Florin_Manole"
+        }
+      ],
+      "summary": "Petre-Florin Manole (born 6 October 1983) is a Romanian politician who has been nominated to serve as minister of labor. He has been a member of the Chamber of Deputies since 2023, having previously served from 2016 to 2020.",
+      "wikidataId": "Q28035160"
+    },
+    {
+      "aliases": [
         "Florin Marian Spătaru"
       ],
       "countryCode": "ROU",
@@ -4554,7 +4522,7 @@
           "url": "https://en.wikipedia.org/wiki/Florin_Sp%C4%83taru"
         }
       ],
-      "summary": "Florin Spătaru is a Romanian politician who held the position of Minister of Economy in the Government of Nicolae Ciucă, a member of the Social Democratic Party.",
+      "summary": "Florin Spătaru (born 22 December 1969, Galați, Romania) is a Romanian politician who held the position of Minister of Economy in the Government of Nicolae Ciucă, a member of the Social Democratic Party.",
       "wikidataId": "Q109700122"
     },
     {
@@ -4577,7 +4545,7 @@
           "id": "florin-ionut-barbu-rou-p1",
           "ministry": "Ministry of Agriculture and Rural Development",
           "portfolio": "agriculture",
-          "startDate": null,
+          "startDate": "2026-10-20",
           "title": "Minister of Agriculture and Rural Development"
         },
         {
@@ -5673,7 +5641,7 @@
       "fullName": "Ion Răducanu",
       "id": "ion-raducanu",
       "party": "National Peasants' Party",
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/IonRaducanu.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -5876,6 +5844,79 @@
       ],
       "summary": "Romanian economist.",
       "wikidataId": "Q40239417"
+    },
+    {
+      "aliases": [
+        "Ambrozie Darău",
+        "Ambrozie-Irineu Darău"
+      ],
+      "countryCode": "ROU",
+      "fullName": "Irineu Darău",
+      "id": "ambrozie-irineu-darau",
+      "party": "Save Romania Union",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Irineu.darau.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "ambrozie-irineu-darau-p1",
+          "ministry": "Ministry of Economy, Digitization, Entrepreneurship and Tourism",
+          "portfolio": "trade",
+          "startDate": null,
+          "title": "Minister of Economy, Digitization, Entrepreneurship and Tourism"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "ambrozie-irineu-darau-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2024-12-21",
+          "title": "Member of the Senate of Romania"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-10-20",
+          "id": "ambrozie-irineu-darau-p3",
+          "ministry": "Ministry of the Economy, Digitalization, Entrepreneurship and Tourism",
+          "portfolio": "finance",
+          "startDate": "2025-12-23",
+          "title": "Minister of the Economy, Digitalization, Entrepreneurship and Tourism"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2024-12-20",
+          "id": "ambrozie-irineu-darau-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2020-12-21",
+          "title": "Member of the Senate of Romania"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q104640794"
+        },
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/romania/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Irineu_Dar%C4%83u"
+        }
+      ],
+      "summary": "Ambrozie-Irineu Darău (born 12 October 1986) is a Romanian politician serving as minister of economy since 2025. He has been a member of the Senate since 2020.",
+      "wikidataId": "Q104640794"
     },
     {
       "aliases": [
@@ -6698,7 +6739,7 @@
           "id": "mihai-dimian-p1",
           "ministry": "Ministry of Education",
           "portfolio": "education",
-          "startDate": "2026-03-03",
+          "startDate": null,
           "title": "Minister of Education"
         }
       ],
@@ -6708,7 +6749,7 @@
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/romania/"
         }
       ],
-      "summary": "Professor, Romania.",
+      "summary": "",
       "wikidataId": "Q138568345"
     },
     {
@@ -7410,30 +7451,30 @@
           "id": "oana-toiu-p1",
           "ministry": "Ministry of Foreign Affairs",
           "portfolio": "foreign_affairs",
-          "startDate": "2025-06-23",
+          "startDate": null,
           "title": "Minister of Foreign Affairs"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "oana-toiu-p2",
-          "ministry": "Ministry of Foreign Affairs of Romania",
-          "portfolio": "foreign_affairs",
-          "startDate": "2025-06-23",
-          "title": "Minister of Foreign Affairs of Romania"
         },
         {
           "categories": [
             "legislator"
           ],
           "endDate": null,
-          "id": "oana-toiu-p3",
+          "id": "oana-toiu-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "2020-12-21",
           "title": "Member of the Chamber of Deputies of Romania"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-10-20",
+          "id": "oana-toiu-p3",
+          "ministry": "Ministry of Foreign Affairs of Romania",
+          "portfolio": "foreign_affairs",
+          "startDate": "2025-06-23",
+          "title": "Minister of Foreign Affairs of Romania"
         }
       ],
       "sources": [
@@ -7921,74 +7962,6 @@
       "wikidataId": "Q64483355"
     },
     {
-      "aliases": [
-        "Florin Petre Manole"
-      ],
-      "countryCode": "ROU",
-      "fullName": "Petre-Florin Manole",
-      "id": "petre-florin-manole",
-      "party": "Social Democratic Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/30.05.2025_Petre-Florin_Manole.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "petre-florin-manole-p1",
-          "ministry": "Ministry of Labor, Family, Youth and Social Solidarity",
-          "portfolio": "labour",
-          "startDate": "2025-06-23",
-          "title": "Minister of Labor, Family, Youth and Social Solidarity"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "petre-florin-manole-p2",
-          "ministry": "Ministry of Labour, Family, Youth and Social Solidarity",
-          "portfolio": "labour",
-          "startDate": "2025-06-23",
-          "title": "Minister of Labour, Family, Youth and Social Solidarity"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "petre-florin-manole-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2023-12-04",
-          "title": "Member of the Chamber of Deputies of Romania"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2020-12-21",
-          "id": "petre-florin-manole-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2016-12-20",
-          "title": "Member of the Chamber of Deputies of Romania"
-        }
-      ],
-      "sources": [
-        {
-          "label": "CIA World Leaders",
-          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/romania/"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Florin_Manole"
-        }
-      ],
-      "summary": "Petre-Florin Manole (born 6 October 1983) is a Romanian politician who has been nominated to serve as minister of labor. He has been a member of the Chamber of Deputies since 2023, having previously served from 2016 to 2020.",
-      "wikidataId": "Q28035160"
-    },
-    {
       "aliases": [],
       "countryCode": "ROU",
       "fullName": "Petru Sorin Bușe",
@@ -8023,7 +7996,7 @@
       "fullName": "Radu Marinescu",
       "id": "radu-marinescu",
       "party": "Social Democratic Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Radu_Marinescu_Bolojan_cabinet_(cropped).jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Radu_Marinescu_Ministru%2C_Ministerul_Justi%C8%9Biei_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -8089,6 +8062,101 @@
       ],
       "summary": "Researcher ORCID ID = 0000-0002-4698-7192.",
       "wikidataId": "Q59857737"
+    },
+    {
+      "aliases": [
+        "Dinel Miruță",
+        "Radu-Dinel Miruță"
+      ],
+      "countryCode": "ROU",
+      "fullName": "Radu Miruță",
+      "id": "radu-miruta",
+      "party": "Save Romania Union",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ambassador_Nirenberg_meeting_with_Minister_of_National_Defence_Radu_Miruta_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "radu-miruta-p1",
+          "ministry": "Ministry of National Defense",
+          "portfolio": "defence",
+          "startDate": null,
+          "title": "Minister of National Defense"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "radu-miruta-p2",
+          "ministry": "Ministry of Transport and Infrastructure",
+          "portfolio": "transport",
+          "startDate": "2026-04-27",
+          "title": "Minister of Transport and Infrastructure"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "radu-miruta-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2020-12-21",
+          "title": "Member of the Chamber of Deputies of Romania"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2026-10-20",
+          "id": "radu-miruta-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2025-12-23",
+          "title": "Deputy Prime-Minister of Romania"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-10-20",
+          "id": "radu-miruta-p5",
+          "ministry": "Ministry of National Defence",
+          "portfolio": "defence",
+          "startDate": "2025-11-28",
+          "title": "Minister of National Defence"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2025-12-23",
+          "id": "radu-miruta-p6",
+          "ministry": "Ministry of the Economy, Digitalization, Entrepreneurship and Tourism",
+          "portfolio": "finance",
+          "startDate": "2025-06-23",
+          "title": "Minister of the Economy, Digitalization, Entrepreneurship and Tourism"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q104537509"
+        },
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/romania/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Radu_Miru%C8%9B%C4%83"
+        }
+      ],
+      "summary": "Radu Dinel Miruță (born 8 April 1985) is a Romanian politician and engineer, who served as Minister of National Defence in the previous government of Romania from 28 November 2025 to 20 October 2026, first serving as interim Minister of National Defence between 28 November and 23 December 2025. Previously, he served as Minister of Economy, Digitalisation, Entrepreneurship and Tourism between 23 June and 23 December 2025.",
+      "wikidataId": "Q104537509"
     },
     {
       "aliases": [],
@@ -8643,6 +8711,97 @@
       ],
       "summary": "Romanian politician.",
       "wikidataId": "Q12744288"
+    },
+    {
+      "aliases": [
+        "Radu Oprea",
+        "Ștefan-Radu Oprea"
+      ],
+      "countryCode": "ROU",
+      "fullName": "Ștefan Oprea",
+      "id": "stefan-radu-oprea",
+      "party": "Social Democratic Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%C8%98tefan-Radu_Oprea_(7_July_2023)_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "stefan-radu-oprea-p1",
+          "ministry": "Ministry of National Defence",
+          "portfolio": "defence",
+          "startDate": "2026-10-20",
+          "title": "Minister of National Defence"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "stefan-radu-oprea-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2020-12-21",
+          "title": "Member of the Senate of Romania"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2024-12-01",
+          "id": "stefan-radu-oprea-p3",
+          "ministry": "Ministry of the Economy, Digitalization, Entrepreneurship and Tourism",
+          "portfolio": "finance",
+          "startDate": "2023-06-15",
+          "title": "Minister of the Economy, Digitalization, Entrepreneurship and Tourism"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2020-12-21",
+          "id": "stefan-radu-oprea-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2016-01-01",
+          "title": "Member of the Senate of Romania"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2019-11-04",
+          "id": "stefan-radu-oprea-p5",
+          "ministry": "Ministry of Businesses, Trade and Entrepreneurship",
+          "portfolio": "trade",
+          "startDate": "2018-01-29",
+          "title": "Minister for Businesses, Trade and Entrepreneurship"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2016-01-01",
+          "id": "stefan-radu-oprea-p6",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2012-12-19",
+          "title": "Member of the Senate of Romania"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q21747037"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/%C8%98tefan-Radu_Oprea"
+        }
+      ],
+      "summary": "Ștefan-Radu Oprea (born 14 June 1970) is a Romanian politician of the Social Democratic Party. Since 2023, he has served as minister of economy, entrepreneurship and tourism.",
+      "wikidataId": "Q21747037"
     },
     {
       "aliases": [],
@@ -9649,74 +9808,6 @@
       "wikidataId": "Q1214601"
     },
     {
-      "aliases": [
-        "Anca Dana Paliu Dragu"
-      ],
-      "countryCode": "ROU",
-      "fullName": "Anca Dragu",
-      "id": "anca-dragu",
-      "party": "Save Romania Union",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anca-paliu-dragu.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "central_banker"
-          ],
-          "endDate": null,
-          "id": "anca-dragu-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2023-12-22",
-          "title": "Governor of the National Bank of Moldova"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2023-12-29",
-          "id": "anca-dragu-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2020-12-21",
-          "title": "Member of the Senate of Romania"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2021-11-23",
-          "id": "anca-dragu-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2020-12-21",
-          "title": "President of the Senate of Romania"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2017-01-04",
-          "id": "anca-dragu-p4",
-          "ministry": "Ministry of Finance",
-          "portfolio": "finance",
-          "startDate": "2015-11-17",
-          "title": "Minister of Finance"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q21510540"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Anca_Dragu"
-        }
-      ],
-      "summary": "Anca Dana Paliu Dragu (born 3 May 1972) is a Romanian economist and politician. She was Minister of Public Finance of Romania, as well as President of the Senate of Romania from 21 December 2020 to 23 November 2021.",
-      "wikidataId": "Q21510540"
-    },
-    {
       "aliases": [],
       "countryCode": "ROU",
       "fullName": "Constantin Ion Parhon",
@@ -10649,7 +10740,7 @@
           "url": "https://www.wikidata.org/wiki/Q12730820"
         }
       ],
-      "summary": "Civil servant, Romania.",
+      "summary": "",
       "wikidataId": "Q12730820"
     },
     {
@@ -11889,6 +11980,76 @@
       ],
       "summary": "Ana Birchall is a Romanian lawyer and politician. Since 2012, Birchall has served as a deputy for Vaslui County representing the Social Democratic Party.",
       "wikidataId": "Q12720574"
+    },
+    {
+      "aliases": [
+        "Anca Dana Paliu Dragu",
+        "Anca-Dana Dragu"
+      ],
+      "countryCode": "ROU",
+      "fullName": "Anca Dragu",
+      "id": "anca-dragu",
+      "party": "Save Romania Union",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anca-paliu-dragu.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2023-12-29",
+          "id": "anca-dragu-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2020-12-21",
+          "title": "Member of the Senate of Romania"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2021-11-23",
+          "id": "anca-dragu-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2020-12-21",
+          "title": "President of the Senate of Romania"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2017-01-04",
+          "id": "anca-dragu-p3",
+          "ministry": "Ministry of Finance",
+          "portfolio": "finance",
+          "startDate": "2015-11-17",
+          "title": "Minister of Finance"
+        },
+        {
+          "categories": [
+            "central_banker"
+          ],
+          "countryCode": "MDA",
+          "endDate": null,
+          "id": "anca-dragu-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2023-12-22",
+          "title": "Governor of the National Bank of Moldova"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q21510540"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Anca_Dragu"
+        }
+      ],
+      "summary": "Anca Dana Paliu Dragu (born 3 May 1972) is a Romanian economist and politician. She was Minister of Public Finance of Romania, as well as President of the Senate of Romania from 21 December 2020 to 23 November 2021.",
+      "wikidataId": "Q21510540"
     },
     {
       "aliases": [
@@ -15538,7 +15699,7 @@
           "url": "https://en.wikipedia.org/wiki/Florin_C%C3%AE%C8%9Bu"
         }
       ],
-      "summary": "Florin Vasile Cîțu (born 1 April 1972) is a Romanian politician who served as Prime Minister of Romania from December 2020 to November 2021 (acting/ad interim between October and November 2021). Sometimes labeled as Romania's first libertarian Prime Minister, he was also the leader of the National Liberal Party (PNL) between September 2021 and April 2022.",
+      "summary": "Florin Vasile Cîțu (born 1 April 1972) is a Romanian politician who served as Prime Minister of Romania from December 2020 to November 2021 (acting/ad interim between October and November 2021). Sometimes labeled as Romania's first right-libertarian Prime Minister, he was also the leader of the National Liberal Party (PNL) between September 2021 and April 2022.",
       "wikidataId": "Q28035183"
     },
     {
@@ -15606,7 +15767,7 @@
           "url": "https://en.wikipedia.org/wiki/Florin_Iordache"
         }
       ],
-      "summary": "Florin Iordache is a Romanian Social Democratic Party (PSD) politician who served as Minister of Justice in the Grindeanu Cabinet from 4 January 2017 to 9 February 2017. He also served as President of the Chamber of Deputies of Romania between 13 June 2016 and 21 December 2016.",
+      "summary": "Florin Iordache is a Romanian politician. A member of the Social Democratic Party, he served as Minister of Justice from 4 January to 9 February 2017, resigning due to pressure from the 2017–2019 Romanian protests.",
       "wikidataId": "Q12728424"
     },
     {
@@ -15836,7 +15997,7 @@
           "url": "https://en.wikipedia.org/wiki/Gabriel_Oprea"
         }
       ],
-      "summary": "Gabriel Oprea is a Romanian politician and a general in the army reserves. The former president of the National Union for the Progress of Romania (UNPR) and a former member of the Social Democratic Party (PSD) who is now an independent, he was a member of the Romanian Chamber of Deputies for Ilfov County from 2004 to 2012 and was a Senator for Bucharest from 2012 to 2016.",
+      "summary": "Gabriel Oprea (born 1 January 1961) is a Romanian politician and a general in the army reserves. The former president of the National Union for the Progress of Romania (UNPR) and a former member of the Social Democratic Party (PSD) who is now an independent, he was a member of the Romanian Chamber of Deputies for Ilfov County from 2004 to 2012 and was a Senator for Bucharest from 2012 to 2016.",
       "wikidataId": "Q3093904"
     },
     {
@@ -16384,7 +16545,7 @@
       "countryCode": "ROU",
       "fullName": "Grațiela Gavrilescu",
       "id": "gratiela-gavrilescu",
-      "party": null,
+      "party": "Humanist Power Party",
       "photoUrl": null,
       "positions": [
         {
@@ -16704,6 +16865,119 @@
       ],
       "summary": "Hunor Kelemen (born 18 October 1967) is a Romanian politician and Hungarian-language writer. The current president of the Democratic Alliance of Hungarians in Romania (UDMR), he has been a member of the Romanian Chamber of Deputies since 2000, and was nominated as his party's candidate for the 2009, 2014, 2019 and 2024 presidential elections.",
       "wikidataId": "Q923357"
+    },
+    {
+      "aliases": [
+        "Ilie Gavril Bolojan",
+        "Ilie-Gavril Bolojan"
+      ],
+      "countryCode": "ROU",
+      "fullName": "Ilie Bolojan",
+      "id": "ilie-bolojan",
+      "party": "National Liberal Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ilie_Bolojan_(16_April_2026)_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "ilie-bolojan-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2024-12-21",
+          "title": "Member of the Senate of Romania"
+        },
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "2026-10-20",
+          "id": "ilie-bolojan-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2025-06-23",
+          "title": "Prime Minister of Romania"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2025-06-23",
+          "id": "ilie-bolojan-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2024-12-23",
+          "title": "President of the Senate of Romania"
+        },
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "endDate": "2025-05-26",
+          "id": "ilie-bolojan-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2025-02-12",
+          "title": "Head of state"
+        },
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "endDate": "2025-05-26",
+          "id": "ilie-bolojan-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2025-02-12",
+          "title": "President of Romania"
+        },
+        {
+          "categories": [
+            "local_leader"
+          ],
+          "endDate": "2020-01-01",
+          "id": "ilie-bolojan-p6",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2008-01-01",
+          "title": "Mayor of Oradea"
+        },
+        {
+          "categories": [
+            "local_leader"
+          ],
+          "endDate": "2012-01-01",
+          "id": "ilie-bolojan-p7",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2008-01-01",
+          "title": "Mayor of Oradea"
+        },
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": "2007-01-01",
+          "id": "ilie-bolojan-p8",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2005-01-01",
+          "title": "Prefect of Bihor county"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q18538164"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ilie_Bolojan"
+        }
+      ],
+      "summary": "Ilie Gavril Bolojan (born 17 March 1969) is a Romanian politician who served as Prime Minister of Romania from 2025 to 2026. Previously, he served as the acting president of Romania in 2025, in his capacity as President of the Senate from 2024 to 2025.",
+      "wikidataId": "Q18538164"
     },
     {
       "aliases": [
@@ -18458,7 +18732,7 @@
       "countryCode": "ROU",
       "fullName": "Maria Grapini",
       "id": "maria-grapini",
-      "party": null,
+      "party": "Humanist Power Party",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Maria_Grapini.jpg?width=160",
       "positions": [
         {
@@ -18499,10 +18773,10 @@
     },
     {
       "aliases": [
-        "Marius Dunca"
+        "Marius-Alexandru Dunca"
       ],
       "countryCode": "ROU",
-      "fullName": "Marius-Alexandru Dunca",
+      "fullName": "Marius Dunca",
       "id": "marius-alexandru-dunca",
       "party": "Social Democratic Party",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Marius-Alexandru_Dunca.jpg?width=160",
@@ -18812,7 +19086,7 @@
           "url": "https://en.wikipedia.org/wiki/Mihai_Fifor"
         }
       ],
-      "summary": "Mihai-Viorel Fifor is a Romanian politician. Born in Turnu Severin, he attended school in his native city, entering the University of Craiova in 1989.",
+      "summary": "Mihai-Viorel Fifor (born 10 May 1970) is a Romanian politician. Born in Turnu Severin, he attended school in his native city, entering the University of Craiova in 1989.",
       "wikidataId": "Q30349022"
     },
     {
@@ -19060,7 +19334,7 @@
       "countryCode": "ROU",
       "fullName": "Mihail Golu",
       "id": "mihail-golu",
-      "party": null,
+      "party": "Party of Social Democracy in Romania",
       "photoUrl": null,
       "positions": [
         {
@@ -19845,10 +20119,10 @@
     },
     {
       "aliases": [
-        "Natalia Intotero"
+        "Natalia-Elena Intotero"
       ],
       "countryCode": "ROU",
-      "fullName": "Natalia-Elena Intotero",
+      "fullName": "Natalia Intotero",
       "id": "natalia-elena-intotero",
       "party": "Social Democratic Party",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Natalia-Elena_Intotero_7APr2025_(cropped).jpg?width=160",
@@ -22119,7 +22393,7 @@
           "url": "https://en.wikipedia.org/wiki/Sorin_C%C3%AEmpeanu"
         }
       ],
-      "summary": "Sorin Mihai Cîmpeanu (Romanian pronunciation: [soˈrin miˈhaj kɨmˈpe̯anu]) is a Romanian politician who served as Minister of Education in Ciucă Cabinet. He had previously held the same position in Ponta IV and Cîțu cabinets, and, between 5 and 17 November 2015, acted as Prime Minister of Romania, after President Klaus Iohannis accepted Prime Minister Ponta's resignation.",
+      "summary": "Sorin Mihai Cîmpeanu (born 18 April 1968) is a Romanian politician who served as Minister of Education in Ciucă Cabinet. He had previously held the same position in Ponta IV and Cîțu cabinets, and, between 5 and 17 November 2015, acted as Prime Minister of Romania, after President Klaus Iohannis accepted Prime Minister Ponta's resignation.",
       "wikidataId": "Q21095867"
     },
     {
@@ -22245,86 +22519,6 @@
       ],
       "summary": "Sorin Mihai Grindeanu (born 5 December 1973) is a Romanian politician who has served as President of the Chamber of Deputies since 24 June 2025 previously holding the office ad interim in November 2021. Grindeanu is president of the Social Democratic Party (PSD) since 7 November 2025, after previously holding the position in acting capacity from May to November 2025.",
       "wikidataId": "Q19003460"
-    },
-    {
-      "aliases": [
-        "Radu Oprea",
-        "Ștefan Oprea"
-      ],
-      "countryCode": "ROU",
-      "fullName": "Ștefan-Radu Oprea",
-      "id": "stefan-radu-oprea",
-      "party": "Social Democratic Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%C8%98tefan-Radu_Oprea_(7_July_2023)_(cropped).jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "stefan-radu-oprea-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2020-12-21",
-          "title": "Member of the Senate of Romania"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2024-12-23",
-          "id": "stefan-radu-oprea-p2",
-          "ministry": "Ministry of the Economy, Digitalization, Entrepreneurship and Tourism",
-          "portfolio": "finance",
-          "startDate": "2023-06-15",
-          "title": "Minister of the Economy, Digitalization, Entrepreneurship and Tourism"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2020-12-21",
-          "id": "stefan-radu-oprea-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2016-01-01",
-          "title": "Member of the Senate of Romania"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2019-11-04",
-          "id": "stefan-radu-oprea-p4",
-          "ministry": "Ministry of Businesses, Trade and Entrepreneurship",
-          "portfolio": "trade",
-          "startDate": "2018-01-29",
-          "title": "Minister for Businesses, Trade and Entrepreneurship"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2016-01-01",
-          "id": "stefan-radu-oprea-p5",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2012-12-19",
-          "title": "Member of the Senate of Romania"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q21747037"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/%C8%98tefan-Radu_Oprea"
-        }
-      ],
-      "summary": "Ștefan-Radu Oprea (born 14 June 1970) is a Romanian politician of the Social Democratic Party. Since 2023, he has served as minister of economy, entrepreneurship and tourism.",
-      "wikidataId": "Q21747037"
     },
     {
       "aliases": [
@@ -22492,7 +22686,7 @@
       "countryCode": "ROU",
       "fullName": "Teodor Meleșcanu",
       "id": "teodor-melescanu",
-      "party": null,
+      "party": "Humanist Power Party",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Teodor_Mele%C8%99canu_in_2017.jpg?width=160",
       "positions": [
         {
@@ -23314,7 +23508,7 @@
           "url": "https://en.wikipedia.org/wiki/Vasile_Blaga"
         }
       ],
-      "summary": "Vasile Blaga is a Romanian centre-right politician who is currently serving as a Senator of Romania since 2024, representing Timiș County. He previously held the same position from 1996 to 2000 (representing Bihor County) and again from 2004 to 2016 (representing Bucharest).",
+      "summary": "Vasile Blaga (born 26 July 1956) is a Romanian centre-right politician who is currently serving as a Senator of Romania since 2024, representing Timiș County. He previously held the same position from 1996 to 2000 (representing Bihor County) and again from 2004 to 2016 (representing Bucharest).",
       "wikidataId": "Q728720"
     },
     {
@@ -23752,7 +23946,7 @@
           "url": "https://en.wikipedia.org/wiki/Victor_Ponta"
         }
       ],
-      "summary": "Victor Viorel Ponta is a Romanian politician and jurist who served as Prime Minister of Romania from 2012 to 2015. He was president of the Social Democratic Party (PSD) from 2010 to 2015, and joint leader (2012–2014) of the then-governing Social Liberal Union (USL), an alliance with the National Liberal Party (PNL).",
+      "summary": "Victor Viorel Ponta (born 20 September 1972) is a Romanian politician and jurist who served as Prime Minister of Romania from 2012 to 2015. He was president of the Social Democratic Party (PSD) from 2010 to 2015, and joint leader (2012–2014) of the then-governing Social Liberal Union (USL), an alliance with the National Liberal Party (PNL).",
       "wikidataId": "Q57692"
     },
     {
@@ -23803,7 +23997,8 @@
     },
     {
       "aliases": [
-        "Victoria Violeta Alexandru"
+        "Victoria Violeta Alexandru",
+        "Victoria-Violeta Alexandru"
       ],
       "countryCode": "ROU",
       "fullName": "Violeta Alexandru",
@@ -23852,7 +24047,7 @@
           "id": "violeta-alexandru-p4",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2020-12-21",
+          "startDate": "2024-12-21",
           "title": "Member of the Senate of Romania",
           "undated": true
         }
@@ -24354,7 +24549,7 @@
       "countryCode": "ROU",
       "fullName": "Petre Ninosu",
       "id": "petre-ninosu",
-      "party": null,
+      "party": "Party of Social Democracy in Romania",
       "photoUrl": null,
       "positions": [
         {
@@ -28234,6 +28429,34 @@
         }
       ],
       "startDate": "2007-07-13",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "year",
+      "destination": {
+        "city": "Pyongyang",
+        "coordinates": [
+          125.7475,
+          39.016666666
+        ],
+        "countryCode": "PRK",
+        "precision": "country",
+        "region": "Asia"
+      },
+      "endDate": "1958-12-31",
+      "engagements": [],
+      "eventName": null,
+      "id": "chivu-stoica--1958-01-01--PRK",
+      "officialId": "chivu-stoica",
+      "purpose": "Visit to North Korea",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/North_Korea%E2%80%93Romania_relations"
+        }
+      ],
+      "startDate": "1958-01-01",
       "statusHint": null,
       "type": "other"
     },
@@ -35434,6 +35657,34 @@
       "type": "official_visit"
     },
     {
+      "datePrecision": "year",
+      "destination": {
+        "city": "Pyongyang",
+        "coordinates": [
+          125.7475,
+          39.016666666
+        ],
+        "countryCode": "PRK",
+        "precision": "country",
+        "region": "Asia"
+      },
+      "endDate": "1971-12-31",
+      "engagements": [],
+      "eventName": null,
+      "id": "nicolae-ceausescu--1971-01-01--PRK",
+      "officialId": "nicolae-ceausescu",
+      "purpose": "Visit to North Korea",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/North_Korea%E2%80%93Romania_relations"
+        }
+      ],
+      "startDate": "1971-01-01",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
       "datePrecision": "day",
       "destination": {
         "city": "Tehran",
@@ -36699,8 +36950,8 @@
       "destination": {
         "city": "Odesa",
         "coordinates": [
-          30.73262,
-          46.47747
+          30.7325,
+          46.484166666
         ],
         "countryCode": "UKR",
         "region": "Europe"
@@ -37421,12 +37672,13 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Ivano-Frankivsk",
+        "city": "Kyiv",
         "coordinates": [
-          24.710555555,
-          48.922777777
+          30.5234,
+          50.4501
         ],
         "countryCode": "UKR",
+        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2026-09-18",
@@ -37475,110 +37727,30 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Budapest",
+        "city": "Brussels",
         "coordinates": [
-          19.040833333,
-          47.498333333
+          4.351666666,
+          50.846666666
         ],
-        "countryCode": "HUN",
+        "countryCode": "BEL",
+        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2026-10-23",
+      "endDate": "2026-10-16",
       "engagements": [],
       "eventName": null,
-      "id": "nicusor-dan--2026-10-22--HUN",
+      "id": "nicusor-dan--2026-10-15--BEL",
       "officialId": "nicusor-dan",
-      "purpose": "Dan is plan to attend the 70th Anniversary Commemoration Ceremony Hungarian Revolution of 1956.",
+      "purpose": "Dan attended the European Council.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Nicu%C8%99or_Dan"
         }
       ],
-      "startDate": "2026-10-22",
-      "statusHint": "planned",
+      "startDate": "2026-10-15",
+      "statusHint": null,
       "type": "other"
-    },
-    {
-      "datePrecision": "month",
-      "destination": {
-        "city": "Antalya",
-        "coordinates": [
-          30.69556,
-          36.90812
-        ],
-        "countryCode": "TUR",
-        "region": "Asia"
-      },
-      "endDate": "2026-11-30",
-      "engagements": [],
-      "eventName": null,
-      "id": "nicusor-dan--2026-11-01--TUR",
-      "officialId": "nicusor-dan",
-      "purpose": "Dan is scheduled to attend the 2026 United Nations Climate Change Conference.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Nicu%C8%99or_Dan"
-        }
-      ],
-      "startDate": "2026-11-01",
-      "statusHint": "planned",
-      "type": "conference"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
-        "city": "Dublin",
-        "coordinates": [
-          -6.260277777,
-          53.349722222
-        ],
-        "countryCode": "IRL",
-        "region": "Europe"
-      },
-      "endDate": "2026-11-12",
-      "engagements": [],
-      "eventName": null,
-      "id": "nicusor-dan--2026-11-12--IRL",
-      "officialId": "nicusor-dan",
-      "purpose": "Dan is plan to attend the 9th European Political Community Summit.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Nicu%C8%99or_Dan"
-        }
-      ],
-      "startDate": "2026-11-12",
-      "statusHint": "planned",
-      "type": "summit"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
-        "city": "Phnom Penh",
-        "coordinates": [
-          104.921027777,
-          11.569583333
-        ],
-        "countryCode": "KHM",
-        "region": "Asia"
-      },
-      "endDate": "2026-11-16",
-      "engagements": [],
-      "eventName": null,
-      "id": "nicusor-dan--2026-11-15--KHM",
-      "officialId": "nicusor-dan",
-      "purpose": "Dan is scheduled to attend the 20th Organisation internationale de la Francophonie summit.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Nicu%C8%99or_Dan"
-        }
-      ],
-      "startDate": "2026-11-15",
-      "statusHint": "planned",
-      "type": "summit"
     },
     {
       "datePrecision": "year",
@@ -37604,6 +37776,114 @@
         }
       ],
       "startDate": "2027-01-01",
+      "statusHint": "planned",
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Budapest",
+        "coordinates": [
+          19.040833333,
+          47.498333333
+        ],
+        "countryCode": "HUN",
+        "region": "Europe"
+      },
+      "endDate": "2027-10-23",
+      "engagements": [],
+      "eventName": null,
+      "id": "nicusor-dan--2027-10-22--HUN",
+      "officialId": "nicusor-dan",
+      "purpose": "Dan is plan to attend the 70th Anniversary Commemoration Ceremony Hungarian Revolution of 1956.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Nicu%C8%99or_Dan"
+        }
+      ],
+      "startDate": "2027-10-22",
+      "statusHint": "planned",
+      "type": "other"
+    },
+    {
+      "datePrecision": "month",
+      "destination": {
+        "city": "Antalya",
+        "coordinates": [
+          30.69556,
+          36.90812
+        ],
+        "countryCode": "TUR",
+        "region": "Asia"
+      },
+      "endDate": "2027-11-30",
+      "engagements": [],
+      "eventName": null,
+      "id": "nicusor-dan--2027-11-01--TUR",
+      "officialId": "nicusor-dan",
+      "purpose": "Dan is scheduled to attend the 2026 United Nations Climate Change Conference.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Nicu%C8%99or_Dan"
+        }
+      ],
+      "startDate": "2027-11-01",
+      "statusHint": "planned",
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Dublin",
+        "coordinates": [
+          -6.260277777,
+          53.349722222
+        ],
+        "countryCode": "IRL",
+        "region": "Europe"
+      },
+      "endDate": "2027-11-12",
+      "engagements": [],
+      "eventName": null,
+      "id": "nicusor-dan--2027-11-12--IRL",
+      "officialId": "nicusor-dan",
+      "purpose": "Dan is plan to attend the 9th European Political Community Summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Nicu%C8%99or_Dan"
+        }
+      ],
+      "startDate": "2027-11-12",
+      "statusHint": "planned",
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Phnom Penh",
+        "coordinates": [
+          104.921027777,
+          11.569583333
+        ],
+        "countryCode": "KHM",
+        "region": "Asia"
+      },
+      "endDate": "2027-11-16",
+      "engagements": [],
+      "eventName": null,
+      "id": "nicusor-dan--2027-11-15--KHM",
+      "officialId": "nicusor-dan",
+      "purpose": "Dan is scheduled to attend the 20th Organisation internationale de la Francophonie summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Nicu%C8%99or_Dan"
+        }
+      ],
+      "startDate": "2027-11-15",
       "statusHint": "planned",
       "type": "summit"
     },
@@ -41840,7 +42120,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://sv.wikipedia.org/wiki/Lista_%C3%B6ver_statsbes%C3%B6k_av_Carl_XVI_Gustaf_av_Sverige"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Carl_XVI_Gustaf"
         },
         {
           "label": "COLT dataset",

@@ -251,7 +251,7 @@
       "fullName": "H. C. Hansen",
       "id": "h-c-hansen",
       "party": "Social Democrats",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/H._C._Hansen_by_Elfelt_%26_Co.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/HC_Hansen.png?width=160",
       "positions": [
         {
           "categories": [
@@ -1417,7 +1417,9 @@
       "wikidataId": "Q12301637"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "A. F. Pedersen"
+      ],
       "countryCode": "DNK",
       "fullName": "Arne Fog Pedersen",
       "id": "arne-fog-pedersen",
@@ -2350,6 +2352,17 @@
           "portfolio": null,
           "startDate": "2015-06-28",
           "title": "Minister for Nordic Co-operation"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "1995-01-01",
+          "id": "carl-holst-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1993-01-01",
+          "title": "Leader of Venstres Ungdom"
         }
       ],
       "sources": [
@@ -2522,6 +2535,17 @@
           "portfolio": null,
           "startDate": "2014-02-03",
           "title": "Minister for Nordic Co-operation"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2015-06-28",
+          "id": "carsten-hansen-p2",
+          "ministry": "Ministry of Housing",
+          "portfolio": "social_affairs",
+          "startDate": "2011-10-03",
+          "title": "Minister of Housing"
         }
       ],
       "sources": [
@@ -3122,7 +3146,7 @@
           "url": "https://www.wikidata.org/wiki/Q126336814"
         }
       ],
-      "summary": "Jurist, Kingdom of Denmark.",
+      "summary": "",
       "wikidataId": "Q126336814"
     },
     {
@@ -4791,7 +4815,7 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2026-06-03",
           "id": "henrik-frandsen-p1",
           "ministry": null,
           "portfolio": null,
@@ -4809,7 +4833,7 @@
           "url": "https://en.wikipedia.org/wiki/Henrik_Frandsen"
         }
       ],
-      "summary": "Henrik Frandsen (born 8 February 1961) is a Danish politician serving as Member of the Folketing for the Moderates since the 2022 election. He was formerly mayor of Tønder Municipality.",
+      "summary": "Henrik Frandsen (born 8 February 1961) is a Danish politician serving as the Speaker of the Folketing since 2026 and Member of the Folketing for the Moderates since the 2022 election. He was formerly mayor of Tønder Municipality.",
       "wikidataId": "Q30091555"
     },
     {
@@ -4923,6 +4947,17 @@
           "portfolio": null,
           "startDate": "1970-07-14",
           "title": "Danish Minister of Agriculture"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "1951-01-01",
+          "id": "henry-christensen-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1948-01-01",
+          "title": "Leader of Venstres Ungdom"
         }
       ],
       "sources": [
@@ -5373,6 +5408,17 @@
           "portfolio": "culture",
           "startDate": "2022-12-15",
           "title": "Minister of Culture of Denmark"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "2011-01-01",
+          "id": "jakob-engel-schmidt-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2009-09-20",
+          "title": "Leader of Venstres Ungdom"
         }
       ],
       "sources": [
@@ -5669,8 +5715,19 @@
           "categories": [
             "minister"
           ],
-          "endDate": "2024-08-29",
+          "endDate": null,
           "id": "jeppe-bruus-christensen-p1",
+          "ministry": "Ministry of the Implementation of the Green Three-Partite Agreement",
+          "portfolio": null,
+          "startDate": "2024-08-29",
+          "title": "Minister of the Implementation of the Green Three-Partite Agreement"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2024-08-29",
+          "id": "jeppe-bruus-christensen-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "2022-02-04",
@@ -6764,6 +6821,41 @@
       "wikidataId": "Q447578"
     },
     {
+      "aliases": [
+        "Karina Lorentzen Dehnhardt"
+      ],
+      "countryCode": "DNK",
+      "fullName": "Karina Lorentzen",
+      "id": "karina-lorentzen",
+      "party": "Green Left",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Karina_Lorentzen_i_Sydjylland_DEC_2018_Foto_William_Vest-Lillesoe_CROP_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "karina-lorentzen-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-10-27",
+          "title": "Danish Minister of Transport"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q12321354"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Karina_Lorentzen"
+        }
+      ],
+      "summary": "Karina Lorentzen Dehnhardt (born 26 October 1973) is a Danish politician, who is a member of the Folketing for the Socialist People's Party. She was elected into parliament at the 2007 and 2011 general elections, lost her seat in 2015 and was again elected in 2019.",
+      "wikidataId": "Q12321354"
+    },
+    {
       "aliases": [],
       "countryCode": "DNK",
       "fullName": "Karl Hjortnæs",
@@ -6922,6 +7014,17 @@
           "portfolio": null,
           "startDate": "2015-06-28",
           "title": "Tax Minister of Denmark"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "2007-01-01",
+          "id": "karsten-lauritzen-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2005-01-01",
+          "title": "Leader of Venstres Ungdom"
         }
       ],
       "sources": [
@@ -7133,6 +7236,17 @@
           "portfolio": "home_affairs",
           "startDate": "1978-08-30",
           "title": "Minister of the Interior of Denmark"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "1962-01-01",
+          "id": "knud-enggaard-p7",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1959-01-01",
+          "title": "Leader of Venstres Ungdom"
         }
       ],
       "sources": [
@@ -7364,7 +7478,7 @@
           "url": "https://www.wikidata.org/wiki/Q5616424"
         }
       ],
-      "summary": "Farmer, Kingdom of Denmark.",
+      "summary": "",
       "wikidataId": "Q5616424"
     },
     {
@@ -7404,7 +7518,7 @@
           "url": "https://www.wikidata.org/wiki/Q5582254"
         }
       ],
-      "summary": "Farmer, Kingdom of Denmark.",
+      "summary": "",
       "wikidataId": "Q5582254"
     },
     {
@@ -7487,6 +7601,17 @@
           "portfolio": null,
           "startDate": "2004-08-02",
           "title": "Tax Minister of Denmark"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "1997-01-01",
+          "id": "kristian-jensen-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1995-01-01",
+          "title": "Leader of Venstres Ungdom"
         }
       ],
       "sources": [
@@ -7525,8 +7650,19 @@
           "categories": [
             "minister"
           ],
-          "endDate": "2026-06-03",
+          "endDate": null,
           "id": "lars-aagaard-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-11-30",
+          "title": "Tax Minister of Denmark"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-06-03",
+          "id": "lars-aagaard-p3",
           "ministry": "Ministry of Energy, Utilities and Climate",
           "portfolio": "energy",
           "startDate": "2022-12-15",
@@ -7763,6 +7899,17 @@
           "portfolio": null,
           "startDate": "1998-01-01",
           "title": "County mayor of Denmark"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "1989-01-01",
+          "id": "lars-l-kke-rasmussen-p9",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1986-01-01",
+          "title": "Leader of Venstres Ungdom"
         }
       ],
       "sources": [
@@ -8230,17 +8377,6 @@
           ],
           "endDate": null,
           "id": "magnus-heunicke-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2024-08-29",
-          "title": "Danish Minister for Gender Equality"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "magnus-heunicke-p2",
           "ministry": "Ministry of Education",
           "portfolio": "education",
           "startDate": null,
@@ -8251,7 +8387,29 @@
             "minister"
           ],
           "endDate": null,
+          "id": "magnus-heunicke-p2",
+          "ministry": "Ministry of Education",
+          "portfolio": "education",
+          "startDate": "2026-06-03",
+          "title": "Minister of Education"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-06-03",
           "id": "magnus-heunicke-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2024-08-29",
+          "title": "Danish Minister for Gender Equality"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-06-03",
+          "id": "magnus-heunicke-p4",
           "ministry": "Ministry of the Environment",
           "portfolio": "environment",
           "startDate": "2022-12-15",
@@ -8262,7 +8420,7 @@
             "minister"
           ],
           "endDate": "2022-12-15",
-          "id": "magnus-heunicke-p4",
+          "id": "magnus-heunicke-p5",
           "ministry": "Ministry of Health of Denmark",
           "portfolio": "health",
           "startDate": "2019-06-27",
@@ -8273,7 +8431,7 @@
             "minister"
           ],
           "endDate": "2021-01-21",
-          "id": "magnus-heunicke-p5",
+          "id": "magnus-heunicke-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": "2019-06-27",
@@ -8284,7 +8442,7 @@
             "minister"
           ],
           "endDate": "2015-06-28",
-          "id": "magnus-heunicke-p6",
+          "id": "magnus-heunicke-p7",
           "ministry": null,
           "portfolio": null,
           "startDate": "2014-02-03",
@@ -8314,7 +8472,7 @@
       "fullName": "Mai Mercado",
       "id": "mai-mercado",
       "party": "Conservative People's Party",
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mai_Mercado_by_Christian_Ursilva.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -8537,7 +8695,7 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2026-06-03",
           "id": "marie-bjerre-p1",
           "ministry": "Ministry of European Affairs",
           "portfolio": null,
@@ -9179,7 +9337,7 @@
           "url": "https://en.wikipedia.org/wiki/Mogens_Lykketoft"
         }
       ],
-      "summary": "Mogens Lykketoft is a Danish politician who served as Leader of the Social Democrats (Socialdemokraterne) from 2002 to 2005. He succeeded Poul Nyrup Rasmussen as party leader.",
+      "summary": "Axel Mogens Leif Lykketoft is a Danish politician who served as Leader of the Social Democrats (Socialdemokraterne) from 2002 to 2005. He succeeded Poul Nyrup Rasmussen as party leader.",
       "wikidataId": "Q1937560"
     },
     {
@@ -10018,7 +10176,7 @@
           "url": "https://www.wikidata.org/wiki/Q12194028"
         }
       ],
-      "summary": "Non-fiction writer, Kingdom of Denmark.",
+      "summary": "",
       "wikidataId": "Q12194028"
     },
     {
@@ -10288,6 +10446,17 @@
           "portfolio": null,
           "startDate": "2011-03-08",
           "title": "Tax Minister of Denmark"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "2001-01-01",
+          "id": "peter-christensen-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1999-01-01",
+          "title": "Leader of Venstres Ungdom"
         }
       ],
       "sources": [
@@ -10870,8 +11039,8 @@
       "countryCode": "DNK",
       "fullName": "Signe Munk",
       "id": "signe-munk",
-      "party": null,
-      "photoUrl": null,
+      "party": "Green Left",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Signe_Munk_by_Christian_Ursilva_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -10883,16 +11052,35 @@
           "portfolio": "transport",
           "startDate": null,
           "title": "Minister for Urban and Rural Affairs and Transport"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-10-27",
+          "id": "signe-munk-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-06-03",
+          "title": "Danish Minister of Transport"
         }
       ],
       "sources": [
         {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q57409691"
+        },
+        {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/denmark/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Signe_Munk"
         }
       ],
-      "summary": "",
-      "wikidataId": null
+      "summary": "Signe Munk (born 10 March 1990) is a Danish politician, who is a member of the Folketing for the Socialist People's Party. She was elected into parliament at the 2019 Danish general election.",
+      "wikidataId": "Q57409691"
     },
     {
       "aliases": [],
@@ -11088,7 +11276,7 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2026-06-03",
           "id": "sophie-h-storp-andersen-p1",
           "ministry": "Ministry of Housing",
           "portfolio": "social_affairs",
@@ -11099,7 +11287,7 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2026-06-03",
           "id": "sophie-h-storp-andersen-p2",
           "ministry": "Ministry of Social Affairs of Denmark",
           "portfolio": "social_affairs",
@@ -11238,7 +11426,7 @@
           "url": "https://en.wikipedia.org/wiki/S%C3%B8ren_Gade"
         }
       ],
-      "summary": "Søren Gade Jensen (born 27 January 1963) is a Danish politician who has been Speaker of the Folketing since November 2022, representing the Liberal party, Venstre. He was a Liberal member of the Folketing from 2001 to 2019 and again in 2022.",
+      "summary": "Søren Gade Jensen (born 27 January 1963) is a Danish politician who was Speaker of the Folketing from November 2022 to October 2026, representing the Liberal party, Venstre. He was a Liberal member of the Folketing from 2001 to 2019 and again in 2022.",
       "wikidataId": "Q1476255"
     },
     {
@@ -11497,6 +11685,37 @@
       "wikidataId": "Q3082121"
     },
     {
+      "aliases": [
+        "Svend Aage Pedersen Horn"
+      ],
+      "countryCode": "DNK",
+      "fullName": "Svend Horn",
+      "id": "svend-horn",
+      "party": "Social Democrats",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1968-02-02",
+          "id": "svend-horn-p1",
+          "ministry": "Ministry of Public Works",
+          "portfolio": null,
+          "startDate": "1966-11-28",
+          "title": "Minister of Public Works"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q5813822"
+        }
+      ],
+      "summary": "Danish politician (1906-1992).",
+      "wikidataId": "Q5813822"
+    },
+    {
       "aliases": [],
       "countryCode": "DNK",
       "fullName": "Svend Jakobsen",
@@ -11642,7 +11861,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Thor_Pedersen"
+          "url": "https://en.wikipedia.org/wiki/Thor_Pedersen_(politician)"
         }
       ],
       "summary": "Thor Pedersen (born 14 June 1945) is former member of Folketinget. He was representing the Liberal party, Venstre.",
@@ -11950,6 +12169,50 @@
     {
       "aliases": [],
       "countryCode": "DNK",
+      "fullName": "Torsten Schack Pedersen",
+      "id": "torsten-schack-pedersen",
+      "party": "Venstre",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Torsten_Schack_Pedersen_2025-06-06_(cropped)_(2).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-06-03",
+          "id": "torsten-schack-pedersen-p1",
+          "ministry": "Ministry of Societal Safety and Emergency Management",
+          "portfolio": null,
+          "startDate": "2024-08-29",
+          "title": "Minister of Societal Safety and Emergency Management"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "2003-01-01",
+          "id": "torsten-schack-pedersen-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2001-01-01",
+          "title": "Leader of Venstres Ungdom"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q7827256"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Torsten_Schack_Pedersen"
+        }
+      ],
+      "summary": "Torsten Schack Pedersen (born 26 June 1976) is a Danish politician, who was a member of the Folketing for the Venstre political party. He was elected into parliament at the 2005 Danish general election.",
+      "wikidataId": "Q7827256"
+    },
+    {
+      "aliases": [],
+      "countryCode": "DNK",
       "fullName": "Tove Fergo",
       "id": "tove-fergo",
       "party": "Venstre",
@@ -12113,138 +12376,6 @@
       ],
       "summary": "Trine Bramsen (born 26 March 1981) is a Danish politician of the Social Democrats, who has been a member of the Folketing since 2011. She served as minister of transport from February to December 2022 and minister of defence from 2019 until February 2022.",
       "wikidataId": "Q12339763"
-    },
-    {
-      "aliases": [],
-      "countryCode": "DNK",
-      "fullName": "Troels Lund Poulsen",
-      "id": "troels-lund-poulsen",
-      "party": "Venstre",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Troels_Lund_Poulsen_in_DR_Byen_by_Christain_Ursilva.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "troels-lund-poulsen-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2023-02-06",
-          "title": "Defence Minister of Denmark"
-        },
-        {
-          "categories": [
-            "party_leader"
-          ],
-          "endDate": null,
-          "id": "troels-lund-poulsen-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2023-11-18",
-          "title": "Chairman of Venstre"
-        },
-        {
-          "categories": [
-            "deputy_leader"
-          ],
-          "endDate": "2026-06-03",
-          "id": "troels-lund-poulsen-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2023-10-23",
-          "title": "Deputy Prime Minister of Denmark"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2023-11-23",
-          "id": "troels-lund-poulsen-p4",
-          "ministry": "Ministry of Economic Affairs",
-          "portfolio": "finance",
-          "startDate": "2023-10-23",
-          "title": "Minister for Economic Affairs"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2023-03-09",
-          "id": "troels-lund-poulsen-p5",
-          "ministry": "Ministry of Economic Affairs",
-          "portfolio": "finance",
-          "startDate": "2022-12-15",
-          "title": "Minister for Economic Affairs"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2019-06-27",
-          "id": "troels-lund-poulsen-p6",
-          "ministry": "Ministry of Employment",
-          "portfolio": "labour",
-          "startDate": "2016-11-28",
-          "title": "Minister for Employment"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2016-11-28",
-          "id": "troels-lund-poulsen-p7",
-          "ministry": "Ministry of Commerce of Denmark",
-          "portfolio": "trade",
-          "startDate": "2015-06-28",
-          "title": "Minister for Commerce of Denmark"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2011-10-03",
-          "id": "troels-lund-poulsen-p8",
-          "ministry": "Ministry of Education",
-          "portfolio": "education",
-          "startDate": "2011-03-08",
-          "title": "Minister of Education"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2011-03-08",
-          "id": "troels-lund-poulsen-p9",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2010-02-23",
-          "title": "Tax Minister of Denmark"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2010-02-23",
-          "id": "troels-lund-poulsen-p10",
-          "ministry": "Ministry of the Environment",
-          "portfolio": "environment",
-          "startDate": "2007-11-23",
-          "title": "Minister for the Environment"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q3080572"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Troels_Lund_Poulsen"
-        }
-      ],
-      "summary": "Troels Lund Poulsen (born 30 March 1976) is a Danish politician who has served as leader of Venstre since November 2023. He has been a member of the Folketing since 2001 and has held several ministerial offices in Danish governments.",
-      "wikidataId": "Q3080572"
     },
     {
       "aliases": [],
@@ -12448,7 +12579,7 @@
           "url": "https://en.wikipedia.org/wiki/Victor_Gram"
         }
       ],
-      "summary": "Victor Gram (30 January 1910 – 12 February 1969) was a Danish politician who was a member of the Social Democrats. He was the minister of defence between 1962 and 1968 and a long-term member of the Parliament (1943–1969).",
+      "summary": "Victor Gram (30 January 1910 – 12 February 1969) was a Danish politician who was a member of the Social Democrats (. He was the minister of defence between 1962 and 1968 and a long-term member of the Parliament (1943–1969).",
       "wikidataId": "Q5767592"
     },
     {
@@ -12707,6 +12838,35 @@
     {
       "aliases": [],
       "countryCode": "DNK",
+      "fullName": "Queen Mary of Denmark",
+      "id": "queen-mary-of-denmark",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2024-12-31",
+          "id": "queen-mary-of-denmark-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2024-01-01",
+          "title": "Official"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Brazil%E2%80%93Denmark_relations"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
+    },
+    {
+      "aliases": [],
+      "countryCode": "DNK",
       "fullName": "Anders Fogh Rasmussen",
       "id": "anders-fogh-rasmussen",
       "party": "Venstre",
@@ -12755,6 +12915,17 @@
           "portfolio": null,
           "startDate": "1987-09-10",
           "title": "Tax Minister of Denmark"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "1976-01-01",
+          "id": "anders-fogh-rasmussen-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1974-01-01",
+          "title": "Leader of Venstres Ungdom"
         }
       ],
       "sources": [
@@ -13135,6 +13306,149 @@
       ],
       "summary": "Poul Hartling (14 August 1914 – 30 April 2000) was a Danish politician and diplomat. He was leader of Venstre from 1965 to 1977, and served as Prime Minister of Denmark from 1973 to 1975.",
       "wikidataId": "Q348901"
+    },
+    {
+      "aliases": [],
+      "countryCode": "DNK",
+      "fullName": "Troels Lund Poulsen",
+      "id": "troels-lund-poulsen",
+      "party": "Venstre",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Troels_Lund_Poulsen_in_DR_Byen_by_Christain_Ursilva.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": null,
+          "id": "troels-lund-poulsen-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2023-11-18",
+          "title": "Chairman of Venstre"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-06-03",
+          "id": "troels-lund-poulsen-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2023-02-06",
+          "title": "Defence Minister of Denmark"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2026-06-03",
+          "id": "troels-lund-poulsen-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2023-10-23",
+          "title": "Deputy Prime Minister of Denmark"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2023-11-23",
+          "id": "troels-lund-poulsen-p4",
+          "ministry": "Ministry of Economic Affairs",
+          "portfolio": "finance",
+          "startDate": "2023-10-23",
+          "title": "Minister for Economic Affairs"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2023-03-09",
+          "id": "troels-lund-poulsen-p5",
+          "ministry": "Ministry of Economic Affairs",
+          "portfolio": "finance",
+          "startDate": "2022-12-15",
+          "title": "Minister for Economic Affairs"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2019-06-27",
+          "id": "troels-lund-poulsen-p6",
+          "ministry": "Ministry of Employment",
+          "portfolio": "labour",
+          "startDate": "2016-11-28",
+          "title": "Minister for Employment"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2016-11-28",
+          "id": "troels-lund-poulsen-p7",
+          "ministry": "Ministry of Commerce of Denmark",
+          "portfolio": "trade",
+          "startDate": "2015-06-28",
+          "title": "Minister for Commerce of Denmark"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2011-10-03",
+          "id": "troels-lund-poulsen-p8",
+          "ministry": "Ministry of Education",
+          "portfolio": "education",
+          "startDate": "2011-03-08",
+          "title": "Minister of Education"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2011-03-08",
+          "id": "troels-lund-poulsen-p9",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2010-02-23",
+          "title": "Tax Minister of Denmark"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2010-02-23",
+          "id": "troels-lund-poulsen-p10",
+          "ministry": "Ministry of the Environment",
+          "portfolio": "environment",
+          "startDate": "2007-11-23",
+          "title": "Minister for the Environment"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "1999-01-01",
+          "id": "troels-lund-poulsen-p11",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1997-01-01",
+          "title": "Leader of Venstres Ungdom"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q3080572"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Troels_Lund_Poulsen"
+        }
+      ],
+      "summary": "Troels Lund Poulsen (born 30 March 1976) is a Danish politician who has served as leader of Venstre since November 2023. He has been a member of the Folketing since 2001 and has held several ministerial offices in Danish governments.",
+      "wikidataId": "Q3080572"
     },
     {
       "aliases": [],
@@ -19579,8 +19893,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -20496,34 +20810,6 @@
       "id": "frederik-x-of-denmark--2026-01-01--AUS",
       "officialId": "frederik-x-of-denmark",
       "purpose": "Visit to Australia",
-      "sources": [
-        {
-          "label": "Danish Royal House",
-          "url": "https://www.kongehuset.dk/monarkiet-i-danmark/stats-og-officielle-besog"
-        }
-      ],
-      "startDate": "2026-01-01",
-      "statusHint": null,
-      "type": "state_visit"
-    },
-    {
-      "datePrecision": "year",
-      "destination": {
-        "city": "Brussels",
-        "coordinates": [
-          4.351666666,
-          50.846666666
-        ],
-        "countryCode": "BEL",
-        "precision": "country",
-        "region": "Europe"
-      },
-      "endDate": "2026-12-31",
-      "engagements": [],
-      "eventName": null,
-      "id": "frederik-x-of-denmark--2026-01-01--BEL",
-      "officialId": "frederik-x-of-denmark",
-      "purpose": "Visit to Belgium",
       "sources": [
         {
           "label": "Danish Royal House",
@@ -28591,8 +28877,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -28639,7 +28925,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://sv.wikipedia.org/wiki/Lista_%C3%B6ver_statsbes%C3%B6k_av_Carl_XVI_Gustaf_av_Sverige"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Carl_XVI_Gustaf"
         }
       ],
       "startDate": "1985-09-03",
@@ -32871,8 +33157,8 @@
       "destination": {
         "city": "Sharm El Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -32945,7 +33231,7 @@
       "eventName": null,
       "id": "mette-frederiksen--2023-01-30--UKR",
       "officialId": "mette-frederiksen",
-      "purpose": "Met with President Volodymyr Zelenskiy in the southern city of Mykolaiv",
+      "purpose": "Met with President Volodymyr Zelenskyy in the southern city of Mykolaiv",
       "sources": [
         {
           "label": "Wikipedia",
@@ -33967,12 +34253,13 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Lviv",
+        "city": "Kyiv",
         "coordinates": [
-          24.0315921,
-          49.841952
+          30.5234,
+          50.4501
         ],
         "countryCode": "UKR",
+        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2024-02-23",
@@ -34927,19 +35214,25 @@
       "destination": {
         "city": "Brussels",
         "coordinates": [
-          4.351666666,
+          4.3525,
           50.846666666
         ],
         "countryCode": "BEL",
         "region": "Europe"
       },
       "endDate": "2025-01-28",
-      "engagements": [],
+      "engagements": [
+        "The meeting took place during her European tour to seek support from Denmark’s allies amid US President Donald Trump’s statements regarding Greenland."
+      ],
       "eventName": null,
       "id": "mette-frederiksen--2025-01-28--BEL",
       "officialId": "mette-frederiksen",
-      "purpose": "Visit to Belgium",
+      "purpose": "She met with NATO Secretary General Mark Rutte at NATO Headquarters.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Mette_Frederiksen"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -34947,7 +35240,7 @@
       ],
       "startDate": "2025-01-28",
       "statusHint": null,
-      "type": "other"
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
@@ -34967,8 +35260,12 @@
       "eventName": null,
       "id": "mette-frederiksen--2025-01-28--DEU",
       "officialId": "mette-frederiksen",
-      "purpose": "Visit to Germany",
+      "purpose": "Met with German Chancellor Olaf Scholz to discuss European security, the protection of critical infrastructure in the Baltic Sea, the war i…",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Mette_Frederiksen"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -34976,7 +35273,7 @@
       ],
       "startDate": "2025-01-28",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
@@ -34996,8 +35293,12 @@
       "eventName": null,
       "id": "mette-frederiksen--2025-01-28--FRA",
       "officialId": "mette-frederiksen",
-      "purpose": "Visit to France",
+      "purpose": "She then travelled to Paris to meet French President Emmanuel Macron.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Mette_Frederiksen"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -35644,7 +35945,7 @@
       "endDate": "2025-08-28",
       "engagements": [
         "These discussions with the leaders from the region are a preparatory step for Polish president's upcoming visit to Washington, D.C., next week.",
-        "They also took part in a teleconference with Ukrainian president Volodymyr Zelensky."
+        "They also took part in a teleconference with Ukrainian president Volodymyr Zelenskyy."
       ],
       "eventName": null,
       "id": "mette-frederiksen--2025-08-28--POL",
@@ -36437,56 +36738,60 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Budapest",
+        "city": "Brussels",
         "coordinates": [
-          19.040833333,
-          47.498333333
+          4.351666666,
+          50.846666666
         ],
-        "countryCode": "HUN",
+        "countryCode": "BEL",
+        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2026-10-23",
+      "endDate": "2026-10-16",
       "engagements": [],
       "eventName": null,
-      "id": "mette-frederiksen--2026-10-22--HUN",
+      "id": "mette-frederiksen--2026-10-15--BEL",
       "officialId": "mette-frederiksen",
-      "purpose": "Frederiksen is plan to attend the 70th Anniversary Commemoration Ceremony Hungarian Revolution of 1956.",
+      "purpose": "Frederiksen attended the European Council.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Mette_Frederiksen"
         }
       ],
-      "startDate": "2026-10-22",
-      "statusHint": "planned",
+      "startDate": "2026-10-15",
+      "statusHint": null,
       "type": "other"
     },
     {
-      "datePrecision": "month",
+      "datePrecision": "day",
       "destination": {
-        "city": "Antalya",
+        "city": "Helsinki",
         "coordinates": [
-          30.69556,
-          36.90812
+          24.9375,
+          60.170833333
         ],
-        "countryCode": "TUR",
-        "region": "Asia"
+        "countryCode": "FIN",
+        "region": "Europe"
       },
-      "endDate": "2026-11-30",
-      "engagements": [],
+      "endDate": "2026-10-29",
+      "engagements": [
+        "Participated in Nordic prime ministers’ and heads of government meetings on the Helsinki Treaty, comprehensive security, protection of children and youth online, and related event…",
+        "On the margins, publicly criticised the uncoordinated phone call by Norwegian Prime Minister Jonas Gahr Støre and Finnish President Alexander Stubb with Russian President Vladimir…"
+      ],
       "eventName": null,
-      "id": "mette-frederiksen--2026-11-01--TUR",
+      "id": "mette-frederiksen--2026-10-26--FIN",
       "officialId": "mette-frederiksen",
-      "purpose": "Frederiksen is scheduled to attend the 2026 United Nations Climate Change Conference.",
+      "purpose": "Attended the 78th Session of the Nordic Council.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Mette_Frederiksen"
         }
       ],
-      "startDate": "2026-11-01",
-      "statusHint": "planned",
-      "type": "conference"
+      "startDate": "2026-10-26",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -36499,12 +36804,15 @@
         "countryCode": "IRL",
         "region": "Europe"
       },
-      "endDate": "2026-11-12",
-      "engagements": [],
+      "endDate": "2026-11-13",
+      "engagements": [
+        "During this trip, she co-moderated a roundtable discussion on defending a democratic Europe alongside British Prime Minister Andy Burnham, covering democratic resilience, support…",
+        "Joined leaders’ statements on migration and key principles of European security."
+      ],
       "eventName": null,
       "id": "mette-frederiksen--2026-11-12--IRL",
       "officialId": "mette-frederiksen",
-      "purpose": "Frederiksen is plan to attend the 9th European Political Community Summit.",
+      "purpose": "Attended the 9th European Political Community Summit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -36512,7 +36820,7 @@
         }
       ],
       "startDate": "2026-11-12",
-      "statusHint": "planned",
+      "statusHint": null,
       "type": "summit"
     },
     {
@@ -38378,6 +38686,34 @@
         }
       ],
       "startDate": "2010-01-01",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "year",
+      "destination": {
+        "city": "Brasília",
+        "coordinates": [
+          -47.8825,
+          -15.7942
+        ],
+        "countryCode": "BRA",
+        "precision": "country",
+        "region": "Americas"
+      },
+      "endDate": "2024-12-31",
+      "engagements": [],
+      "eventName": null,
+      "id": "queen-mary-of-denmark--2024-01-01--BRA",
+      "officialId": "queen-mary-of-denmark",
+      "purpose": "Visit to Brazil",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Brazil%E2%80%93Denmark_relations"
+        }
+      ],
+      "startDate": "2024-01-01",
       "statusHint": null,
       "type": "other"
     },

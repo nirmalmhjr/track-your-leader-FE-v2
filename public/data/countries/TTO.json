@@ -241,7 +241,7 @@
           "url": "https://en.wikipedia.org/wiki/George_Maxwell_Richards"
         }
       ],
-      "summary": "George Maxwell Richards (1 December 1931 – 8 January 2018) was a Trinidadian politician who served as the fourth president of Trinidad and Tobago, from 2003 to 2013. He was the first president and head of state in the Caribbean to have mixed Chinese and Indigenous ancestry.",
+      "summary": "George Maxwell Richards (1 December 1931 – 8 January 2018) was a Trinidadian politician who served as the fourth president of Trinidad and Tobago, from 2003 to 2013. He was the first president and head of state in the Anglophone Caribbean to have Indigenous ancestry.",
       "wikidataId": "Q57532"
     },
     {
@@ -470,7 +470,7 @@
           "url": "https://en.wikipedia.org/wiki/Kamla_Persad-Bissessar"
         }
       ],
-      "summary": "Kamla Susheila Persad-Bissessar ([kəmlɑː prəsɑːd̪-biseːsər], ) SC MP (née Persad, born 22 April 1952), is a Trinidadian politician, lawyer and educator who has twice served as the prime minister of Trinidad and Tobago, from 2010 to 2015 and since May 2025. She has also been the Political Leader of the United National Congress since 2010, and was the Leader of the Opposition three times, from 2006 to 2007, January to May 2010, and from 2015 to 2025.",
+      "summary": "Kamla Susheila Persad-Bissessar, often referred to by her initials KPB, is a Trinidadian politician, lawyer, and educator who has twice served as the prime minister of Trinidad and Tobago, from 2010 to 2015 and since May 2025. She has also been the Political Leader of the United National Congress since 2010, and was the Leader of the Opposition three times, from 2006 to 2007, January to May 2010, and from 2015 to 2025.",
       "wikidataId": "Q57712"
     },
     {
@@ -1273,7 +1273,7 @@
           "url": "https://en.wikipedia.org/wiki/David_Lee_(Trinidad_and_Tobago_politician)"
         }
       ],
-      "summary": "David Lee is a member of the House of Representatives of Trinidad and Tobago. He is a member of the United National Congress (UNC).",
+      "summary": "David A. Lee is a member of the House of Representatives of Trinidad and Tobago. He is a member of the United National Congress (UNC).",
       "wikidataId": "Q107504931"
     },
     {
@@ -4287,7 +4287,7 @@
           "url": "https://en.wikipedia.org/wiki/Basdeo_Panday"
         }
       ],
-      "summary": "Basdeo Panday was a Trinidadian politician who served as the fifth Prime Minister of Trinidad and Tobago from 1995 to 2001. He was the first Indo-Trinidadian, along with being the first Hindu, to hold the office of prime minister in his country.",
+      "summary": "Basdeo Panday (25 May 1933 – 1 January 2024) was a Trinidadian statesman, lawyer, and actor who served as the fifth Prime Minister of Trinidad and Tobago from 1995 to 2001. He was the first Indo-Trinidadian, along with being the first Hindu, to hold the office of prime minister in his country.",
       "wikidataId": "Q809814"
     },
     {
@@ -4342,7 +4342,7 @@
           "url": "https://en.wikipedia.org/wiki/Basil_Ince"
         }
       ],
-      "summary": "Basil Ince (born 1 May 1933) is a former sprinter, academic and politician from Trinidad and Tobago.",
+      "summary": "Basil André Ince (1 May 1933 – 15 October 2026) was a Trinidadian sprinter, academic and politician.",
       "wikidataId": "Q4867191"
     },
     {
@@ -4563,6 +4563,40 @@
       ],
       "summary": "Fuad Khan (born 1 February 1955) is a Trinidadian and Tobagonian doctor and politician. Fuad Khan first entered Parliament as the elected Member for Barataria/San Juan in 1995, a position he would retain on three subsequent occasions until 2007.",
       "wikidataId": "Q5506877"
+    },
+    {
+      "aliases": [],
+      "countryCode": "TTO",
+      "fullName": "George Chambers",
+      "id": "george-chambers",
+      "party": "People's National Movement",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Chambers_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "george-chambers-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the House of Representatives of Trinidad and Tobago",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1380065"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/George_Chambers"
+        }
+      ],
+      "summary": "George Michael Chambers ORTT (4 October 1928 – 4 November 1997) was a Trinidadian politician who served as the 2nd Prime Minister of Trinidad and Tobago from 1981 to 1986. He was a member of the People's National Movement and sat in the House of Representatives representing Saint Ann's East from 1956 to 1986.",
+      "wikidataId": "Q1380065"
     },
     {
       "aliases": [],
@@ -6240,6 +6274,60 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "New Delhi",
+        "coordinates": [
+          77.208888888,
+          28.613888888
+        ],
+        "countryCode": "IND",
+        "region": "Asia"
+      },
+      "endDate": "1983-11-29",
+      "engagements": [],
+      "eventName": "1983 Commonwealth Heads of Government Meeting",
+      "id": "george-chambers--1983-11-23--IND",
+      "officialId": "george-chambers",
+      "purpose": "Attended the 1983 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1983_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1983-11-23",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Nassau",
+        "coordinates": [
+          -77.338611111,
+          25.078055555
+        ],
+        "countryCode": "BHS",
+        "region": "Americas"
+      },
+      "endDate": "1985-10-22",
+      "engagements": [],
+      "eventName": "1985 Commonwealth Heads of Government Meeting",
+      "id": "george-chambers--1985-10-16--BHS",
+      "officialId": "george-chambers",
+      "purpose": "Attended the 1985 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1985-10-16",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Kingston",
         "coordinates": [
           -76.793055555,
@@ -7546,6 +7634,33 @@
       "startDate": "2015-11-23",
       "statusHint": null,
       "type": "state_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Valletta",
+        "coordinates": [
+          14.5125,
+          35.897777777
+        ],
+        "countryCode": "MLT",
+        "region": "Europe"
+      },
+      "endDate": "2015-11-29",
+      "engagements": [],
+      "eventName": "2015 Commonwealth Heads of Government Meeting",
+      "id": "keith-rowley--2015-11-27--MLT",
+      "officialId": "keith-rowley",
+      "purpose": "Attended the 2015 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2015-11-27",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -9312,8 +9427,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -9603,22 +9718,25 @@
           -13.833333333
         ],
         "countryCode": "WSM",
-        "precision": "country",
         "region": "Oceania"
       },
-      "endDate": "2024-10-28",
+      "endDate": "2024-10-26",
       "engagements": [],
-      "eventName": "Commonwealth Heads of Government Meeting (CHOGM)",
-      "id": "keith-rowley--2024-10-21--WSM",
+      "eventName": "2024 Commonwealth Heads of Government Meeting",
+      "id": "keith-rowley--2024-10-25--WSM",
       "officialId": "keith-rowley",
-      "purpose": "Attended Commonwealth Heads of Government Meeting (CHOGM)",
+      "purpose": "Attended the 2024 Commonwealth Heads of Government Meeting",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024_Commonwealth_Heads_of_Government_Meeting"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2024-10-21",
+      "startDate": "2024-10-25",
       "statusHint": null,
       "type": "summit"
     },
@@ -11271,22 +11389,25 @@
           35.897777777
         ],
         "countryCode": "MLT",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2005-11-27",
       "engagements": [],
-      "eventName": "Commonwealth Heads of Government Meeting (CHOGM)",
-      "id": "patrick-manning--2005-11-24--MLT",
+      "eventName": "2005 Commonwealth Heads of Government Meeting",
+      "id": "patrick-manning--2005-11-25--MLT",
       "officialId": "patrick-manning",
-      "purpose": "Attended Commonwealth Heads of Government Meeting (CHOGM)",
+      "purpose": "Attended the 2005 Commonwealth Heads of Government Meeting",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2005_Commonwealth_Heads_of_Government_Meeting"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2005-11-24",
+      "startDate": "2005-11-25",
       "statusHint": null,
       "type": "summit"
     },
@@ -12683,6 +12804,33 @@
       "startDate": "2008-09-27",
       "statusHint": null,
       "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "St. John's",
+        "coordinates": [
+          -61.844722222,
+          17.121111111
+        ],
+        "countryCode": "ATG",
+        "region": "Americas"
+      },
+      "endDate": "2026-11-04",
+      "engagements": [],
+      "eventName": "2026 Commonwealth Heads of Government Meeting",
+      "id": "sean-sobers--2026-11-03--ATG",
+      "officialId": "sean-sobers",
+      "purpose": "Attended the 2026 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2026-11-03",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",

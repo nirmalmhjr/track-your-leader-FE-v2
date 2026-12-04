@@ -740,7 +740,7 @@
       "fullName": "Abdul-Wahab Mirjan",
       "id": "abdul-wahab-mirjan",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Abdul-Wahab_Mirjan.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%88%D9%87%D8%A7%D8%A8_%D9%85%D8%B1%D8%AC%D8%A7%D9%86.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -1173,7 +1173,7 @@
           "url": "https://en.wikipedia.org/wiki/Arshad_al-Umari"
         }
       ],
-      "summary": "Arshad Pasha al-Umari was an Iraqi statesman, engineer, diplomate, and cabinet official who held several political roles during the monarchy era of Iraq. Born in Mosul to the ancient and well-known al-Umari family clan, he served as Prime Minister of Iraq twice in 1946 and 1954 respectively.",
+      "summary": "Arshad Pasha al-Umari was an Iraqi statesman, engineer, diplomate, and cabinet official who held several political roles during the monarchy era of Iraq. Born in Mosul to the ancient and well-known al-Umari family clan that had settled there in the mid-16th century from Mecca in the Hejaz under the patronage of Ottoman emperor Suleiman the Magnificent.",
       "wikidataId": "Q4070993"
     },
     {
@@ -1554,6 +1554,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "TUR",
           "endDate": "1948-06-26",
           "id": "mustafa-mahmud-al-umari-p4",
           "ministry": "Ministry of Economy",
@@ -2753,6 +2754,35 @@
       "wikidataId": "Q4115994"
     },
     {
+      "aliases": [],
+      "countryCode": "IRQ",
+      "fullName": "Layth al-Khazali",
+      "id": "layth-al-khazali",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": null,
+          "id": "layth-al-khazali-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-12-01",
+          "title": "Deputy Prime Minister"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/iraq/"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
+    },
+    {
       "aliases": [
         "Mohammad Ali Tamim"
       ],
@@ -2797,6 +2827,64 @@
     {
       "aliases": [],
       "countryCode": "IRQ",
+      "fullName": "Muhammad Khalaf Tamim al-Juburi",
+      "id": "muhammad-khalaf-tamim-al-juburi",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": null,
+          "id": "muhammad-khalaf-tamim-al-juburi-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-12-01",
+          "title": "Deputy Prime Minister"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/iraq/"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
+    },
+    {
+      "aliases": [],
+      "countryCode": "IRQ",
+      "fullName": "Muhsin Ali Akbar Wilayati al-Mandalawi",
+      "id": "muhsin-ali-akbar-wilayati-al-mandalawi",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": null,
+          "id": "muhsin-ali-akbar-wilayati-al-mandalawi-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-12-01",
+          "title": "Deputy Prime Minister"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/iraq/"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
+    },
+    {
+      "aliases": [],
+      "countryCode": "IRQ",
       "fullName": "Mustafa Said Qadir",
       "id": "mustafa-said-qadir",
       "party": "Movement for Change",
@@ -2824,7 +2912,7 @@
           "url": "https://en.wikipedia.org/wiki/Mustafa_Said_Qadir"
         }
       ],
-      "summary": "Mustafa Said Qadir (born 6 July 1958 in Qaladize, Sulaymaniyah Governorate) has been Vice President of Kurdistan Region under Nechirvan Idris Barzani's administration since 8 September 2019. Mustafa earned a degree from Technical Institute of Agriculture in Baghdad in 1979.",
+      "summary": "Mustafa Said Qadir (born 6 July 1958) is an Iraqi politician who has been Vice President of Kurdistan Region alongside Jaafar Sheikh Mustafa and under President Nechirvan Barzani since 2019. During Ba'athist Iraq he was a political prisoner.",
       "wikidataId": "Q31794009"
     },
     {
@@ -2898,6 +2986,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "AUS",
           "endDate": "1977-01-23",
           "id": "naeem-haddad-p2",
           "ministry": "Ministry of Youth",
@@ -3394,6 +3483,17 @@
           "id": "vacant-irq-p1",
           "ministry": null,
           "portfolio": null,
+          "startDate": "2026-12-01",
+          "title": "Deputy Prime Minister"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": null,
+          "id": "vacant-irq-p2",
+          "ministry": null,
+          "portfolio": null,
           "startDate": null,
           "title": "Vice President"
         },
@@ -3402,40 +3502,7 @@
             "minister"
           ],
           "endDate": null,
-          "id": "vacant-irq-p2",
-          "ministry": "Ministry of Construction, Housing and Municipalities",
-          "portfolio": "social_affairs",
-          "startDate": null,
-          "title": "Minister of Construction, Housing and Municipalities"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
           "id": "vacant-irq-p3",
-          "ministry": "Ministry of Culture, Tourism and Antiquities",
-          "portfolio": "culture",
-          "startDate": null,
-          "title": "Minister of Culture, Tourism and Antiquities"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "vacant-irq-p4",
-          "ministry": "Ministry of Defense",
-          "portfolio": "defence",
-          "startDate": null,
-          "title": "Minister of Defense"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "vacant-irq-p5",
           "ministry": "Ministry of Displacement and Migration",
           "portfolio": null,
           "startDate": null,
@@ -3445,8 +3512,41 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2026-12-01",
+          "id": "vacant-irq-p4",
+          "ministry": "Ministry of Construction, Housing and Municipalities",
+          "portfolio": "social_affairs",
+          "startDate": null,
+          "title": "Minister of Construction, Housing and Municipalities"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-12-01",
+          "id": "vacant-irq-p5",
+          "ministry": "Ministry of Culture, Tourism and Antiquities",
+          "portfolio": "culture",
+          "startDate": null,
+          "title": "Minister of Culture, Tourism and Antiquities"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-12-01",
           "id": "vacant-irq-p6",
+          "ministry": "Ministry of Defense",
+          "portfolio": "defence",
+          "startDate": null,
+          "title": "Minister of Defense"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-12-01",
+          "id": "vacant-irq-p7",
           "ministry": "Ministry of Higher Education and Scientific Research",
           "portfolio": "education",
           "startDate": null,
@@ -3456,8 +3556,8 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
-          "id": "vacant-irq-p7",
+          "endDate": "2026-12-01",
+          "id": "vacant-irq-p8",
           "ministry": "Ministry of Interior",
           "portfolio": "home_affairs",
           "startDate": null,
@@ -3467,8 +3567,8 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
-          "id": "vacant-irq-p8",
+          "endDate": "2026-12-01",
+          "id": "vacant-irq-p9",
           "ministry": "Ministry of Labor and Social Affairs",
           "portfolio": "labour",
           "startDate": null,
@@ -3478,8 +3578,8 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
-          "id": "vacant-irq-p9",
+          "endDate": "2026-12-01",
+          "id": "vacant-irq-p10",
           "ministry": "Ministry of Planning",
           "portfolio": null,
           "startDate": null,
@@ -3489,8 +3589,8 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
-          "id": "vacant-irq-p10",
+          "endDate": "2026-12-01",
+          "id": "vacant-irq-p11",
           "ministry": "Ministry of Youth and Sports",
           "portfolio": "youth",
           "startDate": null,
@@ -3670,6 +3770,38 @@
       "wikidataId": "Q107024043"
     },
     {
+      "aliases": [
+        "Abd al-Amir bin Muhammad Saleh al-Musawi",
+        "Muhammad al-Musawi"
+      ],
+      "countryCode": "IRQ",
+      "fullName": "Abd al-Amir al-Musawi",
+      "id": "muhammad-al-musawi",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "muhammad-al-musawi-p1",
+          "ministry": "Ministry of Labor and Social Affairs",
+          "portfolio": "labour",
+          "startDate": "2026-12-01",
+          "title": "Minister of Labor and Social Affairs"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/iraq/"
+        }
+      ],
+      "summary": "Iraqi poet (1942-1966).",
+      "wikidataId": "Q137168060"
+    },
+    {
       "aliases": [],
       "countryCode": "IRQ",
       "fullName": "Abd al-Hadi Chalabi",
@@ -3794,8 +3926,8 @@
     {
       "aliases": [],
       "countryCode": "IRQ",
-      "fullName": "Abd al-Karim Abtan",
-      "id": "abd-al-karim-abtan",
+      "fullName": "Abd al-Karim Abtan al-Jaburi",
+      "id": "abd-al-karim-abtan-al-jaburi",
       "party": null,
       "photoUrl": null,
       "positions": [
@@ -3804,7 +3936,7 @@
             "minister"
           ],
           "endDate": null,
-          "id": "abd-al-karim-abtan-p1",
+          "id": "abd-al-karim-abtan-al-jaburi-p1",
           "ministry": "Ministry of Education",
           "portfolio": "education",
           "startDate": null,
@@ -3858,7 +3990,7 @@
       "fullName": "Abd al-Karim Qasim",
       "id": "abd-al-karim-qasim",
       "party": "independent politician",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Qasim_in_uniform.png?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Abd_al-Karim_Qasim.png?width=160",
       "positions": [
         {
           "categories": [
@@ -4829,6 +4961,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "TUR",
           "endDate": "1968-07-17",
           "id": "abdul-karim-gannuna-p1",
           "ministry": "Ministry of Economy",
@@ -5041,6 +5174,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "TUR",
           "endDate": "1952-07-10",
           "id": "abdul-majeed-mahmood-al-qaragholi-p3",
           "ministry": "Ministry of Economy",
@@ -5525,6 +5659,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "IDN",
           "endDate": "1946-11-14",
           "id": "abdul-hadi-al-pachachi-p2",
           "ministry": "Ministry of social affairs",
@@ -5732,6 +5867,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "YEM",
           "endDate": "1993-01-01",
           "id": "abdul-wahhab-al-sabbagh-p2",
           "ministry": "Ministry of Agriculture and Irrigation",
@@ -5808,6 +5944,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "TUR",
           "endDate": "1968-07-30",
           "id": "abdullah-al-naqshabandi-p1",
           "ministry": "Ministry of Economy",
@@ -6061,6 +6198,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "TUR",
           "endDate": "1968-01-01",
           "id": "adib-al-jadir-p1",
           "ministry": "Ministry of Economy",
@@ -7080,6 +7218,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "TUR",
           "endDate": "1954-04-19",
           "id": "ali-haydar-sulayman-p2",
           "ministry": "Ministry of Economy",
@@ -7124,6 +7263,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "IDN",
           "endDate": "1949-01-06",
           "id": "ali-haydar-sulayman-p6",
           "ministry": "Ministry of social affairs",
@@ -7175,6 +7315,35 @@
       ],
       "summary": "Ali Mahmud al-Shaykh Ali al-Hiazi al-Obeidi was an Iraqi politician, born on June 3, 1901, in Abu Ghraib.",
       "wikidataId": "Q56441351"
+    },
+    {
+      "aliases": [],
+      "countryCode": "IRQ",
+      "fullName": "Ali Muhammad al-Dakhili",
+      "id": "ali-muhammad-al-dakhili",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "ali-muhammad-al-dakhili-p1",
+          "ministry": "Ministry of Tourism",
+          "portfolio": "tourism",
+          "startDate": "2026-12-01",
+          "title": "Minister of Tourism"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/iraq/"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
     },
     {
       "aliases": [
@@ -7989,6 +8158,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "TUR",
           "endDate": "1958-05-19",
           "id": "dhia-jafar-p2",
           "ministry": "Ministry of Economy",
@@ -8022,6 +8192,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "TUR",
           "endDate": "1953-09-15",
           "id": "dhia-jafar-p5",
           "ministry": "Ministry of Economy",
@@ -8033,6 +8204,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "TUR",
           "endDate": "1950-12-01",
           "id": "dhia-jafar-p6",
           "ministry": "Ministry of Economy",
@@ -8044,6 +8216,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "TUR",
           "endDate": "1949-12-10",
           "id": "dhia-jafar-p7",
           "ministry": "Ministry of Economy",
@@ -8104,6 +8277,49 @@
       ],
       "summary": "Iraqi politician.",
       "wikidataId": "Q56515180"
+    },
+    {
+      "aliases": [
+        "Madame ASSOUMACOU Elia Béatrice"
+      ],
+      "countryCode": "IRQ",
+      "fullName": "Elia Béatrice Assoumacou",
+      "id": "elia-beatrice-assoumacou",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2024-01-01",
+          "id": "elia-beatrice-assoumacou-p1",
+          "ministry": "Ministry of Higher Education and Scientific Research",
+          "portfolio": "education",
+          "startDate": "2020-01-01",
+          "title": "Minister of Higher Education and Scientific Research"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "countryCode": "MDG",
+          "endDate": null,
+          "id": "elia-beatrice-assoumacou-p2",
+          "ministry": "Ministry of Higher Education and Scientific Research",
+          "portfolio": "education",
+          "startDate": "2020-01-29",
+          "title": "Minister of Higher Education and Scientific Research"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q110634975"
+        }
+      ],
+      "summary": "Universitaire et femme politique malgache.",
+      "wikidataId": "Q110634975"
     },
     {
       "aliases": [],
@@ -9345,6 +9561,35 @@
     {
       "aliases": [],
       "countryCode": "IRQ",
+      "fullName": "Haydar Baha al-Husayni",
+      "id": "haydar-baha-al-husayni",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "haydar-baha-al-husayni-p1",
+          "ministry": "Ministry of Higher Education and Scientific Research",
+          "portfolio": "education",
+          "startDate": "2026-12-01",
+          "title": "Minister of Higher Education and Scientific Research"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/iraq/"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
+    },
+    {
+      "aliases": [],
+      "countryCode": "IRQ",
       "fullName": "Hazim al-Shaalan",
       "id": "hazim-al-shaalan",
       "party": "Iraqi List",
@@ -10355,6 +10600,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "IDN",
           "endDate": "1949-01-06",
           "id": "jalal-baban-p3",
           "ministry": "Ministry of social affairs",
@@ -10510,6 +10756,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "IDN",
           "endDate": "1948-01-29",
           "id": "jamil-abdul-wahhab-p2",
           "ministry": "Ministry of social affairs",
@@ -10543,6 +10790,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "IDN",
           "endDate": "1947-03-11",
           "id": "jamil-abdul-wahhab-p5",
           "ministry": "Ministry of social affairs",
@@ -12269,6 +12517,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "TUR",
           "endDate": "1958-03-02",
           "id": "mohammed-meshhen-al-hardan-p2",
           "ministry": "Ministry of Economy",
@@ -12474,6 +12723,35 @@
       ],
       "summary": "Former Iraqi minister.",
       "wikidataId": "Q64158212"
+    },
+    {
+      "aliases": [],
+      "countryCode": "IRQ",
+      "fullName": "Muhammad al-Darraji",
+      "id": "muhammad-al-darraji",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "muhammad-al-darraji-p1",
+          "ministry": "Ministry of Digital Economy",
+          "portfolio": "trade",
+          "startDate": "2026-12-01",
+          "title": "Minister of Digital Economy"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/iraq/"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
     },
     {
       "aliases": [],
@@ -13685,6 +13963,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "TUR",
           "endDate": "1957-12-16",
           "id": "nadim-pachachi-p4",
           "ministry": "Ministry of Economy",
@@ -13696,6 +13975,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "TUR",
           "endDate": "1953-01-22",
           "id": "nadim-pachachi-p5",
           "ministry": "Ministry of Economy",
@@ -13808,6 +14088,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "IDN",
           "endDate": "1948-03-04",
           "id": "najib-al-rawi-p2",
           "ministry": "Ministry of social affairs",
@@ -13963,6 +14244,35 @@
       "wikidataId": "Q42155842"
     },
     {
+      "aliases": [],
+      "countryCode": "IRQ",
+      "fullName": "Nayf Shanan al-Shammari",
+      "id": "nayf-shanan-al-shammari",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "nayf-shanan-al-shammari-p1",
+          "ministry": "Ministry of Defense",
+          "portfolio": "defence",
+          "startDate": "2026-12-01",
+          "title": "Minister of Defense"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/iraq/"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
+    },
+    {
       "aliases": [
         "Nazanin Mohammed"
       ],
@@ -14106,7 +14416,7 @@
           "url": "https://www.wikidata.org/wiki/Q12249185"
         }
       ],
-      "summary": "Judge, Iraq.",
+      "summary": "",
       "wikidataId": "Q12249185"
     },
     {
@@ -14489,6 +14799,35 @@
     {
       "aliases": [],
       "countryCode": "IRQ",
+      "fullName": "Qutayba Hamid Ghazi",
+      "id": "qutayba-hamid-ghazi",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "qutayba-hamid-ghazi-p1",
+          "ministry": "Ministry of Planning",
+          "portfolio": null,
+          "startDate": "2026-12-01",
+          "title": "Minister of Planning"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/iraq/"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
+    },
+    {
+      "aliases": [],
+      "countryCode": "IRQ",
       "fullName": "Raad Shallal al-Ani",
       "id": "raad-shallal-al-ani",
       "party": null,
@@ -14716,6 +15055,35 @@
     {
       "aliases": [],
       "countryCode": "IRQ",
+      "fullName": "Rebaz Hamlan",
+      "id": "rebaz-hamlan",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "rebaz-hamlan-p1",
+          "ministry": "Ministry of Construction, Housing and Municipalities",
+          "portfolio": "social_affairs",
+          "startDate": "2026-12-01",
+          "title": "Minister of Construction, Housing and Municipalities"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/iraq/"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
+    },
+    {
+      "aliases": [],
+      "countryCode": "IRQ",
       "fullName": "Riyadh Ibrahim Husayn",
       "id": "riyadh-ibrahim-husayn",
       "party": "Arab Socialist Ba'ath Party – Iraq Region",
@@ -14754,6 +15122,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "TUR",
           "endDate": "1958-07-14",
           "id": "rushdi-al-chalabi-p1",
           "ministry": "Ministry of Economy",
@@ -15265,6 +15634,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "IDN",
           "endDate": "1953-01-22",
           "id": "saeed-qazzaz-p3",
           "ministry": "Ministry of social affairs",
@@ -15312,6 +15682,35 @@
       ],
       "summary": "Former Iraqi minister.",
       "wikidataId": "Q67770346"
+    },
+    {
+      "aliases": [],
+      "countryCode": "IRQ",
+      "fullName": "Safa’ al-Kinani",
+      "id": "safa-al-kinani",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "safa-al-kinani-p1",
+          "ministry": "Ministry of Youth and Sports",
+          "portfolio": "youth",
+          "startDate": "2026-12-01",
+          "title": "Minister of Youth and Sports"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/iraq/"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
     },
     {
       "aliases": [
@@ -15565,7 +15964,7 @@
       "fullName": "Sami Aldul-Rahman",
       "id": "sami-aldul-rahman",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sami_Abdul_Rahman_and_Masoud_Barzani.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -15977,6 +16376,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "TUR",
           "endDate": "1947-03-11",
           "id": "sheikh-raouf-baba-ali-and-sheikh-latif-p3",
           "ministry": "Ministry of Economy",
@@ -15988,6 +16388,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "TUR",
           "endDate": "1946-11-14",
           "id": "sheikh-raouf-baba-ali-and-sheikh-latif-p4",
           "ministry": "Ministry of Economy",
@@ -16043,6 +16444,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "TUR",
           "endDate": "1965-09-15",
           "id": "shukri-saleh-zaki-p3",
           "ministry": "Ministry of Economy",
@@ -16462,6 +16864,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "IDN",
           "endDate": "1950-09-15",
           "id": "taufiq-wahby-p2",
           "ministry": "Ministry of social affairs",
@@ -16484,6 +16887,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "TUR",
           "endDate": "1946-02-23",
           "id": "taufiq-wahby-p4",
           "ministry": "Ministry of Economy",
@@ -16827,6 +17231,35 @@
     {
       "aliases": [],
       "countryCode": "IRQ",
+      "fullName": "Yasin al-Ithawi",
+      "id": "yasin-al-ithawi",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "yasin-al-ithawi-p1",
+          "ministry": "Ministry of Culture",
+          "portfolio": "culture",
+          "startDate": "2026-12-01",
+          "title": "Minister of Culture"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/iraq/"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
+    },
+    {
+      "aliases": [],
+      "countryCode": "IRQ",
       "fullName": "Yasin Khalil",
       "id": "yasin-khalil",
       "party": null,
@@ -16863,6 +17296,35 @@
       ],
       "summary": "Former Iraqi minister.",
       "wikidataId": "Q65979595"
+    },
+    {
+      "aliases": [],
+      "countryCode": "IRQ",
+      "fullName": "Yasir al-Maliki",
+      "id": "yasir-al-maliki",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "yasir-al-maliki-p1",
+          "ministry": "Ministry of Interior",
+          "portfolio": "home_affairs",
+          "startDate": "2026-12-01",
+          "title": "Minister of Interior"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/iraq/"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
     },
     {
       "aliases": [
@@ -17173,6 +17635,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "IDN",
           "endDate": "1955-12-17",
           "id": "q29512354-p1",
           "ministry": "Ministry of social affairs",
@@ -17210,7 +17673,7 @@
           "url": "https://www.wikidata.org/wiki/Q29512354"
         }
       ],
-      "summary": "Civil servant, Iraq.",
+      "summary": "",
       "wikidataId": "Q29512354"
     },
     {
@@ -17413,7 +17876,7 @@
           "url": "https://www.wikidata.org/wiki/Q55979662"
         }
       ],
-      "summary": "Civil servant, Iraq.",
+      "summary": "",
       "wikidataId": "Q55979662"
     },
     {
@@ -17648,6 +18111,35 @@
       ],
       "summary": "Kurdish author.",
       "wikidataId": "Q64859715"
+    },
+    {
+      "aliases": [],
+      "countryCode": "IRQ",
+      "fullName": "Muhammad Saman",
+      "id": "muhammad-saman",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "junior_minister"
+          ],
+          "endDate": null,
+          "id": "muhammad-saman-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-12-01",
+          "title": "Minister of State"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/iraq/"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
     },
     {
       "aliases": [],
@@ -18849,8 +19341,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -19099,8 +19591,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -19366,8 +19858,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -19808,8 +20300,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -19847,11 +20339,11 @@
       "eventName": null,
       "id": "barham-salih--2018-11-24--VAT",
       "officialId": "barham-salih",
-      "purpose": "Official Visit",
+      "purpose": "Pope Francis met Iraqi President Salih to discuss Vatican-Iraq ties, political reconciliation, Christian communities’ role, safe return of…",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_foreign_trips_made_by_Barham_Salih"
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_Holy_See_under_Pope_Francis"
         }
       ],
       "startDate": "2018-11-24",
@@ -21287,8 +21779,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -21411,8 +21903,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -21979,8 +22471,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -22860,8 +23352,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -23507,8 +23999,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -23721,8 +24213,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -23813,8 +24305,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -24418,8 +24910,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -24673,8 +25165,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -24761,8 +25253,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -24823,8 +25315,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -27220,8 +27712,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -27385,8 +27877,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -27989,8 +28481,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -28398,8 +28890,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -28592,8 +29084,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -28704,8 +29196,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",

@@ -35,62 +35,6 @@
       "wikidataId": "Q12915"
     },
     {
-      "aliases": [],
-      "countryCode": "MHL",
-      "fullName": "David Kabua",
-      "id": "david-kabua",
-      "party": "independent politician",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/President_of_the_Marshall_Islands_David_Kabua.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "head_of_state",
-            "head_of_government"
-          ],
-          "endDate": "2024-01-03",
-          "id": "david-kabua-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2020-01-13",
-          "title": "President of the Marshall Islands"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2016-01-28",
-          "id": "david-kabua-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2016-01-11",
-          "title": "Minister in Assistance to the President of Marshall Islands"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2013-01-01",
-          "id": "david-kabua-p3",
-          "ministry": "Ministry of Health",
-          "portfolio": "health",
-          "startDate": "2012-01-01",
-          "title": "Minister of Health"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q20658229"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/David_Kabua"
-        }
-      ],
-      "summary": "David Kabua (26 May 1951 – 8 April 2026) was a Marshallese politician who served as President of the Marshall Islands from 2020 to 2024. He represented Wotho Atoll in the Legislature of the Marshall Islands since 2008 and served terms as Minister of Health and Internal Affairs.",
-      "wikidataId": "Q20658229"
-    },
-    {
       "aliases": [
         "Hilda C. Heine",
         "Hilda Cathy Heine"
@@ -115,11 +59,33 @@
         },
         {
           "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "hilda-heine-p2",
+          "ministry": "Ministry of Education",
+          "portfolio": "education",
+          "startDate": "2011-01-01",
+          "title": "Minister of Education"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "hilda-heine-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2011-01-01",
+          "title": "Member of the Legislature of the Marshall Islands"
+        },
+        {
+          "categories": [
             "head_of_state",
             "head_of_government"
           ],
           "endDate": "2020-01-13",
-          "id": "hilda-heine-p2",
+          "id": "hilda-heine-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2016-01-28",
@@ -172,7 +138,7 @@
           "url": "https://en.wikipedia.org/wiki/Imata_Kabua"
         }
       ],
-      "summary": "Iroijlaplap Imata Jabro Kabua (20 May 1943 – 18 September 2019) was a Marshallese politician, who served as the President of the Marshall Islands from 14 January 1997 to 10 January 2000. He reigned as the Iroijlaplap of Kwajalein after the death of his cousin, Amata Kabua, in 1996 until his own death in 2019.",
+      "summary": "Iroijlaplap Imata Jabro Kabua (20 May 1943 – 18 September 2019) was a Marshallese politician, who served as the president of the Marshall Islands from 1997 to 2000. He was the paramount chief of Kwajalein Atoll until his death and the wealthiest landowner on the atoll.",
       "wikidataId": "Q12917"
     },
     {
@@ -350,6 +316,68 @@
     {
       "aliases": [],
       "countryCode": "MHL",
+      "fullName": "Ariel Galido",
+      "id": "ariel-galido",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2025-01-14",
+          "id": "ariel-galido-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2017-06-28",
+          "title": "Roman Catholic Apostolic Prefect of the Marshall Islands"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q31038139"
+        }
+      ],
+      "summary": "Philipinian Roman Catholic clergyman.",
+      "wikidataId": "Q31038139"
+    },
+    {
+      "aliases": [],
+      "countryCode": "MHL",
+      "fullName": "Atbi Riklon",
+      "id": "atbi-riklon",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "atbi-riklon-p1",
+          "ministry": "Ministry of Justice, Immigration and Labour",
+          "portfolio": "labour",
+          "startDate": "2016-01-01",
+          "title": "Minister of Justice, Immigration and Labour"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q118390091"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Atbi_Riklon"
+        }
+      ],
+      "summary": "Atbi A. Riklon is a Marshallese politician serving Ujae Atoll in Nitijela. He was elected in the 2019 election with 190 votes against opponent Waylon Muller who received 96 votes.",
+      "wikidataId": "Q118390091"
+    },
+    {
+      "aliases": [],
+      "countryCode": "MHL",
       "fullName": "Bernard Adiniwin",
       "id": "bernard-adiniwin",
       "party": null,
@@ -423,6 +451,73 @@
           "portfolio": "finance",
           "startDate": "2021-10-15",
           "title": "Minister of Finance"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2023-06-23",
+          "id": "brenson-wase-p2",
+          "ministry": "Ministry of Finance",
+          "portfolio": "finance",
+          "startDate": "2021-10-15",
+          "title": "Minister of Finance"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2008-01-01",
+          "id": "brenson-wase-p3",
+          "ministry": "Ministry of Finance",
+          "portfolio": "finance",
+          "startDate": "2002-01-01",
+          "title": "Minister of Finance"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2002-01-01",
+          "id": "brenson-wase-p4",
+          "ministry": "Ministry of Transportation and Communication",
+          "portfolio": "transport",
+          "startDate": "2000-01-01",
+          "title": "Minister of Transportation and Communication"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1999-01-01",
+          "id": "brenson-wase-p5",
+          "ministry": "Ministry of Internal Affairs",
+          "portfolio": "home_affairs",
+          "startDate": "1995-01-01",
+          "title": "Minister of Internal Affairs"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1991-01-01",
+          "id": "brenson-wase-p6",
+          "ministry": "Ministry of Natural Resources and Commerce",
+          "portfolio": "trade",
+          "startDate": "1988-01-01",
+          "title": "Minister of Natural Resources and Commerce"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "brenson-wase-p7",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1983-01-01",
+          "title": "Member of the Legislature of the Marshall Islands",
+          "undated": true
         }
       ],
       "sources": [
@@ -481,8 +576,19 @@
           "categories": [
             "minister"
           ],
-          "endDate": "2022-06-07",
+          "endDate": "2024-01-01",
           "id": "casten-nemra-p1",
+          "ministry": "Ministry of Finance",
+          "portfolio": "finance",
+          "startDate": "2023-06-29",
+          "title": "Minister of Finance"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2022-06-07",
+          "id": "casten-nemra-p2",
           "ministry": "Ministry of Foreign Affairs",
           "portfolio": "foreign_affairs",
           "startDate": "2020-01-13",
@@ -494,7 +600,7 @@
             "head_of_government"
           ],
           "endDate": "2016-01-28",
-          "id": "casten-nemra-p2",
+          "id": "casten-nemra-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2016-01-11",
@@ -515,54 +621,6 @@
       "wikidataId": "Q21968142"
     },
     {
-      "aliases": [
-        "Christopher J. Loeak",
-        "Christopher Jorebon Loeak"
-      ],
-      "countryCode": "MHL",
-      "fullName": "Christopher Loeak",
-      "id": "christopher-loeak",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Christopher_Loeak_portrait.PNG?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2025-08-08",
-          "id": "christopher-loeak-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2020-01-13",
-          "title": "Minister in Assistance to the President of Marshall Islands"
-        },
-        {
-          "categories": [
-            "head_of_state",
-            "head_of_government"
-          ],
-          "endDate": "2016-01-01",
-          "id": "christopher-loeak-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2012-01-10",
-          "title": "President of the Marshall Islands"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q12911"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Christopher_Loeak"
-        }
-      ],
-      "summary": "Iroijlaplap Christopher Jorebon Loeak (11 November 1952 – 8 August 2025) was a Marshallese politician who was the President of the Marshall Islands from 2012 to 2016. He was elected by parliament as President in January 2012, following the 2011 general election.",
-      "wikidataId": "Q12911"
-    },
-    {
       "aliases": [],
       "countryCode": "MHL",
       "fullName": "David Paul",
@@ -580,6 +638,17 @@
           "portfolio": "finance",
           "startDate": null,
           "title": "Minister of Finance, Banking and Postal Services"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2020-01-01",
+          "id": "david-paul-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2017-10-01",
+          "title": "Minister in Assistance to the President of Marshall Islands"
         }
       ],
       "sources": [
@@ -646,9 +715,57 @@
           "portfolio": "education",
           "startDate": null,
           "title": "Minister of Education, Sports and Training"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2012-01-01",
+          "id": "gerald-zackios-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2000-01-01",
+          "title": "Member of the Legislature of the Marshall Islands"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2012-01-01",
+          "id": "gerald-zackios-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2011-09-01",
+          "title": "Vice-Speaker of the Legislature of the Marshall Islands"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2007-01-01",
+          "id": "gerald-zackios-p4",
+          "ministry": "Ministry of Foreign Affairs",
+          "portfolio": "foreign_affairs",
+          "startDate": "2001-01-01",
+          "title": "Minister of Foreign Affairs"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2001-01-01",
+          "id": "gerald-zackios-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2000-01-01",
+          "title": "Minister in Assistance to the President of Marshall Islands"
         }
       ],
       "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q635418"
+        },
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/marshall-islands/"
@@ -692,6 +809,41 @@
     },
     {
       "aliases": [
+        "Hiroshi Yamamura"
+      ],
+      "countryCode": "MHL",
+      "fullName": "Hiroshi V. Yamamura",
+      "id": "hiroshi-v-yamamura",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "hiroshi-v-yamamura-p1",
+          "ministry": "Ministry of Public Works",
+          "portfolio": null,
+          "startDate": "2014-01-01",
+          "title": "Minister of Public Works"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q21063164"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hiroshi_V._Yamamura"
+        }
+      ],
+      "summary": "Hiroshi V. Yamamura is a Marshallese politician and government minister.",
+      "wikidataId": "Q21063164"
+    },
+    {
+      "aliases": [
         "Jack Ading"
       ],
       "countryCode": "MHL",
@@ -710,6 +862,29 @@
           "portfolio": "labour",
           "startDate": "2022-06-07",
           "title": "Minister of Justice, Immigration and Labour"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2020-01-01",
+          "id": "jack-j-ading-p2",
+          "ministry": "Ministry of Justice, Immigration and Labour",
+          "portfolio": "labour",
+          "startDate": "2018-01-01",
+          "title": "Minister of Justice, Immigration and Labour"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "jack-j-ading-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the Legislature of the Marshall Islands",
+          "undated": true
         }
       ],
       "sources": [
@@ -724,6 +899,35 @@
       ],
       "summary": "Jack J. Ading (born 1 September 1960 is a Marshallese politician who served as a member of the cabinet, and as a member of Nitijela. He has a degree in accounting from Hawaii Pacific University.",
       "wikidataId": "Q113954295"
+    },
+    {
+      "aliases": [],
+      "countryCode": "MHL",
+      "fullName": "James C. Gould",
+      "id": "james-c-gould",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2007-12-21",
+          "id": "james-c-gould-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1993-04-23",
+          "title": "Roman Catholic Apostolic Prefect of the Marshall Islands"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1680098"
+        }
+      ],
+      "summary": "(born 1945) American priest.",
+      "wikidataId": "Q1680098"
     },
     {
       "aliases": [],
@@ -837,10 +1041,32 @@
           ],
           "endDate": null,
           "id": "joe-bejang-p1",
+          "ministry": "Ministry of Education",
+          "portfolio": "education",
+          "startDate": "2024-01-01",
+          "title": "Minister of Education"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "joe-bejang-p2",
           "ministry": "Ministry of Health",
           "portfolio": "health",
           "startDate": "2022-06-07",
           "title": "Minister of Health"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "joe-bejang-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2019-01-01",
+          "title": "Member of the Legislature of the Marshall Islands"
         }
       ],
       "sources": [
@@ -890,11 +1116,22 @@
           "categories": [
             "minister"
           ],
-          "endDate": "2020-01-13",
+          "endDate": "2017-10-01",
           "id": "john-silk-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2017-09-01",
+          "title": "Minister in Assistance to the President of Marshall Islands"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2012-01-09",
+          "id": "john-silk-p4",
           "ministry": "Ministry of Foreign Affairs",
           "portfolio": "foreign_affairs",
-          "startDate": "2016-01-28",
+          "startDate": "2009-01-01",
           "title": "Minister of Foreign Affairs"
         },
         {
@@ -902,11 +1139,34 @@
             "minister"
           ],
           "endDate": "2008-01-14",
-          "id": "john-silk-p4",
+          "id": "john-silk-p5",
           "ministry": "Ministry of Natural Resources and Commerce",
           "portfolio": "trade",
           "startDate": "2000-01-10",
           "title": "Minister of Natural Resources and Commerce"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2007-01-01",
+          "id": "john-silk-p6",
+          "ministry": "Ministry of Natural Resources and Commerce",
+          "portfolio": "trade",
+          "startDate": "2000-01-01",
+          "title": "Minister of Natural Resources and Commerce"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "john-silk-p7",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2000-01-01",
+          "title": "Member of the Legislature of the Marshall Islands",
+          "undated": true
         }
       ],
       "sources": [
@@ -999,6 +1259,28 @@
           "portfolio": null,
           "startDate": "2000-01-10",
           "title": "President of the Marshall Islands"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1987-01-01",
+          "id": "kessai-note-p4",
+          "ministry": "Ministry of Transportation and Communication",
+          "portfolio": "transport",
+          "startDate": "1986-01-01",
+          "title": "Minister of Transportation and Communication"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1986-01-01",
+          "id": "kessai-note-p5",
+          "ministry": "Ministry of Internal Affairs",
+          "portfolio": "home_affairs",
+          "startDate": "1985-01-01",
+          "title": "Minister of Internal Affairs"
         }
       ],
       "sources": [
@@ -1030,15 +1312,26 @@
           "id": "kitlang-kabua-p1",
           "ministry": "Ministry of Foreign Affairs",
           "portfolio": "foreign_affairs",
-          "startDate": "2022-06-07",
+          "startDate": "2022-06-01",
           "title": "Minister of Foreign Affairs"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "kitlang-kabua-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2019-01-01",
+          "title": "Member of the Legislature of the Marshall Islands"
         },
         {
           "categories": [
             "minister"
           ],
           "endDate": "2022-06-07",
-          "id": "kitlang-kabua-p2",
+          "id": "kitlang-kabua-p3",
           "ministry": "Ministry of Education",
           "portfolio": "education",
           "startDate": "2020-01-13",
@@ -1094,6 +1387,83 @@
     {
       "aliases": [],
       "countryCode": "MHL",
+      "fullName": "Maynard Alfred",
+      "id": "maynard-alfred",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "maynard-alfred-p1",
+          "ministry": "Ministry of Public Works",
+          "portfolio": null,
+          "startDate": "2009-01-01",
+          "title": "Minister of Public Works"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q118352417"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Maynard_Alfred"
+        }
+      ],
+      "summary": "Maynard Alfred is a Marshallese politician serving Ailuk Atoll in Nitijela. He was born on 28 December 1951 in Ailuk.",
+      "wikidataId": "Q118352417"
+    },
+    {
+      "aliases": [],
+      "countryCode": "MHL",
+      "fullName": "Michael Konelios",
+      "id": "michael-konelios",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "michael-konelios-p1",
+          "ministry": "Ministry of Natural Resources and Commerce",
+          "portfolio": "trade",
+          "startDate": "2012-01-01",
+          "title": "Minister of Natural Resources and Commerce"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2002-01-01",
+          "id": "michael-konelios-p2",
+          "ministry": "Ministry of Finance",
+          "portfolio": "finance",
+          "startDate": "2000-01-01",
+          "title": "Minister of Finance"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q21063163"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Michael_Konelios"
+        }
+      ],
+      "summary": "Michael Konelios is a Marshallese politician and government minister. As of 2012, he was the Minister of Resources and Development.",
+      "wikidataId": "Q21063163"
+    },
+    {
+      "aliases": [],
+      "countryCode": "MHL",
       "fullName": "Ota Kisino",
       "id": "ota-kisino",
       "party": null,
@@ -1136,6 +1506,85 @@
       "wikidataId": "Q113954300"
     },
     {
+      "aliases": [
+        "Raymundo Taco Sabio"
+      ],
+      "countryCode": "MHL",
+      "fullName": "Raymundo Sabio",
+      "id": "raymundo-sabio",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2022-09-16",
+          "id": "raymundo-sabio-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2007-12-21",
+          "title": "Roman Catholic Apostolic Prefect of the Marshall Islands"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1304410"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Raymundo_Taco_Sabio"
+        }
+      ],
+      "summary": "Raymundo Taco Sabio (2 March 1946 – 16 September 2022) was a Filipino Roman Catholic priest. Sabio was born in the Philippines and was ordained to the priesthood un 1971.",
+      "wikidataId": "Q1304410"
+    },
+    {
+      "aliases": [],
+      "countryCode": "MHL",
+      "fullName": "Rien Morris",
+      "id": "rien-morris",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "rien-morris-p1",
+          "ministry": "Ministry of Justice, Immigration and Labour",
+          "portfolio": "labour",
+          "startDate": "2015-01-01",
+          "title": "Minister of Justice, Immigration and Labour"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "rien-morris-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2015-01-01",
+          "title": "Member of the Legislature of the Marshall Islands"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q20035588"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Rien_Morris"
+        }
+      ],
+      "summary": "Rien R. Morris (died 2015 or 2016) was a Marshallese politician and government minister. As of 2015 he was Minister of Justice and represented Jaluit Atoll in the Nitijela.",
+      "wikidataId": "Q20035588"
+    },
+    {
       "aliases": [],
       "countryCode": "MHL",
       "fullName": "Sandy Alfred",
@@ -1167,6 +1616,35 @@
     {
       "aliases": [],
       "countryCode": "MHL",
+      "fullName": "Tamati Alefosio Sefo",
+      "id": "tamati-alefosio-sefo",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "tamati-alefosio-sefo-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2025-01-14",
+          "title": "Roman Catholic Apostolic Prefect of the Marshall Islands"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q131752945"
+        }
+      ],
+      "summary": "Samoan Roman Catholic clergyman.",
+      "wikidataId": "Q131752945"
+    },
+    {
+      "aliases": [],
+      "countryCode": "MHL",
       "fullName": "Thomas Heine",
       "id": "thomas-heine",
       "party": null,
@@ -1178,10 +1656,44 @@
           ],
           "endDate": null,
           "id": "thomas-heine-p1",
+          "ministry": "Ministry of Justice, Immigration and Labour",
+          "portfolio": "labour",
+          "startDate": "2012-01-01",
+          "title": "Minister of Justice, Immigration and Labour"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "thomas-heine-p2",
           "ministry": "Ministry of Public Works, Infrastructure and Utilities",
           "portfolio": null,
           "startDate": null,
           "title": "Minister of Public Works, Infrastructure and Utilities"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "thomas-heine-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2015-01-01",
+          "title": "Member of the Legislature of the Marshall Islands"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "thomas-heine-p4",
+          "ministry": "Ministry of Transportation and Communication",
+          "portfolio": "transport",
+          "startDate": null,
+          "title": "Minister of Transportation and Communication",
+          "undated": true
         }
       ],
       "sources": [
@@ -1244,6 +1756,39 @@
           "portfolio": "education",
           "startDate": "2022-06-07",
           "title": "Minister of Education"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "wilbur-heine-p2",
+          "ministry": "Ministry of Education",
+          "portfolio": "education",
+          "startDate": "2016-02-01",
+          "title": "Minister of Education"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "wilbur-heine-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2015-01-01",
+          "title": "Member of the Legislature of the Marshall Islands"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2016-01-01",
+          "id": "wilbur-heine-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2014-05-01",
+          "title": "Minister in Assistance to the President of Marshall Islands"
         }
       ],
       "sources": [
@@ -1345,6 +1890,502 @@
       ],
       "summary": "",
       "wikidataId": null
+    },
+    {
+      "aliases": [],
+      "countryCode": "MHL",
+      "fullName": "Amenta Matthew",
+      "id": "amenta-matthew",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/03.26_%E7%B8%BD%E7%B5%B1%E3%80%8C%E6%B5%B7%E6%B4%8B%E6%B0%91%E4%B8%BB%E4%B9%8B%E6%97%85%E3%80%8D%E8%A6%8B%E8%AD%89%E7%B0%BD%E7%BD%B2%E3%80%8C%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%EF%BC%88%E8%87%BA%E7%81%A3%EF%BC%89%E8%88%87%E9%A6%AC%E7%B4%B9%E7%88%BE%E7%BE%A4%E5%B3%B6%E5%85%B1%E5%92%8C%E5%9C%8B%E6%9C%89%E9%97%9C%E5%A9%A6%E5%A5%B3%E5%89%B5%E6%A5%AD%E5%B0%8F%E9%A1%8D%E8%B2%B8%E6%AC%BE%E5%BE%AA%E7%92%B0%E5%9F%BA%E9%87%91%E7%9E%AD%E8%A7%A3%E5%82%99%E5%BF%98%E9%8C%84%E3%80%8D_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2019-01-01",
+          "id": "amenta-matthew-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2015-01-01",
+          "title": "Member of the Legislature of the Marshall Islands"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2019-01-01",
+          "id": "amenta-matthew-p2",
+          "ministry": "Ministry of Internal Affairs",
+          "portfolio": "home_affairs",
+          "startDate": "2016-01-01",
+          "title": "Minister of Internal Affairs"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2011-01-01",
+          "id": "amenta-matthew-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2007-01-01",
+          "title": "Member of the Legislature of the Marshall Islands"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2011-01-01",
+          "id": "amenta-matthew-p4",
+          "ministry": "Ministry of Health",
+          "portfolio": "health",
+          "startDate": "2008-01-01",
+          "title": "Minister of Health"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q11851132"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Amenta_Matthew"
+        }
+      ],
+      "summary": "Amenta Matthew (born 24 June 1952) is a Marshallese politician. She was a member of the Legislature of the Marshall Islands from 2007 to 2011 and from 2015 to 2019, representing the electorate of Utrik.",
+      "wikidataId": "Q11851132"
+    },
+    {
+      "aliases": [
+        "Christopher J. Loeak",
+        "Christopher Jorebon Loeak"
+      ],
+      "countryCode": "MHL",
+      "fullName": "Christopher Loeak",
+      "id": "christopher-loeak",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Christopher_Loeak_portrait.PNG?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2025-08-08",
+          "id": "christopher-loeak-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2007-01-01",
+          "title": "Member of the Legislature of the Marshall Islands"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2025-08-08",
+          "id": "christopher-loeak-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1985-01-01",
+          "title": "Member of the Legislature of the Marshall Islands"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2025-08-08",
+          "id": "christopher-loeak-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2020-01-13",
+          "title": "Minister in Assistance to the President of Marshall Islands"
+        },
+        {
+          "categories": [
+            "head_of_state",
+            "head_of_government"
+          ],
+          "endDate": "2016-01-01",
+          "id": "christopher-loeak-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2012-01-10",
+          "title": "President of the Marshall Islands"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1998-01-01",
+          "id": "christopher-loeak-p5",
+          "ministry": "Ministry of Education",
+          "portfolio": "education",
+          "startDate": "1996-01-01",
+          "title": "Minister of Education"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1992-01-01",
+          "id": "christopher-loeak-p6",
+          "ministry": "Ministry of Justice, Immigration and Labour",
+          "portfolio": "labour",
+          "startDate": "1988-01-01",
+          "title": "Minister of Justice, Immigration and Labour"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q12911"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Christopher_Loeak"
+        }
+      ],
+      "summary": "Iroijlaplap Christopher Jorebon Loeak (11 November 1952 – 8 August 2025) was a Marshallese politician who was the President of the Marshall Islands from 2012 to 2016. He was elected by parliament as President in January 2012, following the 2011 general election.",
+      "wikidataId": "Q12911"
+    },
+    {
+      "aliases": [],
+      "countryCode": "MHL",
+      "fullName": "David Kabua",
+      "id": "david-kabua",
+      "party": "independent politician",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/President_of_the_Marshall_Islands_David_Kabua.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2026-04-08",
+          "id": "david-kabua-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2008-01-01",
+          "title": "Member of the Legislature of the Marshall Islands"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-04-08",
+          "id": "david-kabua-p2",
+          "ministry": "Ministry of Internal Affairs",
+          "portfolio": "home_affairs",
+          "startDate": "2014-01-01",
+          "title": "Minister of Internal Affairs"
+        },
+        {
+          "categories": [
+            "head_of_state",
+            "head_of_government"
+          ],
+          "endDate": "2024-01-03",
+          "id": "david-kabua-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2020-01-13",
+          "title": "President of the Marshall Islands"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2016-01-28",
+          "id": "david-kabua-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2016-01-11",
+          "title": "Minister in Assistance to the President of Marshall Islands"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2013-01-01",
+          "id": "david-kabua-p5",
+          "ministry": "Ministry of Health",
+          "portfolio": "health",
+          "startDate": "2012-01-01",
+          "title": "Minister of Health"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q20658229"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/David_Kabua"
+        }
+      ],
+      "summary": "David Kabua (26 May 1951 – 8 April 2026) was a Marshallese politician who served as President of the Marshall Islands from 2020 to 2024. He represented Wotho Atoll in the Legislature of the Marshall Islands since 2008 and served terms as Minister of Health and Internal Affairs.",
+      "wikidataId": "Q20658229"
+    },
+    {
+      "aliases": [],
+      "countryCode": "MHL",
+      "fullName": "Dennis Momotaro",
+      "id": "dennis-momotaro",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fl-Dennis-Minister-2-9_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "dennis-momotaro-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2007-01-01",
+          "title": "Member of the Legislature of the Marshall Islands"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2014-01-01",
+          "id": "dennis-momotaro-p2",
+          "ministry": "Ministry of Finance",
+          "portfolio": "finance",
+          "startDate": "2012-01-01",
+          "title": "Minister of Finance"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "dennis-momotaro-p3",
+          "ministry": "Ministry of Transportation and Communication",
+          "portfolio": "transport",
+          "startDate": null,
+          "title": "Minister of Transportation and Communication",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q21063146"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dennis_Momotaro"
+        }
+      ],
+      "summary": "Dennis Momotaro (born 26 October 1954 in Majuro) is a Marshallese businessman and government minister. He was assistant manager of the Momotaro Corporation from 1980 to 1991, and general manager from 1991 to 2007.",
+      "wikidataId": "Q21063146"
+    },
+    {
+      "aliases": [
+        "Philip Muller",
+        "Phillip Henry Muller"
+      ],
+      "countryCode": "MHL",
+      "fullName": "Phillip H. Muller",
+      "id": "phillip-h-muller",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Phillip_H._Muller_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2024-11-06",
+          "id": "phillip-h-muller-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1984-01-01",
+          "title": "Member of the Legislature of the Marshall Islands"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2020-01-13",
+          "id": "phillip-h-muller-p2",
+          "ministry": "Ministry of Foreign Affairs",
+          "portfolio": "foreign_affairs",
+          "startDate": "2012-01-09",
+          "title": "Minister of Foreign Affairs"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1999-01-01",
+          "id": "phillip-h-muller-p3",
+          "ministry": "Ministry of Foreign Affairs",
+          "portfolio": "foreign_affairs",
+          "startDate": "1994-01-01",
+          "title": "Minister of Foreign Affairs"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1994-01-01",
+          "id": "phillip-h-muller-p4",
+          "ministry": "Ministry of Education",
+          "portfolio": "education",
+          "startDate": "1986-01-01",
+          "title": "Minister of Education"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q7185695"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Phillip_H._Muller"
+        }
+      ],
+      "summary": "Phillip Henry Muller (born January 2, 1956) is a Marshallese politician and diplomat. From 1982 to 1984, Muller was the Deputy Minister of Foreign Affairs for the Marshall Islands.",
+      "wikidataId": "Q7185695"
+    },
+    {
+      "aliases": [
+        "Thomas D. Kijiner",
+        "Thomas Kijiner Sr"
+      ],
+      "countryCode": "MHL",
+      "fullName": "Tom Kijiner",
+      "id": "tom-kijiner",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Kijiner_ambassador_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2003-01-01",
+          "id": "tom-kijiner-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1979-01-01",
+          "title": "Member of the Legislature of the Marshall Islands"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1994-01-01",
+          "id": "tom-kijiner-p2",
+          "ministry": "Ministry of Foreign Affairs",
+          "portfolio": "foreign_affairs",
+          "startDate": "1988-01-01",
+          "title": "Minister of Foreign Affairs"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1988-01-01",
+          "id": "tom-kijiner-p3",
+          "ministry": "Ministry of Finance",
+          "portfolio": "finance",
+          "startDate": "1984-01-01",
+          "title": "Minister of Finance"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1984-01-01",
+          "id": "tom-kijiner-p4",
+          "ministry": "Ministry of Education",
+          "portfolio": "education",
+          "startDate": "1979-01-01",
+          "title": "Minister of Education"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q108443120"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tom_Kijiner"
+        }
+      ],
+      "summary": "Tom D. Kijiner (born 29 August 1945) is a Marshallese politician and former government minister.",
+      "wikidataId": "Q108443120"
+    },
+    {
+      "aliases": [],
+      "countryCode": "MHL",
+      "fullName": "Witten Philippo",
+      "id": "witten-philippo",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/US_Navy_070901-N-9421C-068_Pacific_Partnership_-_Minister_Witten_T._Philippo_on_USS_Peleliu_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2008-01-01",
+          "id": "witten-philippo-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1997-01-01",
+          "title": "Member of the Legislature of the Marshall Islands"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2008-01-01",
+          "id": "witten-philippo-p2",
+          "ministry": "Ministry of Justice, Immigration and Labour",
+          "portfolio": "labour",
+          "startDate": "2006-01-01",
+          "title": "Minister of Justice, Immigration and Labour"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2006-03-01",
+          "id": "witten-philippo-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2004-02-01",
+          "title": "Minister in Assistance to the President of Marshall Islands"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2004-01-01",
+          "id": "witten-philippo-p4",
+          "ministry": "Ministry of Justice, Immigration and Labour",
+          "portfolio": "labour",
+          "startDate": "2000-01-01",
+          "title": "Minister of Justice, Immigration and Labour"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q123286152"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Witten_Philippo"
+        }
+      ],
+      "summary": "Witten T. Philippo (born 1958) is a Marshallese judge and politician and former Minister in Assistance to the President of Marshall Islands.",
+      "wikidataId": "Q123286152"
     }
   ],
   "trips": [
@@ -1998,6 +3039,33 @@
         "countryCode": "CHE",
         "region": "Europe"
       },
+      "endDate": "2010-05-31",
+      "engagements": [],
+      "eventName": "World Health Assembly",
+      "id": "amenta-matthew--2010-05-01--CHE",
+      "officialId": "amenta-matthew",
+      "purpose": "Led or joined their country's delegation to the World Health Assembly (WHA63)",
+      "sources": [
+        {
+          "label": "World Health Organization",
+          "url": "https://apps.who.int/gb/ebwha/pdf_files/WHA63/A63_DIV1.pdf"
+        }
+      ],
+      "startDate": "2010-05-01",
+      "statusHint": null,
+      "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "month",
+      "destination": {
+        "city": "Geneva",
+        "coordinates": [
+          6.15,
+          46.2
+        ],
+        "countryCode": "CHE",
+        "region": "Europe"
+      },
       "endDate": "2022-05-31",
       "engagements": [],
       "eventName": "World Health Assembly",
@@ -2110,8 +3178,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -2229,8 +3297,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -2734,8 +3802,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -2937,8 +4005,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -3003,8 +4071,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -3366,8 +4434,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -3605,8 +4673,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -4297,8 +5365,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -6510,8 +7578,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",

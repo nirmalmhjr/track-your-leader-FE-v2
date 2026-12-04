@@ -33,7 +33,7 @@
           "url": "https://en.wikipedia.org/wiki/Abelardo_de_la_Espriella"
         }
       ],
-      "summary": "Abelardo Gabriel de la Espriella Otero (born 31 July 1978) is a Colombian lawyer, businessman, and politician who has served as the 36th president of Colombia since 2026. He is the founder and leader of the far-right Defenders of the Homeland party, established initially as a movement in 2024.",
+      "summary": "Abelardo Gabriel de la Espriella Otero (born 31 July 1978) is a Colombian lawyer and businessman serving as the 36th president of Colombia since 2026. He is the founder and leader of the far-right Defenders of the Homeland party, established initially as a movement in 2025.",
       "wikidataId": "Q137204778"
     },
     {
@@ -649,6 +649,28 @@
           "portfolio": null,
           "startDate": "1953-06-13",
           "title": "President of Colombia"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "1953-06-01",
+          "id": "gustavo-rojas-pinilla-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1953-05-31",
+          "title": "General Commander of the Military Forces"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "1951-06-01",
+          "id": "gustavo-rojas-pinilla-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1950-01-01",
+          "title": "General Commander of the Military Forces"
         }
       ],
       "sources": [
@@ -1623,7 +1645,7 @@
       "fullName": "Alexandra Falla",
       "id": "alexandra-falla",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexandra_Falla.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -1932,6 +1954,52 @@
       "wikidataId": "Q4723889"
     },
     {
+      "aliases": [
+        "Alicia Victoria Arango Olmos"
+      ],
+      "countryCode": "COL",
+      "fullName": "Alicia Arango Olmos",
+      "id": "alicia-arango-olmos",
+      "party": "Democratic Centre",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alicia_Arango.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2020-12-22",
+          "id": "alicia-arango-olmos-p1",
+          "ministry": "Ministry of the Interior of Colombia",
+          "portfolio": "home_affairs",
+          "startDate": "2020-02-14",
+          "title": "Minister of the Interior of Colombia"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2020-02-07",
+          "id": "alicia-arango-olmos-p2",
+          "ministry": "Ministry of Labour",
+          "portfolio": "labour",
+          "startDate": "2018-08-07",
+          "title": "Minister of Labour"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q20994745"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alicia_Arango"
+        }
+      ],
+      "summary": "Alicia Victoria Arango Olmos (born 1 October 1958) is a Colombian politician and businesswoman, who served as the Minister of Interior and the Minister of Labor of Colombia. She was previously the private secretary of President Álvaro Uribe's Casa de Nariño and the nation's ambassador to the United Nations at Geneva.",
+      "wikidataId": "Q20994745"
+    },
+    {
       "aliases": [],
       "countryCode": "COL",
       "fullName": "Alma Beatriz Rengifo",
@@ -2106,7 +2174,7 @@
       "fullName": "Ana María Vesga",
       "id": "ana-maria-vesga-col",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ana_Mar%C3%ADa_Vesga.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -2219,7 +2287,7 @@
           "url": "https://www.wikidata.org/wiki/Q5675763"
         }
       ],
-      "summary": "Civil servant, Colombia.",
+      "summary": "",
       "wikidataId": "Q5675763"
     },
     {
@@ -2586,7 +2654,7 @@
           "url": "https://www.wikidata.org/wiki/Q5702174"
         }
       ],
-      "summary": "Civil servant, Colombia.",
+      "summary": "",
       "wikidataId": "Q5702174"
     },
     {
@@ -3940,25 +4008,25 @@
         },
         {
           "categories": [
-            "diplomat"
+            "legislator"
           ],
-          "endDate": "2010-11-22",
+          "endDate": "2006-07-20",
           "id": "claudia-blum-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2006-09-11",
-          "title": "Permanent Representative of Colombia to the United Nations"
+          "startDate": "1990-07-20",
+          "title": "Member of the Senate of Colombia"
         },
         {
           "categories": [
-            "legislator"
+            "senior_official"
           ],
           "endDate": "2006-07-20",
           "id": "claudia-blum-p3",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1990-07-20",
-          "title": "Member of the Senate of Colombia"
+          "startDate": "2005-07-20",
+          "title": "President of the Congress of Colombia"
         }
       ],
       "sources": [
@@ -4829,7 +4897,7 @@
           "url": "https://www.wikidata.org/wiki/Q73824457"
         }
       ],
-      "summary": "Squash player, Colombia.",
+      "summary": "",
       "wikidataId": "Q73824457"
     },
     {
@@ -5410,42 +5478,6 @@
     },
     {
       "aliases": [
-        "Freddy Padilla de Leon",
-        "Fredy Padilla de León"
-      ],
-      "countryCode": "COL",
-      "fullName": "Freddy Padilla de León",
-      "id": "freddy-padilla-de-leon",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Freddy_Padilla_de_Leon.png?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2009-08-06",
-          "id": "freddy-padilla-de-leon-p1",
-          "ministry": "Ministry of Defense of Colombia",
-          "portfolio": "defence",
-          "startDate": "2009-03-19",
-          "title": "Minister of Defense of Colombia"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q5496898"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Freddy_Padilla_de_Le%C3%B3n"
-        }
-      ],
-      "summary": "General Freddy José Padilla de León is a retired General of the Army of Colombia and currently serves as Ambassador of Colombia to Austria and Permanent Representative to the United Nations Office at Vienna. Prior to this diplomatic post General Padilla served as the General Commander of the Armed Forces of Colombia from 2006 to 2010, and as such assumed the Ministry of National Defence ad interim in 2009.",
-      "wikidataId": "Q5496898"
-    },
-    {
-      "aliases": [
         "Gabriel Betancourt Mejia",
         "Gabriel Betancur Mejía"
       ],
@@ -6015,6 +6047,41 @@
     },
     {
       "aliases": [
+        "Guillermo John Roque Fernández de Soto Valderrama"
+      ],
+      "countryCode": "COL",
+      "fullName": "Guillermo Fernández de Soto",
+      "id": "guillermo-fernandez-de-soto",
+      "party": "Colombian Conservative Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fernandez_de_Soto.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2002-01-01",
+          "id": "guillermo-fernandez-de-soto-p1",
+          "ministry": "Ministry of Foreign Affairs of Colombia",
+          "portfolio": "foreign_affairs",
+          "startDate": "1998-01-01",
+          "title": "Minister of Foreign Affairs of Colombia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q11682271"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Guillermo_Fern%C3%A1ndez_de_Soto"
+        }
+      ],
+      "summary": "Guillermo John Roque Fernández de Soto Valderrama (born 27 September 1953) is a Colombian lawyer and diplomat, who has served as Secretary General of the Andean Community of Nations, Minister of Foreign Affairs of Colombia, Ambassador of Colombia to the Kingdom of the Netherlands, and designated-Ambassador Extraordinary and Plenipotenciary, Permanent Representative of Colombia to the United Nations in New York.",
+      "wikidataId": "Q11682271"
+    },
+    {
+      "aliases": [
         "Ministro del Deporte"
       ],
       "countryCode": "COL",
@@ -6474,7 +6541,7 @@
       "fullName": "Ilva Myriam Hoyos",
       "id": "ilva-myriam-hoyos",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ilva_Myriam_Hoyos.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -6532,7 +6599,7 @@
       "fullName": "Indalecio Dangond",
       "id": "indalecio-dangond",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ministro_de_Agricultura.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -6637,7 +6704,7 @@
           "url": "https://en.wikipedia.org/wiki/Irene_V%C3%A9lez_Torres"
         }
       ],
-      "summary": "Irene Vélez Torres (born August 2, 1982) is a Colombian philosopher, educator, geographer, activist, and politician who served as Minister of Environment and Sustainable Development and Director of the National Environmental Licensing Authority from 2025 to 2026. Previously, she served as minister of Mines and Energy and cónsul general for Colombia in United Kingdom Born in Bogotá, D.C., she holds a degree in Philosophy from the National University of Colombia.",
+      "summary": "Irene Vélez Torres (born August 2, 1982) is a Colombian philosopher and doctor in political geography. She is currently Director of the Colombian National Environmental Agency.",
       "wikidataId": "Q92446635"
     },
     {
@@ -7253,7 +7320,7 @@
       "fullName": "Jorge Mora López",
       "id": "jorge-mora-lopez",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jorge_Eduardo_Mora.png?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/260812-F-MN500-5012_-_55500312476_Minister_of_Defense_of_Colombia_Jorge_Eduardo_Mora_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -7597,7 +7664,7 @@
           "url": "https://en.wikipedia.org/wiki/Juan_Carlos_Echeverry_(politician)"
         }
       ],
-      "summary": "Juan Carlos Echeverry Garzón (born 12 September 1962) is a Colombian economist and current president of Banco de Bogotá.",
+      "summary": "Juan Carlos Echeverry Garzón (born 12 September 1962) is a Colombian economist, former Minister of Finance and Public Credit, and former president of Banco de Bogotá.",
       "wikidataId": "Q6299244"
     },
     {
@@ -8647,39 +8714,6 @@
       "wikidataId": "Q4495729"
     },
     {
-      "aliases": [],
-      "countryCode": "COL",
-      "fullName": "Luis Fernando Navarro Jiménez",
-      "id": "luis-fernando-navarro-jimenez",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/General_Luis_Navarro_Jim%C3%A9nez.png?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2019-11-12",
-          "id": "luis-fernando-navarro-jimenez-p1",
-          "ministry": "Ministry of Defense of Colombia",
-          "portfolio": "defence",
-          "startDate": "2019-11-06",
-          "title": "Minister of Defense of Colombia"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q59663279"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Luis_Fernando_Navarro_Jim%C3%A9nez"
-        }
-      ],
-      "summary": "Luis Fernando Navarro Jiménez (born 4 November 1960) is a Colombian general and politician who has served as Secretary of Government of Cundinamarca since 2024.",
-      "wikidataId": "Q59663279"
-    },
-    {
       "aliases": [
         "Luis Fernando Ramirez"
       ],
@@ -9201,17 +9235,6 @@
           "portfolio": "foreign_affairs",
           "startDate": "2010-08-07",
           "title": "Minister of Foreign Affairs of Colombia"
-        },
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": "2006-09-11",
-          "id": "maria-angela-holguin-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2004-09-16",
-          "title": "Permanent Representative of Colombia to the United Nations"
         }
       ],
       "sources": [
@@ -9292,6 +9315,54 @@
       ],
       "summary": "Minister of Transport of Colombia.",
       "wikidataId": "Q127513288"
+    },
+    {
+      "aliases": [
+        "Maria Emma Mejia Velez",
+        "María Emma Mejía"
+      ],
+      "countryCode": "COL",
+      "fullName": "María Emma Mejía Vélez",
+      "id": "maria-emma-mejia-velez",
+      "party": "Alternative Democratic Pole",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/MariaEmmaMejiaV.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1998-03-26",
+          "id": "maria-emma-mejia-velez-p1",
+          "ministry": "Ministry of Foreign Affairs of Colombia",
+          "portfolio": "foreign_affairs",
+          "startDate": "1996-07-10",
+          "title": "Minister of Foreign Affairs of Colombia"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "maria-emma-mejia-velez-p2",
+          "ministry": "Ministry of Education of Colombia",
+          "portfolio": "education",
+          "startDate": null,
+          "title": "Minister of Education of Colombia",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q3064569"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mar%C3%ADa_Emma_Mej%C3%ADa_V%C3%A9lez"
+        }
+      ],
+      "summary": "María Emma Mejía Vélez (born 27 September 1953) is a Colombian politician, diplomat, and journalist. She was the Permanent Representative of Colombia to the United Nations in New York.",
+      "wikidataId": "Q3064569"
     },
     {
       "aliases": [
@@ -10132,7 +10203,7 @@
           "url": "https://en.wikipedia.org/wiki/Mery_Janneth_Guti%C3%A9rrez"
         }
       ],
-      "summary": "Mery Janneth Gutiérrez (born 1 January 1971) is a lawyer specialized in contract law, specialist in management and ICT, as well as in insolvency regime appointed as Minister of ICT of Colombia on August 7, 2022. She is currently serving as Manager of Programar Televisión and legal adviser.",
+      "summary": "Mery Janneth Gutiérrez is a lawyer specializing in contract law, specialist in management and ICT, who served briefly as Minister of ICT of Colombia on August 7, 2022. She is currently serving as manager of Programar Televisión and legal adviser.",
       "wikidataId": "Q119144468"
     },
     {
@@ -10606,7 +10677,7 @@
       "fullName": "Omar Bula",
       "id": "omar-bula",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Omar_Bula_Escobar.png?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Secretary_Rubio_Participates_in_Strategic_Civil_Nuclear_Cooperation_and_Critical_Minerals_Framework_MOU(Minister_Omar_Bula_Escobar)_(55516801468)_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -10815,7 +10886,7 @@
           "url": "https://en.wikipedia.org/wiki/Patricia_Duque"
         }
       ],
-      "summary": "Patricia Duque Cruz is a Colombian business administrator and politician. She has served as Minister of Sports of Colombia since 2025.",
+      "summary": "Patricia Duque Cruz is a Colombian business administrator and politician. She has served as Minister of Sports of Colombia between 2025 and 2026.",
       "wikidataId": "Q132912964"
     },
     {
@@ -11724,6 +11795,7 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "ESP",
           "endDate": "2011-06-07",
           "id": "rosa-yolanda-villavicencio-p2",
           "ministry": null,
@@ -12522,33 +12594,51 @@
       "wikidataId": "Q17633066"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Freddy Padilla de Leon",
+        "Fredy Padilla de León"
+      ],
       "countryCode": "COL",
-      "fullName": "Erick Rodriguez Aparicio",
-      "id": "erick-rodriguez-aparicio",
+      "fullName": "Freddy Padilla de León",
+      "id": "freddy-padilla-de-leon",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Freddy_Padilla_de_Leon.png?width=160",
       "positions": [
         {
           "categories": [
             "senior_official"
           ],
-          "endDate": null,
-          "id": "erick-rodriguez-aparicio-p1",
+          "endDate": "2010-08-06",
+          "id": "freddy-padilla-de-leon-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
-          "title": "Chief of Defense"
+          "startDate": "2006-08-15",
+          "title": "General Commander of the Military Forces"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2009-08-06",
+          "id": "freddy-padilla-de-leon-p2",
+          "ministry": "Ministry of Defense of Colombia",
+          "portfolio": "defence",
+          "startDate": "2009-03-19",
+          "title": "Minister of Defense of Colombia"
         }
       ],
       "sources": [
         {
-          "label": "CIA World Leaders",
-          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/colombia/"
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q5496898"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Freddy_Padilla_de_Le%C3%B3n"
         }
       ],
-      "summary": "",
-      "wikidataId": null
+      "summary": "General Freddy José Padilla de León is a retired General of the Army of Colombia and currently serves as Ambassador of Colombia to Austria and Permanent Representative to the United Nations Office at Vienna. Prior to this diplomatic post General Padilla served as the General Commander of the Armed Forces of Colombia from 2006 to 2010, and as such assumed the Ministry of National Defence ad interim in 2009.",
+      "wikidataId": "Q5496898"
     },
     {
       "aliases": [],
@@ -12698,6 +12788,50 @@
       "wikidataId": "Q104783211"
     },
     {
+      "aliases": [],
+      "countryCode": "COL",
+      "fullName": "Luis Fernando Navarro Jiménez",
+      "id": "luis-fernando-navarro-jimenez",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/General_Luis_Navarro_Jim%C3%A9nez.png?width=160",
+      "positions": [
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2022-08-26",
+          "id": "luis-fernando-navarro-jimenez-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2018-12-14",
+          "title": "General Commander of the Military Forces"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2019-11-12",
+          "id": "luis-fernando-navarro-jimenez-p2",
+          "ministry": "Ministry of Defense of Colombia",
+          "portfolio": "defence",
+          "startDate": "2019-11-06",
+          "title": "Minister of Defense of Colombia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q59663279"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Luis_Fernando_Navarro_Jim%C3%A9nez"
+        }
+      ],
+      "summary": "Luis Fernando Navarro Jiménez (born 4 November 1960) is a Colombian general and politician who has served as Secretary of Government of Cundinamarca since 2024.",
+      "wikidataId": "Q59663279"
+    },
+    {
       "aliases": [
         "Nicolas Gomez Arenas"
       ],
@@ -12731,63 +12865,6 @@
       ],
       "summary": "Nicolás Gómez Arenas (born 22 September 1997) is a Colombian politician serving as chief of staff of the Casa de Nariño since 2026. From 2021 to 2026, he served as political secretary of the National Salvation Movement.",
       "wikidataId": "Q140461644"
-    },
-    {
-      "aliases": [
-        "Alicia Victoria Arango Olmos"
-      ],
-      "countryCode": "COL",
-      "fullName": "Alicia Arango Olmos",
-      "id": "alicia-arango-olmos",
-      "party": "Democratic Centre",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alicia_Arango.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": "2022-07-01",
-          "id": "alicia-arango-olmos-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2020-12-22",
-          "title": "Permanent Representative of Colombia to the United Nations"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2020-12-22",
-          "id": "alicia-arango-olmos-p2",
-          "ministry": "Ministry of the Interior of Colombia",
-          "portfolio": "home_affairs",
-          "startDate": "2020-02-14",
-          "title": "Minister of the Interior of Colombia"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2020-02-07",
-          "id": "alicia-arango-olmos-p3",
-          "ministry": "Ministry of Labour",
-          "portfolio": "labour",
-          "startDate": "2018-08-07",
-          "title": "Minister of Labour"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q20994745"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Alicia_Arango"
-        }
-      ],
-      "summary": "Alicia Victoria Arango Olmos (born 1 October 1958) is a Colombian politician and businesswoman, who served as the Minister of Interior and the Minister of Labor of Colombia. She was previously the private secretary of President Álvaro Uribe's Casa de Nariño and the nation's ambassador to the United Nations at Geneva.",
-      "wikidataId": "Q20994745"
     },
     {
       "aliases": [
@@ -12953,52 +13030,6 @@
       "wikidataId": "Q1442058"
     },
     {
-      "aliases": [
-        "Guillermo John Roque Fernández de Soto Valderrama"
-      ],
-      "countryCode": "COL",
-      "fullName": "Guillermo Fernández de Soto",
-      "id": "guillermo-fernandez-de-soto",
-      "party": "Colombian Conservative Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fernandez_de_Soto.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": "2022-08-07",
-          "id": "guillermo-fernandez-de-soto-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2018-10-13",
-          "title": "Permanent Representative of Colombia to the United Nations"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2002-01-01",
-          "id": "guillermo-fernandez-de-soto-p2",
-          "ministry": "Ministry of Foreign Affairs of Colombia",
-          "portfolio": "foreign_affairs",
-          "startDate": "1998-01-01",
-          "title": "Minister of Foreign Affairs of Colombia"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q11682271"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Guillermo_Fern%C3%A1ndez_de_Soto"
-        }
-      ],
-      "summary": "Guillermo John Roque Fernández de Soto Valderrama (born 27 September 1953) is a Colombian lawyer and diplomat, who has served as Secretary General of the Andean Community of Nations, Minister of Foreign Affairs of Colombia, Ambassador of Colombia to the Kingdom of the Netherlands, and designated-Ambassador Extraordinary and Plenipotenciary, Permanent Representative of Colombia to the United Nations in New York.",
-      "wikidataId": "Q11682271"
-    },
-    {
       "aliases": [],
       "countryCode": "COL",
       "fullName": "Jorge Jaller",
@@ -13117,65 +13148,6 @@
       ],
       "summary": "María Consuelo \"Conchi\" Araújo Castro (Valledupar, October 27, 1971) is a Colombian politician. She was Minister of Culture from 2002 to 2006, and Minister of Foreign Affairs from 2006 to 2007 in the government of Álvaro Uribe Vélez.",
       "wikidataId": "Q508580"
-    },
-    {
-      "aliases": [
-        "Maria Emma Mejia Velez",
-        "María Emma Mejía"
-      ],
-      "countryCode": "COL",
-      "fullName": "María Emma Mejía Vélez",
-      "id": "maria-emma-mejia-velez",
-      "party": "Alternative Democratic Pole",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/MariaEmmaMejiaV.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": "2018-10-01",
-          "id": "maria-emma-mejia-velez-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2014-02-18",
-          "title": "Permanent Representative of Colombia to the United Nations"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1998-03-26",
-          "id": "maria-emma-mejia-velez-p2",
-          "ministry": "Ministry of Foreign Affairs of Colombia",
-          "portfolio": "foreign_affairs",
-          "startDate": "1996-07-10",
-          "title": "Minister of Foreign Affairs of Colombia"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "maria-emma-mejia-velez-p3",
-          "ministry": "Ministry of Education of Colombia",
-          "portfolio": "education",
-          "startDate": null,
-          "title": "Minister of Education of Colombia",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q3064569"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Mar%C3%ADa_Emma_Mej%C3%ADa_V%C3%A9lez"
-        }
-      ],
-      "summary": "María Emma Mejía Vélez (born 27 September 1953) is a Colombian politician, diplomat, and journalist. She was the Permanent Representative of Colombia to the United Nations in New York.",
-      "wikidataId": "Q3064569"
     },
     {
       "aliases": [],
@@ -13318,6 +13290,28 @@
           "portfolio": null,
           "startDate": "2002-08-07",
           "title": "President of Colombia"
+        },
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": "1998-01-01",
+          "id": "alvaro-uribe-velez-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1995-01-01",
+          "title": "Governor of Antioquia"
+        },
+        {
+          "categories": [
+            "local_leader"
+          ],
+          "endDate": "1982-12-16",
+          "id": "alvaro-uribe-velez-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1982-08-26",
+          "title": "Mayor of Medellín"
         }
       ],
       "sources": [
@@ -14769,35 +14763,6 @@
     }
   ],
   "trips": [
-    {
-      "datePrecision": "month",
-      "destination": {
-        "city": "Tel Aviv",
-        "coordinates": [
-          34.78,
-          32.08
-        ],
-        "countryCode": "ISR",
-        "region": "Asia"
-      },
-      "endDate": "2026-10-31",
-      "engagements": [
-        "Announced by Vice President José Manuel Restrepo after meetings with Israeli officials."
-      ],
-      "eventName": null,
-      "id": "abelardo-de-la-espriella--2026-10-01--ISR",
-      "officialId": "abelardo-de-la-espriella",
-      "purpose": "Reported as one of the first planned international trips of the administration, focused on restoring and strengthening bilateral relations,…",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Abelardo_de_la_Espriella"
-        }
-      ],
-      "startDate": "2026-10-01",
-      "statusHint": "planned",
-      "type": "bilateral_meeting"
-    },
     {
       "datePrecision": "day",
       "destination": {
@@ -22960,8 +22925,8 @@
       "destination": {
         "city": "Sharm El Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -25809,7 +25774,7 @@
       "eventName": null,
       "id": "gustavo-petro--2025-05-18--VAT",
       "officialId": "gustavo-petro",
-      "purpose": "Attended the Papal inauguration of Pope Leo XIV.",
+      "purpose": "Attending Papal inauguration of Pope Leo XIVThey discussed strong Holy See–Colombia relations and the Church's role in supporting peace and…",
       "sources": [
         {
           "label": "Wikipedia",
@@ -26659,11 +26624,11 @@
       "eventName": null,
       "id": "ivan-duque--2018-10-22--VAT",
       "officialId": "ivan-duque",
-      "purpose": "Private audience with His Holiness Pope Francis",
+      "purpose": "Pope Francis met Colombian President Iván Duque.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Iv%C3%A1n_Duque"
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_Holy_See_under_Pope_Francis"
         },
         {
           "label": "COLT dataset",
@@ -27378,7 +27343,7 @@
       "eventName": null,
       "id": "ivan-duque--2020-01-14--GTM",
       "officialId": "ivan-duque",
-      "purpose": "Inauguration of President Alejandro Giammattei",
+      "purpose": "Inauguration of President Alejandro Giammattei.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -27439,7 +27404,7 @@
       "eventName": null,
       "id": "ivan-duque--2020-03-01--URY",
       "officialId": "ivan-duque",
-      "purpose": "Attendance to the inauguration of President",
+      "purpose": "Inauguration of President Luis Lacalle Pou.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -27480,7 +27445,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Iv%C3%A1n_Duque"
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_United_States%3A_South_America"
         },
         {
           "label": "COLT dataset",
@@ -28026,7 +27991,7 @@
       "eventName": null,
       "id": "ivan-duque--2021-11-07--ISR",
       "officialId": "ivan-duque",
-      "purpose": "Meeting with the Prime Minister, Naftalí Bennett and the President, Isaac Herzog",
+      "purpose": "Meeting with the Prime Minister, Naftalí Bennett and the President, Isaac Herzog.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -28323,7 +28288,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Iv%C3%A1n_Duque"
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_United_States%3A_South_America"
         },
         {
           "label": "COLT dataset",

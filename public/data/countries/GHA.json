@@ -105,7 +105,7 @@
           "url": "https://en.wikipedia.org/wiki/Edward_Akufo-Addo"
         }
       ],
-      "summary": "Edward Akufo-Addo (26 June 1906 – 17 July 1979) was a Ghanaian politician and lawyer. He was a member of the \"Big Six\" leaders of the United Gold Coast Convention (UGCC) and one of the founding fathers of Ghana who engaged in the fight for Ghana's independence.",
+      "summary": "Edward Akufo-Addo (26 June 1906 – 17 July 1979) was a Ghanaian politician and lawyer. He was a member of the \"Big Six\" leaders of the United Gold Coast Convention (UGCC) and one of the so-called founding fathers of Ghana who engaged in the fight for Ghana's independence.",
       "wikidataId": "Q50989"
     },
     {
@@ -147,6 +147,7 @@
     {
       "aliases": [
         "J J Rawlings",
+        "J.J. Rawlings",
         "Jerry John Rawlings",
         "Junior Jesus",
         "Papa J"
@@ -717,8 +718,7 @@
       "positions": [
         {
           "categories": [
-            "head_of_state",
-            "head_of_government"
+            "head_of_state"
           ],
           "endDate": "1970-08-31",
           "id": "nii-amaa-ollennu-p1",
@@ -2536,7 +2536,7 @@
           "url": "https://en.wikipedia.org/wiki/Charles_Arden-Clarke"
         }
       ],
-      "summary": "Sir Charles Noble Arden-Clarke (25 July 1898 – 16 December 1962) was a British colonial administrator who served in several territories under British rule, including Bechuanaland, Basutoland, Sarawak, Brunei, and the Gold Coast (the territory that became Ghana). He is particularly noted for his role as the last Governor of the Gold Coast and the first Governor-General of independent Ghana.",
+      "summary": "Sir Charles Noble Arden-Clarke (25 July 1898 – 16 December 1962) was a British colonial administrator.",
       "wikidataId": "Q326531"
     },
     {
@@ -3325,7 +3325,7 @@
       "fullName": "Emelia Arthur",
       "id": "emelia-arthur",
       "party": "National Democratic Congress",
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Emelia_Arthur_%26_Dzifa_Gomashie_at_249th_U.S._Independence_Day_Celebration_in_Ghana_(2025)_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -5105,35 +5105,6 @@
       "wikidataId": "Q1234869"
     },
     {
-      "aliases": [],
-      "countryCode": "GHA",
-      "fullName": "Joseph Bukari Nikpe",
-      "id": "joseph-bukari-nikpe",
-      "party": null,
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "joseph-bukari-nikpe-p1",
-          "ministry": "Ministry of Transportation",
-          "portfolio": "transport",
-          "startDate": null,
-          "title": "Minister of Transportation"
-        }
-      ],
-      "sources": [
-        {
-          "label": "CIA World Leaders",
-          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/ghana/"
-        }
-      ],
-      "summary": "",
-      "wikidataId": null
-    },
-    {
       "aliases": [
         "Hon Joseph Cudjoe"
       ],
@@ -5238,6 +5209,74 @@
     },
     {
       "aliases": [
+        "Joseph Bukari Nikpe"
+      ],
+      "countryCode": "GHA",
+      "fullName": "Joseph Nikpe Bukari",
+      "id": "joseph-nikpe-bukari",
+      "party": "National Democratic Congress",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/JOSEPH_NIKPE_BUKARI.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "joseph-nikpe-bukari-p1",
+          "ministry": "Ministry of Transportation",
+          "portfolio": "transport",
+          "startDate": null,
+          "title": "Minister of Transportation"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "joseph-nikpe-bukari-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2021-01-07",
+          "title": "Member of the 8th Parliament of the 4th Republic of Ghana"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2017-01-06",
+          "id": "joseph-nikpe-bukari-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2013-01-07",
+          "title": "Member of the 6th Parliament of the 4th Republic of Ghana"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2013-01-06",
+          "id": "joseph-nikpe-bukari-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2009-01-07",
+          "title": "Member of the 5th Parliament of the 4th Republic of Ghana"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/ghana/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Joseph_Bukari"
+        }
+      ],
+      "summary": "Joseph Nikpe Bukari (born October 3, 1969) is a Ghanaian politician and was a member of the Sixth Parliament of the Fourth Republic of Ghana as well as the Seventh Parliament of the Fourth Republic of Ghana representing the Saboba Constituency in the Northern Region of Ghana.",
+      "wikidataId": "Q84411268"
+    },
+    {
+      "aliases": [
         "Auntie Joyce",
         "Joyce Rosalind Aryee"
       ],
@@ -5308,7 +5347,7 @@
           "categories": [
             "minister"
           ],
-          "endDate": "1998-01-01",
+          "endDate": "1998-11-17",
           "id": "k-twum-barima-p1",
           "ministry": "Ministry of Food and Agriculture",
           "portfolio": "agriculture",
@@ -6238,11 +6277,9 @@
       "wikidataId": "Q17411276"
     },
     {
-      "aliases": [
-        "Marietta Brew Appiah-Oppong"
-      ],
+      "aliases": [],
       "countryCode": "GHA",
-      "fullName": "Marietta Brew Appiah-Opong",
+      "fullName": "Marietta Brew Appiah-Oppong",
       "id": "marietta-brew-appiah-opong",
       "party": "National Democratic Congress",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Marietta_Brew_Appiah-Oppong_FB_2014-02-04.jpg?width=160",
@@ -8604,10 +8641,10 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Akwasi_Oppong_Fosu"
+          "url": "https://en.wikipedia.org/wiki/Akwasi_Opong-Fosu"
         }
       ],
-      "summary": "Akwasi Opong-Fosu (born 1 February 1958) is a Ghanaian politician. He has been the Member of Parliament for the Amenfi East constituency since 7 January 2013.",
+      "summary": "Akwasi Opong-Fosu (born 1 February 1958) is a Ghanaian politician. He was the Member of Parliament for the Amenfi East constituency from 2013 to 2017.",
       "wikidataId": "Q16199405"
     },
     {
@@ -9053,6 +9090,7 @@
           "categories": [
             "junior_minister"
           ],
+          "countryCode": "FRA",
           "endDate": "2009-01-01",
           "id": "anthony-akoto-osei-p7",
           "ministry": null,
@@ -10757,6 +10795,66 @@
       "wikidataId": "Q1567260"
     },
     {
+      "aliases": [
+        "Hawa Yakubu Ogede",
+        "Iron Lady"
+      ],
+      "countryCode": "GHA",
+      "fullName": "Hawa Yakubu",
+      "id": "hawa-yakubu",
+      "party": "New Patriotic Party",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2005-01-06",
+          "id": "hawa-yakubu-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2001-01-07",
+          "title": "Member of the 3rd Parliament of the 4th Republic of Ghana"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1997-01-06",
+          "id": "hawa-yakubu-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1993-01-07",
+          "title": "Member of the 1st Parliament of the 4th Republic of Ghana"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "countryCode": "AUS",
+          "endDate": null,
+          "id": "hawa-yakubu-p3",
+          "ministry": "Ministry of Tourism",
+          "portfolio": "tourism",
+          "startDate": null,
+          "title": "Minister for Tourism",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q3128736"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hawa_Yakubu"
+        }
+      ],
+      "summary": "Hawa Yakubu Ogede (24 March 1948 – 20 March 2007) was a Ghanaian politician. She was a Member of Parliament in the Fourth Republic of Ghana and also served as Minister for Tourism.",
+      "wikidataId": "Q3128736"
+    },
+    {
       "aliases": [],
       "countryCode": "GHA",
       "fullName": "Ibrahim Adam",
@@ -11268,6 +11366,43 @@
       "wikidataId": "Q58173953"
     },
     {
+      "aliases": [
+        "Hon James Joe Quayson",
+        "Hon James Quayson",
+        "Joe Quayson"
+      ],
+      "countryCode": "GHA",
+      "fullName": "James Gyakye Quayson",
+      "id": "james-gyakye-quayson",
+      "party": "National Democratic Congress",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/JAMES_GYAKYE_QUAYSON.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2023-05-18",
+          "id": "james-gyakye-quayson-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2021-01-07",
+          "title": "Member of the 8th Parliament of the 4th Republic of Ghana"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q110617037"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/James_Gyakye_Quayson"
+        }
+      ],
+      "summary": "James Gyakye Quayson (born 9 October 1952) is a Ghanaian politician who is currently serving as the member of Parliament (MP) for Assin North.",
+      "wikidataId": "Q110617037"
+    },
+    {
       "aliases": [],
       "countryCode": "GHA",
       "fullName": "James Victor Gbeho",
@@ -11593,6 +11728,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "AUS",
           "endDate": "1965-01-01",
           "id": "john-arthur-p3",
           "ministry": null,
@@ -15304,6 +15440,61 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Melbourne",
+        "coordinates": [
+          144.963055555,
+          -37.814166666
+        ],
+        "countryCode": "AUS",
+        "region": "Oceania"
+      },
+      "endDate": "1981-10-07",
+      "engagements": [],
+      "eventName": "1981 Commonwealth Heads of Government Meeting",
+      "id": "isaac-chinebuah--1981-09-30--AUS",
+      "officialId": "isaac-chinebuah",
+      "purpose": "Attended the 1981 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1981_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1981-09-30",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "year",
+      "destination": {
+        "city": "Mexico City",
+        "coordinates": [
+          -99.1332,
+          19.4326
+        ],
+        "countryCode": "MEX",
+        "precision": "country",
+        "region": "Americas"
+      },
+      "endDate": "2026-12-31",
+      "engagements": [],
+      "eventName": null,
+      "id": "james-gyakye-quayson--2026-01-01--MEX",
+      "officialId": "james-gyakye-quayson",
+      "purpose": "Visit to Mexico",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghana%E2%80%93Mexico_relations"
+        }
+      ],
+      "startDate": "2026-01-01",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Banjul",
         "coordinates": [
           -16.5775,
@@ -15688,8 +15879,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -16345,8 +16536,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -17952,8 +18143,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -21988,16 +22179,19 @@
           35.897777777
         ],
         "countryCode": "MLT",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2005-11-27",
       "engagements": [],
-      "eventName": "Commonwealth Heads of Government Meeting (CHOGM)",
+      "eventName": "2005 Commonwealth Heads of Government Meeting",
       "id": "john-kufuor--2005-11-25--MLT",
       "officialId": "john-kufuor",
-      "purpose": "Attended Commonwealth Heads of Government Meeting (CHOGM)",
+      "purpose": "Attended the 2005 Commonwealth Heads of Government Meeting",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2005_Commonwealth_Heads_of_Government_Meeting"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -26657,24 +26851,27 @@
           35.897777777
         ],
         "countryCode": "MLT",
-        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2015-11-30",
+      "endDate": "2015-11-29",
       "engagements": [
         "Gave a public address"
       ],
-      "eventName": "Commonwealth Heads of Government Meeting (CHOGM)",
-      "id": "john-mahama--2015-11-28--MLT",
+      "eventName": "2015 Commonwealth Heads of Government Meeting",
+      "id": "john-mahama--2015-11-27--MLT",
       "officialId": "john-mahama",
-      "purpose": "Attended Commonwealth Heads of Government Meeting (CHOGM)",
+      "purpose": "Attended the 2015 Commonwealth Heads of Government Meeting",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015_Commonwealth_Heads_of_Government_Meeting"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2015-11-28",
+      "startDate": "2015-11-27",
       "statusHint": null,
       "type": "summit"
     },
@@ -28164,6 +28361,61 @@
       "startDate": "2026-09-24",
       "statusHint": null,
       "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Moscow",
+        "coordinates": [
+          37.6175,
+          55.750555555
+        ],
+        "countryCode": "RUS",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2026-10-30",
+      "engagements": [],
+      "eventName": "Meeting with President of Ghana John Dramani Mahama",
+      "id": "john-mahama--2026-10-30--RUS",
+      "officialId": "john-mahama",
+      "purpose": "Meeting with President of Ghana John Dramani Mahama",
+      "sources": [
+        {
+          "label": "Kremlin (CC BY 4.0)",
+          "url": "http://en.kremlin.ru/events/president/news/81124"
+        }
+      ],
+      "startDate": "2026-10-30",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "St. John's",
+        "coordinates": [
+          -61.844722222,
+          17.121111111
+        ],
+        "countryCode": "ATG",
+        "region": "Americas"
+      },
+      "endDate": "2026-11-04",
+      "engagements": [],
+      "eventName": "2026 Commonwealth Heads of Government Meeting",
+      "id": "john-mahama--2026-11-03--ATG",
+      "officialId": "john-mahama",
+      "purpose": "Attended the 2026 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2026-11-03",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -30440,8 +30692,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -34905,22 +35157,25 @@
           -13.833333333
         ],
         "countryCode": "WSM",
-        "precision": "country",
         "region": "Oceania"
       },
-      "endDate": "2024-10-28",
+      "endDate": "2024-10-26",
       "engagements": [],
-      "eventName": "Commonwealth Heads of Government Meeting (CHOGM)",
-      "id": "nana-akufo-addo--2024-10-19--WSM",
+      "eventName": "2024 Commonwealth Heads of Government Meeting",
+      "id": "nana-akufo-addo--2024-10-25--WSM",
       "officialId": "nana-akufo-addo",
-      "purpose": "Attended Commonwealth Heads of Government Meeting (CHOGM)",
+      "purpose": "Attended the 2024 Commonwealth Heads of Government Meeting",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024_Commonwealth_Heads_of_Government_Meeting"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2024-10-19",
+      "startDate": "2024-10-25",
       "statusHint": null,
       "type": "summit"
     },

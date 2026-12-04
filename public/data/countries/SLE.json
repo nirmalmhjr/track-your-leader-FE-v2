@@ -179,13 +179,12 @@
           "categories": [
             "head_of_state"
           ],
-          "endDate": null,
+          "endDate": "1967-03-23",
           "id": "david-lansana-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
-          "title": "President of Sierra Leone",
-          "undated": true
+          "startDate": "1967-03-21",
+          "title": "President of Sierra Leone"
         }
       ],
       "sources": [
@@ -243,7 +242,7 @@
           "url": "https://en.wikipedia.org/wiki/Ernest_Bai_Koroma"
         }
       ],
-      "summary": "Ernest Bai Koroma (born 2 October 1953) is a Sierra Leonean politician who served as the fourth President of Sierra Leone from 17 September 2007 to 4 April 2018. Born and raised in Makeni in northern Sierra Leone, Koroma spent more than 24 years working in the private insurance industry before entering politics in 2002.",
+      "summary": "Ernest Bai Koroma (also known by us as EBK) (born 2 October 1953) is a Sierra Leonean politician who served as the fourth President of Sierra Leone from 17 September 2007 to 4 April 2018. Born and raised in Makeni in northern Sierra Leone, Koroma spent more than 24 years working in the private insurance industry before entering politics in 2002.",
       "wikidataId": "Q57460"
     },
     {
@@ -293,11 +292,11 @@
           "categories": [
             "head_of_state"
           ],
-          "endDate": "1992-01-01",
+          "endDate": "1992-04-29",
           "id": "joseph-saidu-momoh-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1985-01-01",
+          "startDate": "1985-11-28",
           "title": "President of Sierra Leone"
         }
       ],
@@ -337,10 +336,21 @@
         },
         {
           "categories": [
+            "head_of_state"
+          ],
+          "endDate": "1996-03-29",
+          "id": "julius-maada-bio-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1996-01-16",
+          "title": "President of Sierra Leone"
+        },
+        {
+          "categories": [
             "military_leader"
           ],
           "endDate": "1996-01-01",
-          "id": "julius-maada-bio-p2",
+          "id": "julius-maada-bio-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "1995-03-01",
@@ -498,13 +508,12 @@
           "categories": [
             "head_of_state"
           ],
-          "endDate": null,
+          "endDate": "1992-05-01",
           "id": "yahya-kanu-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
-          "title": "President of Sierra Leone",
-          "undated": true
+          "startDate": "1992-04-29",
+          "title": "President of Sierra Leone"
         }
       ],
       "sources": [
@@ -1561,7 +1570,7 @@
           "url": "https://en.wikipedia.org/wiki/Alusine_Fofanah_(politician)"
         }
       ],
-      "summary": "Alusine Fofanah is a Sierra Leonean politician and diplomat. A member of the Sierra Leone People's Party, Fofanah was the Minister of Foreign Affairs and International Cooperation from 1995–1996 and a member of Sierra Leone's Parliament for many years.",
+      "summary": "Alusine Fofanah is a Sierra Leonean politician and diplomat. A member of the Sierra Leone People's Party, Fofanah was the Minister of Foreign Affairs and International Cooperation from 1995 to 1996 and a member of Sierra Leone's Parliament for many years.",
       "wikidataId": "Q4737568"
     },
     {
@@ -4078,6 +4087,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "IDN",
           "endDate": null,
           "id": "shirley-gbujama-p2",
           "ministry": "Ministry of social affairs",
@@ -4090,6 +4100,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "MYS",
           "endDate": null,
           "id": "shirley-gbujama-p3",
           "ministry": "Ministry of Tourism and Culture",
@@ -4711,7 +4722,7 @@
       "aliases": [],
       "countryCode": "SLE",
       "fullName": "Abdulai Conteh",
-      "id": "abdulai-conteh",
+      "id": "abdulai-conteh-blz",
       "party": null,
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Abdulai_Conteh.png?width=160",
       "positions": [
@@ -4719,8 +4730,9 @@
           "categories": [
             "judiciary"
           ],
+          "countryCode": "BLZ",
           "endDate": "2010-08-01",
-          "id": "abdulai-conteh-p1",
+          "id": "abdulai-conteh-blz-p1",
           "ministry": null,
           "portfolio": null,
           "startDate": "2000-01-01",
@@ -4731,7 +4743,7 @@
             "deputy_leader"
           ],
           "endDate": "1992-04-29",
-          "id": "abdulai-conteh-p2",
+          "id": "abdulai-conteh-blz-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "1991-01-01",
@@ -4742,7 +4754,7 @@
             "minister"
           ],
           "endDate": "1984-01-01",
-          "id": "abdulai-conteh-p3",
+          "id": "abdulai-conteh-blz-p3",
           "ministry": "Ministry of Foreign Affairs and International Cooperation",
           "portfolio": "foreign_affairs",
           "startDate": "1977-01-01",
@@ -6332,18 +6344,21 @@
           35.897777777
         ],
         "countryCode": "MLT",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2005-11-27",
       "engagements": [
         "Gave a public address"
       ],
-      "eventName": "Commonwealth Heads of Government Meeting (CHOGM)",
+      "eventName": "2005 Commonwealth Heads of Government Meeting",
       "id": "ahmed-tejan-kabbah--2005-11-25--MLT",
       "officialId": "ahmed-tejan-kabbah",
-      "purpose": "Attended Commonwealth Heads of Government Meeting (CHOGM)",
+      "purpose": "Attended the 2005 Commonwealth Heads of Government Meeting",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2005_Commonwealth_Heads_of_Government_Meeting"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -6358,8 +6373,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -6588,8 +6603,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -9972,8 +9987,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -10060,8 +10075,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -13308,8 +13323,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -14086,22 +14101,25 @@
           -13.833333333
         ],
         "countryCode": "WSM",
-        "precision": "country",
         "region": "Oceania"
       },
-      "endDate": "2024-10-27",
+      "endDate": "2024-10-26",
       "engagements": [],
-      "eventName": "Commonwealth Heads of Government Meeting (CHOGM)",
-      "id": "julius-maada-bio--2024-10-22--WSM",
+      "eventName": "2024 Commonwealth Heads of Government Meeting",
+      "id": "julius-maada-bio--2024-10-25--WSM",
       "officialId": "julius-maada-bio",
-      "purpose": "Attended Commonwealth Heads of Government Meeting (CHOGM)",
+      "purpose": "Attended the 2024 Commonwealth Heads of Government Meeting",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024_Commonwealth_Heads_of_Government_Meeting"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2024-10-22",
+      "startDate": "2024-10-25",
       "statusHint": null,
       "type": "summit"
     },
@@ -15246,6 +15264,61 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Vatican City",
+        "coordinates": [
+          12.453,
+          41.904
+        ],
+        "countryCode": "VAT",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2026-10-08",
+      "engagements": [],
+      "eventName": null,
+      "id": "julius-maada-bio--2026-10-08--VAT",
+      "officialId": "julius-maada-bio",
+      "purpose": "Visit to Vatican City",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_Holy_See_under_Pope_Leo_XIV"
+        }
+      ],
+      "startDate": "2026-10-08",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "St. John's",
+        "coordinates": [
+          -61.844722222,
+          17.121111111
+        ],
+        "countryCode": "ATG",
+        "region": "Americas"
+      },
+      "endDate": "2026-11-04",
+      "engagements": [],
+      "eventName": "2026 Commonwealth Heads of Government Meeting",
+      "id": "julius-maada-bio--2026-11-03--ATG",
+      "officialId": "julius-maada-bio",
+      "purpose": "Attended the 2026 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2026-11-03",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "New York City",
         "coordinates": [
           -74.006111111,
@@ -15526,6 +15599,60 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "New Delhi",
+        "coordinates": [
+          77.208888888,
+          28.613888888
+        ],
+        "countryCode": "IND",
+        "region": "Asia"
+      },
+      "endDate": "1983-11-29",
+      "engagements": [],
+      "eventName": "1983 Commonwealth Heads of Government Meeting",
+      "id": "siaka-stevens--1983-11-23--IND",
+      "officialId": "siaka-stevens",
+      "purpose": "Attended the 1983 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1983_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1983-11-23",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Nassau",
+        "coordinates": [
+          -77.338611111,
+          25.078055555
+        ],
+        "countryCode": "BHS",
+        "region": "Americas"
+      },
+      "endDate": "1985-10-22",
+      "engagements": [],
+      "eventName": "1985 Commonwealth Heads of Government Meeting",
+      "id": "siaka-stevens--1985-10-16--BHS",
+      "officialId": "siaka-stevens",
+      "purpose": "Attended the 1985 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1985-10-16",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Dakar",
         "coordinates": [
           -17.432,
@@ -15664,6 +15791,33 @@
         }
       ],
       "startDate": "1995-11-09",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Valletta",
+        "coordinates": [
+          14.5125,
+          35.897777777
+        ],
+        "countryCode": "MLT",
+        "region": "Europe"
+      },
+      "endDate": "2015-11-29",
+      "engagements": [],
+      "eventName": "2015 Commonwealth Heads of Government Meeting",
+      "id": "victor-bockarie-foh--2015-11-27--MLT",
+      "officialId": "victor-bockarie-foh",
+      "purpose": "Attended the 2015 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2015-11-27",
       "statusHint": null,
       "type": "summit"
     },

@@ -485,13 +485,23 @@
           "categories": [
             "legislator"
           ],
-          "endDate": null,
+          "endDate": "2014-04-01",
           "id": "marie-louise-coleiro-preca-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
-          "title": "Member of the House of Representatives of Malta",
-          "undated": true
+          "startDate": "1998-09-05",
+          "title": "Member of the House of Representatives of Malta"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2014-03-29",
+          "id": "marie-louise-coleiro-preca-p3",
+          "ministry": "Ministry of Family and Social Solidarity",
+          "portfolio": "social_affairs",
+          "startDate": "2013-03-11",
+          "title": "Minister for Family and Social Solidarity"
         }
       ],
       "sources": [
@@ -713,7 +723,7 @@
           "url": "https://en.wikipedia.org/wiki/Dom_Mintoff"
         }
       ],
-      "summary": "Dominic Mintoff was a Maltese socialist politician, architect, and civil engineer who was leader of the Labour Party from 1949 to 1984, and was Prime Minister of Malta from 1955 to 1958, when Malta was still a British colony, and again, following independence, from 1971 to 1984. His tenure as Prime Minister saw the creation of a comprehensive welfare state, nationalisation of large corporations, a substantial increase in the general standard of living and the establishment of the Maltese republic, but was later on marred by accusations of authoritarianism.",
+      "summary": "Dominic Mintoff was a Maltese socialist politician, architect and civil engineer who was leader of the Labour Party from 1949 to 1984, and was Prime Minister of Malta from 1955 to 1958, when Malta was still a British colony, and again, following independence, from 1971 to 1984. His tenure as Prime Minister saw the creation of a comprehensive welfare state, nationalisation of large corporations, a substantial increase in the general standard of living and the establishment of the Maltese republic, though was later marred by a degree of economic stagnation, accusations of authoritarian practices and outbreaks of political violence.",
       "wikidataId": "Q167307"
     },
     {
@@ -887,6 +897,7 @@
           "categories": [
             "regional_leader"
           ],
+          "countryCode": "SLE",
           "endDate": "1961-04-27",
           "id": "maurice-henry-dorman-p2",
           "ministry": null,
@@ -1023,25 +1034,25 @@
         },
         {
           "categories": [
-            "deputy_leader"
+            "minister"
           ],
           "endDate": null,
           "id": "chris-fearne-p2",
+          "ministry": "Ministry of Health",
+          "portfolio": "health",
+          "startDate": null,
+          "title": "Minister for Health"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2024-09-17",
+          "id": "chris-fearne-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2017-07-17",
           "title": "Deputy Prime Minister of Malta"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "chris-fearne-p3",
-          "ministry": "Ministry of Health",
-          "portfolio": "health",
-          "startDate": "2016-04-28",
-          "title": "Minister for Health"
         },
         {
           "categories": [
@@ -1120,6 +1131,112 @@
       "wikidataId": "Q5622909"
     },
     {
+      "aliases": [
+        "Ian Konkos Borg"
+      ],
+      "countryCode": "MLT",
+      "fullName": "Ian Borg",
+      "id": "ian-borg",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ian_Borg_in_Vienna_on_19_October_2023_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": null,
+          "id": "ian-borg-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2024-09-17",
+          "title": "Deputy Prime Minister of Malta"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "ian-borg-p2",
+          "ministry": "Ministry of Foreign Affairs",
+          "portfolio": "foreign_affairs",
+          "startDate": "2022-03-30",
+          "title": "Minister for Foreign Affairs"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "ian-borg-p3",
+          "ministry": "Ministry of Foreign and European Affairs and Trade",
+          "portfolio": "foreign_affairs",
+          "startDate": "2022-03-30",
+          "title": "Minister for Foreign and European Affairs and Trade"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "ian-borg-p4",
+          "ministry": "Ministry of Health",
+          "portfolio": "health",
+          "startDate": "2026-06-04",
+          "title": "Minister for Health"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-06-04",
+          "id": "ian-borg-p5",
+          "ministry": "Ministry of Tourism",
+          "portfolio": "tourism",
+          "startDate": "2024-11-27",
+          "title": "Minister for Tourism"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2022-03-30",
+          "id": "ian-borg-p6",
+          "ministry": "Ministry of Transport, Infrastructure and Capital Projects",
+          "portfolio": "transport",
+          "startDate": "2020-01-15",
+          "title": "Minister for Transport, Infrastructure and Capital Projects"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "ian-borg-p7",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2024-09-17",
+          "title": "Member of the 13th House of Representatives of Malta",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q38220741"
+        },
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/malta/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ian_Borg"
+        }
+      ],
+      "summary": "Ian Borg (born 1986) is a Maltese politician currently serving as Deputy Prime Minister and Minister for Health.",
+      "wikidataId": "Q38220741"
+    },
+    {
       "aliases": [],
       "countryCode": "MLT",
       "fullName": "Louis Grech",
@@ -1140,10 +1257,21 @@
         },
         {
           "categories": [
-            "minister"
+            "legislator"
           ],
           "endDate": "2017-06-05",
           "id": "louis-grech-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2013-01-01",
+          "title": "Member of the House of Representatives of Malta"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2017-06-05",
+          "id": "louis-grech-p3",
           "ministry": "Ministry of European Affairs",
           "portfolio": null,
           "startDate": "2013-03-13",
@@ -1268,7 +1396,7 @@
           "id": "aaron-farrugia-p1",
           "ministry": "Ministry of Transport, Infrastructure and Capital Projects",
           "portfolio": "transport",
-          "startDate": "2022-03-30",
+          "startDate": null,
           "title": "Minister for Transport, Infrastructure and Capital Projects"
         },
         {
@@ -1359,7 +1487,7 @@
       "fullName": "Anton Refalo",
       "id": "anton-refalo",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anton_Refalo_in_2025.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -1483,6 +1611,18 @@
           "portfolio": "home_affairs",
           "startDate": "2020-01-15",
           "title": "Minister for Home Affairs, Security, Reforms and Equality"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "byron-camilleri-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the 13th House of Representatives of Malta",
+          "undated": true
         }
       ],
       "sources": [
@@ -1497,73 +1637,6 @@
       ],
       "summary": "Byron Camilleri (born 28 January 1988) is a Maltese lawyer and politician from the Labour Party serving in the Parliament of Malta. He has served as the mayor of Fgura from 2010 to 2017 and is now serving as Minister for Education and Sports.",
       "wikidataId": "Q37861044"
-    },
-    {
-      "aliases": [],
-      "countryCode": "MLT",
-      "fullName": "Carmelo Abela",
-      "id": "carmelo-abela",
-      "party": "Labour Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Carmelo_Abela_at_2016_Prague_Process_press_conference.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2022-03-30",
-          "id": "carmelo-abela-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2020-01-15",
-          "title": "Minister within the Office of the Prime Minister"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2020-01-15",
-          "id": "carmelo-abela-p2",
-          "ministry": "Ministry of Foreign Affairs",
-          "portfolio": "foreign_affairs",
-          "startDate": "2017-06-09",
-          "title": "Minister for Foreign Affairs"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2017-06-09",
-          "id": "carmelo-abela-p3",
-          "ministry": "Ministry of Home Affairs",
-          "portfolio": "home_affairs",
-          "startDate": "2014-12-09",
-          "title": "Minister for Home Affairs"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "carmelo-abela-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the 13th House of Representatives of Malta",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q5043368"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Carmelo_Abela"
-        }
-      ],
-      "summary": "Carmelo Abela (born 10 February 1972) is a Maltese politician and is serving as an incumbent Labour MP and was the Minister for Home Affairs and National Security. He also served as Minister for Foreign Affairs and Trade Promotion, and as Deputy Speaker of the House of Representatives of Malta.",
-      "wikidataId": "Q5043368"
     },
     {
       "aliases": [
@@ -1622,51 +1695,6 @@
       ],
       "summary": "Carmelo \"Carm\" Mifsud Bonnici (born 17 February 1960) is a Maltese politician who has served in a number of Ministerial posts in the Government of Malta.",
       "wikidataId": "Q1043584"
-    },
-    {
-      "aliases": [],
-      "countryCode": "MLT",
-      "fullName": "Christian Cardona",
-      "id": "christian-cardona",
-      "party": "Labour Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hon._Minister_Dr._Christian_Cardona.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2020-01-15",
-          "id": "christian-cardona-p1",
-          "ministry": "Ministry of the Economy and Industry",
-          "portfolio": "trade",
-          "startDate": "2013-03-11",
-          "title": "Minister for the Economy and Industry"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "christian-cardona-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the 13th House of Representatives of Malta",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q16213896"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Chris_Cardona"
-        }
-      ],
-      "summary": "Christian Cardona (born 1972) is a Maltese former politician and lawyer. He was a Member of Parliament for the Maltese Labour Party and was elected Deputy Leader for Party Affairs in 2016.",
-      "wikidataId": "Q16213896"
     },
     {
       "aliases": [
@@ -1731,30 +1759,30 @@
           "id": "clayton-bartolo-p1",
           "ministry": "Ministry of Tourism",
           "portfolio": "tourism",
-          "startDate": "2020-11-23",
+          "startDate": null,
           "title": "Minister for Tourism"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "clayton-bartolo-p2",
-          "ministry": "Ministry of Tourism and Consumer Protection",
-          "portfolio": "tourism",
-          "startDate": "2020-11-23",
-          "title": "Minister for Tourism and Consumer Protection"
         },
         {
           "categories": [
             "legislator"
           ],
           "endDate": null,
-          "id": "clayton-bartolo-p3",
+          "id": "clayton-bartolo-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "2017-06-20",
           "title": "Member of the 13th House of Representatives of Malta"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2022-02-20",
+          "id": "clayton-bartolo-p3",
+          "ministry": "Ministry of Tourism and Consumer Protection",
+          "portfolio": "tourism",
+          "startDate": "2020-11-23",
+          "title": "Minister for Tourism and Consumer Protection"
         }
       ],
       "sources": [
@@ -1799,6 +1827,17 @@
           "portfolio": "education",
           "startDate": "2021-12-27",
           "title": "Minister for Education, Sport, Youth, Research and Innovation"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2022-03-26",
+          "id": "clifton-grima-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2016-10-11",
+          "title": "Member of the House of Representatives of Malta"
         }
       ],
       "sources": [
@@ -1811,7 +1850,7 @@
           "url": "https://en.wikipedia.org/wiki/Clifton_Grima"
         }
       ],
-      "summary": "Clifton Grima is a Maltese lawyer and politician who has served in the Parliament of Malta since 2016. A member of the Labour Party, Grima was also the Minister for Education and Sport and has been serving as Minister of Justice since 3 June 2026.",
+      "summary": "Clifton Grima is a Maltese politician for the Labour Party. A Member of the Parliament of Malta since 2016, Grima served as Minister for Education and Sport and, since June 2026, as Minister of Justice.",
       "wikidataId": "Q37861219"
     },
     {
@@ -1820,7 +1859,7 @@
       "fullName": "Clint Camilleri",
       "id": "clint-camilleri",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Clint_Camilleri_in_2025.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -1888,6 +1927,17 @@
           "portfolio": "finance",
           "startDate": "2020-11-22",
           "title": "Minister for Finance and Employment"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2020-10-19",
+          "id": "clyde-caruana-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2020-01-13",
+          "title": "Chief of Staff to the Prime Minister"
         }
       ],
       "sources": [
@@ -1904,7 +1954,7 @@
           "url": "https://en.wikipedia.org/wiki/Clyde_Caruana"
         }
       ],
-      "summary": "Clyde Caruana (born 21 February 1985) is a Maltese economist and politician within the Labour Party, serving as Minister for Finance and Employment since November 2020.",
+      "summary": "Clyde Caruana (born 21 February 1985) is a Maltese politician within the Labour Party, serving as Minister for Finance and Employment since November 2020.",
       "wikidataId": "Q108384543"
     },
     {
@@ -2082,6 +2132,51 @@
       ],
       "summary": "George Bonello du Puis was a Maltese politician who served as Malta’s High Commissioner in London from 1999 to 2007. He was also a member of Parliament of Malta and served as Finance Minister after the 1987 elections and served as Economic Services Minister between 1992 and 1995.",
       "wikidataId": "Q1507005"
+    },
+    {
+      "aliases": [],
+      "countryCode": "MLT",
+      "fullName": "Giovanna Debono",
+      "id": "giovanna-debono",
+      "party": "Nationalist Party",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2013-03-10",
+          "id": "giovanna-debono-p1",
+          "ministry": "Ministry of Gozo",
+          "portfolio": null,
+          "startDate": "1998-09-06",
+          "title": "Minister for Gozo"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "giovanna-debono-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the House of Representatives of Malta",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q524961"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Giovanna_Debono"
+        }
+      ],
+      "summary": "Giovanna Debono was the Minister for Gozo (Maltese: Ministru għal Għawdex) in a number of Nationalist governments.",
+      "wikidataId": "Q524961"
     },
     {
       "aliases": [],
@@ -2277,79 +2372,6 @@
     },
     {
       "aliases": [
-        "Ian Konkos Borg"
-      ],
-      "countryCode": "MLT",
-      "fullName": "Ian Borg",
-      "id": "ian-borg",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ian_Borg_in_Vienna_on_19_October_2023_(cropped).jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "ian-borg-p1",
-          "ministry": "Ministry of Foreign Affairs",
-          "portfolio": "foreign_affairs",
-          "startDate": "2022-03-30",
-          "title": "Minister for Foreign Affairs"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "ian-borg-p2",
-          "ministry": "Ministry of Foreign and European Affairs and Trade",
-          "portfolio": "foreign_affairs",
-          "startDate": "2022-03-30",
-          "title": "Minister for Foreign and European Affairs and Trade"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2022-03-30",
-          "id": "ian-borg-p3",
-          "ministry": "Ministry of Transport, Infrastructure and Capital Projects",
-          "portfolio": "transport",
-          "startDate": "2020-01-15",
-          "title": "Minister for Transport, Infrastructure and Capital Projects"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "ian-borg-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the 13th House of Representatives of Malta",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q38220741"
-        },
-        {
-          "label": "CIA World Leaders",
-          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/malta/"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Ian_Borg"
-        }
-      ],
-      "summary": "Ian Borg (born 1986) is a Maltese politician currently serving as Deputy Prime Minister and Minister for Health.",
-      "wikidataId": "Q38220741"
-    },
-    {
-      "aliases": [
         "Jo-Etienne Abela"
       ],
       "countryCode": "MLT",
@@ -2368,6 +2390,17 @@
           "portfolio": null,
           "startDate": "2022-03-30",
           "title": "Minister for Active Aging"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "jo-etienne-abela-mlt-p2",
+          "ministry": "Ministry of Tourism",
+          "portfolio": "tourism",
+          "startDate": "2026-06-04",
+          "title": "Minister for Tourism"
         }
       ],
       "sources": [
@@ -2539,10 +2572,6 @@
       ],
       "sources": [
         {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q111509231"
-        },
-        {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/malta/"
         },
@@ -2560,7 +2589,7 @@
       "fullName": "Josè Herrera",
       "id": "jose-herrera",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jos%C3%A9_A._Herrera_in_2018.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -2572,6 +2601,18 @@
           "portfolio": "culture",
           "startDate": "2020-01-15",
           "title": "Minister for the National Heritage, the Arts and Local Government"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "jose-herrera-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the 13th House of Representatives of Malta",
+          "undated": true
         }
       ],
       "sources": [
@@ -2634,21 +2675,21 @@
           ],
           "endDate": null,
           "id": "julia-farrugia-p1",
-          "ministry": "Ministry of Inclusion, Voluntary Organisations and Consumer Rights",
+          "ministry": "Ministry of Inclusion, Voluntary Organizations and Consumer Rights",
           "portfolio": null,
-          "startDate": "2022-03-30",
-          "title": "Minister for Inclusion, Voluntary Organisations and Consumer Rights"
+          "startDate": null,
+          "title": "Minister for Inclusion, Voluntary Organizations and Consumer Rights"
         },
         {
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2024-01-06",
           "id": "julia-farrugia-p2",
-          "ministry": "Ministry of Inclusion, Voluntary Organizations and Consumer Rights",
+          "ministry": "Ministry of Inclusion, Voluntary Organisations and Consumer Rights",
           "portfolio": null,
           "startDate": "2022-03-30",
-          "title": "Minister for Inclusion, Voluntary Organizations and Consumer Rights"
+          "title": "Minister for Inclusion, Voluntary Organisations and Consumer Rights"
         },
         {
           "categories": [
@@ -2660,6 +2701,28 @@
           "portfolio": "social_affairs",
           "startDate": "2020-11-23",
           "title": "Minister for Inclusion and Social Wellbeing"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2020-11-23",
+          "id": "julia-farrugia-p4",
+          "ministry": "Ministry of Tourism and Consumer Protection",
+          "portfolio": "tourism",
+          "startDate": "2020-01-20",
+          "title": "Minister for Tourism and Consumer Protection"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2020-01-19",
+          "id": "julia-farrugia-p5",
+          "ministry": "Ministry of Tourism",
+          "portfolio": "tourism",
+          "startDate": "2020-01-15",
+          "title": "Minister for Tourism"
         }
       ],
       "sources": [
@@ -2681,7 +2744,7 @@
       "fullName": "Justyne Caruana",
       "id": "justyne-caruana",
       "party": "Labour Party",
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Justyne_Caruana_in_2018.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -2693,6 +2756,17 @@
           "portfolio": "education",
           "startDate": "2020-11-23",
           "title": "Minister for Education"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2020-01-20",
+          "id": "justyne-caruana-p2",
+          "ministry": "Ministry of Gozo",
+          "portfolio": null,
+          "startDate": "2017-06-09",
+          "title": "Minister for Gozo"
         }
       ],
       "sources": [
@@ -2866,6 +2940,63 @@
     {
       "aliases": [],
       "countryCode": "MLT",
+      "fullName": "Mario de Marco",
+      "id": "mario-de-marco",
+      "party": "Nationalist Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dr._Mario_de_Marco_LL.M._(CANTAB.)%2C_LL.D.%2C_M.P..jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2013-03-10",
+          "id": "mario-de-marco-p1",
+          "ministry": "Ministry of Tourism",
+          "portfolio": "tourism",
+          "startDate": "2012-01-06",
+          "title": "Minister for Tourism"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "mario-de-marco-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the 13th House of Representatives of Malta",
+          "undated": true
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "mario-de-marco-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the House of Representatives of Malta",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q441784"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mario_de_Marco"
+        }
+      ],
+      "summary": "Mario de Marco (born 18 October 1965) is a Maltese politician and academic currently serving as a Member of Parliament. He is the son of former president Guido de Marco and is a former deputy leader for parliamentary affairs of the Nationalist Party.",
+      "wikidataId": "Q441784"
+    },
+    {
+      "aliases": [],
+      "countryCode": "MLT",
       "fullName": "Michael Falzon",
       "id": "michael-falzon-mlt",
       "party": "Labour Party",
@@ -2943,23 +3074,23 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2022-03-30",
           "id": "michael-farrugia-p1",
-          "ministry": "Ministry of Home Affairs and National Security",
-          "portfolio": "home_affairs",
-          "startDate": "2017-06-09",
-          "title": "Minister for Home Affairs and National Security"
+          "ministry": "Ministry of Senior Citizens and Active Aging",
+          "portfolio": null,
+          "startDate": "2020-11-23",
+          "title": "Minister for Senior Citizens and Active Aging"
         },
         {
           "categories": [
             "minister"
           ],
-          "endDate": "2022-03-30",
+          "endDate": "2020-01-15",
           "id": "michael-farrugia-p2",
-          "ministry": "Ministry of Senior Citizens and Active Aging",
-          "portfolio": null,
-          "startDate": "2020-11-23",
-          "title": "Minister for Senior Citizens and Active Aging"
+          "ministry": "Ministry of Home Affairs and National Security",
+          "portfolio": "home_affairs",
+          "startDate": "2017-06-09",
+          "title": "Minister for Home Affairs and National Security"
         },
         {
           "categories": [
@@ -3057,21 +3188,21 @@
           ],
           "endDate": null,
           "id": "miriam-dalli-p1",
-          "ministry": "Ministry of the Environment, Energy and Enterprise",
+          "ministry": "Ministry of the Environment, Energy and Enterprise Climate Change and Planning",
           "portfolio": "energy",
-          "startDate": "2022-03-30",
-          "title": "Minister for the Environment, Energy and Enterprise"
+          "startDate": null,
+          "title": "Minister for the Environment, Energy and Enterprise Climate Change and Planning"
         },
         {
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2024-11-28",
           "id": "miriam-dalli-p2",
-          "ministry": "Ministry of the Environment, Energy and Enterprise Climate Change and Planning",
+          "ministry": "Ministry of the Environment, Energy and Enterprise",
           "portfolio": "energy",
           "startDate": "2022-03-30",
-          "title": "Minister for the Environment, Energy and Enterprise Climate Change and Planning"
+          "title": "Minister for the Environment, Energy and Enterprise"
         },
         {
           "categories": [
@@ -3190,21 +3321,21 @@
           ],
           "endDate": null,
           "id": "roderick-galdes-p1",
-          "ministry": "Ministry of Social Accommodation",
+          "ministry": "Ministry of Social and Affordable Accommodation",
           "portfolio": "social_affairs",
-          "startDate": "2020-01-15",
-          "title": "Minister for Social Accommodation"
+          "startDate": null,
+          "title": "Minister for Social and Affordable Accommodation"
         },
         {
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2026-01-24",
           "id": "roderick-galdes-p2",
-          "ministry": "Ministry of Social and Affordable Accommodation",
+          "ministry": "Ministry of Social Accommodation",
           "portfolio": "social_affairs",
           "startDate": "2020-01-15",
-          "title": "Minister for Social and Affordable Accommodation"
+          "title": "Minister for Social Accommodation"
         }
       ],
       "sources": [
@@ -3301,9 +3432,20 @@
           ],
           "endDate": null,
           "id": "stefan-zrinzo-azzopardi-p1",
+          "ministry": "Ministry of Lands and the Implementation of the Electoral Programme",
+          "portfolio": null,
+          "startDate": "2024-01-01",
+          "title": "Minister for Lands and the Implementation of the Electoral Programme"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "stefan-zrinzo-azzopardi-p2",
           "ministry": "Ministry of Public Works and Planning",
           "portfolio": null,
-          "startDate": "2022-03-30",
+          "startDate": null,
           "title": "Minister for Public Works and Planning"
         },
         {
@@ -3311,7 +3453,7 @@
             "legislator"
           ],
           "endDate": null,
-          "id": "stefan-zrinzo-azzopardi-p2",
+          "id": "stefan-zrinzo-azzopardi-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2017-06-20",
@@ -3370,53 +3512,6 @@
       ],
       "summary": "Maltese advocate and politician (1910-1973).",
       "wikidataId": "Q108384518"
-    },
-    {
-      "aliases": [
-        "Antonio Fenech"
-      ],
-      "countryCode": "MLT",
-      "fullName": "Tonio Fenech",
-      "id": "tonio-fenech",
-      "party": "Nationalist Party",
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2013-03-10",
-          "id": "tonio-fenech-p1",
-          "ministry": null,
-          "portfolio": "finance",
-          "startDate": "2008-03-11",
-          "title": "Finance Minister of Malta"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "tonio-fenech-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the House of Representatives of Malta",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q247348"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Tonio_Fenech"
-        }
-      ],
-      "summary": "Tonio Fenech (born 5 May 1969) is a Maltese politician and accountant who served in the government of Malta as Minister of Finance, Economy and Investment from March 2008 to March 2013, and was a member of the Parliament of Malta from 2003 to 2017.",
-      "wikidataId": "Q247348"
     },
     {
       "aliases": [],
@@ -3591,17 +3686,6 @@
           "id": "vanessa-frazier-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2020-01-06",
-          "title": "Permanent Representative of Malta to the United Nations"
-        },
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": null,
-          "id": "vanessa-frazier-p2",
-          "ministry": null,
-          "portfolio": null,
           "startDate": "2026-10-05",
           "title": "Permanent Representative to the UN, New York"
         }
@@ -3640,10 +3724,21 @@
         },
         {
           "categories": [
+            "party_leader"
+          ],
+          "endDate": "2008-06-05",
+          "id": "alfred-sant-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1998-09-06",
+          "title": "Leader of the Opposition"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": "2008-02-04",
-          "id": "alfred-sant-p2",
+          "id": "alfred-sant-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2003-05-24",
@@ -3654,7 +3749,7 @@
             "legislator"
           ],
           "endDate": "2003-03-10",
-          "id": "alfred-sant-p3",
+          "id": "alfred-sant-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "1998-10-24",
@@ -3665,7 +3760,7 @@
             "head_of_government"
           ],
           "endDate": "1998-09-06",
-          "id": "alfred-sant-p4",
+          "id": "alfred-sant-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "1996-10-28",
@@ -3676,7 +3771,7 @@
             "legislator"
           ],
           "endDate": "1998-08-03",
-          "id": "alfred-sant-p5",
+          "id": "alfred-sant-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": "1996-12-05",
@@ -3687,7 +3782,7 @@
             "legislator"
           ],
           "endDate": "1996-09-23",
-          "id": "alfred-sant-p6",
+          "id": "alfred-sant-p7",
           "ministry": null,
           "portfolio": null,
           "startDate": "1992-04-04",
@@ -3698,7 +3793,7 @@
             "legislator"
           ],
           "endDate": "1992-01-20",
-          "id": "alfred-sant-p7",
+          "id": "alfred-sant-p8",
           "ministry": null,
           "portfolio": null,
           "startDate": "1987-12-09",
@@ -3721,6 +3816,84 @@
     {
       "aliases": [],
       "countryCode": "MLT",
+      "fullName": "Carmelo Abela",
+      "id": "carmelo-abela",
+      "party": "Labour Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Carmelo_Abela_at_2016_Prague_Process_press_conference.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "carmelo-abela-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-06-20",
+          "title": "Speaker of the House of Representatives of Malta"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2022-03-30",
+          "id": "carmelo-abela-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2020-01-15",
+          "title": "Minister within the Office of the Prime Minister"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2020-01-15",
+          "id": "carmelo-abela-p3",
+          "ministry": "Ministry of Foreign Affairs",
+          "portfolio": "foreign_affairs",
+          "startDate": "2017-06-09",
+          "title": "Minister for Foreign Affairs"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2017-06-09",
+          "id": "carmelo-abela-p4",
+          "ministry": "Ministry of Home Affairs",
+          "portfolio": "home_affairs",
+          "startDate": "2014-12-09",
+          "title": "Minister for Home Affairs"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "carmelo-abela-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-06-20",
+          "title": "Member of the 13th House of Representatives of Malta",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q5043368"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Carmelo_Abela"
+        }
+      ],
+      "summary": "Carmelo Abela (born 10 February 1972) is a Maltese politician and is serving as an incumbent Labour MP and was the Minister for Home Affairs and National Security. He also served as Minister for Foreign Affairs and Trade Promotion, and as Deputy Speaker of the House of Representatives of Malta.",
+      "wikidataId": "Q5043368"
+    },
+    {
+      "aliases": [],
+      "countryCode": "MLT",
       "fullName": "Charles Mangion",
       "id": "charles-mangion",
       "party": "Labour Party",
@@ -3730,8 +3903,19 @@
           "categories": [
             "legislator"
           ],
-          "endDate": "2013-03-09",
+          "endDate": "2017-05-01",
           "id": "charles-mangion-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2014-04-15",
+          "title": "Member of the House of Representatives of Malta"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2013-03-09",
+          "id": "charles-mangion-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "1987-05-10",
@@ -3739,10 +3923,21 @@
         },
         {
           "categories": [
+            "party_leader"
+          ],
+          "endDate": "2008-10-01",
+          "id": "charles-mangion-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2008-06-05",
+          "title": "Leader of the Opposition"
+        },
+        {
+          "categories": [
             "minister"
           ],
           "endDate": "1998-02-03",
-          "id": "charles-mangion-p2",
+          "id": "charles-mangion-p4",
           "ministry": "Ministry of Justice and Governance",
           "portfolio": "justice",
           "startDate": "1996-10-29",
@@ -3761,6 +3956,62 @@
       ],
       "summary": "Charles Mangion (born 14 November 1952) is a Maltese politician. He was a Member of Parliament in the House of Representatives of Malta from 1987 till 2017.",
       "wikidataId": "Q5080619"
+    },
+    {
+      "aliases": [],
+      "countryCode": "MLT",
+      "fullName": "Christian Cardona",
+      "id": "christian-cardona",
+      "party": "Labour Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hon._Minister_Dr._Christian_Cardona.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2020-04-30",
+          "id": "christian-cardona-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1996-11-01",
+          "title": "Member of the House of Representatives of Malta"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2020-01-15",
+          "id": "christian-cardona-p2",
+          "ministry": "Ministry of the Economy and Industry",
+          "portfolio": "trade",
+          "startDate": "2013-03-11",
+          "title": "Minister for the Economy and Industry"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "christian-cardona-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the 13th House of Representatives of Malta",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q16213896"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Chris_Cardona"
+        }
+      ],
+      "summary": "Christian Cardona (born 1972) is a Maltese former politician and lawyer. He was a Member of Parliament for the Maltese Labour Party and was elected Deputy Leader for Party Affairs in 2016.",
+      "wikidataId": "Q16213896"
     },
     {
       "aliases": [],
@@ -3825,7 +4076,7 @@
           "url": "https://en.wikipedia.org/wiki/Edward_Zammit_Lewis"
         }
       ],
-      "summary": "Edward Zammit Lewis (born 21 June 1973 in Pietà) is a Maltese politician within the Labour Party, and a member of Parliament and Minister since 2013.",
+      "summary": "Edward Zammit Lewis (born 21 June 1973 in Pietà) is a Maltese politician within the Labour Party, and a former member of Parliament and Minister.",
       "wikidataId": "Q37861343"
     },
     {
@@ -3851,10 +4102,21 @@
         },
         {
           "categories": [
+            "legislator"
+          ],
+          "endDate": "2021-01-01",
+          "id": "emmanuel-mallia-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2013-01-01",
+          "title": "Member of the House of Representatives of Malta"
+        },
+        {
+          "categories": [
             "minister"
           ],
           "endDate": "2014-12-09",
-          "id": "emmanuel-mallia-p2",
+          "id": "emmanuel-mallia-p3",
           "ministry": "Ministry of Home Affairs and National Security",
           "portfolio": "home_affairs",
           "startDate": "2013-03-13",
@@ -4134,10 +4396,21 @@
         },
         {
           "categories": [
+            "party_leader"
+          ],
+          "endDate": "2013-03-11",
+          "id": "joseph-muscat-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2008-10-01",
+          "title": "Leader of the Opposition"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": null,
-          "id": "joseph-muscat-p3",
+          "id": "joseph-muscat-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -4157,6 +4430,50 @@
       ],
       "summary": "Joseph Muscat (born 22 January 1974) is a Maltese politician who served as the 13th prime minister of Malta from 2013 to 2020 and leader of the Labour Party from 2008 to 2020. Muscat was first elected Prime Minister in March 2013 with 54.83% and re-elected in June 2017 with 55.04%.",
       "wikidataId": "Q938224"
+    },
+    {
+      "aliases": [],
+      "countryCode": "MLT",
+      "fullName": "Karmenu Vella",
+      "id": "karmenu-vella",
+      "party": "Labour Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/KarmenuVellaPolitician.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2014-10-27",
+          "id": "karmenu-vella-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1976-01-01",
+          "title": "Member of the House of Representatives of Malta"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2014-01-01",
+          "id": "karmenu-vella-p2",
+          "ministry": "Ministry of Tourism",
+          "portfolio": "tourism",
+          "startDate": "2013-03-01",
+          "title": "Minister for Tourism"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1261388"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Karmenu_Vella"
+        }
+      ],
+      "summary": "Karmenu Vella (born 19 June 1950) is a Maltese politician and former member of the European Commission, in charge of Environment, Maritime Affairs and Fisheries between 2014 and 2019. He has been one of the longest serving Maltese Parliamentarian with the Maltese Labour Party.",
+      "wikidataId": "Q1261388"
     },
     {
       "aliases": [],
@@ -4281,9 +4598,82 @@
       ],
       "summary": "Michael Frendo (born 29 July 1955) is a former Maltese politician who currently is a lawyer and consultant. Previously he served in the government of Malta in various functions including as Minister of Foreign Affairs from 2004 to 2008 and Speaker of the House of Representatives of Malta from 2010 to 2013.",
       "wikidataId": "Q1275788"
+    },
+    {
+      "aliases": [
+        "Antonio Fenech"
+      ],
+      "countryCode": "MLT",
+      "fullName": "Tonio Fenech",
+      "id": "tonio-fenech",
+      "party": "Nationalist Party",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2017-05-01",
+          "id": "tonio-fenech-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2003-05-25",
+          "title": "Member of the House of Representatives of Malta"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2013-03-10",
+          "id": "tonio-fenech-p2",
+          "ministry": null,
+          "portfolio": "finance",
+          "startDate": "2008-03-11",
+          "title": "Finance Minister of Malta"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q247348"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tonio_Fenech"
+        }
+      ],
+      "summary": "Tonio Fenech (born 5 May 1969) is a Maltese politician and accountant who served in the government of Malta as Minister of Finance, Economy and Investment from March 2008 to March 2013, and was a member of the Parliament of Malta from 2003 to 2017.",
+      "wikidataId": "Q247348"
     }
   ],
   "trips": [
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "New Delhi",
+        "coordinates": [
+          77.208888888,
+          28.613888888
+        ],
+        "countryCode": "IND",
+        "region": "Asia"
+      },
+      "endDate": "1983-11-29",
+      "engagements": [],
+      "eventName": "1983 Commonwealth Heads of Government Meeting",
+      "id": "alex-sceberras-trigona--1983-11-23--IND",
+      "officialId": "alex-sceberras-trigona",
+      "purpose": "Attended the 1983 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1983_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1983-11-23",
+      "statusHint": null,
+      "type": "summit"
+    },
     {
       "datePrecision": "day",
       "destination": {
@@ -6321,6 +6711,60 @@
       "startDate": "2023-10-06",
       "statusHint": null,
       "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Apia",
+        "coordinates": [
+          -171.833333333,
+          -13.833333333
+        ],
+        "countryCode": "WSM",
+        "region": "Oceania"
+      },
+      "endDate": "2024-10-26",
+      "engagements": [],
+      "eventName": "2024 Commonwealth Heads of Government Meeting",
+      "id": "ian-borg--2024-10-25--WSM",
+      "officialId": "ian-borg",
+      "purpose": "Attended the 2024 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2024-10-25",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "St. John's",
+        "coordinates": [
+          -61.844722222,
+          17.121111111
+        ],
+        "countryCode": "ATG",
+        "region": "Americas"
+      },
+      "endDate": "2026-11-04",
+      "engagements": [],
+      "eventName": "2026 Commonwealth Heads of Government Meeting",
+      "id": "ian-borg--2026-11-03--ATG",
+      "officialId": "ian-borg",
+      "purpose": "Attended the 2026 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2026-11-03",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -8580,8 +9024,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",

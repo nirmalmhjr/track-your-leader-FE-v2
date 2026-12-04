@@ -20,6 +20,17 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "1998-01-27",
+          "title": "President of Honduras"
+        },
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "endDate": "2002-01-27",
+          "id": "carlos-roberto-flor-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1998-01-27",
           "title": "Tender Parakeet"
         },
         {
@@ -27,7 +38,7 @@
             "legislator"
           ],
           "endDate": null,
-          "id": "carlos-roberto-flor-p2",
+          "id": "carlos-roberto-flor-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -39,7 +50,7 @@
             "legislator"
           ],
           "endDate": null,
-          "id": "carlos-roberto-flor-p3",
+          "id": "carlos-roberto-flor-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -75,6 +86,17 @@
           ],
           "endDate": "1998-01-27",
           "id": "carlos-roberto-reina-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1994-01-27",
+          "title": "President of Honduras"
+        },
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "endDate": "1998-01-27",
+          "id": "carlos-roberto-reina-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "1994-01-27",
@@ -147,6 +169,17 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "1986-01-27",
+          "title": "President of Honduras"
+        },
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "endDate": "1990-01-26",
+          "id": "jose-azcona-del-hoyo-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1986-01-27",
           "title": "Tender Parakeet"
         }
       ],
@@ -178,6 +211,17 @@
           ],
           "endDate": "1978-08-07",
           "id": "juan-alberto-melgar-castro-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1975-04-22",
+          "title": "President of Honduras"
+        },
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "endDate": "1978-08-07",
+          "id": "juan-alberto-melgar-castro-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "1975-04-22",
@@ -215,6 +259,17 @@
           ],
           "endDate": "1954-12-05",
           "id": "juan-manuel-galvez-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1949-01-01",
+          "title": "President of Honduras"
+        },
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "endDate": "1954-12-05",
+          "id": "juan-manuel-galvez-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "1949-01-01",
@@ -256,6 +311,17 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "2014-01-27",
+          "title": "President of Honduras"
+        },
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "endDate": "2022-01-27",
+          "id": "juan-orlando-hernandez-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2014-01-27",
           "title": "Tender Parakeet"
         },
         {
@@ -263,7 +329,7 @@
             "legislator"
           ],
           "endDate": "2014-01-25",
-          "id": "juan-orlando-hernandez-p2",
+          "id": "juan-orlando-hernandez-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2010-01-25",
@@ -300,6 +366,17 @@
           ],
           "endDate": "1956-10-21",
           "id": "julio-lozano-diaz-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1954-12-05",
+          "title": "President of Honduras"
+        },
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "endDate": "1956-10-21",
+          "id": "julio-lozano-diaz-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "1954-12-05",
@@ -340,6 +417,17 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "2006-01-27",
+          "title": "President of Honduras"
+        },
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "endDate": "2009-06-28",
+          "id": "manuel-zelaya-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2006-01-27",
           "title": "Tender Parakeet"
         },
         {
@@ -347,7 +435,7 @@
             "legislator"
           ],
           "endDate": null,
-          "id": "manuel-zelaya-p2",
+          "id": "manuel-zelaya-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -388,6 +476,17 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "2026-01-27",
+          "title": "President of Honduras"
+        },
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "endDate": null,
+          "id": "nasry-asfura-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-01-27",
           "title": "Tender Parakeet"
         },
         {
@@ -395,7 +494,7 @@
             "minister"
           ],
           "endDate": null,
-          "id": "nasry-asfura-p2",
+          "id": "nasry-asfura-p3",
           "ministry": "Ministry of Health",
           "portfolio": "health",
           "startDate": null,
@@ -406,7 +505,7 @@
             "legislator"
           ],
           "endDate": "2014-01-25",
-          "id": "nasry-asfura-p3",
+          "id": "nasry-asfura-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2010-01-25",
@@ -450,6 +549,17 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "1972-12-04",
+          "title": "President of Honduras"
+        },
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "endDate": "1975-04-22",
+          "id": "oswaldo-lopez-arellano-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1972-12-04",
           "title": "Tender Parakeet"
         },
         {
@@ -458,7 +568,18 @@
             "head_of_government"
           ],
           "endDate": "1971-06-07",
-          "id": "oswaldo-lopez-arellano-p2",
+          "id": "oswaldo-lopez-arellano-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1963-10-03",
+          "title": "President of Honduras"
+        },
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "endDate": "1971-06-07",
+          "id": "oswaldo-lopez-arellano-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "1963-10-03",
@@ -475,7 +596,7 @@
           "url": "https://en.wikipedia.org/wiki/Oswaldo_L%C3%B3pez_Arellano"
         }
       ],
-      "summary": "Oswaldo Enrique López Arellano (30 June 1921 – 16 May 2010) was a Honduran politician who twice served as the President of Honduras, first from 1963 to 1971 and again from 1972 until 1975.",
+      "summary": "Oswaldo Enrique López Arellano (30 June 1921 – 16 May 2010) was a Honduran military officer and dictator who served as the President of Honduras, first from 1963 to 1971 and again from 1972 until 1975.",
       "wikidataId": "Q371186"
     },
     {
@@ -495,6 +616,17 @@
           ],
           "endDate": "1982-01-27",
           "id": "policarpo-paz-garcia-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1978-08-07",
+          "title": "President of Honduras"
+        },
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "endDate": "1982-01-27",
+          "id": "policarpo-paz-garcia-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "1978-08-07",
@@ -537,6 +669,17 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "2010-01-27",
+          "title": "President of Honduras"
+        },
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "endDate": "2014-01-27",
+          "id": "porfirio-lobo-sosa-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2010-01-27",
           "title": "Tender Parakeet"
         },
         {
@@ -544,7 +687,7 @@
             "legislator"
           ],
           "endDate": null,
-          "id": "porfirio-lobo-sosa-p2",
+          "id": "porfirio-lobo-sosa-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -556,7 +699,7 @@
             "legislator"
           ],
           "endDate": null,
-          "id": "porfirio-lobo-sosa-p3",
+          "id": "porfirio-lobo-sosa-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -598,6 +741,17 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "1990-01-27",
+          "title": "President of Honduras"
+        },
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "endDate": "1994-01-27",
+          "id": "rafael-leonardo-callejas-romero-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1990-01-27",
           "title": "Tender Parakeet"
         }
       ],
@@ -631,6 +785,17 @@
           ],
           "endDate": "1972-12-04",
           "id": "ramon-ernesto-cruz-ucles-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1971-06-07",
+          "title": "President of Honduras"
+        },
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "endDate": "1972-12-04",
+          "id": "ramon-ernesto-cruz-ucles-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "1971-06-07",
@@ -670,6 +835,17 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "1957-12-21",
+          "title": "President of Honduras"
+        },
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "endDate": "1963-10-03",
+          "id": "ramon-villeda-morales-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1957-12-21",
           "title": "Tender Parakeet"
         }
       ],
@@ -703,6 +879,17 @@
           ],
           "endDate": "2006-01-27",
           "id": "ricardo-maduro-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2002-01-27",
+          "title": "President of Honduras"
+        },
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "endDate": "2006-01-27",
+          "id": "ricardo-maduro-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "2002-01-27",
@@ -740,6 +927,17 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "2009-06-28",
+          "title": "President of Honduras"
+        },
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "endDate": "2010-01-27",
+          "id": "roberto-micheletti-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2009-06-28",
           "title": "Tender Parakeet"
         },
         {
@@ -747,7 +945,7 @@
             "legislator"
           ],
           "endDate": null,
-          "id": "roberto-micheletti-p2",
+          "id": "roberto-micheletti-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -788,6 +986,17 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "1982-01-27",
+          "title": "President of Honduras"
+        },
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "endDate": "1986-01-27",
+          "id": "roberto-suazo-cordova-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1982-01-27",
           "title": "Tender Parakeet"
         }
       ],
@@ -821,6 +1030,17 @@
           ],
           "endDate": "1949-01-01",
           "id": "tiburcio-carias-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1933-02-01",
+          "title": "President of Honduras"
+        },
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "endDate": "1949-01-01",
+          "id": "tiburcio-carias-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "1933-02-01",
@@ -859,6 +1079,17 @@
           ],
           "endDate": "2026-01-27",
           "id": "xiomara-castro-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-01-27",
+          "title": "President of Honduras"
+        },
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "endDate": "2026-01-27",
+          "id": "xiomara-castro-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "2022-01-27",
@@ -10956,7 +11187,7 @@
       "endDate": "2026-03-08",
       "engagements": [
         "Signed Honduras’s re-entry into the International Centre for Settlement of Investment Disputes (ICSID/CIADI) at the World Bank in Washington.",
-        "Attended a summit of Latin American leaders convened by President Donald Trump in Miami."
+        "Attended the Shield of the Americas Summit of Latin American leaders hosted by President Donald Trump in Miami."
       ],
       "eventName": null,
       "id": "nasry-asfura--2026-03-04--USA",
@@ -11172,6 +11403,123 @@
       "startDate": "2026-09-19",
       "statusHint": null,
       "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Rome",
+        "coordinates": [
+          12.482777777,
+          41.893055555
+        ],
+        "countryCode": "ITA",
+        "region": "Europe"
+      },
+      "endDate": "2026-10-20",
+      "engagements": [
+        "Scheduled to be received by President Sergio Mattarella at the Quirinal Palace.",
+        "Also scheduled to hold meetings with representatives of the Food and Agriculture Organization, meet private-sector investors from northern Italy, and meet members of the Honduran…"
+      ],
+      "eventName": null,
+      "id": "nasry-asfura--2026-10-20--ITA",
+      "officialId": "nasry-asfura",
+      "purpose": "Official visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Nasry_Asfura"
+        }
+      ],
+      "startDate": "2026-10-20",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Vatican City",
+        "coordinates": [
+          12.453,
+          41.904
+        ],
+        "countryCode": "VAT",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2026-10-20",
+      "engagements": [],
+      "eventName": null,
+      "id": "nasry-asfura--2026-10-20--VAT",
+      "officialId": "nasry-asfura",
+      "purpose": "Scheduled to meet Secretary of State Cardinal Pietro Parolin and sign a bilateral agreement between Honduras and the Holy See.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Nasry_Asfura"
+        }
+      ],
+      "startDate": "2026-10-20",
+      "statusHint": null,
+      "type": "bilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Madrid",
+        "coordinates": [
+          -3.703333333,
+          40.416944444
+        ],
+        "countryCode": "ESP",
+        "region": "Europe"
+      },
+      "endDate": "2026-11-05",
+      "engagements": [
+        "Honduras assumed the pro tempore presidency of the Ibero-American community for 2026–2028 and will host the 31st summit in 2028."
+      ],
+      "eventName": null,
+      "id": "nasry-asfura--2026-11-04--ESP",
+      "officialId": "nasry-asfura",
+      "purpose": "Attended the 30th Ibero-American Summit of Heads of State and Government.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Nasry_Asfura"
+        }
+      ],
+      "startDate": "2026-11-04",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Washington, D.C.",
+        "coordinates": [
+          -77.036666666,
+          38.895
+        ],
+        "countryCode": "USA",
+        "region": "Americas"
+      },
+      "endDate": "2026-11-15",
+      "engagements": [
+        "Met with Secretary of State Marco Rubio to discuss drug trafficking, organized crime and the Shield of the Americas initiative.",
+        "Met with Inter-American Development Bank president Ilan Goldfajn to discuss energy reform, road connectivity, infrastructure and education."
+      ],
+      "eventName": null,
+      "id": "nasry-asfura--2026-11-12--USA",
+      "officialId": "nasry-asfura",
+      "purpose": "Working visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Nasry_Asfura"
+        }
+      ],
+      "startDate": "2026-11-12",
+      "statusHint": null,
+      "type": "official_visit"
     },
     {
       "datePrecision": "year",
@@ -16142,11 +16490,11 @@
       "eventName": null,
       "id": "xiomara-castro--2022-10-20--VAT",
       "officialId": "xiomara-castro",
-      "purpose": "Pope Francis met Honduran President Castro.",
+      "purpose": "Met with Pope Francis at the Apostolic Palace.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_Holy_See_under_Pope_Francis"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Xiomara_Castro"
         },
         {
           "label": "COLT dataset",
@@ -16208,7 +16556,7 @@
       "eventName": null,
       "id": "xiomara-castro--2022-12-30--BRA",
       "officialId": "xiomara-castro",
-      "purpose": "Attended the inauguration of President Luiz Inácio Lula da Silva and held a bilateral meeting with him.",
+      "purpose": "Attended the third inauguration of President Luiz Inácio Lula da Silva and held a bilateral meeting with him.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -16635,7 +16983,7 @@
       "eventName": null,
       "id": "xiomara-castro--2024-06-01--SLV",
       "officialId": "xiomara-castro",
-      "purpose": "Attended the inauguration of President Nayib Bukele.",
+      "purpose": "Attended the second inauguration of President Nayib Bukele.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -16759,7 +17107,7 @@
       "eventName": null,
       "id": "xiomara-castro--2024-08-16--DOM",
       "officialId": "xiomara-castro",
-      "purpose": "Attended the inauguration of President Luis Abinader.",
+      "purpose": "Attended the second inauguration of President Luis Abinader.",
       "sources": [
         {
           "label": "Wikipedia",

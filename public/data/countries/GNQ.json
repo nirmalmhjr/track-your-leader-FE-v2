@@ -160,7 +160,7 @@
           "url": "https://en.wikipedia.org/wiki/%C3%81ngel_Seraf%C3%ADn_Seriche_Dougan"
         }
       ],
-      "summary": "Ángel Serafín Seriche Dougan (born 1946) was an Equatoguinean politician who served as Prime Minister of Equatorial Guinea from 1 April 1996, to 4 March 2001. Beginning in 2000, Dougan's government was subjected to serious criticism from the parliamentary majority with regard to allegations of corruption.",
+      "summary": "Ángel Serafín Seriche Dougan (born 1946) was an Equatoguinean politician who served as Prime Minister of Equatorial Guinea from 1 April 1996 to 4 March 2001. Beginning in 2000, Dougan's government was subjected to serious criticism from the parliamentary majority with regard to allegations of corruption.",
       "wikidataId": "Q251902"
     },
     {
@@ -708,6 +708,7 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "ESP",
           "endDate": "1971-11-12",
           "id": "edmundo-bossio-p2",
           "ministry": null,
@@ -970,7 +971,7 @@
           "url": "https://en.wikipedia.org/wiki/Teodoro_Nguema_Obiang_Mangue"
         }
       ],
-      "summary": "Teodoro Nguema Obiang Mangue (born 25 June 1969), nicknamed Teodorín and Teddy, is an Equatoguinean politician and military officer who has served as the First Vice President of Equatorial Guinea since 2016. He is a son of Teodoro Obiang Nguema, the current president of Equatorial Guinea, by his wife, Constancia Mangue.",
+      "summary": "Teodoro Nguema Obiang Mangue (born 25 June 1968), nicknamed Teodorín and Teddy, is an Equatoguinean politician and military officer who has served as the First Vice President of Equatorial Guinea since 2016. He is a son of Teodoro Obiang Nguema, the current president of Equatorial Guinea, by his wife, Constancia Mangue.",
       "wikidataId": "Q477201"
     },
     {
@@ -3997,18 +3998,6 @@
           "portfolio": "culture",
           "startDate": "2012-01-01",
           "title": "Minister Delegate of Culture and Tourism"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "guillermina-mekuy-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the Senate of Equatorial Guinea",
-          "undated": true
         }
       ],
       "sources": [
@@ -4815,6 +4804,39 @@
       ],
       "summary": "Equatoguinean politician.",
       "wikidataId": "Q112133432"
+    },
+    {
+      "aliases": [],
+      "countryCode": "GNQ",
+      "fullName": "Lino Sima Ekua Avomo",
+      "id": "lino-sima-ekua-avomo",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2003-01-01",
+          "id": "lino-sima-ekua-avomo-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2003-01-01",
+          "title": "Secretary of State of Foreign Affairs"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q6554690"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Lino_Sima_Ekua_Avomo"
+        }
+      ],
+      "summary": "Lino Sima Ekua Avomo (4 April 1957 – 22 February 2013) was an Equatoguinean diplomat. He was the Permanent Representative of Equatorial Guinea to the United Nations, with jurisdiction in Canada.",
+      "wikidataId": "Q6554690"
     },
     {
       "aliases": [
@@ -9179,21 +9201,10 @@
         },
         {
           "categories": [
-            "diplomat"
-          ],
-          "endDate": "2016-01-01",
-          "id": "anatolio-ndong-mba-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2011-01-01",
-          "title": "Permanent Representative of Equatorial Guinea to the United Nations"
-        },
-        {
-          "categories": [
             "junior_minister"
           ],
           "endDate": "2003-01-01",
-          "id": "anatolio-ndong-mba-p3",
+          "id": "anatolio-ndong-mba-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "2000-01-01",
@@ -9248,21 +9259,10 @@
       "positions": [
         {
           "categories": [
-            "diplomat"
-          ],
-          "endDate": "1987-12-01",
-          "id": "florencio-maye-ela-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1982-12-01",
-          "title": "Permanent Representative of Equatorial Guinea to the United Nations"
-        },
-        {
-          "categories": [
             "legislator"
           ],
           "endDate": null,
-          "id": "florencio-maye-ela-p2",
+          "id": "florencio-maye-ela-p1",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -9274,7 +9274,7 @@
             "deputy_leader"
           ],
           "endDate": null,
-          "id": "florencio-maye-ela-p3",
+          "id": "florencio-maye-ela-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -9294,50 +9294,6 @@
       ],
       "summary": "Florencio Mayé Elá Mangue (born 1944) is an Equatoguinean military leader, politician, and diplomat.",
       "wikidataId": "Q16735389"
-    },
-    {
-      "aliases": [],
-      "countryCode": "GNQ",
-      "fullName": "Lino Sima Ekua Avomo",
-      "id": "lino-sima-ekua-avomo",
-      "party": null,
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": "2010-01-01",
-          "id": "lino-sima-ekua-avomo-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2003-01-01",
-          "title": "Permanent Representative of Equatorial Guinea to the United Nations"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2003-01-01",
-          "id": "lino-sima-ekua-avomo-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2003-01-01",
-          "title": "Secretary of State of Foreign Affairs"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q6554690"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Lino_Sima_Ekua_Avomo"
-        }
-      ],
-      "summary": "Lino Sima Ekua Avomo (4 April 1957 – 22 February 2013) was an Equatoguinean diplomat. He was the Permanent Representative of Equatorial Guinea to the United Nations, with jurisdiction in Canada.",
-      "wikidataId": "Q6554690"
     }
   ],
   "trips": [
@@ -10390,8 +10346,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -13212,8 +13168,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -14306,8 +14262,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -14542,8 +14498,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -14633,8 +14589,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -14697,8 +14653,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -15841,8 +15797,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -16365,6 +16321,34 @@
       "startDate": "2025-11-22",
       "statusHint": null,
       "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Moscow",
+        "coordinates": [
+          37.6175,
+          55.750555555
+        ],
+        "countryCode": "RUS",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2026-10-27",
+      "engagements": [],
+      "eventName": "Meeting with President of the Republic of Equatorial Guinea Teodoro Obiang Nguema Mbasogo",
+      "id": "teodoro-obiang--2026-10-27--RUS",
+      "officialId": "teodoro-obiang",
+      "purpose": "Meeting with President of the Republic of Equatorial Guinea Teodoro Obiang Nguema Mbasogo",
+      "sources": [
+        {
+          "label": "Kremlin (CC BY 4.0)",
+          "url": "http://en.kremlin.ru/events/president/news/81101"
+        }
+      ],
+      "startDate": "2026-10-27",
+      "statusHint": null,
+      "type": "diplomatic_visit"
     }
   ]
 }

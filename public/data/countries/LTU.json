@@ -8,7 +8,7 @@
       "fullName": "Dalia Grybauskaitė",
       "id": "dalia-grybauskaite",
       "party": "Communist Party of the Soviet Union",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dalia_Grybauskait%C4%97%2C_Member_of_the_EC.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2019-05-30_Dalia_Grybauskait%C4%97-5948.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -235,7 +235,7 @@
           "url": "https://en.wikipedia.org/wiki/Valdas_Adamkus"
         }
       ],
-      "summary": "Valdas Adamkus is a Lithuanian politician, diplomat and civil engineer and an American civil servant. He served as the fifth and seventh president of Lithuania from 1998 to 2003 and again from 2004 to 2009.",
+      "summary": "Valdas Adamkus is a Lithuanian politician, diplomat, civil engineer and civil servant. He served as the fifth and seventh president of Lithuania from 1998 to 2003 and again from 2004 to 2009.",
       "wikidataId": "Q153167"
     },
     {
@@ -508,94 +508,6 @@
       ],
       "summary": "Rimantas Šadžius (born 8 October 1960) is a Lithuanian politician and economist affiliated with the Social Democratic Party of Lithuania. He served as the Minister of Finance under Prime Minister Gintautas Paluckas, a position he assumed on 12 December 2024.",
       "wikidataId": "Q1563291"
-    },
-    {
-      "aliases": [],
-      "countryCode": "LTU",
-      "fullName": "Agnė Bilotaitė",
-      "id": "agne-bilotaite",
-      "party": "Homeland Union – Lithuanian Christian Democrats",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Agn%C4%97_Bilotait%C4%97%2C_portretas.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "agne-bilotaite-p1",
-          "ministry": "Ministry of the Interior",
-          "portfolio": "home_affairs",
-          "startDate": "2020-12-11",
-          "title": "Minister of the Interior"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "agne-bilotaite-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2024-11-14",
-          "title": "Member of the Seimas"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2024-11-14",
-          "id": "agne-bilotaite-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2020-11-13",
-          "title": "Member of the Seimas"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2020-11-13",
-          "id": "agne-bilotaite-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2016-11-14",
-          "title": "Member of the Seimas"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2016-11-14",
-          "id": "agne-bilotaite-p5",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2012-11-16",
-          "title": "Member of the Seimas"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2012-11-16",
-          "id": "agne-bilotaite-p6",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2008-11-17",
-          "title": "Member of the Seimas"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q395152"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Agn%C4%97_Bilotait%C4%97"
-        }
-      ],
-      "summary": "Agnė Bilotaitė (born 29 January 1982) is a Lithuanian politician from the Homeland Union – Lithuanian Christian Democrats group and has been member of the Seimas since 2008. On 7 December 2020, she was approved to be the Minister of the Interior in the Šimonytė Cabinet.",
-      "wikidataId": "Q395152"
     },
     {
       "aliases": [],
@@ -880,6 +792,83 @@
       ],
       "summary": "Lithuanian economist and university teacher.",
       "wikidataId": "Q390842"
+    },
+    {
+      "aliases": [],
+      "countryCode": "LTU",
+      "fullName": "Andrius Palionis",
+      "id": "andrius-palionis",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Andrius_Palionis_in_2026.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-07-14",
+          "id": "andrius-palionis-p1",
+          "ministry": "Ministry of Agriculture",
+          "portfolio": "agriculture",
+          "startDate": "2025-09-25",
+          "title": "Minister of Agriculture"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2024-11-14",
+          "id": "andrius-palionis-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2020-11-13",
+          "title": "Member of the Seimas"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2020-12-11",
+          "id": "andrius-palionis-p3",
+          "ministry": "Ministry of Agriculture",
+          "portfolio": "agriculture",
+          "startDate": "2019-08-20",
+          "title": "Minister of Agriculture"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2020-11-13",
+          "id": "andrius-palionis-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2016-11-14",
+          "title": "Member of the Seimas"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2016-11-14",
+          "id": "andrius-palionis-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2012-11-16",
+          "title": "Member of the Seimas"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q512068"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Andrius_Palionis"
+        }
+      ],
+      "summary": "Andrius Palionis (born 5 June 1975) is a Lithuanian politician. He served as Minister of Agriculture in the cabinet of Prime Minister Saulius Skvernelis from 7 August 2019 to 11 December 2020.",
+      "wikidataId": "Q512068"
     },
     {
       "aliases": [],
@@ -1261,10 +1250,21 @@
         },
         {
           "categories": [
+            "party_leader"
+          ],
+          "endDate": "2024-11-03",
+          "id": "ausrine-armonaite-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2019-06-01",
+          "title": "Chairperson of the Freedom Party"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": "2020-11-13",
-          "id": "ausrine-armonaite-p3",
+          "id": "ausrine-armonaite-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2016-11-14",
@@ -1430,7 +1430,7 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2024-12-12",
           "id": "dainius-kreivys-p1",
           "ministry": "Ministry of Energy",
           "portfolio": "energy",
@@ -1711,7 +1711,7 @@
       "countryCode": "LTU",
       "fullName": "Edvinas Grikšas",
       "id": "edvinas-griksas",
-      "party": "Lithuanian Peasant and Greens Union",
+      "party": "Lithuanian Farmers and Greens Union",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Edvinas_Grik%C5%A1as%2C_Lithuanian_Minister_for_Economy_and_Innovation_-_2026_(cropped).jpg?width=160",
       "positions": [
         {
@@ -1720,10 +1720,10 @@
           ],
           "endDate": null,
           "id": "edvinas-griksas-p1",
-          "ministry": "Ministry of Economy and Innovation of Lithuania",
+          "ministry": "Ministry of Economy and Innovation",
           "portfolio": "trade",
-          "startDate": "2025-09-01",
-          "title": "Minister of Economy and Innovation of Lithuania"
+          "startDate": "2026-07-07",
+          "title": "Minister of Economy and Innovation"
         }
       ],
       "sources": [
@@ -2243,7 +2243,7 @@
       "fullName": "Ieva Andriulaitytė",
       "id": "ieva-andriulaityte",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ieva_Andriulaityt%C4%97_2026.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -2400,72 +2400,6 @@
       ],
       "summary": "Inga Ruginienė is a Lithuanian trade unionist and politician serving as Minister of Social Security and Labour since 2026. Previously she served as the 19th Prime Minister of Lithuania from 25 September 2025 until 14 July 2026.",
       "wikidataId": "Q124516173"
-    },
-    {
-      "aliases": [],
-      "countryCode": "LTU",
-      "fullName": "Jarosław Narkiewicz",
-      "id": "jaros-aw-narkiewicz",
-      "party": "Electoral Action of Poles in Lithuania",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jaros%C5%82aw_Narkiewicz_(cropped).jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2020-12-11",
-          "id": "jaros-aw-narkiewicz-p1",
-          "ministry": "Ministry of Transport and Communications of Lithuania",
-          "portfolio": "transport",
-          "startDate": "2019-08-07",
-          "title": "Minister of Transport and Communications of Lithuania"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2020-11-13",
-          "id": "jaros-aw-narkiewicz-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2016-11-14",
-          "title": "Member of the Seimas"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2016-11-14",
-          "id": "jaros-aw-narkiewicz-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2012-11-16",
-          "title": "Member of the Seimas"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2012-11-16",
-          "id": "jaros-aw-narkiewicz-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2008-11-17",
-          "title": "Member of the Seimas"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q1282407"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Jaroslav_Narkevi%C4%8D"
-        }
-      ],
-      "summary": "Jaroslav Narkevič (Polish: Jarosław Narkiewicz, born 1 January 1962) is a Lithuanian politician. He served as Minister of Transport and Communications in the cabinet of Prime Minister Saulius Skvernelis from 7 August 2019 to 11 December 2020.",
-      "wikidataId": "Q1282407"
     },
     {
       "aliases": [],
@@ -2711,7 +2645,18 @@
           "id": "juras-taminskas-p1",
           "ministry": "Ministry of Transport and Communications of Lithuania",
           "portfolio": "transport",
-          "startDate": "2025-09-09",
+          "startDate": "2026-07-07",
+          "title": "Minister of Transport and Communications of Lithuania"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-07-07",
+          "id": "juras-taminskas-p2",
+          "ministry": "Ministry of Transport and Communications of Lithuania",
+          "portfolio": "transport",
+          "startDate": "2025-09-25",
           "title": "Minister of Transport and Communications of Lithuania"
         }
       ],
@@ -2760,6 +2705,39 @@
       ],
       "summary": "Jurgita Petrauskienė, born 1975 March 30th in Utena, is a Lithuanian politician. She served as the Minister of Education and Science in the cabinet of Prime Minister Saulius Skvernelis from 13 December 2016 to 7 December 2018.",
       "wikidataId": "Q27977685"
+    },
+    {
+      "aliases": [],
+      "countryCode": "LTU",
+      "fullName": "Kastytis Žuromskas",
+      "id": "kastytis-zuromskas",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kastytis_%C5%BDuromskas%2C_Minister_of_Environment%2C_Lithuania%2C_2026.png?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-07-14",
+          "id": "kastytis-zuromskas-p1",
+          "ministry": "Ministry of Environment",
+          "portfolio": "environment",
+          "startDate": "2025-09-25",
+          "title": "Minister of Environment"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q136376895"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kastytis_%C5%BDuromskas"
+        }
+      ],
+      "summary": "Kastytis Žuromskas (born 10 May 1991) is a Lithuanian politician serving as minister of environment since September 2025. From January to September 2025, he served as deputy minister of environment.",
+      "wikidataId": "Q136376895"
     },
     {
       "aliases": [
@@ -2911,7 +2889,7 @@
       "countryCode": "LTU",
       "fullName": "Kęstutis Mažeika",
       "id": "kestutis-mazeika",
-      "party": "Lithuanian Peasant and Greens Union",
+      "party": "Lithuanian Farmers and Greens Union",
       "photoUrl": null,
       "positions": [
         {
@@ -3142,7 +3120,7 @@
           "categories": [
             "minister"
           ],
-          "endDate": "2026-07-07",
+          "endDate": "2026-07-14",
           "id": "kristupas-vaitiekunas-p1",
           "ministry": "Ministry of Finance",
           "portfolio": "finance",
@@ -3296,7 +3274,7 @@
       "countryCode": "LTU",
       "fullName": "Linas Kukuraitis",
       "id": "linas-kukuraitis",
-      "party": null,
+      "party": "Union of Democrats \"For Lithuania\"",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Linas_Kukuraitis_by_Augustas_Didzgalvis.jpg?width=160",
       "positions": [
         {
@@ -3356,85 +3334,6 @@
       ],
       "summary": "Linas Kukuraitis (born 22 May 1978) is a Lithuanian politician. He served as Minister of Social Security and Labour in the Skvernelis Cabinet led by Prime Minister Saulius Skvernelis from 13 December 2016 to 11 December 2020.",
       "wikidataId": "Q27977694"
-    },
-    {
-      "aliases": [
-        "Linas Antanas Linkevičius"
-      ],
-      "countryCode": "LTU",
-      "fullName": "Linas Linkevičius",
-      "id": "linas-linkevicius",
-      "party": "Social Democratic Party of Lithuania",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2019-10-23_Linas_Antanas_Linkevi%C4%8Dius_by_OlafKosinsky_MG_2127.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2020-12-11",
-          "id": "linas-linkevicius-p1",
-          "ministry": "Ministry of Foreign Affairs",
-          "portfolio": "foreign_affairs",
-          "startDate": "2012-12-13",
-          "title": "Minister of Foreign Affairs"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2020-11-13",
-          "id": "linas-linkevicius-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2016-11-14",
-          "title": "Member of the Seimas"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2004-12-14",
-          "id": "linas-linkevicius-p3",
-          "ministry": "Ministry of National Defence",
-          "portfolio": "defence",
-          "startDate": "2000-10-26",
-          "title": "Minister of National Defence"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1996-11-27",
-          "id": "linas-linkevicius-p4",
-          "ministry": "Ministry of National Defence",
-          "portfolio": "defence",
-          "startDate": "1993-10-28",
-          "title": "Minister of National Defence"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1996-11-22",
-          "id": "linas-linkevicius-p5",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1992-11-24",
-          "title": "Member of the Seimas"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q345625"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Linas_Antanas_Linkevi%C4%8Dius"
-        }
-      ],
-      "summary": "Linas Antanas Linkevičius (born 6 January 1961) is a Lithuanian diplomat who has formerly served in the cabinet as Minister of Foreign Affairs and Minister of National Defence. He is currently Lithuania's Ambassador to Sweden.",
-      "wikidataId": "Q345625"
     },
     {
       "aliases": [],
@@ -3501,21 +3400,10 @@
         },
         {
           "categories": [
-            "minister"
-          ],
-          "endDate": "2025-08-04",
-          "id": "lukas-savickas-p3",
-          "ministry": "Ministry of Economy and Innovation of Lithuania",
-          "portfolio": "trade",
-          "startDate": "2024-12-12",
-          "title": "Minister of Economy and Innovation of Lithuania"
-        },
-        {
-          "categories": [
             "legislator"
           ],
           "endDate": "2024-11-14",
-          "id": "lukas-savickas-p4",
+          "id": "lukas-savickas-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2020-11-13",
@@ -3565,7 +3453,7 @@
           "url": "https://en.wikipedia.org/wiki/Marija_Jakubauskien%C4%97"
         }
       ],
-      "summary": "Marija Jakubauskienė (born 2 May 1978) is a Lithuanian academic and politician who served as minister of health from 2024 until 2026. She is an associate professor of the Vilnius University Faculty of Medicine.",
+      "summary": "Marija Jakubauskienė (born 2 May 1978) is a Lithuanian academic and politician who served as minister of health from 2024 until 2026. She is a professor of public health the Vilnius University Faculty of Medicine.",
       "wikidataId": "Q131339080"
     },
     {
@@ -3636,7 +3524,7 @@
       "fullName": "Martynas Katelynas",
       "id": "martynas-katelynas",
       "party": "National Alliance",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Martynas_Katelynas_VRK.jpg?width=160",
+      "photoUrl": null,
       "positions": [
         {
           "categories": [
@@ -3772,64 +3660,9 @@
     {
       "aliases": [],
       "countryCode": "LTU",
-      "fullName": "Monika Navickienė",
-      "id": "monika-navickiene",
-      "party": "Homeland Union – Lithuanian Christian Democrats",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Monika_Navickien%C4%97_(2021)_(cropped).jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "monika-navickiene-p1",
-          "ministry": "Ministry of Social Security and Labour",
-          "portfolio": "labour",
-          "startDate": "2020-12-11",
-          "title": "Minister of Social Security and Labour"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2024-11-14",
-          "id": "monika-navickiene-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2020-11-13",
-          "title": "Member of the Seimas"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2020-11-13",
-          "id": "monika-navickiene-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2016-11-14",
-          "title": "Member of the Seimas"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q27537109"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Monika_Navickien%C4%97"
-        }
-      ],
-      "summary": "Monika Navickienė (née Vitkutė, born 25 June 1981) is a Lithuanian politician, who served as a Member of the Seimas for Naujoji Vilnia constituency. She previously was an Executive Secretary of Homeland Union - Lithuanian Christian Democrats from 2013 to 2016.",
-      "wikidataId": "Q27537109"
-    },
-    {
-      "aliases": [],
-      "countryCode": "LTU",
       "fullName": "Petras Baguška",
       "id": "petras-baguska",
-      "party": "Civic Democratic Party",
+      "party": "National Unity Union",
       "photoUrl": null,
       "positions": [
         {
@@ -3913,7 +3746,7 @@
       "countryCode": "LTU",
       "fullName": "Petras Vaitiekūnas",
       "id": "petras-vaitiekunas",
-      "party": "Lithuanian Peasant and Greens Union",
+      "party": "Lithuanian Farmers and Greens Union",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Petras_Vaitiek%C5%ABnas.jpg?width=160",
       "positions": [
         {
@@ -3929,10 +3762,21 @@
         },
         {
           "categories": [
+            "diplomat"
+          ],
+          "endDate": "2006-01-01",
+          "id": "petras-vaitiekunas-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2005-01-01",
+          "title": "Ambassador of Lithuania to Belarus"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": null,
-          "id": "petras-vaitiekunas-p2",
+          "id": "petras-vaitiekunas-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -4033,6 +3877,17 @@
           "portfolio": "defence",
           "startDate": "2016-12-13",
           "title": "Minister of National Defence"
+        },
+        {
+          "categories": [
+            "diplomat"
+          ],
+          "endDate": "2015-01-01",
+          "id": "raimundas-karoblis-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2010-01-01",
+          "title": "Permanent Representative of Lithuania to the European Union"
         }
       ],
       "sources": [
@@ -4290,7 +4145,7 @@
       "fullName": "Rimantas Karazija",
       "id": "rimantas-karazija",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rimantas_Karazija%2C_kapas.JPG?width=160",
       "positions": [
         {
           "categories": [
@@ -4559,8 +4414,19 @@
           "categories": [
             "minister"
           ],
-          "endDate": "2016-12-13",
+          "endDate": "2025-09-25",
           "id": "sarunas-birutis-p1",
+          "ministry": "Ministry of Culture of Lithuania",
+          "portfolio": "culture",
+          "startDate": "2024-12-12",
+          "title": "Minister of Culture of Lithuania"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2016-12-13",
+          "id": "sarunas-birutis-p2",
           "ministry": "Ministry of Culture of Lithuania",
           "portfolio": "culture",
           "startDate": "2012-12-13",
@@ -4571,7 +4437,7 @@
             "legislator"
           ],
           "endDate": "2016-11-14",
-          "id": "sarunas-birutis-p2",
+          "id": "sarunas-birutis-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2012-11-16",
@@ -4632,7 +4498,7 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2024-12-12",
           "id": "simonas-gentvilas-p1",
           "ministry": "Ministry of Environment",
           "portfolio": "environment",
@@ -4674,50 +4540,6 @@
       ],
       "summary": "Simonas Gentvilas (born 28 September 1984) is a Lithuanian politician, a Member of the Seimas for Pajūris constituency and former Klaipėda City Councillor. On 7 December 2020, he was approved to be the Minister of Environment in the Šimonytė Cabinet.",
       "wikidataId": "Q27577960"
-    },
-    {
-      "aliases": [],
-      "countryCode": "LTU",
-      "fullName": "Simonas Kairys",
-      "id": "simonas-kairys",
-      "party": "Liberal and Centre Union",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Simonas_Kairys.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "simonas-kairys-p1",
-          "ministry": "Ministry of Culture of Lithuania",
-          "portfolio": "culture",
-          "startDate": "2020-12-11",
-          "title": "Minister of Culture of Lithuania"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "simonas-kairys-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2024-01-01",
-          "title": "Member of the Seimas"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q16472414"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Simonas_Kairys"
-        }
-      ],
-      "summary": "Simonas Kairys (born 19 April 1984) is a Lithuanian politician, former Deputy Mayor of Kaunas and Kaunas City Councillor. On 7 December 2020, he was approved to be the as Minister of Culture in the Šimonytė Cabinet.",
-      "wikidataId": "Q16472414"
     },
     {
       "aliases": [],
@@ -5055,10 +4877,21 @@
         },
         {
           "categories": [
+            "senior_official"
+          ],
+          "endDate": "2014-01-01",
+          "id": "virginija-baltraitiene-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2012-01-01",
+          "title": "Deputy Speaker of the Seimas"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": "2012-11-16",
-          "id": "virginija-baltraitiene-p3",
+          "id": "virginija-baltraitiene-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2008-11-17",
@@ -5066,10 +4899,21 @@
         },
         {
           "categories": [
+            "senior_official"
+          ],
+          "endDate": "2012-01-01",
+          "id": "virginija-baltraitiene-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2008-01-01",
+          "title": "Deputy Speaker of the Seimas"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": "2008-11-17",
-          "id": "virginija-baltraitiene-p4",
+          "id": "virginija-baltraitiene-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": "2005-12-13",
@@ -5080,7 +4924,7 @@
             "local_leader"
           ],
           "endDate": "2005-12-12",
-          "id": "virginija-baltraitiene-p5",
+          "id": "virginija-baltraitiene-p7",
           "ministry": null,
           "portfolio": null,
           "startDate": "2004-11-12",
@@ -5139,6 +4983,39 @@
       ],
       "summary": "Lithuanian singer, opera singer, politician and musicologist (born 1949).",
       "wikidataId": "Q981199"
+    },
+    {
+      "aliases": [],
+      "countryCode": "LTU",
+      "fullName": "Vladislav Kondratovič",
+      "id": "vladislav-kondratovic",
+      "party": "Social Democratic Party of Lithuania",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vladislav_Kondratovi%C4%8D_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-07-14",
+          "id": "vladislav-kondratovic-p1",
+          "ministry": "Ministry of the Interior",
+          "portfolio": "home_affairs",
+          "startDate": "2024-12-12",
+          "title": "Minister of the Interior"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q12678089"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Vladislav_Kondratovi%C4%8D"
+        }
+      ],
+      "summary": "Vladislav Kondratovič is a Lithuanian politician of Polish ethnicity, member of the Social Democratic Party serving as minister of the interior since 2024. He previously served as deputy minister of transport from 2013 to 2014 and from 2019 to 2020.",
+      "wikidataId": "Q12678089"
     },
     {
       "aliases": [],
@@ -5372,7 +5249,7 @@
           "url": "https://www.wikidata.org/wiki/Q12678346"
         }
       ],
-      "summary": "Civil servant, Soviet Union.",
+      "summary": "",
       "wikidataId": "Q12678346"
     },
     {
@@ -5593,6 +5470,254 @@
       "wikidataId": "Q6338632"
     },
     {
+      "aliases": [
+        "Radvilė Morkūnaitė"
+      ],
+      "countryCode": "LTU",
+      "fullName": "Radvilė Morkūnaitė-Mikulėnienė",
+      "id": "radvile-morkunaite-mikuleniene",
+      "party": "Homeland Union – Lithuanian Christian Democrats",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Radvil%C4%97_Mork%C5%ABnait%C4%97-Mikul%C4%97nien%C4%97_(2025)_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": null,
+          "id": "radvile-morkunaite-mikuleniene-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2020-11-17",
+          "title": "Deputy Speaker of the Seimas"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "radvile-morkunaite-mikuleniene-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2024-11-14",
+          "title": "Member of the Seimas"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2024-11-14",
+          "id": "radvile-morkunaite-mikuleniene-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2020-11-13",
+          "title": "Member of the Seimas"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2024-11-14",
+          "id": "radvile-morkunaite-mikuleniene-p4",
+          "ministry": "Ministry of Education, Science and Sport",
+          "portfolio": "education",
+          "startDate": "2024-05-27",
+          "title": "Minister of Education, Science and Sport"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2020-11-13",
+          "id": "radvile-morkunaite-mikuleniene-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2016-11-14",
+          "title": "Member of the Seimas"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q459191"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Radvil%C4%97_Mork%C5%ABnait%C4%97-Mikul%C4%97nien%C4%97"
+        }
+      ],
+      "summary": "Radvilė Morkūnaitė-Mikulėnienė is a Lithuanian politician and the incumbent Deputy Speaker of the Seimas and Deputy Chairwoman of the Homeland Union. She has served as a Member of the Seimas since 2016, and has additionally served as Deputy Speaker of the Seimas, Minister of Education, Science and Sports, First Deputy Chairwoman of the Homeland Union and as acting chairwoman of Homeland Union since 28 October 2024 until 15 March 2025.",
+      "wikidataId": "Q459191"
+    },
+    {
+      "aliases": [
+        "Viktorija Cmilyte",
+        "Viktorija Cmilyte Nielsen",
+        "Viktorija Čmilytė"
+      ],
+      "countryCode": "LTU",
+      "fullName": "Viktorija Čmilytė-Nielsen",
+      "id": "viktorija-cmilyte-nielsen",
+      "party": "Liberal Movement",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Viktorija_%C4%8Cmilyt%C4%97-Nielsen_2023_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": null,
+          "id": "viktorija-cmilyte-nielsen-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2024-11-14",
+          "title": "Deputy Speaker of the Seimas"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "viktorija-cmilyte-nielsen-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2024-11-14",
+          "title": "Member of the Seimas"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2024-11-14",
+          "id": "viktorija-cmilyte-nielsen-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2020-11-13",
+          "title": "Member of the Seimas"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2020-11-13",
+          "id": "viktorija-cmilyte-nielsen-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2016-11-14",
+          "title": "Member of the Seimas"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2016-11-14",
+          "id": "viktorija-cmilyte-nielsen-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2012-11-16",
+          "title": "Member of the Seimas"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q270330"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Viktorija_%C4%8Cmilyt%C4%97-Nielsen"
+        }
+      ],
+      "summary": "Viktorija Čmilytė-Nielsen is a Lithuanian politician and chess grandmaster who served as the speaker of the Seimas between 2020 and 2024. Awarded the title Grandmaster by FIDE in 2010, she was European women's champion in 2011, and is a two-time Lithuanian champion.",
+      "wikidataId": "Q270330"
+    },
+    {
+      "aliases": [],
+      "countryCode": "LTU",
+      "fullName": "Algirdas Saudargas",
+      "id": "algirdas-saudargas",
+      "party": "Homeland Union – Lithuanian Christian Democrats",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Algirdas_Saudargas.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "diplomat"
+          ],
+          "endDate": "2008-01-01",
+          "id": "algirdas-saudargas-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2004-01-01",
+          "title": "Ambassador of Lithuania to the Holy See"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2004-11-14",
+          "id": "algirdas-saudargas-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2000-10-19",
+          "title": "Member of the Seimas"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2000-11-09",
+          "id": "algirdas-saudargas-p3",
+          "ministry": "Ministry of Foreign Affairs",
+          "portfolio": "foreign_affairs",
+          "startDate": "1996-12-10",
+          "title": "Minister of Foreign Affairs"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2000-10-18",
+          "id": "algirdas-saudargas-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1996-11-25",
+          "title": "Member of the Seimas"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1996-11-22",
+          "id": "algirdas-saudargas-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1992-11-24",
+          "title": "Member of the Seimas"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1992-12-17",
+          "id": "algirdas-saudargas-p6",
+          "ministry": "Ministry of Foreign Affairs",
+          "portfolio": "foreign_affairs",
+          "startDate": "1990-01-17",
+          "title": "Minister of Foreign Affairs"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q556409"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Algirdas_Saudargas"
+        }
+      ],
+      "summary": "Algirdas Saudargas (born April 17, 1948) is a Lithuanian politician and the signatory of the Act of the Re-Establishment of the State of Lithuania. He was the first foreign minister of Lithuania after it regained independence.",
+      "wikidataId": "Q556409"
+    },
+    {
       "aliases": [],
       "countryCode": "LTU",
       "fullName": "Antanas Valionis",
@@ -5709,6 +5834,195 @@
       ],
       "summary": "Lithuanian cardiac surgeon, diplomat and politician (1929–2021).",
       "wikidataId": "Q1713860"
+    },
+    {
+      "aliases": [
+        "Linas Antanas Linkevičius"
+      ],
+      "countryCode": "LTU",
+      "fullName": "Linas Linkevičius",
+      "id": "linas-linkevicius",
+      "party": "Social Democratic Party of Lithuania",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2019-10-23_Linas_Antanas_Linkevi%C4%8Dius_by_OlafKosinsky_MG_2127.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "diplomat"
+          ],
+          "endDate": null,
+          "id": "linas-linkevicius-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2024-01-15",
+          "title": "Ambassador of Lithuania to Sweden"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2020-12-11",
+          "id": "linas-linkevicius-p2",
+          "ministry": "Ministry of Foreign Affairs",
+          "portfolio": "foreign_affairs",
+          "startDate": "2012-12-13",
+          "title": "Minister of Foreign Affairs"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2020-11-13",
+          "id": "linas-linkevicius-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2016-11-14",
+          "title": "Member of the Seimas"
+        },
+        {
+          "categories": [
+            "diplomat"
+          ],
+          "endDate": "2012-12-07",
+          "id": "linas-linkevicius-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2012-07-24",
+          "title": "Ambassador of Lithuania to Belarus"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2004-12-14",
+          "id": "linas-linkevicius-p5",
+          "ministry": "Ministry of National Defence",
+          "portfolio": "defence",
+          "startDate": "2000-10-26",
+          "title": "Minister of National Defence"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1996-11-27",
+          "id": "linas-linkevicius-p6",
+          "ministry": "Ministry of National Defence",
+          "portfolio": "defence",
+          "startDate": "1993-10-28",
+          "title": "Minister of National Defence"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1996-11-22",
+          "id": "linas-linkevicius-p7",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1992-11-24",
+          "title": "Member of the Seimas"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q345625"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Linas_Antanas_Linkevi%C4%8Dius"
+        }
+      ],
+      "summary": "Linas Antanas Linkevičius (born 6 January 1961) is a Lithuanian diplomat who has formerly served in the cabinet as Minister of Foreign Affairs and Minister of National Defence. He is currently Lithuania's Ambassador to Sweden.",
+      "wikidataId": "Q345625"
+    },
+    {
+      "aliases": [],
+      "countryCode": "LTU",
+      "fullName": "Agnė Bilotaitė",
+      "id": "agne-bilotaite",
+      "party": "Homeland Union – Lithuanian Christian Democrats",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Agn%C4%97_Bilotait%C4%97%2C_portretas.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "agne-bilotaite-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2024-11-14",
+          "title": "Member of the Seimas"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2024-12-12",
+          "id": "agne-bilotaite-p2",
+          "ministry": "Ministry of the Interior",
+          "portfolio": "home_affairs",
+          "startDate": "2020-12-11",
+          "title": "Minister of the Interior"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2024-11-14",
+          "id": "agne-bilotaite-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2020-11-13",
+          "title": "Member of the Seimas"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2020-11-13",
+          "id": "agne-bilotaite-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2016-11-14",
+          "title": "Member of the Seimas"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2016-11-14",
+          "id": "agne-bilotaite-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2012-11-16",
+          "title": "Member of the Seimas"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2012-11-16",
+          "id": "agne-bilotaite-p6",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2008-11-17",
+          "title": "Member of the Seimas"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q395152"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Agn%C4%97_Bilotait%C4%97"
+        }
+      ],
+      "summary": "Agnė Bilotaitė (born 29 January 1982) is a Lithuanian politician from the Homeland Union – Lithuanian Christian Democrats group and has been member of the Seimas since 2008. On 7 December 2020, she was approved to be the Minister of the Interior in the Šimonytė Cabinet.",
+      "wikidataId": "Q395152"
     },
     {
       "aliases": [],
@@ -5911,83 +6225,6 @@
     {
       "aliases": [],
       "countryCode": "LTU",
-      "fullName": "Algirdas Saudargas",
-      "id": "algirdas-saudargas",
-      "party": "Homeland Union – Lithuanian Christian Democrats",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Algirdas_Saudargas.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2004-11-14",
-          "id": "algirdas-saudargas-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2000-10-19",
-          "title": "Member of the Seimas"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2000-11-09",
-          "id": "algirdas-saudargas-p2",
-          "ministry": "Ministry of Foreign Affairs",
-          "portfolio": "foreign_affairs",
-          "startDate": "1996-12-10",
-          "title": "Minister of Foreign Affairs"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2000-10-18",
-          "id": "algirdas-saudargas-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1996-11-25",
-          "title": "Member of the Seimas"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1996-11-22",
-          "id": "algirdas-saudargas-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1992-11-24",
-          "title": "Member of the Seimas"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1992-12-17",
-          "id": "algirdas-saudargas-p5",
-          "ministry": "Ministry of Foreign Affairs",
-          "portfolio": "foreign_affairs",
-          "startDate": "1990-01-17",
-          "title": "Minister of Foreign Affairs"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q556409"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Algirdas_Saudargas"
-        }
-      ],
-      "summary": "Algirdas Saudargas (born April 17, 1948) is a Lithuanian politician and the signatory of the Act of the Re-Establishment of the State of Lithuania. He was the first foreign minister of Lithuania after it regained independence.",
-      "wikidataId": "Q556409"
-    },
-    {
-      "aliases": [],
-      "countryCode": "LTU",
       "fullName": "Algis Čaplikas",
       "id": "algis-caplikas",
       "party": "Centre Union of Lithuania",
@@ -6006,10 +6243,21 @@
         },
         {
           "categories": [
+            "senior_official"
+          ],
+          "endDate": "2012-01-01",
+          "id": "algis-caplikas-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2011-01-01",
+          "title": "Deputy Speaker of the Seimas"
+        },
+        {
+          "categories": [
             "minister"
           ],
           "endDate": "2010-03-10",
-          "id": "algis-caplikas-p2",
+          "id": "algis-caplikas-p3",
           "ministry": "Ministry of Health of Lithuania",
           "portfolio": "health",
           "startDate": "2008-12-09",
@@ -6020,7 +6268,7 @@
             "legislator"
           ],
           "endDate": "2008-11-17",
-          "id": "algis-caplikas-p3",
+          "id": "algis-caplikas-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2004-11-15",
@@ -6028,10 +6276,21 @@
         },
         {
           "categories": [
+            "senior_official"
+          ],
+          "endDate": "2008-11-01",
+          "id": "algis-caplikas-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2006-10-01",
+          "title": "Deputy Speaker of the Seimas"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": "2000-10-18",
-          "id": "algis-caplikas-p4",
+          "id": "algis-caplikas-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": "1996-11-25",
@@ -6042,7 +6301,7 @@
             "minister"
           ],
           "endDate": "1999-03-05",
-          "id": "algis-caplikas-p5",
+          "id": "algis-caplikas-p7",
           "ministry": "Ministry of Environment",
           "portfolio": "environment",
           "startDate": "1998-03-25",
@@ -6222,72 +6481,6 @@
     {
       "aliases": [],
       "countryCode": "LTU",
-      "fullName": "Andrius Palionis",
-      "id": "andrius-palionis",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Andrius_Palionis_in_2026.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2024-11-14",
-          "id": "andrius-palionis-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2020-11-13",
-          "title": "Member of the Seimas"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2020-12-11",
-          "id": "andrius-palionis-p2",
-          "ministry": "Ministry of Agriculture",
-          "portfolio": "agriculture",
-          "startDate": "2019-08-20",
-          "title": "Minister of Agriculture"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2020-11-13",
-          "id": "andrius-palionis-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2016-11-14",
-          "title": "Member of the Seimas"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2016-11-14",
-          "id": "andrius-palionis-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2012-11-16",
-          "title": "Member of the Seimas"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q512068"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Andrius_Palionis"
-        }
-      ],
-      "summary": "Andrius Palionis (born 5 June 1975) is a Lithuanian politician. He served as Minister of Agriculture in the cabinet of Prime Minister Saulius Skvernelis from 7 August 2019 to 11 December 2020.",
-      "wikidataId": "Q512068"
-    },
-    {
-      "aliases": [],
-      "countryCode": "LTU",
       "fullName": "Antanas Vinkus",
       "id": "antanas-vinkus",
       "party": "Social Democratic Party of Lithuania",
@@ -6317,10 +6510,32 @@
         },
         {
           "categories": [
+            "diplomat"
+          ],
+          "endDate": "2008-01-01",
+          "id": "antanas-vinkus-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2006-01-01",
+          "title": "Ambassador of Lithuania to Latvia"
+        },
+        {
+          "categories": [
+            "diplomat"
+          ],
+          "endDate": "2006-01-01",
+          "id": "antanas-vinkus-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2002-01-01",
+          "title": "Ambassador of Lithuania to Estonia"
+        },
+        {
+          "categories": [
             "minister"
           ],
           "endDate": "1996-12-10",
-          "id": "antanas-vinkus-p3",
+          "id": "antanas-vinkus-p5",
           "ministry": "Ministry of Health of Lithuania",
           "portfolio": "health",
           "startDate": "1994-11-10",
@@ -6337,7 +6552,7 @@
           "url": "https://en.wikipedia.org/wiki/Antanas_Vinkus"
         }
       ],
-      "summary": "Antanas Vinkus (born December 25, 1942 in Kretinga) is a Lithuanian doctor, diplomat, and politician.",
+      "summary": "Antanas Vinkus (born December 25, 1942, in Kretinga) is a Lithuanian doctor, diplomat, and politician.",
       "wikidataId": "Q545629"
     },
     {
@@ -6799,8 +7014,19 @@
           "categories": [
             "legislator"
           ],
-          "endDate": "2016-11-14",
+          "endDate": null,
           "id": "birute-vesaite-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2024-11-14",
+          "title": "Member of the Seimas"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2016-11-14",
+          "id": "birute-vesaite-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "2012-11-16",
@@ -6811,7 +7037,7 @@
             "minister"
           ],
           "endDate": "2013-06-03",
-          "id": "birute-vesaite-p2",
+          "id": "birute-vesaite-p3",
           "ministry": "Ministry of Economy and Innovation",
           "portfolio": "trade",
           "startDate": "2012-12-13",
@@ -6822,7 +7048,7 @@
             "legislator"
           ],
           "endDate": "2012-11-16",
-          "id": "birute-vesaite-p3",
+          "id": "birute-vesaite-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2008-11-17",
@@ -6833,7 +7059,7 @@
             "legislator"
           ],
           "endDate": "2008-11-17",
-          "id": "birute-vesaite-p4",
+          "id": "birute-vesaite-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "2004-11-15",
@@ -6844,7 +7070,7 @@
             "legislator"
           ],
           "endDate": "2004-11-14",
-          "id": "birute-vesaite-p5",
+          "id": "birute-vesaite-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": "2000-10-19",
@@ -6861,7 +7087,7 @@
           "url": "https://en.wikipedia.org/wiki/Birut%C4%97_V%C4%97sait%C4%97"
         }
       ],
-      "summary": "Birutė Vėsaitė (born 19 August 1951) is a Lithuanian politician.",
+      "summary": "Birutė Vėsaitė (born 19 August 1951) is a Lithuanian politician and a member of the Lithuanian Social Democratic Party. She has served in the Seimas since November 2024, having previously been a member from 2000 to 2016.",
       "wikidataId": "Q541252"
     },
     {
@@ -6869,7 +7095,7 @@
       "countryCode": "LTU",
       "fullName": "Bronius Markauskas",
       "id": "bronius-markauskas",
-      "party": "Lithuanian Peasant and Greens Union",
+      "party": "Lithuanian Farmers and Greens Union",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ministru_prezidents_Valdis_Dombrovskis_tiekas_ar_Baltijas_valstu_lauksaimnieku_organiz%C4%81ciju_p%C4%81rst%C4%81vjiem_(8443523309).jpg?width=160",
       "positions": [
         {
@@ -6940,10 +7166,21 @@
         },
         {
           "categories": [
+            "senior_official"
+          ],
+          "endDate": "2012-01-01",
+          "id": "ceslovas-stankevicius-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2008-01-01",
+          "title": "Deputy Speaker of the Seimas"
+        },
+        {
+          "categories": [
             "minister"
           ],
           "endDate": "2000-11-09",
-          "id": "ceslovas-stankevicius-p2",
+          "id": "ceslovas-stankevicius-p3",
           "ministry": "Ministry of National Defence",
           "portfolio": "defence",
           "startDate": "1996-12-10",
@@ -6954,7 +7191,7 @@
             "legislator"
           ],
           "endDate": "2000-10-18",
-          "id": "ceslovas-stankevicius-p3",
+          "id": "ceslovas-stankevicius-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "1996-11-25",
@@ -7381,7 +7618,7 @@
       "fullName": "Eugenijus Sabutis",
       "id": "eugenijus-sabutis",
       "party": "Social Democratic Party of Lithuania",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eugenijus_Sabutis_VRK.jpg?width=160",
+      "photoUrl": null,
       "positions": [
         {
           "categories": [
@@ -7451,10 +7688,21 @@
         },
         {
           "categories": [
+            "senior_official"
+          ],
+          "endDate": "2020-11-12",
+          "id": "gediminas-kirkilas-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2012-11-16",
+          "title": "Deputy Speaker of the Seimas"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": "2016-11-14",
-          "id": "gediminas-kirkilas-p2",
+          "id": "gediminas-kirkilas-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2012-11-16",
@@ -7465,7 +7713,7 @@
             "legislator"
           ],
           "endDate": "2012-11-16",
-          "id": "gediminas-kirkilas-p3",
+          "id": "gediminas-kirkilas-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2008-11-17",
@@ -7476,7 +7724,7 @@
             "head_of_government"
           ],
           "endDate": "2008-11-26",
-          "id": "gediminas-kirkilas-p4",
+          "id": "gediminas-kirkilas-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "2006-07-04",
@@ -7487,7 +7735,7 @@
             "legislator"
           ],
           "endDate": "2008-11-17",
-          "id": "gediminas-kirkilas-p5",
+          "id": "gediminas-kirkilas-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": "2004-11-15",
@@ -7498,7 +7746,7 @@
             "minister"
           ],
           "endDate": "2006-07-18",
-          "id": "gediminas-kirkilas-p6",
+          "id": "gediminas-kirkilas-p7",
           "ministry": "Ministry of National Defence",
           "portfolio": "defence",
           "startDate": "2004-12-14",
@@ -7509,7 +7757,7 @@
             "legislator"
           ],
           "endDate": "2004-11-14",
-          "id": "gediminas-kirkilas-p7",
+          "id": "gediminas-kirkilas-p8",
           "ministry": null,
           "portfolio": null,
           "startDate": "2000-10-19",
@@ -7520,7 +7768,7 @@
             "legislator"
           ],
           "endDate": "2000-10-18",
-          "id": "gediminas-kirkilas-p8",
+          "id": "gediminas-kirkilas-p9",
           "ministry": null,
           "portfolio": null,
           "startDate": "1996-11-25",
@@ -7531,7 +7779,7 @@
             "legislator"
           ],
           "endDate": "1996-11-22",
-          "id": "gediminas-kirkilas-p9",
+          "id": "gediminas-kirkilas-p10",
           "ministry": null,
           "portfolio": null,
           "startDate": "1992-11-24",
@@ -7633,7 +7881,7 @@
       "countryCode": "LTU",
       "fullName": "Giedrius Surplys",
       "id": "giedrius-surplys",
-      "party": "Lithuanian Peasant and Greens Union",
+      "party": "Lithuanian Farmers and Greens Union",
       "photoUrl": null,
       "positions": [
         {
@@ -7785,7 +8033,7 @@
           "categories": [
             "minister"
           ],
-          "endDate": "2025-09-25",
+          "endDate": "2024-12-12",
           "id": "gintare-skaiste-p2",
           "ministry": "Ministry of Finance",
           "portfolio": "finance",
@@ -8137,6 +8385,94 @@
     {
       "aliases": [],
       "countryCode": "LTU",
+      "fullName": "Jarosław Narkiewicz",
+      "id": "jaros-aw-narkiewicz",
+      "party": "Electoral Action of Poles in Lithuania",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jaros%C5%82aw_Narkiewicz_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "jaros-aw-narkiewicz-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2024-01-01",
+          "title": "Member of the Seimas"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2020-12-11",
+          "id": "jaros-aw-narkiewicz-p2",
+          "ministry": "Ministry of Transport and Communications of Lithuania",
+          "portfolio": "transport",
+          "startDate": "2019-08-07",
+          "title": "Minister of Transport and Communications of Lithuania"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2020-11-13",
+          "id": "jaros-aw-narkiewicz-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2016-11-14",
+          "title": "Member of the Seimas"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2016-11-14",
+          "id": "jaros-aw-narkiewicz-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2012-11-16",
+          "title": "Member of the Seimas"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2016-01-01",
+          "id": "jaros-aw-narkiewicz-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2012-01-01",
+          "title": "Deputy Speaker of the Seimas"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2012-11-16",
+          "id": "jaros-aw-narkiewicz-p6",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2008-11-17",
+          "title": "Member of the Seimas"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1282407"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jaroslav_Narkevi%C4%8D"
+        }
+      ],
+      "summary": "Jaroslav Narkevič (Polish: Jarosław Narkiewicz, born 1 January 1962) is a Lithuanian politician. He served as Minister of Transport and Communications in the cabinet of Prime Minister Saulius Skvernelis from 7 August 2019 to 11 December 2020.",
+      "wikidataId": "Q1282407"
+    },
+    {
+      "aliases": [],
+      "countryCode": "LTU",
       "fullName": "Jeronimas Kraujelis",
       "id": "jeronimas-kraujelis",
       "party": "New Union (Social Liberals)",
@@ -8363,10 +8699,21 @@
         },
         {
           "categories": [
+            "diplomat"
+          ],
+          "endDate": "2012-01-01",
+          "id": "juozas-bernatonis-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2006-01-01",
+          "title": "Ambassador of Lithuania to Estonia"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": "2008-11-17",
-          "id": "juozas-bernatonis-p4",
+          "id": "juozas-bernatonis-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "2007-04-16",
@@ -8377,7 +8724,7 @@
             "legislator"
           ],
           "endDate": "2004-11-14",
-          "id": "juozas-bernatonis-p5",
+          "id": "juozas-bernatonis-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": "2000-10-19",
@@ -8388,7 +8735,7 @@
             "minister"
           ],
           "endDate": "2003-04-28",
-          "id": "juozas-bernatonis-p6",
+          "id": "juozas-bernatonis-p7",
           "ministry": "Ministry of the Interior",
           "portfolio": "home_affairs",
           "startDate": "2001-07-12",
@@ -8399,7 +8746,7 @@
             "legislator"
           ],
           "endDate": "2000-10-18",
-          "id": "juozas-bernatonis-p7",
+          "id": "juozas-bernatonis-p8",
           "ministry": null,
           "portfolio": null,
           "startDate": "1998-05-01",
@@ -8410,7 +8757,7 @@
             "legislator"
           ],
           "endDate": "1996-11-22",
-          "id": "juozas-bernatonis-p8",
+          "id": "juozas-bernatonis-p9",
           "ministry": null,
           "portfolio": null,
           "startDate": "1992-11-24",
@@ -8662,6 +9009,50 @@
     {
       "aliases": [],
       "countryCode": "LTU",
+      "fullName": "Jūratė Zailskienė",
+      "id": "jurate-zailskiene",
+      "party": "Social Democratic Party of Lithuania",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/J%C5%ABrat%C4%97_Zailskien%C4%97.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "jurate-zailskiene-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2024-11-14",
+          "title": "Member of the Seimas"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-07-14",
+          "id": "jurate-zailskiene-p2",
+          "ministry": "Ministry of Social Security and Labour",
+          "portfolio": "labour",
+          "startDate": "2025-09-25",
+          "title": "Minister of Social Security and Labour"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q130902126"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/J%C5%ABrat%C4%97_Zailskien%C4%97"
+        }
+      ],
+      "summary": "Jūratė Zailskienė (born 6 December 1965, Utena) is a Lithuanian politician serving as a member of the Seimas since 2024. From 2023 to 2024, she served as deputy mayor of Prienai.",
+      "wikidataId": "Q130902126"
+    },
+    {
+      "aliases": [],
+      "countryCode": "LTU",
       "fullName": "Jurgita Šiugždinienė",
       "id": "jurgita-siugzdiniene",
       "party": "Homeland Union – Lithuanian Christian Democrats",
@@ -8724,10 +9115,21 @@
         },
         {
           "categories": [
+            "minister"
+          ],
+          "endDate": "2024-12-12",
+          "id": "kazys-starkevicius-p2",
+          "ministry": "Ministry of Agriculture",
+          "portfolio": "agriculture",
+          "startDate": "2024-08-13",
+          "title": "Minister of Agriculture"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": "2024-11-14",
-          "id": "kazys-starkevicius-p2",
+          "id": "kazys-starkevicius-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2020-11-13",
@@ -8738,7 +9140,7 @@
             "legislator"
           ],
           "endDate": "2020-11-13",
-          "id": "kazys-starkevicius-p3",
+          "id": "kazys-starkevicius-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2016-11-14",
@@ -8749,7 +9151,7 @@
             "legislator"
           ],
           "endDate": "2016-11-14",
-          "id": "kazys-starkevicius-p4",
+          "id": "kazys-starkevicius-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "2012-11-16",
@@ -8760,7 +9162,7 @@
             "minister"
           ],
           "endDate": "2012-12-13",
-          "id": "kazys-starkevicius-p5",
+          "id": "kazys-starkevicius-p6",
           "ministry": "Ministry of Agriculture",
           "portfolio": "agriculture",
           "startDate": "2008-11-28",
@@ -8771,7 +9173,7 @@
             "legislator"
           ],
           "endDate": "2012-11-16",
-          "id": "kazys-starkevicius-p6",
+          "id": "kazys-starkevicius-p7",
           "ministry": null,
           "portfolio": null,
           "startDate": "2008-11-17",
@@ -8782,7 +9184,7 @@
             "legislator"
           ],
           "endDate": "2008-11-17",
-          "id": "kazys-starkevicius-p7",
+          "id": "kazys-starkevicius-p8",
           "ministry": null,
           "portfolio": null,
           "startDate": "2004-11-15",
@@ -8931,6 +9333,61 @@
     {
       "aliases": [],
       "countryCode": "LTU",
+      "fullName": "Monika Navickienė",
+      "id": "monika-navickiene",
+      "party": "Homeland Union – Lithuanian Christian Democrats",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Monika_Navickien%C4%97_(2021)_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2024-11-14",
+          "id": "monika-navickiene-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2020-11-13",
+          "title": "Member of the Seimas"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2024-06-13",
+          "id": "monika-navickiene-p2",
+          "ministry": "Ministry of Social Security and Labour",
+          "portfolio": "labour",
+          "startDate": "2020-12-11",
+          "title": "Minister of Social Security and Labour"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2020-11-13",
+          "id": "monika-navickiene-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2016-11-14",
+          "title": "Member of the Seimas"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q27537109"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Monika_Navickien%C4%97"
+        }
+      ],
+      "summary": "Monika Navickienė (née Vitkutė, born 25 June 1981) is a Lithuanian politician, who served as a Member of the Seimas for Naujoji Vilnia constituency. She previously was an Executive Secretary of Homeland Union - Lithuanian Christian Democrats from 2013 to 2016.",
+      "wikidataId": "Q27537109"
+    },
+    {
+      "aliases": [],
+      "countryCode": "LTU",
       "fullName": "Povilas Gylys",
       "id": "povilas-gylys",
       "party": "Democratic Labour Party of Lithuania",
@@ -8991,74 +9448,6 @@
       "wikidataId": "Q547404"
     },
     {
-      "aliases": [
-        "Radvilė Morkūnaitė"
-      ],
-      "countryCode": "LTU",
-      "fullName": "Radvilė Morkūnaitė-Mikulėnienė",
-      "id": "radvile-morkunaite-mikuleniene",
-      "party": "Homeland Union – Lithuanian Christian Democrats",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Radvil%C4%97_Mork%C5%ABnait%C4%97-Mikul%C4%97nien%C4%97_(2025)_(cropped).jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "radvile-morkunaite-mikuleniene-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2024-11-14",
-          "title": "Member of the Seimas"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2024-11-14",
-          "id": "radvile-morkunaite-mikuleniene-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2020-11-13",
-          "title": "Member of the Seimas"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2024-11-14",
-          "id": "radvile-morkunaite-mikuleniene-p3",
-          "ministry": "Ministry of Education, Science and Sport",
-          "portfolio": "education",
-          "startDate": "2024-05-27",
-          "title": "Minister of Education, Science and Sport"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2020-11-13",
-          "id": "radvile-morkunaite-mikuleniene-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2016-11-14",
-          "title": "Member of the Seimas"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q459191"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Radvil%C4%97_Mork%C5%ABnait%C4%97-Mikul%C4%97nien%C4%97"
-        }
-      ],
-      "summary": "Radvilė Morkūnaitė-Mikulėnienė is a Lithuanian politician and the incumbent Deputy Speaker of the Seimas and Deputy Chairwoman of the Homeland Union. She has served as a Member of the Seimas since 2016, and has additionally served as Deputy Speaker of the Seimas, Minister of Education, Science and Sports, First Deputy Chairwoman of the Homeland Union and as acting chairwoman of Homeland Union since 28 October 2024 until 15 March 2025.",
-      "wikidataId": "Q459191"
-    },
-    {
       "aliases": [],
       "countryCode": "LTU",
       "fullName": "Raimondas Šukys",
@@ -9079,10 +9468,21 @@
         },
         {
           "categories": [
+            "senior_official"
+          ],
+          "endDate": "2025-09-11",
+          "id": "raimondas-sukys-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2025-03-27",
+          "title": "Deputy Speaker of the Seimas"
+        },
+        {
+          "categories": [
             "minister"
           ],
           "endDate": "2012-12-13",
-          "id": "raimondas-sukys-p2",
+          "id": "raimondas-sukys-p3",
           "ministry": "Ministry of Health of Lithuania",
           "portfolio": "health",
           "startDate": "2010-03-10",
@@ -9093,7 +9493,7 @@
             "legislator"
           ],
           "endDate": "2012-11-16",
-          "id": "raimondas-sukys-p3",
+          "id": "raimondas-sukys-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2008-11-17",
@@ -9104,7 +9504,7 @@
             "legislator"
           ],
           "endDate": "2008-11-17",
-          "id": "raimondas-sukys-p4",
+          "id": "raimondas-sukys-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "2004-11-15",
@@ -9115,7 +9515,7 @@
             "minister"
           ],
           "endDate": "2007-12-10",
-          "id": "raimondas-sukys-p5",
+          "id": "raimondas-sukys-p6",
           "ministry": "Ministry of the Interior",
           "portfolio": "home_affairs",
           "startDate": "2006-07-12",
@@ -9126,7 +9526,7 @@
             "legislator"
           ],
           "endDate": "2004-11-14",
-          "id": "raimondas-sukys-p6",
+          "id": "raimondas-sukys-p7",
           "ministry": null,
           "portfolio": null,
           "startDate": "2000-10-19",
@@ -9145,61 +9545,6 @@
       ],
       "summary": "Raimondas Šukys (born 27 October 1966 in Šiauliai) is a Lithuanian lawyer and politician. He served as Interior Minister from 2006 to 2007, and Minister of Health from 2010 to 2012.",
       "wikidataId": "Q1685267"
-    },
-    {
-      "aliases": [],
-      "countryCode": "LTU",
-      "fullName": "Raimundas Alekna",
-      "id": "raimundas-alekna",
-      "party": "Homeland Union – Lithuanian Christian Democrats",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Raimundas_Alekna.png?width=160",
-      "positions": [
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2008-11-18",
-          "id": "raimundas-alekna-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2008-11-17",
-          "title": "Member of the Seimas"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2000-11-09",
-          "id": "raimundas-alekna-p2",
-          "ministry": "Ministry of Health of Lithuania",
-          "portfolio": "health",
-          "startDate": "1999-06-10",
-          "title": "Minister of Health of Lithuania"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2000-10-18",
-          "id": "raimundas-alekna-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1997-03-05",
-          "title": "Member of the Seimas"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q766701"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Raimundas_Alekna"
-        }
-      ],
-      "summary": "Raimundas Alekna (born on 16 April 1959), is a Lithuanian politician, psychiatrist psychotherapist, and former athlete who served as the Mayor of Vilnius from 2010 to 2011. He also served as the Minister of Health from 1999 to 2000.",
-      "wikidataId": "Q766701"
     },
     {
       "aliases": [],
@@ -9387,26 +9732,36 @@
         },
         {
           "categories": [
-            "minister"
+            "diplomat"
           ],
-          "endDate": "2006-07-18",
+          "endDate": "2020-01-01",
           "id": "remigijus-motuzas-p2",
-          "ministry": "Ministry of Education and Science",
-          "portfolio": "education",
-          "startDate": "2004-12-14",
-          "title": "Minister of Education and Science"
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2015-01-01",
+          "title": "Ambassador of Lithuania to Russia"
         },
         {
           "categories": [
             "diplomat"
           ],
-          "endDate": null,
+          "endDate": "2011-01-01",
           "id": "remigijus-motuzas-p3",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
-          "title": "Ambassador of Lithuania",
-          "undated": true
+          "startDate": "2006-01-01",
+          "title": "Ambassador of Lithuania to Sweden"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2006-07-18",
+          "id": "remigijus-motuzas-p4",
+          "ministry": "Ministry of Education and Science",
+          "portfolio": "education",
+          "startDate": "2004-12-14",
+          "title": "Minister of Education and Science"
         }
       ],
       "sources": [
@@ -9425,7 +9780,7 @@
       "countryCode": "LTU",
       "fullName": "Rimantas Dagys",
       "id": "rimantas-dagys",
-      "party": "Homeland Union – Lithuanian Christian Democrats",
+      "party": "Christian Union \"Lithuania - For All\"",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rimantasdagys.jpg?width=160",
       "positions": [
         {
@@ -9947,7 +10302,7 @@
       "countryCode": "LTU",
       "fullName": "Saulius Skvernelis",
       "id": "saulius-skvernelis",
-      "party": "Lithuanian Peasant and Greens Union",
+      "party": "Lithuanian Farmers and Greens Union",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Saulius_Skvernelis.jpg?width=160",
       "positions": [
         {
@@ -10022,75 +10377,46 @@
     {
       "aliases": [],
       "countryCode": "LTU",
-      "fullName": "Stasys Šedbaras",
-      "id": "stasys-sedbaras",
-      "party": "Homeland Union – Lithuanian Christian Democrats",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Stasys_Sedbaras.jpeg?width=160",
+      "fullName": "Simonas Kairys",
+      "id": "simonas-kairys",
+      "party": "Liberal and Centre Union",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Simonas_Kairys.jpg?width=160",
       "positions": [
         {
           "categories": [
             "legislator"
           ],
-          "endDate": "2023-03-16",
-          "id": "stasys-sedbaras-p1",
+          "endDate": null,
+          "id": "simonas-kairys-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2020-11-13",
-          "title": "Member of the Seimas"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2020-11-13",
-          "id": "stasys-sedbaras-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2016-11-14",
-          "title": "Member of the Seimas"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2016-11-14",
-          "id": "stasys-sedbaras-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2012-11-16",
-          "title": "Member of the Seimas"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2012-11-16",
-          "id": "stasys-sedbaras-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2008-11-17",
+          "startDate": "2024-01-01",
           "title": "Member of the Seimas"
         },
         {
           "categories": [
             "minister"
           ],
-          "endDate": "1999-06-10",
-          "id": "stasys-sedbaras-p5",
-          "ministry": "Ministry of the Interior",
-          "portfolio": "home_affairs",
-          "startDate": "1998-05-22",
-          "title": "Minister of the Interior"
+          "endDate": "2024-12-12",
+          "id": "simonas-kairys-p2",
+          "ministry": "Ministry of Culture of Lithuania",
+          "portfolio": "culture",
+          "startDate": "2020-12-11",
+          "title": "Minister of Culture of Lithuania"
         }
       ],
       "sources": [
         {
           "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q574618"
+          "url": "https://www.wikidata.org/wiki/Q16472414"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Simonas_Kairys"
         }
       ],
-      "summary": "Lithuanian judge and politician.",
-      "wikidataId": "Q574618"
+      "summary": "Simonas Kairys (born 19 April 1984) is a Lithuanian politician, former Deputy Mayor of Kaunas and Kaunas City Councillor. On 7 December 2020, he was approved to be the as Minister of Culture in the Šimonytė Cabinet.",
+      "wikidataId": "Q16472414"
     },
     {
       "aliases": [],
@@ -10351,76 +10677,6 @@
       ],
       "summary": "Viktor Uspaskich is a Russian-born Lithuanian entrepreneur and politician who was a Member of the European Parliament from 2009 to 2012 and again from 2014 to 2024.",
       "wikidataId": "Q1361333"
-    },
-    {
-      "aliases": [
-        "Viktorija Cmilyte",
-        "Viktorija Cmilyte Nielsen",
-        "Viktorija Čmilytė"
-      ],
-      "countryCode": "LTU",
-      "fullName": "Viktorija Čmilytė-Nielsen",
-      "id": "viktorija-cmilyte-nielsen",
-      "party": "Liberal Movement",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Viktorija_%C4%8Cmilyt%C4%97-Nielsen_2023_(cropped).jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "viktorija-cmilyte-nielsen-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2024-11-14",
-          "title": "Member of the Seimas"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2024-11-14",
-          "id": "viktorija-cmilyte-nielsen-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2020-11-13",
-          "title": "Member of the Seimas"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2020-11-13",
-          "id": "viktorija-cmilyte-nielsen-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2016-11-14",
-          "title": "Member of the Seimas"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2016-11-14",
-          "id": "viktorija-cmilyte-nielsen-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2012-11-16",
-          "title": "Member of the Seimas"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q270330"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Viktorija_%C4%8Cmilyt%C4%97-Nielsen"
-        }
-      ],
-      "summary": "Viktorija Čmilytė-Nielsen is a Lithuanian politician and chess Grandmaster who served as the speaker of the Seimas between 2020 and 2024. Awarded the title Grandmaster by FIDE in 2010, she was European women's champion in 2011, and is a two-time Lithuanian champion.",
-      "wikidataId": "Q270330"
     },
     {
       "aliases": [],
@@ -10963,6 +11219,156 @@
       ],
       "summary": "Lithuanian politician.",
       "wikidataId": "Q394068"
+    },
+    {
+      "aliases": [],
+      "countryCode": "LTU",
+      "fullName": "Stasys Šedbaras",
+      "id": "stasys-sedbaras",
+      "party": "Homeland Union – Lithuanian Christian Democrats",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Stasys_Sedbaras.jpeg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "judiciary"
+          ],
+          "endDate": null,
+          "id": "stasys-sedbaras-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2023-01-01",
+          "title": "Judge of the Constitutional Court of Lithuania"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2023-03-16",
+          "id": "stasys-sedbaras-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2020-11-13",
+          "title": "Member of the Seimas"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2020-11-13",
+          "id": "stasys-sedbaras-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2016-11-14",
+          "title": "Member of the Seimas"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2016-11-14",
+          "id": "stasys-sedbaras-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2012-11-16",
+          "title": "Member of the Seimas"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2012-11-16",
+          "id": "stasys-sedbaras-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2008-11-17",
+          "title": "Member of the Seimas"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1999-06-10",
+          "id": "stasys-sedbaras-p6",
+          "ministry": "Ministry of the Interior",
+          "portfolio": "home_affairs",
+          "startDate": "1998-05-22",
+          "title": "Minister of the Interior"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q574618"
+        }
+      ],
+      "summary": "Lithuanian judge and politician.",
+      "wikidataId": "Q574618"
+    },
+    {
+      "aliases": [],
+      "countryCode": "LTU",
+      "fullName": "Raimundas Alekna",
+      "id": "raimundas-alekna",
+      "party": "Homeland Union – Lithuanian Christian Democrats",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Raimundas_Alekna.png?width=160",
+      "positions": [
+        {
+          "categories": [
+            "local_leader"
+          ],
+          "endDate": "2011-04-19",
+          "id": "raimundas-alekna-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2010-12-15",
+          "title": "Mayor of Vilnius"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2008-11-18",
+          "id": "raimundas-alekna-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2008-11-17",
+          "title": "Member of the Seimas"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2000-11-09",
+          "id": "raimundas-alekna-p3",
+          "ministry": "Ministry of Health of Lithuania",
+          "portfolio": "health",
+          "startDate": "1999-06-10",
+          "title": "Minister of Health of Lithuania"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2000-10-18",
+          "id": "raimundas-alekna-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1997-03-05",
+          "title": "Member of the Seimas"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q766701"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Raimundas_Alekna"
+        }
+      ],
+      "summary": "Raimundas Alekna (born on 16 April 1959), is a Lithuanian politician, psychiatrist psychotherapist, and former athlete who served as the Mayor of Vilnius from 2010 to 2011. He also served as the Minister of Health from 1999 to 2000.",
+      "wikidataId": "Q766701"
     },
     {
       "aliases": [],
@@ -13146,7 +13552,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://sv.wikipedia.org/wiki/Lista_%C3%B6ver_statsbes%C3%B6k_av_Carl_XVI_Gustaf_av_Sverige"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Carl_XVI_Gustaf"
         }
       ],
       "startDate": "1995-11-21",
@@ -25696,7 +26102,7 @@
       "eventName": null,
       "id": "gitanas-nauseda--2022-02-23--UKR",
       "officialId": "gitanas-nauseda",
-      "purpose": "Day before the 2022 Russian invasion of Ukraine, President Nausėda together with his Polish counterpart Andrzej Duda visited Zelensky to ex…",
+      "purpose": "The day before the 2022 Russian invasion of Ukraine, President Nausėda together with his Polish counterpart Andrzej Duda visited Zelenskyy…",
       "sources": [
         {
           "label": "Wikipedia",
@@ -26666,12 +27072,13 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Lviv",
+        "city": "Kyiv",
         "coordinates": [
-          24.0315921,
-          49.841952
+          30.5234,
+          50.4501
         ],
         "countryCode": "UKR",
+        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2023-01-11",
@@ -28535,11 +28942,11 @@
       "eventName": null,
       "id": "gitanas-nauseda--2025-10-06--VAT",
       "officialId": "gitanas-nauseda",
-      "purpose": "Nausėda met with Pope Leo XIV.",
+      "purpose": "Pope Leo XIV met Lithuanian President Gitanas Nausėda.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Gitanas_Naus%C4%97da"
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_Holy_See_under_Pope_Leo_XIV"
         }
       ],
       "startDate": "2025-10-06",
@@ -29239,83 +29646,30 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Budapest",
+        "city": "Brussels",
         "coordinates": [
-          19.040833333,
-          47.498333333
+          4.351666666,
+          50.846666666
         ],
-        "countryCode": "HUN",
+        "countryCode": "BEL",
+        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2026-10-23",
+      "endDate": "2026-10-16",
       "engagements": [],
       "eventName": null,
-      "id": "gitanas-nauseda--2026-10-22--HUN",
+      "id": "gitanas-nauseda--2026-10-15--BEL",
       "officialId": "gitanas-nauseda",
-      "purpose": "Nausėda is plan to attend the 70th Anniversary Commemoration Ceremony Hungarian Revolution of 1956.",
+      "purpose": "Nausėda attended the European Council.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Gitanas_Naus%C4%97da"
         }
       ],
-      "startDate": "2026-10-22",
-      "statusHint": "planned",
+      "startDate": "2026-10-15",
+      "statusHint": null,
       "type": "other"
-    },
-    {
-      "datePrecision": "month",
-      "destination": {
-        "city": "Antalya",
-        "coordinates": [
-          30.69556,
-          36.90812
-        ],
-        "countryCode": "TUR",
-        "region": "Asia"
-      },
-      "endDate": "2026-11-30",
-      "engagements": [],
-      "eventName": null,
-      "id": "gitanas-nauseda--2026-11-01--TUR",
-      "officialId": "gitanas-nauseda",
-      "purpose": "Nausėda is scheduled to attend the 2026 United Nations Climate Change Conference.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Gitanas_Naus%C4%97da"
-        }
-      ],
-      "startDate": "2026-11-01",
-      "statusHint": "planned",
-      "type": "conference"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
-        "city": "Dublin",
-        "coordinates": [
-          -6.260277777,
-          53.349722222
-        ],
-        "countryCode": "IRL",
-        "region": "Europe"
-      },
-      "endDate": "2026-11-12",
-      "engagements": [],
-      "eventName": null,
-      "id": "gitanas-nauseda--2026-11-12--IRL",
-      "officialId": "gitanas-nauseda",
-      "purpose": "Nausėda is plan to attend the 9th European Political Community Summit.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Gitanas_Naus%C4%97da"
-        }
-      ],
-      "startDate": "2026-11-12",
-      "statusHint": "planned",
-      "type": "summit"
     },
     {
       "datePrecision": "year",
@@ -29341,6 +29695,60 @@
         }
       ],
       "startDate": "2027-01-01",
+      "statusHint": "planned",
+      "type": "summit"
+    },
+    {
+      "datePrecision": "month",
+      "destination": {
+        "city": "Antalya",
+        "coordinates": [
+          30.69556,
+          36.90812
+        ],
+        "countryCode": "TUR",
+        "region": "Asia"
+      },
+      "endDate": "2027-11-30",
+      "engagements": [],
+      "eventName": null,
+      "id": "gitanas-nauseda--2027-11-01--TUR",
+      "officialId": "gitanas-nauseda",
+      "purpose": "Nausėda is scheduled to attend the 2026 United Nations Climate Change Conference.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Gitanas_Naus%C4%97da"
+        }
+      ],
+      "startDate": "2027-11-01",
+      "statusHint": "planned",
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Dublin",
+        "coordinates": [
+          -6.260277777,
+          53.349722222
+        ],
+        "countryCode": "IRL",
+        "region": "Europe"
+      },
+      "endDate": "2027-11-12",
+      "engagements": [],
+      "eventName": null,
+      "id": "gitanas-nauseda--2027-11-12--IRL",
+      "officialId": "gitanas-nauseda",
+      "purpose": "Nausėda is plan to attend the 9th European Political Community Summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Gitanas_Naus%C4%97da"
+        }
+      ],
+      "startDate": "2027-11-12",
       "statusHint": "planned",
       "type": "summit"
     },

@@ -122,7 +122,7 @@
           "url": "https://en.wikipedia.org/wiki/Juv%C3%A9nal_Habyarimana"
         }
       ],
-      "summary": "Juvénal Habyarimana was a Rwandan politician and military dictator who was the second president of Rwanda, from 1973 until his assassination in 1994. An ethnic Hutu, Habyarimana served in several security positions in the First Rwandese republic including minister of defense under Rwanda's second president, Grégoire Kayibanda.",
+      "summary": "Juvénal Habyarimana was a Rwandan politician and military dictator who was the second president of Rwanda, from 1973 until his assassination in 1994. An ethnic Hutu, Habyarimana served in several security positions in the First Rwandese republic including minister of defense under Rwanda's first president, Grégoire Kayibanda.",
       "wikidataId": "Q272580"
     },
     {
@@ -679,7 +679,7 @@
           "id": "albert-murasira-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
+          "startDate": "2023-08-22",
           "title": "Minister In Charge of Emergency Management"
         },
         {
@@ -951,9 +951,11 @@
       "wikidataId": "Q134108278"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Antoine Marie Kajangwe"
+      ],
       "countryCode": "RWA",
-      "fullName": "Antoine Marie Kajangwe",
+      "fullName": "Antoine-Marie Kajangwe",
       "id": "antoine-marie-kajangwe",
       "party": null,
       "photoUrl": null,
@@ -966,7 +968,7 @@
           "id": "antoine-marie-kajangwe-p1",
           "ministry": "Ministry of Trade and Industry",
           "portfolio": "trade",
-          "startDate": null,
+          "startDate": "2026-06-10",
           "title": "Minister of Trade and Industry"
         }
       ],
@@ -976,8 +978,8 @@
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/rwanda/"
         }
       ],
-      "summary": "",
-      "wikidataId": null
+      "summary": "Rwandan politician.",
+      "wikidataId": "Q142046791"
     },
     {
       "aliases": [],
@@ -1009,7 +1011,7 @@
           "url": "https://en.wikipedia.org/wiki/Augustin_Bizimana"
         }
       ],
-      "summary": "Augustin Bizimana (1954 – August 2000, Byumba Province, Pointe-Noire) was a Rwandan politician who was wanted for his alleged role in the Rwandan genocide. Born in Gituza commune, Byumba Province, Rwanda, of Hutu ethnicity, Bizimana held the position of Minister of Defence in the government of Juvénal Habyarimana formed on 18 July 1993.",
+      "summary": "Augustin Bizimana (1954 – August 2000) was a Rwandan politician who was wanted for his alleged role in the Rwandan genocide. Born in Gituza commune, Byumba Province, Rwanda, of Hutu ethnicity, Bizimana held the position of Minister of Defence in the government of Juvénal Habyarimana formed on 18 July 1993.",
       "wikidataId": "Q4821091"
     },
     {
@@ -1937,7 +1939,7 @@
           "url": "https://en.wikipedia.org/wiki/James_Kabarebe"
         }
       ],
-      "summary": "James Kabarebe (born 1959) is a Rwandan politician and retired military officer who serves a senior military advisor to President Paul Kagame of Rwanda since 2025. He previously served as Minister of State for Regional Integration from 2023 to 2025, and as Minister of Defense from 2010 to 2018.",
+      "summary": "James Kabarebe (born 1959) is a Rwandan politician and retired military officer who serves a senior military advisor to President Paul Kagame of Rwanda since 2025. He previously served as Minister of State for Regional Integration from 2023 to 2025, Minister of Defense from 2010 to 2018, and Chief of Staff of the Rwandan Patriotic Army from 2001 (Rwandan Defence Force from 2002) to 2010.",
       "wikidataId": "Q3161197"
     },
     {
@@ -2109,15 +2111,11 @@
           "id": "jean-damascene-bizimana-rwa-p1",
           "ministry": "Ministry of National Unity and Civic Engagement",
           "portfolio": null,
-          "startDate": null,
+          "startDate": "2021-08-31",
           "title": "Minister of National Unity and Civic Engagement"
         }
       ],
       "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q126678440"
-        },
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/rwanda/"
@@ -2504,7 +2502,7 @@
           "id": "juvenal-marizamunda-p1",
           "ministry": "Ministry of Defence",
           "portfolio": "defence",
-          "startDate": "2023-06-06",
+          "startDate": "2023-06-01",
           "title": "Minister of Defence"
         },
         {
@@ -3408,9 +3406,11 @@
       "wikidataId": "Q40155410"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Yussuf Murangwa"
+      ],
       "countryCode": "RWA",
-      "fullName": "Yussuf Murangwa",
+      "fullName": "Yusuf Murangwa",
       "id": "yussuf-murangwa",
       "party": null,
       "photoUrl": null,
@@ -3433,8 +3433,8 @@
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/rwanda/"
         }
       ],
-      "summary": "",
-      "wikidataId": null
+      "summary": "Minister of Finance in Rwanda.",
+      "wikidataId": "Q126597141"
     },
     {
       "aliases": [],
@@ -3922,9 +3922,11 @@
       "wikidataId": "Q319916"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Doris Uwicyeza Picard"
+      ],
       "countryCode": "RWA",
-      "fullName": "Doris Uwicyeza Picard",
+      "fullName": "Doris Picard Uwicyeza",
       "id": "doris-uwicyeza-picard",
       "party": null,
       "photoUrl": null,
@@ -3948,7 +3950,7 @@
         }
       ],
       "summary": "",
-      "wikidataId": null
+      "wikidataId": "Q141450360"
     },
     {
       "aliases": [
@@ -4190,6 +4192,33 @@
     }
   ],
   "trips": [
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Valletta",
+        "coordinates": [
+          14.5125,
+          35.897777777
+        ],
+        "countryCode": "MLT",
+        "region": "Europe"
+      },
+      "endDate": "2015-11-29",
+      "engagements": [],
+      "eventName": "2015 Commonwealth Heads of Government Meeting",
+      "id": "anastase-murekezi--2015-11-27--MLT",
+      "officialId": "anastase-murekezi",
+      "purpose": "Attended the 2015 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2015-11-27",
+      "statusHint": null,
+      "type": "summit"
+    },
     {
       "datePrecision": "day",
       "destination": {
@@ -6667,8 +6696,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -12558,8 +12587,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -13061,8 +13090,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -16495,8 +16524,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -16915,8 +16944,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -17094,8 +17123,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -17680,8 +17709,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -17738,8 +17767,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -18692,8 +18721,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -19777,8 +19806,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -19807,8 +19836,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -20048,8 +20077,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -20108,8 +20137,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -20503,24 +20532,27 @@
           -13.833333333
         ],
         "countryCode": "WSM",
-        "precision": "country",
         "region": "Oceania"
       },
       "endDate": "2024-10-26",
       "engagements": [
         "Met Prime Minister Fiame Naomi Mata'afa"
       ],
-      "eventName": "Commonwealth Heads of Government Meeting (CHOGM)",
-      "id": "paul-kagame--2024-10-22--WSM",
+      "eventName": "2024 Commonwealth Heads of Government Meeting",
+      "id": "paul-kagame--2024-10-25--WSM",
       "officialId": "paul-kagame",
-      "purpose": "Attended Commonwealth Heads of Government Meeting (CHOGM)",
+      "purpose": "Attended the 2024 Commonwealth Heads of Government Meeting",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024_Commonwealth_Heads_of_Government_Meeting"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2024-10-22",
+      "startDate": "2024-10-25",
       "statusHint": null,
       "type": "summit"
     },
@@ -21254,6 +21286,33 @@
       "startDate": "2025-12-03",
       "statusHint": null,
       "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "St. John's",
+        "coordinates": [
+          -61.844722222,
+          17.121111111
+        ],
+        "countryCode": "ATG",
+        "region": "Americas"
+      },
+      "endDate": "2026-11-04",
+      "engagements": [],
+      "eventName": "2026 Commonwealth Heads of Government Meeting",
+      "id": "paul-kagame--2026-11-03--ATG",
+      "officialId": "paul-kagame",
+      "purpose": "Attended the 2026 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2026-11-03",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "month",

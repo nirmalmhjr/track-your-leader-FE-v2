@@ -44,7 +44,7 @@
           "url": "https://en.wikipedia.org/wiki/Jeffrey_Bostic"
         }
       ],
-      "summary": "Jeffrey Davidson Bostic is a Barbadian politician and former army officer who has served as the first male president of Barbados since 2025. He was a cabinet minister in the cabinet of Mia Mottley.",
+      "summary": "Jeffrey Davidson Bostic is a Barbadian politician and former army officer who has served as the second president of Barbados since 2025, replacing Sandra Mason. He was a cabinet minister in the cabinet of Mia Mottley.",
       "wikidataId": "Q107718230"
     },
     {
@@ -70,7 +70,7 @@
         },
         {
           "categories": [
-            "regional_leader"
+            "governor_general"
           ],
           "endDate": "2021-11-30",
           "id": "sandra-mason-p2",
@@ -92,6 +92,77 @@
       ],
       "summary": "Dame Sandra Prunella Mason (born 17 January 1949) is a Barbadian politician, lawyer, and diplomat who served as the first president of Barbados from 2021 to 2025. She was previously the eighth and final governor-general of Barbados from 2018 to 2021, the second woman to hold the office.",
       "wikidataId": "Q9333540"
+    },
+    {
+      "aliases": [
+        "Sir Arleigh Winston Scott"
+      ],
+      "countryCode": "BRB",
+      "fullName": "Arleigh Winston Scott",
+      "id": "arleigh-winston-scott",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": null,
+          "id": "arleigh-winston-scott-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Governor-General of Barbados",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4792121"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Arleigh_Winston_Scott"
+        }
+      ],
+      "summary": "Sir Arleigh Winston Scott (27 March 1900 – 9 August 1976) was the second governor-general of Barbados between 18 May 1967 and 9 August 1976.",
+      "wikidataId": "Q4792121"
+    },
+    {
+      "aliases": [
+        "Sir Clifford Straughn Husbands"
+      ],
+      "countryCode": "BRB",
+      "fullName": "Clifford Husbands",
+      "id": "clifford-husbands",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": "2011-10-31",
+          "id": "clifford-husbands-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1996-06-01",
+          "title": "Governor-General of Barbados"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q349033"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Clifford_Husbands"
+        }
+      ],
+      "summary": "Clifford Straughn Husbands GCMG KStJ KA QC (5 August 1926 – 11 October 2017) was a Barbadian jurist who served as the 6th Governor-General of Barbados from 1996 to 2011, and was the longest-serving head of state in Barbadian history. Prior to his tenure as governor-general he was a member of the Supreme Court of Judicature.",
+      "wikidataId": "Q349033"
     },
     {
       "aliases": [
@@ -139,6 +210,113 @@
       ],
       "summary": "David John Howard Thompson (25 December 1961 – 23 October 2010) was the sixth prime minister of Barbados from 15 January 2008 until his death from pancreatic cancer on 23 October 2010.",
       "wikidataId": "Q310082"
+    },
+    {
+      "aliases": [
+        "Sir Deighton Harcourt Lisle Ward"
+      ],
+      "countryCode": "BRB",
+      "fullName": "Deighton Lisle Ward",
+      "id": "deighton-lisle-ward",
+      "party": "Barbados Labour Party",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": null,
+          "id": "deighton-lisle-ward-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Governor-General of Barbados",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q5252420"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Deighton_Lisle_Ward"
+        }
+      ],
+      "summary": "Sir Deighton Harcourt Lisle Ward (16 May 1909 – 9 January 1984) was a Barbadian politician who served as third governor-general of Barbados from 1976 to 1984.",
+      "wikidataId": "Q5252420"
+    },
+    {
+      "aliases": [
+        "Sir Denys Ambrose Williams"
+      ],
+      "countryCode": "BRB",
+      "fullName": "Denys Williams",
+      "id": "denys-williams",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": null,
+          "id": "denys-williams-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Governor-General of Barbados",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q5259877"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Denys_Williams"
+        }
+      ],
+      "summary": "Sir Denys Ambrose Williams, KCMG, GCM (12 October 1929 – 7 August 2014) was a Chief Justice of Barbados. He served as acting Governor-General of Barbados from 19 December 1995 until 1 June 1996.",
+      "wikidataId": "Q5259877"
+    },
+    {
+      "aliases": [
+        "Sir Elliott Fitzroy Belgrave"
+      ],
+      "countryCode": "BRB",
+      "fullName": "Elliott Belgrave",
+      "id": "elliott-belgrave",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Elliott_Belgrave_2016.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": "2017-06-30",
+          "id": "elliott-belgrave-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2012-06-01",
+          "title": "Governor-General of Barbados"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q2717754"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Elliott_Belgrave"
+        }
+      ],
+      "summary": "Sir Elliott Fitzroy Belgrave, GCMG, KA, CHB, KStJ, SC (born 16 March 1931) is a retired Barbadian High Court Judge who served as the seventh governor-general of Barbados from 1 June 2012 to 30 June 2017. He previously served as Acting Governor-General from 1 November 2011 to 1 June 2012 (following the retirement of Clifford Husbands).",
+      "wikidataId": "Q2717754"
     },
     {
       "aliases": [],
@@ -314,6 +492,90 @@
     },
     {
       "aliases": [
+        "H. W. Springer",
+        "Hugh Worrell Springer",
+        "Sir Hugh Worrell Springer"
+      ],
+      "countryCode": "BRB",
+      "fullName": "Hugh Springer",
+      "id": "hugh-springer",
+      "party": "Barbados Workers' Union",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": null,
+          "id": "hugh-springer-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Governor-General of Barbados",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1634567"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hugh_Springer"
+        }
+      ],
+      "summary": "Sir Hugh Worrell Springer (22 June 1913 – 14 April 1994) was the organiser and first general secretary of the Barbados Workers' Union, and Barbados' fourth governor-general. He was a lawyer, politician and public servant.",
+      "wikidataId": "Q1634567"
+    },
+    {
+      "aliases": [
+        "Sir John Montague Stow"
+      ],
+      "countryCode": "BRB",
+      "fullName": "John Montague Stow",
+      "id": "john-montague-stow",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": "1967-05-18",
+          "id": "john-montague-stow-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1966-11-30",
+          "title": "Governor-General of Barbados"
+        },
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": "1966-11-29",
+          "id": "john-montague-stow-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1959-10-08",
+          "title": "Governor of Barbados"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q6249190"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/John_Montague_Stow"
+        }
+      ],
+      "summary": "Sir John Montague Stow (3 October 1911 – 16 March 1997) was a British colonial official who served in various roles. The son of Indian civilian Sir Alexander Montague Stow, John Stow was born in Simla, India, and was educated at Harrow and Pembroke College, Cambridge.",
+      "wikidataId": "Q6249190"
+    },
+    {
+      "aliases": [
         "L. Erskine Sandiford",
         "Sir Lloyd Erskine Sandiford"
       ],
@@ -442,6 +704,77 @@
     },
     {
       "aliases": [
+        "Dame Ruth Nita Barrow"
+      ],
+      "countryCode": "BRB",
+      "fullName": "Nita Barrow",
+      "id": "nita-barrow",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": "1995-12-19",
+          "id": "nita-barrow-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1990-06-06",
+          "title": "Governor-General of Barbados"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q7041179"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nita_Barrow"
+        }
+      ],
+      "summary": "Dame Ruth Nita Barrow (15 November 1916 – 19 December 1995) was the first female governor-general of Barbados. Barrow was a nurse and a public health servant from Barbados.",
+      "wikidataId": "Q7041179"
+    },
+    {
+      "aliases": [
+        "Sir Philip Greaves"
+      ],
+      "countryCode": "BRB",
+      "fullName": "Philip Greaves",
+      "id": "philip-greaves",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": null,
+          "id": "philip-greaves-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Governor-General of Barbados",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q31720157"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Philip_Greaves"
+        }
+      ],
+      "summary": "Sir Philip Greaves, KA (born 19 January 1931) is a Barbadian retired politician and former cabinet minister.",
+      "wikidataId": "Q31720157"
+    },
+    {
+      "aliases": [
         "Jon Michael Geoffrey Manningham \"Tom\" Adams",
         "Jon Michael Geoffrey Manningham Adams"
       ],
@@ -475,6 +808,42 @@
       ],
       "summary": "Jon Michael Geoffrey Manningham Adams (September 24, 1931 – March 11, 1985), known as Tom Adams, was a Barbadian politician who served as the second Prime Minister of Barbados from 1976 until 1985.",
       "wikidataId": "Q259189"
+    },
+    {
+      "aliases": [
+        "Sir William Randolph Douglas"
+      ],
+      "countryCode": "BRB",
+      "fullName": "William Randolph Douglas",
+      "id": "william-randolph-douglas",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": null,
+          "id": "william-randolph-douglas-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Governor-General of Barbados",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q8007927"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/William_Randolph_Douglas"
+        }
+      ],
+      "summary": "Sir William Randolph Douglas (24 September 1921 – 12 August 2003) was a Barbadian politician who served as Chief Justice of Barbados from 1965 to 1986, and twice served as the acting Governor-General: from 9 August 1976 until 17 November 1976, and again from 10 January 1984 until 24 February 1984. Between 1987 and 1991, Douglas served as ambassador to the United States.",
+      "wikidataId": "Q8007927"
     },
     {
       "aliases": [
@@ -1724,8 +2093,8 @@
           "id": "maxine-mcclean-p1",
           "ministry": null,
           "portfolio": "foreign_affairs",
-          "startDate": "2018-04-19",
-          "title": "Minister of Foreign Affairs and Foreign Trade of Barbados"
+          "startDate": "2013-11-15",
+          "title": "Minister of Foreign Affairs and Foreign Trade"
         },
         {
           "categories": [
@@ -1737,17 +2106,6 @@
           "portfolio": null,
           "startDate": "2017-01-01",
           "title": "Foreign Minister"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2013-11-17",
-          "id": "maxine-mcclean-p3",
-          "ministry": null,
-          "portfolio": "foreign_affairs",
-          "startDate": "2013-11-15",
-          "title": "Minister for Foreign Affairs and Foreign Trade"
         }
       ],
       "sources": [
@@ -2350,7 +2708,15 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/General_debate_of_the_sixty-fifth_session_of_the_United_Nations_General_Assembly"
+          "url": "https://en.wikipedia.org/wiki/General_debate_of_the_sixty-ninth_session_of_the_United_Nations_General_Assembly"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/General_debate_of_the_seventy-first_session_of_the_United_Nations_General_Assembly"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/General_debate_of_the_seventy-second_session_of_the_United_Nations_General_Assembly"
         },
         {
           "label": "Wikipedia",
@@ -2362,15 +2728,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/General_debate_of_the_sixty-ninth_session_of_the_United_Nations_General_Assembly"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/General_debate_of_the_seventy-first_session_of_the_United_Nations_General_Assembly"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/General_debate_of_the_seventy-second_session_of_the_United_Nations_General_Assembly"
+          "url": "https://en.wikipedia.org/wiki/General_debate_of_the_sixty-fifth_session_of_the_United_Nations_General_Assembly"
         },
         {
           "label": "Wikipedia",
@@ -2471,8 +2829,42 @@
           "url": "https://en.wikipedia.org/wiki/Billie_Miller"
         }
       ],
-      "summary": "Dame Billie Antoinette Miller, DA, OCC (born 8 January 1944) is a Barbadian politician who served as Deputy Prime Minister. Miller is a member of the Barbados Labour Party (BLP).",
+      "summary": "Dame Billie Antoinette Miller, DA, OCC (born 8 January 1944) is a Barbadian politician who served as Deputy Prime Minister from 1994 to 2003. Miller is a member of the Barbados Labour Party (BLP).",
       "wikidataId": "Q430380"
+    },
+    {
+      "aliases": [],
+      "countryCode": "BRB",
+      "fullName": "Harold Bernard St. John",
+      "id": "harold-bernard-st-john",
+      "party": "Barbados Labour Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Harold_St._John.png?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "harold-bernard-st-john-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the House of Assembly of Barbados",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1371769"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Harold_Bernard_St._John"
+        }
+      ],
+      "summary": "Sir Harold Bernard St. John, KA (16 August 1931 – 29 February 2004) was a Barbadian politician who served as the third prime minister of Barbados from 1985 to 1986.",
+      "wikidataId": "Q1371769"
     },
     {
       "aliases": [
@@ -4175,7 +4567,6 @@
           35.897777777
         ],
         "countryCode": "MLT",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2015-11-29",
@@ -4183,19 +4574,23 @@
         "Signed agreements",
         "Gave a public address"
       ],
-      "eventName": "Commonwealth Business Forum",
-      "id": "freundel-stuart--2015-11-24--MLT",
+      "eventName": "2015 Commonwealth Heads of Government Meeting",
+      "id": "freundel-stuart--2015-11-27--MLT",
       "officialId": "freundel-stuart",
-      "purpose": "Attended Commonwealth Business Forum",
+      "purpose": "Attended the 2015 Commonwealth Heads of Government Meeting",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015_Commonwealth_Heads_of_Government_Meeting"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2015-11-24",
+      "startDate": "2015-11-27",
       "statusHint": null,
-      "type": "conference"
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -4580,6 +4975,33 @@
       "type": "multilateral_meeting"
     },
     {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Nassau",
+        "coordinates": [
+          -77.338611111,
+          25.078055555
+        ],
+        "countryCode": "BHS",
+        "region": "Americas"
+      },
+      "endDate": "1985-10-22",
+      "engagements": [],
+      "eventName": "1985 Commonwealth Heads of Government Meeting",
+      "id": "harold-bernard-st-john--1985-10-16--BHS",
+      "officialId": "harold-bernard-st-john",
+      "purpose": "Attended the 1985 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1985-10-16",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
       "datePrecision": "year",
       "destination": {
         "city": "Mexico City",
@@ -4658,6 +5080,33 @@
         }
       ],
       "startDate": "2022-06-24",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Apia",
+        "coordinates": [
+          -171.833333333,
+          -13.833333333
+        ],
+        "countryCode": "WSM",
+        "region": "Oceania"
+      },
+      "endDate": "2024-10-26",
+      "engagements": [],
+      "eventName": "2024 Commonwealth Heads of Government Meeting",
+      "id": "kerrie-d-symmonds--2024-10-25--WSM",
+      "officialId": "kerrie-d-symmonds",
+      "purpose": "Attended the 2024 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2024-10-25",
       "statusHint": null,
       "type": "summit"
     },
@@ -7464,8 +7913,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -8753,6 +9202,33 @@
       "startDate": "2026-09-24",
       "statusHint": null,
       "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "St. John's",
+        "coordinates": [
+          -61.844722222,
+          17.121111111
+        ],
+        "countryCode": "ATG",
+        "region": "Americas"
+      },
+      "endDate": "2026-11-04",
+      "engagements": [],
+      "eventName": "2026 Commonwealth Heads of Government Meeting",
+      "id": "mia-mottley--2026-11-03--ATG",
+      "officialId": "mia-mottley",
+      "purpose": "Attended the 2026 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2026-11-03",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -10856,22 +11332,25 @@
           35.897777777
         ],
         "countryCode": "MLT",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2005-11-27",
       "engagements": [],
-      "eventName": "Commonwealth Heads of Government Meeting (CHOGM)",
-      "id": "owen-arthur--2005-11-22--MLT",
+      "eventName": "2005 Commonwealth Heads of Government Meeting",
+      "id": "owen-arthur--2005-11-25--MLT",
       "officialId": "owen-arthur",
-      "purpose": "Attended Commonwealth Heads of Government Meeting (CHOGM)",
+      "purpose": "Attended the 2005 Commonwealth Heads of Government Meeting",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2005_Commonwealth_Heads_of_Government_Meeting"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2005-11-22",
+      "startDate": "2005-11-25",
       "statusHint": null,
       "type": "summit"
     },
@@ -11313,6 +11792,60 @@
       "startDate": "1980-04-27",
       "statusHint": null,
       "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Melbourne",
+        "coordinates": [
+          144.963055555,
+          -37.814166666
+        ],
+        "countryCode": "AUS",
+        "region": "Oceania"
+      },
+      "endDate": "1981-10-07",
+      "engagements": [],
+      "eventName": "1981 Commonwealth Heads of Government Meeting",
+      "id": "tom-adams--1981-09-30--AUS",
+      "officialId": "tom-adams",
+      "purpose": "Attended the 1981 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1981_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1981-09-30",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "New Delhi",
+        "coordinates": [
+          77.208888888,
+          28.613888888
+        ],
+        "countryCode": "IND",
+        "region": "Asia"
+      },
+      "endDate": "1983-11-29",
+      "engagements": [],
+      "eventName": "1983 Commonwealth Heads of Government Meeting",
+      "id": "tom-adams--1983-11-23--IND",
+      "officialId": "tom-adams",
+      "purpose": "Attended the 1983 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1983_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1983-11-23",
+      "statusHint": null,
+      "type": "summit"
     }
   ]
 }

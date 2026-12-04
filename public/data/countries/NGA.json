@@ -86,7 +86,7 @@
           "categories": [
             "regional_leader"
           ],
-          "endDate": "2007-05-29",
+          "endDate": "2008-05-29",
           "id": "bola-tinubu-p3",
           "ministry": null,
           "portfolio": null,
@@ -155,8 +155,7 @@
       "positions": [
         {
           "categories": [
-            "head_of_state",
-            "head_of_government"
+            "head_of_state"
           ],
           "endDate": "1993-11-17",
           "id": "ernest-shonekan-p1",
@@ -487,7 +486,7 @@
         },
         {
           "categories": [
-            "regional_leader"
+            "governor_general"
           ],
           "endDate": "1963-10-01",
           "id": "nnamdi-azikiwe-p2",
@@ -582,7 +581,7 @@
       "fullName": "Sani Abacha",
       "id": "sani-abacha",
       "party": "independent politician",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/En-us-Sani_Abacha_from_Nigeria_pronunciation_(Voice_of_America).ogg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sani_Abacha_09.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -835,6 +834,88 @@
       ],
       "summary": "Sir Abubakar Tafawa Balewa () (December 1912 – 15 January 1966) was the first and only Prime Minister of Nigeria. A dominant figure of Nigerian Independence, he was a conservative Anglophile.",
       "wikidataId": "Q335684"
+    },
+    {
+      "aliases": [
+        "Sir James Wilson Robertson"
+      ],
+      "countryCode": "NGA",
+      "fullName": "James Wilson Robertson",
+      "id": "james-wilson-robertson",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Shield_of_Arms_of_Sir_James_Wilson_Robertson%2C_KT%2C_GCMG%2C_GCVO%2C_KBE%2C_KStJ.png?width=160",
+      "positions": [
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": "1960-11-16",
+          "id": "james-wilson-robertson-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1955-06-15",
+          "title": "Governor-General of Nigeria"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q6145713"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/James_Wilson_Robertson"
+        }
+      ],
+      "summary": "Sir James Wilson Robertson, (27 October 1899 – 23 September 1983) was a British civil servant who served as the last colonial governor-general of Nigeria from 1955 to 1960.",
+      "wikidataId": "Q6145713"
+    },
+    {
+      "aliases": [
+        "John Stuart Macpherson",
+        "Sir John Stuart Macpherson"
+      ],
+      "countryCode": "NGA",
+      "fullName": "John Macpherson",
+      "id": "john-macpherson",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir_John_Macpherson%2C_Governor-General_of_Nigeria_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": "1955-06-15",
+          "id": "john-macpherson-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1954-10-01",
+          "title": "Governor-General of Nigeria"
+        },
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": "1954-10-01",
+          "id": "john-macpherson-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1948-02-05",
+          "title": "Governor of Nigeria"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q6737106"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/John_Stuart_Macpherson"
+        }
+      ],
+      "summary": "Sir John Stuart Macpherson, GCMG (25 August 1898 – 5 November 1971), was a British colonial administrator who served as the governor of Nigeria from 1948 to 1954, and as governor-general from 1954 to 1955.",
+      "wikidataId": "Q6737106"
     },
     {
       "aliases": [
@@ -2447,7 +2528,9 @@
       "wikidataId": "Q4681916"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Professor Adenike Grange"
+      ],
       "countryCode": "NGA",
       "fullName": "Adenike Grange",
       "id": "adenike-grange",
@@ -2843,7 +2926,7 @@
     },
     {
       "aliases": [
-        "Alabo Tonye O.Graham-Douglas"
+        "Alabo Tonye Graham-Douglas (OFR); Chief Alabo Tonye Graham-Douglas; Alabo Tonye O.Graham-Douglas"
       ],
       "countryCode": "NGA",
       "fullName": "Alabo Graham-Douglas",
@@ -2910,7 +2993,9 @@
       "wikidataId": "Q4705424"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Sardauna Abubakar Alhaji"
+      ],
       "countryCode": "NGA",
       "fullName": "Alhaji Abubakar Alhaji",
       "id": "alhaji-abubakar-alhaji",
@@ -4464,72 +4549,6 @@
       "wikidataId": "Q5101376"
     },
     {
-      "aliases": [],
-      "countryCode": "NGA",
-      "fullName": "Chris Nwabueze Ngige",
-      "id": "chris-nwabueze-ngige",
-      "party": "Action Congress of Nigeria",
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2023-01-01",
-          "id": "chris-nwabueze-ngige-p1",
-          "ministry": "Ministry of Labour and Employment",
-          "portfolio": "labour",
-          "startDate": "2019-08-21",
-          "title": "Minister of Labour and Employment"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2019-01-01",
-          "id": "chris-nwabueze-ngige-p2",
-          "ministry": "Ministry of Labour and Employment",
-          "portfolio": "labour",
-          "startDate": "2015-11-11",
-          "title": "Minister of Labour and Employment"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2015-06-04",
-          "id": "chris-nwabueze-ngige-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2011-06-06",
-          "title": "Member of the Senate of Nigeria"
-        },
-        {
-          "categories": [
-            "regional_leader"
-          ],
-          "endDate": "2006-03-17",
-          "id": "chris-nwabueze-ngige-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2003-05-29",
-          "title": "Governor of Anambra State"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q3510794"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Chris_Ngige"
-        }
-      ],
-      "summary": "Chris Nwabueze Ngige (born 8 August 1952) is a Nigerian politician and medical doctor who served as minister of Labour and Employment of Nigeria under President Muhammadu Buhari's administration from 2015 to 2023. He was elected Senator for Anambra Central Constituency in April 2011.",
-      "wikidataId": "Q3510794"
-    },
-    {
       "aliases": [
         "C.G. Musa",
         "Chris Musa",
@@ -5217,7 +5236,7 @@
           "url": "https://en.wikipedia.org/wiki/Dora_Akunyili"
         }
       ],
-      "summary": "Dora Nkem Akunyili (14 July 1954 – 7 June 2014) was the Director-General of National Agency for Food and Drug Administration and Control (NAFDAC) of Nigeria from 2001 to 2008.",
+      "summary": "Dora Nkem Akunyili (14 July 1954 – 7 June 2014) was a Nigerian pharmacist and politician who served as the director-general of National Agency for Food and Drug Administration and Control (NAFDAC) of Nigeria from 2001 to 2008.",
       "wikidataId": "Q525003"
     },
     {
@@ -5314,18 +5333,6 @@
           "portfolio": "foreign_affairs",
           "startDate": "1983-01-01",
           "title": "Minister of Foreign Affairs of Nigeria"
-        },
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": null,
-          "id": "emeka-anyaoku-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Permanent Representative of Nigeria to the United Nations",
-          "undated": true
         }
       ],
       "sources": [
@@ -6708,6 +6715,41 @@
     },
     {
       "aliases": [
+        "Ibrahim Agboola Gambari"
+      ],
+      "countryCode": "NGA",
+      "fullName": "Ibrahim Gambari",
+      "id": "ibrahim-gambari",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ibrahim_Gambari%2C_UNDP-USA-159HR-09_crop.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1985-01-01",
+          "id": "ibrahim-gambari-p1",
+          "ministry": "Ministry of Foreign Affairs of Nigeria",
+          "portfolio": "foreign_affairs",
+          "startDate": "1984-01-01",
+          "title": "Minister of Foreign Affairs of Nigeria"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q953167"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ibrahim_Gambari"
+        }
+      ],
+      "summary": "Ibrahim Agboola Gambari, CFR ((); born 24 November 1944), is a Nigerian academic and diplomat who served as Chief of Staff to the President of Nigeria from 2020 to 2023. He previously served as permanent representative of Nigeria to the United Nations from 1990 to 1999, and minister of external affairs from 1984 to 1985.",
+      "wikidataId": "Q953167"
+    },
+    {
+      "aliases": [
         "Ibrahim Jibrin",
         "Ibrahim Usman Jibril"
       ],
@@ -7108,6 +7150,44 @@
     },
     {
       "aliases": [
+        "Isa Ali Ibrahim",
+        "Isa Ali Ibrahim Pantami",
+        "Pantami",
+        "Prof. Isa Ali Ibrahim Pantami, Sheikh Isa Ali Pantami,"
+      ],
+      "countryCode": "NGA",
+      "fullName": "Isa Ali Pantami",
+      "id": "isah-ali-pantami",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pantami.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2023-05-29",
+          "id": "isah-ali-pantami-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2019-08-21",
+          "title": "Communications minister of Nigeria"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q42916213"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Isa_Ali_Pantami"
+        }
+      ],
+      "summary": "Isa Ali Ibrahim () popularly known as Isa Ali Pantami, is a Nigerian politician and Islamic cleric, who was minister of Communications and Digital Economy from 2019 to 2023. He also was director general of the National Information Technology Development Agency (NITDA) of Nigeria from 26 September 2016 to 20 August 2019, before he was nominated as minister and sworn into office on 21 August 2019.",
+      "wikidataId": "Q42916213"
+    },
+    {
+      "aliases": [
         "Isaac Adewole",
         "Isaac F. Adewole",
         "Isiaki Folorunso Adewole",
@@ -7143,44 +7223,6 @@
       ],
       "summary": "Isaac Folorunso Adewole FAS (born 5 May 1954) is a Nigerian professor of gynaecology and obstetrics. He was minister of health of Nigeria from November 2015 to May 2019 under the Cabinet of President Muhammadu Buhari.",
       "wikidataId": "Q21062079"
-    },
-    {
-      "aliases": [
-        "Isa Ali Ibrahim",
-        "Isa Ali Ibrahim Pantami",
-        "Pantami",
-        "Prof. Isa Ali Ibrahim Pantami, Sheikh Isa Ali Pantami,"
-      ],
-      "countryCode": "NGA",
-      "fullName": "Isah Ali Pantami",
-      "id": "isah-ali-pantami",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pantami.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2023-05-29",
-          "id": "isah-ali-pantami-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2019-08-21",
-          "title": "Communications minister of Nigeria"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q42916213"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Isa_Ali_Pantami"
-        }
-      ],
-      "summary": "Isa Ali Ibrahim () popularly known as Isa Ali Pantami, is a Nigerian politician and Islamic cleric, who was minister of Communications and Digital Economy from 2019 to 2023. He also was director general of the National Information Technology Development Agency (NITDA) of Nigeria from 26 September 2016 to 20 August 2019, before he was nominated as minister and sworn into office on 21 August 2019.",
-      "wikidataId": "Q42916213"
     },
     {
       "aliases": [],
@@ -7704,6 +7746,41 @@
       ],
       "summary": "Iyom Josephine Anenih (born 6 July 1948) is a Nigerian politician who was appointed Minister of Women Affairs on 6 April 2010, when Acting President Goodluck Jonathan announced his new cabinet.",
       "wikidataId": "Q6288304"
+    },
+    {
+      "aliases": [
+        "Joy Uche Angela Ogwu"
+      ],
+      "countryCode": "NGA",
+      "fullName": "Joy Ogwu",
+      "id": "joy-ogwu",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2007-05-29",
+          "id": "joy-ogwu-p1",
+          "ministry": "Ministry of Foreign Affairs of Nigeria",
+          "portfolio": "foreign_affairs",
+          "startDate": "2006-08-30",
+          "title": "Minister of Foreign Affairs of Nigeria"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q3187207"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Joy_Ogwu"
+        }
+      ],
+      "summary": "Joy Uche Angela Ogwu (22 August 1946 – 13 October 2025) was a Nigerian politician and diplomat who served as foreign minister and as permanent representative of Nigeria to the United Nations (2008–2017). Ogwu was the first woman to hold the post of permanent representative to the United Nations from Nigeria.",
+      "wikidataId": "Q3187207"
     },
     {
       "aliases": [],
@@ -8336,6 +8413,39 @@
       "wikidataId": "Q6751897"
     },
     {
+      "aliases": [],
+      "countryCode": "NGA",
+      "fullName": "Martin Ihoeghian Uhomoibhi",
+      "id": "martin-ihoeghian-uhomoibhi",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Martin_Uhomoibhi%2C_Permanent_Secretary_in_Ecuador.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2010-01-01",
+          "id": "martin-ihoeghian-uhomoibhi-p1",
+          "ministry": "Ministry of Foreign Affairs of Nigeria",
+          "portfolio": "foreign_affairs",
+          "startDate": "2010-01-01",
+          "title": "Minister of Foreign Affairs of Nigeria"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q6775749"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Martin_Ihoeghian_Uhomoibhi"
+        }
+      ],
+      "summary": "Martin Ihoeghian Uhomoibhi is a Nigerian diplomat. He is best known as the former President of the United Nations Human Rights Council.",
+      "wikidataId": "Q6775749"
+    },
+    {
       "aliases": [
         "Maryam Inna Ciroma"
       ],
@@ -8807,7 +8917,7 @@
           "id": "mohammed-idris-p1",
           "ministry": "Ministry of Information and National Orientation",
           "portfolio": null,
-          "startDate": null,
+          "startDate": "2023-08-21",
           "title": "Minister of Information and National Orientation"
         }
       ],
@@ -9164,7 +9274,7 @@
           "id": "muhammad-ali-pate-p1",
           "ministry": "Ministry of Health and Social Welfare",
           "portfolio": "health",
-          "startDate": null,
+          "startDate": "2023-01-01",
           "title": "Minister of Health and Social Welfare"
         },
         {
@@ -9295,8 +9405,8 @@
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/nigeria/"
         }
       ],
-      "summary": "",
-      "wikidataId": null
+      "summary": "Nigerian politician.",
+      "wikidataId": "Q141666692"
     },
     {
       "aliases": [
@@ -9658,6 +9768,7 @@
           "categories": [
             "senior_official"
           ],
+          "countryCode": "GNQ",
           "endDate": null,
           "id": "ngozi-okonjo-iweala-p4",
           "ministry": null,
@@ -10073,7 +10184,7 @@
           "url": "https://en.wikipedia.org/wiki/Okechukwu_Enelamah"
         }
       ],
-      "summary": "Okechukwu Enelamah () (born 1964) is Nigeria's former Minister of Industry, Trade and Investment. He was nominated by President Muhammadu Buhari to join the Federal Cabinet in October 2015 and appointed to the Industry, Trade, and Investment portfolio in November 2015.",
+      "summary": "Okechukwu Enelamah () (born 1964) is a co-founder and chairman of African Capital Alliance (ACA), one of sub-Saharan Africa’s most successful independent investment firms. The firm sponsors funds and manages investments across a variety of sectors in Africa.",
       "wikidataId": "Q27967823"
     },
     {
@@ -10145,7 +10256,7 @@
       ],
       "countryCode": "NGA",
       "fullName": "OLAWANDE AYODELE",
-      "id": "olawande-ayodele",
+      "id": "olawande-ayodele-nld",
       "party": null,
       "photoUrl": null,
       "positions": [
@@ -10154,7 +10265,7 @@
             "minister"
           ],
           "endDate": null,
-          "id": "olawande-ayodele-p1",
+          "id": "olawande-ayodele-nld-p1",
           "ministry": "Ministry of Youth Development",
           "portfolio": "youth",
           "startDate": null,
@@ -10164,8 +10275,9 @@
           "categories": [
             "junior_minister"
           ],
+          "countryCode": "NLD",
           "endDate": null,
-          "id": "olawande-ayodele-p2",
+          "id": "olawande-ayodele-nld-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "2023-10-16",
@@ -10212,7 +10324,7 @@
           "url": "https://en.wikipedia.org/wiki/Olikoye_Ransome-Kuti"
         }
       ],
-      "summary": "Olikoye Ransome-Kuti (30 December 1927 – 1 June 2003) was a paediatrician, activist and health minister of Nigeria.",
+      "summary": "Olikoye Ransome-Kuti (30 December 1927 – 1 June 2003) was a physician specialising in paediatrics, a long-time professor of medicine and public health, and a former Health Minister of Nigeria.",
       "wikidataId": "Q7086859"
     },
     {
@@ -11477,6 +11589,52 @@
       "wikidataId": "Q87966273"
     },
     {
+      "aliases": [
+        "Sani Zangon Daura"
+      ],
+      "countryCode": "NGA",
+      "fullName": "Sani Daura",
+      "id": "sani-daura",
+      "party": "National Party of Nigeria",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2001-01-30",
+          "id": "sani-daura-p1",
+          "ministry": "Ministry of Environment",
+          "portfolio": "environment",
+          "startDate": "2000-01-01",
+          "title": "Minister of Environment"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2000-01-01",
+          "id": "sani-daura-p2",
+          "ministry": "Ministry of Agriculture and Rural Development",
+          "portfolio": "agriculture",
+          "startDate": "1999-05-29",
+          "title": "Minister of Agriculture and Rural Development"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q7418244"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sani_Daura"
+        }
+      ],
+      "summary": "Sani Zangon Daura was Nigerian Minister of Agriculture and Rural Development and later Minister of Environment, in the cabinet of President Olusegun Obasanjo. He was dropped from Obasanjo's cabinet in a reshuffle on 30 January 2001.",
+      "wikidataId": "Q7418244"
+    },
+    {
       "aliases": [],
       "countryCode": "NGA",
       "fullName": "Sani Ndanusa",
@@ -12677,6 +12835,42 @@
       "wikidataId": "Q113298300"
     },
     {
+      "aliases": [
+        "Umeh Kalu Ikwuonwu"
+      ],
+      "countryCode": "NGA",
+      "fullName": "Umeh Kalu",
+      "id": "umeh-kalu",
+      "party": "Peoples Democratic Party",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "umeh-kalu-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Attorney General of Abia State",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q21041083"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Umeh_Kalu"
+        }
+      ],
+      "summary": "Umeh Kalu Ikwuonwu (born 5 August 1961) is a Nigerian legal practitioner. He served as the Attorney General of Abia State and Commissioner for Justice of Abia State.",
+      "wikidataId": "Q21041083"
+    },
+    {
       "aliases": [],
       "countryCode": "NGA",
       "fullName": "Usani Uguru Usani",
@@ -13734,7 +13928,7 @@
           "url": "https://en.wikipedia.org/wiki/Ramatu_Tijani_Aliyu"
         }
       ],
-      "summary": "Ramatu Tijani Aliyu is a Nigerian politician who served as the Minister of State for the Federal Capital Territory (FCT) from August 21, 2019 to May 29, 2023. She was appointed by President Muhammadu Buhari on 21 August 2019 and served until 29 May 2023.",
+      "summary": "Ramatu Tijani Aliyu is a Nigerian politician who served as the Minister of State for the Federal Capital Territory (FCT) from August 21, 2019 to May 29, 2023.She was appointed by President Muhammadu Buhari on 21 August 2019 and served until 29 May 2023. Ramatu was previously the national woman leader of the All Nigeria Peoples Party (ANPP), later the All Progressive Congress (APC), after the party and other political parties merged (2014-2018).",
       "wikidataId": "Q65938686"
     },
     {
@@ -14358,52 +14552,6 @@
       "wikidataId": "Q5446753"
     },
     {
-      "aliases": [
-        "Ibrahim Agboola Gambari"
-      ],
-      "countryCode": "NGA",
-      "fullName": "Ibrahim Gambari",
-      "id": "ibrahim-gambari",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ibrahim_Gambari%2C_UNDP-USA-159HR-09_crop.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": "1999-01-01",
-          "id": "ibrahim-gambari-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1990-01-01",
-          "title": "Permanent Representative of Nigeria to the United Nations"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1985-01-01",
-          "id": "ibrahim-gambari-p2",
-          "ministry": "Ministry of Foreign Affairs of Nigeria",
-          "portfolio": "foreign_affairs",
-          "startDate": "1984-01-01",
-          "title": "Minister of Foreign Affairs of Nigeria"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q953167"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Ibrahim_Gambari"
-        }
-      ],
-      "summary": "Ibrahim Agboola Gambari, CFR ((); born 24 November 1944), is a Nigerian academic and diplomat who served as Chief of Staff to the President of Nigeria from 2020 to 2023. He previously served as permanent representative of Nigeria to the United Nations from 1990 to 1999, and minister of external affairs from 1984 to 1985.",
-      "wikidataId": "Q953167"
-    },
-    {
       "aliases": [],
       "countryCode": "NGA",
       "fullName": "Jimoh Ibrahim",
@@ -14449,52 +14597,6 @@
     },
     {
       "aliases": [
-        "Joy Uche Angela Ogwu"
-      ],
-      "countryCode": "NGA",
-      "fullName": "Joy Ogwu",
-      "id": "joy-ogwu",
-      "party": null,
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": "2017-05-01",
-          "id": "joy-ogwu-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2008-05-07",
-          "title": "Permanent Representative of Nigeria to the United Nations"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2007-05-29",
-          "id": "joy-ogwu-p2",
-          "ministry": "Ministry of Foreign Affairs of Nigeria",
-          "portfolio": "foreign_affairs",
-          "startDate": "2006-08-30",
-          "title": "Minister of Foreign Affairs of Nigeria"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q3187207"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Joy_Ogwu"
-        }
-      ],
-      "summary": "Joy Uche Angela Ogwu (22 August 1946 – 13 October 2025) was a Nigerian politician and diplomat who served as foreign minister and as permanent representative of Nigeria to the United Nations (2008–2017). Ogwu was the first woman to hold the post of permanent representative to the United Nations from Nigeria.",
-      "wikidataId": "Q3187207"
-    },
-    {
-      "aliases": [
         "Lateef Kayode Are",
         "Lateef Olalalekan Kayode",
         "Lateef Olalekan Kayode"
@@ -14529,50 +14631,6 @@
       ],
       "summary": "Lateef Olalekan Kayode (born March 3, 1983) is a Nigerian professional boxer who challenged for the WBA cruiserweight title in 2015.",
       "wikidataId": "Q1806841"
-    },
-    {
-      "aliases": [],
-      "countryCode": "NGA",
-      "fullName": "Martin Ihoeghian Uhomoibhi",
-      "id": "martin-ihoeghian-uhomoibhi",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Martin_Uhomoibhi%2C_Permanent_Secretary_in_Ecuador.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": "2014-01-01",
-          "id": "martin-ihoeghian-uhomoibhi-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2007-01-01",
-          "title": "Permanent Representative of Nigeria to the United Nations"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2010-01-01",
-          "id": "martin-ihoeghian-uhomoibhi-p2",
-          "ministry": "Ministry of Foreign Affairs of Nigeria",
-          "portfolio": "foreign_affairs",
-          "startDate": "2010-01-01",
-          "title": "Minister of Foreign Affairs of Nigeria"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q6775749"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Martin_Ihoeghian_Uhomoibhi"
-        }
-      ],
-      "summary": "Martin Ihoeghian Uhomoibhi is a Nigerian diplomat. He is best known as the former President of the United Nations Human Rights Council.",
-      "wikidataId": "Q6775749"
     },
     {
       "aliases": [
@@ -15203,7 +15261,7 @@
           "id": "ike-ekweremadu-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2015-06-09",
+          "startDate": "2019-06-11",
           "title": "Member of the Senate of Nigeria"
         },
         {
@@ -15214,7 +15272,7 @@
           "id": "ike-ekweremadu-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2019-06-11",
+          "startDate": "2015-06-09",
           "title": "Member of the Senate of Nigeria"
         },
         {
@@ -15686,7 +15744,7 @@
           "id": "khadija-bukar-abba-ibrahim-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2023-06-13",
+          "startDate": "2019-06-11",
           "title": "Member of the House of Representatives of Nigeria"
         },
         {
@@ -15708,7 +15766,7 @@
           "id": "khadija-bukar-abba-ibrahim-p3",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2019-06-11",
+          "startDate": "2023-06-13",
           "title": "Member of the House of Representatives of Nigeria"
         },
         {
@@ -16503,86 +16561,6 @@
       "wikidataId": "Q18354225"
     },
     {
-      "aliases": [
-        "Nasiru Sani Zangon Daura",
-        "Sani Zangon Daura"
-      ],
-      "countryCode": "NGA",
-      "fullName": "Sani Daura",
-      "id": "sani-daura",
-      "party": "National Party of Nigeria",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/NSZD_Portrait.png?width=160",
-      "positions": [
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "sani-daura-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2015-06-09",
-          "title": "Member of the House of Representatives of Nigeria"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "sani-daura-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2019-06-11",
-          "title": "Member of the House of Representatives of Nigeria"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "sani-daura-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2023-06-13",
-          "title": "Member of the Senate of Nigeria"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2001-01-30",
-          "id": "sani-daura-p4",
-          "ministry": "Ministry of Environment",
-          "portfolio": "environment",
-          "startDate": "2000-01-01",
-          "title": "Minister of Environment"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2000-01-01",
-          "id": "sani-daura-p5",
-          "ministry": "Ministry of Agriculture and Rural Development",
-          "portfolio": "agriculture",
-          "startDate": "1999-05-29",
-          "title": "Minister of Agriculture and Rural Development"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q7418244"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Sani_Daura"
-        }
-      ],
-      "summary": "Sani Zangon Daura was Nigerian Minister of Agriculture and Rural Development and later Minister of Environment, in the cabinet of President Olusegun Obasanjo. He was dropped from Obasanjo's cabinet in a reshuffle on 30 January 2001.",
-      "wikidataId": "Q7418244"
-    },
-    {
       "aliases": [],
       "countryCode": "NGA",
       "fullName": "Sule Lamido",
@@ -16625,6 +16603,54 @@
       ],
       "summary": "Sule Lamido (born 30 August 1948) is a Nigerian politician who served as the governor of Jigawa State from 2007 to 2015. He previously served as the foreign affairs minister of Nigeria from 1999 to 2003.",
       "wikidataId": "Q3041557"
+    },
+    {
+      "aliases": [
+        "Hairat Aderinsola Alatishe",
+        "Hairat Aderinsola Balogun"
+      ],
+      "countryCode": "NGA",
+      "fullName": "Hairat Balogun",
+      "id": "hairat-balogun",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "judiciary"
+          ],
+          "endDate": "2001-01-01",
+          "id": "hairat-balogun-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1999-01-01",
+          "title": "Chief Judge of Lagos State"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "hairat-balogun-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Attorney General of Lagos State",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q87654933"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hairat_Balogun"
+        }
+      ],
+      "summary": "Hairat Aderinsola Balogun, née Alatishe, OON (born 1941) is a Nigerian lawyer, the first female Attorney General of Lagos State.",
+      "wikidataId": "Q87654933"
     },
     {
       "aliases": [
@@ -17237,8 +17263,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -17651,8 +17677,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -17920,8 +17946,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -18126,8 +18152,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -18646,6 +18672,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Nassau",
+        "coordinates": [
+          -77.338611111,
+          25.078055555
+        ],
+        "countryCode": "BHS",
+        "region": "Americas"
+      },
+      "endDate": "1985-10-22",
+      "engagements": [],
+      "eventName": "1985 Commonwealth Heads of Government Meeting",
+      "id": "ebitu-ukiwe--1985-10-16--BHS",
+      "officialId": "ebitu-ukiwe",
+      "purpose": "Attended the 1985 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1985-10-16",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Nicosia",
         "coordinates": [
           33.365,
@@ -18784,6 +18837,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "St. John's",
+        "coordinates": [
+          -61.844722222,
+          17.121111111
+        ],
+        "countryCode": "ATG",
+        "region": "Americas"
+      },
+      "endDate": "2026-11-04",
+      "engagements": [],
+      "eventName": "2026 Commonwealth Heads of Government Meeting",
+      "id": "george-akume--2026-11-03--ATG",
+      "officialId": "george-akume",
+      "purpose": "Attended the 2026 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2026-11-03",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Washington",
         "coordinates": [
           -77.0369,
@@ -18876,8 +18956,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -23082,6 +23162,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Apia",
+        "coordinates": [
+          -171.833333333,
+          -13.833333333
+        ],
+        "countryCode": "WSM",
+        "region": "Oceania"
+      },
+      "endDate": "2024-10-26",
+      "engagements": [],
+      "eventName": "2024 Commonwealth Heads of Government Meeting",
+      "id": "kashim-shettima--2024-10-25--WSM",
+      "officialId": "kashim-shettima",
+      "purpose": "Attended the 2024 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2024-10-25",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "New York City",
         "coordinates": [
           -74.006111111,
@@ -23754,25 +23861,25 @@
         "countryCode": "MLT",
         "region": "Europe"
       },
-      "endDate": "2015-11-30",
+      "endDate": "2015-11-29",
       "engagements": [
         "Buhari attends the 2015 Commonwealth Heads of Government Summit along with various other heads of state."
       ],
-      "eventName": "2015 Commonwealth Heads of Government summit.",
-      "id": "muhammadu-buhari--2015-11-28--MLT",
+      "eventName": "2015 Commonwealth Heads of Government Meeting",
+      "id": "muhammadu-buhari--2015-11-27--MLT",
       "officialId": "muhammadu-buhari",
-      "purpose": "2015 Commonwealth Heads of Government summit.",
+      "purpose": "Attended the 2015 Commonwealth Heads of Government Meeting",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Muhammadu_Buhari"
+          "url": "https://en.wikipedia.org/wiki/2015_Commonwealth_Heads_of_Government_Meeting"
         },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2015-11-28",
+      "startDate": "2015-11-27",
       "statusHint": null,
       "type": "summit"
     },
@@ -24043,8 +24150,8 @@
       "destination": {
         "city": "Sharm El Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -24077,8 +24184,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -25836,8 +25943,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -26267,8 +26374,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -27834,8 +27941,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -30975,8 +31082,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -31748,8 +31855,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -35615,8 +35722,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -36036,22 +36143,25 @@
           35.897777777
         ],
         "countryCode": "MLT",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2005-11-27",
       "engagements": [],
-      "eventName": "Commonwealth Heads of Government Meeting (CHOGM)",
-      "id": "olusegun-obasanjo--2005-11-24--MLT",
+      "eventName": "2005 Commonwealth Heads of Government Meeting",
+      "id": "olusegun-obasanjo--2005-11-25--MLT",
       "officialId": "olusegun-obasanjo",
-      "purpose": "Attended Commonwealth Heads of Government Meeting (CHOGM)",
+      "purpose": "Attended the 2005 Commonwealth Heads of Government Meeting",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2005_Commonwealth_Heads_of_Government_Meeting"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2005-11-24",
+      "startDate": "2005-11-25",
       "statusHint": null,
       "type": "summit"
     },
@@ -37362,8 +37472,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -37851,6 +37961,60 @@
       "type": "state_visit"
     },
     {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Melbourne",
+        "coordinates": [
+          144.963055555,
+          -37.814166666
+        ],
+        "countryCode": "AUS",
+        "region": "Oceania"
+      },
+      "endDate": "1981-10-07",
+      "engagements": [],
+      "eventName": "1981 Commonwealth Heads of Government Meeting",
+      "id": "shehu-shagari--1981-09-30--AUS",
+      "officialId": "shehu-shagari",
+      "purpose": "Attended the 1981 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1981_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1981-09-30",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "New Delhi",
+        "coordinates": [
+          77.208888888,
+          28.613888888
+        ],
+        "countryCode": "IND",
+        "region": "Asia"
+      },
+      "endDate": "1983-11-29",
+      "engagements": [],
+      "eventName": "1983 Commonwealth Heads of Government Meeting",
+      "id": "shehu-shagari--1983-11-23--IND",
+      "officialId": "shehu-shagari",
+      "purpose": "Attended the 1983 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1983_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1983-11-23",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
       "datePrecision": "year",
       "destination": {
         "city": "Warsaw",
@@ -38028,8 +38192,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -38391,8 +38555,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -38571,8 +38735,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -38599,8 +38763,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -38629,8 +38793,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",

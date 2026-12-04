@@ -99,7 +99,7 @@
       "aliases": [],
       "countryCode": "GAB",
       "fullName": "Jean-Hilaire Aubame",
-      "id": "jean-hilaire-aubame",
+      "id": "jean-hilaire-aubame-fra",
       "party": "French Section of the Workers' International",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Aubame.jpg?width=160",
       "positions": [
@@ -108,7 +108,7 @@
             "head_of_state"
           ],
           "endDate": "1964-02-19",
-          "id": "jean-hilaire-aubame-p1",
+          "id": "jean-hilaire-aubame-fra-p1",
           "ministry": null,
           "portfolio": null,
           "startDate": "1964-02-18",
@@ -119,7 +119,7 @@
             "minister"
           ],
           "endDate": "1963-01-01",
-          "id": "jean-hilaire-aubame-p2",
+          "id": "jean-hilaire-aubame-fra-p2",
           "ministry": "Ministry of Foreign Affairs of Gabon",
           "portfolio": "foreign_affairs",
           "startDate": "1961-01-01",
@@ -129,8 +129,9 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "FRA",
           "endDate": "1959-07-15",
-          "id": "jean-hilaire-aubame-p3",
+          "id": "jean-hilaire-aubame-fra-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "1958-12-09",
@@ -140,8 +141,9 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "FRA",
           "endDate": "1958-12-08",
-          "id": "jean-hilaire-aubame-p4",
+          "id": "jean-hilaire-aubame-fra-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "1956-01-02",
@@ -151,8 +153,9 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "FRA",
           "endDate": "1955-12-01",
-          "id": "jean-hilaire-aubame-p5",
+          "id": "jean-hilaire-aubame-fra-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "1951-06-17",
@@ -162,8 +165,9 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "FRA",
           "endDate": "1951-07-04",
-          "id": "jean-hilaire-aubame-p6",
+          "id": "jean-hilaire-aubame-fra-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": "1946-11-10",
@@ -174,7 +178,7 @@
             "legislator"
           ],
           "endDate": null,
-          "id": "jean-hilaire-aubame-p7",
+          "id": "jean-hilaire-aubame-fra-p7",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -313,6 +317,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "ESP",
           "endDate": null,
           "id": "omar-bongo-p3",
           "ministry": "Ministry of Information and Tourism",
@@ -363,6 +368,17 @@
           ],
           "endDate": "2009-10-16",
           "id": "rose-francine-rogombe-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2009-06-10",
+          "title": "Head of state"
+        },
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "endDate": "2009-10-16",
+          "id": "rose-francine-rogombe-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "2009-06-10",
@@ -847,7 +863,7 @@
       "fullName": "Hermann Immongault",
       "id": "hermann-immongault",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vladimir_Putin_and_Hermann_Immongault_at_the_Third_Russia-Africa_Summit_(October_2026)_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -865,10 +881,14 @@
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/gabon/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hermann_Immongault"
         }
       ],
-      "summary": "",
-      "wikidataId": null
+      "summary": "Hermann Immongault is a Gabonese politician who has served as the Minister of Interior and Security since 9 September 2023. He previously served as the Minister for Foreign Affairs for Ali Bongo in 2023 prior to the coup d'état.",
+      "wikidataId": "Q122772038"
     },
     {
       "aliases": [],
@@ -1041,6 +1061,17 @@
           ],
           "endDate": null,
           "id": "adrien-nguema-mba-p1",
+          "ministry": "Ministry of Labor, Full Employment, Social Dialogue",
+          "portfolio": "labour",
+          "startDate": "2026-12-01",
+          "title": "Minister of Labor, Full Employment, Social Dialogue"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-12-01",
+          "id": "adrien-nguema-mba-p2",
           "ministry": "Ministry of the Interior, Security and Decentralization",
           "portfolio": "home_affairs",
           "startDate": null,
@@ -1070,6 +1101,17 @@
           ],
           "endDate": null,
           "id": "aime-martial-massamba-p1",
+          "ministry": "Ministry of Reform and Relations With Institutions",
+          "portfolio": null,
+          "startDate": "2026-12-01",
+          "title": "Minister of Reform and Relations With Institutions"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-12-01",
+          "id": "aime-martial-massamba-p2",
           "ministry": "Ministry of Fisheries, the Sea and the Blue Economy",
           "portfolio": "trade",
           "startDate": null,
@@ -1172,7 +1214,7 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2026-12-01",
           "id": "armande-longo-epse-moulengui-p1",
           "ministry": "Ministry of Social Affairs, in Charge of the Protection of Children and Women",
           "portfolio": "women",
@@ -1273,8 +1315,39 @@
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/gabon/"
         }
       ],
-      "summary": "",
-      "wikidataId": null
+      "summary": "Minister of justice.",
+      "wikidataId": "Q24933478"
+    },
+    {
+      "aliases": [
+        "Minister of Tourism, Mayor"
+      ],
+      "countryCode": "GAB",
+      "fullName": "Axel Jesson Ayenoue",
+      "id": "axel-jesson-ayenoue",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "axel-jesson-ayenoue-p1",
+          "ministry": "Ministry of Sustainable Tourism and Handicrafts",
+          "portfolio": "tourism",
+          "startDate": "2026-12-01",
+          "title": "Minister of Sustainable Tourism and Handicrafts"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/gabon/"
+        }
+      ],
+      "summary": "Politician.",
+      "wikidataId": "Q141837777"
     },
     {
       "aliases": [
@@ -1403,35 +1476,6 @@
       ],
       "summary": "Politician in Gabon.",
       "wikidataId": "Q114638561"
-    },
-    {
-      "aliases": [],
-      "countryCode": "GAB",
-      "fullName": "Charles Edgard Mombo",
-      "id": "charles-edgard-mombo",
-      "party": null,
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "charles-edgard-mombo-p1",
-          "ministry": "Ministry of Higher Education and Scientific Research, Government Spokesperson",
-          "portfolio": "education",
-          "startDate": null,
-          "title": "Minister of Higher Education and Scientific Research, Government Spokesperson"
-        }
-      ],
-      "sources": [
-        {
-          "label": "CIA World Leaders",
-          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/gabon/"
-        }
-      ],
-      "summary": "Gabonese politician.",
-      "wikidataId": "Q137669565"
     },
     {
       "aliases": [],
@@ -1595,6 +1639,17 @@
           ],
           "endDate": null,
           "id": "edgard-moukoumbi-p1",
+          "ministry": "Ministry of the Interior, Security and Decentralization",
+          "portfolio": "home_affairs",
+          "startDate": "2026-12-01",
+          "title": "Minister of the Interior, Security and Decentralization"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-12-01",
+          "id": "edgard-moukoumbi-p2",
           "ministry": "Ministry of Public Works and Construction",
           "portfolio": null,
           "startDate": null,
@@ -1774,6 +1829,35 @@
       "wikidataId": "Q5371552"
     },
     {
+      "aliases": [],
+      "countryCode": "GAB",
+      "fullName": "Emmanuel Eyeghe Nze",
+      "id": "emmanuel-eyeghe-nze",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "emmanuel-eyeghe-nze-p1",
+          "ministry": "Ministry of Trade, Industry and Transformation, Government Spokesperson",
+          "portfolio": "trade",
+          "startDate": "2026-12-01",
+          "title": "Minister of Trade, Industry and Transformation, Government Spokesperson"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/gabon/"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
+    },
+    {
       "aliases": [
         "Erlyne Antonella Ndembet Damas",
         "Erlyne Antonella Ndembet épouse Damas"
@@ -1946,12 +2030,10 @@
       "wikidataId": "Q108710337"
     },
     {
-      "aliases": [
-        "Francois Ndong Obiang"
-      ],
+      "aliases": [],
       "countryCode": "GAB",
-      "fullName": "François Ndong Obiang",
-      "id": "francois-ndong-obiang-gab",
+      "fullName": "Georges Christian Waza",
+      "id": "georges-christian-waza",
       "party": null,
       "photoUrl": null,
       "positions": [
@@ -1960,22 +2042,11 @@
             "minister"
           ],
           "endDate": null,
-          "id": "francois-ndong-obiang-gab-p1",
-          "ministry": "Ministry of Reform and Relations With Institutions",
-          "portfolio": null,
-          "startDate": null,
-          "title": "Minister of Reform and Relations With Institutions"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "francois-ndong-obiang-gab-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2023-01-01",
-          "title": "Member of the National Assembly of Gabon"
+          "id": "georges-christian-waza-p1",
+          "ministry": "Ministry of Fisheries, the Sea and the Blue Economy",
+          "portfolio": "trade",
+          "startDate": "2026-12-01",
+          "title": "Minister of Fisheries, the Sea and the Blue Economy"
         }
       ],
       "sources": [
@@ -1984,8 +2055,8 @@
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/gabon/"
         }
       ],
-      "summary": "Gabonese politician.",
-      "wikidataId": "Q127643979"
+      "summary": "",
+      "wikidataId": null
     },
     {
       "aliases": [],
@@ -2079,7 +2150,7 @@
           "url": "https://en.wikipedia.org/wiki/Guillaume_Hawing"
         }
       ],
-      "summary": "Guillaume Hawing is a Guinean teacher, inventor, and politician. He served as the Minister of Pre-University Education and Literacy in the government led by Mohamed Béavogui from October 27, 2021, and later in the Bernard Goumou government from August 20, 2022, to February 19, 2024.",
+      "summary": "Guillaume Hawing is a Guinean teacher, inventor and politician. He served as the Minister of Pre-University Education and Literacy in the government led by Mohamed Béavogui from 27 October 2021, and later in the Bernard Goumou government from 20 August 2022 to 19 February 2024.",
       "wikidataId": "Q109296978"
     },
     {
@@ -2246,6 +2317,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "GIN",
           "endDate": "2021-09-05",
           "id": "ibrahima-kourouma-p1",
           "ministry": "Ministry of Town and Regional Planning of Guinea",
@@ -2310,7 +2382,7 @@
     {
       "aliases": [],
       "countryCode": "GAB",
-      "fullName": "Jacqueline Ilogue Épse Bignoumba",
+      "fullName": "Jacqueline Ilogue, Épse Bignoumba",
       "id": "jacqueline-ilogue-epse-bignoumba",
       "party": null,
       "photoUrl": null,
@@ -2321,6 +2393,17 @@
           ],
           "endDate": null,
           "id": "jacqueline-ilogue-epse-bignoumba-p1",
+          "ministry": "Ministry of National Education and Civic Education",
+          "portfolio": "education",
+          "startDate": "2026-12-01",
+          "title": "Minister of National Education and Civic Education"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-12-01",
+          "id": "jacqueline-ilogue-epse-bignoumba-p2",
           "ministry": "Ministry of Labor, Full Employment, Social Dialogue and Vocational Training",
           "portfolio": "labour",
           "startDate": null,
@@ -2881,6 +2964,35 @@
       "wikidataId": "Q114638573"
     },
     {
+      "aliases": [],
+      "countryCode": "GAB",
+      "fullName": "Lambert Mouvinde Millot",
+      "id": "lambert-mouvinde-millot",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "lambert-mouvinde-millot-p1",
+          "ministry": "Ministry of Public Works and Construction",
+          "portfolio": null,
+          "startDate": "2026-12-01",
+          "title": "Minister of Public Works and Construction"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/gabon/"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
+    },
+    {
       "aliases": [
         "Lambert Matha",
         "Lambert Noél Matha"
@@ -3250,7 +3362,7 @@
     {
       "aliases": [],
       "countryCode": "GAB",
-      "fullName": "Marcelle Ibinga Épese Itsitsa",
+      "fullName": "Marcelle Ibinga, Épese Itsitsa",
       "id": "marcelle-ibinga-epese-itsitsa",
       "party": null,
       "photoUrl": null,
@@ -3261,6 +3373,17 @@
           ],
           "endDate": null,
           "id": "marcelle-ibinga-epese-itsitsa-p1",
+          "ministry": "Ministry of Technical Education, Vocational Training and Professional Development",
+          "portfolio": "education",
+          "startDate": "2026-12-01",
+          "title": "Minister of Technical Education, Vocational Training and Professional Development"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-12-01",
+          "id": "marcelle-ibinga-epese-itsitsa-p2",
           "ministry": "Ministry of Sustainable Tourism and Handicrafts",
           "portfolio": "tourism",
           "startDate": null,
@@ -3669,6 +3792,37 @@
       ],
       "summary": "Politician in Gabon.",
       "wikidataId": "Q114638581"
+    },
+    {
+      "aliases": [
+        "Minister, Water, Energy"
+      ],
+      "countryCode": "GAB",
+      "fullName": "Olivier Mouckocko",
+      "id": "olivier-mouckocko",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "olivier-mouckocko-p1",
+          "ministry": "Ministry of Universal Access to Water and Energy",
+          "portfolio": "energy",
+          "startDate": "2026-12-01",
+          "title": "Minister for Universal Access to Water and Energy"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/gabon/"
+        }
+      ],
+      "summary": "Gabonese politician and geologist.",
+      "wikidataId": "Q141837863"
     },
     {
       "aliases": [],
@@ -4169,7 +4323,7 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2026-12-01",
           "id": "phillipe-ntonangoye-p1",
           "ministry": "Ministry of Universal Access to Water and Energy",
           "portfolio": "energy",
@@ -4247,6 +4401,66 @@
       ],
       "summary": "Gabonese politician.",
       "wikidataId": "Q106959649"
+    },
+    {
+      "aliases": [
+        "Charles Edgard Mombo"
+      ],
+      "countryCode": "GAB",
+      "fullName": "Pr Charles Edgard Mombo",
+      "id": "charles-edgard-mombo",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "charles-edgard-mombo-p1",
+          "ministry": "Ministry of Higher Education and Scientific Research, Government Spokesperson",
+          "portfolio": "education",
+          "startDate": null,
+          "title": "Minister of Higher Education and Scientific Research, Government Spokesperson"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/gabon/"
+        }
+      ],
+      "summary": "Gabonese politician.",
+      "wikidataId": "Q137669565"
+    },
+    {
+      "aliases": [],
+      "countryCode": "GAB",
+      "fullName": "Raïssa Nana, Épse Ghogho",
+      "id": "raissa-nana-epse-ghogho",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "raissa-nana-epse-ghogho-p1",
+          "ministry": "Ministry of Social Affairs, in Charge of the Protection of Children and Women",
+          "portfolio": "women",
+          "startDate": "2026-12-01",
+          "title": "Minister of Social Affairs, in Charge of the Protection of Children and Women"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/gabon/"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
     },
     {
       "aliases": [
@@ -4516,6 +4730,35 @@
     {
       "aliases": [],
       "countryCode": "GAB",
+      "fullName": "Stephen Olouna Mouba",
+      "id": "stephen-olouna-mouba",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "stephen-olouna-mouba-p1",
+          "ministry": "Ministry of Environment and Climate",
+          "portfolio": "environment",
+          "startDate": "2026-12-01",
+          "title": "Minister of Environment and Climate"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/gabon/"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
+    },
+    {
+      "aliases": [],
+      "countryCode": "GAB",
       "fullName": "Thierry Minko",
       "id": "thierry-minko",
       "party": null,
@@ -4703,7 +4946,7 @@
           "categories": [
             "junior_minister"
           ],
-          "endDate": null,
+          "endDate": "2026-12-01",
           "id": "camelia-ntoutoume-epse-leclercq-p1",
           "ministry": null,
           "portfolio": "education",
@@ -4738,6 +4981,35 @@
           "portfolio": "transport",
           "startDate": null,
           "title": "Minister of State, Minister of Transport, Merchant Marine, Responsible for Logistics"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/gabon/"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
+    },
+    {
+      "aliases": [],
+      "countryCode": "GAB",
+      "fullName": "Baudelaire Ndong Ella",
+      "id": "baudelaire-ndong-ella",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "diplomat"
+          ],
+          "endDate": null,
+          "id": "baudelaire-ndong-ella-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-12-01",
+          "title": "Ambassador to the US"
         }
       ],
       "sources": [
@@ -4792,7 +5064,7 @@
           "categories": [
             "diplomat"
           ],
-          "endDate": null,
+          "endDate": "2026-12-01",
           "id": "noel-nelson-messone-p1",
           "ministry": null,
           "portfolio": null,
@@ -4819,9 +5091,13 @@
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/gabon/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Noel_Nelson_Messone"
         }
       ],
-      "summary": "Gabonese politician.",
+      "summary": "Noël Nelson Messone (born 22 December 1960 in Ovan) is the Gabonese ambassador to the United States of America.",
       "wikidataId": "Q55096171"
     },
     {
@@ -4891,6 +5167,48 @@
       ],
       "summary": "Casimir Marie Ange Oyé-Mba (20 April 1942 – 16 September 2021) was a Gabonese politician. After serving as Governor of the Bank of Central African States (BEAC) from 1978 to 1990, Oyé-Mba was Prime Minister of Gabon from 3 May 1990 to 2 November 1994.",
       "wikidataId": "Q127219"
+    },
+    {
+      "aliases": [
+        "Francois Ndong Obiang"
+      ],
+      "countryCode": "GAB",
+      "fullName": "François Ndong Obiang",
+      "id": "francois-ndong-obiang-gab",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "francois-ndong-obiang-gab-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2023-01-01",
+          "title": "Member of the National Assembly of Gabon"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-12-01",
+          "id": "francois-ndong-obiang-gab-p2",
+          "ministry": "Ministry of Reform and Relations With Institutions",
+          "portfolio": null,
+          "startDate": null,
+          "title": "Minister of Reform and Relations With Institutions"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/gabon/"
+        }
+      ],
+      "summary": "Gabonese politician.",
+      "wikidataId": "Q127643979"
     },
     {
       "aliases": [
@@ -5929,8 +6247,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -6956,8 +7274,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -9112,8 +9430,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -9401,8 +9719,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -9493,8 +9811,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -9521,8 +9839,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -9758,8 +10076,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -9957,8 +10275,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -10615,8 +10933,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -10971,8 +11289,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -14218,8 +14536,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -14302,8 +14620,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -14562,8 +14880,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -15050,8 +15368,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -18160,8 +18478,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",

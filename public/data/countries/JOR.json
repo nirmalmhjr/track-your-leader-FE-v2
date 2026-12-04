@@ -77,7 +77,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Abdullah_II_of_Jordan"
+          "url": "https://en.wikipedia.org/wiki/Abdullah_II"
         }
       ],
       "summary": "Abdullah II is the king of Jordan, having acceded to the throne on 7 February 1999. He is a member of the Hashemites, who have been the reigning royal family of Jordan since 1921, and is traditionally regarded as a 41st-generation direct descendant of the Islamic prophet Muhammad.",
@@ -119,7 +119,7 @@
           "url": "https://en.wikipedia.org/wiki/Hussein_of_Jordan"
         }
       ],
-      "summary": "Hussein bin Talal was King of Jordan from 1952 until his death in 1999. A member of the Hashemite dynasty, he is regarded as a 40th-generation descendant of the Islamic prophet Muhammad.",
+      "summary": "Hussein was King of Jordan from 1952 until his death in 1999. A member of the Hashemite dynasty, he is regarded as a 40th-generation descendant of the Islamic prophet Muhammad.",
       "wikidataId": "Q146906"
     },
     {
@@ -1026,6 +1026,7 @@
           "categories": [
             "local_leader"
           ],
+          "countryCode": "ISR",
           "endDate": null,
           "id": "husayn-al-khalidi-p4",
           "ministry": null,
@@ -1184,10 +1185,21 @@
         },
         {
           "categories": [
+            "legislator"
+          ],
+          "endDate": "1970-01-01",
+          "id": "kassim-al-rimawi-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1967-01-01",
+          "title": "Speaker of the House of Representatives of Jordan"
+        },
+        {
+          "categories": [
             "minister"
           ],
           "endDate": "1963-03-07",
-          "id": "kassim-al-rimawi-p2",
+          "id": "kassim-al-rimawi-p3",
           "ministry": "Ministry of Agriculture of Jordan",
           "portfolio": "agriculture",
           "startDate": "1962-01-28",
@@ -1198,7 +1210,7 @@
             "legislator"
           ],
           "endDate": null,
-          "id": "kassim-al-rimawi-p3",
+          "id": "kassim-al-rimawi-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -1470,64 +1482,6 @@
       ],
       "summary": "Samir Zaid al-Rifai (Arabic: سمير زيد الرفاعي) (born 1 July 1966) is a Jordanian politician who was the 38th Prime Minister of Jordan from 14 December 2009 to 9 February 2011, Vice President of the Senate of the Hashemite Kingdom of Jordan from 2015 till present. Prior to that, he was the Chairman of the Senate Foreign Relations Committee between 2013 and 2015.",
       "wikidataId": "Q467852"
-    },
-    {
-      "aliases": [
-        "Taher Nashat Masri"
-      ],
-      "countryCode": "JOR",
-      "fullName": "Taher Masri",
-      "id": "taher-masri",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Taher_al-Masri_portrait.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "head_of_government"
-          ],
-          "endDate": "1991-11-21",
-          "id": "taher-masri-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1991-06-19",
-          "title": "Prime Minister of Jordan"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1985-04-04",
-          "id": "taher-masri-p2",
-          "ministry": "Ministry of Foreign Affairs of Jordan",
-          "portfolio": "foreign_affairs",
-          "startDate": "1984-01-10",
-          "title": "Minister of Foreign Affairs of Jordan"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "taher-masri-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the House of Representatives of Jordan",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q2067182"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Taher_Masri"
-        }
-      ],
-      "summary": "Taher Nashat al-Masri is a Jordanian politician who served as the 28th Prime Minister of Jordan from 19 June 1991 to 21 November 1991. He opposed the invasion of Iraq but reportedly wanted the Americans to stay in Iraq and keep it \"out of the hands of the fundamentalists\".",
-      "wikidataId": "Q2067182"
     },
     {
       "aliases": [],
@@ -1831,6 +1785,7 @@
           "categories": [
             "deputy_leader"
           ],
+          "countryCode": "IRQ",
           "endDate": "1958-07-14",
           "id": "ibrahim-hashem-pasha-p1",
           "ministry": null,
@@ -2055,7 +2010,7 @@
           "url": "https://en.wikipedia.org/wiki/Marwan_Muasher"
         }
       ],
-      "summary": "Marwan al-Muasher (Arabic: مروان المعشر) (born 1956) is a former Jordanian diplomat and politician who was Jordan's foreign minister from 2002 to 2004 and its deputy prime minister during 2004 and 2005. He currently serves as vice president for studies at the Carnegie Endowment for International Peace, where he oversees research on the Middle East.",
+      "summary": "Marwan al-Muasher Dababneh (Arabic: مروان المعشر الدبابنه) (born 1956) is a former Jordanian diplomat and politician who was Jordan's foreign minister from 2002 to 2004 and its deputy prime minister during 2004 and 2005. He currently serves as vice president for studies at the Carnegie Endowment for International Peace, where he oversees research on the Middle East.",
       "wikidataId": "Q6778558"
     },
     {
@@ -2369,62 +2324,6 @@
     {
       "aliases": [],
       "countryCode": "JOR",
-      "fullName": "Saad Hayel Srour",
-      "id": "saad-hayel-srour",
-      "party": null,
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "deputy_leader"
-          ],
-          "endDate": "2011-10-17",
-          "id": "saad-hayel-srour-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2011-02-09",
-          "title": "Deputy Prime Minister of Jordan"
-        },
-        {
-          "categories": [
-            "deputy_leader"
-          ],
-          "endDate": "2011-02-01",
-          "id": "saad-hayel-srour-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2010-11-24",
-          "title": "Deputy Prime Minister of Jordan"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "saad-hayel-srour-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the House of Representatives of Jordan",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q12215978"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Saad_Hayel_Srour"
-        }
-      ],
-      "summary": "Saad Hayel Srour (born 1947) is a Jordanian politician. After entering the House of Representatives during the 11th Parliament he held stints as Minister of Water and Irrigation and later Housing and Works during the early 1990s.",
-      "wikidataId": "Q12215978"
-    },
-    {
-      "aliases": [],
-      "countryCode": "JOR",
       "fullName": "Samir al-Rifai",
       "id": "samir-al-rifai",
       "party": null,
@@ -2477,35 +2376,6 @@
       ],
       "summary": "Samir al-Rifai was a Jordanian politician and statesman who served several terms as the 8th Prime Minister of Jordan. Al-Rifai served under Kings Abdullah I, Talal and Hussein: Minister of Finance from 1943 to 1944 Minister of Justice from 1943 to 1944 Prime Minister of the Emirate of Transjordan from 15 October 1944 to 19 May 1945 Prime Minister of the Emirate of Transjordan from 19 May 1945 to 25 May 1946 Prime Minister of the Hashemite Kingdom of Jordan from 4 December 1950 to 25 July 1951 Prime Minister of the Hashemite Kingdom of Jordan from 8 January 1956 to 22 May 1956 Prime Minister of the Hashemite Kingdom of Jordan from 18 May 1958 to 6 May 1959 Prime Minister of the Hashemite Kingdom of Jordan from 27 March 1963 to 21 April 1963 President of the Senate of Jordan from 10 July 1963 to 1 November 1965 He was the father of Prime Minister Zaid al-Rifai and the grandfather of Prime Minister Samir Rifai, and the elder brother of Prime Minister Abdelmunim Rifai.",
       "wikidataId": "Q454863"
-    },
-    {
-      "aliases": [],
-      "countryCode": "JOR",
-      "fullName": "Suleiman Arar",
-      "id": "suleiman-arar",
-      "party": null,
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "deputy_leader"
-          ],
-          "endDate": "1985-04-04",
-          "id": "suleiman-arar-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1984-01-10",
-          "title": "Deputy Prime Minister of Jordan"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q63384557"
-        }
-      ],
-      "summary": "Jordanian politician.",
-      "wikidataId": "Q63384557"
     },
     {
       "aliases": [
@@ -2737,10 +2607,21 @@
         },
         {
           "categories": [
+            "legislator"
+          ],
+          "endDate": "2009-11-24",
+          "id": "abdul-hadi-majali-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1998-01-01",
+          "title": "Speaker of the House of Representatives of Jordan"
+        },
+        {
+          "categories": [
             "minister"
           ],
           "endDate": "1997-03-16",
-          "id": "abdul-hadi-majali-p2",
+          "id": "abdul-hadi-majali-p3",
           "ministry": "Ministry of Public Works and Housing of Jordan",
           "portfolio": "social_affairs",
           "startDate": "1996-05-02",
@@ -2874,6 +2755,47 @@
       ],
       "summary": "Abdul Salam Kanaan (19 May 1931 – 8 February 2014) was a Jordanian politician. He held several ministerial posts during the 1980s.",
       "wikidataId": "Q16019724"
+    },
+    {
+      "aliases": [],
+      "countryCode": "JOR",
+      "fullName": "Abdullah al-Akayleh",
+      "id": "q12223396",
+      "party": "Islamic Action Front",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1991-06-19",
+          "id": "q12223396-p1",
+          "ministry": "Ministry of Education of Jordan",
+          "portfolio": "education",
+          "startDate": "1991-01-02",
+          "title": "Minister of Education of Jordan"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "q12223396-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the House of Representatives of Jordan",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q12223396"
+        }
+      ],
+      "summary": "Jordanian politician (1945–).",
+      "wikidataId": "Q12223396"
     },
     {
       "aliases": [
@@ -3290,63 +3212,6 @@
       ],
       "summary": "Ahmed Al Khattab (Arabic: أحمد آل خطاب) (1942 – 9 May 2021) was a Jordanian politician.",
       "wikidataId": "Q99670168"
-    },
-    {
-      "aliases": [
-        "Akef Mithqal Al-Fayez"
-      ],
-      "countryCode": "JOR",
-      "fullName": "Akef Al-Fayez",
-      "id": "akef-al-fayez",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Emperor_Haile_Selassie_and_Akef_Mithqal_Al-Fayez.png?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1963-04-21",
-          "id": "akef-al-fayez-p1",
-          "ministry": "Ministry of Public Works and Housing of Jordan",
-          "portfolio": "social_affairs",
-          "startDate": "1963-03-27",
-          "title": "Minister of Public Works and Housing of Jordan"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1960-08-28",
-          "id": "akef-al-fayez-p2",
-          "ministry": "Ministry of Agriculture of Jordan",
-          "portfolio": "agriculture",
-          "startDate": "1959-05-06",
-          "title": "Minister of Agriculture of Jordan"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1959-05-05",
-          "id": "akef-al-fayez-p3",
-          "ministry": "Ministry of Agriculture of Jordan",
-          "portfolio": "agriculture",
-          "startDate": "1957-04-24",
-          "title": "Minister of Agriculture of Jordan"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q100598164"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Akef_Al-Fayez"
-        }
-      ],
-      "summary": "Akef Mithqal Al-Fayez was a Jordanian politician born in Amman, Jordan. He held several ministerial positions and became speaker of the Jordanian Parliament for several sessions and a member of the Jordanian Senate.",
-      "wikidataId": "Q100598164"
     },
     {
       "aliases": [],
@@ -5080,6 +4945,17 @@
           "portfolio": "energy",
           "startDate": "2016-06-01",
           "title": "Minister of Energy and Mineral Resources"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1984-01-10",
+          "id": "hassan-ibrahim-p3",
+          "ministry": "Ministry of Occupied Territories Affairs",
+          "portfolio": null,
+          "startDate": "1980-08-28",
+          "title": "Minister of Occupied Territories Affairs"
         }
       ],
       "sources": [
@@ -6322,7 +6198,7 @@
       "fullName": "Makram Mustafa Queisi",
       "id": "makram-mustafa-queisi",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/H.E._Mr._Makram_QUEISI.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/His_Excellency_Makram_Queisi.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -6359,6 +6235,53 @@
       ],
       "summary": "Makram Mustafa Queisi (born March 31, 1970 in Amman) is a Jordanian diplomat and politician, who is a former minister of youth of the Hashemite Kingdom of Jordan. He previously served as Jordan's ambassador to France, Portugal, the Holy See and the Permanent Delegation to UNESCO. Prior to his confirmation by King Abdullah II bin Al-Hussein as head of mission in Paris in 2013, he was serving as the Jordanian ambassador to the Republic of Austria from 2007 to 2012.",
       "wikidataId": "Q28076365"
+    },
+    {
+      "aliases": [
+        "Marwan Akram Dudin"
+      ],
+      "countryCode": "JOR",
+      "fullName": "Marwan Dudin",
+      "id": "marwan-dudin",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1988-08-06",
+          "id": "marwan-dudin-p1",
+          "ministry": "Ministry of Occupied Territories Affairs",
+          "portfolio": null,
+          "startDate": "1986-04-27",
+          "title": "Minister of Occupied Territories Affairs"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "marwan-dudin-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Senator of Jordan",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q24039855"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Marwan_Dudin"
+        }
+      ],
+      "summary": "Marwan Akram Dudin was a Jordanian politician and civil servant. He held high level positions at Jordan's national airline and the Hashemite Broadcasting Service before he held several ministerial posts in the 1970s and 1980s.",
+      "wikidataId": "Q24039855"
     },
     {
       "aliases": [],
@@ -8815,6 +8738,35 @@
       "wikidataId": "Q6801061"
     },
     {
+      "aliases": [],
+      "countryCode": "JOR",
+      "fullName": "Ṭāhir Kanʻān",
+      "id": "tahir-kan-an",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1986-04-27",
+          "id": "tahir-kan-an-p1",
+          "ministry": "Ministry of Occupied Territories Affairs",
+          "portfolio": null,
+          "startDate": "1985-04-04",
+          "title": "Minister of Occupied Territories Affairs"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q124449250"
+        }
+      ],
+      "summary": "Jordanian politician.",
+      "wikidataId": "Q124449250"
+    },
+    {
       "aliases": [
         "Tareq Mohammad Hammouri",
         "Tariq Hammouri",
@@ -9945,6 +9897,35 @@
     {
       "aliases": [],
       "countryCode": "JOR",
+      "fullName": "حسن أنيس قاسم إبراهيم",
+      "id": "q136223131",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1984-01-10",
+          "id": "q136223131-p1",
+          "ministry": "Ministry of Occupied Territories Affairs",
+          "portfolio": null,
+          "startDate": "1980-08-28",
+          "title": "Minister of Occupied Territories Affairs"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q136223131"
+        }
+      ],
+      "summary": "",
+      "wikidataId": "Q136223131"
+    },
+    {
+      "aliases": [],
+      "countryCode": "JOR",
       "fullName": "حسني أبو غيدا",
       "id": "q121010310",
       "party": null,
@@ -10181,6 +10162,37 @@
       ],
       "summary": "",
       "wikidataId": "Q54875253"
+    },
+    {
+      "aliases": [
+        "\"شوكت \"محمد اسماعيل\" حمدي محمود\"@ar"
+      ],
+      "countryCode": "JOR",
+      "fullName": "شوكت \"محمد اسماعيل\" حمدي محمود",
+      "id": "ar",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1985-04-04",
+          "id": "ar-p1",
+          "ministry": "Ministry of Occupied Territories Affairs",
+          "portfolio": null,
+          "startDate": "1984-01-10",
+          "title": "Minister of Occupied Territories Affairs"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q136223127"
+        }
+      ],
+      "summary": "",
+      "wikidataId": "Q136223127"
     },
     {
       "aliases": [],
@@ -10606,10 +10618,21 @@
         },
         {
           "categories": [
+            "legislator"
+          ],
+          "endDate": "1951-01-01",
+          "id": "q109298395-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1950-01-01",
+          "title": "Speaker of the House of Representatives of Jordan"
+        },
+        {
+          "categories": [
             "minister"
           ],
           "endDate": "1947-12-27",
-          "id": "q109298395-p3",
+          "id": "q109298395-p4",
           "ministry": "Ministry of Agriculture of Jordan",
           "portfolio": "agriculture",
           "startDate": "1947-02-04",
@@ -10971,35 +10994,6 @@
     {
       "aliases": [],
       "countryCode": "JOR",
-      "fullName": "مصطفى خليفة العواملة",
-      "id": "q85875333",
-      "party": null,
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1956-05-20",
-          "id": "q85875333-p1",
-          "ministry": "Ministry of Health",
-          "portfolio": "health",
-          "startDate": "1956-01-09",
-          "title": "Minister of Health"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q85875333"
-        }
-      ],
-      "summary": "Jordanian physician.",
-      "wikidataId": "Q85875333"
-    },
-    {
-      "aliases": [],
-      "countryCode": "JOR",
       "fullName": "مها الخطيب",
       "id": "q54861836",
       "party": null,
@@ -11212,7 +11206,7 @@
           "url": "https://www.wikidata.org/wiki/Q135656524"
         }
       ],
-      "summary": "Civil engineer, Jordan.",
+      "summary": "",
       "wikidataId": "Q135656524"
     },
     {
@@ -11804,7 +11798,9 @@
       "wikidataId": null
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Kamal Barham"
+      ],
       "countryCode": "JOR",
       "fullName": "Kamal Nasser Barham",
       "id": "kamal-nasser-barham",
@@ -11829,7 +11825,7 @@
           "url": "https://www.wikidata.org/wiki/Q99654440"
         }
       ],
-      "summary": "Jordanian politician.",
+      "summary": "Jordanian politician (1944–).",
       "wikidataId": "Q99654440"
     },
     {
@@ -12320,10 +12316,21 @@
         },
         {
           "categories": [
+            "legislator"
+          ],
+          "endDate": "1956-01-01",
+          "id": "q98381985-p6",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1954-01-01",
+          "title": "Speaker of the House of Representatives of Jordan"
+        },
+        {
+          "categories": [
             "minister"
           ],
           "endDate": "1953-05-05",
-          "id": "q98381985-p6",
+          "id": "q98381985-p7",
           "ministry": "Ministry of Agriculture of Jordan",
           "portfolio": "agriculture",
           "startDate": "1952-09-07",
@@ -12334,7 +12341,7 @@
             "minister"
           ],
           "endDate": "1952-09-27",
-          "id": "q98381985-p7",
+          "id": "q98381985-p8",
           "ministry": "Ministry of Agriculture of Jordan",
           "portfolio": "agriculture",
           "startDate": "1951-09-08",
@@ -12770,6 +12777,85 @@
     },
     {
       "aliases": [
+        "Akef Mithqal Al-Fayez"
+      ],
+      "countryCode": "JOR",
+      "fullName": "Akef Al-Fayez",
+      "id": "akef-al-fayez",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Emperor_Haile_Selassie_and_Akef_Mithqal_Al-Fayez.png?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1988-01-01",
+          "id": "akef-al-fayez-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1984-01-01",
+          "title": "Speaker of the House of Representatives of Jordan"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1966-01-01",
+          "id": "akef-al-fayez-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1963-01-01",
+          "title": "Speaker of the House of Representatives of Jordan"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1963-04-21",
+          "id": "akef-al-fayez-p3",
+          "ministry": "Ministry of Public Works and Housing of Jordan",
+          "portfolio": "social_affairs",
+          "startDate": "1963-03-27",
+          "title": "Minister of Public Works and Housing of Jordan"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1960-08-28",
+          "id": "akef-al-fayez-p4",
+          "ministry": "Ministry of Agriculture of Jordan",
+          "portfolio": "agriculture",
+          "startDate": "1959-05-06",
+          "title": "Minister of Agriculture of Jordan"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1959-05-05",
+          "id": "akef-al-fayez-p5",
+          "ministry": "Ministry of Agriculture of Jordan",
+          "portfolio": "agriculture",
+          "startDate": "1957-04-24",
+          "title": "Minister of Agriculture of Jordan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q100598164"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Akef_Al-Fayez"
+        }
+      ],
+      "summary": "Akef Mithqal Al-Fayez was a Jordanian politician born in Amman, Jordan. He held several ministerial positions and became speaker of the Jordanian Parliament for several sessions and a member of the Jordanian Senate.",
+      "wikidataId": "Q100598164"
+    },
+    {
+      "aliases": [
         "Alia Hatoug-Bouran"
       ],
       "countryCode": "JOR",
@@ -12933,10 +13019,21 @@
         },
         {
           "categories": [
+            "legislator"
+          ],
+          "endDate": "2011-01-01",
+          "id": "faisal-al-fayez-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2010-01-01",
+          "title": "Speaker of the House of Representatives of Jordan"
+        },
+        {
+          "categories": [
             "head_of_government"
           ],
           "endDate": "2005-04-06",
-          "id": "faisal-al-fayez-p2",
+          "id": "faisal-al-fayez-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2003-10-25",
@@ -12947,7 +13044,7 @@
             "legislator"
           ],
           "endDate": null,
-          "id": "faisal-al-fayez-p3",
+          "id": "faisal-al-fayez-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2015-10-25",
@@ -13432,6 +13529,95 @@
     {
       "aliases": [],
       "countryCode": "JOR",
+      "fullName": "Saad Hayel Srour",
+      "id": "saad-hayel-srour",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2013-11-03",
+          "id": "saad-hayel-srour-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2013-02-10",
+          "title": "Speaker of the House of Representatives of Jordan"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2011-10-17",
+          "id": "saad-hayel-srour-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2011-02-09",
+          "title": "Deputy Prime Minister of Jordan"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2011-02-01",
+          "id": "saad-hayel-srour-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2010-11-24",
+          "title": "Deputy Prime Minister of Jordan"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2007-01-01",
+          "id": "saad-hayel-srour-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2003-07-16",
+          "title": "Speaker of the House of Representatives of Jordan"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1998-01-01",
+          "id": "saad-hayel-srour-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1995-01-01",
+          "title": "Speaker of the House of Representatives of Jordan"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "saad-hayel-srour-p6",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the House of Representatives of Jordan",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q12215978"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Saad_Hayel_Srour"
+        }
+      ],
+      "summary": "Saad Hayel Srour (born 1947) is a Jordanian politician. After entering the House of Representatives during the 11th Parliament he held stints as Minister of Water and Irrigation and later Housing and Works during the early 1990s.",
+      "wikidataId": "Q12215978"
+    },
+    {
+      "aliases": [],
+      "countryCode": "JOR",
       "fullName": "Saleh Rusheidat",
       "id": "saleh-rusheidat",
       "party": null,
@@ -13560,6 +13746,115 @@
       ],
       "summary": "Sharari al-Shakhanbeh was a Jordanian politician. An independent, he served as Minister of Agriculture from 2004 to 2005 and was a Senator from 2020 to 2022.",
       "wikidataId": "Q110953724"
+    },
+    {
+      "aliases": [],
+      "countryCode": "JOR",
+      "fullName": "Suleiman Arar",
+      "id": "suleiman-arar",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1990-01-01",
+          "id": "suleiman-arar-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1989-01-01",
+          "title": "Speaker of the House of Representatives of Jordan"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "1985-04-04",
+          "id": "suleiman-arar-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1984-01-10",
+          "title": "Deputy Prime Minister of Jordan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q63384557"
+        }
+      ],
+      "summary": "Jordanian politician.",
+      "wikidataId": "Q63384557"
+    },
+    {
+      "aliases": [
+        "Taher Nashat Masri"
+      ],
+      "countryCode": "JOR",
+      "fullName": "Taher Masri",
+      "id": "taher-masri",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Taher_al-Masri_portrait.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1995-01-01",
+          "id": "taher-masri-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1993-01-01",
+          "title": "Speaker of the House of Representatives of Jordan"
+        },
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "1991-11-21",
+          "id": "taher-masri-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1991-06-19",
+          "title": "Prime Minister of Jordan"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1985-04-04",
+          "id": "taher-masri-p3",
+          "ministry": "Ministry of Foreign Affairs of Jordan",
+          "portfolio": "foreign_affairs",
+          "startDate": "1984-01-10",
+          "title": "Minister of Foreign Affairs of Jordan"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "taher-masri-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the House of Representatives of Jordan",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q2067182"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Taher_Masri"
+        }
+      ],
+      "summary": "Taher Nashat al-Masri is a Jordanian politician who served as the 28th Prime Minister of Jordan from 19 June 1991 to 21 November 1991. He opposed the invasion of Iraq but reportedly wanted the Americans to stay in Iraq and keep it \"out of the hands of the fundamentalists\".",
+      "wikidataId": "Q2067182"
     },
     {
       "aliases": [
@@ -13699,6 +13994,46 @@
       ],
       "summary": "",
       "wikidataId": "Q97273186"
+    },
+    {
+      "aliases": [],
+      "countryCode": "JOR",
+      "fullName": "مصطفى خليفة العواملة",
+      "id": "q85875333",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1962-01-01",
+          "id": "q85875333-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1957-01-01",
+          "title": "Speaker of the House of Representatives of Jordan"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1956-05-20",
+          "id": "q85875333-p2",
+          "ministry": "Ministry of Health",
+          "portfolio": "health",
+          "startDate": "1956-01-09",
+          "title": "Minister of Health"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q85875333"
+        }
+      ],
+      "summary": "Jordanian physician.",
+      "wikidataId": "Q85875333"
     },
     {
       "aliases": [],
@@ -14289,8 +14624,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -15163,8 +15498,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -15283,8 +15618,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -15374,8 +15709,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -15867,8 +16202,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -16232,8 +16567,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -16410,8 +16745,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -16615,8 +16950,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -16826,8 +17161,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -17594,8 +17929,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -18355,8 +18690,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -18901,8 +19236,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -19079,8 +19414,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -19503,8 +19838,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -19809,8 +20144,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -19867,8 +20202,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -19930,8 +20265,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -20179,8 +20514,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -20270,8 +20605,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -20450,8 +20785,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -20876,8 +21211,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -21054,8 +21389,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -21203,8 +21538,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -21543,8 +21878,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -21642,8 +21977,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -21700,8 +22035,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -21949,8 +22284,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -22069,8 +22404,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -22496,8 +22831,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -22717,8 +23052,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -22969,8 +23304,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -23187,8 +23522,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -23605,8 +23940,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -23893,8 +24228,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -24283,8 +24618,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -24403,8 +24738,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -24585,8 +24920,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -25333,8 +25668,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -25842,8 +26177,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -25993,8 +26328,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -26023,8 +26358,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -26426,8 +26761,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -26603,8 +26938,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -26785,8 +27120,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -27401,8 +27736,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -28132,8 +28467,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -28484,8 +28819,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -28602,8 +28937,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -28671,8 +29006,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -29367,8 +29702,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -29723,8 +30058,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -29850,8 +30185,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -30653,8 +30988,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -30683,8 +31018,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -31042,8 +31377,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -31414,8 +31749,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -31534,8 +31869,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -31749,8 +32084,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -32469,8 +32804,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -32818,8 +33153,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -32930,8 +33265,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -33042,8 +33377,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -33974,8 +34309,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -34088,8 +34423,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -34923,8 +35258,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -35431,8 +35766,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -35796,8 +36131,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -36249,8 +36584,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -36648,8 +36983,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -37025,8 +37360,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -37083,8 +37418,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -40823,8 +41158,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -41621,8 +41956,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -41989,8 +42324,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -42520,8 +42855,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",

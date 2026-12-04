@@ -131,7 +131,7 @@
           "url": "https://en.wikipedia.org/wiki/Ariel_Henry"
         }
       ],
-      "summary": "Ariel Henry is a Haitian neurosurgeon and politician who served as acting prime minister of Haiti after the assassination of Jovenel Moïse in 2021. During the period when the position of President of Haiti was vacant, executive authority was exercised by the Council of Ministers, which Henry presided over as acting prime minister.",
+      "summary": "Ariel Henry is a Haitian neurosurgeon and politician who served as the acting prime minister of Haiti after the assassination of Jovenel Moïse in 2021 until his resignation in 2024. During the period when the position of President of Haiti was vacant, executive authority was exercised by the Council of Ministers, which Henry presided over as acting prime minister.",
       "wikidataId": "Q107451258"
     },
     {
@@ -655,7 +655,7 @@
       "fullName": "Jocelerme Privert",
       "id": "jocelerme-privert",
       "party": "Patriotic Unity",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Privert_joceleme_1.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jocelerme_Privert_Cine_Triomphe_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -1013,7 +1013,7 @@
           "url": "https://en.wikipedia.org/wiki/Paul_Magloire"
         }
       ],
-      "summary": "Paul Eugène Magloire, nicknamed Kanson Fè (Iron Pants), was the Haitian president from 1950 to 1956.",
+      "summary": "Paul Eugène Magloire, nicknamed Kanson Fè (Iron Pants, pronounced [kãsɔ̃ fɛ]), was the Haitian president from 1950 to 1956.",
       "wikidataId": "Q707178"
     },
     {
@@ -1749,7 +1749,7 @@
       "fullName": "Marc Bazin",
       "id": "marc-bazin",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Prime_minister_haitian_Marc_Bazin.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -2597,7 +2597,7 @@
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/haiti/"
         }
       ],
-      "summary": "",
+      "summary": "Haitian politician.",
       "wikidataId": "Q139893907"
     },
     {
@@ -3250,6 +3250,39 @@
     {
       "aliases": [],
       "countryCode": "HTI",
+      "fullName": "Jean-Claude Bajeux",
+      "id": "jean-claude-bajeux",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1996-01-01",
+          "id": "jean-claude-bajeux-p1",
+          "ministry": "Ministry of Culture and Communication",
+          "portfolio": "culture",
+          "startDate": "1994-01-01",
+          "title": "Minister of Culture and Communication"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q6169086"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jean-Claude_Bajeux"
+        }
+      ],
+      "summary": "Jean-Claude Bajeux (17 September 1931 – 5 August 2011) was a Haitian political activist and professor of Caribbean literature. For many years he was director of the Ecumenical Center for Human Rights based in Haiti's capital, Port-au-Prince, and a leader of the National Congress of Democratic Movements, a moderate socialist political party also known as KONAKOM. He was Minister of Culture during Jean-Bertrand Aristide's first term as President of Haiti.",
+      "wikidataId": "Q6169086"
+    },
+    {
+      "aliases": [],
+      "countryCode": "HTI",
       "fullName": "Jean-Michel Lapin",
       "id": "jean-michel-lapin",
       "party": null,
@@ -3405,37 +3438,8 @@
           "url": "https://en.wikipedia.org/wiki/Jean-Victor_Harvel_Jean-Baptiste"
         }
       ],
-      "summary": "Jean-Victor Harvel Jean-Baptiste (French pronunciation: [ʒɑ̃ viktɔʁ aʁvɛl ʒɑ̃ batist]) is Haiti's minister of foreign affairs and religious affairs. In January 2025, he warned during a United Nations Security Council meeting that \"the very survival of the state\" of Haiti was at risk in the face of gang violence.",
+      "summary": "Jean-Victor Harvel Jean-Baptiste (French pronunciation: [ʒɑ̃ viktɔʁ aʁvɛl ʒɑ̃ batist]) is a Haitian politician. He was Haiti's minister of foreign affairs and religious affairs until he was succeeded by Raina Forbin in March 2026.",
       "wikidataId": "Q131337670"
-    },
-    {
-      "aliases": [],
-      "countryCode": "HTI",
-      "fullName": "Jimmy Albert",
-      "id": "jimmy-albert",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jimmy_photo.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2018-09-01",
-          "id": "jimmy-albert-p1",
-          "ministry": "Ministry of Youth, Sports and Civic Action",
-          "portfolio": "youth",
-          "startDate": "2015-01-01",
-          "title": "Minister of Youth, Sports and Civic Action"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q139624164"
-        }
-      ],
-      "summary": "Haitian politician.",
-      "wikidataId": "Q139624164"
     },
     {
       "aliases": [],
@@ -3588,7 +3592,7 @@
       "fullName": "Kathia Verdier",
       "id": "kathia-verdier",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kathia_verdier_ministre.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kathia_verdier.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -3612,7 +3616,7 @@
           "url": "https://en.wikipedia.org/wiki/Kathia_Verdier"
         }
       ],
-      "summary": "Kathia Verdier is a Haitian politician, Minister of Haitians Living Abroad since 2024.",
+      "summary": "Kathia Verdier (born 20 March 1994) is a Haitian politician, Minister of Haitians Living Abroad since 2024.",
       "wikidataId": "Q132550147"
     },
     {
@@ -4702,7 +4706,7 @@
           "url": "https://www.wikidata.org/wiki/Q111622221"
         }
       ],
-      "summary": "",
+      "summary": "Haitian politician.",
       "wikidataId": "Q111622221"
     },
     {
@@ -5106,7 +5110,7 @@
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/haiti/"
         }
       ],
-      "summary": "",
+      "summary": "Haitian politician.",
       "wikidataId": "Q139407904"
     },
     {
@@ -6040,8 +6044,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",

@@ -104,7 +104,7 @@
           "categories": [
             "head_of_state"
           ],
-          "endDate": null,
+          "endDate": "2026-11-19",
           "id": "khurelsukh-ukhnaa-p1",
           "ministry": null,
           "portfolio": null,
@@ -167,7 +167,7 @@
           "url": "https://en.wikipedia.org/wiki/Ukhnaagiin_Kh%C3%BCrels%C3%BCkh"
         }
       ],
-      "summary": "Ukhnaagiin Khürelsükh (born 14 June 1968) is a Mongolian politician who assumed office as the country's sixth president in 2021. He previously served as the 30th and 31st prime minister from 2017 to 2021 and was elected to the Parliament of Mongolia four times – in 2000, 2004, 2012, and 2020.",
+      "summary": "Ukhnaagiin Khürelsükh (born 14 June 1968) is a Mongolian politician who served as President of Mongolia from 2021 to 2026. He previously served as Prime Minister of Mongolia from 2017 to 2021 and was elected to the Parliament of Mongolia four times – in 2000, 2004, 2012, and 2020.",
       "wikidataId": "Q27058418"
     },
     {
@@ -284,7 +284,7 @@
           "url": "https://en.wikipedia.org/wiki/Natsagiin_Bagabandi"
         }
       ],
-      "summary": "Natsagiin Bagabandi is a Mongolian politician who served as the President of Mongolia from 1997 to 2005. He won the 1997 presidential election and subsequently the 2001 presidential election, serving a total of two terms.",
+      "summary": "Natsagiin Bagabandi is a Mongolian politician who served as the second President of Mongolia from 1997 to 2005. He became the first Mongolian president to serve two consecutive terms, being elected first in 1997 and again in 2001.",
       "wikidataId": "Q334679"
     },
     {
@@ -293,7 +293,7 @@
       "fullName": "Nyamyn Jagvaral",
       "id": "nyamyn-jagvaral",
       "party": "Mongolian People's Party",
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nyamyn_Jagvaral.png?width=160",
       "positions": [
         {
           "categories": [
@@ -713,40 +713,6 @@
     {
       "aliases": [],
       "countryCode": "MNG",
-      "fullName": "Jambyn Batmönkh",
-      "id": "jambyn-batmonkh",
-      "party": "Mongolian People's Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jambyn_Batm%C3%B6nkh.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "head_of_government"
-          ],
-          "endDate": null,
-          "id": "jambyn-batmonkh-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Prime Minister of Mongolia",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q558706"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Jambyn_Batm%C3%B6nkh"
-        }
-      ],
-      "summary": "Jambyn Batmönkh was a Mongolian communist political leader and economics professor. He was the leader of Mongolian People's Republic from 1984 until its transition into democracy in 1990.",
-      "wikidataId": "Q558706"
-    },
-    {
-      "aliases": [],
-      "countryCode": "MNG",
       "fullName": "Janlavyn Narantsatsralt",
       "id": "janlavyn-narantsatsralt",
       "party": "Democratic Party",
@@ -1134,7 +1100,7 @@
           "url": "https://en.wikipedia.org/wiki/S%C3%BCkhbaataryn_Batbold"
         }
       ],
-      "summary": "Sükhbaataryn Batbold (Mongolian: Сүхбаатарын Батболд, born June 24, 1963) is a prominent Mongolian political figure and leader, who was the 26th Prime Minister of Mongolia from 2009 to 2012, as well as Chairman of the Mongolian People's Party. He was previously Minister of Foreign Affairs in the government of his predecessor, Sanjaagiin Bayar.",
+      "summary": "Sükhbaataryn Batbold is a Mongolian political figure and leader, who was the 26th Prime Minister of Mongolia from 2009 to 2012, as well as Chairman of the Mongolian People's Party. He was previously Minister of Foreign Affairs in the government of his predecessor, Sanjaagiin Bayar.",
       "wikidataId": "Q372202"
     },
     {
@@ -3117,7 +3083,7 @@
           "url": "https://en.wikipedia.org/wiki/Peljidiin_Genden"
         }
       ],
-      "summary": "Peljidiin Genden was a Mongolian politician and statesman who served as the first president of Mongolia from 1924 to 1927, and the ninth prime minister of the country from 1932 to 1936. As one of three MPRP secretaries, Genden was responsible for the swift compulsory implementation of socialist economic policies in the early 1930s.",
+      "summary": "Peljidiin Genden was a Mongolian politician and statesman who served as the first president (as chairman of the presidium) of Mongolia from 1924 to 1927, and the ninth prime minister of the country from 1932 to 1936. As one of the three MPRP secretaries, Genden was responsible for the swift compulsory implementation of socialist economic policies in the early 1930s.",
       "wikidataId": "Q558640"
     },
     {
@@ -3288,10 +3254,10 @@
     },
     {
       "aliases": [
-        "Q25390490"
+        "Shukheriin Altangerel"
       ],
       "countryCode": "MNG",
-      "fullName": "Shukher Altangerel",
+      "fullName": "Shükheriin Altangerel",
       "id": "q25390490",
       "party": null,
       "photoUrl": null,
@@ -3314,7 +3280,7 @@
           "url": "https://www.wikidata.org/wiki/Q25390490"
         }
       ],
-      "summary": "",
+      "summary": "Mongolian diplomat.",
       "wikidataId": "Q25390490"
     },
     {
@@ -3894,6 +3860,50 @@
       "wikidataId": null
     },
     {
+      "aliases": [],
+      "countryCode": "MNG",
+      "fullName": "Jambyn Batmönkh",
+      "id": "jambyn-batmonkh",
+      "party": "Mongolian People's Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jambyn_Batm%C3%B6nkh.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "1990-03-14",
+          "id": "jambyn-batmonkh-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1984-08-23",
+          "title": "General Secretary of the Central Committee of the Mongolian People's Party"
+        },
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "1984-12-12",
+          "id": "jambyn-batmonkh-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1974-06-11",
+          "title": "Prime Minister of Mongolia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q558706"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jambyn_Batm%C3%B6nkh"
+        }
+      ],
+      "summary": "Jambyn Batmönkh was a Mongolian communist political leader and economics professor. He was the leader of Mongolian People's Republic from 1984 until its transition into democracy in 1990.",
+      "wikidataId": "Q558706"
+    },
+    {
       "aliases": [
         "Enkhbold Miyegombo",
         "M.Enkhbold",
@@ -4117,7 +4127,7 @@
       "countryCode": "MNG",
       "fullName": "Byambatsogt Sandag",
       "id": "sandag-byambatsogt",
-      "party": null,
+      "party": "Mongolian People's Party",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Byambatsogt.jpg?width=160",
       "positions": [
         {

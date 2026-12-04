@@ -462,14 +462,14 @@
           "id": "alassane-seidou-p1",
           "ministry": "Ministry of Interior and Public Security",
           "portfolio": "home_affairs",
-          "startDate": "2021-05-24",
+          "startDate": null,
           "title": "Minister of Interior and Public Security"
         },
         {
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2026-05-26",
           "id": "alassane-seidou-p2",
           "ministry": "Ministry of the Interior of Benin",
           "portfolio": "home_affairs",
@@ -525,13 +525,14 @@
     },
     {
       "aliases": [
-        "Antoine Idji Kolawole"
+        "Antoine Idji Kolawole",
+        "Antoine Kolawolé Idji"
       ],
       "countryCode": "BEN",
       "fullName": "Antoine Idji Kolawolé",
       "id": "antoine-idji-kolawole",
       "party": "Alliance for Democracy and Progress",
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Antoine_Idji_Kolawol%C3%A9_%C3%A0_l'installation_officielle_du_S%C3%A9nat_au_B%C3%A9nin_le_30_juillet_2026_%C3%A0_Porto-Novo.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -864,16 +865,20 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q16535504"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Candide_Azzana%C3%AF"
         }
       ],
-      "summary": "Beninese politician.",
+      "summary": "Candide Azzanaï (born June 14, 1959) is a Beninese politician who served as a minister in Thomas Boni Yayi's first and second terms and Patrice Talon's first term. He was implicated in the 2025 Beninese coup attempt against Talon.",
       "wikidataId": "Q16535504"
     },
     {
       "aliases": [],
       "countryCode": "BEN",
       "fullName": "Chabi Mama",
-      "id": "chabi-mama",
+      "id": "chabi-mama-fra",
       "party": "Dahomeyan Progressive Union",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mama_Chabi.jpg?width=160",
       "positions": [
@@ -882,7 +887,7 @@
             "minister"
           ],
           "endDate": "1964-01-01",
-          "id": "chabi-mama-p1",
+          "id": "chabi-mama-fra-p1",
           "ministry": "Ministry of Foreign Affairs",
           "portfolio": "foreign_affairs",
           "startDate": "1963-12-04",
@@ -892,8 +897,9 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "FRA",
           "endDate": "1961-03-16",
-          "id": "chabi-mama-p2",
+          "id": "chabi-mama-fra-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "1959-04-30",
@@ -904,7 +910,7 @@
             "minister"
           ],
           "endDate": "1960-01-01",
-          "id": "chabi-mama-p3",
+          "id": "chabi-mama-fra-p3",
           "ministry": "Ministry of Foreign Affairs",
           "portfolio": "foreign_affairs",
           "startDate": "1959-01-01",
@@ -1152,15 +1158,26 @@
           "id": "eleonore-yayi-ladekan-p1",
           "ministry": "Ministry of Higher Education and Scientific Research",
           "portfolio": "education",
-          "startDate": "2019-01-01",
+          "startDate": null,
           "title": "Minister of Higher Education and Scientific Research"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "eleonore-yayi-ladekan-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-02-08",
+          "title": "Deputy"
         },
         {
           "categories": [
             "minister"
           ],
-          "endDate": null,
-          "id": "eleonore-yayi-ladekan-p2",
+          "endDate": "2026-02-19",
+          "id": "eleonore-yayi-ladekan-p3",
           "ministry": "Ministry of Higher Education and Scientific Research of Benin",
           "portfolio": "education",
           "startDate": "2019-01-01",
@@ -1203,7 +1220,7 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2026-05-26",
           "id": "fortunet-alain-nouatin-p2",
           "ministry": null,
           "portfolio": "defence",
@@ -1298,7 +1315,7 @@
       "aliases": [],
       "countryCode": "BEN",
       "fullName": "Gabriel Lozès",
-      "id": "gabriel-lozes",
+      "id": "gabriel-lozes-fra",
       "party": null,
       "photoUrl": null,
       "positions": [
@@ -1307,7 +1324,7 @@
             "minister"
           ],
           "endDate": "1972-10-26",
-          "id": "gabriel-lozes-p1",
+          "id": "gabriel-lozes-fra-p1",
           "ministry": "Ministry of Infrastructure and Transport",
           "portfolio": "transport",
           "startDate": "1970-05-07",
@@ -1318,7 +1335,7 @@
             "minister"
           ],
           "endDate": "1965-01-01",
-          "id": "gabriel-lozes-p2",
+          "id": "gabriel-lozes-fra-p2",
           "ministry": "Ministry of Foreign Affairs",
           "portfolio": "foreign_affairs",
           "startDate": "1964-01-01",
@@ -1329,7 +1346,7 @@
             "minister"
           ],
           "endDate": "1964-01-01",
-          "id": "gabriel-lozes-p3",
+          "id": "gabriel-lozes-fra-p3",
           "ministry": "Ministry of Health of Benin",
           "portfolio": "health",
           "startDate": "1963-01-01",
@@ -1339,8 +1356,9 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "FRA",
           "endDate": "1961-03-16",
-          "id": "gabriel-lozes-p4",
+          "id": "gabriel-lozes-fra-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "1959-04-30",
@@ -1466,8 +1484,19 @@
           "categories": [
             "legislator"
           ],
-          "endDate": "2026-01-01",
+          "endDate": null,
           "id": "herve-yves-hehomey-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-02-08",
+          "title": "Deputy"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2026-01-01",
+          "id": "herve-yves-hehomey-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2023-01-08",
@@ -1478,7 +1507,7 @@
             "minister"
           ],
           "endDate": "2023-04-17",
-          "id": "herve-yves-hehomey-p3",
+          "id": "herve-yves-hehomey-p4",
           "ministry": "Ministry of Infrastructure and Transport",
           "portfolio": "transport",
           "startDate": "2019-09-05",
@@ -1489,7 +1518,7 @@
             "minister"
           ],
           "endDate": "2017-09-18",
-          "id": "herve-yves-hehomey-p4",
+          "id": "herve-yves-hehomey-p5",
           "ministry": "Ministry of Infrastructure and Transport",
           "portfolio": "transport",
           "startDate": "2016-04-06",
@@ -1544,7 +1573,7 @@
       ],
       "countryCode": "BEN",
       "fullName": "Hubert Maga",
-      "id": "hubert-maga",
+      "id": "hubert-maga-fra",
       "party": "Rassemblement Démocratique du Dahomé",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hubert_Maga_(cropped)_on_September_24th%2C_1961.jpg?width=160",
       "positions": [
@@ -1553,7 +1582,7 @@
             "minister"
           ],
           "endDate": "1972-10-25",
-          "id": "hubert-maga-p1",
+          "id": "hubert-maga-fra-p1",
           "ministry": "Ministry of the Interior of Benin",
           "portfolio": "home_affairs",
           "startDate": "1971-08-03",
@@ -1564,7 +1593,7 @@
             "senior_official"
           ],
           "endDate": "1972-05-07",
-          "id": "hubert-maga-p2",
+          "id": "hubert-maga-fra-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "1970-05-07",
@@ -1575,7 +1604,7 @@
             "senior_official"
           ],
           "endDate": "1963-10-27",
-          "id": "hubert-maga-p3",
+          "id": "hubert-maga-fra-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "1960-08-01",
@@ -1586,7 +1615,7 @@
             "minister"
           ],
           "endDate": "1963-01-01",
-          "id": "hubert-maga-p4",
+          "id": "hubert-maga-fra-p4",
           "ministry": "Ministry of Foreign Affairs",
           "portfolio": "foreign_affairs",
           "startDate": "1963-01-01",
@@ -1597,7 +1626,7 @@
             "head_of_government"
           ],
           "endDate": "1960-12-31",
-          "id": "hubert-maga-p5",
+          "id": "hubert-maga-fra-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "1959-05-22",
@@ -1607,8 +1636,9 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "FRA",
           "endDate": "1959-07-15",
-          "id": "hubert-maga-p6",
+          "id": "hubert-maga-fra-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": "1958-12-09",
@@ -1618,8 +1648,9 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "FRA",
           "endDate": "1958-12-08",
-          "id": "hubert-maga-p7",
+          "id": "hubert-maga-fra-p7",
           "ministry": null,
           "portfolio": null,
           "startDate": "1956-01-02",
@@ -1629,8 +1660,9 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "FRA",
           "endDate": "1955-12-01",
-          "id": "hubert-maga-p8",
+          "id": "hubert-maga-fra-p8",
           "ministry": null,
           "portfolio": null,
           "startDate": "1951-06-17",
@@ -1720,8 +1752,19 @@
           "categories": [
             "legislator"
           ],
-          "endDate": "2026-01-01",
+          "endDate": "2026-10-01",
           "id": "babalola-jean-michel-herve-abimbola-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-01-01",
+          "title": "Deputy"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2026-01-01",
+          "id": "babalola-jean-michel-herve-abimbola-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2023-01-08",
@@ -1856,89 +1899,8 @@
           "url": "https://en.wikipedia.org/wiki/Joseph_Gnonlonfoun"
         }
       ],
-      "summary": "Joseph Houessou Gnonlonfoun (born 1943) is a Beninese politician and diplomat. Gnonlonfoun was born in Porto Novo and was educated locally and abroad.",
+      "summary": "Joseph Houessou Gnonlonfoun (born 1943) is a Beninese politician and diplomat. Gnonlonfoun was born in Porto-Novo and was educated locally and abroad.",
       "wikidataId": "Q6283486"
-    },
-    {
-      "aliases": [
-        "Justin Ahomadegbe-Tometin",
-        "Justin Ahomedegbe-Tomein"
-      ],
-      "countryCode": "BEN",
-      "fullName": "Justin Ahomadégbé-Tomêtin",
-      "id": "justin-ahomadegbe-tometin",
-      "party": "National Rally for Democracy",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ahomadegbe.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1965-11-30",
-          "id": "justin-ahomadegbe-tometin-p1",
-          "ministry": "Ministry of the Interior of Benin",
-          "portfolio": "home_affairs",
-          "startDate": "1965-09-26",
-          "title": "Minister of the Interior of Benin"
-        },
-        {
-          "categories": [
-            "senior_official"
-          ],
-          "endDate": "1965-11-29",
-          "id": "justin-ahomadegbe-tometin-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1965-11-27",
-          "title": "President of Dahomey"
-        },
-        {
-          "categories": [
-            "head_of_government"
-          ],
-          "endDate": "1965-11-29",
-          "id": "justin-ahomadegbe-tometin-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1964-01-25",
-          "title": "Prime Minister of Benin"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1965-09-26",
-          "id": "justin-ahomadegbe-tometin-p4",
-          "ministry": "Ministry of the Interior of Benin",
-          "portfolio": "home_affairs",
-          "startDate": "1964-01-24",
-          "title": "Minister of the Interior of Benin"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "justin-ahomadegbe-tometin-p5",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Senator of the Community",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q438852"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Justin_Ahomad%C3%A9gb%C3%A9-Tom%C3%AAtin"
-        }
-      ],
-      "summary": "Justin Ahomadegbé-Tomêtin (January 16, 1917 – March 8, 2002) was a Beninese politician most active when his country was known as Dahomey. He arose on a political scene where one's power was dictated by what region of Dahomey one lived in.",
-      "wikidataId": "Q438852"
     },
     {
       "aliases": [
@@ -2016,35 +1978,6 @@
       "wikidataId": null
     },
     {
-      "aliases": [],
-      "countryCode": "BEN",
-      "fullName": "Kingnidé Paulin Akponna",
-      "id": "kingnide-paulin-akponna",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kingnid%C3%A9_Paulin_Akponna.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2025-06-26",
-          "id": "kingnide-paulin-akponna-p1",
-          "ministry": "Ministry of Water and Mining of Benin",
-          "portfolio": null,
-          "startDate": "2025-01-06",
-          "title": "Minister of Water and Mining of Benin"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q136531351"
-        }
-      ],
-      "summary": "Beninese accountant and politician.",
-      "wikidataId": "Q136531351"
-    },
-    {
       "aliases": [
         "Yves Kouaro Chabi"
       ],
@@ -2052,7 +1985,7 @@
       "fullName": "Kouaro Yves Chabi",
       "id": "kouaro-yves-chabi",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Image_manquante.png?width=160",
       "positions": [
         {
           "categories": [
@@ -2111,7 +2044,7 @@
           "url": "https://en.wikipedia.org/wiki/Luc_Gnacadja"
         }
       ],
-      "summary": "Luc-Marie Constant Gnacadja or simply Luc Gnacadja is a Beninese politician and architect. He was Executive Secretary of the United Nations Convention to Combat Desertification from 2007 to 2013.",
+      "summary": "Luc-Marie Constant Gnacadja or simply Luc Gnacadja (born 19 October 1958) is a Beninese politician and architect. He was Executive Secretary of the United Nations Convention to Combat Desertification from 2007 to 2013.",
       "wikidataId": "Q362847"
     },
     {
@@ -2348,7 +2281,7 @@
       ],
       "countryCode": "BEN",
       "fullName": "Michel Ahouanmènou",
-      "id": "michel-ahouanmenou",
+      "id": "michel-ahouanmenou-fra",
       "party": null,
       "photoUrl": null,
       "positions": [
@@ -2357,7 +2290,7 @@
             "minister"
           ],
           "endDate": "1972-10-26",
-          "id": "michel-ahouanmenou-p1",
+          "id": "michel-ahouanmenou-fra-p1",
           "ministry": "Ministry of Foreign Affairs",
           "portfolio": "foreign_affairs",
           "startDate": "1971-08-04",
@@ -2367,8 +2300,9 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "FRA",
           "endDate": "1961-03-16",
-          "id": "michel-ahouanmenou-p2",
+          "id": "michel-ahouanmenou-fra-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "1959-04-30",
@@ -2379,7 +2313,7 @@
             "minister"
           ],
           "endDate": null,
-          "id": "michel-ahouanmenou-p3",
+          "id": "michel-ahouanmenou-fra-p3",
           "ministry": "Ministry of Education of Benin",
           "portfolio": "education",
           "startDate": null,
@@ -2397,7 +2331,7 @@
           "url": "https://en.wikipedia.org/wiki/Michel_Ahouanm%C3%A8nou"
         }
       ],
-      "summary": "Michel Ahouanmènou (23 December 1916 – 1979) was a Beninese politician and diplomat, most active when his country was known as Dahomey. Ahouanmènou was born on December 23, 1916, in Porto Novo into an influential family.",
+      "summary": "Michel Ahouanmènou (23 December 1916 – 1979) was a Beninese politician and diplomat, most active when his country was known as Dahomey. Ahouanmènou was born on 23 December 1916, in Porto-Novo into an influential family.",
       "wikidataId": "Q6836259"
     },
     {
@@ -3203,7 +3137,7 @@
       "countryCode": "BEN",
       "fullName": "Tahirou Congacou",
       "id": "tahirou-congacou",
-      "party": null,
+      "party": "Dahomeyan Democratic Party",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tahirou_Congacou_illustration.png?width=160",
       "positions": [
         {
@@ -3505,18 +3439,6 @@
           "portfolio": null,
           "startDate": "2011-05-28",
           "title": "Head of government"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "pascal-koupaki-p4",
-          "ministry": "Ministry of Finance of Chile",
-          "portfolio": "finance",
-          "startDate": null,
-          "title": "Minister of Finance of Chile",
-          "undated": true
         }
       ],
       "sources": [
@@ -3626,7 +3548,7 @@
       ],
       "countryCode": "BEN",
       "fullName": "Émile Derlin Zinsou",
-      "id": "emile-derlin-zinsou",
+      "id": "emile-derlin-zinsou-fra",
       "party": "National Union for Democracy and Progress",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Emile_Zinsou_(cropped).jpg?width=160",
       "positions": [
@@ -3635,7 +3557,7 @@
             "senior_official"
           ],
           "endDate": "1969-12-10",
-          "id": "emile-derlin-zinsou-p1",
+          "id": "emile-derlin-zinsou-fra-p1",
           "ministry": null,
           "portfolio": null,
           "startDate": "1968-07-17",
@@ -3646,7 +3568,7 @@
             "minister"
           ],
           "endDate": "1967-01-01",
-          "id": "emile-derlin-zinsou-p2",
+          "id": "emile-derlin-zinsou-fra-p2",
           "ministry": "Ministry of Foreign Affairs",
           "portfolio": "foreign_affairs",
           "startDate": "1965-01-01",
@@ -3657,7 +3579,7 @@
             "minister"
           ],
           "endDate": "1963-01-01",
-          "id": "emile-derlin-zinsou-p3",
+          "id": "emile-derlin-zinsou-fra-p3",
           "ministry": "Ministry of Foreign Affairs",
           "portfolio": "foreign_affairs",
           "startDate": "1962-01-01",
@@ -3667,8 +3589,9 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "FRA",
           "endDate": null,
-          "id": "emile-derlin-zinsou-p4",
+          "id": "emile-derlin-zinsou-fra-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -3688,6 +3611,99 @@
       ],
       "summary": "Émile Derlin Zinsou (23 March 1918 – 28 July 2016) was a Beninese politician and physician who was the President of Dahomey (now Benin) from 17 July 1968 until 10 December 1969, supported by the military regime that took power in 1967. Zinsou was present at the signing of the treaty that formed the African Union on 12 July 2000 in Togo.",
       "wikidataId": "Q878888"
+    },
+    {
+      "aliases": [
+        "Justin Ahomadegbe-Tometin",
+        "Justin Ahomedegbe-Tomein"
+      ],
+      "countryCode": "BEN",
+      "fullName": "Justin Ahomadégbé-Tomêtin",
+      "id": "justin-ahomadegbe-tometin-fra",
+      "party": "National Rally for Democracy",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ahomadegbe.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "1972-10-26",
+          "id": "justin-ahomadegbe-tometin-fra-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1972-05-07",
+          "title": "President of Dahomey"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1965-11-30",
+          "id": "justin-ahomadegbe-tometin-fra-p2",
+          "ministry": "Ministry of the Interior of Benin",
+          "portfolio": "home_affairs",
+          "startDate": "1965-09-26",
+          "title": "Minister of the Interior of Benin"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "1965-11-29",
+          "id": "justin-ahomadegbe-tometin-fra-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1965-11-27",
+          "title": "President of Dahomey"
+        },
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "1965-11-29",
+          "id": "justin-ahomadegbe-tometin-fra-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1964-01-25",
+          "title": "Prime Minister of Benin"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1965-09-26",
+          "id": "justin-ahomadegbe-tometin-fra-p5",
+          "ministry": "Ministry of the Interior of Benin",
+          "portfolio": "home_affairs",
+          "startDate": "1964-01-24",
+          "title": "Minister of the Interior of Benin"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "countryCode": "FRA",
+          "endDate": null,
+          "id": "justin-ahomadegbe-tometin-fra-p6",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Senator of the Community",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q438852"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Justin_Ahomad%C3%A9gb%C3%A9-Tom%C3%AAtin"
+        }
+      ],
+      "summary": "Justin Ahomadegbé-Tomêtin (January 16, 1917 – March 8, 2002) was a Beninese politician most active when his country was known as Dahomey. He arose on a political scene where one's power was dictated by what region of Dahomey one lived in.",
+      "wikidataId": "Q438852"
     },
     {
       "aliases": [
@@ -3797,7 +3813,7 @@
           "url": "https://en.wikipedia.org/wiki/Patrice_Talon"
         }
       ],
-      "summary": "Patrice Guillaume Athanase Talon (born 1 May 1958) is a Beninese politician and businessman who serves as the first president of the Senate since 2026. He previously served as the eighth president of Benin from 2016 to 2026.",
+      "summary": "Patrice Guillaume Athanase Talon (born 1 May 1958) is a Beninese politician and businessman who has been the first president of the Senate since 2026. He previously served as the eighth president of Benin from 2016 to 2026.",
       "wikidataId": "Q16669148"
     },
     {
@@ -4009,8 +4025,19 @@
           "categories": [
             "legislator"
           ],
-          "endDate": "2026-01-01",
+          "endDate": null,
           "id": "barthelemy-kassa-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-02-08",
+          "title": "Deputy"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2026-01-01",
+          "id": "barthelemy-kassa-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "2023-01-08",
@@ -4021,7 +4048,7 @@
             "minister"
           ],
           "endDate": "2015-05-12",
-          "id": "barthelemy-kassa-p2",
+          "id": "barthelemy-kassa-p3",
           "ministry": "Ministry of Energy of Benin",
           "portfolio": "energy",
           "startDate": "2012-10-12",
@@ -4032,7 +4059,7 @@
             "minister"
           ],
           "endDate": "2015-05-12",
-          "id": "barthelemy-kassa-p3",
+          "id": "barthelemy-kassa-p4",
           "ministry": "Ministry of Water and Mining of Benin",
           "portfolio": null,
           "startDate": "2013-01-01",
@@ -4043,7 +4070,7 @@
             "legislator"
           ],
           "endDate": "2003-01-01",
-          "id": "barthelemy-kassa-p4",
+          "id": "barthelemy-kassa-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "2003-01-01",
@@ -4168,6 +4195,46 @@
       "wikidataId": "Q110802146"
     },
     {
+      "aliases": [],
+      "countryCode": "BEN",
+      "fullName": "Kingnidé Paulin Akponna",
+      "id": "kingnide-paulin-akponna",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kingnid%C3%A9_Paulin_Akponna.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "kingnide-paulin-akponna-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-02-08",
+          "title": "Deputy"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2025-06-26",
+          "id": "kingnide-paulin-akponna-p2",
+          "ministry": "Ministry of Water and Mining of Benin",
+          "portfolio": null,
+          "startDate": "2025-01-06",
+          "title": "Minister of Water and Mining of Benin"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q136531351"
+        }
+      ],
+      "summary": "Beninese accountant and politician.",
+      "wikidataId": "Q136531351"
+    },
+    {
       "aliases": [
         "Lazare Maurice Sehoueto Lazare Sehoueto",
         "Lazare Maurice Sèhouéto",
@@ -4241,8 +4308,19 @@
           "categories": [
             "legislator"
           ],
-          "endDate": "2026-01-01",
+          "endDate": null,
           "id": "mahougnon-kakpo-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-02-08",
+          "title": "Deputy"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2026-01-01",
+          "id": "mahougnon-kakpo-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "2023-01-08",
@@ -4253,7 +4331,7 @@
             "minister"
           ],
           "endDate": "2021-05-23",
-          "id": "mahougnon-kakpo-p2",
+          "id": "mahougnon-kakpo-p3",
           "ministry": "Ministry of Secondary and Technical Education and Vocational Training of Benin",
           "portfolio": "education",
           "startDate": "2017-10-30",
@@ -4814,8 +4892,8 @@
       "endDate": "1969-03-05",
       "engagements": [],
       "eventName": null,
-      "id": "emile-derlin-zinsou--1969-03-05--USA",
-      "officialId": "emile-derlin-zinsou",
+      "id": "emile-derlin-zinsou-fra--1969-03-05--USA",
+      "officialId": "emile-derlin-zinsou-fra",
       "purpose": "Private visit",
       "sources": [
         {
@@ -4842,8 +4920,8 @@
       "endDate": "1963-09-30",
       "engagements": [],
       "eventName": null,
-      "id": "hubert-maga--1963-09-01--ISR",
-      "officialId": "hubert-maga",
+      "id": "hubert-maga-fra--1963-09-01--ISR",
+      "officialId": "hubert-maga-fra",
       "purpose": "Visit to Israel",
       "sources": [
         {
@@ -4870,8 +4948,8 @@
       "endDate": "1970-10-24",
       "engagements": [],
       "eventName": null,
-      "id": "hubert-maga--1970-10-24--USA",
-      "officialId": "hubert-maga",
+      "id": "hubert-maga-fra--1970-10-24--USA",
+      "officialId": "hubert-maga-fra",
       "purpose": "Attended White House dinner on 25th Anniversary of the U.N.",
       "sources": [
         {
@@ -4902,8 +4980,8 @@
       "endDate": "1971-10-16",
       "engagements": [],
       "eventName": null,
-      "id": "hubert-maga--1971-10-12--IRN",
-      "officialId": "hubert-maga",
+      "id": "hubert-maga-fra--1971-10-12--IRN",
+      "officialId": "hubert-maga-fra",
       "purpose": "Visit to Iran",
       "sources": [
         {
@@ -4930,8 +5008,8 @@
       "endDate": "1971-12-09",
       "engagements": [],
       "eventName": null,
-      "id": "hubert-maga--1971-12-09--USA",
-      "officialId": "hubert-maga",
+      "id": "hubert-maga-fra--1971-12-09--USA",
+      "officialId": "hubert-maga-fra",
       "purpose": "Private visit.",
       "sources": [
         {
@@ -5605,8 +5683,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -9412,8 +9490,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -10984,6 +11062,10 @@
       "purpose": "Visit to Netherlands",
       "sources": [
         {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Benin%E2%80%93Netherlands_relations"
+        },
+        {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
@@ -11417,8 +11499,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -13587,6 +13669,10 @@
       "purpose": "Visit to Netherlands",
       "sources": [
         {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Benin%E2%80%93Netherlands_relations"
+        },
+        {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
@@ -14743,8 +14829,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -14941,8 +15027,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -16640,8 +16726,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",

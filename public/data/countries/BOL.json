@@ -444,7 +444,7 @@
       "fullName": "Hernán Siles Zuazo",
       "id": "hernan-siles-zuazo",
       "party": "Revolutionary Nationalist Movement",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hern%C3%A1n_Siles_Zuazo%2C_Presidente_da_Bol%C3%ADvia..tif?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hern%C3%A1n_Siles_Zuazo._Unknown_author._c._1952%E2%80%931956._La_Paz.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -1854,7 +1854,7 @@
           "url": "https://en.wikipedia.org/wiki/V%C3%ADctor_Hugo_C%C3%A1rdenas"
         }
       ],
-      "summary": "Víctor Hugo Cárdenas Conde is a Bolivian indigenous rights activist and politician who served as the 35th vice president of Bolivia from 1993 to 1997. He is the first Aymara vice president, and the second-highest-ranking indigenous official in Bolivian history, after Evo Morales.",
+      "summary": "Víctor Hugo Cárdenas Conde is a Bolivian indigenous rights activist and politician who served as the 35th vice president of Bolivia from 1993 to 1997. He is the first Aymara vice president and was the highest-ranking indigenous official in Bolivian history before Evo Morales became president in 2006.",
       "wikidataId": "Q9095298"
     },
     {
@@ -2133,7 +2133,7 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2026-12-01",
           "id": "beatriz-elena-garcia-de-acha-p1",
           "ministry": "Ministry of Education",
           "portfolio": "education",
@@ -2284,6 +2284,35 @@
     {
       "aliases": [],
       "countryCode": "BOL",
+      "fullName": "Carlos Pedro Marcelo Blanco Quintanilla",
+      "id": "carlos-pedro-marcelo-blanco-quintanilla",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "carlos-pedro-marcelo-blanco-quintanilla-p1",
+          "ministry": "Ministry of Hydrocarbons and Energy and and Acting Minister of Mining and Metallurgy",
+          "portfolio": "energy",
+          "startDate": "2026-12-01",
+          "title": "Minister of Hydrocarbons and Energy and and Acting Minister of Mining and Metallurgy"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/bolivia/"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
+    },
+    {
+      "aliases": [],
+      "countryCode": "BOL",
       "fullName": "Carlos Saavedra Bruno",
       "id": "carlos-saavedra-bruno",
       "party": null,
@@ -2380,6 +2409,35 @@
     {
       "aliases": [],
       "countryCode": "BOL",
+      "fullName": "Christian Andres Morales Burgos",
+      "id": "christian-andres-morales-burgos",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "christian-andres-morales-burgos-p1",
+          "ministry": "Ministry of the Economy and Public Finances",
+          "portfolio": "finance",
+          "startDate": "2026-12-01",
+          "title": "Minister of the Economy and Public Finances"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/bolivia/"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
+    },
+    {
+      "aliases": [],
+      "countryCode": "BOL",
       "fullName": "Cinthya Martha Yanez Eid",
       "id": "cinthya-martha-yanez-eid",
       "party": null,
@@ -2389,7 +2447,7 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2026-12-01",
           "id": "cinthya-martha-yanez-eid-p1",
           "ministry": "Ministry of Tourism",
           "portfolio": "tourism",
@@ -2767,7 +2825,7 @@
           "url": "https://www.wikidata.org/wiki/Q16686379"
         }
       ],
-      "summary": "Civil servant, Bolivia.",
+      "summary": "",
       "wikidataId": "Q16686379"
     },
     {
@@ -3555,7 +3613,7 @@
           "url": "https://www.wikidata.org/wiki/Q106319757"
         }
       ],
-      "summary": "Civil servant, Bolivia.",
+      "summary": "",
       "wikidataId": "Q106319757"
     },
     {
@@ -3585,7 +3643,7 @@
           "url": "https://www.wikidata.org/wiki/Q15821092"
         }
       ],
-      "summary": "Civil servant, Bolivia.",
+      "summary": "",
       "wikidataId": "Q15821092"
     },
     {
@@ -3676,7 +3734,7 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2026-12-01",
           "id": "jose-fernando-romero-pinto-p1",
           "ministry": "Ministry of Development Planning",
           "portfolio": null,
@@ -3734,7 +3792,7 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2026-12-01",
           "id": "jose-gabriel-espinoza-yanez-p1",
           "ministry": "Ministry of the Economy and Public Finances",
           "portfolio": "finance",
@@ -4224,7 +4282,7 @@
           "url": "https://en.wikipedia.org/wiki/Mar%C3%ADa_Nela_Prada"
         }
       ],
-      "summary": "María Nela Prada Tejada (born 24 January 1980) is a Bolivian diplomat and politician serving as the minister of the presidency since 2020. A member of the Movement for Socialism, she served as chief of staff under Luis Arce during his tenure as minister of economy from 2006 to 2017 and in 2019.",
+      "summary": "María Nela Prada Tejada (born 24 January 1981) is a Bolivian diplomat and politician who served as the minister of the presidency from 2020 to 2025 under president Luis Arce. A member of the Movement for Socialism, she served as Arce's chief of staff under during his tenure as minister of economy from 2006 to 2017 and in 2019.",
       "wikidataId": "Q102304997"
     },
     {
@@ -4574,6 +4632,35 @@
     {
       "aliases": [],
       "countryCode": "BOL",
+      "fullName": "Ricardo Eric Sanines Chavez",
+      "id": "ricardo-eric-sanines-chavez",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "ricardo-eric-sanines-chavez-p1",
+          "ministry": "Ministry of Education",
+          "portfolio": "education",
+          "startDate": "2026-12-01",
+          "title": "Minister of Education"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/bolivia/"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
+    },
+    {
+      "aliases": [],
+      "countryCode": "BOL",
       "fullName": "Roberto Peña Rodríguez",
       "id": "roberto-pena-rodriguez",
       "party": null,
@@ -4661,7 +4748,7 @@
           "url": "https://www.wikidata.org/wiki/Q141641355"
         }
       ],
-      "summary": "",
+      "summary": "Bolivian lawyer.",
       "wikidataId": "Q141641355"
     },
     {
@@ -4780,7 +4867,7 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2026-12-01",
           "id": "sergio-mauricio-medinacelli-monroy-p1",
           "ministry": "Ministry of Hydrocarbons and Energy and and Acting Minister of Mining and Metallurgy",
           "portfolio": "energy",
@@ -5011,8 +5098,8 @@
     {
       "aliases": [],
       "countryCode": "BOL",
-      "fullName": "Williams Jose Bascope Laruta",
-      "id": "williams-jose-bascope-laruta",
+      "fullName": "Williams Jose Bascope",
+      "id": "williams-jose-bascope",
       "party": null,
       "photoUrl": null,
       "positions": [
@@ -5021,7 +5108,7 @@
             "minister"
           ],
           "endDate": null,
-          "id": "williams-jose-bascope-laruta-p1",
+          "id": "williams-jose-bascope-p1",
           "ministry": "Ministry of Labor, Employment and Social Security",
           "portfolio": "labour",
           "startDate": null,
@@ -5166,11 +5253,40 @@
           "categories": [
             "diplomat"
           ],
-          "endDate": null,
+          "endDate": "2026-12-01",
           "id": "jose-luis-lupo-flores-p1",
           "ministry": null,
           "portfolio": null,
           "startDate": "2026-10-05",
+          "title": "Ambassador to Organization of American States (OAS)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/bolivia/"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
+    },
+    {
+      "aliases": [],
+      "countryCode": "BOL",
+      "fullName": "Vacant",
+      "id": "vacant-bol",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "diplomat"
+          ],
+          "endDate": null,
+          "id": "vacant-bol-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-12-01",
           "title": "Ambassador to Organization of American States (OAS)"
         }
       ],
@@ -10738,8 +10854,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -19518,21 +19634,75 @@
         "countryCode": "USA",
         "region": "Americas"
       },
-      "endDate": "2026-09-24",
+      "endDate": "2026-09-27",
       "engagements": [],
       "eventName": "UN General Assembly general debate",
-      "id": "rodrigo-paz--2026-09-24--USA",
+      "id": "rodrigo-paz--2026-09-19--USA",
       "officialId": "rodrigo-paz",
-      "purpose": "Addressed the general debate of the eighty-first session of the UN General Assembly",
+      "purpose": "Participated in the 81st session of the UN General Assembly.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/General_debate_of_the_eighty-first_session_of_the_United_Nations_General_Assembly"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Rodrigo_Paz"
         }
       ],
-      "startDate": "2026-09-24",
+      "startDate": "2026-09-19",
       "statusHint": null,
-      "type": "multilateral_meeting"
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Madrid",
+        "coordinates": [
+          -3.703333333,
+          40.416944444
+        ],
+        "countryCode": "ESP",
+        "region": "Europe"
+      },
+      "endDate": "2026-11-06",
+      "engagements": [],
+      "eventName": null,
+      "id": "rodrigo-paz--2026-11-02--ESP",
+      "officialId": "rodrigo-paz",
+      "purpose": "Attended the 30th Ibero-American Summit and met with King Felipe VI.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Rodrigo_Paz"
+        }
+      ],
+      "startDate": "2026-11-02",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Antalya",
+        "coordinates": [
+          30.69556,
+          36.90812
+        ],
+        "countryCode": "TUR",
+        "region": "Asia"
+      },
+      "endDate": "2026-11-15",
+      "engagements": [],
+      "eventName": null,
+      "id": "rodrigo-paz--2026-11-10--TUR",
+      "officialId": "rodrigo-paz",
+      "purpose": "Attended the COP31 climate summit in Antalya and met with President Recep Tayyip Erdoğan in Istanbul.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Rodrigo_Paz"
+        }
+      ],
+      "startDate": "2026-11-10",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",

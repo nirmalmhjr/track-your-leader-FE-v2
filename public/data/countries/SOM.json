@@ -122,7 +122,7 @@
           "url": "https://en.wikipedia.org/wiki/Abdullahi_Yusuf_Ahmed"
         }
       ],
-      "summary": "Abdullahi Yusuf Ahmed, was a Somali politician and former military official who served as the first president of Puntland from 1998 to 2004. He also played a key role in establishing the Transitional Federal Government (TFG), which he led as President of Somalia from 2004 to 2008.",
+      "summary": "Abdullahi Yusuf Ahmed was a Somali politician and former military officer who served as the first president of Puntland from 1998 to 2004. He also played a key role in establishing the Transitional Federal Government (TFG), which he led as President of Somalia from 2004 to 2008.",
       "wikidataId": "Q215585"
     },
     {
@@ -242,41 +242,6 @@
     },
     {
       "aliases": [
-        "Hussein Mohamed Farrah Aidid"
-      ],
-      "countryCode": "SOM",
-      "fullName": "Hussein Farrah Aidid",
-      "id": "hussein-farrah-aidid",
-      "party": "Somali National Alliance",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A5%D1%83%D1%81%D0%B5%D0%B9%D0%BD_%D0%A4%D0%B0%D1%80%D0%B0%D1%85_%D0%90%D0%B9%D0%B4%D0%B8%D0%B4_07_(2021).png?width=160",
-      "positions": [
-        {
-          "categories": [
-            "head_of_state"
-          ],
-          "endDate": "1997-12-22",
-          "id": "hussein-farrah-aidid-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1996-08-02",
-          "title": "President of Somalia"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q1395957"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Hussein_Farrah_Aidid"
-        }
-      ],
-      "summary": "Hussein Mohamed Farrah Aidid (Somali: Xuseen Maxamed Faarax Caydiid, Arabic: حسين محمد فارح عيديد) (born August 16, 1962) is a Somali politician. He is the son of General Mohamed Farrah Aidid.",
-      "wikidataId": "Q1395957"
-    },
-    {
-      "aliases": [
         "Mohamed Farrah Hassan Aidid",
         "somalíes muslim terrorist"
       ],
@@ -366,7 +331,7 @@
           "url": "https://en.wikipedia.org/wiki/Muse_Hassan_Sheikh_Sayid_Abdulle"
         }
       ],
-      "summary": "Muse Hassan Sheikh Sayid Abdulle, also known as Muse Sayyid Hassan or Mussa Hassan Sheikh Abdulle, is a senior Somali military figure and politician. He has been the acting president of Somalia and interim speaker of the Federal Parliament.",
+      "summary": "Muse Hassan Sheikh Sayid Abdulle, also known as Muse Sayyid Hassan or Mussa Hassan Sheikh Abdulle, is from the well-known \"Sheikh Hassanur family\". He is a senior Somali military figure and politician.",
       "wikidataId": "Q6940437"
     },
     {
@@ -1078,10 +1043,21 @@
         },
         {
           "categories": [
+            "minister"
+          ],
+          "endDate": "2006-01-01",
+          "id": "salim-aliyow-ibrow-p2",
+          "ministry": "Ministry of Finance",
+          "portfolio": "finance",
+          "startDate": "2004-01-01",
+          "title": "Minister of Finance"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": null,
-          "id": "salim-aliyow-ibrow-p2",
+          "id": "salim-aliyow-ibrow-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -1232,6 +1208,96 @@
     {
       "aliases": [],
       "countryCode": "SOM",
+      "fullName": "Hussein Arab Isse",
+      "id": "hussein-arab-isse",
+      "party": "independent politician",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2012_10_23_AMISOM_Defense_Minister_A_(8134640827).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2012-11-04",
+          "id": "hussein-arab-isse-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2011-07-20",
+          "title": "Deputy Prime Minister of Somalia"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2012-11-04",
+          "id": "hussein-arab-isse-p2",
+          "ministry": "Ministry of Defence of Somalia",
+          "portfolio": "defence",
+          "startDate": "2011-07-20",
+          "title": "Minister of Defence of Somalia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q16730085"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hussein_Arab_Isse"
+        }
+      ],
+      "summary": "Hussein Arab Isse (Somali: Xuseen Carab Ciise, Arabic: حسين عرب عيسى), also spelled Hussein Arab Issa, is a Somali politician. He was the Minister of Defence and the Deputy Prime Minister of Somalia from 20 July 2011 to 4 November 2012.",
+      "wikidataId": "Q16730085"
+    },
+    {
+      "aliases": [
+        "Hussein Mohamed Farrah Aidid"
+      ],
+      "countryCode": "SOM",
+      "fullName": "Hussein Farrah Aidid",
+      "id": "hussein-farrah-aidid",
+      "party": "Somali National Alliance",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A5%D1%83%D1%81%D0%B5%D0%B9%D0%BD_%D0%A4%D0%B0%D1%80%D0%B0%D1%85_%D0%90%D0%B9%D0%B4%D0%B8%D0%B4_07_(2021).png?width=160",
+      "positions": [
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2007-05-13",
+          "id": "hussein-farrah-aidid-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2005-01-01",
+          "title": "Deputy Prime Minister of Somalia"
+        },
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "endDate": "1997-12-22",
+          "id": "hussein-farrah-aidid-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1996-08-02",
+          "title": "President of Somalia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1395957"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hussein_Farrah_Aidid"
+        }
+      ],
+      "summary": "Hussein Mohamed Farrah Aidid (Somali: Xuseen Maxamed Faarax Caydiid, Arabic: حسين محمد فارح عيديد) (born August 16, 1962) is a Somali politician. He is the son of General Mohamed Farrah Aidid.",
+      "wikidataId": "Q1395957"
+    },
+    {
+      "aliases": [],
+      "countryCode": "SOM",
       "fullName": "Ismail Ali Abokor",
       "id": "ismail-ali-abokor",
       "party": "Somali Revolutionary Socialist Party",
@@ -1260,7 +1326,7 @@
           "url": "https://en.wikipedia.org/wiki/Ismail_Ali_Abokor"
         }
       ],
-      "summary": "Ismail Ali Abokor (Somali: Ismaaciil Cali Abokor) was a Somali Politician and Major General. A senior member of the Supreme Revolutionary Council, He also served as Vice President of Somalia in the era of Siad Barre between 1971 and 1982.",
+      "summary": "Ismail Ali Abokor is a former Somali Politician and Major General. A senior member of the Supreme Revolutionary Council, He also served as Vice President of Somalia in the era of Siad Barre between 1971 and 1982.",
       "wikidataId": "Q4055181"
     },
     {
@@ -1269,7 +1335,7 @@
       "fullName": "Jibril Abdirashid Haji Abdi",
       "id": "jibril-abdirashid-haji-abdi",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jibril_Abdirashid_Haji_Abdi.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -1292,16 +1358,35 @@
           "portfolio": "trade",
           "startDate": null,
           "title": "Minister of Trade and Industry"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2025-04-27",
+          "id": "jibril-abdirashid-haji-abdi-p3",
+          "ministry": "Ministry of Defence of Somalia",
+          "portfolio": "defence",
+          "startDate": "2025-03-17",
+          "title": "Minister of Defence of Somalia"
         }
       ],
       "sources": [
         {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141251266"
+        },
+        {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/somalia/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jibril_Abdirashid_Haji_Abdi"
         }
       ],
-      "summary": "",
-      "wikidataId": null
+      "summary": "Jibril Abdirashid Haji Abdi is a Somali politician currently serving as the Second Deputy Prime Minister since 2025. He is also member of the Federal Parliament, representing Jubaland.",
+      "wikidataId": "Q141251266"
     },
     {
       "aliases": [
@@ -1395,6 +1480,72 @@
       ],
       "summary": "Mohamed Abdi Ismail Shiine (Somali: Maxamed Cabdi Ismaciil Shiine, born 1980) is a Somali politician who served as the vice president of Khatumo State of Somalia (now North East State of Somalia).",
       "wikidataId": "Q126595287"
+    },
+    {
+      "aliases": [],
+      "countryCode": "SOM",
+      "fullName": "Mohamed Omar Arte",
+      "id": "mohamed-omar-arte",
+      "party": "independent politician",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/MohamedArte.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2017-03-29",
+          "id": "mohamed-omar-arte-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2015-01-27",
+          "title": "Deputy Prime Minister of Somalia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q19662180"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mohamed_Omar_Arte"
+        }
+      ],
+      "summary": "Mohamed Omar Arte (Somali: Maxamed Cumar Carte, Arabic: محمد عمر عرتي) is a Somali politician. He is the former Deputy Prime Minister of Somalia.",
+      "wikidataId": "Q19662180"
+    },
+    {
+      "aliases": [],
+      "countryCode": "SOM",
+      "fullName": "Ridwan Hirsi Mohamed",
+      "id": "ridwan-hirsi-mohamed",
+      "party": "Peace and Development Party",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2015-02-27",
+          "id": "ridwan-hirsi-mohamed-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2014-01-17",
+          "title": "Deputy Prime Minister of Somalia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q16735224"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ridwan_Hirsi_Mohamed"
+        }
+      ],
+      "summary": "Ridwan Hirsi Mohamed (Somali: Ridwaan Xirsi Maxamed, Arabic: رضوان حرسي محمد) is a Somali politician. He is the former Minister of Religious Affairs and former deputy Prime-minister of Somalia.",
+      "wikidataId": "Q16735224"
     },
     {
       "aliases": [
@@ -1588,10 +1739,21 @@
         },
         {
           "categories": [
-            "minister"
+            "deputy_leader"
           ],
           "endDate": "2011-07-20",
           "id": "abdihakim-mohamoud-haji-faqi-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2010-11-12",
+          "title": "Deputy Prime Minister of Somalia"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2011-07-20",
+          "id": "abdihakim-mohamoud-haji-faqi-p3",
           "ministry": "Ministry of Defence of Somalia",
           "portfolio": "defence",
           "startDate": "2010-11-12",
@@ -2175,6 +2337,39 @@
       "wikidataId": "Q112861060"
     },
     {
+      "aliases": [],
+      "countryCode": "SOM",
+      "fullName": "Abdisalam Abdi Ali",
+      "id": "abdisalam-abdi-ali",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Abdisalam_Abdi_Dhaay_Minister_of_Foreign_Affairs_Somalia_1.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "abdisalam-abdi-ali-p1",
+          "ministry": "Ministry of Foreign Affairs",
+          "portfolio": "foreign_affairs",
+          "startDate": "2025-04-27",
+          "title": "Minister of Foreign Affairs"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q136700457"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Abdisalam_Abdi_Ali"
+        }
+      ],
+      "summary": "Abdisalam Abdi Ali is a Somali politician who currently serves as the Minister of Foreign Affairs and International Cooperation of Somalia since 2025. He had served earlier as the Deputy Prime Minister before appointment to this position and has held several senior government roles, including Minister of Public Works.",
+      "wikidataId": "Q136700457"
+    },
+    {
       "aliases": [
         "Abdisalan Hadliye Omar"
       ],
@@ -2286,7 +2481,7 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2025-03-17",
           "id": "abdulkadir-mohamed-nur-p1",
           "ministry": "Ministry of Defence of Somalia",
           "portfolio": "defence",
@@ -2616,6 +2811,39 @@
       ],
       "summary": "Abdullahi Bidhan Warsame Hassan (also spelled Abdillahi Bidhan Warsame or Abdullahi Bidhaan) is a Somali politician currently serving as the Minister of Energy and Water Resources since 2024 and previously as Minister of Fisheries from 2018 to 2022.",
       "wikidataId": "Q107722528"
+    },
+    {
+      "aliases": [],
+      "countryCode": "SOM",
+      "fullName": "Abdullahi Boos Ahmed",
+      "id": "abdullahi-boos-ahmed",
+      "party": "independent politician",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2010-01-01",
+          "id": "abdullahi-boos-ahmed-p1",
+          "ministry": "Ministry of Defence of Somalia",
+          "portfolio": "defence",
+          "startDate": "2009-08-01",
+          "title": "Minister of Defence of Somalia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q18763770"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Abdullahi_Boos_Ahmed"
+        }
+      ],
+      "summary": "Abdullahi Boos Ahmed is a Somali politician. He was appointed Minister of Defence in the transitional government from August 2009 to 2010.",
+      "wikidataId": "Q18763770"
     },
     {
       "aliases": [],
@@ -3120,6 +3348,17 @@
           ],
           "endDate": null,
           "id": "ahmed-moalim-fiqi-p1",
+          "ministry": "Ministry of Defence of Somalia",
+          "portfolio": "defence",
+          "startDate": "2025-04-27",
+          "title": "Minister of Defence of Somalia"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "ahmed-moalim-fiqi-p2",
           "ministry": "Ministry of Defense",
           "portfolio": "defence",
           "startDate": null,
@@ -3130,14 +3369,29 @@
             "minister"
           ],
           "endDate": null,
-          "id": "ahmed-moalim-fiqi-p2",
+          "id": "ahmed-moalim-fiqi-p3",
           "ministry": "Ministry of Interior, Federal Affairs and reconciliation",
           "portfolio": "home_affairs",
           "startDate": "2022-08-02",
           "title": "Minister of Interior, Federal Affairs and reconciliation"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2025-04-27",
+          "id": "ahmed-moalim-fiqi-p4",
+          "ministry": "Ministry of Foreign Affairs",
+          "portfolio": "foreign_affairs",
+          "startDate": "2024-04-07",
+          "title": "Minister of Foreign Affairs"
         }
       ],
       "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q16729000"
+        },
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/somalia/"
@@ -4219,7 +4473,7 @@
           "url": "https://en.wikipedia.org/wiki/Hanifa_Mohamed_Ibrahim"
         }
       ],
-      "summary": "Haniifa Mohamed Ibrahim known as Hanifa Habsade (born 25 June 1991) was a Somalian Minister of Women and Human Rights Development. She later joined the board of the Central Bank of Somalia.",
+      "summary": "Haniifa Mohamed Ibrahim known as Hanifa Habsade (born 25 June 1991) was a Somali Minister of Women and Human Rights Development. She later joined the board of the Central Bank of Somalia.",
       "wikidataId": "Q106614987"
     },
     {
@@ -4566,35 +4820,46 @@
     {
       "aliases": [],
       "countryCode": "SOM",
-      "fullName": "Hussein Arab Isse",
-      "id": "hussein-arab-isse",
-      "party": "independent politician",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2012_10_23_AMISOM_Defense_Minister_A_(8134640827).jpg?width=160",
+      "fullName": "Hussein Abdi Halane",
+      "id": "hussein-abdi-halane",
+      "party": null,
+      "photoUrl": null,
       "positions": [
         {
           "categories": [
             "minister"
           ],
-          "endDate": "2012-11-04",
-          "id": "hussein-arab-isse-p1",
-          "ministry": "Ministry of Defence of Somalia",
-          "portfolio": "defence",
-          "startDate": "2011-07-20",
-          "title": "Minister of Defence of Somalia"
+          "endDate": "2015-01-27",
+          "id": "hussein-abdi-halane-p1",
+          "ministry": "Ministry of Finance",
+          "portfolio": "finance",
+          "startDate": "2014-01-17",
+          "title": "Minister of Finance"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2011-01-01",
+          "id": "hussein-abdi-halane-p2",
+          "ministry": "Ministry of Finance",
+          "portfolio": "finance",
+          "startDate": "2010-01-01",
+          "title": "Minister of Finance"
         }
       ],
       "sources": [
         {
           "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q16730085"
+          "url": "https://www.wikidata.org/wiki/Q16729569"
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Hussein_Arab_Isse"
+          "url": "https://en.wikipedia.org/wiki/Hussein_Abdi_Halane"
         }
       ],
-      "summary": "Hussein Arab Isse (Somali: Xuseen Carab Ciise, Arabic: حسين عرب عيسى), also spelled Hussein Arab Issa, is a Somali politician. He was the Minister of Defence and the Deputy Prime Minister of Somalia from 20 July 2011 to 4 November 2012.",
-      "wikidataId": "Q16730085"
+      "summary": "Hussein Abdi Halane (Somali: Xuseen Cabdi Xalane, Arabic: حسين عبدي هالاني) is a Somali economist and politician.",
+      "wikidataId": "Q16729569"
     },
     {
       "aliases": [],
@@ -6033,6 +6298,41 @@
       "wikidataId": null
     },
     {
+      "aliases": [
+        "Mohamed Adan Ibrahim \"Farketi\""
+      ],
+      "countryCode": "SOM",
+      "fullName": "Mohamud Ibrihim Adan",
+      "id": "mohamud-ibrihim-adan",
+      "party": "independent politician",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Somrepitu.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2017-03-29",
+          "id": "mohamud-ibrihim-adan-p1",
+          "ministry": "Ministry of Finance",
+          "portfolio": "finance",
+          "startDate": "2015-01-27",
+          "title": "Minister of Finance"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q16732741"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mohamud_Ibrihim_Adan"
+        }
+      ],
+      "summary": "Mohamed Adan Ibrahim (Somali: Maxamed Aadan Ibrahim, Arabic: محمد أدن إبراهيم), also known as Mohamed Adan Ibrahim \"Fargeti\", is a Somali politician. Ibrahim served as the Minister of Finance as part of H.E. Omar Abdirashid Ali Sharmarke cabinet.",
+      "wikidataId": "Q16732741"
+    },
+    {
       "aliases": [],
       "countryCode": "SOM",
       "fullName": "Muhammad Ali Hamoud",
@@ -6552,6 +6852,41 @@
       ],
       "summary": "Saleban Essa Ahmed \"Haglotosiye\" (Somali: Saleeban Ciise Axmed “Xaglatoosiye”), is a prominent Somali politician who was the leader of the SSC Movement and served as Somaliland's Minister of Health. Haglotosiye has had an elaborate career in Somali politics, in 2009 he run as presidential candidate in the Puntland elections.",
       "wikidataId": "Q37993281"
+    },
+    {
+      "aliases": [
+        "Sharif Hassan Sheikh Adan"
+      ],
+      "countryCode": "SOM",
+      "fullName": "Sharif Hassan Sheikh Aden",
+      "id": "sharif-hassan-sheikh-aden",
+      "party": "Transitional Federal Government",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/UNPOS_CONFERENCE_SEPT_5th_and_6th%2C_Mogadishu_Somalia_(6129246599)_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2010-02-21",
+          "id": "sharif-hassan-sheikh-aden-p1",
+          "ministry": "Ministry of Finance",
+          "portfolio": "finance",
+          "startDate": "2009-02-20",
+          "title": "Minister of Finance"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q7489668"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sharif_Hassan_Sheikh_Aden"
+        }
+      ],
+      "summary": "Sharif Hassan Sheikh Adan (Somali: Shariif Xasan Sheekh Aadan, Arabic: شريف حسن الشيخ آدم) is a Somali politician. He is a former Minister of Finance of Somalia, and the last speaker of the Transitional Federal Parliament (TFP).",
+      "wikidataId": "Q7489668"
     },
     {
       "aliases": [
@@ -7755,8 +8090,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -8300,8 +8635,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -10610,8 +10945,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -11048,8 +11383,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -11168,8 +11503,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -12234,8 +12569,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -12781,8 +13116,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -13389,8 +13724,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -13992,8 +14327,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -15080,8 +15415,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -18053,8 +18388,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",

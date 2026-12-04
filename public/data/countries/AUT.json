@@ -1717,7 +1717,7 @@
           "url": "https://www.wikidata.org/wiki/Q64260005"
         }
       ],
-      "summary": "Civil servant, Austria.",
+      "summary": "",
       "wikidataId": "Q64260005"
     },
     {
@@ -1735,6 +1735,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "SVN",
           "endDate": "2020-03-13",
           "id": "angelika-mlinar-p1",
           "ministry": null,
@@ -1899,7 +1900,7 @@
           "url": "https://www.wikidata.org/wiki/Q106712489"
         }
       ],
-      "summary": "Manager, Austria.",
+      "summary": "",
       "wikidataId": "Q106712489"
     },
     {
@@ -2021,7 +2022,7 @@
           "url": "https://www.wikidata.org/wiki/Q591408"
         }
       ],
-      "summary": "Austrian politician.",
+      "summary": "Austrian politician (born 1959).",
       "wikidataId": "Q591408"
     },
     {
@@ -2141,6 +2142,38 @@
       ],
       "summary": "Austrian politician.",
       "wikidataId": "Q594914"
+    },
+    {
+      "aliases": [
+        "Armel de Blocquel de Croix, baron de Wismes"
+      ],
+      "countryCode": "AUT",
+      "fullName": "Armel de Wismes",
+      "id": "armel-de-wismes",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "armel-de-wismes-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Vice-Chancellor of Austria",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q2862175"
+        }
+      ],
+      "summary": "French writer and historian (1922-2009).",
+      "wikidataId": "Q2862175"
     },
     {
       "aliases": [
@@ -3235,7 +3268,7 @@
           "url": "https://www.wikidata.org/wiki/Q131461890"
         }
       ],
-      "summary": "Politician, Austria.",
+      "summary": "",
       "wikidataId": "Q131461890"
     },
     {
@@ -4435,7 +4468,7 @@
           "url": "https://www.wikidata.org/wiki/Q111945693"
         }
       ],
-      "summary": "Politician, Austria.",
+      "summary": "",
       "wikidataId": "Q111945693"
     },
     {
@@ -4892,7 +4925,7 @@
           "id": "gernot-darmann-p7",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2013-04-24",
+          "startDate": "2006-10-30",
           "title": "Member of the National Council of Austria"
         },
         {
@@ -4903,7 +4936,7 @@
           "id": "gernot-darmann-p8",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2006-10-30",
+          "startDate": "2013-04-24",
           "title": "Member of the National Council of Austria"
         }
       ],
@@ -6122,7 +6155,7 @@
           "url": "https://www.wikidata.org/wiki/Q56086923"
         }
       ],
-      "summary": "Politician, Austria–Hungary.",
+      "summary": "",
       "wikidataId": "Q56086923"
     },
     {
@@ -6240,7 +6273,7 @@
           "url": "https://en.wikipedia.org/wiki/Johanna_Dohnal"
         }
       ],
-      "summary": "Johanna Dohnal (14 February 1939 - 20 February 2010) was an Austrian politician and the first Austrian Minister for Women.",
+      "summary": "Johanna Dohnal (14 February 1939 – 20 February 2010) was an Austrian politician and the first Austrian Minister for Women.",
       "wikidataId": "Q112494"
     },
     {
@@ -6953,7 +6986,7 @@
           "url": "https://www.wikidata.org/wiki/Q47004145"
         }
       ],
-      "summary": "Physician, Austria.",
+      "summary": "",
       "wikidataId": "Q47004145"
     },
     {
@@ -7425,40 +7458,6 @@
       ],
       "summary": "Austrian politician.",
       "wikidataId": "Q28821715"
-    },
-    {
-      "aliases": [
-        "Lajos Windischgrätz",
-        "Ludwig Alfred Victoria Markus Felizian Fürst zu Windisch-Graetz",
-        "Ludwig zu Windisch-Grätz"
-      ],
-      "countryCode": "AUT",
-      "fullName": "Ludwig zu Windisch-Graetz",
-      "id": "ludwig-zu-windisch-graetz",
-      "party": "Christian National Union Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Louis_de_Windisch_Graetz.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "ludwig-zu-windisch-graetz-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Federal minister",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q6244066"
-        }
-      ],
-      "summary": "(1882-1968) politician.",
-      "wikidataId": "Q6244066"
     },
     {
       "aliases": [],
@@ -8004,7 +8003,7 @@
           "url": "https://www.wikidata.org/wiki/Q54972631"
         }
       ],
-      "summary": "Manager, Austria.",
+      "summary": "",
       "wikidataId": "Q54972631"
     },
     {
@@ -9016,6 +9015,40 @@
       "wikidataId": "Q1724287"
     },
     {
+      "aliases": [
+        "Lajos Windischgrätz",
+        "Ludwig Alfred Victoria Markus Felizian Fürst zu Windisch-Graetz",
+        "Ludwig zu Windisch-Grätz"
+      ],
+      "countryCode": "AUT",
+      "fullName": "Prince Ludwig, 4th Prince of Windisch-Grätz",
+      "id": "ludwig-zu-windisch-graetz",
+      "party": "Christian National Union Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Louis_de_Windisch_Graetz.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "ludwig-zu-windisch-graetz-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Federal minister",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q6244066"
+        }
+      ],
+      "summary": "(1882-1968) politician.",
+      "wikidataId": "Q6244066"
+    },
+    {
       "aliases": [],
       "countryCode": "AUT",
       "fullName": "Rainer Gögele",
@@ -9667,7 +9700,7 @@
           "url": "https://www.wikidata.org/wiki/Q2427425"
         }
       ],
-      "summary": "Civil servant, Austria.",
+      "summary": "",
       "wikidataId": "Q2427425"
     },
     {
@@ -10324,6 +10357,46 @@
     {
       "aliases": [],
       "countryCode": "AUT",
+      "fullName": "Wolfgang Mayer",
+      "id": "wolfgang-mayer",
+      "party": "Austrian People's Party",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "wolfgang-mayer-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-11-04",
+          "title": "Landeshauptmann-Stellvertreter"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2026-11-04",
+          "id": "wolfgang-mayer-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2013-06-19",
+          "title": "Member of the Landtag of Salzburg"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q16295493"
+        }
+      ],
+      "summary": "Austrian politician.",
+      "wikidataId": "Q16295493"
+    },
+    {
+      "aliases": [],
+      "countryCode": "AUT",
       "fullName": "Wolfgang Mückstein",
       "id": "wolfgang-muckstein",
       "party": "The Greens – The Green Alternative",
@@ -10470,6 +10543,7 @@
           "categories": [
             "senior_official"
           ],
+          "countryCode": "DEU",
           "endDate": null,
           "id": "andrea-klambauer-p1",
           "ministry": null,
@@ -10658,7 +10732,7 @@
           "id": "heinz-christian-strache-p3",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2017-11-09",
+          "startDate": "2006-10-30",
           "title": "Member of the National Council of Austria"
         },
         {
@@ -10669,7 +10743,7 @@
           "id": "heinz-christian-strache-p4",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2006-10-30",
+          "startDate": "2017-11-09",
           "title": "Member of the National Council of Austria"
         },
         {
@@ -11421,7 +11495,7 @@
           "url": "https://en.wikipedia.org/wiki/Bruno_Kreisky"
         }
       ],
-      "summary": "Bruno Kreisky was an Austrian social democratic politician who served as foreign minister from 1959 to 1966 and as chancellor from 1970 to 1983. Aged 72, he was the oldest chancellor after World War II. Kreisky's 13-year tenure was the longest of any chancellor in republican Austria and, as an influential political figure in Western European social democracy, he worked closely with like-minded leaders Willy Brandt of West Germany and Olof Palme of Sweden in the Socialist International.",
+      "summary": "Bruno Kreisky was an Austrian social democratic politician who was foreign minister from 1959 to 1966 and chancellor from 1970 to 1983. As an influential political figure in Western European social democracy, he worked closely in the Socialist International with like-minded leaders Willy Brandt of West Germany and Olof Palme of Sweden.",
       "wikidataId": "Q44517"
     },
     {
@@ -12124,7 +12198,7 @@
           "id": "gerold-ratz-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1959-10-29",
+          "startDate": "1964-10-29",
           "title": "Member of the landtag of Vorarlberg"
         },
         {
@@ -12135,7 +12209,7 @@
           "id": "gerold-ratz-p3",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1964-10-29",
+          "startDate": "1959-10-29",
           "title": "Member of the landtag of Vorarlberg"
         },
         {
@@ -13473,6 +13547,7 @@
           "categories": [
             "local_leader"
           ],
+          "countryCode": "DEU",
           "endDate": null,
           "id": "otto-tschadek-p4",
           "ministry": null,
@@ -16348,8 +16423,8 @@
       "destination": {
         "city": "Sharm el-Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -18919,8 +18994,12 @@
       "eventName": null,
       "id": "christian-stocker--2025-06-27--DEU",
       "officialId": "christian-stocker",
-      "purpose": "Visit to Germany",
+      "purpose": "Met with Chancellor Friedrich Merz.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_Christian_Stocker"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -18928,7 +19007,7 @@
       ],
       "startDate": "2025-06-27",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
@@ -19432,6 +19511,34 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.351666666,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2026-10-16",
+      "engagements": [],
+      "eventName": null,
+      "id": "christian-stocker--2026-10-15--BEL",
+      "officialId": "christian-stocker",
+      "purpose": "Stocker attended the European Council.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_Christian_Stocker"
+        }
+      ],
+      "startDate": "2026-10-15",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Budapest",
         "coordinates": [
           19.040833333,
@@ -19440,10 +19547,10 @@
         "countryCode": "HUN",
         "region": "Europe"
       },
-      "endDate": "2026-10-23",
+      "endDate": "2027-10-23",
       "engagements": [],
       "eventName": null,
-      "id": "christian-stocker--2026-10-22--HUN",
+      "id": "christian-stocker--2027-10-22--HUN",
       "officialId": "christian-stocker",
       "purpose": "Stocker is plan to attend the 70th Anniversary Commemoration Ceremony Hungarian Revolution of 1956.",
       "sources": [
@@ -19452,7 +19559,7 @@
           "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_Christian_Stocker"
         }
       ],
-      "startDate": "2026-10-22",
+      "startDate": "2027-10-22",
       "statusHint": "planned",
       "type": "other"
     },
@@ -19467,10 +19574,10 @@
         "countryCode": "IRL",
         "region": "Europe"
       },
-      "endDate": "2026-11-12",
+      "endDate": "2027-11-12",
       "engagements": [],
       "eventName": null,
-      "id": "christian-stocker--2026-11-12--IRL",
+      "id": "christian-stocker--2027-11-12--IRL",
       "officialId": "christian-stocker",
       "purpose": "Stocker is plan to attend the 9th European Political Community Summit.",
       "sources": [
@@ -19479,7 +19586,7 @@
           "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_Christian_Stocker"
         }
       ],
-      "startDate": "2026-11-12",
+      "startDate": "2027-11-12",
       "statusHint": "planned",
       "type": "summit"
     },
@@ -21139,8 +21246,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -22965,8 +23072,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -24134,7 +24241,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://sv.wikipedia.org/wiki/Lista_%C3%B6ver_statsbes%C3%B6k_av_Carl_XVI_Gustaf_av_Sverige"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Carl_XVI_Gustaf"
         }
       ],
       "startDate": "1976-05-18",
@@ -27112,7 +27219,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://sv.wikipedia.org/wiki/Lista_%C3%B6ver_statsbes%C3%B6k_av_Carl_XVI_Gustaf_av_Sverige"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Carl_XVI_Gustaf"
         }
       ],
       "startDate": "1997-09-23",

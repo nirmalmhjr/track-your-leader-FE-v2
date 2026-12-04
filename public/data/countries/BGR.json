@@ -83,7 +83,7 @@
       "fullName": "Iliana Iotova",
       "id": "iliana-iotova",
       "party": "Bulgarian Socialist Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/President_Iliana_Iotova_(cropped).jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/President_Iliana_Iotova_(close_crop).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -140,7 +140,7 @@
           "url": "https://en.wikipedia.org/wiki/Iliana_Iotova"
         }
       ],
-      "summary": "Iliana Malinova Iotova is a Bulgarian politician and journalist who has served as president of Bulgaria since 23 January 2026. She is the first woman to hold the office.",
+      "summary": "Iliana Malinova Iotova is a Bulgarian politician and journalist who has served as president of Bulgaria since 2026. A member of BSP, she previously served as vice president under Rumen Radev from 2017 to 2026, succeeding him as president following his resignation.",
       "wikidataId": "Q433338"
     },
     {
@@ -358,7 +358,7 @@
           "url": "https://en.wikipedia.org/wiki/Andrey_Gyurov"
         }
       ],
-      "summary": "Andrey Atanasov Gurov (also Gyurov) (Bulgarian: Андрей Атанасов Гюров, born 31 December 1975) is a Bulgarian economist, professor, and politician. On 19 February 2026, he was appointed caretaker prime minister of the Republic of Bulgaria.",
+      "summary": "Andrey Atanasov Gurov (also Gyurov) (Bulgarian: Андрей Атанасов Гюров, born 31 December 1975) is a Bulgarian economist, professor, and politician. On 19 February 2026, he was appointed caretaker prime minister of the Republic of Bulgaria and served until 8 May.",
       "wikidataId": "Q110313525"
     },
     {
@@ -550,7 +550,7 @@
       "fullName": "Dimitar Iliev Popov",
       "id": "dimitar-iliev-popov",
       "party": "independent politician",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Central_Sofia_Cemetery_2018_49.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dimitur_Popov.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -1024,7 +1024,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "1943-08-28",
-          "title": "King of Bulgaria"
+          "title": "Monarch of Bulgaria"
         }
       ],
       "sources": [
@@ -3981,7 +3981,7 @@
           "url": "https://en.wikipedia.org/wiki/Angelina_Boneva"
         }
       ],
-      "summary": "Angelina Boneva (Bulgarian: Ангелина Бонева) is a Bulgarian economist and politician, acting Minister of Regional Development and Public Works of Bulgaria since 2026. She previously served as Deputy Minister of Regional Development and Public Works in 2023.",
+      "summary": "Angelina Boneva (Bulgarian: Ангелина Бонева) is a Bulgarian economist and politician who served as acting Minister of Regional Development and Public Works of Bulgaria in 2026. She previously served as Deputy Minister of Regional Development and Public Works in 2023.",
       "wikidataId": "Q138412157"
     },
     {
@@ -7237,7 +7237,7 @@
           "url": "https://en.wikipedia.org/wiki/Irena_Georgieva"
         }
       ],
-      "summary": "Irena Nikolaeva Georgieva (Bulgarian: Ирена Николаева Георгиева) is a Bulgarian tourism businesswoman and politician, acting Minister of Tourism of Bulgaria since 2026. She served as Deputy Minister of Tourism between 2015 and 2026 and represented Bulgaria in the European Travel Commission between 2021 and 2023.",
+      "summary": "Irena Nikolaeva Georgieva (Bulgarian: Ирена Николаева Георгиева) is a Bulgarian tourism businesswoman and politician who served as the acting Minister of Tourism of Bulgaria in 2026. She served as Deputy Minister of Tourism between 2015 and 2026 and represented Bulgaria in the European Travel Commission between 2021 and 2023.",
       "wikidataId": "Q138358253"
     },
     {
@@ -7270,7 +7270,7 @@
           "url": "https://en.wikipedia.org/wiki/Irena_Mladenova"
         }
       ],
-      "summary": "Irena Mladenova (Bulgarian: Ирена Младенова) is a Bulgarian economist, professor and politician, acting Minister of Innovation and Growth of Bulgaria since 2026. She previously served as acting Deputy Minister of Economy in 2013, 2014 and 2021.",
+      "summary": "Irena Mladenova (Bulgarian: Ирена Младенова) is a Bulgarian economist, professor and politician, who served as acting Minister of Innovation and Growth of Bulgaria in 2026. She previously served as acting Deputy Minister of Economy in 2013, 2014 and 2021.",
       "wikidataId": "Q138359583"
     },
     {
@@ -7334,7 +7334,7 @@
           "url": "https://en.wikipedia.org/wiki/Irina_Shtonova"
         }
       ],
-      "summary": "Irina Rumenova Shtonova (Bulgarian: Ирина Руменова Щонова) is a Bulgarian economist and politician, acting Minister of Economy and Industry of Bulgaria since 2026. She previously served as Deputy Minister of Economy and Industry between 2022 and 2024.",
+      "summary": "Irina Rumenova Shtonova (Bulgarian: Ирина Руменова Щонова) is a Bulgarian economist and politician. She served as the acting Minister of Economy and Industry of Bulgaria in 2026.",
       "wikidataId": "Q138358848"
     },
     {
@@ -8504,7 +8504,9 @@
       "wikidataId": "Q1969393"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Katja Georgiewa Iwkowa"
+      ],
       "countryCode": "BGR",
       "fullName": "Katya Ivkova",
       "id": "katya-ivkova",
@@ -10264,7 +10266,7 @@
           "url": "https://en.wikipedia.org/wiki/Nickolay_Mladenov"
         }
       ],
-      "summary": "Nikolay Evtimov Mladenov is a Bulgarian politician and diplomat, currently serving as High Representative for Gaza simce January 2026. He served as Minister of Defense of Bulgaria from 27 July 2009 to 27 January 2010 and as the Minister of Foreign Affairs from 2010 to 2013 in the government of then Prime minister Boyko Borisov.",
+      "summary": "Nikolay Evtimov Mladenov is a Bulgarian politician and diplomat, currently serving as High Representative for Gaza since January 2026. He served as Minister of Defense of Bulgaria from 27 July 2009 to 27 January 2010 and as the Minister of Foreign Affairs from 2010 to 2013 in the government of then Prime minister Boyko Borisov.",
       "wikidataId": "Q58106"
     },
     {
@@ -11265,41 +11267,6 @@
       ],
       "summary": "Bulgarian police officer.",
       "wikidataId": "Q30237387"
-    },
-    {
-      "aliases": [
-        "Radi Naydenov"
-      ],
-      "countryCode": "BGR",
-      "fullName": "Radi Naidenov",
-      "id": "radi-naidenov",
-      "party": "independent politician",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A0%D0%B0%D0%B4%D0%B8_%D0%9D%D0%B0%D0%B9%D0%B4%D0%B5%D0%BD%D0%BE%D0%B2_(03-02-2020).jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2017-05-04",
-          "id": "radi-naidenov-p1",
-          "ministry": "Ministry of Foreign Affairs",
-          "portfolio": "foreign_affairs",
-          "startDate": "2017-01-27",
-          "title": "Minister of Foreign Affairs"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q12291935"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Radi_Naydenov"
-        }
-      ],
-      "summary": "Radi Naydenov (Bulgarian: Ради Найденов) (born 24 August 1962 in Sofia, Bulgaria) is a Bulgarian politician and diplomat. He joined the Bulgarian diplomatic service in 1992, and in 2002 he was Bulgaria’s Deputy Minister of Defense.",
-      "wikidataId": "Q12291935"
     },
     {
       "aliases": [],
@@ -13857,7 +13824,7 @@
           "id": "yanaki-stoilov-p8",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1997-05-07",
+          "startDate": "1990-07-10",
           "title": "Member of the Bulgarian National Assembly",
           "undated": true
         },
@@ -13869,7 +13836,7 @@
           "id": "yanaki-stoilov-p9",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1990-07-10",
+          "startDate": "1997-05-07",
           "title": "Member of the Bulgarian National Assembly",
           "undated": true
         }
@@ -14328,6 +14295,37 @@
     },
     {
       "aliases": [
+        "Elena Radkova Shekerletova"
+      ],
+      "countryCode": "BGR",
+      "fullName": "Elena Shekerletova",
+      "id": "elena-shekerletova",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Elena_Radkova_Shekerletova_4th_of_July_2019_in_Berlin_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "junior_minister"
+          ],
+          "endDate": "2024-04-01",
+          "id": "elena-shekerletova-p1",
+          "ministry": null,
+          "portfolio": "foreign_affairs",
+          "startDate": "2023-07-01",
+          "title": "Deputy Minister of Foreign Affairs of Bulgaria"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q88884968"
+        }
+      ],
+      "summary": "Bulgarian diplomat.",
+      "wikidataId": "Q88884968"
+    },
+    {
+      "aliases": [
         "Georgi Petrov Balkov"
       ],
       "countryCode": "BGR",
@@ -14733,6 +14731,83 @@
       ],
       "summary": "Bulgarian politician.",
       "wikidataId": "Q138870855"
+    },
+    {
+      "aliases": [
+        "Radi Naydenov"
+      ],
+      "countryCode": "BGR",
+      "fullName": "Radi Naidenov",
+      "id": "radi-naidenov",
+      "party": "independent politician",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A0%D0%B0%D0%B4%D0%B8_%D0%9D%D0%B0%D0%B9%D0%B4%D0%B5%D0%BD%D0%BE%D0%B2_(03-02-2020).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "junior_minister"
+          ],
+          "endDate": "2026-05-08",
+          "id": "radi-naidenov-p1",
+          "ministry": null,
+          "portfolio": "foreign_affairs",
+          "startDate": "2026-02-20",
+          "title": "Deputy Minister of Foreign Affairs of Bulgaria"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2017-05-04",
+          "id": "radi-naidenov-p2",
+          "ministry": "Ministry of Foreign Affairs",
+          "portfolio": "foreign_affairs",
+          "startDate": "2017-01-27",
+          "title": "Minister of Foreign Affairs"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q12291935"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Radi_Naydenov"
+        }
+      ],
+      "summary": "Radi Naydenov (Bulgarian: Ради Найденов) (born 24 August 1962 in Sofia, Bulgaria) is a Bulgarian politician and diplomat. He joined the Bulgarian diplomatic service in 1992, and in 2002 he was Bulgaria’s Deputy Minister of Defense.",
+      "wikidataId": "Q12291935"
+    },
+    {
+      "aliases": [
+        "Таня Радуловска"
+      ],
+      "countryCode": "BGR",
+      "fullName": "Tanya Radulovska",
+      "id": "tanya-radulovska",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "junior_minister"
+          ],
+          "endDate": "2026-05-01",
+          "id": "tanya-radulovska-p1",
+          "ministry": null,
+          "portfolio": "justice",
+          "startDate": "2026-03-01",
+          "title": "Deputy Minister of Justice of Bulgaria"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142277134"
+        }
+      ],
+      "summary": "",
+      "wikidataId": "Q142277134"
     },
     {
       "aliases": [],
@@ -15607,7 +15682,7 @@
           "id": "atanas-slavov-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2024-11-11",
+          "startDate": "2026-04-30",
           "title": "Member of the Bulgarian National Assembly"
         },
         {
@@ -15618,7 +15693,7 @@
           "id": "atanas-slavov-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2026-04-30",
+          "startDate": "2024-11-11",
           "title": "Member of the Bulgarian National Assembly"
         },
         {
@@ -16197,7 +16272,7 @@
           "id": "boyko-borissov-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2024-11-11",
+          "startDate": "2026-04-30",
           "title": "Member of the Bulgarian National Assembly"
         },
         {
@@ -16208,7 +16283,7 @@
           "id": "boyko-borissov-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2026-04-30",
+          "startDate": "2024-11-11",
           "title": "Member of the Bulgarian National Assembly"
         },
         {
@@ -16529,7 +16604,7 @@
           "id": "bozhidar-bozhanov-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2024-11-11",
+          "startDate": "2026-04-30",
           "title": "Member of the Bulgarian National Assembly"
         },
         {
@@ -16540,7 +16615,7 @@
           "id": "bozhidar-bozhanov-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2026-04-30",
+          "startDate": "2024-11-11",
           "title": "Member of the Bulgarian National Assembly"
         },
         {
@@ -17014,7 +17089,7 @@
           "id": "delian-dobrev-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2024-11-11",
+          "startDate": "2026-04-30",
           "title": "Member of the Bulgarian National Assembly"
         },
         {
@@ -17025,7 +17100,7 @@
           "id": "delian-dobrev-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2026-04-30",
+          "startDate": "2024-11-11",
           "title": "Member of the Bulgarian National Assembly"
         },
         {
@@ -17181,7 +17256,7 @@
           "id": "denitsa-sacheva-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2024-11-11",
+          "startDate": "2026-04-30",
           "title": "Member of the Bulgarian National Assembly"
         },
         {
@@ -17192,7 +17267,7 @@
           "id": "denitsa-sacheva-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2026-04-30",
+          "startDate": "2024-11-11",
           "title": "Member of the Bulgarian National Assembly"
         },
         {
@@ -17293,7 +17368,7 @@
           "id": "desislava-taneva-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2024-11-11",
+          "startDate": "2026-04-30",
           "title": "Member of the Bulgarian National Assembly"
         },
         {
@@ -17304,7 +17379,7 @@
           "id": "desislava-taneva-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2026-04-30",
+          "startDate": "2024-11-11",
           "title": "Member of the Bulgarian National Assembly"
         },
         {
@@ -17461,7 +17536,7 @@
           "id": "djevdet-chakarov-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2024-11-11",
+          "startDate": "2026-04-30",
           "title": "Member of the Bulgarian National Assembly"
         },
         {
@@ -17472,7 +17547,7 @@
           "id": "djevdet-chakarov-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2026-04-30",
+          "startDate": "2024-11-11",
           "title": "Member of the Bulgarian National Assembly"
         },
         {
@@ -18076,10 +18151,21 @@
         },
         {
           "categories": [
+            "minister"
+          ],
+          "endDate": "2009-07-27",
+          "id": "emel-etem-toshkova-p3",
+          "ministry": "Ministry of Emergency Situations",
+          "portfolio": null,
+          "startDate": "2005-08-17",
+          "title": "Minister of Emergency Situations"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": "2005-08-16",
-          "id": "emel-etem-toshkova-p3",
+          "id": "emel-etem-toshkova-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2005-07-11",
@@ -18090,7 +18176,7 @@
             "legislator"
           ],
           "endDate": "2005-06-17",
-          "id": "emel-etem-toshkova-p4",
+          "id": "emel-etem-toshkova-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "2001-07-05",
@@ -18101,7 +18187,7 @@
             "legislator"
           ],
           "endDate": null,
-          "id": "emel-etem-toshkova-p5",
+          "id": "emel-etem-toshkova-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": "1997-05-07",
@@ -18485,7 +18571,7 @@
           "id": "georg-georgiev-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2026-02-19",
+          "startDate": "2026-04-30",
           "title": "Member of the Bulgarian National Assembly"
         },
         {
@@ -18496,7 +18582,7 @@
           "id": "georg-georgiev-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2026-04-30",
+          "startDate": "2026-02-19",
           "title": "Member of the Bulgarian National Assembly"
         },
         {
@@ -18903,7 +18989,7 @@
           "id": "georgi-pirinski-jr-p5",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1997-05-07",
+          "startDate": "1990-07-10",
           "title": "Member of the Bulgarian National Assembly",
           "undated": true
         },
@@ -18915,7 +19001,7 @@
           "id": "georgi-pirinski-jr-p6",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1990-07-10",
+          "startDate": "1997-05-07",
           "title": "Member of the Bulgarian National Assembly",
           "undated": true
         }
@@ -19520,7 +19606,7 @@
           "id": "iskra-mihaylova-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2024-11-11",
+          "startDate": "2026-04-30",
           "title": "Member of the Bulgarian National Assembly"
         },
         {
@@ -19531,7 +19617,7 @@
           "id": "iskra-mihaylova-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2026-04-30",
+          "startDate": "2024-11-11",
           "title": "Member of the Bulgarian National Assembly"
         },
         {
@@ -19844,7 +19930,7 @@
           "id": "ivan-kostov-p7",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1997-05-07",
+          "startDate": "1990-07-10",
           "title": "Member of the Bulgarian National Assembly",
           "undated": true
         },
@@ -19856,7 +19942,7 @@
           "id": "ivan-kostov-p8",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1990-07-10",
+          "startDate": "1997-05-07",
           "title": "Member of the Bulgarian National Assembly",
           "undated": true
         }
@@ -20009,7 +20095,7 @@
           "id": "kalin-stoyanov-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2024-11-11",
+          "startDate": "2026-04-30",
           "title": "Member of the Bulgarian National Assembly"
         },
         {
@@ -20020,7 +20106,7 @@
           "id": "kalin-stoyanov-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2026-04-30",
+          "startDate": "2024-11-11",
           "title": "Member of the Bulgarian National Assembly"
         },
         {
@@ -20556,7 +20642,7 @@
           "id": "kostadin-angelov-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2024-11-11",
+          "startDate": "2026-04-30",
           "title": "Member of the Bulgarian National Assembly"
         },
         {
@@ -20567,7 +20653,7 @@
           "id": "kostadin-angelov-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2026-04-30",
+          "startDate": "2024-11-11",
           "title": "Member of the Bulgarian National Assembly"
         },
         {
@@ -24331,7 +24417,7 @@
           "url": "https://en.wikipedia.org/wiki/Solomon_Passy"
         }
       ],
-      "summary": "Solomon Isaac Passy is a Bulgarian scientist, statesman an diplomate. As Foreign Minister, he was part of the negotiating team that successfully negotiated & signed Bulgaria’s memberships to NATO and EU. He also served as OSCE Chairman-in-Office, UN Security Council Chairman.",
+      "summary": "Solomon Isaac Passy is a Bulgarian scientist, statesman and diplomat. As Foreign Minister, he was part of the negotiating team that successfully negotiated and signed Bulgaria's memberships to NATO and the EU. He also served as OSCE Chairman-in-Office and as UN Security Council Chairman.",
       "wikidataId": "Q1371792"
     },
     {
@@ -25417,7 +25503,7 @@
           "id": "tomislav-donchev-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2026-04-30",
+          "startDate": "2026-02-19",
           "title": "Member of the Bulgarian National Assembly"
         },
         {
@@ -25428,7 +25514,7 @@
           "id": "tomislav-donchev-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2026-02-19",
+          "startDate": "2026-04-30",
           "title": "Member of the Bulgarian National Assembly"
         },
         {
@@ -26317,7 +26403,7 @@
           "url": "https://en.wikipedia.org/wiki/Vezhdi_Rashidov"
         }
       ],
-      "summary": "Vezhdi Letif Rashidov is a Bulgarian duffer sculptor, GERB politician and was a Minister of Culture of Bulgaria and Speaker of the 48th National Assembly from 2022 to 2023.",
+      "summary": "Vezhdi Letif Rashidov was a Bulgarian duffer sculptor, GERB politician and was a Minister of Culture of Bulgaria and Speaker of the 48th National Assembly from 2022 to 2023.",
       "wikidataId": "Q2064558"
     },
     {
@@ -26714,7 +26800,7 @@
           "id": "yordanka-fandakova-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2024-11-11",
+          "startDate": "2026-04-30",
           "title": "Member of the Bulgarian National Assembly"
         },
         {
@@ -26725,7 +26811,7 @@
           "id": "yordanka-fandakova-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2026-04-30",
+          "startDate": "2024-11-11",
           "title": "Member of the Bulgarian National Assembly"
         },
         {
@@ -31738,8 +31824,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -34412,7 +34498,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://sv.wikipedia.org/wiki/Lista_%C3%B6ver_statsbes%C3%B6k_av_Carl_XVI_Gustaf_av_Sverige"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Carl_XVI_Gustaf"
         }
       ],
       "startDate": "2007-10-09",
@@ -37429,7 +37515,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Kiril_Petkov"
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_Holy_See_under_Pope_Francis"
         },
         {
           "label": "COLT dataset",
@@ -41063,8 +41149,8 @@
       "destination": {
         "city": "Odesa",
         "coordinates": [
-          30.73262,
-          46.47747
+          30.7325,
+          46.484166666
         ],
         "countryCode": "UKR",
         "region": "Europe"
@@ -42392,6 +42478,93 @@
       "startDate": "2026-09-24",
       "statusHint": null,
       "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.351666666,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2026-10-16",
+      "engagements": [
+        "On the sidelines, he took part in a meeting of the Friends of Cohesion group and a review of progress on the One Europe, One Market Roadmap."
+      ],
+      "eventName": null,
+      "id": "rumen-radev-bgr--2026-10-15--BEL",
+      "officialId": "rumen-radev-bgr",
+      "purpose": "Attended the European Council meeting, where leaders discussed European competitiveness and energy prices, the 2028–2034 Multiannual Financ…",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Rumen_Radev"
+        }
+      ],
+      "startDate": "2026-10-15",
+      "statusHint": null,
+      "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Dublin",
+        "coordinates": [
+          -6.260277777,
+          53.349722222
+        ],
+        "countryCode": "IRL",
+        "region": "Europe"
+      },
+      "endDate": "2026-11-13",
+      "engagements": [],
+      "eventName": null,
+      "id": "rumen-radev-bgr--2026-11-12--IRL",
+      "officialId": "rumen-radev-bgr",
+      "purpose": "Attended the 9th European Political Community Summit and an informal European Council meeting of leaders.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Rumen_Radev"
+        }
+      ],
+      "startDate": "2026-11-12",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.351666666,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2026-11-27",
+      "engagements": [
+        "Radev confirmed that Bulgaria would join the EU's new €45 billion support loan to Ukraine, but would not contribute to the purchase of weapons and ammunition."
+      ],
+      "eventName": null,
+      "id": "rumen-radev-bgr--2026-11-26--BEL",
+      "officialId": "rumen-radev-bgr",
+      "purpose": "Attended the European Council meeting, where leaders discussed the 2028–2034 Multiannual Financial Framework and support for Ukraine.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Rumen_Radev"
+        }
+      ],
+      "startDate": "2026-11-26",
+      "statusHint": null,
+      "type": "other"
     },
     {
       "datePrecision": "year",

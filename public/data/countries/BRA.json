@@ -254,7 +254,7 @@
           "url": "https://en.wikipedia.org/wiki/Dilma_Rousseff"
         }
       ],
-      "summary": "Dilma Vana Rousseff, known mononymously as Dilma, is a Brazilian economist and politician who served as the 36th president of Brazil from 2011 until her impeachment and removal from office on 31 August 2016. She is the only woman to have held the Brazilian presidency to date.",
+      "summary": "Dilma Vana Rousseff (Brazilian Portuguese: [ˈdʒiwmɐ ˈvɐ̃nɐ ʁuˈsɛf(i)] ; born 14 December 1947), often known mononymously as Dilma, is a Brazilian economist and politician who served as the 36th president of Brazil from 2011 until her impeachment and removal from office on 31 August 2016. She is the only woman to have held the Brazilian presidency to date.",
       "wikidataId": "Q40722"
     },
     {
@@ -739,22 +739,15 @@
           "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Linhares"
         }
       ],
-      "summary": "José Linhares was a Brazilian lawyer who briefly served as the interim president of Brazil in the final months of the Estado Novo. As President of the Supreme Federal Court, he was called by the Armed Forces to take over the Presidency following the ousting of Getúlio Vargas in 1945, to the inauguration of Eurico Gaspar Dutra, in 1946, which marked the beginning of what is known today as the Fourth Brazilian Republic.",
+      "summary": "José Linhares (28 January 1886 – 26 January 1957) was a Brazilian lawyer, judge, magistrate, and politician who briefly served as the interim president of Brazil in the final months of the Estado Novo. As President of the Supreme Federal Court, he was called by the Armed Forces to take over the Presidency following the ousting of Getúlio Vargas in 1945, to the inauguration of Eurico Gaspar Dutra, in 1946, which marked the beginning of what is known today as the Fourth Brazilian Republic.",
       "wikidataId": "Q316200"
     },
     {
       "aliases": [
-        "Luis Inacio Lula da Silva",
-        "Luis Inácio Lula da Silva",
-        "Luiz Inacio Lula Da Silva",
-        "Luiz Inacio Lula da Silva",
-        "Luiz Inacio da Silva",
-        "Luiz Inácio",
-        "Luiz Inácio \"Lula\" da Silva",
-        "Luiz Inácio da Silva",
-        "Lula",
-        "Lula da Silva",
-        "Luís Inácio Lula da Silva"
+        "Luiz Inàcio",
+        "Luiz Inàcio \"Lula\" da Silva",
+        "Luiz Inàcio da Silva",
+        "Lula"
       ],
       "countryCode": "BRA",
       "fullName": "Luiz Inácio Lula da Silva",
@@ -808,7 +801,7 @@
           "url": "https://en.wikipedia.org/wiki/Luiz_In%C3%A1cio_Lula_da_Silva"
         }
       ],
-      "summary": "Luiz Inácio Lula da Silva, known mononymously as Lula, is a Brazilian politician, trade unionist and former metalworker who has served as president of Brazil since 2023 and from 2003 to 2011. He is a member of the Workers' Party.",
+      "summary": "Luiz Inácio Lula da Silva (born Luiz Inácio da Silva, 27 October 1945), known mononymously as Lula, is a Brazilian politician, trade unionist, and former metalworker who has served as the 39th president of Brazil since 2023. A member of the Workers' Party, he served as the 35th president from 2003 to 2011.",
       "wikidataId": "Q37181"
     },
     {
@@ -934,7 +927,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Pascoal_Ranieri_Mazzilli"
+          "url": "https://en.wikipedia.org/wiki/Ranieri_Mazzilli"
         }
       ],
       "summary": "Pascoal Ranieri Mazzilli was a Brazilian politician who served as Federal Deputy from 1951 to 1967 and President of the Chamber of Deputies (speaker of the house) from 1958 to 1965. During his term as speaker of the house, he served twice as interim president of Brazil for a few weeks, first in 1961, after the resignation of Jânio Quadros (as vice-president João Goulart was outside the country), and again in 1964, after Goulart, who had then succeeded him as president, was deposed in the military coup d'état of that year.",
@@ -1776,63 +1769,33 @@
       "wikidataId": "Q9587826"
     },
     {
-      "aliases": [
-        "Agnelo dos Santos Queiroz Filho"
-      ],
+      "aliases": [],
       "countryCode": "BRA",
-      "fullName": "Agnelo Queiroz",
-      "id": "agnelo-queiroz",
-      "party": "Workers' Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/AgneloQueiroz2010.jpg?width=160",
+      "fullName": "Alan Porto",
+      "id": "alan-porto",
+      "party": null,
+      "photoUrl": null,
       "positions": [
         {
           "categories": [
             "minister"
           ],
-          "endDate": "2006-03-31",
-          "id": "agnelo-queiroz-p1",
-          "ministry": "Ministry of Sports of Brazil",
-          "portfolio": "youth",
-          "startDate": "2003-01-01",
-          "title": "Minister of Sports of Brazil"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "agnelo-queiroz-p2",
+          "endDate": "2026-04-02",
+          "id": "alan-porto-p1",
           "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Federal deputy of the Distrito Federal",
-          "undated": true
-        },
-        {
-          "categories": [
-            "regional_leader"
-          ],
-          "endDate": null,
-          "id": "agnelo-queiroz-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Governor of the Federal District",
-          "undated": true
+          "portfolio": "education",
+          "startDate": "2020-11-01",
+          "title": "Secretary of State for Education of Mato Grosso"
         }
       ],
       "sources": [
         {
           "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q13564542"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Agnelo_Queiroz"
+          "url": "https://www.wikidata.org/wiki/Q141807614"
         }
       ],
-      "summary": "Agnelo dos Santos Queiroz Filho (born November 9, 1958) is a Brazilian politician and member of the Workers' Party (PT) since 2008. He has served as the Governor of the Federal District of Brazil from January 1, 2011 until December 31, 2014.",
-      "wikidataId": "Q13564542"
+      "summary": "Brazilian public official.",
+      "wikidataId": "Q141807614"
     },
     {
       "aliases": [],
@@ -2131,6 +2094,35 @@
       "wikidataId": "Q24035068"
     },
     {
+      "aliases": [],
+      "countryCode": "BRA",
+      "fullName": "Alexandre Bustamante",
+      "id": "alexandre-bustamante",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2022-01-01",
+          "id": "alexandre-bustamante-p1",
+          "ministry": null,
+          "portfolio": "home_affairs",
+          "startDate": "2019-01-01",
+          "title": "Secretary of State for Public Security of Mato Grosso"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141807619"
+        }
+      ],
+      "summary": "Brazilian public official.",
+      "wikidataId": "Q141807619"
+    },
+    {
       "aliases": [
         "Xandão"
       ],
@@ -2240,7 +2232,7 @@
           "url": "https://www.wikidata.org/wiki/Q16488184"
         }
       ],
-      "summary": "Civil servant, Brazil.",
+      "summary": "",
       "wikidataId": "Q16488184"
     },
     {
@@ -2597,6 +2589,60 @@
       "wikidataId": "Q9604132"
     },
     {
+      "aliases": [
+        "Prof Allan"
+      ],
+      "countryCode": "BRA",
+      "fullName": "Allan Kardec Pinto Acosta Benitez",
+      "id": "allan-kardec-pinto-acosta-benitez",
+      "party": "Workers' Party",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-04-02",
+          "id": "allan-kardec-pinto-acosta-benitez-p1",
+          "ministry": null,
+          "portfolio": "science",
+          "startDate": "2023-01-01",
+          "title": "Secretary of State for Science, Technology and Innovation of Mato Grosso"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2020-07-01",
+          "id": "allan-kardec-pinto-acosta-benitez-p2",
+          "ministry": null,
+          "portfolio": "culture",
+          "startDate": "2019-02-01",
+          "title": "Secretary of State for Culture, Sport and Leisure of Mato Grosso"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "allan-kardec-pinto-acosta-benitez-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "State deputy of Mato Grosso",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q59245174"
+        }
+      ],
+      "summary": "Brazilian politician.",
+      "wikidataId": "Q59245174"
+    },
+    {
       "aliases": [],
       "countryCode": "BRA",
       "fullName": "Aloísio Guimarães Sotero",
@@ -2622,7 +2668,7 @@
           "url": "https://www.wikidata.org/wiki/Q16488916"
         }
       ],
-      "summary": "Civil servant, Brazil.",
+      "summary": "",
       "wikidataId": "Q16488916"
     },
     {
@@ -2896,8 +2942,19 @@
           "categories": [
             "legislator"
           ],
-          "endDate": "2027-01-31",
+          "endDate": null,
           "id": "andre-fufuca-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2027-02-01",
+          "title": "Maranhão senator"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2027-01-31",
+          "id": "andre-fufuca-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2023-02-01",
@@ -2908,7 +2965,7 @@
             "legislator"
           ],
           "endDate": "2023-01-31",
-          "id": "andre-fufuca-p3",
+          "id": "andre-fufuca-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2019-02-01",
@@ -2919,7 +2976,7 @@
             "legislator"
           ],
           "endDate": "2019-01-31",
-          "id": "andre-fufuca-p4",
+          "id": "andre-fufuca-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "2015-02-01",
@@ -2930,7 +2987,7 @@
             "legislator"
           ],
           "endDate": "2015-01-31",
-          "id": "andre-fufuca-p5",
+          "id": "andre-fufuca-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": "2011-02-01",
@@ -3019,6 +3076,35 @@
       "wikidataId": "Q60396070"
     },
     {
+      "aliases": [],
+      "countryCode": "BRA",
+      "fullName": "Andreia Fujioka",
+      "id": "andreia-fujioka",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "andreia-fujioka-p1",
+          "ministry": null,
+          "portfolio": "agriculture",
+          "startDate": "2024-07-23",
+          "title": "Secretary of State for Family Farming of Mato Grosso"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141807477"
+        }
+      ],
+      "summary": "Brazilian public official.",
+      "wikidataId": "Q141807477"
+    },
+    {
       "aliases": [
         "Ângela Cristina Santos Guimarães"
       ],
@@ -3055,7 +3141,7 @@
       "fullName": "Ângelo Amaury Stábile",
       "id": "angelo-amaury-stabile",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Amaury_Stabile_(1980).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -3233,7 +3319,7 @@
       "countryCode": "BRA",
       "fullName": "Anielle Franco",
       "id": "anielle-franco",
-      "party": null,
+      "party": "Workers' Party",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2023-01-26_Anielle_Franco.JPG?width=160",
       "positions": [
         {
@@ -3246,6 +3332,17 @@
           "portfolio": null,
           "startDate": "2023-01-01",
           "title": "Minister of Racial Equality of Brazil"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "anielle-franco-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2027-02-01",
+          "title": "Federal deputy of Rio de Janeiro"
         }
       ],
       "sources": [
@@ -3320,7 +3417,7 @@
           "url": "https://www.wikidata.org/wiki/Q16491311"
         }
       ],
-      "summary": "Civil servant, Brazil.",
+      "summary": "",
       "wikidataId": "Q16491311"
     },
     {
@@ -3882,6 +3979,46 @@
     {
       "aliases": [],
       "countryCode": "BRA",
+      "fullName": "Basílio Bezerra",
+      "id": "basilio-bezerra",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "basilio-bezerra-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2019-01-01",
+          "title": "Secretary of State for Planning and Management of Mato Grosso"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2019-01-01",
+          "id": "basilio-bezerra-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "President of Mato Grosso Saúde"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141807495"
+        }
+      ],
+      "summary": "Brazilian public official.",
+      "wikidataId": "Q141807495"
+    },
+    {
+      "aliases": [],
+      "countryCode": "BRA",
       "fullName": "Benedito Costa Neto",
       "id": "benedito-costa-neto",
       "party": null,
@@ -4098,7 +4235,7 @@
       "fullName": "Bruno Moretti",
       "id": "bruno-moretti",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bruno_Moretti_na_Comiss%C3%A3o_Mista_de_Or%C3%A7amento_(novembro_de_2026).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -4116,10 +4253,14 @@
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/brazil/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bruno_Moretti_(politician)"
         }
       ],
-      "summary": "",
-      "wikidataId": null
+      "summary": "Bruno Moretti is a Brazilian economist and civil servant in the federal government of Brazil. He holds a bachelor's degree in Economics from Fluminense Federal University (2002), a master's degree in Economics of Industry and Technology from the Federal University of Rio de Janeiro (2004), and a PhD in Sociology from the University of Brasília (2012).",
+      "wikidataId": "Q141274500"
     },
     {
       "aliases": [],
@@ -4992,6 +5133,35 @@
       "wikidataId": "Q1053159"
     },
     {
+      "aliases": [],
+      "countryCode": "BRA",
+      "fullName": "César Augusto de Camargo Roveri",
+      "id": "cesar-augusto-de-camargo-roveri",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-04-02",
+          "id": "cesar-augusto-de-camargo-roveri-p1",
+          "ministry": null,
+          "portfolio": "home_affairs",
+          "startDate": "2023-01-01",
+          "title": "Secretary of State for Public Security of Mato Grosso"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141807620"
+        }
+      ],
+      "summary": "Brazilian public official.",
+      "wikidataId": "Q141807620"
+    },
+    {
       "aliases": [
         "César Augusto Rabelo Borges"
       ],
@@ -5131,6 +5301,35 @@
       ],
       "summary": "Civil engineer and Brazilian politician, former governor of the state of Bahia.",
       "wikidataId": "Q3700022"
+    },
+    {
+      "aliases": [],
+      "countryCode": "BRA",
+      "fullName": "Cesar Miranda Lima",
+      "id": "cesar-miranda-lima",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-04-06",
+          "id": "cesar-miranda-lima-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2019-01-01",
+          "title": "Secretary of State for Economic Development of Mato Grosso"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141807612"
+        }
+      ],
+      "summary": "Brazilian public official.",
+      "wikidataId": "Q141807612"
     },
     {
       "aliases": [
@@ -5689,12 +5888,14 @@
       "wikidataId": "Q10264121"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Dario Carnevalli Durigan"
+      ],
       "countryCode": "BRA",
       "fullName": "Dario Durigan",
       "id": "dario-durigan",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dario_Durigan_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -5712,10 +5913,54 @@
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/brazil/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dario_Durigan"
         }
       ],
-      "summary": "",
-      "wikidataId": null
+      "summary": "Dario Carnevalli Durigan (born 9 May 1984) is a Brazilian lawyer and public administrator who has served as Brazilian Minister of Finance since 2026. He previously served as Executive Secretary of the Ministry of Finance of Brazil from 2023 to 2026, where he was responsible for coordinating the ministry's internal administration and helping oversee the formulation and implementation of Brazil's fiscal and economic policies.",
+      "wikidataId": "Q138701904"
+    },
+    {
+      "aliases": [],
+      "countryCode": "BRA",
+      "fullName": "David Moura",
+      "id": "david-moura",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "david-moura-p1",
+          "ministry": null,
+          "portfolio": "culture",
+          "startDate": "2026-01-23",
+          "title": "Secretary of State for Culture, Sport and Leisure of Mato Grosso"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-01-05",
+          "id": "david-moura-p2",
+          "ministry": null,
+          "portfolio": "culture",
+          "startDate": "2024-06-01",
+          "title": "Secretary of State for Culture, Sport and Leisure of Mato Grosso"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141807481"
+        }
+      ],
+      "summary": "Brazilian public official.",
+      "wikidataId": "Q141807481"
     },
     {
       "aliases": [
@@ -5842,6 +6087,57 @@
       ],
       "summary": "Dilson Domingos Funaro (October 23, 1933 – April 12, 1989) was a Brazilian businessman and politician, owner of the toy company Indústria de Brinquedos Trol. He was also CEO of the Brazilian Development Bank and later Finance Minister of Brazil during the term of President José Sarney, from August 1985 to April 1987.",
       "wikidataId": "Q8559941"
+    },
+    {
+      "aliases": [],
+      "countryCode": "BRA",
+      "fullName": "Dimorvan Alencar Brescancim",
+      "id": "dimorvan-alencar-brescancim",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "dimorvan-alencar-brescancim-p1",
+          "ministry": null,
+          "portfolio": "science",
+          "startDate": "2026-04-13",
+          "title": "Secretary of State for Science, Technology and Innovation of Mato Grosso"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2026-01-01",
+          "id": "dimorvan-alencar-brescancim-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2023-01-01",
+          "title": "Deputy Secretary for Professional and Higher Education of Mato Grosso"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2004-01-01",
+          "id": "dimorvan-alencar-brescancim-p3",
+          "ministry": null,
+          "portfolio": "science",
+          "startDate": null,
+          "title": "Secretary of State for Science, Technology and Innovation of Mato Grosso"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141807119"
+        }
+      ],
+      "summary": "Brazilian educator and politician.",
+      "wikidataId": "Q141807119"
     },
     {
       "aliases": [],
@@ -6134,73 +6430,6 @@
       ],
       "summary": "Brazilian economist (1907-1980).",
       "wikidataId": "Q10270710"
-    },
-    {
-      "aliases": [],
-      "countryCode": "BRA",
-      "fullName": "Eduardo Pazuello",
-      "id": "eduardo-pazuello",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eduardo_Pazuello.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2023-12-10",
-          "id": "eduardo-pazuello-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2021-06-01",
-          "title": "Secretary of Strategic Affairs of the Presidency"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2021-03-23",
-          "id": "eduardo-pazuello-p2",
-          "ministry": "Ministry of Health of Brazil",
-          "portfolio": "health",
-          "startDate": "2020-09-16",
-          "title": "Minister of Health of Brazil"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2020-09-16",
-          "id": "eduardo-pazuello-p3",
-          "ministry": "Ministry of Health of Brazil",
-          "portfolio": "health",
-          "startDate": "2020-06-02",
-          "title": "Minister of Health of Brazil"
-        },
-        {
-          "categories": [
-            "senior_official"
-          ],
-          "endDate": null,
-          "id": "eduardo-pazuello-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "State secretary of Roraima",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q94787924"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Eduardo_Pazuello"
-        }
-      ],
-      "summary": "Eduardo Pazuello (born 19 July 1963) is a Brazilian divisional general of the Brazilian Army and politician, he served as Minister of Health between 2020 and 2021.",
-      "wikidataId": "Q94787924"
     },
     {
       "aliases": [],
@@ -6822,6 +7051,64 @@
     {
       "aliases": [],
       "countryCode": "BRA",
+      "fullName": "Fábio Pimenta",
+      "id": "fabio-pimenta",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "fabio-pimenta-p1",
+          "ministry": null,
+          "portfolio": "finance",
+          "startDate": "2026-04-02",
+          "title": "Secretary of State for Finance of Mato Grosso"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141807487"
+        }
+      ],
+      "summary": "Brazilian public official.",
+      "wikidataId": "Q141807487"
+    },
+    {
+      "aliases": [],
+      "countryCode": "BRA",
+      "fullName": "Felipe Florêncio",
+      "id": "felipe-florencio",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "felipe-florencio-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-08-07",
+          "title": "Attorney General of the State of Mato Grosso"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141807497"
+        }
+      ],
+      "summary": "Brazilian public official.",
+      "wikidataId": "Q141807497"
+    },
+    {
+      "aliases": [],
+      "countryCode": "BRA",
       "fullName": "Fernanda Mahiaveli",
       "id": "fernanda-mahiaveli",
       "party": null,
@@ -6875,7 +7162,7 @@
           "url": "https://www.wikidata.org/wiki/Q10281240"
         }
       ],
-      "summary": "Civil servant, Brazil.",
+      "summary": "",
       "wikidataId": "Q10281240"
     },
     {
@@ -7053,6 +7340,35 @@
       "wikidataId": "Q10281505"
     },
     {
+      "aliases": [],
+      "countryCode": "BRA",
+      "fullName": "Flávia Soares",
+      "id": "flavia-soares",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "flavia-soares-p1",
+          "ministry": null,
+          "portfolio": "education",
+          "startDate": "2026-04-09",
+          "title": "Secretary of State for Education of Mato Grosso"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141807485"
+        }
+      ],
+      "summary": "Brazilian public official.",
+      "wikidataId": "Q141807485"
+    },
+    {
       "aliases": [
         "Flávio Dino de Castro e Costa",
         "Former Governor Flávio Dino",
@@ -7223,6 +7539,35 @@
       ],
       "summary": "Brazilian jurist, lawyer and academic.",
       "wikidataId": "Q120355851"
+    },
+    {
+      "aliases": [],
+      "countryCode": "BRA",
+      "fullName": "Francisco de Assis da Silva Lopes",
+      "id": "francisco-de-assis-da-silva-lopes",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-08-07",
+          "id": "francisco-de-assis-da-silva-lopes-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Attorney General of the State of Mato Grosso"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141807617"
+        }
+      ],
+      "summary": "Brazilian public official.",
+      "wikidataId": "Q141807617"
     },
     {
       "aliases": [],
@@ -7704,6 +8049,35 @@
       "wikidataId": "Q5441710"
     },
     {
+      "aliases": [],
+      "countryCode": "BRA",
+      "fullName": "Gilberto Figueiredo",
+      "id": "gilberto-figueiredo",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-04-02",
+          "id": "gilberto-figueiredo-p1",
+          "ministry": null,
+          "portfolio": "health",
+          "startDate": null,
+          "title": "Secretary of State for Health of Mato Grosso"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141807618"
+        }
+      ],
+      "summary": "Brazilian public official.",
+      "wikidataId": "Q141807618"
+    },
+    {
       "aliases": [
         "Gilberto Passos Gil Moreira"
       ],
@@ -7885,41 +8259,6 @@
       "wikidataId": "Q2362405"
     },
     {
-      "aliases": [
-        "Gilson Machado"
-      ],
-      "countryCode": "BRA",
-      "fullName": "Gilson Machado Neto",
-      "id": "gilson-machado-neto",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gilson_Machado_Neto_(cropped).jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2022-03-31",
-          "id": "gilson-machado-neto-p1",
-          "ministry": "Ministry of Tourism of Brazil",
-          "portfolio": "tourism",
-          "startDate": "2020-12-09",
-          "title": "Minister of Tourism of Brazil"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q104605629"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Gilson_Machado_Neto"
-        }
-      ],
-      "summary": "Gilson Machado Guimarães Neto, commonly known as Gilson Machado Neto, is a Brazilian entrepreneur, politician and was the Minister of Tourism under the government of Jair Bolsonaro. He replaced the licensed federal deputy Marcelo Álvaro Antônio (PSL).",
-      "wikidataId": "Q104605629"
-    },
-    {
       "aliases": [],
       "countryCode": "BRA",
       "fullName": "Golbery do Couto e Silva",
@@ -7997,6 +8336,35 @@
       ],
       "summary": "Grace Maria Fernandes Mendonça (born 17 October 1968 in Januária) is a Brazilian lawyer, university professor and former Attorney General of Brazil, appointed by president Michel Temer after the resignation of Fábio Medina Osório.",
       "wikidataId": "Q26884925"
+    },
+    {
+      "aliases": [],
+      "countryCode": "BRA",
+      "fullName": "Grasielle Paes Silva Bugalho",
+      "id": "grasielle-paes-silva-bugalho",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2025-06-12",
+          "id": "grasielle-paes-silva-bugalho-p1",
+          "ministry": null,
+          "portfolio": "social_affairs",
+          "startDate": "2023-05-23",
+          "title": "Secretary of State for Social Assistance and Citizenship of Mato Grosso"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141807621"
+        }
+      ],
+      "summary": "Brazilian public official.",
+      "wikidataId": "Q141807621"
     },
     {
       "aliases": [],
@@ -8174,51 +8542,6 @@
       ],
       "summary": "Gustavo Henrique Rigodanzo Canuto (4 July 1978) is a Brazilian engineer and politician, former Minister of Regional Development.",
       "wikidataId": "Q60395001"
-    },
-    {
-      "aliases": [],
-      "countryCode": "BRA",
-      "fullName": "Gustavo do Vale Rocha",
-      "id": "gustavo-do-vale-rocha",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gustavo_do_Vale_Rocha_(17877638766)_(cropped).jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2018-12-31",
-          "id": "gustavo-do-vale-rocha-p1",
-          "ministry": "Ministry of Human Rights of Brazil",
-          "portfolio": null,
-          "startDate": "2018-02-20",
-          "title": "Minister of Human Rights of Brazil"
-        },
-        {
-          "categories": [
-            "senior_official"
-          ],
-          "endDate": null,
-          "id": "gustavo-do-vale-rocha-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "State secretary of the Federal District",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q51882293"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Gustavo_do_Vale_Rocha"
-        }
-      ],
-      "summary": "Gustavo do Vale Rocha (born 23 January 1973) is a Brazilian politician serving as chief of staff to Ibaneis Rocha since 2020. From February to December 2018, he served as minister of human rights.",
-      "wikidataId": "Q51882293"
     },
     {
       "aliases": [],
@@ -8550,7 +8873,7 @@
       "countryCode": "BRA",
       "fullName": "Hélio Peluffo Filho",
       "id": "helio-peluffo-filho",
-      "party": null,
+      "party": "Progressive Party",
       "photoUrl": null,
       "positions": [
         {
@@ -8563,6 +8886,17 @@
           "portfolio": null,
           "startDate": "2023-01-01",
           "title": "Secretary of State for Infrastructure of Mato Grosso do Sul"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "helio-peluffo-filho-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2027-02-01",
+          "title": "State deputy of Mato Grosso do Sul"
         }
       ],
       "sources": [
@@ -9081,7 +9415,7 @@
       "countryCode": "BRA",
       "fullName": "Jader Barbalho Filho",
       "id": "jader-barbalho-filho",
-      "party": null,
+      "party": "Democratic Movement Party",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/02.01.2023_-_Posse_de_Jader_Filho%2C_Ministro_de_Estado_das_Cidades_(52626809793)_(cropped).jpg?width=160",
       "positions": [
         {
@@ -9094,6 +9428,17 @@
           "portfolio": null,
           "startDate": "2023-01-01",
           "title": "City minister of Brazil"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "jader-barbalho-filho-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2027-02-01",
+          "title": "Federal deputy of Pará"
         }
       ],
       "sources": [
@@ -9106,7 +9451,7 @@
           "url": "https://en.wikipedia.org/wiki/Jader_Barbalho_Filho"
         }
       ],
-      "summary": "Jader Fontenelle Barbalho Filho (born June 24, 1976) is a Brazilian public official affiliated with the Brazilian Democratic Movement (MDB) party. Since 2023, he has served as Minister of Cities in the cabinet of President Luiz Inácio Lula da Silva.",
+      "summary": "Jader Fontenelle Barbalho Filho (born 24 June 1976) is a Brazilian public official affiliated with the Brazilian Democratic Movement (MDB) party. Since 2023, he has served as Minister of Cities in the cabinet of President Luiz Inácio Lula da Silva.",
       "wikidataId": "Q115945653"
     },
     {
@@ -9273,6 +9618,35 @@
       "wikidataId": "Q10305370"
     },
     {
+      "aliases": [],
+      "countryCode": "BRA",
+      "fullName": "Jefferson Neves",
+      "id": "jefferson-neves",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2024-06-01",
+          "id": "jefferson-neves-p1",
+          "ministry": null,
+          "portfolio": "culture",
+          "startDate": "2022-04-01",
+          "title": "Secretary of State for Culture, Sport and Leisure of Mato Grosso"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141807611"
+        }
+      ],
+      "summary": "Brazilian public official.",
+      "wikidataId": "Q141807611"
+    },
+    {
       "aliases": [
         "Joao Augusto de Araujo Castro"
       ],
@@ -9392,7 +9766,7 @@
           "url": "https://www.wikidata.org/wiki/Q10312521"
         }
       ],
-      "summary": "Civil servant, Brazil.",
+      "summary": "",
       "wikidataId": "Q10312521"
     },
     {
@@ -9609,7 +9983,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Joaquim_Alvaro_Pereira_Leite"
+          "url": "https://en.wikipedia.org/wiki/Joaquim_Leite"
         }
       ],
       "summary": "Joaquim Alvaro Pereira Leite (born December 8, 1967) is a Brazilian politician who served as Brazil's Environment Minister in the Jair Bolsonaro Government. Prior to his appointment, Joaquim Alvaro Pereira Leite was responsible for the Amazon and Environmental Services Secretariat at the Ministry of the Environment.",
@@ -10644,7 +11018,7 @@
           "url": "https://www.wikidata.org/wiki/Q10309982"
         }
       ],
-      "summary": "Civil servant, Brazil.",
+      "summary": "",
       "wikidataId": "Q10309982"
     },
     {
@@ -10831,7 +11205,7 @@
           "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_M%C3%BAcio"
         }
       ],
-      "summary": "José Múcio Monteiro Filho (born 25 September 1948) is a Brazilian civil engineer and politician, affiliated with the Democratic Renewal Party (PRD), and is currently Brazil's Defense Minister. He had previously been Minister and president of the Federal Court of Audits (TCU) during the first Luiz Inácio Lula da Silva government and Minister of Institutional Relations during the same government.",
+      "summary": "José Múcio Monteiro Filho (born 25 September 1948) is a Brazilian civil engineer and politician, affiliated with the Democratic Renewal Party (PRD), and is currently Brazil's Defense Minister. He had previously been Justice and president of the Federal Court of Audits (TCU) during the first Luiz Inácio Lula da Silva government and Minister of Institutional Relations during the same government.",
       "wikidataId": "Q10310181"
     },
     {
@@ -10932,6 +11306,35 @@
       ],
       "summary": "Brazilian politician (1899-1977).",
       "wikidataId": "Q10310630"
+    },
+    {
+      "aliases": [],
+      "countryCode": "BRA",
+      "fullName": "Juliano Melo",
+      "id": "juliano-melo",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "juliano-melo-p1",
+          "ministry": null,
+          "portfolio": "health",
+          "startDate": "2026-04-02",
+          "title": "Secretary of State for Health of Mato Grosso"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141807499"
+        }
+      ],
+      "summary": "Brazilian public official.",
+      "wikidataId": "Q141807499"
     },
     {
       "aliases": [
@@ -11090,8 +11493,19 @@
           "categories": [
             "legislator"
           ],
-          "endDate": "2023-01-31",
+          "endDate": null,
           "id": "juscelino-rezende-filho-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2027-02-01",
+          "title": "Federal deputy of Maranhão"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2023-01-31",
+          "id": "juscelino-rezende-filho-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2019-02-01",
@@ -11102,7 +11516,7 @@
             "legislator"
           ],
           "endDate": "2019-01-31",
-          "id": "juscelino-rezende-filho-p4",
+          "id": "juscelino-rezende-filho-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "2015-02-01",
@@ -11196,6 +11610,64 @@
     {
       "aliases": [],
       "countryCode": "BRA",
+      "fullName": "Klebson Gomes",
+      "id": "klebson-gomes",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "klebson-gomes-p1",
+          "ministry": null,
+          "portfolio": "social_affairs",
+          "startDate": "2025-06-17",
+          "title": "Secretary of State for Social Assistance and Citizenship of Mato Grosso"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141807504"
+        }
+      ],
+      "summary": "Brazilian public official.",
+      "wikidataId": "Q141807504"
+    },
+    {
+      "aliases": [],
+      "countryCode": "BRA",
+      "fullName": "Laice Souza",
+      "id": "laice-souza",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "laice-souza-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2021-07-16",
+          "title": "Secretary of State for Communication of Mato Grosso"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141807475"
+        }
+      ],
+      "summary": "Brazilian public official.",
+      "wikidataId": "Q141807475"
+    },
+    {
+      "aliases": [],
+      "countryCode": "BRA",
       "fullName": "Leandro Cruz Fróes da Silva",
       "id": "leandro-cruz-froes-da-silva",
       "party": null,
@@ -11223,7 +11695,9 @@
       "wikidataId": "Q61000437"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Leonardo Osvaldo Barchini Rosa"
+      ],
       "countryCode": "BRA",
       "fullName": "Leonardo Barchini",
       "id": "leonardo-barchini",
@@ -11537,6 +12011,35 @@
       ],
       "summary": "Brazilian magistrate.",
       "wikidataId": "Q10321627"
+    },
+    {
+      "aliases": [],
+      "countryCode": "BRA",
+      "fullName": "Luiz Arthur de Oliveira Ribeiro",
+      "id": "luiz-arthur-de-oliveira-ribeiro",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2024-07-23",
+          "id": "luiz-arthur-de-oliveira-ribeiro-p1",
+          "ministry": null,
+          "portfolio": "agriculture",
+          "startDate": "2024-01-01",
+          "title": "Secretary of State for Family Farming of Mato Grosso"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141807610"
+        }
+      ],
+      "summary": "Brazilian public official.",
+      "wikidataId": "Q141807610"
     },
     {
       "aliases": [
@@ -12140,6 +12643,35 @@
     {
       "aliases": [],
       "countryCode": "BRA",
+      "fullName": "Marcelo de Oliveira",
+      "id": "marcelo-de-oliveira",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "marcelo-de-oliveira-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2019-01-01",
+          "title": "Secretary of State for Infrastructure and Logistics of Mato Grosso"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141807489"
+        }
+      ],
+      "summary": "Brazilian public official.",
+      "wikidataId": "Q141807489"
+    },
+    {
+      "aliases": [],
+      "countryCode": "BRA",
       "fullName": "Marcelo Queiroga",
       "id": "marcelo-queiroga",
       "party": null,
@@ -12703,6 +13235,35 @@
       "wikidataId": "Q59572093"
     },
     {
+      "aliases": [],
+      "countryCode": "BRA",
+      "fullName": "Marcos da Costa",
+      "id": "marcos-da-costa",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "marcos-da-costa-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2023-01-01",
+          "title": "Secretary for the Rights of Persons with Disabilities of the State of São Paulo"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141810361"
+        }
+      ],
+      "summary": "Brazilian lawyer, state secretary of São Paulo.",
+      "wikidataId": "Q141810361"
+    },
+    {
       "aliases": [
         "Marcos de Barros Freire"
       ],
@@ -12779,63 +13340,6 @@
       ],
       "summary": "Brazilian politician.",
       "wikidataId": "Q10325438"
-    },
-    {
-      "aliases": [],
-      "countryCode": "BRA",
-      "fullName": "Marcos Jorge de Lima",
-      "id": "marcos-jorge-de-lima",
-      "party": "Republicans",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/MARCOS_JORGE_DE_LIMA_-_3.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2018-12-31",
-          "id": "marcos-jorge-de-lima-p1",
-          "ministry": "Ministry of Industry, Foreign Trade and Services of Brazil",
-          "portfolio": "foreign_affairs",
-          "startDate": "2018-01-04",
-          "title": "Minister of Industry, Foreign Trade and Services of Brazil"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "marcos-jorge-de-lima-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "State deputy of Roraima",
-          "undated": true
-        },
-        {
-          "categories": [
-            "senior_official"
-          ],
-          "endDate": null,
-          "id": "marcos-jorge-de-lima-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "State secretary of Roraima",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q30931656"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Marcos_Jorge"
-        }
-      ],
-      "summary": "Marcos Jorge de Lima (born 31 March 1979) is a Brazilian politician serving as a member of the Legislative Assembly of Roraima since 2023. From January to December 2018, he served as minister of development, industry, trade and services.",
-      "wikidataId": "Q30931656"
     },
     {
       "aliases": [
@@ -13150,41 +13654,6 @@
     },
     {
       "aliases": [
-        "Mario Frias"
-      ],
-      "countryCode": "BRA",
-      "fullName": "Mário Frias",
-      "id": "mario-frias",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/M%C3%A1rio_Frias_em_2020.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2022-03-31",
-          "id": "mario-frias-p1",
-          "ministry": "Ministry of Culture of Brazil",
-          "portfolio": "culture",
-          "startDate": "2020-06-23",
-          "title": "Minister of Culture of Brazil"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q6949721"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/M%C3%A1rio_Frias"
-        }
-      ],
-      "summary": "Mário Luís Frias (born 9 October 1971) is a Brazilian actor, screenwriter, and television host. He served as Special Secretary of Culture, a cabinet position in president Jair Bolsonaro's federal administration from 2020 to 2022.",
-      "wikidataId": "Q6949721"
-    },
-    {
-      "aliases": [
         "Mario Simonsen"
       ],
       "countryCode": "BRA",
@@ -13264,6 +13733,35 @@
     {
       "aliases": [],
       "countryCode": "BRA",
+      "fullName": "Marioneide Kliemaschewsk",
+      "id": "marioneide-kliemaschewsk",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2020-10-30",
+          "id": "marioneide-kliemaschewsk-p1",
+          "ministry": null,
+          "portfolio": "education",
+          "startDate": null,
+          "title": "Secretary of State for Education of Mato Grosso"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141807613"
+        }
+      ],
+      "summary": "Brazilian public official.",
+      "wikidataId": "Q141807613"
+    },
+    {
+      "aliases": [],
+      "countryCode": "BRA",
       "fullName": "Marivaldo de Castro Pereira",
       "id": "marivaldo-de-castro-pereira",
       "party": "Socialism and Freedom Party",
@@ -13319,6 +13817,35 @@
       ],
       "summary": "Brazilian sociologist and teacher, former minister of National Integration.",
       "wikidataId": "Q100275893"
+    },
+    {
+      "aliases": [],
+      "countryCode": "BRA",
+      "fullName": "Mauren Lazzaretti",
+      "id": "mauren-lazzaretti",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "mauren-lazzaretti-p1",
+          "ministry": null,
+          "portfolio": "environment",
+          "startDate": "2019-01-02",
+          "title": "Secretary of State for the Environment of Mato Grosso"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141807493"
+        }
+      ],
+      "summary": "Brazilian public official.",
+      "wikidataId": "Q141807493"
     },
     {
       "aliases": [],
@@ -13532,6 +14059,46 @@
     {
       "aliases": [],
       "countryCode": "BRA",
+      "fullName": "Mayran Beckman Benicio",
+      "id": "mayran-beckman-benicio",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "mayran-beckman-benicio-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-04-01",
+          "title": "Secretary of State for Economic Development of Mato Grosso"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2026-04-13",
+          "id": "mayran-beckman-benicio-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2023-01-01",
+          "title": "President of Desenvolve MT"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141807483"
+        }
+      ],
+      "summary": "Brazilian public official.",
+      "wikidataId": "Q141807483"
+    },
+    {
+      "aliases": [],
+      "countryCode": "BRA",
       "fullName": "Mem de Azambuja Sá",
       "id": "mem-de-azambuja-sa",
       "party": null,
@@ -13668,87 +14235,6 @@
       ],
       "summary": "Miguel Reale Júnior (born 18 April 1944) is a Brazilian jurist, politician, professor and lawyer. He was professor of Criminal Law at University of São Paulo (USP) and Minister of Justice in the government of Fernando Henrique Cardoso.",
       "wikidataId": "Q10329841"
-    },
-    {
-      "aliases": [
-        "Miguel Soldatelli Rossetto"
-      ],
-      "countryCode": "BRA",
-      "fullName": "Miguel Rossetto",
-      "id": "miguel-rossetto",
-      "party": "Workers' Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Miguel_Rossetto_ap%C3%B3s_encontro_com_Lula.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2016-05-12",
-          "id": "miguel-rossetto-p1",
-          "ministry": "Ministry of Labour of Brazil",
-          "portfolio": "labour",
-          "startDate": "2015-10-02",
-          "title": "Minister of Labour of Brazil"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2015-10-02",
-          "id": "miguel-rossetto-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2015-01-01",
-          "title": "Secretary-General of the Presidency"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2006-03-31",
-          "id": "miguel-rossetto-p3",
-          "ministry": "Ministry of agrarian development of Brazil",
-          "portfolio": null,
-          "startDate": "2003-01-01",
-          "title": "Minister of agrarian development of Brazil"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "miguel-rossetto-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Federal deputy of Rio Grande do Sul",
-          "undated": true
-        },
-        {
-          "categories": [
-            "regional_leader"
-          ],
-          "endDate": null,
-          "id": "miguel-rossetto-p5",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Vice governor of Rio Grande do Sul",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q10329852"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Miguel_Rossetto"
-        }
-      ],
-      "summary": "Miguel Soldatelli Rossetto (born 4 May 1960) is a Brazilian sociologist, trade unionist, and politician affiliated with the Workers' Party (PT), which he helped to establish along with the Central Única dos Trabalhadores (CUT). Rossetto was the minister of Agrarian Development in both the first Lula and Rousseff administrations; he was also the president of Petrobras Biocombustível from May 2009 to March 2014, and later became the Secretary-General of the President of the Republic and the Minister of Labour and Employment in the Rousseff administration.",
-      "wikidataId": "Q10329852"
     },
     {
       "aliases": [],
@@ -14348,13 +14834,42 @@
       "wikidataId": "Q18278678"
     },
     {
+      "aliases": [],
+      "countryCode": "BRA",
+      "fullName": "Nilton Borgato",
+      "id": "nilton-borgato",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "nilton-borgato-p1",
+          "ministry": null,
+          "portfolio": "science",
+          "startDate": "2019-01-02",
+          "title": "Secretary of State for Science, Technology and Innovation of Mato Grosso"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141807645"
+        }
+      ],
+      "summary": "Brazilian public official.",
+      "wikidataId": "Q141807645"
+    },
+    {
       "aliases": [
         "Nísia Trindade"
       ],
       "countryCode": "BRA",
       "fullName": "Nísia Trindade Lima",
       "id": "nisia-trindade-lima",
-      "party": null,
+      "party": "Workers' Party",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/5CNCTI_31_07_2024_-_Plen%C3%A1ria_4_O_papel_da_CT%26I_no_Complexo_Industrial_da_Sa%C3%BAde_(53894183770)_(N%C3%ADsia_Trindade).jpg?width=160",
       "positions": [
         {
@@ -14370,10 +14885,21 @@
         },
         {
           "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "nisia-trindade-lima-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2027-02-01",
+          "title": "Federal deputy of Rio de Janeiro"
+        },
+        {
+          "categories": [
             "senior_official"
           ],
           "endDate": "2023-01-01",
-          "id": "nisia-trindade-lima-p2",
+          "id": "nisia-trindade-lima-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2017-01-01",
@@ -14598,7 +15124,7 @@
           "url": "https://www.wikidata.org/wiki/Q10341519"
         }
       ],
-      "summary": "Civil servant, Brazil.",
+      "summary": "",
       "wikidataId": "Q10341519"
     },
     {
@@ -14702,6 +15228,7 @@
     },
     {
       "aliases": [
+        "Osvaldo euclides de sousa aranha",
         "Oswaldo Aranha",
         "Oswaldo Euclides de Sousa Aranha"
       ],
@@ -15129,7 +15656,7 @@
           "url": "https://www.wikidata.org/wiki/Q10346905"
         }
       ],
-      "summary": "Civil servant, Brazil.",
+      "summary": "",
       "wikidataId": "Q10346905"
     },
     {
@@ -15138,7 +15665,7 @@
       "fullName": "Paulo Egydio Martins",
       "id": "paulo-egydio-martins",
       "party": "National Renewal Alliance Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Paulo_Eg%C3%ADdio_Martins%2C_Governador_de_S%C3%A3o_Paulo..tif?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Paulo_Eg%C3%ADdio_Martins%2C_Governador_de_S%C3%A3o_Paulo.tiff?width=160",
       "positions": [
         {
           "categories": [
@@ -16397,6 +16924,35 @@
       "wikidataId": "Q10363922"
     },
     {
+      "aliases": [],
+      "countryCode": "BRA",
+      "fullName": "Rogério Gallo",
+      "id": "rogerio-gallo",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-04-02",
+          "id": "rogerio-gallo-p1",
+          "ministry": null,
+          "portfolio": "finance",
+          "startDate": "2019-01-01",
+          "title": "Secretary of State for Finance of Mato Grosso"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141807615"
+        }
+      ],
+      "summary": "Brazilian public official.",
+      "wikidataId": "Q141807615"
+    },
+    {
       "aliases": [
         "Rogerio Simonetti Marinho",
         "Rogério",
@@ -16524,7 +17080,7 @@
           "url": "https://www.wikidata.org/wiki/Q10364256"
         }
       ],
-      "summary": "Civil servant, Brazil.",
+      "summary": "",
       "wikidataId": "Q10364256"
     },
     {
@@ -16800,10 +17356,21 @@
         },
         {
           "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "rui-costa-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2027-02-01",
+          "title": "Bahia senator"
+        },
+        {
+          "categories": [
             "regional_leader"
           ],
           "endDate": "2022-12-31",
-          "id": "rui-costa-p2",
+          "id": "rui-costa-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2019-01-01",
@@ -16814,7 +17381,7 @@
             "regional_leader"
           ],
           "endDate": "2018-12-31",
-          "id": "rui-costa-p3",
+          "id": "rui-costa-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2015-01-01",
@@ -16825,7 +17392,7 @@
             "legislator"
           ],
           "endDate": "2015-01-31",
-          "id": "rui-costa-p4",
+          "id": "rui-costa-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "2011-02-01",
@@ -16836,7 +17403,7 @@
             "senior_official"
           ],
           "endDate": "2014-04-01",
-          "id": "rui-costa-p5",
+          "id": "rui-costa-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": "2012-01-05",
@@ -16847,7 +17414,7 @@
             "senior_official"
           ],
           "endDate": "2010-03-30",
-          "id": "rui-costa-p6",
+          "id": "rui-costa-p7",
           "ministry": null,
           "portfolio": null,
           "startDate": "2007-01-15",
@@ -16858,7 +17425,7 @@
             "senior_official"
           ],
           "endDate": "2007-01-15",
-          "id": "rui-costa-p7",
+          "id": "rui-costa-p8",
           "ministry": null,
           "portfolio": null,
           "startDate": "2005-01-01",
@@ -17272,6 +17839,35 @@
       "wikidataId": "Q10376236"
     },
     {
+      "aliases": [],
+      "countryCode": "BRA",
+      "fullName": "Silvano Amaral",
+      "id": "silvano-amaral",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2022-03-01",
+          "id": "silvano-amaral-p1",
+          "ministry": null,
+          "portfolio": "agriculture",
+          "startDate": "2019-01-01",
+          "title": "Secretary of State for Family Farming of Mato Grosso"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141807609"
+        }
+      ],
+      "summary": "Brazilian public official.",
+      "wikidataId": "Q141807609"
+    },
+    {
       "aliases": [
         "Silvio Luiz de Almeida",
         "Silvio de Almeida"
@@ -17332,8 +17928,19 @@
           "categories": [
             "legislator"
           ],
-          "endDate": "2027-01-31",
+          "endDate": null,
           "id": "silvio-costa-filho-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2027-02-01",
+          "title": "Federal deputy of Pernambuco"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2027-01-31",
+          "id": "silvio-costa-filho-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2023-02-01",
@@ -17344,7 +17951,7 @@
             "legislator"
           ],
           "endDate": "2023-01-31",
-          "id": "silvio-costa-filho-p3",
+          "id": "silvio-costa-filho-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2019-02-01",
@@ -17355,7 +17962,7 @@
             "legislator"
           ],
           "endDate": "2019-01-31",
-          "id": "silvio-costa-filho-p4",
+          "id": "silvio-costa-filho-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "2015-02-01",
@@ -17366,7 +17973,7 @@
             "legislator"
           ],
           "endDate": "2015-01-31",
-          "id": "silvio-costa-filho-p5",
+          "id": "silvio-costa-filho-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": "2011-02-01",
@@ -17377,7 +17984,7 @@
             "legislator"
           ],
           "endDate": "2011-01-31",
-          "id": "silvio-costa-filho-p6",
+          "id": "silvio-costa-filho-p7",
           "ministry": null,
           "portfolio": null,
           "startDate": "2007-02-01",
@@ -17388,7 +17995,7 @@
             "senior_official"
           ],
           "endDate": "2009-12-01",
-          "id": "silvio-costa-filho-p7",
+          "id": "silvio-costa-filho-p8",
           "ministry": null,
           "portfolio": null,
           "startDate": "2007-11-29",
@@ -17399,7 +18006,7 @@
             "senior_official"
           ],
           "endDate": "2007-01-31",
-          "id": "silvio-costa-filho-p8",
+          "id": "silvio-costa-filho-p9",
           "ministry": null,
           "portfolio": null,
           "startDate": "2005-01-01",
@@ -17515,35 +18122,31 @@
     {
       "aliases": [],
       "countryCode": "BRA",
-      "fullName": "Sônia Guajajara",
-      "id": "sonia-guajajara",
-      "party": "Socialism and Freedom Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/S%C3%B4nia_Guajajara_na_COP30_em_novembro_de_2025_(clareado).png?width=160",
+      "fullName": "Susane Tamanho",
+      "id": "susane-tamanho",
+      "party": null,
+      "photoUrl": null,
       "positions": [
         {
           "categories": [
             "minister"
           ],
-          "endDate": "2026-03-31",
-          "id": "sonia-guajajara-p1",
-          "ministry": "Ministry of Indigenous Peoples",
-          "portfolio": null,
-          "startDate": "2023-01-01",
-          "title": "Minister of Indigenous Peoples"
+          "endDate": null,
+          "id": "susane-tamanho-p1",
+          "ministry": null,
+          "portfolio": "home_affairs",
+          "startDate": "2026-04-06",
+          "title": "Secretary of State for Public Security of Mato Grosso"
         }
       ],
       "sources": [
         {
           "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q23904989"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/S%C3%B4nia_Guajajara"
+          "url": "https://www.wikidata.org/wiki/Q141807502"
         }
       ],
-      "summary": "Sônia Bone de Souza Silva Santos (born 6 March 1974), usually known as Sônia Guajajara, is a Brazilian indigenous Guajajara activist, environmentalist, nurse and politician. A member of the Socialism and Liberty Party (PSOL), she was initially a candidate for President of Brazil in the 2018 Brazilian general election, before being chosen as the vice presidential running mate of nominee Guilherme Boulos.",
-      "wikidataId": "Q23904989"
+      "summary": "Brazilian public official.",
+      "wikidataId": "Q141807502"
     },
     {
       "aliases": [
@@ -17682,6 +18285,39 @@
     {
       "aliases": [],
       "countryCode": "BRA",
+      "fullName": "Tetê Bezerra",
+      "id": "tete-bezerra",
+      "party": "Brazilian Democratic Movement",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2024-01-17",
+          "id": "tete-bezerra-p1",
+          "ministry": null,
+          "portfolio": "agriculture",
+          "startDate": "2022-03-01",
+          "title": "Secretary of State for Family Farming of Mato Grosso"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q30930591"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tet%C3%AA_Bezerra"
+        }
+      ],
+      "summary": "Aparecida Maria Borges Bezerra, better known as Tetê Bezerra (born 20 July 1957), is a Brazilian nurse, rancher, and politician. She was the first female federal deputy elected from the state of Mato Grosso, having served from 1995 to 2007.",
+      "wikidataId": "Q30930591"
+    },
+    {
+      "aliases": [],
+      "countryCode": "BRA",
       "fullName": "Tome Barros Monteiro da Franca",
       "id": "tome-barros-monteiro-da-franca",
       "party": null,
@@ -17799,6 +18435,35 @@
       ],
       "summary": "Valter Casimiro Silveira (born 29 January 1973) is a Brazilian politician. From April to December 2018, he served as minister of transport, ports and civil aviation.",
       "wikidataId": "Q51882477"
+    },
+    {
+      "aliases": [],
+      "countryCode": "BRA",
+      "fullName": "Valter Furtado Filho",
+      "id": "valter-furtado-filho",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "valter-furtado-filho-p1",
+          "ministry": null,
+          "portfolio": "justice",
+          "startDate": "2026-02-19",
+          "title": "Secretary of State for Justice of Mato Grosso"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141807491"
+        }
+      ],
+      "summary": "Brazilian public official.",
+      "wikidataId": "Q141807491"
     },
     {
       "aliases": [],
@@ -18120,6 +18785,35 @@
     {
       "aliases": [],
       "countryCode": "BRA",
+      "fullName": "Vitor Hugo Bruzulato Teixeira",
+      "id": "vitor-hugo-bruzulato-teixeira",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-02-19",
+          "id": "vitor-hugo-bruzulato-teixeira-p1",
+          "ministry": null,
+          "portfolio": "justice",
+          "startDate": "2025-01-01",
+          "title": "Secretary of State for Justice of Mato Grosso"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141807616"
+        }
+      ],
+      "summary": "Brazilian public official.",
+      "wikidataId": "Q141807616"
+    },
+    {
+      "aliases": [],
+      "countryCode": "BRA",
       "fullName": "Vladimir Lima",
       "id": "vladimir-lima",
       "party": null,
@@ -18347,7 +19041,8 @@
     },
     {
       "aliases": [
-        "Jose Wellington Barroso de Araujo Dias"
+        "Jose Wellington Barroso de Araujo Dias",
+        "José Wellington Barroso de Araújo Dias"
       ],
       "countryCode": "BRA",
       "fullName": "Wellington Dias",
@@ -18623,8 +19318,19 @@
           "categories": [
             "legislator"
           ],
-          "endDate": "2027-01-31",
+          "endDate": null,
           "id": "afonso-florence-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2027-02-01",
+          "title": "Federal deputy of Bahia"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2027-01-31",
+          "id": "afonso-florence-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2023-02-01",
@@ -18635,7 +19341,7 @@
             "legislator"
           ],
           "endDate": "2023-01-31",
-          "id": "afonso-florence-p3",
+          "id": "afonso-florence-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2019-02-01",
@@ -18646,7 +19352,7 @@
             "legislator"
           ],
           "endDate": "2019-01-31",
-          "id": "afonso-florence-p4",
+          "id": "afonso-florence-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "2015-02-01",
@@ -18657,7 +19363,7 @@
             "legislator"
           ],
           "endDate": "2015-01-31",
-          "id": "afonso-florence-p5",
+          "id": "afonso-florence-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": "2011-02-01",
@@ -18668,7 +19374,7 @@
             "minister"
           ],
           "endDate": "2012-03-14",
-          "id": "afonso-florence-p6",
+          "id": "afonso-florence-p7",
           "ministry": "Ministry of agrarian development of Brazil",
           "portfolio": null,
           "startDate": "2011-01-03",
@@ -18679,7 +19385,7 @@
             "senior_official"
           ],
           "endDate": "2010-01-01",
-          "id": "afonso-florence-p7",
+          "id": "afonso-florence-p8",
           "ministry": null,
           "portfolio": null,
           "startDate": "2007-01-01",
@@ -19146,8 +19852,19 @@
           "categories": [
             "legislator"
           ],
-          "endDate": "2019-01-31",
+          "endDate": null,
           "id": "humberto-costa-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2027-02-01",
+          "title": "Pernambuco senator"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2019-01-31",
+          "id": "humberto-costa-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2011-02-01",
@@ -19158,7 +19875,7 @@
             "minister"
           ],
           "endDate": "2005-07-08",
-          "id": "humberto-costa-p4",
+          "id": "humberto-costa-p5",
           "ministry": "Ministry of Health of Brazil",
           "portfolio": "health",
           "startDate": "2003-01-01",
@@ -19169,7 +19886,7 @@
             "legislator"
           ],
           "endDate": "1999-01-01",
-          "id": "humberto-costa-p5",
+          "id": "humberto-costa-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": "1995-02-01",
@@ -19758,9 +20475,13 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q9058859"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Petr%C3%B4nio_Portella"
         }
       ],
-      "summary": "Brazilian lawyer and politician.",
+      "summary": "Petrônio Portella Nunes (12 September 1925 — 6 January 1980) was a Brazilian lawyer and politician who played a prominent role in fostering the political détente initiated by Presidents Ernesto Geisel and João Figueiredo.",
       "wikidataId": "Q9058859"
     },
     {
@@ -19878,6 +20599,10 @@
       "sources": [
         {
           "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Austria%E2%80%93Brazil_relations"
+        },
+        {
+          "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Brazil%E2%80%93Canada_relations"
         },
         {
@@ -19887,10 +20612,6 @@
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Brazil%E2%80%93Nigeria_relations"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Austria%E2%80%93Brazil_relations"
         },
         {
           "label": "Wikipedia",
@@ -20307,6 +21028,64 @@
       ],
       "summary": "Walter Moreira Salles, also Walther Moreira Salles (28 May 1912 – 27 February 2001), was a Brazilian banker, politician and philanthropist, considered as one of the founders of the modern Brazilian banking industry.",
       "wikidataId": "Q1797513"
+    },
+    {
+      "aliases": [
+        "Agnelo dos Santos Queiroz Filho"
+      ],
+      "countryCode": "BRA",
+      "fullName": "Agnelo Queiroz",
+      "id": "agnelo-queiroz",
+      "party": "Workers' Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/AgneloQueiroz2010.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "agnelo-queiroz-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2027-02-01",
+          "title": "Federal deputy of the Distrito Federal"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2006-03-31",
+          "id": "agnelo-queiroz-p2",
+          "ministry": "Ministry of Sports of Brazil",
+          "portfolio": "youth",
+          "startDate": "2003-01-01",
+          "title": "Minister of Sports of Brazil"
+        },
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": null,
+          "id": "agnelo-queiroz-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Governor of the Federal District",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q13564542"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Agnelo_Queiroz"
+        }
+      ],
+      "summary": "Agnelo dos Santos Queiroz Filho (born 9 November 1958) is a Brazilian politician and member of the Workers' Party (PT) since 2008. He had served as Governor of the Federal District of Brazil from 1 January 2011 until 31 December 2014.",
+      "wikidataId": "Q13564542"
     },
     {
       "aliases": [],
@@ -20843,9 +21622,7 @@
       "wikidataId": "Q15087817"
     },
     {
-      "aliases": [
-        "Antonio Delfim Netto"
-      ],
+      "aliases": [],
       "countryCode": "BRA",
       "fullName": "Antônio Delfim Netto",
       "id": "antonio-delfim-netto",
@@ -21509,26 +22286,25 @@
       "positions": [
         {
           "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "cid-gomes-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2027-02-01",
+          "title": "Ceará senator"
+        },
+        {
+          "categories": [
             "regional_leader"
           ],
           "endDate": "2015-01-01",
-          "id": "cid-gomes-p1",
+          "id": "cid-gomes-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "2007-01-01",
           "title": "Governor of Ceará"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "cid-gomes-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Ceará senator",
-          "undated": true
         },
         {
           "categories": [
@@ -21538,7 +22314,7 @@
           "id": "cid-gomes-p3",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
+          "startDate": "2027-02-01",
           "title": "Governor of Ceará",
           "undated": true
         },
@@ -21562,7 +22338,7 @@
           "id": "cid-gomes-p5",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
+          "startDate": "2027-02-01",
           "title": "President of the Legislative Assembly of Ceará",
           "undated": true
         },
@@ -21574,7 +22350,7 @@
           "id": "cid-gomes-p6",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
+          "startDate": "2027-02-01",
           "title": "State deputy of Ceará",
           "undated": true
         }
@@ -21601,7 +22377,7 @@
       "fullName": "Ciro Gomes",
       "id": "ciro-gomes",
       "party": "Democratic Labour Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ciro_Gomes_na_Carta_Capital_2015_(foto_2)_(cropped).jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/CTFC_-_Comiss%C3%A3o_de_Transpar%C3%AAncia%2C_Governan%C3%A7a%2C_Fiscaliza%C3%A7%C3%A3o_e_Controle_e_Defesa_do_Consumidor_(cropped)_(cropped2).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -21925,6 +22701,84 @@
       ],
       "summary": "Brazilian politician.",
       "wikidataId": "Q10268122"
+    },
+    {
+      "aliases": [],
+      "countryCode": "BRA",
+      "fullName": "Eduardo Pazuello",
+      "id": "eduardo-pazuello",
+      "party": "Liberal Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eduardo_Pazuello.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "eduardo-pazuello-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2027-02-01",
+          "title": "Federal deputy of Rio de Janeiro"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2023-12-10",
+          "id": "eduardo-pazuello-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2021-06-01",
+          "title": "Secretary of Strategic Affairs of the Presidency"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2021-03-23",
+          "id": "eduardo-pazuello-p3",
+          "ministry": "Ministry of Health of Brazil",
+          "portfolio": "health",
+          "startDate": "2020-09-16",
+          "title": "Minister of Health of Brazil"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2020-09-16",
+          "id": "eduardo-pazuello-p4",
+          "ministry": "Ministry of Health of Brazil",
+          "portfolio": "health",
+          "startDate": "2020-06-02",
+          "title": "Minister of Health of Brazil"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": null,
+          "id": "eduardo-pazuello-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "State secretary of Roraima",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q94787924"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Eduardo_Pazuello"
+        }
+      ],
+      "summary": "Eduardo Pazuello (born 19 July 1963) is a Brazilian divisional general of the Brazilian Army and politician, he served as Minister of Health between 2020 and 2021.",
+      "wikidataId": "Q94787924"
     },
     {
       "aliases": [
@@ -22872,8 +23726,53 @@
     },
     {
       "aliases": [
-        "Gleisi Helena Hoffmann",
-        "Gleisi Lula"
+        "Gilson Machado"
+      ],
+      "countryCode": "BRA",
+      "fullName": "Gilson Machado Neto",
+      "id": "gilson-machado-neto",
+      "party": "Podemos",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gilson_Machado_Neto_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "gilson-machado-neto-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2027-02-01",
+          "title": "Federal deputy of Pernambuco"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2022-03-31",
+          "id": "gilson-machado-neto-p2",
+          "ministry": "Ministry of Tourism of Brazil",
+          "portfolio": "tourism",
+          "startDate": "2020-12-09",
+          "title": "Minister of Tourism of Brazil"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q104605629"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gilson_Machado_Neto"
+        }
+      ],
+      "summary": "Gilson Machado Guimarães Neto, commonly known as Gilson Machado Neto, is a Brazilian entrepreneur, politician and was the Minister of Tourism under the government of Jair Bolsonaro. He replaced the licensed federal deputy Marcelo Álvaro Antônio (PSL).",
+      "wikidataId": "Q104605629"
+    },
+    {
+      "aliases": [
+        "Gleisi Helena Hoffmann"
       ],
       "countryCode": "BRA",
       "fullName": "Gleisi Hoffmann",
@@ -22941,6 +23840,62 @@
       "wikidataId": "Q457757"
     },
     {
+      "aliases": [],
+      "countryCode": "BRA",
+      "fullName": "Gustavo do Vale Rocha",
+      "id": "gustavo-do-vale-rocha",
+      "party": "Republicans",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gustavo_do_Vale_Rocha_(17877638766)_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": null,
+          "id": "gustavo-do-vale-rocha-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2027-01-06",
+          "title": "Vice governor of Distrito Federal"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2018-12-31",
+          "id": "gustavo-do-vale-rocha-p2",
+          "ministry": "Ministry of Human Rights of Brazil",
+          "portfolio": null,
+          "startDate": "2018-02-20",
+          "title": "Minister of Human Rights of Brazil"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": null,
+          "id": "gustavo-do-vale-rocha-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "State secretary of the Federal District",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q51882293"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gustavo_do_Vale_Rocha"
+        }
+      ],
+      "summary": "Gustavo do Vale Rocha (born 23 January 1973) is a Brazilian politician serving as chief of staff to Ibaneis Rocha since 2020. From February to December 2018, he served as minister of human rights.",
+      "wikidataId": "Q51882293"
+    },
+    {
       "aliases": [
         "Antonio Hamilton Martins Mourão"
       ],
@@ -22983,7 +23938,7 @@
           "url": "https://en.wikipedia.org/wiki/Hamilton_Mour%C3%A3o"
         }
       ],
-      "summary": "Antônio Hamilton Martins Mourão is a Brazilian politician and retired military officer who served as the 25th vice president of Brazil from 2019 to 2023. Mourão served in the Brazilian Army for almost five decades from 1971 to 2018, retiring as a General, the highest rank a Brazilian soldier can reach during peace time.",
+      "summary": "Antônio Hamilton Martins Mourão is a Brazilian politician and retired military officer who served as the 25th vice president of Brazil from 2019 to 2023. He is the first indigenous person to hold the office in Brazil's history.",
       "wikidataId": "Q52871852"
     },
     {
@@ -23009,10 +23964,21 @@
         },
         {
           "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "helder-barbalho-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2027-02-01",
+          "title": "Pará senator"
+        },
+        {
+          "categories": [
             "minister"
           ],
           "endDate": "2018-04-06",
-          "id": "helder-barbalho-p2",
+          "id": "helder-barbalho-p3",
           "ministry": "Ministry of National Integration",
           "portfolio": null,
           "startDate": "2016-05-12",
@@ -23438,8 +24404,19 @@
           "categories": [
             "legislator"
           ],
-          "endDate": "2027-01-31",
+          "endDate": null,
           "id": "jaques-wagner-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2027-02-01",
+          "title": "Bahia senator"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2027-01-31",
+          "id": "jaques-wagner-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "2023-02-01",
@@ -23450,7 +24427,7 @@
             "legislator"
           ],
           "endDate": "2023-01-31",
-          "id": "jaques-wagner-p2",
+          "id": "jaques-wagner-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2019-02-01",
@@ -23461,7 +24438,7 @@
             "senior_official"
           ],
           "endDate": "2018-04-06",
-          "id": "jaques-wagner-p3",
+          "id": "jaques-wagner-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2017-01-21",
@@ -23472,7 +24449,7 @@
             "minister"
           ],
           "endDate": "2016-03-16",
-          "id": "jaques-wagner-p4",
+          "id": "jaques-wagner-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "2015-10-02",
@@ -23483,7 +24460,7 @@
             "minister"
           ],
           "endDate": "2015-10-02",
-          "id": "jaques-wagner-p5",
+          "id": "jaques-wagner-p6",
           "ministry": "Ministry of Defense of Brazil",
           "portfolio": "defence",
           "startDate": "2015-01-01",
@@ -23494,7 +24471,7 @@
             "regional_leader"
           ],
           "endDate": "2014-12-31",
-          "id": "jaques-wagner-p6",
+          "id": "jaques-wagner-p7",
           "ministry": null,
           "portfolio": null,
           "startDate": "2011-01-01",
@@ -23505,7 +24482,7 @@
             "regional_leader"
           ],
           "endDate": "2010-12-31",
-          "id": "jaques-wagner-p7",
+          "id": "jaques-wagner-p8",
           "ministry": null,
           "portfolio": null,
           "startDate": "2007-01-01",
@@ -23516,7 +24493,7 @@
             "minister"
           ],
           "endDate": "2006-03-31",
-          "id": "jaques-wagner-p8",
+          "id": "jaques-wagner-p9",
           "ministry": "Ministry of Institutional Relations",
           "portfolio": null,
           "startDate": "2005-07-20",
@@ -23527,7 +24504,7 @@
             "minister"
           ],
           "endDate": "2004-01-23",
-          "id": "jaques-wagner-p9",
+          "id": "jaques-wagner-p10",
           "ministry": "Ministry of Labour of Brazil",
           "portfolio": "labour",
           "startDate": "2003-01-01",
@@ -23538,7 +24515,7 @@
             "legislator"
           ],
           "endDate": "2002-12-01",
-          "id": "jaques-wagner-p10",
+          "id": "jaques-wagner-p11",
           "ministry": null,
           "portfolio": null,
           "startDate": "1999-02-01",
@@ -23549,7 +24526,7 @@
             "legislator"
           ],
           "endDate": "1999-01-31",
-          "id": "jaques-wagner-p11",
+          "id": "jaques-wagner-p12",
           "ministry": null,
           "portfolio": null,
           "startDate": "1995-02-01",
@@ -23560,7 +24537,7 @@
             "legislator"
           ],
           "endDate": "1995-01-31",
-          "id": "jaques-wagner-p12",
+          "id": "jaques-wagner-p13",
           "ministry": null,
           "portfolio": null,
           "startDate": "1991-02-01",
@@ -24514,8 +25491,19 @@
           "categories": [
             "legislator"
           ],
-          "endDate": "2023-01-31",
+          "endDate": null,
           "id": "marcelo-alvaro-antonio-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2027-02-01",
+          "title": "Federal deputy of Minas Gerais"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2023-01-31",
+          "id": "marcelo-alvaro-antonio-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "2019-02-01",
@@ -24526,7 +25514,7 @@
             "minister"
           ],
           "endDate": "2020-12-09",
-          "id": "marcelo-alvaro-antonio-p2",
+          "id": "marcelo-alvaro-antonio-p3",
           "ministry": "Ministry of Tourism of Brazil",
           "portfolio": "tourism",
           "startDate": "2019-01-01",
@@ -24560,8 +25548,19 @@
           "categories": [
             "legislator"
           ],
-          "endDate": "2019-01-31",
+          "endDate": null,
           "id": "marcelo-castro-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2027-02-01",
+          "title": "Piauí senator"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2019-01-31",
+          "id": "marcelo-castro-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "2015-02-01",
@@ -24572,7 +25571,7 @@
             "minister"
           ],
           "endDate": "2016-04-27",
-          "id": "marcelo-castro-p2",
+          "id": "marcelo-castro-p3",
           "ministry": "Ministry of Health of Brazil",
           "portfolio": "health",
           "startDate": "2015-10-02",
@@ -24583,7 +25582,7 @@
             "minister"
           ],
           "endDate": null,
-          "id": "marcelo-castro-p3",
+          "id": "marcelo-castro-p4",
           "ministry": "Ministry of Health of Brazil",
           "portfolio": "health",
           "startDate": null,
@@ -24595,22 +25594,10 @@
             "legislator"
           ],
           "endDate": null,
-          "id": "marcelo-castro-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Piauí senator",
-          "undated": true
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
           "id": "marcelo-castro-p5",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
+          "startDate": "2027-02-01",
           "title": "State deputy of Piauí",
           "undated": true
         },
@@ -24622,7 +25609,7 @@
           "id": "marcelo-castro-p6",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
+          "startDate": "2027-02-01",
           "title": "State secretary of Piauí",
           "undated": true
         }
@@ -24639,6 +25626,74 @@
       ],
       "summary": "Marcelo Costa e Castro (born 9 June 1950) is a Brazilian politician who is a congressman in the Federal Senate and former Minister of Heath.",
       "wikidataId": "Q16337847"
+    },
+    {
+      "aliases": [],
+      "countryCode": "BRA",
+      "fullName": "Marcos Jorge de Lima",
+      "id": "marcos-jorge-de-lima",
+      "party": "Republicans",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/MARCOS_JORGE_DE_LIMA_-_3.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "marcos-jorge-de-lima-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2027-02-01",
+          "title": "Federal deputy of Roraima"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2018-12-31",
+          "id": "marcos-jorge-de-lima-p2",
+          "ministry": "Ministry of Industry, Foreign Trade and Services of Brazil",
+          "portfolio": "foreign_affairs",
+          "startDate": "2018-01-04",
+          "title": "Minister of Industry, Foreign Trade and Services of Brazil"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "marcos-jorge-de-lima-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2027-02-01",
+          "title": "State deputy of Roraima",
+          "undated": true
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": null,
+          "id": "marcos-jorge-de-lima-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2027-02-01",
+          "title": "State secretary of Roraima",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q30931656"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Marcos_Jorge"
+        }
+      ],
+      "summary": "Marcos Jorge de Lima (born 31 March 1979) is a Brazilian politician serving as a member of the Legislative Assembly of Roraima since 2023. From January to December 2018, he served as minister of development, industry, trade and services.",
+      "wikidataId": "Q30931656"
     },
     {
       "aliases": [
@@ -24685,6 +25740,52 @@
       ],
       "summary": "Marcos Cesar Pontes (born 11 March 1963) is a Brazilian Air Force pilot, engineer, AEB astronaut, politician and author. He became the first South American and the first Lusophone to go into space when he docked onto the International Space Station aboard Soyuz TMA-8 on 30 March 2006.",
       "wikidataId": "Q317643"
+    },
+    {
+      "aliases": [
+        "Mario Frias"
+      ],
+      "countryCode": "BRA",
+      "fullName": "Mário Frias",
+      "id": "mario-frias",
+      "party": "Liberal Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/M%C3%A1rio_Frias_em_2020.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "mario-frias-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2027-02-01",
+          "title": "Federal deputy of São Paulo"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2022-03-31",
+          "id": "mario-frias-p2",
+          "ministry": "Ministry of Culture of Brazil",
+          "portfolio": "culture",
+          "startDate": "2020-06-23",
+          "title": "Minister of Culture of Brazil"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q6949721"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/M%C3%A1rio_Frias"
+        }
+      ],
+      "summary": "Mário Luís Frias (born 9 October 1971) is a Brazilian actor, screenwriter, and television host. He served as Special Secretary of Culture, a cabinet position in president Jair Bolsonaro's federal administration from 2020 to 2022.",
+      "wikidataId": "Q6949721"
     },
     {
       "aliases": [
@@ -24822,8 +25923,19 @@
           "categories": [
             "legislator"
           ],
-          "endDate": "2023-01-31",
+          "endDate": null,
           "id": "marx-beltrao-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2027-02-01",
+          "title": "Federal deputy of Alagoas"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2023-01-31",
+          "id": "marx-beltrao-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "2019-02-01",
@@ -24834,7 +25946,7 @@
             "minister"
           ],
           "endDate": "2018-04-10",
-          "id": "marx-beltrao-p2",
+          "id": "marx-beltrao-p3",
           "ministry": "Ministry of Tourism of Brazil",
           "portfolio": "tourism",
           "startDate": "2016-10-05",
@@ -25089,6 +26201,98 @@
       ],
       "summary": "Brazilian engineer, politician and professor (1912-1967).",
       "wikidataId": "Q10329740"
+    },
+    {
+      "aliases": [
+        "Miguel Soldatelli Rossetto"
+      ],
+      "countryCode": "BRA",
+      "fullName": "Miguel Rossetto",
+      "id": "miguel-rossetto",
+      "party": "Workers' Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Miguel_Rossetto_ap%C3%B3s_encontro_com_Lula.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "miguel-rossetto-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2027-02-01",
+          "title": "State deputy of Rio Grande do Sul"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2016-05-12",
+          "id": "miguel-rossetto-p2",
+          "ministry": "Ministry of Labour of Brazil",
+          "portfolio": "labour",
+          "startDate": "2015-10-02",
+          "title": "Minister of Labour of Brazil"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2015-10-02",
+          "id": "miguel-rossetto-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2015-01-01",
+          "title": "Secretary-General of the Presidency"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2006-03-31",
+          "id": "miguel-rossetto-p4",
+          "ministry": "Ministry of agrarian development of Brazil",
+          "portfolio": null,
+          "startDate": "2003-01-01",
+          "title": "Minister of agrarian development of Brazil"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "miguel-rossetto-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2027-02-01",
+          "title": "Federal deputy of Rio Grande do Sul",
+          "undated": true
+        },
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": null,
+          "id": "miguel-rossetto-p6",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2027-02-01",
+          "title": "Vice governor of Rio Grande do Sul",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q10329852"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Miguel_Rossetto"
+        }
+      ],
+      "summary": "Miguel Soldatelli Rossetto (born 4 May 1960) is a Brazilian sociologist, trade unionist, and politician affiliated with the Workers' Party (PT), which he helped to establish along with the Central Única dos Trabalhadores (CUT). Rossetto was the minister of Agrarian Development in both the first Lula and Rousseff administrations; he was also the president of Petrobras Biocombustível from May 2009 to March 2014, and later became the Secretary-General of the President of the Republic and the Minister of Labour and Employment in the Rousseff administration.",
+      "wikidataId": "Q10329852"
     },
     {
       "aliases": [
@@ -25518,7 +26722,7 @@
           "url": "https://www.wikidata.org/wiki/Q10342193"
         }
       ],
-      "summary": "Brazilian lawyer, journalist and politician (1908-1975).",
+      "summary": "Brazilian lawyer, journalist and politician (1908–1975).",
       "wikidataId": "Q10342193"
     },
     {
@@ -25591,12 +26795,12 @@
           "categories": [
             "legislator"
           ],
-          "endDate": "2023-01-31",
+          "endDate": null,
           "id": "osmar-terra-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2019-02-01",
-          "title": "Brazilian federal deputy"
+          "startDate": "2027-02-01",
+          "title": "Federal deputy of Rio Grande do Sul"
         },
         {
           "categories": [
@@ -25607,6 +26811,17 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "2019-02-01",
+          "title": "Brazilian federal deputy"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2023-01-31",
+          "id": "osmar-terra-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2019-02-01",
           "title": "Federal deputy of Rio Grande do Sul"
         },
         {
@@ -25614,7 +26829,7 @@
             "minister"
           ],
           "endDate": "2020-02-13",
-          "id": "osmar-terra-p3",
+          "id": "osmar-terra-p4",
           "ministry": "Ministry of Citizenship",
           "portfolio": null,
           "startDate": "2019-01-01",
@@ -25625,7 +26840,7 @@
             "legislator"
           ],
           "endDate": "2019-01-31",
-          "id": "osmar-terra-p4",
+          "id": "osmar-terra-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "2015-02-01",
@@ -26045,8 +27260,19 @@
           "categories": [
             "legislator"
           ],
-          "endDate": "2023-01-31",
+          "endDate": null,
           "id": "ricardo-barros-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2027-02-01",
+          "title": "Federal deputy of Paraná"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2023-01-31",
+          "id": "ricardo-barros-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "2019-02-01",
@@ -26057,7 +27283,7 @@
             "legislator"
           ],
           "endDate": "2019-01-31",
-          "id": "ricardo-barros-p2",
+          "id": "ricardo-barros-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2015-02-01",
@@ -26068,7 +27294,7 @@
             "minister"
           ],
           "endDate": "2018-04-01",
-          "id": "ricardo-barros-p3",
+          "id": "ricardo-barros-p4",
           "ministry": "Ministry of Health of Brazil",
           "portfolio": "health",
           "startDate": "2016-05-12",
@@ -26079,10 +27305,10 @@
             "senior_official"
           ],
           "endDate": null,
-          "id": "ricardo-barros-p4",
+          "id": "ricardo-barros-p5",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
+          "startDate": "2027-02-01",
           "title": "State secretary of Paraná",
           "undated": true
         }
@@ -26097,7 +27323,7 @@
           "url": "https://en.wikipedia.org/wiki/Ricardo_Barros_(politician)"
         }
       ],
-      "summary": "Ricardo José Magalhães Barros (born 15 November 1959 in Maringá) is a Brazilian politician, civil engineer and businessman. He is a federal deputy and former mayor of Maringá.",
+      "summary": "Ricardo José Magalhães Barros (born 15 November 1959) is a Brazilian politician, civil engineer and businessman. He is a federal deputy and former mayor of Maringá.",
       "wikidataId": "Q10361085"
     },
     {
@@ -26402,10 +27628,21 @@
       "positions": [
         {
           "categories": [
+            "regional_leader"
+          ],
+          "endDate": null,
+          "id": "sergio-moro-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2027-01-06",
+          "title": "Governor of Paraná"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": "2031-01-01",
-          "id": "sergio-moro-p1",
+          "id": "sergio-moro-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "2023-02-01",
@@ -26416,7 +27653,7 @@
             "minister"
           ],
           "endDate": "2020-04-24",
-          "id": "sergio-moro-p2",
+          "id": "sergio-moro-p3",
           "ministry": "Ministry of Justice of Brazil",
           "portfolio": "justice",
           "startDate": "2019-01-01",
@@ -26435,6 +27672,50 @@
       ],
       "summary": "Sergio Fernando Moro is a Brazilian jurist, former federal judge, college professor, and politician. He was elected as a member of the Federal Senate for Paraná in October 2022.",
       "wikidataId": "Q19607958"
+    },
+    {
+      "aliases": [],
+      "countryCode": "BRA",
+      "fullName": "Sônia Guajajara",
+      "id": "sonia-guajajara",
+      "party": "Socialism and Freedom Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/S%C3%B4nia_Guajajara_na_COP30_em_novembro_de_2025_(clareado).png?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "sonia-guajajara-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2027-02-01",
+          "title": "Federal deputy of São Paulo"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-03-31",
+          "id": "sonia-guajajara-p2",
+          "ministry": "Ministry of Indigenous Peoples",
+          "portfolio": null,
+          "startDate": "2023-01-01",
+          "title": "Minister of Indigenous Peoples"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q23904989"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/S%C3%B4nia_Guajajara"
+        }
+      ],
+      "summary": "Sônia Bone de Souza Silva Santos (born 6 March 1974), usually known as Sônia Guajajara, is a Brazilian indigenous Guajajara activist, environmentalist, nurse and politician. A member of the Socialism and Liberty Party (PSOL), she was initially a candidate for President of Brazil in the 2018 Brazilian general election, before being chosen as the vice presidential running mate of nominee Guilherme Boulos.",
+      "wikidataId": "Q23904989"
     },
     {
       "aliases": [
@@ -26519,8 +27800,19 @@
           "categories": [
             "regional_leader"
           ],
-          "endDate": "2026-12-31",
+          "endDate": null,
           "id": "tarcisio-de-freitas-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2027-01-06",
+          "title": "Governor of São Paulo"
+        },
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": "2026-12-31",
+          "id": "tarcisio-de-freitas-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "2023-01-01",
@@ -26531,7 +27823,7 @@
             "minister"
           ],
           "endDate": "2022-03-31",
-          "id": "tarcisio-de-freitas-p2",
+          "id": "tarcisio-de-freitas-p3",
           "ministry": "Ministry of Infrastructure",
           "portfolio": null,
           "startDate": "2019-01-01",
@@ -27390,8 +28682,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -27474,8 +28766,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -27953,8 +29245,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -28896,8 +30188,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -29622,31 +30914,30 @@
           -33.4375
         ],
         "countryCode": "CHL",
-        "precision": "country",
         "region": "Americas"
       },
-      "endDate": "2013-01-26",
+      "endDate": "2013-01-28",
       "engagements": [
-        "Met President Sebastian Pinera",
-        "Signed agreements"
+        "She cut her trip short to return to Brazil after the Kiss nightclub fire in Santa Maria.",
+        "Met President Sebastian Pinera"
       ],
       "eventName": "European Council-Latin America and the Carribean (LAC) Summit",
-      "id": "dilma-rousseff--2013-01-26--CHL",
+      "id": "dilma-rousseff--2013-01-25--CHL",
       "officialId": "dilma-rousseff",
-      "purpose": "Attended European Council-Latin America and the Carribean (LAC) Summit",
+      "purpose": "President Rousseff traveled to Santiago to attend the first CELAC–EU summit.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://pt.wikipedia.org/wiki/Lista_de_viagens_presidenciais_de_Dilma_Rousseff"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Dilma_Rousseff"
         },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2013-01-26",
+      "startDate": "2013-01-25",
       "statusHint": null,
-      "type": "bilateral_meeting"
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -29831,22 +31122,22 @@
         "Signed agreements"
       ],
       "eventName": "5th BRICS summit",
-      "id": "dilma-rousseff--2013-03-26--ZAF",
+      "id": "dilma-rousseff--2013-03-25--ZAF",
       "officialId": "dilma-rousseff",
-      "purpose": "Attended the 5th BRICS summit",
+      "purpose": "President Rousseff traveled to Durban to attend the 5th BRICS summit.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://pt.wikipedia.org/wiki/Lista_de_viagens_presidenciais_de_Dilma_Rousseff"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Dilma_Rousseff"
         },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2013-03-26",
+      "startDate": "2013-03-25",
       "statusHint": null,
-      "type": "bilateral_meeting"
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -30130,11 +31421,11 @@
       "eventName": "Brazil-Russia-India-China-South Africa (BRICS) Summit",
       "id": "dilma-rousseff--2013-09-05--RUS",
       "officialId": "dilma-rousseff",
-      "purpose": "Attended Brazil-Russia-India-China-South Africa (BRICS) Summit",
+      "purpose": "President Rousseff traveled to Saint Petersburg to attend the 2013 G20 Saint Petersburg summit.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://pt.wikipedia.org/wiki/Lista_de_viagens_presidenciais_de_Dilma_Rousseff"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Dilma_Rousseff"
         },
         {
           "label": "COLT dataset",
@@ -30310,24 +31601,24 @@
       },
       "endDate": "2014-01-28",
       "engagements": [
-        "Met President Raul Castro",
-        "Signed agreements"
+        "She called the United States embargo against Cuba unfair.",
+        "Met President Raul Castro"
       ],
       "eventName": "Community of Latin American and Caribbean States (CELAC) Summit",
-      "id": "dilma-rousseff--2014-01-27--CUB",
+      "id": "dilma-rousseff--2014-01-26--CUB",
       "officialId": "dilma-rousseff",
-      "purpose": "Attended Community of Latin American and Caribbean States (CELAC) Summit",
+      "purpose": "President Rousseff traveled to Cuba to attend the inauguration of the expanded Mariel port and the CELAC summit in Havana.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://pt.wikipedia.org/wiki/Lista_de_viagens_presidenciais_de_Dilma_Rousseff"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Dilma_Rousseff"
         },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2014-01-27",
+      "startDate": "2014-01-26",
       "statusHint": null,
       "type": "summit"
     },
@@ -30381,7 +31672,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://pt.wikipedia.org/wiki/Lista_de_viagens_presidenciais_de_Dilma_Rousseff"
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_Holy_See_under_Pope_Francis"
         },
         {
           "label": "COLT dataset",
@@ -30568,16 +31859,17 @@
       },
       "endDate": "2014-11-16",
       "engagements": [
+        "She also met with the other BRICS heads of state on the sidelines.",
         "Signed agreements"
       ],
       "eventName": "2014 G20 Brisbane summit",
       "id": "dilma-rousseff--2014-11-15--AUS",
       "officialId": "dilma-rousseff",
-      "purpose": "Attended the 2014 G20 Brisbane summit",
+      "purpose": "President Rousseff traveled to Brisbane to attend the 2014 G20 Brisbane summit.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/2014_G20_Brisbane_summit"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Dilma_Rousseff"
         },
         {
           "label": "COLT dataset",
@@ -30806,7 +32098,7 @@
       "eventName": null,
       "id": "dilma-rousseff--2015-05-26--MEX",
       "officialId": "dilma-rousseff",
-      "purpose": "President Rousseff travelled to Mexico for an official visit.",
+      "purpose": "President Rousseff travelled to Mexico for a state visit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -30819,7 +32111,7 @@
       ],
       "startDate": "2015-05-26",
       "statusHint": null,
-      "type": "conference"
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
@@ -30867,8 +32159,8 @@
       },
       "endDate": "2015-06-30",
       "engagements": [
-        "Met President Barack Obama",
-        "Signed agreements"
+        "The two leaders sought to put the dispute behind them and to expand bilateral trade and investment, as China had overtaken the United States as Brazil's largest trading partner.",
+        "Rousseff also travelled to New York to meet with investment bankers and to Silicon Valley to promote Brazil's information technology industry."
       ],
       "eventName": null,
       "id": "dilma-rousseff--2015-06-29--USA",
@@ -31148,7 +32440,7 @@
       "eventName": "Conference of the Parties (COP)",
       "id": "dilma-rousseff--2015-11-30--FRA",
       "officialId": "dilma-rousseff",
-      "purpose": "President Rousseff attended the COP21 in Paris",
+      "purpose": "President Rousseff attended the COP21 in Paris.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -31334,13 +32626,13 @@
       },
       "endDate": "2016-04-23",
       "engagements": [
-        "Signed agreements",
-        "Gave a public address"
+        "She also used the trip to speak against her impeachment proceedings.",
+        "Signed agreements"
       ],
       "eventName": "UN Climate Change Conference",
       "id": "dilma-rousseff--2016-04-21--USA",
       "officialId": "dilma-rousseff",
-      "purpose": "Attended UN Climate Change Conference",
+      "purpose": "President Rousseff traveled to New York to sign the Paris Agreement on climate change at the United Nations.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -31454,8 +32746,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -32443,6 +33735,7 @@
           59.913333333
         ],
         "countryCode": "NOR",
+        "precision": "country",
         "region": "Europe"
       },
       "endDate": "1991-06-07",
@@ -32566,8 +33859,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -34082,8 +35375,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -37637,8 +38930,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -39141,8 +40434,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -39769,8 +41062,8 @@
       "destination": {
         "city": "Brazil–Paraguay border",
         "coordinates": [
-          -58.159722222,
-          -20.161111111
+          -54.593060185,
+          -25.593060185
         ],
         "countryCode": "PRY",
         "region": "Americas"
@@ -39873,7 +41166,7 @@
         "countryCode": "USA",
         "region": "Americas"
       },
-      "endDate": "2022-12-30",
+      "endDate": "2022-12-31",
       "engagements": [],
       "eventName": null,
       "id": "jair-bolsonaro--2022-12-30--USA",
@@ -41236,8 +42529,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -43155,8 +44448,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -46865,7 +48158,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Luiz_In%C3%A1cio_Lula_da_Silva"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Carl_XVI_Gustaf"
         },
         {
           "label": "COLT dataset",
@@ -46923,6 +48216,7 @@
           59.913333333
         ],
         "countryCode": "NOR",
+        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2007-09-14",
@@ -46937,7 +48231,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Luiz_In%C3%A1cio_Lula_da_Silva"
+          "url": "https://no.wikipedia.org/wiki/Liste_over_statsbes%C3%B8k_under_Harald_V"
         },
         {
           "label": "COLT dataset",
@@ -46946,7 +48240,7 @@
       ],
       "startDate": "2007-09-13",
       "statusHint": null,
-      "type": "diplomatic_visit"
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
@@ -47093,8 +48387,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -48867,8 +50161,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -51590,11 +52884,11 @@
       "eventName": null,
       "id": "luiz-inacio-lula-da-silva--2023-06-21--VAT",
       "officialId": "luiz-inacio-lula-da-silva",
-      "purpose": "Met with Pope Francis at the Apostolic Palace.",
+      "purpose": "Pope Francis met Brazilian President Lula da Silva, praising strong Holy See–Brazil ties and Church–State cooperation, and discussing peace…",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Luiz_In%C3%A1cio_Lula_da_Silva"
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_Holy_See_under_Pope_Francis"
         },
         {
           "label": "COLT dataset",
@@ -51810,8 +53104,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -51984,8 +53278,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -53613,13 +54907,11 @@
         "region": "Europe"
       },
       "endDate": "2026-04-21",
-      "engagements": [
-        "Expected to attend the Hannover Messe."
-      ],
+      "engagements": [],
       "eventName": null,
       "id": "luiz-inacio-lula-da-silva--2026-04-19--DEU",
       "officialId": "luiz-inacio-lula-da-silva",
-      "purpose": "Met with Chancellor Friedrich Merz.",
+      "purpose": "Met with Chancellor Friedrich Merz. attended the Hannover Messe.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -53656,6 +54948,33 @@
       "startDate": "2026-04-21",
       "statusHint": null,
       "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Lapu-Lapu City",
+        "coordinates": [
+          123.9488,
+          10.3127
+        ],
+        "countryCode": "PHL",
+        "region": "Asia"
+      },
+      "endDate": "2026-05-08",
+      "engagements": [],
+      "eventName": "2026 ASEAN Summits",
+      "id": "luiz-inacio-lula-da-silva--2026-05-06--PHL",
+      "officialId": "luiz-inacio-lula-da-silva",
+      "purpose": "Attended the 2026 ASEAN Summits",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_ASEAN_Summits"
+        }
+      ],
+      "startDate": "2026-05-06",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -53756,7 +55075,7 @@
       "eventName": null,
       "id": "luiz-inacio-lula-da-silva--2026-06-30--PRY",
       "officialId": "luiz-inacio-lula-da-silva",
-      "purpose": "Attended the Mercosur summit.",
+      "purpose": "Attended the 68th Mercosur summit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -53799,6 +55118,144 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Antalya",
+        "coordinates": [
+          30.69556,
+          36.90812
+        ],
+        "countryCode": "TUR",
+        "region": "Asia"
+      },
+      "endDate": "2026-11-13",
+      "engagements": [],
+      "eventName": null,
+      "id": "luiz-inacio-lula-da-silva--2026-11-10--TUR",
+      "officialId": "luiz-inacio-lula-da-silva",
+      "purpose": "Attended the 2026 United Nations Climate Change Conference.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Luiz_In%C3%A1cio_Lula_da_Silva"
+        }
+      ],
+      "startDate": "2026-11-10",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Manila",
+        "coordinates": [
+          120.977222222,
+          14.595833333
+        ],
+        "countryCode": "PHL",
+        "region": "Asia"
+      },
+      "endDate": "2026-11-16",
+      "engagements": [
+        "Met with President Bongbong Marcos.",
+        "Attended the 49th ASEAN Summit as a guest invitee."
+      ],
+      "eventName": null,
+      "id": "luiz-inacio-lula-da-silva--2026-11-13--PHL",
+      "officialId": "luiz-inacio-lula-da-silva",
+      "purpose": "State visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_the_Philippines"
+        }
+      ],
+      "startDate": "2026-11-13",
+      "statusHint": null,
+      "type": "state_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Madrid",
+        "coordinates": [
+          -3.703333333,
+          40.416944444
+        ],
+        "countryCode": "ESP",
+        "region": "Europe"
+      },
+      "endDate": "2026-11-16",
+      "engagements": [],
+      "eventName": null,
+      "id": "luiz-inacio-lula-da-silva--2026-11-15--ESP",
+      "officialId": "luiz-inacio-lula-da-silva",
+      "purpose": "Met with Prime Minister Pedro Sánchez at the Palace of Moncloa.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Luiz_In%C3%A1cio_Lula_da_Silva"
+        }
+      ],
+      "startDate": "2026-11-15",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Praia",
+        "coordinates": [
+          -23.509155555,
+          14.917719444
+        ],
+        "countryCode": "CPV",
+        "region": "Africa"
+      },
+      "endDate": "2026-11-16",
+      "engagements": [],
+      "eventName": null,
+      "id": "luiz-inacio-lula-da-silva--2026-11-16--CPV",
+      "officialId": "luiz-inacio-lula-da-silva",
+      "purpose": "Met with President José Maria Neves.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Luiz_In%C3%A1cio_Lula_da_Silva"
+        }
+      ],
+      "startDate": "2026-11-16",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Montevideo",
+        "coordinates": [
+          -56.191311111,
+          -34.905916666
+        ],
+        "countryCode": "URY",
+        "region": "Americas"
+      },
+      "endDate": "2026-12-05",
+      "engagements": [],
+      "eventName": null,
+      "id": "luiz-inacio-lula-da-silva--2026-12-04--URY",
+      "officialId": "luiz-inacio-lula-da-silva",
+      "purpose": "Will attend the 69th Mercosur summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Luiz_In%C3%A1cio_Lula_da_Silva"
+        }
+      ],
+      "startDate": "2026-12-04",
+      "statusHint": "planned",
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Miami",
         "coordinates": [
           -80.193611111,
@@ -53812,11 +55269,11 @@
       "eventName": "2026 G20 Miami summit",
       "id": "luiz-inacio-lula-da-silva--2026-12-14--USA",
       "officialId": "luiz-inacio-lula-da-silva",
-      "purpose": "Attended the 2026 G20 Miami summit",
+      "purpose": "Will attend the 21st G20 summit.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/2026_G20_Miami_summit"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Luiz_In%C3%A1cio_Lula_da_Silva"
         }
       ],
       "startDate": "2026-12-14",
@@ -53884,8 +55341,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -54414,8 +55871,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -54456,11 +55913,11 @@
       "eventName": "2016 G20 Hangzhou summit",
       "id": "michel-temer--2016-09-02--CHN",
       "officialId": "michel-temer",
-      "purpose": "Attended the 2016 G20 Hangzhou summit",
+      "purpose": "On 2 September, Temer made his first trip as full President to China, where he was received by the President of the People's Republic of Ch…",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://pt.wikipedia.org/wiki/Lista_de_viagens_presidenciais_de_Michel_Temer"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Michel_Temer"
         },
         {
           "label": "COLT dataset",
@@ -54474,7 +55931,7 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "New York City",
+        "city": "New York",
         "coordinates": [
           -74.006111111,
           40.712777777
@@ -54489,11 +55946,11 @@
       "eventName": "UN General Assembly general debate",
       "id": "michel-temer--2016-09-18--USA",
       "officialId": "michel-temer",
-      "purpose": "Addressed the general debate of the seventy-first session of the UN General Assembly",
+      "purpose": "Temer took part in the General Debate of the 71st Session of the United Nations General Assembly.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://pt.wikipedia.org/wiki/Lista_de_viagens_presidenciais_de_Michel_Temer"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Michel_Temer"
         },
         {
           "label": "COLT dataset",
@@ -54502,7 +55959,7 @@
       ],
       "startDate": "2016-09-18",
       "statusHint": null,
-      "type": "multilateral_meeting"
+      "type": "conference"
     },
     {
       "datePrecision": "day",
@@ -54516,20 +55973,22 @@
         "region": "Americas"
       },
       "endDate": "2016-10-03",
-      "engagements": [],
+      "engagements": [
+        "Topics discussed on the first official trip to Brazil's South American neighbours included the countries' border situation, the internal politics of Mercosur and the bloc's intern…"
+      ],
       "eventName": null,
       "id": "michel-temer--2016-10-03--ARG",
       "officialId": "michel-temer",
-      "purpose": "Visit to Argentina",
+      "purpose": "Temer was received by the President of Argentina, Mauricio Macri, for a series of meetings on trade relations between the two countries.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://pt.wikipedia.org/wiki/Lista_de_viagens_presidenciais_de_Michel_Temer"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Michel_Temer"
         }
       ],
       "startDate": "2016-10-03",
       "statusHint": null,
-      "type": "other"
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
@@ -54547,11 +56006,11 @@
       "eventName": null,
       "id": "michel-temer--2016-10-03--PRY",
       "officialId": "michel-temer",
-      "purpose": "Visit to Paraguay",
+      "purpose": "A lightning visit aimed, in the president's words, at \"intensifying relations and increasing the degree of friendship\".",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://pt.wikipedia.org/wiki/Lista_de_viagens_presidenciais_de_Michel_Temer"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Michel_Temer"
         }
       ],
       "startDate": "2016-10-03",
@@ -54577,11 +56036,11 @@
       "eventName": "8th BRICS summit",
       "id": "michel-temer--2016-10-15--IND",
       "officialId": "michel-temer",
-      "purpose": "Attended the 8th BRICS summit",
+      "purpose": "Temer took part in the Meeting of Heads of State and Government of BRICS.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_India"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Michel_Temer"
         },
         {
           "label": "COLT dataset",
@@ -54610,11 +56069,11 @@
       "eventName": null,
       "id": "michel-temer--2016-10-18--JPN",
       "officialId": "michel-temer",
-      "purpose": "Visit to Japan",
+      "purpose": "Temer's trip to Japan was the first by a Brazilian head of state to the country in 11 years.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://pt.wikipedia.org/wiki/Lista_de_viagens_presidenciais_de_Michel_Temer"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Michel_Temer"
         },
         {
           "label": "COLT dataset",
@@ -54641,11 +56100,11 @@
       "eventName": null,
       "id": "michel-temer--2017-01-10--PRT",
       "officialId": "michel-temer",
-      "purpose": "Visit to Portugal",
+      "purpose": "Temer was officially received by the President of Portugal, Marcelo Rebelo de Sousa, to attend the state funeral of former Portuguese Presi…",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://pt.wikipedia.org/wiki/Lista_de_viagens_presidenciais_de_Michel_Temer"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Michel_Temer"
         },
         {
           "label": "COLT dataset",
@@ -54669,16 +56128,17 @@
       },
       "endDate": "2017-06-22",
       "engagements": [
+        "Temer was received by the President of Russia, Vladimir Putin, for a bilateral meeting on trade agreements and cooperation in several areas strategic to both countries.",
         "Met President Vladimir Putin"
       ],
       "eventName": null,
       "id": "michel-temer--2017-06-20--RUS",
       "officialId": "michel-temer",
-      "purpose": "Visit to Russia",
+      "purpose": "The president and the Brazilian delegation watched a performance by the Bolshoi Ballet, one of the most famous in the world.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://pt.wikipedia.org/wiki/Lista_de_viagens_presidenciais_de_Michel_Temer"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Michel_Temer"
         },
         {
           "label": "COLT dataset",
@@ -54687,7 +56147,7 @@
       ],
       "startDate": "2017-06-20",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "bilateral_meeting"
     },
     {
       "datePrecision": "day",
@@ -54707,11 +56167,11 @@
       "eventName": null,
       "id": "michel-temer--2017-06-22--NOR",
       "officialId": "michel-temer",
-      "purpose": "Visit to Norway",
+      "purpose": "Temer and the Prime Minister of Norway, Erna Solberg, discussed trade and the environment.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://pt.wikipedia.org/wiki/Lista_de_viagens_presidenciais_de_Michel_Temer"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Michel_Temer"
         },
         {
           "label": "COLT dataset",
@@ -54738,11 +56198,11 @@
       "eventName": "2017 G20 Hamburg summit",
       "id": "michel-temer--2017-07-07--DEU",
       "officialId": "michel-temer",
-      "purpose": "Attended the 2017 G20 Hamburg summit",
+      "purpose": "The president took part in a meeting of the Heads of State and Government of BRICS and a working session of the G20 Summit.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://pt.wikipedia.org/wiki/Lista_de_viagens_presidenciais_de_Michel_Temer"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Michel_Temer"
         },
         {
           "label": "COLT dataset",
@@ -54756,7 +56216,7 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Mendoza",
+        "city": "Mendonza",
         "coordinates": [
           -68.844444444,
           -32.889722222
@@ -54769,16 +56229,16 @@
       "eventName": null,
       "id": "michel-temer--2017-07-21--ARG",
       "officialId": "michel-temer",
-      "purpose": "Visit to Argentina",
+      "purpose": "Temer took part in the 50th Meeting of the Common Market Council and the Summit of Mercosur and Associated States, in Mendoza, Argentina.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://pt.wikipedia.org/wiki/Lista_de_viagens_presidenciais_de_Michel_Temer"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Michel_Temer"
         }
       ],
       "startDate": "2017-07-21",
       "statusHint": null,
-      "type": "other"
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -54799,11 +56259,11 @@
       "eventName": "9th BRICS summit",
       "id": "michel-temer--2017-08-03--CHN",
       "officialId": "michel-temer",
-      "purpose": "Attended the 9th BRICS summit",
+      "purpose": "Temer took part in the 50th Meeting of the Common Market Council and the BRICS Summit, and spoke with BRICS business leaders.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://pt.wikipedia.org/wiki/Lista_de_viagens_presidenciais_de_Michel_Temer"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Michel_Temer"
         },
         {
           "label": "COLT dataset",
@@ -54830,21 +56290,21 @@
       "eventName": null,
       "id": "michel-temer--2017-08-29--PRT",
       "officialId": "michel-temer",
-      "purpose": "Visit to Portugal",
+      "purpose": "Meeting with the President of the Portuguese Republic, Marcelo Rebelo de Sousa.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://pt.wikipedia.org/wiki/Lista_de_viagens_presidenciais_de_Michel_Temer"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Michel_Temer"
         }
       ],
       "startDate": "2017-08-29",
       "statusHint": null,
-      "type": "other"
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
       "destination": {
-        "city": "New York City",
+        "city": "New York",
         "coordinates": [
           -74.006111111,
           40.712777777
@@ -54859,11 +56319,11 @@
       "eventName": "UN General Assembly general debate",
       "id": "michel-temer--2017-09-18--USA",
       "officialId": "michel-temer",
-      "purpose": "Addressed the general debate of the seventy-second session of the UN General Assembly",
+      "purpose": "Temer took part in the General Debate of the 72nd Session of the United Nations General Assembly.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://pt.wikipedia.org/wiki/Lista_de_viagens_presidenciais_de_Michel_Temer"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Michel_Temer"
         },
         {
           "label": "COLT dataset",
@@ -54872,7 +56332,7 @@
       ],
       "startDate": "2017-09-18",
       "statusHint": null,
-      "type": "multilateral_meeting"
+      "type": "conference"
     },
     {
       "datePrecision": "day",
@@ -54890,16 +56350,16 @@
       "eventName": null,
       "id": "michel-temer--2017-12-10--ARG",
       "officialId": "michel-temer",
-      "purpose": "Visit to Argentina",
+      "purpose": "Opening session of the 11th Ministerial Conference of the World Trade Organization.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://pt.wikipedia.org/wiki/Lista_de_viagens_presidenciais_de_Michel_Temer"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Michel_Temer"
         }
       ],
       "startDate": "2017-12-10",
       "statusHint": null,
-      "type": "other"
+      "type": "conference"
     },
     {
       "datePrecision": "day",
@@ -54919,11 +56379,11 @@
       "eventName": "World Economic Forum (WEF)",
       "id": "michel-temer--2018-01-22--CHE",
       "officialId": "michel-temer",
-      "purpose": "Attended World Economic Forum (WEF)",
+      "purpose": "Speech at the Plenary Session of the World Economic Forum.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://pt.wikipedia.org/wiki/Lista_de_viagens_presidenciais_de_Michel_Temer"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Michel_Temer"
         },
         {
           "label": "COLT dataset",
@@ -54974,20 +56434,22 @@
         "region": "Americas"
       },
       "endDate": "2018-03-11",
-      "engagements": [],
+      "engagements": [
+        "He held bilateral meetings with Mauricio Macri, President of Argentina, and with Pedro Pablo Kuczynski, President of Peru, to discuss Mercosur and the Pacific Alliance."
+      ],
       "eventName": null,
       "id": "michel-temer--2018-03-11--CHL",
       "officialId": "michel-temer",
-      "purpose": "Visit to Chile",
+      "purpose": "The president attended Piñera's inauguration ceremony.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://pt.wikipedia.org/wiki/Lista_de_viagens_presidenciais_de_Michel_Temer"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Michel_Temer"
         }
       ],
       "startDate": "2018-03-11",
       "statusHint": null,
-      "type": "other"
+      "type": "bilateral_meeting"
     },
     {
       "datePrecision": "day",
@@ -55007,11 +56469,11 @@
       "eventName": "8th Summit of the Americas",
       "id": "michel-temer--2018-04-13--PER",
       "officialId": "michel-temer",
-      "purpose": "Attended the 8th Summit of the Americas",
+      "purpose": "The president went to Lima, where he met with the other Latin American presidents for the 8th Summit of the Americas.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://pt.wikipedia.org/wiki/Lista_de_viagens_presidenciais_de_Michel_Temer"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Michel_Temer"
         },
         {
           "label": "COLT dataset",
@@ -55038,11 +56500,11 @@
       "eventName": "Common Market of the South (MERCOSUR) Summit",
       "id": "michel-temer--2018-06-18--PRY",
       "officialId": "michel-temer",
-      "purpose": "Attended Common Market of the South (MERCOSUR) Summit",
+      "purpose": "Plenary Session of the Presidents of the States Parties of Mercosur, Associated States and Special Guests.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://pt.wikipedia.org/wiki/Lista_de_viagens_presidenciais_de_Michel_Temer"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Michel_Temer"
         },
         {
           "label": "COLT dataset",
@@ -55056,7 +56518,7 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Sal",
+        "city": "Sal Island",
         "coordinates": [
           -22.936111111,
           16.737222222
@@ -55069,11 +56531,11 @@
       "eventName": "Community of Portuguese Language Countries (CPLP) Summit",
       "id": "michel-temer--2018-07-17--CPV",
       "officialId": "michel-temer",
-      "purpose": "Attended Community of Portuguese Language Countries (CPLP) Summit",
+      "purpose": "Conference of Heads of State and Government of the CPLP.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://pt.wikipedia.org/wiki/Lista_de_viagens_presidenciais_de_Michel_Temer"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Michel_Temer"
         },
         {
           "label": "COLT dataset",
@@ -55103,11 +56565,11 @@
       "eventName": "Pacific Alliance Leaders Meeting (PALM8)",
       "id": "michel-temer--2018-07-23--MEX",
       "officialId": "michel-temer",
-      "purpose": "Attended Pacific Alliance Leaders Meeting (PALM8)",
+      "purpose": "Meeting of the Heads of State of Mercosur and the Pacific Alliance.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://pt.wikipedia.org/wiki/Lista_de_viagens_presidenciais_de_Michel_Temer"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Michel_Temer"
         },
         {
           "label": "COLT dataset",
@@ -55136,11 +56598,11 @@
       "eventName": "10th BRICS summit",
       "id": "michel-temer--2018-07-25--ZAF",
       "officialId": "michel-temer",
-      "purpose": "Attended the 10th BRICS summit",
+      "purpose": "Attended the 10th Summit of Heads of State and Government of BRICS.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://pt.wikipedia.org/wiki/Lista_de_viagens_presidenciais_de_Michel_Temer"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Michel_Temer"
         },
         {
           "label": "COLT dataset",
@@ -55167,11 +56629,11 @@
       "eventName": null,
       "id": "michel-temer--2018-08-15--PRY",
       "officialId": "michel-temer",
-      "purpose": "Visit to Paraguay",
+      "purpose": "Attended the inauguration ceremony of the new President of Paraguay.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://pt.wikipedia.org/wiki/Lista_de_viagens_presidenciais_de_Michel_Temer"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Michel_Temer"
         }
       ],
       "startDate": "2018-08-15",
@@ -55181,7 +56643,7 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "New York City",
+        "city": "New York",
         "coordinates": [
           -74.006111111,
           40.712777777
@@ -55196,11 +56658,11 @@
       "eventName": "UN General Assembly general debate",
       "id": "michel-temer--2018-09-23--USA",
       "officialId": "michel-temer",
-      "purpose": "Addressed the general debate of the seventy-third session of the UN General Assembly",
+      "purpose": "Temer took part in the General Debate of the 73rd Session of the United Nations General Assembly.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://pt.wikipedia.org/wiki/Lista_de_viagens_presidenciais_de_Michel_Temer"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Michel_Temer"
         },
         {
           "label": "COLT dataset",
@@ -55209,7 +56671,7 @@
       ],
       "startDate": "2018-09-23",
       "statusHint": null,
-      "type": "multilateral_meeting"
+      "type": "conference"
     },
     {
       "datePrecision": "day",
@@ -55220,7 +56682,6 @@
           14.641666666
         ],
         "countryCode": "GTM",
-        "precision": "country",
         "region": "Americas"
       },
       "endDate": "2018-11-16",
@@ -55228,8 +56689,12 @@
       "eventName": "Ibero-American Summit",
       "id": "michel-temer--2018-11-15--GTM",
       "officialId": "michel-temer",
-      "purpose": "Attended Ibero-American Summit",
+      "purpose": "The president took part in the summit of the OEI.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Michel_Temer"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -55316,16 +56781,17 @@
       },
       "endDate": "2018-12-18",
       "engagements": [
+        "Meeting with presidents Tabaré Vázquez, Mauricio Macri and Mario Abdo Benítez.",
         "Met President Tabare Vazquez"
       ],
       "eventName": "Common Market of the South (MERCOSUR) Summit",
       "id": "michel-temer--2018-12-18--URY",
       "officialId": "michel-temer",
-      "purpose": "Attended Common Market of the South (MERCOSUR) Summit",
+      "purpose": "Took part in the Mercosur summit.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://pt.wikipedia.org/wiki/Lista_de_viagens_presidenciais_de_Michel_Temer"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Michel_Temer"
         },
         {
           "label": "COLT dataset",

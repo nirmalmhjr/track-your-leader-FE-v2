@@ -3,7 +3,9 @@
     {
       "aliases": [
         "Alan Gabriel Ludwig García Pérez",
-        "Alan Garcia"
+        "Alan Garcia",
+        "Alan Garcia Perez",
+        "Alan García Pérez"
       ],
       "countryCode": "PER",
       "fullName": "Alan García",
@@ -107,7 +109,7 @@
           "url": "https://en.wikipedia.org/wiki/Alberto_Fujimori"
         }
       ],
-      "summary": "Alberto Kenya Fujimori Inomoto (26 July 1938 – 11 September 2024) was a Peruvian politician, professor, agriculture engineer, and dictator who served as the president of Peru from 1990 to 2000. During Fujimori's tenure, the Peruvian Armed Forces repressed the far-left guerrilla group Shining Path, halting the group's actions while also killing thousands of civilians.",
+      "summary": "Alberto Kenya Fujimori Inomoto (26 July 1938 – 11 September 2024) was a Peruvian politician, professor and agriculture engineer who served as the president of Peru from 1990 to 2000. During Fujimori's tenure, the Peruvian Armed Forces severely weakened the far-left guerrilla group Shining Path, halting the group's actions while also killing thousands of civilians.",
       "wikidataId": "Q133040"
     },
     {
@@ -531,6 +533,7 @@
         "Martin Vizcarra",
         "Martín",
         "Martín Alberto Vizcarra Cornejo",
+        "Martín Vizcarra Cornejo",
         "Vizcarra Cornejo"
       ],
       "countryCode": "PER",
@@ -595,7 +598,7 @@
           "url": "https://en.wikipedia.org/wiki/Mart%C3%ADn_Vizcarra"
         }
       ],
-      "summary": "Martín Alberto Vizcarra Cornejo is a Peruvian engineer and politician who served as President of Peru from 2018 to 2020. Vizcarra previously served as Governor of the Department of Moquegua (2011–2014), First Vice President of Peru (2016–2018), Minister of Transport and Communications of Peru (2016–2017), and Ambassador of Peru to Canada (2017–2018), with the latter three during the presidency of Pedro Pablo Kuczynski.",
+      "summary": "Martín Alberto Vizcarra Cornejo (Latin American Spanish: [maɾˈtin alˈβeɾto βisˈkara koɾˈnexo] ; born 22 March 1963, is a Peruvian engineer and politician who served as president of Peru from 2018 to 2020. Prior to his presidency, Vizcarra had served as the governor of the Department of Moquegua (2011–2014), first vice president of Peru (2016–2018), minister of transport and communications of Peru (2016–2017), and as the ambassador of Peru to Canada (2017–2018).",
       "wikidataId": "Q24030720"
     },
     {
@@ -1497,7 +1500,7 @@
       "fullName": "Alberto Hurtado Abadía",
       "id": "alberto-hurtado-abadia",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alberto_Hurtado_Abadia.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -2688,7 +2691,7 @@
           "url": "https://www.wikidata.org/wiki/Q5668045"
         }
       ],
-      "summary": "Civil servant, Peru.",
+      "summary": "",
       "wikidataId": "Q5668045"
     },
     {
@@ -3827,7 +3830,7 @@
           "url": "https://www.wikidata.org/wiki/Q75730884"
         }
       ],
-      "summary": "Military personnel, Peru.",
+      "summary": "",
       "wikidataId": "Q75730884"
     },
     {
@@ -4907,7 +4910,7 @@
           "url": "https://en.wikipedia.org/wiki/Carlos_Esp%C3%A1"
         }
       ],
-      "summary": "Alfonso Carlos Espá y Garcés-Alvear (born 1 September 1960) is a Peruvian politician and journalist who currently serves as the Minister of Foreign Affairs since 2026.",
+      "summary": "Alfonso Carlos Espá y Garcés-Alvear (born 1 September 1960) is a Peruvian politician and journalist who currently serves as the Minister of Foreign Affairs since 2026. He is implicated in a corruption case.",
       "wikidataId": "Q125118672"
     },
     {
@@ -5188,7 +5191,7 @@
           "url": "https://www.wikidata.org/wiki/Q86706363"
         }
       ],
-      "summary": "Civil engineer, Peru.",
+      "summary": "",
       "wikidataId": "Q86706363"
     },
     {
@@ -8657,7 +8660,8 @@
     {
       "aliases": [
         "Enrique Cornejo Ramírez",
-        "Enrique Javier Cornejo Ramirez"
+        "Enrique Javier Cornejo Ramirez",
+        "Enrique Javier Cornejo Ramírez"
       ],
       "countryCode": "PER",
       "fullName": "Enrique Cornejo",
@@ -9337,7 +9341,6 @@
     {
       "aliases": [
         "Federico Salas Guevara Schultz",
-        "HE Federico Salas",
         "Luis Federico Salas-Guevara Schultz"
       ],
       "countryCode": "PER",
@@ -10642,7 +10645,7 @@
           "url": "https://www.wikidata.org/wiki/Q101542328"
         }
       ],
-      "summary": "Franca Deza | Franca Deza.",
+      "summary": "",
       "wikidataId": "Q101542328"
     },
     {
@@ -10718,9 +10721,13 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q5864836"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Francis_Allison"
         }
       ],
-      "summary": "Peruvian politician and lawyer.",
+      "summary": "Francis James Allison Oyague is a Peruvian lawyer and politician who has been mayor of Magdalena del Mar, Peru, since 2022. He has previously served in this post from 2003 to 2009 and from 2011 to 2018.",
       "wikidataId": "Q5864836"
     },
     {
@@ -11222,7 +11229,7 @@
       "countryCode": "PER",
       "fullName": "Germán Arenas",
       "id": "german-arenas",
-      "party": "Civilista Party",
+      "party": "Civil Party",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/German_Arenas.jpg?width=160",
       "positions": [
         {
@@ -12324,7 +12331,7 @@
           "url": "https://www.wikidata.org/wiki/Q101917728"
         }
       ],
-      "summary": "Accountant, Peru.",
+      "summary": "",
       "wikidataId": "Q101917728"
     },
     {
@@ -13372,7 +13379,7 @@
           "url": "https://www.wikidata.org/wiki/Q51344484"
         }
       ],
-      "summary": "Civil engineer, Peru.",
+      "summary": "",
       "wikidataId": "Q51344484"
     },
     {
@@ -14172,7 +14179,7 @@
           "url": "https://www.wikidata.org/wiki/Q68477781"
         }
       ],
-      "summary": "Military personnel, Peru.",
+      "summary": "",
       "wikidataId": "Q68477781"
     },
     {
@@ -14276,7 +14283,7 @@
           "url": "https://www.wikidata.org/wiki/Q96624669"
         }
       ],
-      "summary": "Military personnel, Peru.",
+      "summary": "",
       "wikidataId": "Q96624669"
     },
     {
@@ -15215,7 +15222,7 @@
       "countryCode": "PER",
       "fullName": "José Matías Manzanilla",
       "id": "jose-matias-manzanilla",
-      "party": "Civilista Party",
+      "party": "Civil Party",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jos%C3%A9_Mat%C3%ADas_Manzanilla.jpg?width=160",
       "positions": [
         {
@@ -15380,7 +15387,7 @@
       "countryCode": "PER",
       "fullName": "José Salardi",
       "id": "jose-salardi",
-      "party": "Alliance for Progress",
+      "party": "independent politician",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jos%C3%A9_Salardi.jpg?width=160",
       "positions": [
         {
@@ -15665,7 +15672,7 @@
           "url": "https://www.wikidata.org/wiki/Q115446422"
         }
       ],
-      "summary": "Agricultural engineer, Peru.",
+      "summary": "",
       "wikidataId": "Q115446422"
     },
     {
@@ -16713,7 +16720,7 @@
           "url": "https://www.wikidata.org/wiki/Q67130303"
         }
       ],
-      "summary": "Military personnel, Peru.",
+      "summary": "",
       "wikidataId": "Q67130303"
     },
     {
@@ -16932,11 +16939,13 @@
           "url": "https://www.wikidata.org/wiki/Q75318813"
         }
       ],
-      "summary": "Military personnel, Peru.",
+      "summary": "",
       "wikidataId": "Q75318813"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Julio Rolando Salazar Monroe"
+      ],
       "countryCode": "PER",
       "fullName": "Julio Salazar",
       "id": "julio-salazar",
@@ -18837,7 +18846,7 @@
         "Manuel Pulgar-Vidal Otalora"
       ],
       "countryCode": "PER",
-      "fullName": "Manuel Pulgar Vidal",
+      "fullName": "Manuel Pulgar-Vidal",
       "id": "manuel-pulgar-vidal",
       "party": null,
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Manuel_Pulgar-Vidal.jpg?width=160",
@@ -19786,7 +19795,7 @@
           "url": "https://www.wikidata.org/wiki/Q51304537"
         }
       ],
-      "summary": "Police officer, Peru.",
+      "summary": "",
       "wikidataId": "Q51304537"
     },
     {
@@ -21219,6 +21228,7 @@
     },
     {
       "aliases": [
+        "Oswaldo Hercelles",
         "Oswaldo Hercelles Garcia"
       ],
       "countryCode": "PER",
@@ -21394,7 +21404,10 @@
       "wikidataId": "Q51304847"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Carmen Patricia Correa Arangoitia",
+        "Patricia Correa Arangoitia"
+      ],
       "countryCode": "PER",
       "fullName": "Patricia Correa",
       "id": "patricia-correa",
@@ -21419,7 +21432,7 @@
           "url": "https://www.wikidata.org/wiki/Q115662467"
         }
       ],
-      "summary": "",
+      "summary": "Peruvian teacher.",
       "wikidataId": "Q115662467"
     },
     {
@@ -23297,7 +23310,7 @@
           "url": "https://en.wikipedia.org/wiki/Rodolfo_Beltr%C3%A1n_Bravo"
         }
       ],
-      "summary": "Rodolfo Beltrán Bravo (born August 14, 1948) is a Peruvian architect and public administrator who served as Minister of the Presidency of Peru from 1989 to 1990, during the latter part of Alan García's first administration. Member of the Board of the Central Reserve Bank of Peru (1989), CEO of the Institute of Foreign Commerce ICE (1989), Commercial Attache of Peru in Venezuela and the Caribbean (1987–1989), Vice President of the Agrarian Bank (Agrobanco) (2008–2011) and CEO of Pronamachcs-Agrorural, National Rural Development Program of the Ministry of Agriculture of Peru (2006 to 2011).",
+      "summary": "Rodolfo Beltrán Bravo (born August 14, 1948) is a Peruvian architect and public administrator who served as Minister of the Presidency of Peru from 1989 to 1990, during the latter part of Alan García's first administration. Member of the Board of the Central Reserve Bank of Peru (1989), CEO of the Institute of Foreign Commerce ICE (1989), Commercial Attaché of Peru in Venezuela and the Caribbean (1987–1989), Vice President of the Agrarian Bank (Agrobanco) (2008–2011) and CEO of Pronamachcs-Agrorural, National Rural Development Program of the Ministry of Agriculture of Peru (2006 to 2011).",
       "wikidataId": "Q7357138"
     },
     {
@@ -24353,6 +24366,7 @@
     },
     {
       "aliases": [
+        "Susana Baca de la Colina",
         "Susana Esther Baca de la Colina"
       ],
       "countryCode": "PER",
@@ -25126,7 +25140,7 @@
           "url": "https://www.wikidata.org/wiki/Q115788977"
         }
       ],
-      "summary": "Police officer, Peru.",
+      "summary": "",
       "wikidataId": "Q115788977"
     },
     {
@@ -26319,11 +26333,11 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Israel%E2%80%93Peru_relations"
+          "url": "https://en.wikipedia.org/wiki/Germany%E2%80%93Peru_relations"
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Germany%E2%80%93Peru_relations"
+          "url": "https://en.wikipedia.org/wiki/Israel%E2%80%93Peru_relations"
         },
         {
           "label": "Wikipedia",
@@ -26340,7 +26354,7 @@
       "countryCode": "PER",
       "fullName": "Francisco Tudela y Varela",
       "id": "francisco-tudela-y-varela",
-      "party": "Civilista Party",
+      "party": "Civil Party",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Francisco_Tudela_y_Varela.jpg?width=160",
       "positions": [
         {
@@ -26509,6 +26523,41 @@
       "wikidataId": "Q5928226"
     },
     {
+      "aliases": [
+        "Alvaro Vargas Llosa"
+      ],
+      "countryCode": "PER",
+      "fullName": "Álvaro Vargas Llosa",
+      "id": "alvaro-vargas-llosa",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%81lvaro_Vargas_Llosa.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "diplomat"
+          ],
+          "endDate": null,
+          "id": "alvaro-vargas-llosa-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-12-01",
+          "title": "Ambassador to the US"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/peru/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/%C3%81lvaro_Vargas-Llosa"
+        }
+      ],
+      "summary": "Álvaro Mario Vargas-Llosa, 2nd Marquess of Vargas Llosa (born 18 March 1966) is a Peruvian-Spanish writer and political commentator and public speaker on international affairs. He is also the writer and presenter of a documentary series for National Geographic Channel on contemporary Latin American history that is being shown around the world.",
+      "wikidataId": "Q251336"
+    },
+    {
       "aliases": [],
       "countryCode": "PER",
       "fullName": "Vacant",
@@ -26525,18 +26574,18 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "2026-10-05",
-          "title": "Ambassador to the US"
+          "title": "Permanent Representative to the UN, New York"
         },
         {
           "categories": [
             "diplomat"
           ],
-          "endDate": null,
+          "endDate": "2026-12-01",
           "id": "vacant-per-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "2026-10-05",
-          "title": "Permanent Representative to the UN, New York"
+          "title": "Ambassador to the US"
         }
       ],
       "sources": [
@@ -26832,7 +26881,9 @@
     },
     {
       "aliases": [
-        "Alexander Martin Kouri Bumachar"
+        "Alexander Martin Kouri Bumachar",
+        "Alexander Martín Kouri Bumachar",
+        "Álex Kouri Bumachar"
       ],
       "countryCode": "PER",
       "fullName": "Alex Kouri",
@@ -26862,7 +26913,7 @@
           "url": "https://en.wikipedia.org/wiki/Alex_Kouri"
         }
       ],
-      "summary": "Alexander Martin Kouri Bumachar (born April 7, 1964), known as Alex Kouri, is a Peruvian lawyer and politician. Throughout his career, he has held multiple offices: president of Beneficiencia del Callao (1990), Congressman (1993-1995), three times elected Mayor of the city of Callao and Governor of Callao region.",
+      "summary": "Alexander Martin Kouri Bumachar (born April 7, 1964), known as Alex Kouri, is a Peruvian lawyer and politician. Throughout his career, he has held multiple offices: president of Beneficiencia del Callao (1990), Congressman (1993–1995), three times elected Mayor of the city of Callao and Governor of Callao region.",
       "wikidataId": "Q4717323"
     },
     {
@@ -27803,7 +27854,8 @@
     },
     {
       "aliases": [
-        "Cesar Villanueva"
+        "Cesar Villanueva",
+        "César Villanueva Arévalo"
       ],
       "countryCode": "PER",
       "fullName": "César Villanueva",
@@ -29964,6 +30016,7 @@
     },
     {
       "aliases": [
+        "José Arista Arbildo",
         "José Berley Arista Arbildo"
       ],
       "countryCode": "PER",
@@ -33333,6 +33386,10 @@
       "officialId": "alan-garcia",
       "purpose": "Visit to China",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/China%E2%80%93Peru_relations"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -41708,8 +41765,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -41895,7 +41952,7 @@
         }
       ],
       "startDate": "2026-11-18",
-      "statusHint": "planned",
+      "statusHint": null,
       "type": "summit"
     },
     {

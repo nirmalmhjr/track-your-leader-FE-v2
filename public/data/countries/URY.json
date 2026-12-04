@@ -2504,7 +2504,7 @@
           "url": "https://en.wikipedia.org/wiki/Edgardo_Ortu%C3%B1o"
         }
       ],
-      "summary": "Edgardo Ortuño (born 10 June 1970 in Montevideo) is a Uruguayan history teacher, politician and activist. A member of the ruling left-wing Broad Front, in the 2000s he was the first Afro-Uruguayan elected representative.",
+      "summary": "Edgardo Ortuño (born 10 June 1970) is a Uruguayan history teacher, politician, and activist. A member of the ruling left-wing Broad Front, he was the first Afro-Uruguayan elected representative.",
       "wikidataId": "Q5817796"
     },
     {
@@ -3269,7 +3269,7 @@
           "url": "https://en.wikipedia.org/wiki/Hector_Luisi"
         }
       ],
-      "summary": "Héctor Luisi (September 19, 1919 – August 5, 2013) was a Uruguayan lawyer, professor, diplomat, and politician. He was the Foreign Minister (1967-1968) and the Ambassador of Uruguay to the United States (1985-1990).",
+      "summary": "Héctor Luisi (September 19, 1919 – August 5, 2013) was a Uruguayan lawyer, professor, diplomat, and politician. He was the Foreign Minister (1967–1968) and the Ambassador of Uruguay to the United States (1985–1990).",
       "wikidataId": "Q15858902"
     },
     {
@@ -5374,7 +5374,7 @@
           "url": "https://en.wikipedia.org/wiki/Mario_Bergara_(politician)"
         }
       ],
-      "summary": "Mario Esteban Bergara Duque is a Uruguayan economist, accountant and politician serving as Intendant of Montevideo since 2025. A member of the Broad Front, he previously served as Senator of the Republic in the 49th Legislature, as president of the Central Bank of Uruguay between 2008–2013 and again from 2015–2018, and as minister of Economy and Finance from 2013 to 2015.",
+      "summary": "Mario Esteban Bergara Duque is a Uruguayan economist, accountant and politician serving as Intendant of Montevideo since 2025. A member of the Broad Front, he previously served as Senator of the Republic in the 49th Legislature, as president of the Central Bank of Uruguay between 2008–2013 and again from 2015 to 2018, and as minister of Economy and Finance from 2013 to 2015.",
       "wikidataId": "Q5998504"
     },
     {
@@ -7532,8 +7532,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -9082,9 +9082,10 @@
           59.913333333
         ],
         "countryCode": "NOR",
+        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2011-10-15",
+      "endDate": "2011-10-17",
       "engagements": [
         "Met Prime Minister Jens Stoltenberg"
       ],
@@ -9093,10 +9094,6 @@
       "officialId": "jose-mujica",
       "purpose": "Visit to Norway",
       "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://es.wikipedia.org/wiki/Anexo%3AViajes_internacionales_del_presidente_Jos%C3%A9_Mujica"
-        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -17969,6 +17966,33 @@
       "startDate": "2026-09-20",
       "statusHint": null,
       "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Madrid",
+        "coordinates": [
+          -3.703333333,
+          40.416944444
+        ],
+        "countryCode": "ESP",
+        "region": "Europe"
+      },
+      "endDate": "2026-11-17",
+      "engagements": [],
+      "eventName": null,
+      "id": "yamandu-orsi--2026-11-14--ESP",
+      "officialId": "yamandu-orsi",
+      "purpose": "Visit to Spain",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Anexo%3AViajes_internacionales_del_presidente_Yamand%C3%BA_Orsi"
+        }
+      ],
+      "startDate": "2026-11-14",
+      "statusHint": null,
+      "type": "other"
     }
   ]
 }

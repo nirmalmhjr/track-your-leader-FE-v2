@@ -4,7 +4,7 @@
       "aliases": [],
       "countryCode": "DJI",
       "fullName": "Hassan Gouled Aptidon",
-      "id": "hassan-gouled-aptidon",
+      "id": "hassan-gouled-aptidon-fra",
       "party": "People's Rally for Progress",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hassan_Gouled_Aptidon.jpg?width=160",
       "positions": [
@@ -13,7 +13,7 @@
             "head_of_state"
           ],
           "endDate": "1999-05-08",
-          "id": "hassan-gouled-aptidon-p1",
+          "id": "hassan-gouled-aptidon-fra-p1",
           "ministry": null,
           "portfolio": null,
           "startDate": "1977-06-27",
@@ -24,7 +24,7 @@
             "head_of_government"
           ],
           "endDate": "1977-07-12",
-          "id": "hassan-gouled-aptidon-p2",
+          "id": "hassan-gouled-aptidon-fra-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "1977-06-27",
@@ -34,8 +34,9 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "FRA",
           "endDate": "1962-01-01",
-          "id": "hassan-gouled-aptidon-p3",
+          "id": "hassan-gouled-aptidon-fra-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "1959-01-01",
@@ -45,8 +46,9 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "FRA",
           "endDate": "1958-01-01",
-          "id": "hassan-gouled-aptidon-p4",
+          "id": "hassan-gouled-aptidon-fra-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "1952-01-01",
@@ -56,8 +58,9 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "FRA",
           "endDate": null,
-          "id": "hassan-gouled-aptidon-p5",
+          "id": "hassan-gouled-aptidon-fra-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -84,7 +87,7 @@
       "fullName": "Ismail Omar Guelleh",
       "id": "ismail-omar-guelleh",
       "party": "People's Rally for Progress",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ismail_Omar_Guelleh_2010.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Djiboutian_President_Ismail_Omar_Guelleh_at_the_presidential_palace_in_Djibouti%2C_Republic_of_Djibouti%2C_September_24%2C_2023_-_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -270,7 +273,7 @@
       "aliases": [],
       "countryCode": "DJI",
       "fullName": "Barkat Gourad Hamadou",
-      "id": "barkat-gourad-hamadou",
+      "id": "barkat-gourad-hamadou-fra",
       "party": "Union for the New Republic",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Barakat_Hamadou_Prime_Minister.jpg?width=160",
       "positions": [
@@ -279,7 +282,7 @@
             "head_of_government"
           ],
           "endDate": "2001-03-07",
-          "id": "barkat-gourad-hamadou-p1",
+          "id": "barkat-gourad-hamadou-fra-p1",
           "ministry": null,
           "portfolio": null,
           "startDate": "1978-10-02",
@@ -290,7 +293,7 @@
             "legislator"
           ],
           "endDate": null,
-          "id": "barkat-gourad-hamadou-p2",
+          "id": "barkat-gourad-hamadou-fra-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -301,8 +304,9 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "FRA",
           "endDate": null,
-          "id": "barkat-gourad-hamadou-p3",
+          "id": "barkat-gourad-hamadou-fra-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -970,7 +974,7 @@
           "url": "https://www.wikidata.org/wiki/Q141190813"
         }
       ],
-      "summary": "",
+      "summary": "Djiboutian politician.",
       "wikidataId": "Q141190813"
     },
     {
@@ -2502,6 +2506,55 @@
       ],
       "summary": "Mohamed Siad Doualeh (born 27 December 1968) is a Djiboutian diplomat who has been Djiboutian Ambassador to the United States since 2016.",
       "wikidataId": "Q136543385"
+    },
+    {
+      "aliases": [
+        "Armand Leon Annet"
+      ],
+      "countryCode": "DJI",
+      "fullName": "Armand Léon Annet",
+      "id": "armand-leon-annet",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": null,
+          "id": "armand-leon-annet-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Colonial Governor of French Somaliland",
+          "undated": true
+        },
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "countryCode": "FRA",
+          "endDate": null,
+          "id": "armand-leon-annet-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Governor-General of Madagascar",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q481562"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Armand_Annet"
+        }
+      ],
+      "summary": "Armand Léon Annet (5 June 1888 – 25 April 1973) was a French colonial governor of various colonies in the French colonial empire.",
+      "wikidataId": "Q481562"
     }
   ],
   "trips": [
@@ -2655,8 +2708,8 @@
       "endDate": "1977-09-27",
       "engagements": [],
       "eventName": null,
-      "id": "hassan-gouled-aptidon--1977-09-27--USA",
-      "officialId": "hassan-gouled-aptidon",
+      "id": "hassan-gouled-aptidon-fra--1977-09-27--USA",
+      "officialId": "hassan-gouled-aptidon-fra",
       "purpose": "Private visit.",
       "sources": [
         {
@@ -2687,8 +2740,8 @@
       "endDate": "1990-07-11",
       "engagements": [],
       "eventName": "Summit of the Intergovernmental Authority for Draught and Development",
-      "id": "hassan-gouled-aptidon--1990-07-11--ETH",
-      "officialId": "hassan-gouled-aptidon",
+      "id": "hassan-gouled-aptidon-fra--1990-07-11--ETH",
+      "officialId": "hassan-gouled-aptidon-fra",
       "purpose": "Attended Summit of the Intergovernmental Authority for Draught and Development",
       "sources": [
         {
@@ -2715,8 +2768,8 @@
       "endDate": "1990-08-09",
       "engagements": [],
       "eventName": null,
-      "id": "hassan-gouled-aptidon--1990-08-09--EGY",
-      "officialId": "hassan-gouled-aptidon",
+      "id": "hassan-gouled-aptidon-fra--1990-08-09--EGY",
+      "officialId": "hassan-gouled-aptidon-fra",
       "purpose": "Visit to Egypt",
       "sources": [
         {
@@ -2745,8 +2798,8 @@
         "Met Prime Minister Kaifu Toshiki"
       ],
       "eventName": null,
-      "id": "hassan-gouled-aptidon--1990-09-09--JPN",
-      "officialId": "hassan-gouled-aptidon",
+      "id": "hassan-gouled-aptidon-fra--1990-09-09--JPN",
+      "officialId": "hassan-gouled-aptidon-fra",
       "purpose": "Visit to Japan",
       "sources": [
         {
@@ -2773,8 +2826,8 @@
       "endDate": "1990-11-13",
       "engagements": [],
       "eventName": null,
-      "id": "hassan-gouled-aptidon--1990-11-12--JPN",
-      "officialId": "hassan-gouled-aptidon",
+      "id": "hassan-gouled-aptidon-fra--1990-11-12--JPN",
+      "officialId": "hassan-gouled-aptidon-fra",
       "purpose": "Visit to Japan",
       "sources": [
         {
@@ -2803,8 +2856,8 @@
         "Met President Mengistu Haile Mariam"
       ],
       "eventName": null,
-      "id": "hassan-gouled-aptidon--1991-02-27--ETH",
-      "officialId": "hassan-gouled-aptidon",
+      "id": "hassan-gouled-aptidon-fra--1991-02-27--ETH",
+      "officialId": "hassan-gouled-aptidon-fra",
       "purpose": "Visit to Ethiopia",
       "sources": [
         {
@@ -2833,8 +2886,8 @@
         "Met President Yang Shangkun"
       ],
       "eventName": null,
-      "id": "hassan-gouled-aptidon--1991-03-11--CHN",
-      "officialId": "hassan-gouled-aptidon",
+      "id": "hassan-gouled-aptidon-fra--1991-03-11--CHN",
+      "officialId": "hassan-gouled-aptidon-fra",
       "purpose": "Visit to China",
       "sources": [
         {
@@ -2861,8 +2914,8 @@
       "endDate": "1991-04-25",
       "engagements": [],
       "eventName": null,
-      "id": "hassan-gouled-aptidon--1991-04-23--USA",
-      "officialId": "hassan-gouled-aptidon",
+      "id": "hassan-gouled-aptidon-fra--1991-04-23--USA",
+      "officialId": "hassan-gouled-aptidon-fra",
       "purpose": "Official working visit.",
       "sources": [
         {
@@ -2895,8 +2948,8 @@
         "Met Sultan Qaboos bin Said"
       ],
       "eventName": null,
-      "id": "hassan-gouled-aptidon--1991-07-08--OMN",
-      "officialId": "hassan-gouled-aptidon",
+      "id": "hassan-gouled-aptidon-fra--1991-07-08--OMN",
+      "officialId": "hassan-gouled-aptidon-fra",
       "purpose": "Visit to Oman",
       "sources": [
         {
@@ -2923,8 +2976,8 @@
       "endDate": "1991-07-09",
       "engagements": [],
       "eventName": null,
-      "id": "hassan-gouled-aptidon--1991-07-09--BHR",
-      "officialId": "hassan-gouled-aptidon",
+      "id": "hassan-gouled-aptidon-fra--1991-07-09--BHR",
+      "officialId": "hassan-gouled-aptidon-fra",
       "purpose": "Visit to Bahrain",
       "sources": [
         {
@@ -2951,8 +3004,8 @@
       "endDate": "1991-07-09",
       "engagements": [],
       "eventName": null,
-      "id": "hassan-gouled-aptidon--1991-07-09--YEM",
-      "officialId": "hassan-gouled-aptidon",
+      "id": "hassan-gouled-aptidon-fra--1991-07-09--YEM",
+      "officialId": "hassan-gouled-aptidon-fra",
       "purpose": "Visit to Yemen",
       "sources": [
         {
@@ -2981,8 +3034,8 @@
         "Met President Omar al-Bashir"
       ],
       "eventName": null,
-      "id": "hassan-gouled-aptidon--1991-08-26--SDN",
-      "officialId": "hassan-gouled-aptidon",
+      "id": "hassan-gouled-aptidon-fra--1991-08-26--SDN",
+      "officialId": "hassan-gouled-aptidon-fra",
       "purpose": "Visit to Sudan",
       "sources": [
         {
@@ -3009,8 +3062,8 @@
       "endDate": "1991-09-01",
       "engagements": [],
       "eventName": null,
-      "id": "hassan-gouled-aptidon--1991-08-28--LBY",
-      "officialId": "hassan-gouled-aptidon",
+      "id": "hassan-gouled-aptidon-fra--1991-08-28--LBY",
+      "officialId": "hassan-gouled-aptidon-fra",
       "purpose": "Visit to Libya",
       "sources": [
         {
@@ -3039,8 +3092,8 @@
         "Met President Meles Zenawi"
       ],
       "eventName": null,
-      "id": "hassan-gouled-aptidon--1991-11-04--ETH",
-      "officialId": "hassan-gouled-aptidon",
+      "id": "hassan-gouled-aptidon-fra--1991-11-04--ETH",
+      "officialId": "hassan-gouled-aptidon-fra",
       "purpose": "Visit to Ethiopia",
       "sources": [
         {
@@ -3069,8 +3122,8 @@
         "Gave a public address"
       ],
       "eventName": "Horn of Africa Humanitarian Summit",
-      "id": "hassan-gouled-aptidon--1992-04-08--ETH",
-      "officialId": "hassan-gouled-aptidon",
+      "id": "hassan-gouled-aptidon-fra--1992-04-08--ETH",
+      "officialId": "hassan-gouled-aptidon-fra",
       "purpose": "Attended Horn of Africa Humanitarian Summit",
       "sources": [
         {
@@ -3099,8 +3152,8 @@
         "Met President Francois Mitterrand"
       ],
       "eventName": null,
-      "id": "hassan-gouled-aptidon--1992-11-03--FRA",
-      "officialId": "hassan-gouled-aptidon",
+      "id": "hassan-gouled-aptidon-fra--1992-11-03--FRA",
+      "officialId": "hassan-gouled-aptidon-fra",
       "purpose": "Visit to France",
       "sources": [
         {
@@ -3129,8 +3182,8 @@
         "Met President Francois Mitterrand"
       ],
       "eventName": null,
-      "id": "hassan-gouled-aptidon--1993-04-19--FRA",
-      "officialId": "hassan-gouled-aptidon",
+      "id": "hassan-gouled-aptidon-fra--1993-04-19--FRA",
+      "officialId": "hassan-gouled-aptidon-fra",
       "purpose": "Visit to France",
       "sources": [
         {
@@ -3159,8 +3212,8 @@
         "Met General Secretary Jiang Zemin"
       ],
       "eventName": null,
-      "id": "hassan-gouled-aptidon--1994-07-04--CHN",
-      "officialId": "hassan-gouled-aptidon",
+      "id": "hassan-gouled-aptidon-fra--1994-07-04--CHN",
+      "officialId": "hassan-gouled-aptidon-fra",
       "purpose": "Visit to China",
       "sources": [
         {
@@ -3187,8 +3240,8 @@
       "endDate": "1994-11-09",
       "engagements": [],
       "eventName": "France-Africa Summit",
-      "id": "hassan-gouled-aptidon--1994-11-08--FRA",
-      "officialId": "hassan-gouled-aptidon",
+      "id": "hassan-gouled-aptidon-fra--1994-11-08--FRA",
+      "officialId": "hassan-gouled-aptidon-fra",
       "purpose": "Attended France-Africa Summit",
       "sources": [
         {
@@ -3217,8 +3270,8 @@
         "Met Prime Minister Murayama Tomiichi"
       ],
       "eventName": null,
-      "id": "hassan-gouled-aptidon--1995-09-04--JPN",
-      "officialId": "hassan-gouled-aptidon",
+      "id": "hassan-gouled-aptidon-fra--1995-09-04--JPN",
+      "officialId": "hassan-gouled-aptidon-fra",
       "purpose": "Visit to Japan",
       "sources": [
         {
@@ -3245,8 +3298,8 @@
       "endDate": "1996-03-04",
       "engagements": [],
       "eventName": null,
-      "id": "hassan-gouled-aptidon--1995-12-02--FRA",
-      "officialId": "hassan-gouled-aptidon",
+      "id": "hassan-gouled-aptidon-fra--1995-12-02--FRA",
+      "officialId": "hassan-gouled-aptidon-fra",
       "purpose": "A stay abroad of 93 days (such as exile, medical treatment or a posting), not an official visit.",
       "sources": [
         {
@@ -3275,8 +3328,8 @@
         "Met Prime Minister Meles Zenawi"
       ],
       "eventName": null,
-      "id": "hassan-gouled-aptidon--1997-05-07--ETH",
-      "officialId": "hassan-gouled-aptidon",
+      "id": "hassan-gouled-aptidon-fra--1997-05-07--ETH",
+      "officialId": "hassan-gouled-aptidon-fra",
       "purpose": "Visit to Ethiopia",
       "sources": [
         {
@@ -3305,8 +3358,8 @@
         "Met President Jacques Chirac"
       ],
       "eventName": null,
-      "id": "hassan-gouled-aptidon--1997-09-04--FRA",
-      "officialId": "hassan-gouled-aptidon",
+      "id": "hassan-gouled-aptidon-fra--1997-09-04--FRA",
+      "officialId": "hassan-gouled-aptidon-fra",
       "purpose": "Visit to France",
       "sources": [
         {
@@ -3335,8 +3388,8 @@
         "Met Prime Minister Meles Zenawi"
       ],
       "eventName": null,
-      "id": "hassan-gouled-aptidon--1998-05-15--ETH",
-      "officialId": "hassan-gouled-aptidon",
+      "id": "hassan-gouled-aptidon-fra--1998-05-15--ETH",
+      "officialId": "hassan-gouled-aptidon-fra",
       "purpose": "Visit to Ethiopia",
       "sources": [
         {
@@ -3365,8 +3418,8 @@
         "Met President Isaias Afewerki"
       ],
       "eventName": "Summit on Ethiopia and Eritrea land disputes",
-      "id": "hassan-gouled-aptidon--1998-05-18--ERI",
-      "officialId": "hassan-gouled-aptidon",
+      "id": "hassan-gouled-aptidon-fra--1998-05-18--ERI",
+      "officialId": "hassan-gouled-aptidon-fra",
       "purpose": "Attended Summit on Ethiopia and Eritrea land disputes",
       "sources": [
         {
@@ -3395,8 +3448,8 @@
         "Met President Isaias Afewerki"
       ],
       "eventName": "Summit on Ethiopia and Eritrea land disputes",
-      "id": "hassan-gouled-aptidon--1998-05-25--ERI",
-      "officialId": "hassan-gouled-aptidon",
+      "id": "hassan-gouled-aptidon-fra--1998-05-25--ERI",
+      "officialId": "hassan-gouled-aptidon-fra",
       "purpose": "Attended Summit on Ethiopia and Eritrea land disputes",
       "sources": [
         {
@@ -3425,8 +3478,8 @@
         "Met General Secretary Jiang Zemin"
       ],
       "eventName": null,
-      "id": "hassan-gouled-aptidon--1998-08-18--CHN",
-      "officialId": "hassan-gouled-aptidon",
+      "id": "hassan-gouled-aptidon-fra--1998-08-18--CHN",
+      "officialId": "hassan-gouled-aptidon-fra",
       "purpose": "Visit to China",
       "sources": [
         {
@@ -3453,8 +3506,8 @@
       "endDate": "1998-10-21",
       "engagements": [],
       "eventName": "Tokyo International Conference on African Development (TICAD)",
-      "id": "hassan-gouled-aptidon--1998-10-19--JPN",
-      "officialId": "hassan-gouled-aptidon",
+      "id": "hassan-gouled-aptidon-fra--1998-10-19--JPN",
+      "officialId": "hassan-gouled-aptidon-fra",
       "purpose": "Attended Tokyo International Conference on African Development (TICAD)",
       "sources": [
         {
@@ -3483,8 +3536,8 @@
         "Met President Jacques Chirac"
       ],
       "eventName": null,
-      "id": "hassan-gouled-aptidon--1998-10-23--FRA",
-      "officialId": "hassan-gouled-aptidon",
+      "id": "hassan-gouled-aptidon-fra--1998-10-23--FRA",
+      "officialId": "hassan-gouled-aptidon-fra",
       "purpose": "Visit to France",
       "sources": [
         {
@@ -3511,8 +3564,8 @@
       "endDate": "1998-11-08",
       "engagements": [],
       "eventName": "Organization of African Unity (OAU) Summit",
-      "id": "hassan-gouled-aptidon--1998-11-07--BFA",
-      "officialId": "hassan-gouled-aptidon",
+      "id": "hassan-gouled-aptidon-fra--1998-11-07--BFA",
+      "officialId": "hassan-gouled-aptidon-fra",
       "purpose": "Attended Organization of African Unity (OAU) Summit",
       "sources": [
         {
@@ -3539,8 +3592,8 @@
       "endDate": "1998-11-29",
       "engagements": [],
       "eventName": "France-Africa Summit",
-      "id": "hassan-gouled-aptidon--1998-11-26--FRA",
-      "officialId": "hassan-gouled-aptidon",
+      "id": "hassan-gouled-aptidon-fra--1998-11-26--FRA",
+      "officialId": "hassan-gouled-aptidon-fra",
       "purpose": "Attended France-Africa Summit",
       "sources": [
         {
@@ -3567,8 +3620,8 @@
       "endDate": "1998-12-01",
       "engagements": [],
       "eventName": "Djibouti-Gambia-Libya Trilateral Meeting",
-      "id": "hassan-gouled-aptidon--1998-11-30--LBY",
-      "officialId": "hassan-gouled-aptidon",
+      "id": "hassan-gouled-aptidon-fra--1998-11-30--LBY",
+      "officialId": "hassan-gouled-aptidon-fra",
       "purpose": "Attended Djibouti-Gambia-Libya Trilateral Meeting",
       "sources": [
         {
@@ -3597,8 +3650,8 @@
         "Met President Hosni Mubarak"
       ],
       "eventName": null,
-      "id": "hassan-gouled-aptidon--1998-12-01--EGY",
-      "officialId": "hassan-gouled-aptidon",
+      "id": "hassan-gouled-aptidon-fra--1998-12-01--EGY",
+      "officialId": "hassan-gouled-aptidon-fra",
       "purpose": "Visit to Egypt",
       "sources": [
         {
@@ -5304,8 +5357,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -5684,8 +5737,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -5744,8 +5797,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -5952,8 +6005,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -7025,8 +7078,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -7409,8 +7462,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -8360,8 +8413,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -8751,8 +8804,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",

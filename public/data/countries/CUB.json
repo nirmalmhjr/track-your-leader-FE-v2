@@ -31,7 +31,7 @@
           "url": "https://en.wikipedia.org/wiki/Alberto_Herrera_Franchi"
         }
       ],
-      "summary": "General Alberto Herrera y Franchi (September 1, 1874 – March 18, 1954) was the interim President of Cuba from August 12 to August 13, 1933.",
+      "summary": "General Alberto Herrera y Franchi (September 1, 1874 – March 18, 1954) was the interim president of Cuba from August 12 to August 13, 1933.",
       "wikidataId": "Q3511000"
     },
     {
@@ -71,47 +71,13 @@
       "wikidataId": "Q4760180"
     },
     {
-      "aliases": [],
-      "countryCode": "CUB",
-      "fullName": "Andrés Rivero Agüero",
-      "id": "andres-rivero-aguero",
-      "party": "Liberal Party of Cuba",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Andr%C3%A9s_Rivero_Aguero.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "head_of_state"
-          ],
-          "endDate": null,
-          "id": "andres-rivero-aguero-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "President of Cuba",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q613936"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Andr%C3%A9s_Rivero_Ag%C3%BCero"
-        }
-      ],
-      "summary": "Andrés Rivero Agüero (4 February 1905 – 11 November 1997) was a Cuban politician who served as the 12th Prime Minister of Cuba and was elected president of Cuba in the 1958 Cuban presidential election. However, he would never take office due to the Cuban Revolution of 1959.",
-      "wikidataId": "Q613936"
-    },
-    {
       "aliases": [
         "Carlos Hevia y de los Reyes-Gavilan"
       ],
       "countryCode": "CUB",
       "fullName": "Carlos Hevia",
       "id": "carlos-hevia",
-      "party": "Partido Auténtico",
+      "party": "Cuban Revolutionary Party – Authentic",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Carlos_Hevia.jpg?width=160",
       "positions": [
         {
@@ -220,7 +186,7 @@
       "countryCode": "CUB",
       "fullName": "Carlos Prío Socarrás",
       "id": "carlos-prio-socarras",
-      "party": "Partido Auténtico",
+      "party": "Cuban Revolutionary Party – Authentic",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Carlos_Prio_Socarras_of_Cuba.jpg?width=160",
       "positions": [
         {
@@ -266,7 +232,7 @@
       "countryCode": "CUB",
       "fullName": "Federico Laredo Brú",
       "id": "federico-laredo-bru",
-      "party": "Partido Auténtico",
+      "party": "Cuban Revolutionary Party – Authentic",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Federico_Laredo_Bru.jpg?width=160",
       "positions": [
         {
@@ -363,7 +329,7 @@
           "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Agripino_Barnet"
         }
       ],
-      "summary": "José Agripino Barnet y Vinageras (June 23, 1864 – September 18, 1945) was a Cuban politician and diplomat who served as interim President of Cuba from December 11, 1935 to May 20, 1936. He was the seventh provisional chief since the fall of Gerardo Machado.",
+      "summary": "José Agripino Barnet y Vinageras (June 23, 1864 – September 18, 1945) was a Cuban politician and diplomat who served as interim President of Cuba from December 11, 1935, to May 20, 1936. He was the seventh provisional chief since the fall of Gerardo Machado.",
       "wikidataId": "Q888658"
     },
     {
@@ -553,7 +519,7 @@
       "countryCode": "CUB",
       "fullName": "Ramón Grau",
       "id": "ramon-grau",
-      "party": "Partido Auténtico",
+      "party": "Cuban Revolutionary Party – Authentic",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ram%C3%B3n_Grau_San_Mart%C3%ADn.jpg?width=160",
       "positions": [
         {
@@ -581,6 +547,51 @@
       ],
       "summary": "Ramón Grau San Martín was a Cuban physician and politician who served as President of Cuba from 1933 to 1934 and from 1944 to 1948. He led the Cuban student movement in the 1933 Cuban Revolution that led to the overthrow of the Gerardo Machado regime.",
       "wikidataId": "Q455365"
+    },
+    {
+      "aliases": [],
+      "countryCode": "CUB",
+      "fullName": "Andrés Rivero Agüero",
+      "id": "andres-rivero-aguero",
+      "party": "Liberal Party of Cuba",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Andr%C3%A9s_Rivero_Aguero.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "1958-03-06",
+          "id": "andres-rivero-aguero-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1957-03-26",
+          "title": "Prime Minister of Cuba"
+        },
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "endDate": null,
+          "id": "andres-rivero-aguero-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "President of Cuba",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q613936"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Andr%C3%A9s_Rivero_Ag%C3%BCero"
+        }
+      ],
+      "summary": "Andrés Rivero Agüero (4 February 1905 – 11 November 1997) was a Cuban politician who served as the 12th Prime Minister of Cuba and was elected president of Cuba in the 1958 Cuban presidential election. However, he would never take office due to the Cuban Revolution of 1959.",
+      "wikidataId": "Q613936"
     },
     {
       "aliases": [
@@ -829,7 +840,7 @@
       "countryCode": "CUB",
       "fullName": "Raúl López del Castillo",
       "id": "raul-lopez-del-castillo",
-      "party": "Partido Auténtico",
+      "party": "Cuban Revolutionary Party – Authentic",
       "photoUrl": null,
       "positions": [
         {
@@ -2635,7 +2646,6 @@
         "Chang-Cho",
         "Che",
         "El Che",
-        "Ernesto Guevara",
         "Ernesto Guevara de la Serna",
         "Ernesto Rafael Guevara de la Serna",
         "Fernando Sacamuelas",
@@ -2645,7 +2655,8 @@
         "Pelado",
         "Ramón",
         "Tatu",
-        "Teté"
+        "Teté",
+        "el Che"
       ],
       "countryCode": "CUB",
       "fullName": "Che Guevara",
@@ -3650,7 +3661,7 @@
           "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Miguel_Miyar_Barruecos"
         }
       ],
-      "summary": "Dr. José Miguel Miyar Barruecos (born 3 August 1932, in Siboney) is a Cuban politician and the Cuban Minister of Science, Technology and the Environment from 2009 to March 2012.",
+      "summary": "José Miguel Miyar Barruecos (3 August 1932 – 20 January 2023) was a Cuban politician who served as the Cuban Minister of Science, Technology and the Environment from 2009 to March 2012.",
       "wikidataId": "Q6279487"
     },
     {
@@ -5256,7 +5267,7 @@
           "url": "https://en.wikipedia.org/wiki/Teresa_Casuso_Mor%C3%ADn"
         }
       ],
-      "summary": "Lorenza Teresa Inocencia Casuso y Morín was a prominent Cuban intellectual, who fought for democracy and freedom in Cuba. As a writer, she worked in various genres, including novel, theater, chronicle, poetry, as well as radio and cinematographic libretos.",
+      "summary": "Lorenza Teresa Inocencia Casuso y Morín was a prominent Cuban intellectual, who fought for democracy and freedom in Cuba. As a writer, she worked in various genres, including novel, theater, chronicle, poetry, as well as radio and cinematographic librettos.",
       "wikidataId": "Q6142539"
     },
     {
@@ -5747,7 +5758,7 @@
           "url": "https://en.wikipedia.org/wiki/Ra%C3%BAl_Castro"
         }
       ],
-      "summary": "Raúl Modesto Castro Ruz (born 3 June 1931) is a Cuban politician, general, and revolutionary who served as the first secretary of the Communist Party of Cuba, the most senior position in the one-party communist state, from 2011 to 2021, and President of Cuba between 2008 and 2018, succeeding his brother Fidel Castro; he is still considered the de facto leader of the country by some commentators. One of the military leaders of the Cuban Revolution, Castro served as the minister of the Armed Forces from 1959 to 2008.",
+      "summary": "Raúl Modesto Castro Ruz (born 3 June 1931) is a Cuban politician, general, and revolutionary who served as the leader of Cuba from 2008 to 2021. He served as the first secretary of the Communist Party of Cuba, the most senior position in the one-party communist state, from 2011 to 2021, and President of Cuba between 2008 and 2018, succeeding his brother Fidel Castro.",
       "wikidataId": "Q46809"
     },
     {
@@ -5863,7 +5874,7 @@
           "url": "https://en.wikipedia.org/wiki/Esteban_Lazo_Hern%C3%A1ndez"
         }
       ],
-      "summary": "Juan Esteban Lazo Hernández (born 26 February 1944) is a Cuban politician who has served as the 18th President of the Council of State since 2019, and a member of the National Assembly of People's Power since 1981. Prior to his presidency of the council he was vice president from 1992 to 2013.",
+      "summary": "Juan Esteban Lazo Hernández (born 26 February 1944) is a Cuban politician who has served as the 18th President of the Council of State since 2019, and a member of the National Assembly of People's Power (ANPP) since 1981. Prior to his presidency of the council he was vice president from 1992 to 2013.",
       "wikidataId": "Q1369810"
     },
     {
@@ -8490,14 +8501,14 @@
       },
       "endDate": "2003-01-03",
       "engagements": [],
-      "eventName": null,
+      "eventName": "Invited to the inauguration of Luiz Inácio Lula da Silva.",
       "id": "fidel-castro--2002-12-31--BRA",
       "officialId": "fidel-castro",
-      "purpose": "Visit to Brazil",
+      "purpose": "Invited to the inauguration of Luiz Inácio Lula da Silva.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://es.wikipedia.org/wiki/Anexo%3AVisitas_oficiales_al_exterior_de_Fidel_Castro"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_Fidel_Castro"
         },
         {
           "label": "COLT dataset",
@@ -10513,8 +10524,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -11399,8 +11410,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -11550,8 +11561,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",

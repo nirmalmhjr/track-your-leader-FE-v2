@@ -112,10 +112,21 @@
         },
         {
           "categories": [
+            "senior_official"
+          ],
+          "endDate": "2021-03-25",
+          "id": "adrian-hasler-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2013-03-27",
+          "title": "Head of Government of Liechtenstein"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": "2004-01-01",
-          "id": "adrian-hasler-p2",
+          "id": "adrian-hasler-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2001-01-01",
@@ -186,6 +197,17 @@
           "portfolio": null,
           "startDate": "2025-04-10",
           "title": "Head of government"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": null,
+          "id": "brigitte-haas-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2025-04-10",
+          "title": "Head of Government of Liechtenstein"
         }
       ],
       "sources": [
@@ -219,6 +241,17 @@
           "portfolio": null,
           "startDate": "1978-04-26",
           "title": "Head of government"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "1993-05-26",
+          "id": "hans-brunhart-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1978-04-26",
+          "title": "Head of Government of Liechtenstein"
         }
       ],
       "sources": [
@@ -255,10 +288,21 @@
         },
         {
           "categories": [
+            "senior_official"
+          ],
+          "endDate": "2013-03-27",
+          "id": "klaus-tschutscher-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2009-03-25",
+          "title": "Head of Government of Liechtenstein"
+        },
+        {
+          "categories": [
             "minister"
           ],
           "endDate": null,
-          "id": "klaus-tschutscher-p2",
+          "id": "klaus-tschutscher-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -299,6 +343,17 @@
           "portfolio": null,
           "startDate": "1993-12-15",
           "title": "Head of government"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2001-04-05",
+          "id": "mario-frick-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1993-12-15",
+          "title": "Head of Government of Liechtenstein"
         }
       ],
       "sources": [
@@ -334,6 +389,17 @@
           "portfolio": null,
           "startDate": "1993-05-26",
           "title": "Head of government"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "1993-12-15",
+          "id": "markus-buchel-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1993-05-26",
+          "title": "Head of Government of Liechtenstein"
         }
       ],
       "sources": [
@@ -346,7 +412,7 @@
           "url": "https://en.wikipedia.org/wiki/Markus_B%C3%BCchel"
         }
       ],
-      "summary": "Markus Büchel was a lawyer and politician from Liechtenstein who served as Prime Minister of Liechtenstein from May to December 1993. A member of the Progressive Citizens' Party (FBP), he was subject to a motion of no confidence in October by his own party.",
+      "summary": "Markus Büchel was a lawyer and politician from Liechtenstein who served as Prime Minister of Liechtenstein from May to December 1993. A member of the Progressive Citizens' Party (FBP), he was subject to a motion of no confidence in September by his own party.",
       "wikidataId": "Q1901454"
     },
     {
@@ -370,10 +436,21 @@
         },
         {
           "categories": [
+            "senior_official"
+          ],
+          "endDate": "2009-03-25",
+          "id": "otmar-hasler-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2001-04-05",
+          "title": "Head of Government of Liechtenstein"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": "2001-01-01",
-          "id": "otmar-hasler-p2",
+          "id": "otmar-hasler-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "1989-01-01",
@@ -384,7 +461,7 @@
             "minister"
           ],
           "endDate": null,
-          "id": "otmar-hasler-p3",
+          "id": "otmar-hasler-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -652,10 +729,21 @@
         },
         {
           "categories": [
+            "senior_official"
+          ],
+          "endDate": "2025-04-10",
+          "id": "daniel-risch-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2021-03-25",
+          "title": "Head of Government of Liechtenstein"
+        },
+        {
+          "categories": [
             "minister"
           ],
           "endDate": "2021-03-25",
-          "id": "daniel-risch-p3",
+          "id": "daniel-risch-p4",
           "ministry": "Ministry of Infrastructure, Economic Affairs and Sports",
           "portfolio": "trade",
           "startDate": "2017-03-30",
@@ -1470,7 +1558,7 @@
       "fullName": "Christian Wenaweser",
       "id": "christian-wenaweser",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Christian_Wenaweser_(2013)_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -1488,10 +1576,14 @@
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/liechtenstein/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Christian_Wenaweser"
         }
       ],
-      "summary": "",
-      "wikidataId": null
+      "summary": "Christian Wenaweser (born 16 November 1963) is a Liechtenstein diplomat. He is currently serving as the Permanent Representative of Liechtenstein to the United Nations.",
+      "wikidataId": "Q5110269"
     },
     {
       "aliases": [],
@@ -1651,7 +1743,7 @@
           "url": "https://en.wikipedia.org/wiki/Gerard_Batliner"
         }
       ],
-      "summary": "Gerard Batliner (9 December 1928 – 25 June 2008) was a lawyer and politician from Liechtenstein who served as Prime Minister of Liechtenstein from 1962 to 1970. A member of the Progressive Citizens' Party (FBP), he later served in the Landtag of Liechtenstein from 1974 to 1982 and as the President of the Landtag of Liechtenstein from 1974 to 1977.",
+      "summary": "Gerard Batliner (9 December 1928 – 25 June 2008) was a lawyer and politician from Liechtenstein who served as Prime Minister of Liechtenstein from 1962 to 1970. A member of the Progressive Citizens' Party (FBP), he later served in the Landtag of Liechtenstein from 1974 to 1982 and also the President of the Landtag from 1974 to 1978.",
       "wikidataId": "Q268968"
     },
     {
@@ -1706,7 +1798,7 @@
           "url": "https://en.wikipedia.org/wiki/Johann_Georg_Hasler_(politician%2C_born_1895)"
         }
       ],
-      "summary": "Johann Georg Hasler (7 January 1895 – 16 May 1976) was a politician from Liechtenstein who served as a government councillor from 1941 to 1945. A member of the Patriotic Union (VU), he later served in the Landtag of Liechtenstein from 1949 to 1953 and again from 1957 to 1958, and was also the mayor of Eschen from 1951 to 1963.",
+      "summary": "Johann Georg Hasler (7 January 1895 – 16 May 1976) was a politician from Liechtenstein who served as a government councillor from 1941 to 1945. A member of the Patriotic Union (VU), he later served in the Landtag of Liechtenstein from 1949 to 1953 and again from 1957 to 1958, also serving as vice president of the Landtag from 1957 to 1958.",
       "wikidataId": "Q1693851"
     },
     {
@@ -6501,6 +6593,40 @@
       "startDate": "2017-04-22",
       "statusHint": null,
       "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "New Delhi",
+        "coordinates": [
+          77.208888888,
+          28.613888888
+        ],
+        "countryCode": "IND",
+        "region": "Asia"
+      },
+      "endDate": "2026-10-28",
+      "engagements": [
+        "Accompanied by Hereditary Princess Sophie.",
+        "Alois is the acting Head of State since 2004."
+      ],
+      "eventName": null,
+      "id": "hans-adam-ii-prince-of-liechtenstein--2026-10-25--IND",
+      "officialId": "hans-adam-ii-prince-of-liechtenstein",
+      "purpose": "State visit",
+      "sources": [
+        {
+          "label": "Ministry of External Affairs, India",
+          "url": "https://www.mea.gov.in/incoming-visit-info?1/1617/State_Visit_of_HSH_Hereditary_Prince_Alois_of_Liechtenstein_to_India_2528_October_2026"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_India"
+        }
+      ],
+      "startDate": "2026-10-25",
+      "statusHint": null,
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",

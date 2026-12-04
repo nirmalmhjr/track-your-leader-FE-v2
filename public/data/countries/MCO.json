@@ -141,7 +141,7 @@
       ],
       "countryCode": "MCO",
       "fullName": "André Saint-Mleux",
-      "id": "andre-saint-mleux",
+      "id": "andre-saint-mleux-fra",
       "party": null,
       "photoUrl": null,
       "positions": [
@@ -150,7 +150,7 @@
             "head_of_government"
           ],
           "endDate": "1981-07-01",
-          "id": "andre-saint-mleux-p1",
+          "id": "andre-saint-mleux-fra-p1",
           "ministry": null,
           "portfolio": null,
           "startDate": "1972-05-24",
@@ -160,8 +160,9 @@
           "categories": [
             "diplomat"
           ],
+          "countryCode": "FRA",
           "endDate": "1965-01-01",
-          "id": "andre-saint-mleux-p2",
+          "id": "andre-saint-mleux-fra-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "1962-01-01",
@@ -185,7 +186,7 @@
       "aliases": [],
       "countryCode": "MCO",
       "fullName": "Christophe Mirmand",
-      "id": "christophe-mirmand-fra",
+      "id": "christophe-mirmand",
       "party": null,
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Christophe_Mirmand_(cropped).jpg?width=160",
       "positions": [
@@ -194,7 +195,7 @@
             "head_of_government"
           ],
           "endDate": null,
-          "id": "christophe-mirmand-fra-p1",
+          "id": "christophe-mirmand-p1",
           "ministry": null,
           "portfolio": null,
           "startDate": "2025-07-21",
@@ -204,8 +205,9 @@
           "categories": [
             "regional_leader"
           ],
+          "countryCode": "FRA",
           "endDate": "2025-01-01",
-          "id": "christophe-mirmand-fra-p2",
+          "id": "christophe-mirmand-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "2020-08-24",
@@ -215,8 +217,9 @@
           "categories": [
             "regional_leader"
           ],
+          "countryCode": "FRA",
           "endDate": "2018-10-30",
-          "id": "christophe-mirmand-fra-p3",
+          "id": "christophe-mirmand-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2016-04-21",
@@ -226,8 +229,9 @@
           "categories": [
             "regional_leader"
           ],
+          "countryCode": "FRA",
           "endDate": "2016-04-21",
-          "id": "christophe-mirmand-fra-p4",
+          "id": "christophe-mirmand-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2013-06-14",
@@ -237,8 +241,9 @@
           "categories": [
             "regional_leader"
           ],
+          "countryCode": "FRA",
           "endDate": "2013-06-14",
-          "id": "christophe-mirmand-fra-p5",
+          "id": "christophe-mirmand-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "2012-07-30",
@@ -248,8 +253,9 @@
           "categories": [
             "regional_leader"
           ],
+          "countryCode": "FRA",
           "endDate": "2012-07-30",
-          "id": "christophe-mirmand-fra-p6",
+          "id": "christophe-mirmand-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": "2010-05-27",
@@ -259,8 +265,9 @@
           "categories": [
             "regional_leader"
           ],
+          "countryCode": "FRA",
           "endDate": "2008-07-17",
-          "id": "christophe-mirmand-fra-p7",
+          "id": "christophe-mirmand-p7",
           "ministry": null,
           "portfolio": null,
           "startDate": "2006-07-20",
@@ -303,6 +310,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "FRA",
           "endDate": "2020-07-06",
           "id": "didier-guillaume-p2",
           "ministry": "Ministry of Agriculture of France",
@@ -314,6 +322,7 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "FRA",
           "endDate": "2018-11-16",
           "id": "didier-guillaume-p3",
           "ministry": null,
@@ -325,6 +334,7 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "FRA",
           "endDate": "2015-04-02",
           "id": "didier-guillaume-p4",
           "ministry": null,
@@ -336,6 +346,7 @@
           "categories": [
             "local_leader"
           ],
+          "countryCode": "FRA",
           "endDate": "2004-04-01",
           "id": "didier-guillaume-p5",
           "ministry": null,
@@ -347,6 +358,7 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "FRA",
           "endDate": "1998-03-15",
           "id": "didier-guillaume-p6",
           "ministry": null,
@@ -393,6 +405,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "FRA",
           "endDate": "1959-01-08",
           "id": "emile-pelletier-p2",
           "ministry": "Ministry of the Interior of France",
@@ -404,6 +417,7 @@
           "categories": [
             "regional_leader"
           ],
+          "countryCode": "FRA",
           "endDate": "1958-01-01",
           "id": "emile-pelletier-p3",
           "ministry": null,
@@ -415,6 +429,7 @@
           "categories": [
             "regional_leader"
           ],
+          "countryCode": "FRA",
           "endDate": "1955-01-01",
           "id": "emile-pelletier-p4",
           "ministry": null,
@@ -426,6 +441,7 @@
           "categories": [
             "regional_leader"
           ],
+          "countryCode": "FRA",
           "endDate": "1947-01-01",
           "id": "emile-pelletier-p5",
           "ministry": null,
@@ -532,7 +548,7 @@
       ],
       "countryCode": "MCO",
       "fullName": "Henry Soum",
-      "id": "henry-soum",
+      "id": "henry-soum-fra",
       "party": null,
       "photoUrl": null,
       "positions": [
@@ -541,7 +557,7 @@
             "head_of_government"
           ],
           "endDate": "1959-02-12",
-          "id": "henry-soum-p1",
+          "id": "henry-soum-fra-p1",
           "ministry": null,
           "portfolio": null,
           "startDate": "1953-11-15",
@@ -551,8 +567,9 @@
           "categories": [
             "regional_leader"
           ],
+          "countryCode": "FRA",
           "endDate": "1953-01-01",
-          "id": "henry-soum-p2",
+          "id": "henry-soum-fra-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "1951-01-01",
@@ -578,7 +595,7 @@
       ],
       "countryCode": "MCO",
       "fullName": "Jacques Dupont",
-      "id": "jacques-dupont",
+      "id": "jacques-dupont-fra",
       "party": null,
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/French_Ambassador_in_Israel_(FL63043000)_(cropped).jpg?width=160",
       "positions": [
@@ -587,33 +604,11 @@
             "head_of_government"
           ],
           "endDate": "1994-12-02",
-          "id": "jacques-dupont-p1",
+          "id": "jacques-dupont-fra-p1",
           "ministry": null,
           "portfolio": null,
           "startDate": "1991-02-16",
           "title": "Minister of State of Monaco"
-        },
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": "1986-01-01",
-          "id": "jacques-dupont-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1982-01-01",
-          "title": "Ambassador of France to Israel"
-        },
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": "1964-01-01",
-          "id": "jacques-dupont-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1961-01-01",
-          "title": "Ambassador of France to Benin"
         }
       ],
       "sources": [
@@ -701,7 +696,7 @@
       "aliases": [],
       "countryCode": "MCO",
       "fullName": "Jean Herly",
-      "id": "jean-herly",
+      "id": "jean-herly-fra",
       "party": "independent politician",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Herly%2C_French_Ambassador_in_Tel_Aviv_(FL45794918)_(cropped).jpg?width=160",
       "positions": [
@@ -710,22 +705,11 @@
             "head_of_government"
           ],
           "endDate": "1985-09-16",
-          "id": "jean-herly-p1",
+          "id": "jean-herly-fra-p1",
           "ministry": null,
           "portfolio": null,
           "startDate": "1981-07-01",
           "title": "Minister of State of Monaco"
-        },
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": "1980-01-01",
-          "id": "jean-herly-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1978-01-01",
-          "title": "Ambassador of France to Morocco"
         }
       ],
       "sources": [
@@ -745,7 +729,7 @@
       "aliases": [],
       "countryCode": "MCO",
       "fullName": "Jean-Paul Proust",
-      "id": "jean-paul-proust",
+      "id": "jean-paul-proust-fra",
       "party": null,
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Paul_PROUST_deux.jpg?width=160",
       "positions": [
@@ -754,7 +738,7 @@
             "head_of_government"
           ],
           "endDate": "2010-03-29",
-          "id": "jean-paul-proust-p1",
+          "id": "jean-paul-proust-fra-p1",
           "ministry": null,
           "portfolio": null,
           "startDate": "2005-06-01",
@@ -764,8 +748,9 @@
           "categories": [
             "regional_leader"
           ],
+          "countryCode": "FRA",
           "endDate": "2004-11-08",
-          "id": "jean-paul-proust-p2",
+          "id": "jean-paul-proust-fra-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "2001-03-28",
@@ -775,8 +760,9 @@
           "categories": [
             "regional_leader"
           ],
+          "countryCode": "FRA",
           "endDate": "1999-08-26",
-          "id": "jean-paul-proust-p3",
+          "id": "jean-paul-proust-fra-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "1997-01-29",
@@ -786,8 +772,9 @@
           "categories": [
             "regional_leader"
           ],
+          "countryCode": "FRA",
           "endDate": "1997-01-29",
-          "id": "jean-paul-proust-p4",
+          "id": "jean-paul-proust-fra-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "1992-10-22",
@@ -797,8 +784,9 @@
           "categories": [
             "regional_leader"
           ],
+          "countryCode": "FRA",
           "endDate": "1992-10-22",
-          "id": "jean-paul-proust-p5",
+          "id": "jean-paul-proust-fra-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "1991-07-19",
@@ -808,8 +796,9 @@
           "categories": [
             "regional_leader"
           ],
+          "countryCode": "FRA",
           "endDate": "1991-07-19",
-          "id": "jean-paul-proust-p6",
+          "id": "jean-paul-proust-fra-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": "1989-12-06",
@@ -819,8 +808,9 @@
           "categories": [
             "regional_leader"
           ],
+          "countryCode": "FRA",
           "endDate": "1989-01-01",
-          "id": "jean-paul-proust-p7",
+          "id": "jean-paul-proust-fra-p7",
           "ministry": null,
           "portfolio": null,
           "startDate": "1987-01-01",
@@ -846,7 +836,7 @@
       ],
       "countryCode": "MCO",
       "fullName": "Michel Lévêque",
-      "id": "michel-leveque",
+      "id": "michel-leveque-fra",
       "party": null,
       "photoUrl": null,
       "positions": [
@@ -855,44 +845,11 @@
             "head_of_government"
           ],
           "endDate": "2000-01-05",
-          "id": "michel-leveque-p1",
+          "id": "michel-leveque-fra-p1",
           "ministry": null,
           "portfolio": null,
           "startDate": "1997-02-03",
           "title": "Minister of State of Monaco"
-        },
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": "1997-01-01",
-          "id": "michel-leveque-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1995-01-01",
-          "title": "Ambassador of France to Algeria"
-        },
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": "1993-01-01",
-          "id": "michel-leveque-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1991-01-01",
-          "title": "Ambassador of France to Morocco"
-        },
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": "1989-01-01",
-          "id": "michel-leveque-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1985-01-01",
-          "title": "Ambassador of France to Libya"
         }
       ],
       "sources": [
@@ -978,7 +935,7 @@
       "aliases": [],
       "countryCode": "MCO",
       "fullName": "Paul Demange",
-      "id": "paul-demange",
+      "id": "paul-demange-fra",
       "party": null,
       "photoUrl": null,
       "positions": [
@@ -987,7 +944,7 @@
             "head_of_government"
           ],
           "endDate": "1969-04-01",
-          "id": "paul-demange-p1",
+          "id": "paul-demange-fra-p1",
           "ministry": null,
           "portfolio": null,
           "startDate": "1966-12-28",
@@ -997,8 +954,9 @@
           "categories": [
             "regional_leader"
           ],
+          "countryCode": "FRA",
           "endDate": "1966-01-01",
-          "id": "paul-demange-p2",
+          "id": "paul-demange-fra-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "1956-01-21",
@@ -1008,8 +966,9 @@
           "categories": [
             "regional_leader"
           ],
+          "countryCode": "FRA",
           "endDate": "1956-01-01",
-          "id": "paul-demange-p3",
+          "id": "paul-demange-fra-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "1951-01-01",
@@ -1019,8 +978,9 @@
           "categories": [
             "regional_leader"
           ],
+          "countryCode": "FRA",
           "endDate": "1951-09-12",
-          "id": "paul-demange-p4",
+          "id": "paul-demange-fra-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "1950-05-04",
@@ -1030,8 +990,9 @@
           "categories": [
             "regional_leader"
           ],
+          "countryCode": "FRA",
           "endDate": "1950-06-01",
-          "id": "paul-demange-p5",
+          "id": "paul-demange-fra-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "1947-08-16",
@@ -1050,6 +1011,39 @@
       ],
       "summary": "Paul Demange was a Minister of State for Monaco. He served between 1966 and 1969.",
       "wikidataId": "Q3371035"
+    },
+    {
+      "aliases": [],
+      "countryCode": "MCO",
+      "fullName": "Paul Dijoud",
+      "id": "paul-dijoud-fra",
+      "party": "Union for a Popular Movement",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "1997-02-03",
+          "id": "paul-dijoud-fra-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1994-12-02",
+          "title": "Minister of State of Monaco"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q3371082"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Paul_Dijoud"
+        }
+      ],
+      "summary": "Paul Dijoud is an ex-minister of state for Monaco. He was in office from 1994 to 1997.",
+      "wikidataId": "Q3371082"
     },
     {
       "aliases": [],
@@ -1123,7 +1117,7 @@
       "aliases": [],
       "countryCode": "MCO",
       "fullName": "Serge Telle",
-      "id": "serge-telle",
+      "id": "serge-telle-fra",
       "party": "independent politician",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Serge_Telle.jpg?width=160",
       "positions": [
@@ -1132,22 +1126,11 @@
             "head_of_government"
           ],
           "endDate": "2020-08-31",
-          "id": "serge-telle-p1",
+          "id": "serge-telle-fra-p1",
           "ministry": null,
           "portfolio": null,
           "startDate": "2016-02-01",
           "title": "Minister of State of Monaco"
-        },
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": "2007-01-01",
-          "id": "serge-telle-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2006-01-01",
-          "title": "Ambassador of France to Monaco"
         }
       ],
       "sources": [
@@ -1199,7 +1182,7 @@
           "url": "https://en.wikipedia.org/wiki/C%C3%A9line_Caron-Dagioni"
         }
       ],
-      "summary": "Céline Caron-Dagioni (born 1972 or 1973) is a Monegasque economist and politician, Counsellor for Equipment, Environment, and Urban Planning of Monaco since 2021.",
+      "summary": "Céline Caron-Dagioni (born 1972 or 1973) is a Monegasque economist and politician. She has been serving as Counsellor for Equipment, Environment, and Urban Planning of Monaco since 2021.",
       "wikidataId": "Q109674486"
     },
     {
@@ -1229,7 +1212,7 @@
           "id": "christophe-robino-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2018-01-01",
+          "startDate": "2013-01-01",
           "title": "Member of the National Council of Monaco"
         },
         {
@@ -1240,7 +1223,7 @@
           "id": "christophe-robino-p3",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2013-01-01",
+          "startDate": "2018-01-01",
           "title": "Member of the National Council of Monaco"
         }
       ],
@@ -1960,7 +1943,7 @@
       "aliases": [],
       "countryCode": "MCO",
       "fullName": "Pierre Dartout",
-      "id": "pierre-dartout",
+      "id": "pierre-dartout-fra",
       "party": null,
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pierre_Dartout_2017.jpg?width=160",
       "positions": [
@@ -1969,7 +1952,7 @@
             "junior_minister"
           ],
           "endDate": null,
-          "id": "pierre-dartout-p1",
+          "id": "pierre-dartout-fra-p1",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -1980,7 +1963,7 @@
             "head_of_government"
           ],
           "endDate": "2024-09-01",
-          "id": "pierre-dartout-p2",
+          "id": "pierre-dartout-fra-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "2020-09-01",
@@ -1990,8 +1973,9 @@
           "categories": [
             "regional_leader"
           ],
+          "countryCode": "FRA",
           "endDate": "2020-08-01",
-          "id": "pierre-dartout-p3",
+          "id": "pierre-dartout-fra-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2017-11-22",
@@ -2001,8 +1985,9 @@
           "categories": [
             "regional_leader"
           ],
+          "countryCode": "FRA",
           "endDate": "2017-11-22",
-          "id": "pierre-dartout-p4",
+          "id": "pierre-dartout-fra-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2015-03-05",
@@ -2012,8 +1997,9 @@
           "categories": [
             "regional_leader"
           ],
+          "countryCode": "FRA",
           "endDate": "2015-03-05",
-          "id": "pierre-dartout-p5",
+          "id": "pierre-dartout-fra-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "2013-01-01",
@@ -2023,8 +2009,9 @@
           "categories": [
             "regional_leader"
           ],
+          "countryCode": "FRA",
           "endDate": "2013-01-13",
-          "id": "pierre-dartout-p6",
+          "id": "pierre-dartout-fra-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": "2010-12-09",
@@ -2034,8 +2021,9 @@
           "categories": [
             "regional_leader"
           ],
+          "countryCode": "FRA",
           "endDate": "2007-07-09",
-          "id": "pierre-dartout-p7",
+          "id": "pierre-dartout-fra-p7",
           "ministry": null,
           "portfolio": null,
           "startDate": "2004-01-16",
@@ -2045,8 +2033,9 @@
           "categories": [
             "regional_leader"
           ],
+          "countryCode": "FRA",
           "endDate": "2004-01-16",
-          "id": "pierre-dartout-p8",
+          "id": "pierre-dartout-fra-p8",
           "ministry": null,
           "portfolio": null,
           "startDate": "2002-06-25",
@@ -2056,8 +2045,9 @@
           "categories": [
             "regional_leader"
           ],
+          "countryCode": "FRA",
           "endDate": "2002-06-01",
-          "id": "pierre-dartout-p9",
+          "id": "pierre-dartout-fra-p9",
           "ministry": null,
           "portfolio": null,
           "startDate": "2000-07-17",
@@ -2067,8 +2057,9 @@
           "categories": [
             "regional_leader"
           ],
+          "countryCode": "FRA",
           "endDate": "2000-06-21",
-          "id": "pierre-dartout-p10",
+          "id": "pierre-dartout-fra-p10",
           "ministry": null,
           "portfolio": null,
           "startDate": "1998-01-22",
@@ -2078,8 +2069,9 @@
           "categories": [
             "regional_leader"
           ],
+          "countryCode": "FRA",
           "endDate": "1997-01-15",
-          "id": "pierre-dartout-p11",
+          "id": "pierre-dartout-fra-p11",
           "ministry": null,
           "portfolio": null,
           "startDate": "1994-11-28",
@@ -2240,62 +2232,6 @@
       "wikidataId": "Q28839858"
     },
     {
-      "aliases": [],
-      "countryCode": "MCO",
-      "fullName": "Paul Dijoud",
-      "id": "paul-dijoud",
-      "party": "Union for a Popular Movement",
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": "2003-01-01",
-          "id": "paul-dijoud-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1997-01-01",
-          "title": "Ambassador of France to Argentina"
-        },
-        {
-          "categories": [
-            "head_of_government"
-          ],
-          "endDate": "1997-02-03",
-          "id": "paul-dijoud-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1994-12-02",
-          "title": "Minister of State of Monaco"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "paul-dijoud-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the French National Assembly",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q3371082"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Paul_Dijoud"
-        }
-      ],
-      "summary": "Paul Dijoud is an ex-minister of state for Monaco. He was in office from 1994 to 1997.",
-      "wikidataId": "Q3371082"
-    },
-    {
       "aliases": [
         "Jose Badia"
       ],
@@ -2336,7 +2272,7 @@
       ],
       "countryCode": "MCO",
       "fullName": "Jean Émile Reymond",
-      "id": "jean-emile-reymond",
+      "id": "jean-emile-reymond-fra",
       "party": "independent politician",
       "photoUrl": null,
       "positions": [
@@ -2344,8 +2280,9 @@
           "categories": [
             "local_leader"
           ],
+          "countryCode": "FRA",
           "endDate": "1974-01-01",
-          "id": "jean-emile-reymond-p1",
+          "id": "jean-emile-reymond-fra-p1",
           "ministry": null,
           "portfolio": null,
           "startDate": "1971-01-01",
@@ -2356,7 +2293,7 @@
             "head_of_government"
           ],
           "endDate": "1966-12-28",
-          "id": "jean-emile-reymond-p2",
+          "id": "jean-emile-reymond-fra-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "1963-08-16",
@@ -2366,8 +2303,9 @@
           "categories": [
             "regional_leader"
           ],
+          "countryCode": "FRA",
           "endDate": "1960-01-01",
-          "id": "jean-emile-reymond-p3",
+          "id": "jean-emile-reymond-fra-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "1957-01-01",
@@ -2377,8 +2315,9 @@
           "categories": [
             "regional_leader"
           ],
+          "countryCode": "FRA",
           "endDate": "1957-01-01",
-          "id": "jean-emile-reymond-p4",
+          "id": "jean-emile-reymond-fra-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "1954-01-01",
@@ -2388,8 +2327,9 @@
           "categories": [
             "regional_leader"
           ],
+          "countryCode": "FRA",
           "endDate": "1951-01-01",
-          "id": "jean-emile-reymond-p5",
+          "id": "jean-emile-reymond-fra-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "1950-01-01",
@@ -2399,8 +2339,9 @@
           "categories": [
             "regional_leader"
           ],
+          "countryCode": "FRA",
           "endDate": "1947-01-01",
-          "id": "jean-emile-reymond-p6",
+          "id": "jean-emile-reymond-fra-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": "1946-01-01",
@@ -2994,8 +2935,8 @@
       "endDate": "2025-09-03",
       "engagements": [],
       "eventName": null,
-      "id": "christophe-mirmand-fra--2025-09-03--FRA",
-      "officialId": "christophe-mirmand-fra",
+      "id": "christophe-mirmand--2025-09-03--FRA",
+      "officialId": "christophe-mirmand",
       "purpose": "Visit to France",
       "sources": [
         {
@@ -3021,8 +2962,8 @@
       "endDate": "2025-10-03",
       "engagements": [],
       "eventName": null,
-      "id": "christophe-mirmand-fra--2025-10-03--FRA",
-      "officialId": "christophe-mirmand-fra",
+      "id": "christophe-mirmand--2025-10-03--FRA",
+      "officialId": "christophe-mirmand",
       "purpose": "Visit to France",
       "sources": [
         {
@@ -3048,8 +2989,8 @@
       "endDate": "2026-09-25",
       "engagements": [],
       "eventName": "UN General Assembly general debate",
-      "id": "christophe-mirmand-fra--2026-09-25--USA",
-      "officialId": "christophe-mirmand-fra",
+      "id": "christophe-mirmand--2026-09-25--USA",
+      "officialId": "christophe-mirmand",
       "purpose": "Addressed the general debate of the eighty-first session of the UN General Assembly",
       "sources": [
         {
@@ -3409,8 +3350,8 @@
       "endDate": "1993-05-26",
       "engagements": [],
       "eventName": null,
-      "id": "jacques-dupont--1993-05-23--USA",
-      "officialId": "jacques-dupont",
+      "id": "jacques-dupont-fra--1993-05-23--USA",
+      "officialId": "jacques-dupont-fra",
       "purpose": "Visit to United States",
       "sources": [
         {
@@ -3493,8 +3434,8 @@
       "endDate": "2005-09-17",
       "engagements": [],
       "eventName": "United Nations (UN) General Assembly",
-      "id": "jean-paul-proust--2005-09-16--USA",
-      "officialId": "jean-paul-proust",
+      "id": "jean-paul-proust-fra--2005-09-16--USA",
+      "officialId": "jean-paul-proust-fra",
       "purpose": "Attended United Nations (UN) General Assembly",
       "sources": [
         {
@@ -3521,8 +3462,8 @@
       "endDate": "2007-10-05",
       "engagements": [],
       "eventName": null,
-      "id": "jean-paul-proust--2007-10-04--GBR",
-      "officialId": "jean-paul-proust",
+      "id": "jean-paul-proust-fra--2007-10-04--GBR",
+      "officialId": "jean-paul-proust-fra",
       "purpose": "Visit to United Kingdom",
       "sources": [
         {
@@ -3549,8 +3490,8 @@
       "endDate": "2008-05-10",
       "engagements": [],
       "eventName": null,
-      "id": "jean-paul-proust--2008-05-08--TUN",
-      "officialId": "jean-paul-proust",
+      "id": "jean-paul-proust-fra--2008-05-08--TUN",
+      "officialId": "jean-paul-proust-fra",
       "purpose": "Visit to Tunisia",
       "sources": [
         {
@@ -3577,8 +3518,8 @@
       "endDate": "2009-02-12",
       "engagements": [],
       "eventName": "Mixed Italian-Monegasque Committee",
-      "id": "jean-paul-proust--2009-02-09--ITA",
-      "officialId": "jean-paul-proust",
+      "id": "jean-paul-proust-fra--2009-02-09--ITA",
+      "officialId": "jean-paul-proust-fra",
       "purpose": "Attended Mixed Italian-Monegasque Committee",
       "sources": [
         {
@@ -4144,8 +4085,8 @@
       "endDate": "1994-12-07",
       "engagements": [],
       "eventName": "Conference on Security and Cooperation in Europe (CSCE)",
-      "id": "paul-dijoud--1994-12-05--HUN",
-      "officialId": "paul-dijoud",
+      "id": "paul-dijoud-fra--1994-12-05--HUN",
+      "officialId": "paul-dijoud-fra",
       "purpose": "Attended Conference on Security and Cooperation in Europe (CSCE)",
       "sources": [
         {
@@ -4172,8 +4113,8 @@
       "endDate": "2021-02-01",
       "engagements": [],
       "eventName": null,
-      "id": "pierre-dartout--2021-02-01--FRA",
-      "officialId": "pierre-dartout",
+      "id": "pierre-dartout-fra--2021-02-01--FRA",
+      "officialId": "pierre-dartout-fra",
       "purpose": "Visit to France",
       "sources": [
         {
@@ -4203,8 +4144,8 @@
         "Signed agreements"
       ],
       "eventName": null,
-      "id": "pierre-dartout--2021-07-15--LUX",
-      "officialId": "pierre-dartout",
+      "id": "pierre-dartout-fra--2021-07-15--LUX",
+      "officialId": "pierre-dartout-fra",
       "purpose": "Visit to Luxembourg",
       "sources": [
         {
@@ -4233,8 +4174,8 @@
         "Gave a public address"
       ],
       "eventName": "Conference of the Parties (COP)",
-      "id": "pierre-dartout--2022-11-06--EGY",
-      "officialId": "pierre-dartout",
+      "id": "pierre-dartout-fra--2022-11-06--EGY",
+      "officialId": "pierre-dartout-fra",
       "purpose": "Attended Conference of the Parties (COP)",
       "sources": [
         {
@@ -4261,8 +4202,8 @@
       "endDate": "2023-06-01",
       "engagements": [],
       "eventName": "European Political Community (EPC) Summit",
-      "id": "pierre-dartout--2023-06-01--MDA",
-      "officialId": "pierre-dartout",
+      "id": "pierre-dartout-fra--2023-06-01--MDA",
+      "officialId": "pierre-dartout-fra",
       "purpose": "Attended European Political Community (EPC) Summit",
       "sources": [
         {
@@ -4291,8 +4232,8 @@
         "Gave a public address"
       ],
       "eventName": "European Political Community (EPC) Meeting",
-      "id": "pierre-dartout--2023-10-05--ESP",
-      "officialId": "pierre-dartout",
+      "id": "pierre-dartout-fra--2023-10-05--ESP",
+      "officialId": "pierre-dartout-fra",
       "purpose": "Attended European Political Community (EPC) Meeting",
       "sources": [
         {
@@ -4321,8 +4262,8 @@
         "Met Prime Minister Xavier Espot Zamora"
       ],
       "eventName": null,
-      "id": "pierre-dartout--2024-03-02--AND",
-      "officialId": "pierre-dartout",
+      "id": "pierre-dartout-fra--2024-03-02--AND",
+      "officialId": "pierre-dartout-fra",
       "purpose": "Visit to Andorra",
       "sources": [
         {
@@ -4349,8 +4290,8 @@
       "endDate": "2024-07-18",
       "engagements": [],
       "eventName": "European Political Community (EPC) Summit",
-      "id": "pierre-dartout--2024-07-18--GBR",
-      "officialId": "pierre-dartout",
+      "id": "pierre-dartout-fra--2024-07-18--GBR",
+      "officialId": "pierre-dartout-fra",
       "purpose": "Attended European Political Community (EPC) Summit",
       "sources": [
         {
@@ -4377,8 +4318,8 @@
       "endDate": "2024-08-15",
       "engagements": [],
       "eventName": null,
-      "id": "pierre-dartout--2024-08-14--FRA",
-      "officialId": "pierre-dartout",
+      "id": "pierre-dartout-fra--2024-08-14--FRA",
+      "officialId": "pierre-dartout-fra",
       "purpose": "Visit to France",
       "sources": [
         {
@@ -4589,8 +4530,8 @@
       "endDate": "2016-02-24",
       "engagements": [],
       "eventName": null,
-      "id": "serge-telle--2016-02-22--FRA",
-      "officialId": "serge-telle",
+      "id": "serge-telle-fra--2016-02-22--FRA",
+      "officialId": "serge-telle-fra",
       "purpose": "Visit to France",
       "sources": [
         {
@@ -4619,8 +4560,8 @@
         "Signed agreements"
       ],
       "eventName": "United Nations (UN) General Assembly",
-      "id": "serge-telle--2016-04-19--USA",
-      "officialId": "serge-telle",
+      "id": "serge-telle-fra--2016-04-19--USA",
+      "officialId": "serge-telle-fra",
       "purpose": "Attended United Nations (UN) General Assembly",
       "sources": [
         {
@@ -4649,8 +4590,8 @@
         "Signed agreements"
       ],
       "eventName": null,
-      "id": "serge-telle--2016-07-12--BEL",
-      "officialId": "serge-telle",
+      "id": "serge-telle-fra--2016-07-12--BEL",
+      "officialId": "serge-telle-fra",
       "purpose": "Visit to Belgium",
       "sources": [
         {
@@ -4678,8 +4619,8 @@
         "Gave a public address"
       ],
       "eventName": "UN General Assembly general debate",
-      "id": "serge-telle--2016-09-22--USA",
-      "officialId": "serge-telle",
+      "id": "serge-telle-fra--2016-09-22--USA",
+      "officialId": "serge-telle-fra",
       "purpose": "Addressed the general debate of the seventy-first session of the UN General Assembly",
       "sources": [
         {
@@ -4712,8 +4653,8 @@
         "Met President Vladimir Putin"
       ],
       "eventName": null,
-      "id": "serge-telle--2016-10-06--RUS",
-      "officialId": "serge-telle",
+      "id": "serge-telle-fra--2016-10-06--RUS",
+      "officialId": "serge-telle-fra",
       "purpose": "Visit to Russia",
       "sources": [
         {
@@ -4740,8 +4681,8 @@
       "endDate": "2016-10-17",
       "engagements": [],
       "eventName": null,
-      "id": "serge-telle--2016-10-15--FRA",
-      "officialId": "serge-telle",
+      "id": "serge-telle-fra--2016-10-15--FRA",
+      "officialId": "serge-telle-fra",
       "purpose": "Visit to France",
       "sources": [
         {
@@ -4768,8 +4709,8 @@
       "endDate": "2017-01-21",
       "engagements": [],
       "eventName": null,
-      "id": "serge-telle--2017-01-19--BEL",
-      "officialId": "serge-telle",
+      "id": "serge-telle-fra--2017-01-19--BEL",
+      "officialId": "serge-telle-fra",
       "purpose": "Visit to Belgium",
       "sources": [
         {
@@ -4798,8 +4739,8 @@
         "Met Captain Regent Mimma Zavoli"
       ],
       "eventName": "Andorra-Monaco-San Marino Trilateral Meeting",
-      "id": "serge-telle--2017-05-31--SMR",
-      "officialId": "serge-telle",
+      "id": "serge-telle-fra--2017-05-31--SMR",
+      "officialId": "serge-telle-fra",
       "purpose": "Attended Andorra-Monaco-San Marino Trilateral Meeting",
       "sources": [
         {
@@ -4828,8 +4769,8 @@
         "Signed agreements"
       ],
       "eventName": null,
-      "id": "serge-telle--2017-06-23--FRA",
-      "officialId": "serge-telle",
+      "id": "serge-telle-fra--2017-06-23--FRA",
+      "officialId": "serge-telle-fra",
       "purpose": "Visit to France",
       "sources": [
         {
@@ -4858,8 +4799,8 @@
         "Signed agreements"
       ],
       "eventName": null,
-      "id": "serge-telle--2017-06-27--GBR",
-      "officialId": "serge-telle",
+      "id": "serge-telle-fra--2017-06-27--GBR",
+      "officialId": "serge-telle-fra",
       "purpose": "Visit to United Kingdom",
       "sources": [
         {
@@ -4888,8 +4829,8 @@
         "Gave a public address"
       ],
       "eventName": "UN High-Level Forum on the Sustainable Development Goals Agenda",
-      "id": "serge-telle--2017-07-17--USA",
-      "officialId": "serge-telle",
+      "id": "serge-telle-fra--2017-07-17--USA",
+      "officialId": "serge-telle-fra",
       "purpose": "Attended UN High-Level Forum on the Sustainable Development Goals Agenda",
       "sources": [
         {
@@ -4916,8 +4857,8 @@
       "endDate": "2017-11-21",
       "engagements": [],
       "eventName": "Andorra-Monaco-San Marino Trilateral Meeting",
-      "id": "serge-telle--2017-11-21--AND",
-      "officialId": "serge-telle",
+      "id": "serge-telle-fra--2017-11-21--AND",
+      "officialId": "serge-telle-fra",
       "purpose": "Attended Andorra-Monaco-San Marino Trilateral Meeting",
       "sources": [
         {
@@ -4944,8 +4885,8 @@
       "endDate": "2018-02-08",
       "engagements": [],
       "eventName": null,
-      "id": "serge-telle--2018-02-07--TUR",
-      "officialId": "serge-telle",
+      "id": "serge-telle-fra--2018-02-07--TUR",
+      "officialId": "serge-telle-fra",
       "purpose": "Visit to Türkiye",
       "sources": [
         {
@@ -4975,8 +4916,8 @@
         "Gave a public address"
       ],
       "eventName": "World Water Forum",
-      "id": "serge-telle--2018-03-18--BRA",
-      "officialId": "serge-telle",
+      "id": "serge-telle-fra--2018-03-18--BRA",
+      "officialId": "serge-telle-fra",
       "purpose": "Attended World Water Forum",
       "sources": [
         {
@@ -5003,8 +4944,8 @@
       "endDate": "2018-07-06",
       "engagements": [],
       "eventName": null,
-      "id": "serge-telle--2018-07-04--KAZ",
-      "officialId": "serge-telle",
+      "id": "serge-telle-fra--2018-07-04--KAZ",
+      "officialId": "serge-telle-fra",
       "purpose": "Visit to Kazakhstan",
       "sources": [
         {
@@ -5033,8 +4974,8 @@
         "Met President Emmanuel Macron"
       ],
       "eventName": null,
-      "id": "serge-telle--2019-11-29--FRA",
-      "officialId": "serge-telle",
+      "id": "serge-telle-fra--2019-11-29--FRA",
+      "officialId": "serge-telle-fra",
       "purpose": "Visit to France",
       "sources": [
         {

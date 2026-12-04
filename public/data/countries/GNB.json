@@ -321,21 +321,10 @@
         },
         {
           "categories": [
-            "head_of_state"
-          ],
-          "endDate": "2000-02-17",
-          "id": "malam-bacai-sanha-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1999-05-14",
-          "title": "President of Guinea-Bissau"
-        },
-        {
-          "categories": [
             "legislator"
           ],
           "endDate": null,
-          "id": "malam-bacai-sanha-p3",
+          "id": "malam-bacai-sanha-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -405,6 +394,17 @@
           "id": "manuel-serifo-nhamadjo-p1",
           "ministry": null,
           "portfolio": null,
+          "startDate": "2012-05-11",
+          "title": "Head of state"
+        },
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "endDate": "2014-06-23",
+          "id": "manuel-serifo-nhamadjo-p2",
+          "ministry": null,
+          "portfolio": null,
           "startDate": "2012-05-12",
           "title": "President of Guinea-Bissau"
         },
@@ -413,7 +413,7 @@
             "legislator"
           ],
           "endDate": "2012-04-12",
-          "id": "manuel-serifo-nhamadjo-p2",
+          "id": "manuel-serifo-nhamadjo-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2012-01-09",
@@ -424,7 +424,7 @@
             "legislator"
           ],
           "endDate": "2009-09-08",
-          "id": "manuel-serifo-nhamadjo-p3",
+          "id": "manuel-serifo-nhamadjo-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2009-03-03",
@@ -435,7 +435,7 @@
             "legislator"
           ],
           "endDate": null,
-          "id": "manuel-serifo-nhamadjo-p4",
+          "id": "manuel-serifo-nhamadjo-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -531,6 +531,18 @@
           "portfolio": null,
           "startDate": null,
           "title": "Member of the National People's Assembly of Guinea-Bissau",
+          "undated": true
+        },
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "endDate": null,
+          "id": "raimundo-pereira-p7",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "President of Guinea-Bissau",
           "undated": true
         }
       ],
@@ -6885,8 +6897,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -8064,8 +8076,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -8609,8 +8621,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -8955,8 +8967,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -9273,8 +9285,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -9855,8 +9867,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -10610,8 +10622,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -10756,8 +10768,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -11011,8 +11023,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -11384,8 +11396,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -12259,8 +12271,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -12983,8 +12995,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -13127,8 +13139,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -13882,8 +13894,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -14228,8 +14240,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -15179,8 +15191,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -15587,8 +15599,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -17093,8 +17105,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -17239,8 +17251,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -18379,8 +18391,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -18989,8 +19001,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -19543,8 +19555,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",

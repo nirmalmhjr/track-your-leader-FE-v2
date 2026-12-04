@@ -991,6 +991,51 @@
     {
       "aliases": [],
       "countryCode": "WSM",
+      "fullName": "Mulipola Anarosa Ale Molioʻo",
+      "id": "mulipola-anarosa-ale-molio-o-wsm",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mulipola_Anarosa_Ale_Molioo.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2023-10-01",
+          "id": "mulipola-anarosa-ale-molio-o-wsm-p1",
+          "ministry": "Ministry of Finance",
+          "portfolio": "finance",
+          "startDate": "2021-05-24",
+          "title": "Minister of Finance"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "mulipola-anarosa-ale-molio-o-wsm-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the Legislative Assembly of Samoa",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q106967476"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mulipola_Anarosa_Ale_Molio%CA%BBo"
+        }
+      ],
+      "summary": "Mulipola Anarosa Ale Molioʻo (born ~1968) is a Samoan politician who has served as Deputy Prime Minister of Samoa since 2026. She concurrently serves as finance minister, and is the first woman to hold the post.",
+      "wikidataId": "Q106967476"
+    },
+    {
+      "aliases": [],
+      "countryCode": "WSM",
       "fullName": "Pauga Talalelei Pauga",
       "id": "pauga-talalelei-pauga",
       "party": null,
@@ -1633,40 +1678,6 @@
     {
       "aliases": [],
       "countryCode": "WSM",
-      "fullName": "Mulipola Anarosa Ale Molioʻo",
-      "id": "mulipola-anarosa-ale-molio-o-wsm",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mulipola_Anarosa_Ale_Molioo.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "mulipola-anarosa-ale-molio-o-wsm-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the Legislative Assembly of Samoa",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q106967476"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Mulipola_Anarosa_Ale_Molio%CA%BBo"
-        }
-      ],
-      "summary": "Mulipola Anarosa Ale Molioʻo (born ~1968) is a Samoan politician who has served as Deputy Prime Minister of Samoa since 2026. She concurrently serves as finance minister, and is the first woman to hold the post.",
-      "wikidataId": "Q106967476"
-    },
-    {
-      "aliases": [],
-      "countryCode": "WSM",
       "fullName": "Niko Lee Hang",
       "id": "niko-lee-hang",
       "party": "Human Rights Protection Party",
@@ -1762,6 +1773,50 @@
       ],
       "summary": "Tapunuu Niko Lee Hang was a Samoan politician and Cabinet Minister. He was a member of the Human Rights Protection Party.",
       "wikidataId": "Q11041329"
+    },
+    {
+      "aliases": [],
+      "countryCode": "WSM",
+      "fullName": "Sili Epa Tuioti",
+      "id": "sili-epa-tuioti",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sili_Epa_Tuioti_2020.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "sili-epa-tuioti-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2016-03-16",
+          "title": "Member of the Legislative Assembly of Samoa"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2021-04-09",
+          "id": "sili-epa-tuioti-p2",
+          "ministry": "Ministry of Finance",
+          "portfolio": "finance",
+          "startDate": "2016-03-18",
+          "title": "Minister of Finance"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q102265909"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sili_Epa_Tuioti"
+        }
+      ],
+      "summary": "Sili Epa Tuioti is a Samoan politician and former Cabinet Minister. He is a member of the Human Rights Protection Party.",
+      "wikidataId": "Q102265909"
     },
     {
       "aliases": [
@@ -2013,8 +2068,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -2102,8 +2157,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -2221,8 +2276,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -2313,8 +2368,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -2813,6 +2868,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "St. John's",
+        "coordinates": [
+          -61.844722222,
+          17.121111111
+        ],
+        "countryCode": "ATG",
+        "region": "Americas"
+      },
+      "endDate": "2026-11-04",
+      "engagements": [],
+      "eventName": "2026 Commonwealth Heads of Government Meeting",
+      "id": "mulipola-anarosa-ale-molio-o-wsm--2026-11-03--ATG",
+      "officialId": "mulipola-anarosa-ale-molio-o-wsm",
+      "purpose": "Attended the 2026 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2026-11-03",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "New York City",
         "coordinates": [
           -74.006111111,
@@ -2836,6 +2918,33 @@
       "startDate": "2025-09-26",
       "statusHint": null,
       "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "New Delhi",
+        "coordinates": [
+          77.208888888,
+          28.613888888
+        ],
+        "countryCode": "IND",
+        "region": "Asia"
+      },
+      "endDate": "1983-11-29",
+      "engagements": [],
+      "eventName": "1983 Commonwealth Heads of Government Meeting",
+      "id": "tofilau-eti-alesana--1983-11-23--IND",
+      "officialId": "tofilau-eti-alesana",
+      "purpose": "Attended the 1983 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1983_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1983-11-23",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -3506,6 +3615,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Melbourne",
+        "coordinates": [
+          144.963055555,
+          -37.814166666
+        ],
+        "countryCode": "AUS",
+        "region": "Oceania"
+      },
+      "endDate": "1981-10-07",
+      "engagements": [],
+      "eventName": "1981 Commonwealth Heads of Government Meeting",
+      "id": "tufuga-efi--1981-09-30--AUS",
+      "officialId": "tufuga-efi",
+      "purpose": "Attended the 1981 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1981_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1981-09-30",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Wellington",
         "coordinates": [
           174.7762,
@@ -4131,16 +4267,19 @@
           35.897777777
         ],
         "countryCode": "MLT",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2005-11-27",
       "engagements": [],
-      "eventName": "Commonwealth Heads of Government Meeting (CHOGM)",
+      "eventName": "2005 Commonwealth Heads of Government Meeting",
       "id": "tuila-epa-sa-ilele-malielegaoi--2005-11-25--MLT",
       "officialId": "tuila-epa-sa-ilele-malielegaoi",
-      "purpose": "Attended Commonwealth Heads of Government Meeting (CHOGM)",
+      "purpose": "Attended the 2005 Commonwealth Heads of Government Meeting",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2005_Commonwealth_Heads_of_Government_Meeting"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -4185,8 +4324,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -4971,8 +5110,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -5057,6 +5196,33 @@
       "startDate": "2015-09-30",
       "statusHint": null,
       "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Valletta",
+        "coordinates": [
+          14.5125,
+          35.897777777
+        ],
+        "countryCode": "MLT",
+        "region": "Europe"
+      },
+      "endDate": "2015-11-29",
+      "engagements": [],
+      "eventName": "2015 Commonwealth Heads of Government Meeting",
+      "id": "tuila-epa-sa-ilele-malielegaoi--2015-11-27--MLT",
+      "officialId": "tuila-epa-sa-ilele-malielegaoi",
+      "purpose": "Attended the 2015 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2015-11-27",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -5481,8 +5647,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -5753,8 +5919,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -5936,8 +6102,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",

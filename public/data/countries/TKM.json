@@ -96,8 +96,41 @@
           "url": "https://en.wikipedia.org/wiki/Serdar_Berdimuhamedow"
         }
       ],
-      "summary": "Serdar Gurbangulyýewiç Berdimuhamedow (born 22 September 1981) is a Turkmen politician and businessman serving as the third and current president of Turkmenistan since 2022. Berdimuhamedow had previously served in several other positions within the government of his father, Gurbanguly Berdimuhamedow, the long-standing authoritarian ruler of Turkmenistan.",
+      "summary": "Serdar Gurbangulyýewiç Berdimuhamedow (born 22 September 1981) is a Turkmen politician and businessman serving as the third and current president of Turkmenistan since 2022. Berdimuhamedow had previously served in several other positions within the government of his father, Gurbanguly Berdimuhamedow, the long-standing totalitarian ruler of Turkmenistan.",
       "wikidataId": "Q51874548"
+    },
+    {
+      "aliases": [],
+      "countryCode": "TKM",
+      "fullName": "Gurbanmuhammet Kasymow",
+      "id": "gurbanmuhammet-kasymow",
+      "party": "Communist Party of the Soviet Union",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "1998-09-17",
+          "id": "gurbanmuhammet-kasymow-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1993-01-07",
+          "title": "Vice President of Turkmenistan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q11299490"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gurbanmuhammet_Kasymow"
+        }
+      ],
+      "summary": "Gurbanmuhammet Kasymow (30 July 1954 – 2 September 2021) was a Turkmen politician, lawyer, and diplomat. He headed several government ministries under former President of Turkmenistan Saparmyrat Nyýazow, including Minister of Internal Affairs from 1993 to 1998, Minister of Defense from 1998 to 1999, and Minister of Justice from 1999 until 2001.",
+      "wikidataId": "Q11299490"
     },
     {
       "aliases": [],
@@ -522,6 +555,17 @@
           "portfolio": "defence",
           "startDate": "1999-05-24",
           "title": "Minister of Defense of Turkmenistan"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2001-05-07",
+          "id": "batyr-sarjayev-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1993-06-03",
+          "title": "Vice President of Turkmenistan"
         }
       ],
       "sources": [
@@ -1799,7 +1843,8 @@
     {
       "aliases": [
         "Dunyagozel Gulmanova",
-        "Dunyagozel Gulmanowa"
+        "Dunyagozel Gulmanowa",
+        "Dünýägözel Akmuhammedowna Gulmanowa"
       ],
       "countryCode": "TKM",
       "fullName": "Dünýägözel Gulmanowa",
@@ -1904,7 +1949,7 @@
           "url": "https://en.wikipedia.org/wiki/Gurbanguly_Berdimuhamedow"
         }
       ],
-      "summary": "Gurbanguly Mälikgulyýewiç Berdimuhamedow (born 29 June 1957) is a Turkmen politician, lawyer and former dentist who is currently the chairman of the People's Council of Turkmenistan. He previously served as the second president of Turkmenistan from 2006 to 2022, when he entered into a power-sharing arrangement with his son, Serdar, the current president.",
+      "summary": "Gurbanguly Mälikgulyýewiç Berdimuhamedow (born 29 June 1957) is a Turkmen politician, lawyer and former dentist who is the de facto leader of Turkmenistan, formally serving as chairman of the People's Council of Turkmenistan since 2021. He previously served as the second president of Turkmenistan from 2006 to 2022, when he entered into a power-sharing arrangement with his son, Serdar, the current president.",
       "wikidataId": "Q57530"
     },
     {
@@ -2220,8 +2265,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -5379,8 +5424,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -6675,33 +6720,6 @@
         "countryCode": "KAZ",
         "region": "Asia"
       },
-      "endDate": "2023-11-03",
-      "engagements": [],
-      "eventName": "2023 Organization of Turkic States summit",
-      "id": "gurbanguly-berdimuhamedow--2023-11-03--KAZ",
-      "officialId": "gurbanguly-berdimuhamedow",
-      "purpose": "Attended the 2023 Organization of Turkic States summit",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/2023_Organization_of_Turkic_States_summit"
-        }
-      ],
-      "startDate": "2023-11-03",
-      "statusHint": null,
-      "type": "summit"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
-        "city": "Astana",
-        "coordinates": [
-          71.433333333,
-          51.133333333
-        ],
-        "countryCode": "KAZ",
-        "region": "Asia"
-      },
       "endDate": "2024-07-04",
       "engagements": [],
       "eventName": "2024 Astana SCO summit",
@@ -7123,8 +7141,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -9255,7 +9273,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Shavkat_Mirziyoyev"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Serdar_Berdimuhamedow"
         },
         {
           "label": "COLT dataset",
@@ -9327,7 +9345,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Shavkat_Mirziyoyev"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Serdar_Berdimuhamedow"
         },
         {
           "label": "COLT dataset",
@@ -10948,6 +10966,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Cholpon-Ata",
+        "coordinates": [
+          77.082222222,
+          42.649444444
+        ],
+        "countryCode": "KGZ",
+        "region": "Asia"
+      },
+      "endDate": "2026-07-31",
+      "engagements": [],
+      "eventName": null,
+      "id": "serdar-berdimuhamedow--2026-07-31--KGZ",
+      "officialId": "serdar-berdimuhamedow",
+      "purpose": "Working visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Serdar_Berdimuhamedow"
+        }
+      ],
+      "startDate": "2026-07-31",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Seoul",
         "coordinates": [
           126.99,
@@ -10977,6 +11022,64 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Baku",
+        "coordinates": [
+          49.835183333,
+          40.366655555
+        ],
+        "countryCode": "AZE",
+        "region": "Asia"
+      },
+      "endDate": "2026-10-15",
+      "engagements": [
+        "Attended the CICA summit."
+      ],
+      "eventName": null,
+      "id": "serdar-berdimuhamedow--2026-10-15--AZE",
+      "officialId": "serdar-berdimuhamedow",
+      "purpose": "Working visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Serdar_Berdimuhamedow"
+        }
+      ],
+      "startDate": "2026-10-15",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Yerevan",
+        "coordinates": [
+          44.514444444,
+          40.181388888
+        ],
+        "countryCode": "ARM",
+        "region": "Asia"
+      },
+      "endDate": "2026-10-16",
+      "engagements": [
+        "Attended the 17th meeting of the COP 17 for Biodiversity (CBD)."
+      ],
+      "eventName": null,
+      "id": "serdar-berdimuhamedow--2026-10-16--ARM",
+      "officialId": "serdar-berdimuhamedow",
+      "purpose": "Working visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Serdar_Berdimuhamedow"
+        }
+      ],
+      "startDate": "2026-10-16",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Ankara",
         "coordinates": [
           32.83869,
@@ -10986,77 +11089,54 @@
         "region": "Asia"
       },
       "endDate": "2026-10-30",
-      "engagements": [],
+      "engagements": [
+        "Attended the 13th OTS summit."
+      ],
       "eventName": null,
-      "id": "serdar-berdimuhamedow--2026-10-30--TUR",
+      "id": "serdar-berdimuhamedow--2026-10-29--TUR",
       "officialId": "serdar-berdimuhamedow",
-      "purpose": "Serdar is plan to attend the 13th OTS summit.",
+      "purpose": "Working visit.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Serdar_Berdimuhamedow"
         }
       ],
-      "startDate": "2026-10-30",
-      "statusHint": "planned",
+      "startDate": "2026-10-29",
+      "statusHint": null,
       "type": "summit"
     },
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Antalya",
+        "city": "Astana",
         "coordinates": [
-          30.69556,
-          36.90812
+          71.433333333,
+          51.133333333
         ],
-        "countryCode": "TUR",
+        "countryCode": "KAZ",
         "region": "Asia"
       },
-      "endDate": "2026-11-12",
-      "engagements": [],
+      "endDate": "2026-11-06",
+      "engagements": [
+        "Attended the Aqaba Process summit."
+      ],
       "eventName": null,
-      "id": "serdar-berdimuhamedow--2026-11-11--TUR",
+      "id": "serdar-berdimuhamedow--2026-11-05--KAZ",
       "officialId": "serdar-berdimuhamedow",
-      "purpose": "Serdar is scheduled to attend the 2026 United Nations Climate Change Conference.",
+      "purpose": "Working visit.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Serdar_Berdimuhamedow"
         }
       ],
-      "startDate": "2026-11-11",
-      "statusHint": "planned",
-      "type": "conference"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
-        "city": "Shenzhen",
-        "coordinates": [
-          114.054444444,
-          22.546666666
-        ],
-        "countryCode": "CHN",
-        "region": "Asia"
-      },
-      "endDate": "2026-11-19",
-      "engagements": [],
-      "eventName": null,
-      "id": "serdar-berdimuhamedow--2026-11-18--CHN",
-      "officialId": "serdar-berdimuhamedow",
-      "purpose": "Serdar is expected to attend the APEC China 2026.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Serdar_Berdimuhamedow"
-        }
-      ],
-      "startDate": "2026-11-18",
-      "statusHint": "planned",
+      "startDate": "2026-11-05",
+      "statusHint": null,
       "type": "summit"
     },
     {
-      "datePrecision": "month",
+      "datePrecision": "day",
       "destination": {
         "city": "Saint Petersburg",
         "coordinates": [
@@ -11066,10 +11146,10 @@
         "countryCode": "RUS",
         "region": "Europe"
       },
-      "endDate": "2026-12-31",
+      "endDate": "2026-12-21",
       "engagements": [],
       "eventName": null,
-      "id": "serdar-berdimuhamedow--2026-12-01--RUS",
+      "id": "serdar-berdimuhamedow--2026-12-21--RUS",
       "officialId": "serdar-berdimuhamedow",
       "purpose": "Serdar is attend the informal CIS summit.",
       "sources": [
@@ -11078,7 +11158,34 @@
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Serdar_Berdimuhamedow"
         }
       ],
-      "startDate": "2026-12-01",
+      "startDate": "2026-12-21",
+      "statusHint": "planned",
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Baku",
+        "coordinates": [
+          49.835183333,
+          40.366655555
+        ],
+        "countryCode": "AZE",
+        "region": "Asia"
+      },
+      "endDate": "2027-06-24",
+      "engagements": [],
+      "eventName": null,
+      "id": "serdar-berdimuhamedow--2027-06-23--AZE",
+      "officialId": "serdar-berdimuhamedow",
+      "purpose": "Serdar is scheduled to attend the 16th OIC summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Serdar_Berdimuhamedow"
+        }
+      ],
+      "startDate": "2027-06-23",
       "statusHint": "planned",
       "type": "summit"
     }

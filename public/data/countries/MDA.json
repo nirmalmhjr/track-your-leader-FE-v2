@@ -171,7 +171,7 @@
       "fullName": "Andrei Sangheli",
       "id": "andrei-sangheli",
       "party": "Communist Party of the Soviet Union",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Andrei_Sangheli.jpg?width=160",
+      "photoUrl": null,
       "positions": [
         {
           "categories": [
@@ -333,7 +333,7 @@
           "categories": [
             "head_of_government"
           ],
-          "endDate": "1999-02-05",
+          "endDate": "1999-02-01",
           "id": "ion-ciubuc-p1",
           "ministry": null,
           "portfolio": null,
@@ -1391,7 +1391,7 @@
           "url": "https://en.wikipedia.org/wiki/Sergey_Leontiev"
         }
       ],
-      "summary": "Sergey Fyodorovich Leontiev (Russian: Серге́й Федорович Леонтьев, born 9 February 1944) was the Vice President of Transnistria from December 2001 until December 2006. He studied at the faculty of mathematics and physics of the T. G. Shevchenko University in Tiraspol, Transnistria.",
+      "summary": "Sergey Fyodorovich Leontiev (Russian: Сергей Федорович Леонтьев, born 9 February 1944) was the Vice President of Transnistria from December 2001 until December 2006. He studied at the faculty of mathematics and physics of the T. G. Shevchenko University in Tiraspol, Transnistria.",
       "wikidataId": "Q12740665"
     },
     {
@@ -2018,6 +2018,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "RUS",
           "endDate": "2014-08-28",
           "id": "alexandru-caraman-p1",
           "ministry": null,
@@ -3338,7 +3339,7 @@
           "url": "https://en.wikipedia.org/wiki/Dan_Suruceanu"
         }
       ],
-      "summary": "Dan Suruceanu is a Moldovan manager. He serves as Minister of Culture of Moldova in the Tofan Cabinet.",
+      "summary": "Dan Suruceanu (born 30 June 1968) is a Moldovan manager. He serves as Minister of Culture of Moldova in the Tofan Cabinet.",
       "wikidataId": "Q140598542"
     },
     {
@@ -4130,7 +4131,7 @@
           "url": "https://www.wikidata.org/wiki/Q21094553"
         }
       ],
-      "summary": "Military officer, Soviet Union.",
+      "summary": "",
       "wikidataId": "Q21094553"
     },
     {
@@ -5880,7 +5881,7 @@
           "url": "https://en.wikipedia.org/wiki/Stanislav_Hazheyev"
         }
       ],
-      "summary": "Stanislav Galimovich Hazheyev (Russian: Станислав Галимович Хажеев) (born 28 December 1941) is the former Minister of Defence in Transnistria.",
+      "summary": "Stanislav Galimovich Hazheyev is a Transnistrian military officer who served as the Minister of Defence.",
       "wikidataId": "Q843964"
     },
     {
@@ -6004,7 +6005,7 @@
           "url": "https://www.wikidata.org/wiki/Q12742618"
         }
       ],
-      "summary": "Civil servant, Moldova.",
+      "summary": "",
       "wikidataId": "Q12742618"
     },
     {
@@ -6103,7 +6104,7 @@
           "url": "https://en.wikipedia.org/wiki/Valentina_%C8%9Aapi%C8%99"
         }
       ],
-      "summary": "Valentina Țapiș (born 31 July 1963) is a Moldovan politician who served as the Minister of Environment of Moldova from 2014 until 2015.",
+      "summary": "Valentina Țapiș (born 31 July 1963) is a Moldovan politician who served as the Minister of Environment of Moldova from 2014 until 2015. She is a graduate of Moldova State University, holding degrees in chemistry and law.",
       "wikidataId": "Q18549028"
     },
     {
@@ -6227,6 +6228,62 @@
       ],
       "summary": "Valeriu Lazăr (born 20 May 1968) is a Moldovan politician who served as deputy prime minister and minister of economy in the First Vlad Filat Cabinet, Second Filat Cabinet and in the Iurie Leancă Cabinet as well. On 2 July 2014 he resigned from the office of minister of economy.",
       "wikidataId": "Q7911407"
+    },
+    {
+      "aliases": [],
+      "countryCode": "MDA",
+      "fullName": "Valeriu Munteanu",
+      "id": "valeriu-munteanu",
+      "party": "European National Conservative Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Valeriu_Munteanu_portret.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2017-05-30",
+          "id": "valeriu-munteanu-p1",
+          "ministry": "Ministry of the Environment",
+          "portfolio": "environment",
+          "startDate": "2015-07-30",
+          "title": "Minister of the Environment"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2015-07-30",
+          "id": "valeriu-munteanu-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2009-11-03",
+          "title": "Member of the Parliament of Moldova"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "countryCode": "ROU",
+          "endDate": null,
+          "id": "valeriu-munteanu-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2024-12-21",
+          "title": "Member of the Chamber of Deputies of Romania"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q7911411"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Valeriu_Munteanu_(politician)"
+        }
+      ],
+      "summary": "Valeriu Munteanu (born 28 December 1980) is a Moldovan-Romanian politician, who served as Minister of Environment from 2015 to 2017, member of Parliament of Moldova from 2009 to 2015 and mayor of Floreni from 2007 to 2009. He also held the position of Deputy Chairman of the Liberal Party from 2010 to 2018.",
+      "wikidataId": "Q7911411"
     },
     {
       "aliases": [],
@@ -6359,7 +6416,7 @@
           "url": "https://en.wikipedia.org/wiki/Valeriy_Litskai"
         }
       ],
-      "summary": "Valeriy Anatolievich Litskai (Russian: Валерий Анатольевич Лицкай) (born 13 February 1949) was the foreign minister of Transnistria from 2000 until July 2008. He was born in Tver in Russia in 1949 and obtained Transnistrian citizenship after Transnistria declared independence.",
+      "summary": "Valeriy Anatolievich Litskai was the foreign minister of Transnistria from 2000 until July 2008. He was born in Tver in Russia in 1949 and obtained Transnistrian citizenship after Transnistria declared independence.",
       "wikidataId": "Q966466"
     },
     {
@@ -7019,6 +7076,42 @@
       "wikidataId": "Q85981586"
     },
     {
+      "aliases": [
+        "Vitalii Neagu",
+        "Vitaly Nyagu"
+      ],
+      "countryCode": "MDA",
+      "fullName": "Vitali Neagu",
+      "id": "vitaly-neagu",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9D%D1%8F%D0%B3%D1%83_%D0%92%D0%B8%D1%82%D0%B0%D0%BB%D0%B8%D0%B9_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B5%D0%B2%D0%B8%D1%87.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-01-27",
+          "id": "vitaly-neagu-p1",
+          "ministry": "Ministry of Internal Affairs of Transnistria",
+          "portfolio": "home_affairs",
+          "startDate": "2021-07-08",
+          "title": "Minister of Internal Affairs of Transnistria"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q108872339"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Vitali_Neagu"
+        }
+      ],
+      "summary": "Vitali Nicolaevici Neagu is a Transnistrian politician currently serving as the deputy prime minister of Transnistria since January 2026. He previously served as minister of internal affairs from 2021 to 2026.",
+      "wikidataId": "Q108872339"
+    },
+    {
       "aliases": [],
       "countryCode": "MDA",
       "fullName": "Vitalie Marinuța",
@@ -7131,37 +7224,6 @@
       ],
       "summary": "Vitaly Viktorovich Ignatiev is the Minister of Foreign Affairs of Transnistria, an unrecognized breakaway region of Moldova. Ignatiev is currently Transnistria's main negotiator for the solution of the Transnistria conflict.",
       "wikidataId": "Q21099092"
-    },
-    {
-      "aliases": [
-        "Vitaly Nyagu"
-      ],
-      "countryCode": "MDA",
-      "fullName": "Vitaly Neagu",
-      "id": "vitaly-neagu",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9D%D1%8F%D0%B3%D1%83_%D0%92%D0%B8%D1%82%D0%B0%D0%BB%D0%B8%D0%B9_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B5%D0%B2%D0%B8%D1%87.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "vitaly-neagu-p1",
-          "ministry": "Ministry of Internal Affairs of Transnistria",
-          "portfolio": "home_affairs",
-          "startDate": "2021-07-08",
-          "title": "Minister of Internal Affairs of Transnistria"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q108872339"
-        }
-      ],
-      "summary": "Transnistrian politician.",
-      "wikidataId": "Q108872339"
     },
     {
       "aliases": [],
@@ -8353,61 +8415,6 @@
     {
       "aliases": [],
       "countryCode": "MDA",
-      "fullName": "Valeriu Munteanu",
-      "id": "valeriu-munteanu",
-      "party": "European National Conservative Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Valeriu_Munteanu_portret.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "valeriu-munteanu-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2024-12-21",
-          "title": "Member of the Chamber of Deputies of Romania"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2017-05-30",
-          "id": "valeriu-munteanu-p2",
-          "ministry": "Ministry of the Environment",
-          "portfolio": "environment",
-          "startDate": "2015-07-30",
-          "title": "Minister of the Environment"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2015-07-30",
-          "id": "valeriu-munteanu-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2009-11-03",
-          "title": "Member of the Parliament of Moldova"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q7911411"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Valeriu_Munteanu_(politician)"
-        }
-      ],
-      "summary": "Valeriu Munteanu (born 28 December 1980) is a Moldovan-Romanian politician, who served as Minister of Environment from 2015 to 2017, member of Parliament of Moldova from 2009 to 2015 and mayor of Floreni from 2007 to 2009. He also held the position of Deputy Chairman of the Liberal Party from 2010 to 2018.",
-      "wikidataId": "Q7911411"
-    },
-    {
-      "aliases": [],
-      "countryCode": "MDA",
       "fullName": "Valeriu Muravschi",
       "id": "valeriu-muravschi",
       "party": null,
@@ -8770,7 +8777,7 @@
           "id": "zinaida-greceanii-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2025-10-16",
+          "startDate": "2009-07-29",
           "title": "Member of the Parliament of Moldova"
         },
         {
@@ -8781,7 +8788,7 @@
           "id": "zinaida-greceanii-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2009-07-29",
+          "startDate": "2025-10-16",
           "title": "Member of the Parliament of Moldova"
         },
         {
@@ -9023,6 +9030,33 @@
         }
       ],
       "startDate": "2024-05-01",
+      "statusHint": null,
+      "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "month",
+      "destination": {
+        "city": "Geneva",
+        "coordinates": [
+          6.15,
+          46.2
+        ],
+        "countryCode": "CHE",
+        "region": "Europe"
+      },
+      "endDate": "2025-05-31",
+      "engagements": [],
+      "eventName": "World Health Assembly",
+      "id": "ala-nemerenco--2025-05-01--CHE",
+      "officialId": "ala-nemerenco",
+      "purpose": "Led or joined their country's delegation to the World Health Assembly (WHA78)",
+      "sources": [
+        {
+          "label": "World Health Organization",
+          "url": "https://apps.who.int/gb/ebwha/pdf_files/WHA78/A78_DIV1REV1-en.pdf"
+        }
+      ],
+      "startDate": "2025-05-01",
       "statusHint": null,
       "type": "multilateral_meeting"
     },
@@ -11870,22 +11904,22 @@
       },
       "endDate": "2017-11-04",
       "engagements": [
-        "Met with: Pope Francis",
-        "They also addressed family values, and regional and global peace and security."
+        "They also addressed family values, and regional and global peace and security.",
+        "Met with: Pope Francis"
       ],
       "eventName": null,
       "id": "igor-dodon--2017-11-04--VAT",
       "officialId": "igor-dodon",
-      "purpose": "State Visit.",
+      "purpose": "Pope Francis met with Moldovan President Igor Dodon to discuss strong bilateral ties and the Church’s positive role in Moldova, especially…",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Igor_Dodon"
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_Holy_See_under_Pope_Francis"
         }
       ],
       "startDate": "2017-11-04",
       "statusHint": null,
-      "type": "state_visit"
+      "type": "bilateral_meeting"
     },
     {
       "datePrecision": "day",
@@ -17083,7 +17117,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_Maia_Sandu"
+          "url": "https://no.wikipedia.org/wiki/Liste_over_statsbes%C3%B8k_under_Harald_V"
         }
       ],
       "startDate": "2024-05-06",
@@ -17625,8 +17659,8 @@
       "destination": {
         "city": "Odesa",
         "coordinates": [
-          30.73262,
-          46.47747
+          30.7325,
+          46.484166666
         ],
         "countryCode": "UKR",
         "region": "Europe"
@@ -18667,48 +18701,21 @@
         "countryCode": "HUN",
         "region": "Europe"
       },
-      "endDate": "2026-10-23",
+      "endDate": "2026-10-24",
       "engagements": [],
       "eventName": null,
-      "id": "maia-sandu--2026-10-22--HUN",
+      "id": "maia-sandu--2026-10-23--HUN",
       "officialId": "maia-sandu",
-      "purpose": "Sandu is with Prime Minister Vasile Tofan scheduled to the 70th Anniversary Commemoration Ceremony Hungarian Revolution of 1956.",
+      "purpose": "Met with: András Baka – President of Hungary Péter Magyar – Prime Minister of Hungary",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_Maia_Sandu"
         }
       ],
-      "startDate": "2026-10-22",
-      "statusHint": "planned",
-      "type": "other"
-    },
-    {
-      "datePrecision": "month",
-      "destination": {
-        "city": "Antalya",
-        "coordinates": [
-          30.69556,
-          36.90812
-        ],
-        "countryCode": "TUR",
-        "region": "Asia"
-      },
-      "endDate": "2026-11-30",
-      "engagements": [],
-      "eventName": null,
-      "id": "maia-sandu--2026-11-01--TUR",
-      "officialId": "maia-sandu",
-      "purpose": "Sandu is scheduled to attend the 2026 United Nations Climate Change Conference.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_Maia_Sandu"
-        }
-      ],
-      "startDate": "2026-11-01",
-      "statusHint": "planned",
-      "type": "conference"
+      "startDate": "2026-10-23",
+      "statusHint": null,
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
@@ -18722,11 +18729,13 @@
         "region": "Europe"
       },
       "endDate": "2026-11-12",
-      "engagements": [],
+      "engagements": [
+        "Met with: Ilham Aliyev – President of Azerbaijan"
+      ],
       "eventName": null,
       "id": "maia-sandu--2026-11-12--IRL",
       "officialId": "maia-sandu",
-      "purpose": "Sandu is plan to attend the 9th European Political Community Summit.",
+      "purpose": "Attended the 9th European Political Community Summit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -18734,34 +18743,7 @@
         }
       ],
       "startDate": "2026-11-12",
-      "statusHint": "planned",
-      "type": "summit"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
-        "city": "Phnom Penh",
-        "coordinates": [
-          104.921027777,
-          11.569583333
-        ],
-        "countryCode": "KHM",
-        "region": "Asia"
-      },
-      "endDate": "2026-11-16",
-      "engagements": [],
-      "eventName": null,
-      "id": "maia-sandu--2026-11-15--KHM",
-      "officialId": "maia-sandu",
-      "purpose": "Sandu is scheduled to attend the 20th Organisation internationale de la Francophonie summit.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_Maia_Sandu"
-        }
-      ],
-      "startDate": "2026-11-15",
-      "statusHint": "planned",
+      "statusHint": null,
       "type": "summit"
     },
     {
@@ -21573,6 +21555,33 @@
       "type": "other"
     },
     {
+      "datePrecision": "month",
+      "destination": {
+        "city": "Geneva",
+        "coordinates": [
+          6.15,
+          46.2
+        ],
+        "countryCode": "CHE",
+        "region": "Europe"
+      },
+      "endDate": "2019-05-31",
+      "engagements": [],
+      "eventName": "World Health Assembly",
+      "id": "silvia-radu--2019-05-01--CHE",
+      "officialId": "silvia-radu",
+      "purpose": "Led or joined their country's delegation to the World Health Assembly (WHA72)",
+      "sources": [
+        {
+          "label": "World Health Organization",
+          "url": "https://apps.who.int/gb/ebwha/pdf_files/WHA72/A72_DIV1REV1-en.pdf"
+        }
+      ],
+      "startDate": "2019-05-01",
+      "statusHint": null,
+      "type": "multilateral_meeting"
+    },
+    {
       "datePrecision": "day",
       "destination": {
         "city": "Bucharest",
@@ -23342,7 +23351,7 @@
       "eventName": null,
       "id": "vasile-tofan--2026-10-04--BEL",
       "officialId": "vasile-tofan",
-      "purpose": "Visit to Belgium",
+      "purpose": "Met with: Kaja Kallas – Vice-President of the European Commission; High Representative of the Union for Foreign Affairs and Security Policy…",
       "sources": [
         {
           "label": "Wikipedia",
@@ -23350,6 +23359,33 @@
         }
       ],
       "startDate": "2026-10-04",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Kyiv",
+        "coordinates": [
+          30.523611111,
+          50.45
+        ],
+        "countryCode": "UKR",
+        "region": "Europe"
+      },
+      "endDate": "2026-10-26",
+      "engagements": [],
+      "eventName": null,
+      "id": "vasile-tofan--2026-10-26--UKR",
+      "officialId": "vasile-tofan",
+      "purpose": "Met with: Volodymyr Zelenskyy – President of Ukraine Serhii Koretskyi – Prime Minister of Ukraine Ruslan Stefanchuk – Chairman of the Verkh…",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Vasile_Tofan"
+        }
+      ],
+      "startDate": "2026-10-26",
       "statusHint": null,
       "type": "diplomatic_visit"
     },

@@ -314,7 +314,7 @@
           "url": "https://en.wikipedia.org/wiki/Joseph_Boakai"
         }
       ],
-      "summary": "Joseph Nyuma Boakai, Sr. (born 30 November 1944) is a Liberian politician who has served as the 26th president of Liberia since 2024.",
+      "summary": "Joseph Nyuma Boakai Sr. (born 30 November 1944) is a Liberian politician who has served as the 26th president of Liberia since 2024.",
       "wikidataId": "Q2630483"
     },
     {
@@ -540,7 +540,7 @@
           "url": "https://en.wikipedia.org/wiki/William_Tubman"
         }
       ],
-      "summary": "William Vacanarat Shadrach Tubman (29 November 1895 – 23 July 1971) was a Liberian politician. He was the 19th president of Liberia and the longest-serving president in the country's history, serving from his election in 1944 until his death in 1971.",
+      "summary": "William Vacanarat Shadrach Tubman (29 November 1895 – 23 July 1971) was a Liberian politician who was the 19th president of Liberia, the longest-serving president in the country's history, in office from 1944 until his death in 1971. Tubman is regarded as the \"father of modern Liberia\" in that during his presidency sufficient foreign investment was attracted to modernize the country's economy and infrastructure.",
       "wikidataId": "Q301707"
     },
     {
@@ -651,18 +651,6 @@
           "portfolio": "foreign_affairs",
           "startDate": null,
           "title": "Minister of Foreign Affairs",
-          "undated": true
-        },
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": null,
-          "id": "clarence-lorenzo-simpson-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Permanent Representative of Liberia to the United Nations",
           "undated": true
         }
       ],
@@ -1155,7 +1143,7 @@
           "url": "https://en.wikipedia.org/wiki/Augustus_Caine"
         }
       ],
-      "summary": "Augustus F. Caine was a Liberian academic and bureaucrat during the 1960s and early 1970s. After earning a doctorate in anthropology and sociology from Michigan State University in the United States, Caine became a Cabinet minister in 1965.",
+      "summary": "Augustus F. Caine was a Liberian academic and bureaucrat during the 1960s and early 1970s.",
       "wikidataId": "Q4821392"
     },
     {
@@ -1856,7 +1844,7 @@
       "fullName": "Gabriel Lafayette Dennis",
       "id": "gabriel-lafayette-dennis",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gabriel_Lafayette_Dennis.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -2223,7 +2211,7 @@
       "fullName": "Jarso Maley Jallah",
       "id": "jarso-maley-jallah",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dr_Jarso_Maley_Jallah.jpg?width=160",
+      "photoUrl": null,
       "positions": [
         {
           "categories": [
@@ -2241,13 +2229,9 @@
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/liberia/"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Jarso_Maley_Jallah"
         }
       ],
-      "summary": "Dr. Jarso Maley Jallah is a Liberian educator and academic administrator who has served as Minister of Education of Liberia since February 2024.",
+      "summary": "Liberian politician, Minister of Education.",
       "wikidataId": "Q137025861"
     },
     {
@@ -2578,7 +2562,7 @@
       "fullName": "Louise M. Kpoto",
       "id": "louise-m-kpoto",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dr_Louise_M._Kpoto.jpg?width=160",
+      "photoUrl": null,
       "positions": [
         {
           "categories": [
@@ -2596,13 +2580,9 @@
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/liberia/"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Louise_M._Kpoto"
         }
       ],
-      "summary": "Louise Mapleh Kpoto is a Liberian physician who has served as Minister of Health and Social Welfare of Liberia since February 2024. She is an obstetrician-gynecologist by training and has held leadership roles within the World Health Organization's Regional Committee for Africa.",
+      "summary": "",
       "wikidataId": "Q141579395"
     },
     {
@@ -2654,17 +2634,6 @@
           "portfolio": "foreign_affairs",
           "startDate": "2016-01-06",
           "title": "Minister of Foreign Affairs"
-        },
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": "2016-01-01",
-          "id": "marjon-kamara-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2009-10-08",
-          "title": "Permanent Representative of Liberia to the United Nations"
         }
       ],
       "sources": [
@@ -3866,17 +3835,6 @@
           "id": "lewis-brown-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2016-06-30",
-          "title": "Permanent Representative of Liberia to the United Nations"
-        },
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": null,
-          "id": "lewis-brown-p2",
-          "ministry": null,
-          "portfolio": null,
           "startDate": "2026-10-05",
           "title": "Permanent Representative to the UN, New York"
         },
@@ -3885,7 +3843,7 @@
             "minister"
           ],
           "endDate": "2003-10-14",
-          "id": "lewis-brown-p3",
+          "id": "lewis-brown-p2",
           "ministry": "Ministry of Foreign Affairs",
           "portfolio": "foreign_affairs",
           "startDate": "2003-01-01",
@@ -8682,8 +8640,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -9176,8 +9134,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -17563,7 +17521,7 @@
       },
       "endDate": "2026-09-14",
       "engagements": [
-        "He then returned to Washington to give the keynote speech at the Liberia Annual Diaspora Conference, held on 25–27 September in Alexandria, Virginia."
+        "He then returned to Washington to give the keynote speech at the Liberia Annual Diaspora Conference, which was held on 25–27 September in Alexandria, Virginia."
       ],
       "eventName": null,
       "id": "joseph-boakai--2026-09-14--USA",
@@ -17605,6 +17563,35 @@
       "startDate": "2026-09-24",
       "statusHint": null,
       "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Bo",
+        "coordinates": [
+          -11.74,
+          7.956388888
+        ],
+        "countryCode": "SLE",
+        "region": "Africa"
+      },
+      "endDate": "2026-10-18",
+      "engagements": [
+        "During this visit, Sierra Leonean Trade Minister Alpha Ibrahim Sesay attended on behalf of President Julius Maada Bio."
+      ],
+      "eventName": null,
+      "id": "joseph-boakai--2026-10-18--SLE",
+      "officialId": "joseph-boakai",
+      "purpose": "Private visit to attend the 5th anniversary thanksgiving service of the Omega Fire Baptist Church in Bo, where he was guest of honour.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Joseph_Boakai"
+        }
+      ],
+      "startDate": "2026-10-18",
+      "statusHint": null,
+      "type": "other"
     },
     {
       "datePrecision": "month",

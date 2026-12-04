@@ -385,7 +385,7 @@
           "url": "https://en.wikipedia.org/wiki/Mohamed_Naguib"
         }
       ],
-      "summary": "Major General Mohamed Bey Naguib Youssef Qutb El-Qashlan, known simply as Mohamed Naguib (Arabic: محمد نجيب), was an Egyptian military officer and revolutionary who, along with Gamal Abdel Nasser, was one of the two principal leaders of the Free Officers movement of 1952 that toppled the monarchy of Egypt and the Sudan, leading to the establishment of the Republic of Egypt. A distinguished and decorated general who was wounded in action in the 1948 Arab–Israeli War, he became the leader of the Free Officers Movement of nationalist army officers opposed to the continued presence of British troops in Egypt and Sudan, and the corruption and incompetence of the monarchy under King Farouk.",
+      "summary": "Mohamed Naguib Youssef Qutb El-Qashlan, known simply as Mohamed Naguib (Arabic: محمد نجيب), was an Egyptian military officer and revolutionary who was the principal leader of the Free Officers movement of 1952 that toppled the monarchy of Egypt and the Sudan, leading to the establishment of the Republic of Egypt. He was the first President of Egypt.",
       "wikidataId": "Q104392"
     },
     {
@@ -487,6 +487,7 @@
           "categories": [
             "head_of_government"
           ],
+          "countryCode": "SYR",
           "endDate": "1961-08-16",
           "id": "abdel-hamid-al-sarraj-p1",
           "ministry": null,
@@ -1586,6 +1587,7 @@
           "categories": [
             "head_of_government"
           ],
+          "countryCode": "SYR",
           "endDate": "1960-09-20",
           "id": "nur-al-din-kahala-p1",
           "ministry": null,
@@ -4762,7 +4764,7 @@
           "url": "https://en.wikipedia.org/wiki/Amr_Talaat"
         }
       ],
-      "summary": "Amr Ahmed Samih Talaat (born March 10, 1961) is an Egyptian engineer, academic, and government official serving as the Minister of Communications and Information Technology of Egypt since June 14, 2018. Before his appointment as minister, he had a long career in the private sector, including a tenure at IBM Masr where he served as Country general manager.",
+      "summary": "Amr Ahmed Samih Talaat (born March 10, 1961) is an Egyptian engineer, academic, and government official who served as the Minister of Communications and Information Technology of Egypt from June 14, 2018 to February 11, 2026. Before his appointment as minister, he had a long career in the private sector, including a tenure at IBM Masr where he served as Country general manager.",
       "wikidataId": "Q55096335"
     },
     {
@@ -5482,7 +5484,7 @@
           "url": "https://en.wikipedia.org/wiki/Fouad_Serageddin"
         }
       ],
-      "summary": "Fouad Pasha Serageddin (2 November 1910 – 9 August 2000) was an Egyptian liberal politician and leader of the Egyptian Wafd Party, as well as Secretary of the original Wafd Party from June 1948 until the parties dissolution in January 1953. He was the grandfather of the Egyptian writer Samia Serageldin.",
+      "summary": "Fouad Serageddin Pasha (2 November 1910 – 9 August 2000) was an Egyptian liberal politician and leader of the Egyptian Wafd Party, as well as Secretary of the original Wafd Party from June 1948 until the parties dissolution in January 1953.",
       "wikidataId": "Q4165850"
     },
     {
@@ -9122,9 +9124,7 @@
       "wikidataId": "Q101096311"
     },
     {
-      "aliases": [
-        "محمد حسنين هيكل"
-      ],
+      "aliases": [],
       "countryCode": "EGY",
       "fullName": "Mohamed Hassanein Heikal",
       "id": "mohamed-hassanein-heikal",
@@ -9189,7 +9189,7 @@
           "url": "https://en.wikipedia.org/wiki/Muhammad_Hussein_Tantawy"
         }
       ],
-      "summary": "Muhammad Hussein Tantawi Soliman was an Egyptian field marshal and politician. He was the commander-in-chief of the Egyptian Armed Forces and, as chairman of the Supreme Council of the Armed Forces, was the de facto head of state from the ousting of President Hosni Mubarak on 11 February 2011 until the inauguration of Mohamed Morsi as president of Egypt on 30 June 2012.",
+      "summary": "Muhammad Hussein Tantawi Soliman (31 October 1935 – 21 September 2021) was an Egyptian military officer and politician. He was the commander-in-chief of the Egyptian Armed Forces and, as chairman of the Supreme Council of the Armed Forces, was the de facto head of state from the ousting of President Hosni Mubarak on 11 February 2011 until the inauguration of Mohamed Morsi as president of Egypt on 30 June 2012.",
       "wikidataId": "Q45917"
     },
     {
@@ -11434,7 +11434,7 @@
           "url": "https://en.wikipedia.org/wiki/Nevine_El_Kelany"
         }
       ],
-      "summary": "Nevine Youssef El Kelany (born 26 June 1964) is an Egyptian academic and current minister of Culture. She served as a dean of the Higher Institute of Art Criticism at the Academy of Arts.",
+      "summary": "Nevine Youssef El Kelany (Arabic: نيفين الكيلاني) (born 26 June 1964) is an Egyptian academic, art critic, and politician. She served as the Minister of Culture in the Cabinet of Egypt from August 2022 to July 2024.",
       "wikidataId": "Q113531244"
     },
     {
@@ -11519,33 +11519,53 @@
       "wikidataId": "Q85201850"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Osama Al-Azhari,",
+        "Usama al-Azhari",
+        "Usama al-Sayyid Al-Azhari",
+        "Usama el-Azhari"
+      ],
       "countryCode": "EGY",
-      "fullName": "Osama Al-Azhari,",
-      "id": "osama-al-azhari",
+      "fullName": "Osama al-Azhari",
+      "id": "usama-al-sayyid-al-azhari",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1_%D8%A3%D8%B3%D8%A7%D9%85%D8%A9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1%D9%8A.jpg?width=160",
       "positions": [
         {
           "categories": [
             "minister"
           ],
           "endDate": null,
-          "id": "osama-al-azhari-p1",
+          "id": "usama-al-sayyid-al-azhari-p1",
           "ministry": "Ministry of Religious Affairs",
           "portfolio": null,
-          "startDate": null,
+          "startDate": "2024-07-01",
           "title": "Minister of Religious Affairs"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "usama-al-sayyid-al-azhari-p2",
+          "ministry": "Ministry of Religious Endowment",
+          "portfolio": null,
+          "startDate": "2024-07-01",
+          "title": "Minister of Religious Endowment"
         }
       ],
       "sources": [
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/egypt/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Osama_al-Azhari"
         }
       ],
-      "summary": "",
-      "wikidataId": null
+      "summary": "Osama al-Sayyid al-Azhari (born 16 July 1976) is an Egyptian Islamic scholar, academic and politician who has served as Egypt's Minister of Religious Endowment since July 2024. He previously served as a religious adviser to President Abdel Fattah el-Sisi and held teaching positions at Al-Azhar University and Al-Azhar Mosque.",
+      "wikidataId": "Q12179551"
     },
     {
       "aliases": [],
@@ -12487,7 +12507,7 @@
           "url": "https://en.wikipedia.org/wiki/Taha_Hussein"
         }
       ],
-      "summary": "Taha Hussein (Arabic: طه حسين, romanized: Ṭāhā Ḥusayn, Egyptian Arabic: [ˈtˤɑːhɑ ħ(e)ˈseːn]; November 15, 1889 – October 28, 1973) was among the most influential 20th-century Egyptian writers and intellectuals, and a leading figure of the Arab Renaissance and the modernist movement in the Arab world. His sobriquet was \"The Dean of Arabic Literature\" (Arabic: عميد الأدب العربي, romanized: ʿAmīd al-Adab al-ʿArabī).",
+      "summary": "Taha Hussein (Arabic: طه حسين, romanized: Ṭāhā Ḥusayn, Egyptian Arabic: [ˈtˤɑːhɑ ħ(e)ˈseːn]; November 14, 1889 – October 28, 1973) was among the most influential 20th-century Egyptian writers and intellectuals, and a leading figure of the Arab Renaissance and the modernist movement in the Arab world. His sobriquet was \"The Dean of Arabic Literature\" (Arabic: عميد الأدب العربي, romanized: ʿAmīd al-Adab al-ʿArabī).",
       "wikidataId": "Q328765"
     },
     {
@@ -12769,40 +12789,6 @@
       ],
       "summary": "Tharwat Okasha was an Egyptian writer, translator and influential Minister of Culture during the Nasserite era, and is known as the \"founder of Egypt's cultural institutions.\"",
       "wikidataId": "Q12203774"
-    },
-    {
-      "aliases": [],
-      "countryCode": "EGY",
-      "fullName": "Usama al-Sayyid Al-Azhari",
-      "id": "usama-al-sayyid-al-azhari",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sheikh_Usama_al_Azhari.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "usama-al-sayyid-al-azhari-p1",
-          "ministry": "Ministry of Religious Endowment",
-          "portfolio": null,
-          "startDate": null,
-          "title": "Minister of Religious Endowment",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q12179551"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Osama_al-Azhari"
-        }
-      ],
-      "summary": "Osama al-Azhari is an Egyptian preacher, lecturer who has served as the Minister of Religious Endowment of Egypt since 2024.",
-      "wikidataId": "Q12179551"
     },
     {
       "aliases": [],
@@ -13135,8 +13121,7 @@
     },
     {
       "aliases": [
-        "Abd al-Rahman al-Rafai",
-        "عبد الرحمن بن عبد اللطيف الرافعي"
+        "Abd al-Rahman al-Rafai"
       ],
       "countryCode": "EGY",
       "fullName": "ʿAbd al-Rahman al-Rafiʿi",
@@ -13476,6 +13461,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "IRQ",
           "endDate": "1951-08-01",
           "id": "q134302679-p1",
           "ministry": "Ministry of Knowledges",
@@ -14393,7 +14379,7 @@
           "id": "mohamed-salah-eddin-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2022-08-13",
+          "startDate": "2022-08-14",
           "title": "Minister of State for Military Production"
         },
         {
@@ -14404,7 +14390,7 @@
           "id": "mohamed-salah-eddin-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2022-08-14",
+          "startDate": "2022-08-13",
           "title": "Minister of State for Military Production"
         }
       ],
@@ -15533,8 +15519,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -15591,8 +15577,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -15655,8 +15641,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -15819,8 +15805,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -16305,8 +16291,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -16680,7 +16666,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_India"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Abdel_Fattah_el-Sisi"
         },
         {
           "label": "COLT dataset",
@@ -17062,8 +17048,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -17182,8 +17168,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -18524,8 +18510,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -19690,8 +19676,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -19846,8 +19832,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -20073,8 +20059,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -20344,8 +20330,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -20412,8 +20398,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -20687,8 +20673,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -21086,8 +21072,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -22117,86 +22103,145 @@
       "type": "diplomatic_visit"
     },
     {
-      "datePrecision": "month",
+      "datePrecision": "day",
       "destination": {
         "city": "Seoul",
         "coordinates": [
-          126.978,
-          37.5665
+          126.99,
+          37.56
         ],
         "countryCode": "KOR",
-        "precision": "country",
         "region": "Asia"
       },
-      "endDate": "2026-10-31",
+      "endDate": "2026-10-09",
       "engagements": [],
       "eventName": null,
-      "id": "abdel-fattah-el-sisi--2026-10-01--KOR",
+      "id": "abdel-fattah-el-sisi--2026-10-06--KOR",
       "officialId": "abdel-fattah-el-sisi",
-      "purpose": "El Sisi is scheduled to make a state visit",
+      "purpose": "Met with President Lee Jae Myung during the state visit.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Abdel_Fattah_el-Sisi"
         }
       ],
-      "startDate": "2026-10-01",
-      "statusHint": "planned",
+      "startDate": "2026-10-06",
+      "statusHint": null,
       "type": "state_visit"
-    },
-    {
-      "datePrecision": "month",
-      "destination": {
-        "city": "Antalya",
-        "coordinates": [
-          30.69556,
-          36.90812
-        ],
-        "countryCode": "TUR",
-        "region": "Asia"
-      },
-      "endDate": "2026-11-30",
-      "engagements": [],
-      "eventName": null,
-      "id": "abdel-fattah-el-sisi--2026-11-01--TUR",
-      "officialId": "abdel-fattah-el-sisi",
-      "purpose": "El Sisi is scheduled to attend the 2026 United Nations Climate Change Conference.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Abdel_Fattah_el-Sisi"
-        }
-      ],
-      "startDate": "2026-11-01",
-      "statusHint": "planned",
-      "type": "conference"
     },
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Shenzhen",
+        "city": "Kuala Lumpur",
         "coordinates": [
-          114.054444444,
-          22.546666666
+          101.695277777,
+          3.147777777
         ],
-        "countryCode": "CHN",
+        "countryCode": "MYS",
         "region": "Asia"
       },
-      "endDate": "2026-11-19",
+      "endDate": "2026-10-10",
       "engagements": [],
       "eventName": null,
-      "id": "abdel-fattah-el-sisi--2026-11-18--CHN",
+      "id": "abdel-fattah-el-sisi--2026-10-09--MYS",
       "officialId": "abdel-fattah-el-sisi",
-      "purpose": "El Sisi is expected to attend the APEC China 2026.",
+      "purpose": "Met with King Ibrahim Ismail and Prime minister Anwar Ibrahim during the state visit.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Abdel_Fattah_el-Sisi"
         }
       ],
-      "startDate": "2026-11-18",
-      "statusHint": "planned",
+      "startDate": "2026-10-09",
+      "statusHint": null,
+      "type": "state_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Jakarta",
+        "coordinates": [
+          106.826944444,
+          -6.175277777
+        ],
+        "countryCode": "IDN",
+        "region": "Asia"
+      },
+      "endDate": "2026-10-12",
+      "engagements": [],
+      "eventName": null,
+      "id": "abdel-fattah-el-sisi--2026-10-10--IDN",
+      "officialId": "abdel-fattah-el-sisi",
+      "purpose": "Met with President Prabowo Subianto during an official visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Abdel_Fattah_el-Sisi"
+        }
+      ],
+      "startDate": "2026-10-10",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Moscow",
+        "coordinates": [
+          37.6175,
+          55.750555555
+        ],
+        "countryCode": "RUS",
+        "region": "Europe"
+      },
+      "endDate": "2026-10-28",
+      "engagements": [
+        "Held talks with President Vladimir Putin at the Kremlin on the sidelines."
+      ],
+      "eventName": null,
+      "id": "abdel-fattah-el-sisi--2026-10-28--RUS",
+      "officialId": "abdel-fattah-el-sisi",
+      "purpose": "Conversation with President of Egypt Abdel Fattah el-Sisi",
+      "sources": [
+        {
+          "label": "Kremlin (CC BY 4.0)",
+          "url": "http://en.kremlin.ru/events/president/news/81110"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Abdel_Fattah_el-Sisi"
+        }
+      ],
+      "startDate": "2026-10-28",
+      "statusHint": null,
       "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Budapest",
+        "coordinates": [
+          19.040833333,
+          47.498333333
+        ],
+        "countryCode": "HUN",
+        "region": "Europe"
+      },
+      "endDate": "2026-10-30",
+      "engagements": [],
+      "eventName": null,
+      "id": "abdel-fattah-el-sisi--2026-10-29--HUN",
+      "officialId": "abdel-fattah-el-sisi",
+      "purpose": "Met with Prime minister Péter Magyar.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Abdel_Fattah_el-Sisi"
+        }
+      ],
+      "startDate": "2026-10-29",
+      "statusHint": null,
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
@@ -22288,8 +22333,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -23183,8 +23228,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -23763,12 +23808,13 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "West Jerusalem",
+        "city": "Jerusalem",
         "coordinates": [
-          35.2194,
-          31.7819
+          35.234156,
+          31.776679
         ],
         "countryCode": "ISR",
+        "precision": "country",
         "region": "Asia"
       },
       "endDate": "1977-11-21",
@@ -26244,8 +26290,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -26338,8 +26384,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -26368,8 +26414,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -26544,8 +26590,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -27057,8 +27103,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -27087,8 +27133,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -27900,8 +27946,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -27930,8 +27976,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -28020,8 +28066,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -28330,8 +28376,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -28451,8 +28497,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -28759,8 +28805,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -28995,8 +29041,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -29944,8 +29990,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -30249,8 +30295,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -30669,8 +30715,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -30699,8 +30745,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -30845,8 +30891,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -31748,8 +31794,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -32140,8 +32186,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -32228,8 +32274,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -32749,8 +32795,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -33017,8 +33063,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -33510,8 +33556,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -33868,8 +33914,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -34050,8 +34096,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -35236,8 +35282,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -35264,8 +35310,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -35532,8 +35578,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -35953,8 +35999,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -35983,8 +36029,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -36043,8 +36089,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -36373,8 +36419,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -36433,8 +36479,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -36787,8 +36833,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -37003,8 +37049,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -37367,8 +37413,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -37428,8 +37474,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -37606,8 +37652,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -38095,8 +38141,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -38579,8 +38625,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -39018,8 +39064,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",

@@ -255,7 +255,7 @@
           "id": "andrej-babis-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2021-10-09",
+          "startDate": "2025-10-04",
           "title": "Member of the chamber of deputies of the parliament of the Czech Republic"
         },
         {
@@ -266,7 +266,7 @@
           "id": "andrej-babis-p3",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2025-10-04",
+          "startDate": "2021-10-09",
           "title": "Member of the chamber of deputies of the parliament of the Czech Republic"
         },
         {
@@ -520,7 +520,7 @@
       "fullName": "Alena Schillerová",
       "id": "alena-schillerova",
       "party": "ANO 2011",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alena_Schillerov%C3%A1_2026_portrait_crop_2.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alena_Schillerov%C3%A1_2026_portrait_crop_3.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -1453,25 +1453,25 @@
         },
         {
           "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "petr-macinka-p4",
-          "ministry": "Ministry of the Environment",
-          "portfolio": "environment",
-          "startDate": "2025-12-15",
-          "title": "Minister of the Environment"
-        },
-        {
-          "categories": [
             "legislator"
           ],
           "endDate": null,
-          "id": "petr-macinka-p5",
+          "id": "petr-macinka-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2025-10-04",
           "title": "Member of the chamber of deputies of the parliament of the Czech Republic"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-02-23",
+          "id": "petr-macinka-p5",
+          "ministry": "Ministry of the Environment",
+          "portfolio": "environment",
+          "startDate": "2025-12-15",
+          "title": "Minister of the Environment"
         }
       ],
       "sources": [
@@ -1584,7 +1584,7 @@
           "id": "vit-rakusan-p3",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2021-10-09",
+          "startDate": "2025-10-04",
           "title": "Member of the chamber of deputies of the parliament of the Czech Republic"
         },
         {
@@ -1595,7 +1595,7 @@
           "id": "vit-rakusan-p4",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2025-10-04",
+          "startDate": "2021-10-09",
           "title": "Member of the chamber of deputies of the parliament of the Czech Republic"
         },
         {
@@ -1664,7 +1664,7 @@
       "fullName": "Vlastimil Válek",
       "id": "vlastimil-valek",
       "party": "TOP 09",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vlastimil-V%C3%A1lek2019b.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vlastimil_V%C3%A1lek_2024_portrait_crop.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -1685,7 +1685,7 @@
           "id": "vlastimil-valek-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2025-10-04",
+          "startDate": "2021-10-09",
           "title": "Member of the chamber of deputies of the parliament of the Czech Republic"
         },
         {
@@ -1696,7 +1696,7 @@
           "id": "vlastimil-valek-p3",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2021-10-09",
+          "startDate": "2025-10-04",
           "title": "Member of the chamber of deputies of the parliament of the Czech Republic"
         },
         {
@@ -1876,7 +1876,7 @@
           "id": "ales-juchelka-p3",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2025-10-04",
+          "startDate": "2021-10-09",
           "title": "Member of the chamber of deputies of the parliament of the Czech Republic"
         },
         {
@@ -1887,7 +1887,7 @@
           "id": "ales-juchelka-p4",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2021-10-09",
+          "startDate": "2025-10-04",
           "title": "Member of the chamber of deputies of the parliament of the Czech Republic"
         },
         {
@@ -2716,7 +2716,7 @@
       "fullName": "Igor Červený",
       "id": "igor-cerveny",
       "party": "Motoristé sobě",
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Igor_%C4%8Cerven%C3%BD_(V%C3%ADtkov%2C_28._%C5%99%C3%ADjna_2026).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -3521,17 +3521,6 @@
           "portfolio": "foreign_affairs",
           "startDate": "1997-11-08",
           "title": "Minister of Foreign Affairs"
-        },
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": "1997-01-01",
-          "id": "jaroslav-sedivy-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1995-01-01",
-          "title": "Ambassador of the Czech Republic"
         }
       ],
       "sources": [
@@ -5064,6 +5053,17 @@
           "portfolio": null,
           "startDate": "1990-11-24",
           "title": "Member of a Czech municipal council"
+        },
+        {
+          "categories": [
+            "local_leader"
+          ],
+          "endDate": "1998-09-01",
+          "id": "martin-dvorak-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1990-01-01",
+          "title": "Mayor in the Czech Republic"
         }
       ],
       "sources": [
@@ -6107,39 +6107,6 @@
       ],
       "summary": "Czech minister of transport of the CR.",
       "wikidataId": "Q3372936"
-    },
-    {
-      "aliases": [],
-      "countryCode": "CZE",
-      "fullName": "Pavel Klener",
-      "id": "pavel-klener",
-      "party": "Civic Forum",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Klener_Pavel.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1990-06-29",
-          "id": "pavel-klener-p1",
-          "ministry": "Ministry of Health of the Czech Republic",
-          "portfolio": "health",
-          "startDate": "1989-12-05",
-          "title": "Minister of Health of the Czech Republic"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q12044116"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Pavel_Klener"
-        }
-      ],
-      "summary": "Pavel Klener (9 April 1937 – 20 September 2024) was a Czech oncologist and politician. A member of the Civic Forum and later the Civic Democratic Alliance, he served as Minister of Health and Social Affairs from 1989 to 1990 and was a member of the Czech National Council from 1990 to 1992.",
-      "wikidataId": "Q12044116"
     },
     {
       "aliases": [
@@ -7405,7 +7372,7 @@
       "fullName": "Vladimír Tošovský",
       "id": "vladimir-tosovsky",
       "party": "Czechoslovak Social Democratic Workers’ Party",
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Prime_Minister_of_the_Czech_Republic_Jan_Fischer.JPG?width=160",
       "positions": [
         {
           "categories": [
@@ -7552,25 +7519,25 @@
         },
         {
           "categories": [
-            "senior_official"
+            "legislator"
           ],
           "endDate": null,
           "id": "zuzana-mrazova-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2015-04-01",
-          "title": "Member of a Czech municipal council"
+          "startDate": "2025-10-04",
+          "title": "Member of the chamber of deputies of the parliament of the Czech Republic"
         },
         {
           "categories": [
-            "legislator"
+            "senior_official"
           ],
-          "endDate": null,
+          "endDate": "2026-06-17",
           "id": "zuzana-mrazova-p3",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2025-10-04",
-          "title": "Member of the chamber of deputies of the parliament of the Czech Republic"
+          "startDate": "2015-04-01",
+          "title": "Member of a Czech municipal council"
         }
       ],
       "sources": [
@@ -7583,7 +7550,7 @@
           "url": "https://en.wikipedia.org/wiki/Zuzana_Mr%C3%A1zov%C3%A1"
         }
       ],
-      "summary": "Zuzana Mrázová is a Czech politician who has served as Minister of Regional Development in the Third cabinet of Andrej Babiš since December 2025 and as a member of the Chamber of Deputies since October 2025. She has served as mayor of Bílina since 2018.",
+      "summary": "Zuzana Mrázová is a Czech politician who has served as Minister of Regional Development in the Third cabinet of Andrej Babiš since December 2025 and as a member of the Chamber of Deputies since October 2025. She served as mayor of Bílina from 2018 to 2025.",
       "wikidataId": "Q97299448"
     },
     {
@@ -7644,10 +7611,21 @@
         },
         {
           "categories": [
+            "local_leader"
+          ],
+          "endDate": null,
+          "id": "alena-hanakova-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2014-01-01",
+          "title": "Deputy mayor of a place in the Czech Republic"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": "2013-08-28",
-          "id": "alena-hanakova-p2",
+          "id": "alena-hanakova-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2010-05-29",
@@ -7658,7 +7636,7 @@
             "minister"
           ],
           "endDate": "2013-07-10",
-          "id": "alena-hanakova-p3",
+          "id": "alena-hanakova-p4",
           "ministry": "Ministry of Culture of the Czech Republic",
           "portfolio": "culture",
           "startDate": "2011-12-20",
@@ -7669,11 +7647,22 @@
             "legislator"
           ],
           "endDate": "2012-10-18",
-          "id": "alena-hanakova-p4",
+          "id": "alena-hanakova-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "2008-10-18",
           "title": "Zlín Region Assembly member"
+        },
+        {
+          "categories": [
+            "local_leader"
+          ],
+          "endDate": "2006-01-01",
+          "id": "alena-hanakova-p6",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2002-01-01",
+          "title": "Deputy mayor of a place in the Czech Republic"
         }
       ],
       "sources": [
@@ -7845,6 +7834,17 @@
           "portfolio": "education",
           "startDate": "2007-01-09",
           "title": "Minister of Education, Youth and Sports"
+        },
+        {
+          "categories": [
+            "local_leader"
+          ],
+          "endDate": "2007-01-01",
+          "id": "dana-kuchtova-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2006-01-01",
+          "title": "Deputy mayor of a place in the Czech Republic"
         }
       ],
       "sources": [
@@ -8047,6 +8047,17 @@
           "portfolio": null,
           "startDate": "1996-11-01",
           "title": "Minister for Regional Development"
+        },
+        {
+          "categories": [
+            "local_leader"
+          ],
+          "endDate": "1994-12-06",
+          "id": "jaromir-schneider-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1991-01-10",
+          "title": "Mayor in the Czech Republic"
         }
       ],
       "sources": [
@@ -8144,6 +8155,17 @@
           "portfolio": "culture",
           "startDate": "1996-07-04",
           "title": "Minister of Culture of the Czech Republic"
+        },
+        {
+          "categories": [
+            "local_leader"
+          ],
+          "endDate": "1994-01-01",
+          "id": "jaromir-talir-p8",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1990-01-01",
+          "title": "Mayor in the Czech Republic"
         }
       ],
       "sources": [
@@ -8320,7 +8342,7 @@
           "id": "lukas-vlcek-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2021-10-09",
+          "startDate": "2025-10-04",
           "title": "Member of the chamber of deputies of the parliament of the Czech Republic"
         },
         {
@@ -8331,7 +8353,7 @@
           "id": "lukas-vlcek-p3",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2025-10-04",
+          "startDate": "2021-10-09",
           "title": "Member of the chamber of deputies of the parliament of the Czech Republic"
         },
         {
@@ -8358,10 +8380,21 @@
         },
         {
           "categories": [
+            "local_leader"
+          ],
+          "endDate": "2024-01-01",
+          "id": "lukas-vlcek-p6",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2021-04-20",
+          "title": "Deputy mayor of a place in the Czech Republic"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": "2021-12-13",
-          "id": "lukas-vlcek-p6",
+          "id": "lukas-vlcek-p7",
           "ministry": null,
           "portfolio": null,
           "startDate": "2012-10-13",
@@ -8509,7 +8542,7 @@
           "id": "martin-baxa-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2021-10-09",
+          "startDate": "2025-10-04",
           "title": "Member of the chamber of deputies of the parliament of the Czech Republic"
         },
         {
@@ -8520,7 +8553,7 @@
           "id": "martin-baxa-p3",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2025-10-04",
+          "startDate": "2021-10-09",
           "title": "Member of the chamber of deputies of the parliament of the Czech Republic"
         },
         {
@@ -8547,10 +8580,21 @@
         },
         {
           "categories": [
+            "local_leader"
+          ],
+          "endDate": "2022-01-17",
+          "id": "martin-baxa-p6",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2018-11-15",
+          "title": "Mayor in the Czech Republic"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": "2021-10-21",
-          "id": "martin-baxa-p6",
+          "id": "martin-baxa-p7",
           "ministry": null,
           "portfolio": null,
           "startDate": "2017-10-21",
@@ -8558,10 +8602,21 @@
         },
         {
           "categories": [
+            "local_leader"
+          ],
+          "endDate": "2014-11-06",
+          "id": "martin-baxa-p8",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2010-11-25",
+          "title": "Mayor in the Czech Republic"
+        },
+        {
+          "categories": [
             "senior_official"
           ],
           "endDate": "2006-10-21",
-          "id": "martin-baxa-p7",
+          "id": "martin-baxa-p9",
           "ministry": null,
           "portfolio": null,
           "startDate": "2002-11-02",
@@ -8707,7 +8762,7 @@
           "id": "martin-kupka-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2025-10-04",
+          "startDate": "2021-10-09",
           "title": "Member of the chamber of deputies of the parliament of the Czech Republic"
         },
         {
@@ -8718,7 +8773,7 @@
           "id": "martin-kupka-p3",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2021-10-09",
+          "startDate": "2025-10-04",
           "title": "Member of the chamber of deputies of the parliament of the Czech Republic"
         },
         {
@@ -8936,7 +8991,7 @@
           "id": "petr-bendl-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2025-10-04",
+          "startDate": "2021-10-09",
           "title": "Member of the chamber of deputies of the parliament of the Czech Republic"
         },
         {
@@ -8947,7 +9002,7 @@
           "id": "petr-bendl-p3",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2021-10-09",
+          "startDate": "2025-10-04",
           "title": "Member of the chamber of deputies of the parliament of the Czech Republic"
         },
         {
@@ -9097,10 +9152,21 @@
         },
         {
           "categories": [
+            "local_leader"
+          ],
+          "endDate": null,
+          "id": "petr-gazdik-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2011-01-01",
+          "title": "Deputy mayor of a place in the Czech Republic"
+        },
+        {
+          "categories": [
             "minister"
           ],
           "endDate": "2022-06-29",
-          "id": "petr-gazdik-p4",
+          "id": "petr-gazdik-p5",
           "ministry": "Ministry of Education, Youth and Sports",
           "portfolio": "education",
           "startDate": "2021-12-17",
@@ -9111,7 +9177,7 @@
             "legislator"
           ],
           "endDate": "2021-10-21",
-          "id": "petr-gazdik-p5",
+          "id": "petr-gazdik-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": "2017-10-21",
@@ -9122,7 +9188,7 @@
             "legislator"
           ],
           "endDate": "2017-10-26",
-          "id": "petr-gazdik-p6",
+          "id": "petr-gazdik-p7",
           "ministry": null,
           "portfolio": null,
           "startDate": "2013-10-26",
@@ -9133,7 +9199,7 @@
             "legislator"
           ],
           "endDate": "2013-08-28",
-          "id": "petr-gazdik-p7",
+          "id": "petr-gazdik-p8",
           "ministry": null,
           "portfolio": null,
           "startDate": "2010-05-29",
@@ -9161,7 +9227,7 @@
       "fullName": "Petr Kulhánek",
       "id": "petr-kulhanek",
       "party": "Karlovarská občanská alternativa",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Petr_Kulh%C3%A1nek_KKKV_Depozit%C3%A1%C5%99_p%C3%A1ska_(cropped).jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Handshake_between_Petr_Kulh%C3%A1nek%2C_on_the_left_and_Raffaele_Fitto_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -9206,6 +9272,17 @@
           "portfolio": null,
           "startDate": "2020-12-14",
           "title": "Governor of Karlovy Vary Region"
+        },
+        {
+          "categories": [
+            "local_leader"
+          ],
+          "endDate": "2018-11-13",
+          "id": "petr-kulhanek-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2010-11-12",
+          "title": "Mayor in the Czech Republic"
         }
       ],
       "sources": [
@@ -9540,10 +9617,21 @@
         },
         {
           "categories": [
+            "local_leader"
+          ],
+          "endDate": null,
+          "id": "zdenek-nekula-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-01-01",
+          "title": "Deputy mayor of a place in the Czech Republic"
+        },
+        {
+          "categories": [
             "minister"
           ],
           "endDate": "2023-06-28",
-          "id": "zdenek-nekula-p2",
+          "id": "zdenek-nekula-p3",
           "ministry": "Ministry of Agriculture",
           "portfolio": "agriculture",
           "startDate": "2022-01-03",
@@ -9554,7 +9642,7 @@
             "legislator"
           ],
           "endDate": "2016-10-08",
-          "id": "zdenek-nekula-p3",
+          "id": "zdenek-nekula-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2012-10-13",
@@ -10515,7 +10603,7 @@
           "id": "eva-decroix-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2025-10-04",
+          "startDate": "2021-10-09",
           "title": "Member of the chamber of deputies of the parliament of the Czech Republic"
         },
         {
@@ -10526,7 +10614,7 @@
           "id": "eva-decroix-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2021-10-09",
+          "startDate": "2025-10-04",
           "title": "Member of the chamber of deputies of the parliament of the Czech Republic"
         },
         {
@@ -10744,10 +10832,21 @@
         },
         {
           "categories": [
+            "local_leader"
+          ],
+          "endDate": "2010-01-01",
+          "id": "helena-langsadlova-p9",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2006-01-01",
+          "title": "Deputy mayor of a place in the Czech Republic"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": "2008-10-18",
-          "id": "helena-langsadlova-p9",
+          "id": "helena-langsadlova-p10",
           "ministry": null,
           "portfolio": null,
           "startDate": "2000-11-12",
@@ -10785,7 +10884,7 @@
           "id": "helena-valkova-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2021-10-09",
+          "startDate": "2025-10-04",
           "title": "Member of the chamber of deputies of the parliament of the Czech Republic"
         },
         {
@@ -10796,7 +10895,7 @@
           "id": "helena-valkova-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2025-10-04",
+          "startDate": "2021-10-09",
           "title": "Member of the chamber of deputies of the parliament of the Czech Republic"
         },
         {
@@ -11022,6 +11121,17 @@
           "portfolio": null,
           "startDate": "1990-11-24",
           "title": "Member of a Czech municipal council"
+        },
+        {
+          "categories": [
+            "local_leader"
+          ],
+          "endDate": "2002-01-01",
+          "id": "ivan-fuksa-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1992-01-01",
+          "title": "Deputy mayor of a place in the Czech Republic"
         }
       ],
       "sources": [
@@ -11446,7 +11556,7 @@
       "fullName": "Jan Lipavský",
       "id": "jan-lipavsky",
       "party": "Czech Pirate Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan_Lipavsk%C3%BD_(2022)_II.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan_Lipavsk%C3%BD_(2025).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -12476,6 +12586,17 @@
           "portfolio": null,
           "startDate": "2007-01-09",
           "title": "Minister for Regional Development"
+        },
+        {
+          "categories": [
+            "local_leader"
+          ],
+          "endDate": "1995-01-01",
+          "id": "jiri-cunek-p12",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1994-01-01",
+          "title": "Deputy mayor of a place in the Czech Republic"
         }
       ],
       "sources": [
@@ -12488,7 +12609,7 @@
           "url": "https://en.wikipedia.org/wiki/Ji%C5%99%C3%AD_%C4%8Cunek"
         }
       ],
-      "summary": "Jiří Čunek (born 22 February 1959) is a Czech politician who was the leader of the Christian and Democratic Union - Czechoslovak People's Party from December 2006 to May 2009. Čunek was also deputy prime minister and the minister for Regional Development in Mirek Topolánek's Second Cabinet until 23 January 2009.",
+      "summary": "Jiří Čunek (born 22 February 1959) is a Czech politician who was the leader of KDU-ČSL from December 2006 to May 2009. Čunek was also deputy prime minister and the minister for Regional Development in Mirek Topolánek's Second Cabinet until 23 January 2009.",
       "wikidataId": "Q722742"
     },
     {
@@ -13406,7 +13527,7 @@
       "fullName": "Leoš Heger",
       "id": "leos-heger",
       "party": "TOP 09",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Doc._MUDr._Leo%C5%A1_Heger%2C_CSc..jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Leo%C5%A1_Heger_(2017).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -14978,6 +15099,50 @@
     {
       "aliases": [],
       "countryCode": "CZE",
+      "fullName": "Pavel Klener",
+      "id": "pavel-klener",
+      "party": "Civic Forum",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Klener_Pavel.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1992-06-04",
+          "id": "pavel-klener-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1990-06-07",
+          "title": "Member of the Czech National Council"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1990-06-29",
+          "id": "pavel-klener-p2",
+          "ministry": "Ministry of Health of the Czech Republic",
+          "portfolio": "health",
+          "startDate": "1989-12-05",
+          "title": "Minister of Health of the Czech Republic"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q12044116"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pavel_Klener"
+        }
+      ],
+      "summary": "Pavel Klener (9 April 1937 – 20 September 2024) was a Czech oncologist and politician. A member of the Civic Forum and later the Civic Democratic Alliance, he served as Minister of Health and Social Affairs from 1989 to 1990 and was a member of the Czech National Council from 1990 to 1992.",
+      "wikidataId": "Q12044116"
+    },
+    {
+      "aliases": [],
+      "countryCode": "CZE",
       "fullName": "Petr Fiala",
       "id": "petr-fiala",
       "party": "Civic Democratic Party",
@@ -15127,6 +15292,17 @@
           "portfolio": null,
           "startDate": "2006-09-04",
           "title": "Minister for Regional Development"
+        },
+        {
+          "categories": [
+            "local_leader"
+          ],
+          "endDate": "2006-06-22",
+          "id": "petr-gandalovic-p6",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2002-11-14",
+          "title": "Mayor in the Czech Republic"
         }
       ],
       "sources": [
@@ -21737,11 +21913,11 @@
       "eventName": "2024 Vibrant Gujarat Global Summit",
       "id": "petr-fiala--2024-01-09--IND",
       "officialId": "petr-fiala",
-      "purpose": "Attending the 2024 Vibrant Gujarat Global Summit",
+      "purpose": "Attended 2024 Vibrant Gujarat Global Summit.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_India"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Petr_Fiala"
         }
       ],
       "startDate": "2024-01-09",
@@ -23198,7 +23374,7 @@
       "eventName": "Three Seas Initiative Summit",
       "id": "petr-pavel--2024-04-11--LTU",
       "officialId": "petr-pavel",
-      "purpose": "Three Seas Initiative summit, meeting with Ukrainian President Volodymyr Zelensky, and several bilateral meetings.",
+      "purpose": "Three Seas Initiative summit, meeting with Ukrainian president Volodymyr Zelenskyy, and several bilateral meetings.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -23978,8 +24154,8 @@
       "destination": {
         "city": "Odesa",
         "coordinates": [
-          30.73262,
-          46.47747
+          30.7325,
+          46.484166666
         ],
         "countryCode": "UKR",
         "region": "Europe"
@@ -24592,10 +24768,10 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Lviv",
+        "city": "Kyiv",
         "coordinates": [
-          24.0315921,
-          49.841952
+          30.523611111,
+          50.45
         ],
         "countryCode": "UKR",
         "region": "Europe"
@@ -24637,7 +24813,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Petr_Pavel"
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_Holy_See_under_Pope_Leo_XIV"
         }
       ],
       "startDate": "2026-01-19",
@@ -24929,6 +25105,35 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Le Mans",
+        "coordinates": [
+          0.196944444,
+          48.004166666
+        ],
+        "countryCode": "FRA",
+        "region": "Europe"
+      },
+      "endDate": "2026-06-17",
+      "engagements": [
+        "Meeting with the President of the International Automobile Federation, Mohammed Ben Sulayem."
+      ],
+      "eventName": null,
+      "id": "petr-pavel--2026-06-16--FRA",
+      "officialId": "petr-pavel",
+      "purpose": "Private visit to the 24 Hours of Le Mans race, where the President, as an accredited photographer, took a collection of motor racing photos.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Petr_Pavel"
+        }
+      ],
+      "startDate": "2026-06-16",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Jurata",
         "coordinates": [
           18.714527777,
@@ -24981,6 +25186,35 @@
       "startDate": "2026-07-07",
       "statusHint": null,
       "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Trenčín",
+        "coordinates": [
+          18.040555555,
+          48.894166666
+        ],
+        "countryCode": "SVK",
+        "region": "Europe"
+      },
+      "endDate": "2026-07-11",
+      "engagements": [
+        "Debate with former Slovak President Zuzana Čaputová."
+      ],
+      "eventName": null,
+      "id": "petr-pavel--2026-07-11--SVK",
+      "officialId": "petr-pavel",
+      "purpose": "Visit to the Pohoda festival in Trenčín.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Petr_Pavel"
+        }
+      ],
+      "startDate": "2026-07-11",
+      "statusHint": null,
+      "type": "other"
     },
     {
       "datePrecision": "day",
@@ -25041,29 +25275,32 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Budapest",
+        "city": "Berlin",
         "coordinates": [
-          19.040833333,
-          47.498333333
+          13.383333333,
+          52.516666666
         ],
-        "countryCode": "HUN",
+        "countryCode": "DEU",
         "region": "Europe"
       },
-      "endDate": "2026-10-23",
-      "engagements": [],
+      "endDate": "2026-10-22",
+      "engagements": [
+        "Pavel also participated in a roundtable organised by the German Council on Foreign Relations (DGAP).",
+        "On next day, he took part in the Berlin Global Dialogue, speaking in a panel discussion entitled \"A Continent on Guard: Redefining Europe's Security Reality\", where he addressed E…"
+      ],
       "eventName": null,
-      "id": "petr-pavel--2026-10-22--HUN",
+      "id": "petr-pavel--2026-10-21--DEU",
       "officialId": "petr-pavel",
-      "purpose": "Pavel is expected to attend the 70th Anniversary Commemoration Ceremony Hungarian Revolution of 1956.",
+      "purpose": "Pavel paid a working visit, where he met with German Chancellor Friedrich Merz at the Federal Chancellery, where they discussed bilateral r…",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Petr_Pavel"
         }
       ],
-      "startDate": "2026-10-22",
-      "statusHint": "planned",
-      "type": "other"
+      "startDate": "2026-10-21",
+      "statusHint": null,
+      "type": "bilateral_meeting"
     },
     {
       "datePrecision": "year",
@@ -25260,7 +25497,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://sv.wikipedia.org/wiki/Lista_%C3%B6ver_statsbes%C3%B6k_av_Carl_XVI_Gustaf_av_Sverige"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Carl_XVI_Gustaf"
         }
       ],
       "startDate": "1991-05-22",
@@ -27416,8 +27653,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -28805,8 +29042,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",

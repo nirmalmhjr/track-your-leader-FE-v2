@@ -1218,154 +1218,6 @@
     {
       "aliases": [],
       "countryCode": "ATG",
-      "fullName": "Abdul Wahab Yunus",
-      "id": "abdul-wahab-yunus-atg",
-      "party": "Malaysian Islamic Party",
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "junior_minister"
-          ],
-          "endDate": "1977-11-17",
-          "id": "abdul-wahab-yunus-atg-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1977-04-14",
-          "title": "Parliamentary Secretary"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q20449259"
-        }
-      ],
-      "summary": "Malaysian politician.",
-      "wikidataId": "Q20449259"
-    },
-    {
-      "aliases": [
-        "Abu Bakar bin Hamzah"
-      ],
-      "countryCode": "ATG",
-      "fullName": "Abu Bakar Hamzah",
-      "id": "abu-bakar-hamzah-atg",
-      "party": null,
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "junior_minister"
-          ],
-          "endDate": "1974-01-01",
-          "id": "abu-bakar-hamzah-atg-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1973-01-01",
-          "title": "Parliamentary Secretary"
-        },
-        {
-          "categories": [
-            "junior_minister"
-          ],
-          "endDate": "1973-01-01",
-          "id": "abu-bakar-hamzah-atg-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1973-01-01",
-          "title": "Parliamentary Secretary"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q12681974"
-        }
-      ],
-      "summary": "Malaysian politician.",
-      "wikidataId": "Q12681974"
-    },
-    {
-      "aliases": [
-        "Brahm Dev Kumawat",
-        "Brahma Dev Kumawat",
-        "Brahmadev H. Kumawat",
-        "Brahmadev Hardev Kumawat",
-        "Brahmadev Kumawat",
-        "Brahmadeva H. Kumawat",
-        "Brahmadeva Hardeva Kumawat",
-        "Brahmadeva Kumawat",
-        "Brahmdev H. Kumawat",
-        "Brahmdev Hardev Kumawat"
-      ],
-      "countryCode": "ATG",
-      "fullName": "Brahmdev Kumawat",
-      "id": "brahmdev-kumawat",
-      "party": "Indian National Congress",
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "junior_minister"
-          ],
-          "endDate": null,
-          "id": "brahmdev-kumawat-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Parliamentary Secretary",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q71420383"
-        }
-      ],
-      "summary": "Indian Politician and former Parliamentary Secretary (State Minister) at the Government of Rajasthan.",
-      "wikidataId": "Q71420383"
-    },
-    {
-      "aliases": [
-        "Eric Chua Swee Leong"
-      ],
-      "countryCode": "ATG",
-      "fullName": "Eric Chua",
-      "id": "eric-chua-atg",
-      "party": "People's Action Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eric_Chua.png?width=160",
-      "positions": [
-        {
-          "categories": [
-            "junior_minister"
-          ],
-          "endDate": null,
-          "id": "eric-chua-atg-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Parliamentary Secretary",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q97355848"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Eric_Chua"
-        }
-      ],
-      "summary": "Eric Chua Swee Leong (born 27 May 1979) is a Singaporean politician who has been serving as Senior Parliamentary Secretary for Law since 2025 and Senior Parliamentary Secretary for Social and Family Development concurrently since 2022 and formerly Senior Parliamentary Secretary for Culture, Community and Youth from 2022 to 2025. A member of the governing People's Action Party (PAP), he has been the Member of Parliament (MP) for Queenstown Single Member Constituency (SMC) since 2025, and previously the Queenstown division of Tanjong Pagar Group Representation Constituency (GRC) between 2020 and 2025.",
-      "wikidataId": "Q97355848"
-    },
-    {
-      "aliases": [],
-      "countryCode": "ATG",
       "fullName": "Giorgi Kakauridze",
       "id": "giorgi-kakauridze",
       "party": null,
@@ -1505,36 +1357,6 @@
     {
       "aliases": [],
       "countryCode": "ATG",
-      "fullName": "Mohd Noh Rajab",
-      "id": "mohd-noh-rajab-atg",
-      "party": "United Malays National Organisation",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dato%E2%80%99_Mohd_Noh.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "junior_minister"
-          ],
-          "endDate": null,
-          "id": "mohd-noh-rajab-atg-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Parliamentary Secretary",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q130250551"
-        }
-      ],
-      "summary": "Malaysian politician.",
-      "wikidataId": "Q130250551"
-    },
-    {
-      "aliases": [],
-      "countryCode": "ATG",
       "fullName": "Nino Enukidze",
       "id": "nino-enukidze",
       "party": null,
@@ -1561,71 +1383,6 @@
       ],
       "summary": "Georgian Politician and Civil Servant.",
       "wikidataId": "Q116505132"
-    },
-    {
-      "aliases": [
-        "Tan, Yee Kew"
-      ],
-      "countryCode": "ATG",
-      "fullName": "Tan Yee Kew",
-      "id": "tan-yee-kew-atg",
-      "party": "People's Justice Party",
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "junior_minister"
-          ],
-          "endDate": "2008-03-08",
-          "id": "tan-yee-kew-atg-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2004-03-27",
-          "title": "Parliamentary Secretary"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q54972218"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Tan_Yee_Kew"
-        }
-      ],
-      "summary": "Tan Yee Kew (born 1953) is a Malaysian politician who served as the Member of Parliament (MP) for Wangsa Maju from May 2018 to November 2022, for Klang from April 1995 to March 2008 and Parliamentary Secretary of International Trade and Industry from March 2004 to March 2008. She is a member and Chairperson of the Disciplinary Board of the People's Justice Party (PKR), a component party of the Pakatan Harapan (PH) coalition and was a member of the Malaysian Chinese Association (MCA), a component party of the Barisan Nasional (BN) coalition.",
-      "wikidataId": "Q54972218"
-    },
-    {
-      "aliases": [],
-      "countryCode": "ATG",
-      "fullName": "Teng Gaik Kwan",
-      "id": "teng-gaik-kwan-atg",
-      "party": "Malaysian Chinese Association",
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "junior_minister"
-          ],
-          "endDate": null,
-          "id": "teng-gaik-kwan-atg-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Parliamentary Secretary",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q133878766"
-        }
-      ],
-      "summary": "Malaysian politician.",
-      "wikidataId": "Q133878766"
     },
     {
       "aliases": [],
@@ -1684,6 +1441,59 @@
       ],
       "summary": "",
       "wikidataId": null
+    },
+    {
+      "aliases": [
+        "Brahm Dev Kumawat",
+        "Brahma Dev Kumawat",
+        "Brahmadev H. Kumawat",
+        "Brahmadev Hardev Kumawat",
+        "Brahmadev Kumawat",
+        "Brahmadeva H. Kumawat",
+        "Brahmadeva Hardeva Kumawat",
+        "Brahmadeva Kumawat",
+        "Brahmdev H. Kumawat",
+        "Brahmdev Hardev Kumawat"
+      ],
+      "countryCode": "ATG",
+      "fullName": "Brahmdev Kumawat",
+      "id": "brahmdev-kumawat",
+      "party": "Indian National Congress",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "countryCode": "IND",
+          "endDate": "2013-01-01",
+          "id": "brahmdev-kumawat-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2008-01-01",
+          "title": "Member of the Rajasthan Legislative Assembly"
+        },
+        {
+          "categories": [
+            "junior_minister"
+          ],
+          "endDate": null,
+          "id": "brahmdev-kumawat-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Parliamentary Secretary",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q71420383"
+        }
+      ],
+      "summary": "Indian Politician and former Parliamentary Secretary (State Minister) at the Government of Rajasthan.",
+      "wikidataId": "Q71420383"
     }
   ],
   "trips": [
@@ -2219,18 +2029,21 @@
           35.897777777
         ],
         "countryCode": "MLT",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2005-11-27",
       "engagements": [
         "Gave a public address"
       ],
-      "eventName": "Commonwealth Heads of Government Meeting (CHOGM)",
+      "eventName": "2005 Commonwealth Heads of Government Meeting",
       "id": "baldwin-spencer--2005-11-25--MLT",
       "officialId": "baldwin-spencer",
-      "purpose": "Attended Commonwealth Heads of Government Meeting (CHOGM)",
+      "purpose": "Attended the 2005 Commonwealth Heads of Government Meeting",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2005_Commonwealth_Heads_of_Government_Meeting"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -5589,22 +5402,25 @@
           35.897777777
         ],
         "countryCode": "MLT",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2015-11-29",
       "engagements": [],
-      "eventName": "Commonwealth Heads of Government Meeting (CHOGM)",
-      "id": "gaston-browne--2015-11-26--MLT",
+      "eventName": "2015 Commonwealth Heads of Government Meeting",
+      "id": "gaston-browne--2015-11-27--MLT",
       "officialId": "gaston-browne",
-      "purpose": "Attended Commonwealth Heads of Government Meeting (CHOGM)",
+      "purpose": "Attended the 2015 Commonwealth Heads of Government Meeting",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015_Commonwealth_Heads_of_Government_Meeting"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2015-11-26",
+      "startDate": "2015-11-27",
       "statusHint": null,
       "type": "summit"
     },
@@ -7979,8 +7795,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -8341,25 +8157,28 @@
           -13.833333333
         ],
         "countryCode": "WSM",
-        "precision": "country",
         "region": "Oceania"
       },
-      "endDate": "2024-10-25",
+      "endDate": "2024-10-26",
       "engagements": [
         "Met Prime Minister Fiame Naomi Mata'afa",
         "Gave a public address"
       ],
-      "eventName": "Commonwealth Heads of Government Meeting (CHOGM)",
-      "id": "gaston-browne--2024-10-23--WSM",
+      "eventName": "2024 Commonwealth Heads of Government Meeting",
+      "id": "gaston-browne--2024-10-25--WSM",
       "officialId": "gaston-browne",
-      "purpose": "Attended Commonwealth Heads of Government Meeting (CHOGM)",
+      "purpose": "Attended the 2024 Commonwealth Heads of Government Meeting",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024_Commonwealth_Heads_of_Government_Meeting"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2024-10-23",
+      "startDate": "2024-10-25",
       "statusHint": null,
       "type": "summit"
     },
@@ -9000,6 +8819,33 @@
       "startDate": "2025-12-05",
       "statusHint": null,
       "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "New Delhi",
+        "coordinates": [
+          77.208888888,
+          28.613888888
+        ],
+        "countryCode": "IND",
+        "region": "Asia"
+      },
+      "endDate": "1983-11-29",
+      "engagements": [],
+      "eventName": "1983 Commonwealth Heads of Government Meeting",
+      "id": "lester-bird--1983-11-23--IND",
+      "officialId": "lester-bird",
+      "purpose": "Attended the 1983 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1983_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1983-11-23",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -10343,6 +10189,33 @@
       "startDate": "2015-11-23",
       "statusHint": null,
       "type": "bilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Nassau",
+        "coordinates": [
+          -77.338611111,
+          25.078055555
+        ],
+        "countryCode": "BHS",
+        "region": "Americas"
+      },
+      "endDate": "1985-10-22",
+      "engagements": [],
+      "eventName": "1985 Commonwealth Heads of Government Meeting",
+      "id": "vere-bird--1985-10-16--BHS",
+      "officialId": "vere-bird",
+      "purpose": "Attended the 1985 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1985-10-16",
+      "statusHint": null,
+      "type": "summit"
     }
   ]
 }

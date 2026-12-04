@@ -200,15 +200,26 @@
           "id": "thomas-sankara-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1983-08-04",
+          "startDate": "1984-08-04",
           "title": "President of Burkina Faso"
         },
         {
           "categories": [
             "head_of_government"
           ],
-          "endDate": "1983-05-17",
+          "endDate": "1984-08-04",
           "id": "thomas-sankara-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1983-08-04",
+          "title": "President of Upper Volta"
+        },
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "1983-05-17",
+          "id": "thomas-sankara-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "1983-01-10",
@@ -225,8 +236,71 @@
           "url": "https://en.wikipedia.org/wiki/Thomas_Sankara"
         }
       ],
-      "summary": "Thomas Isidore Noël Sankara (21 December 1949 – 15 October 1987) was a Burkinabé military officer, politician, Marxist and pan-Africanist revolutionary who served as the first president of Burkina Faso from 1983 until his assassination in 1987. Sankara previously served as the fifth prime minister of Upper Volta from January to May 1983.",
+      "summary": "Thomas Isidore Noël Sankara (21 December 1949 – 15 October 1987) was a Burkinabé military officer, revolutionary, and politician who served as the first president of Burkina Faso from 1983 until his assassination in 1987. Ideologically a Marxist and pan-Africanist, Sankara previously served as the fifth prime minister when the country was called Upper Volta from January to May 1983.",
       "wikidataId": "Q202155"
+    },
+    {
+      "aliases": [
+        "Aboubacar Lamizana",
+        "Aboubakar Sangoule Lamizana",
+        "Aboubakar Sangoulé Lamizana",
+        "Sangoule Lamizana",
+        "Sangoulé Aboubacar Lamizana",
+        "Sangoulé Lamizana"
+      ],
+      "countryCode": "BFA",
+      "fullName": "Aboubacar Sangoulé Lamizana",
+      "id": "aboubacar-sangoule-lamizana",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sangoul%C3%A9_Lamizana_1971.png?width=160",
+      "positions": [
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "1980-11-25",
+          "id": "aboubacar-sangoule-lamizana-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1966-01-03",
+          "title": "President of Upper Volta"
+        },
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "1978-07-07",
+          "id": "aboubacar-sangoule-lamizana-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1974-02-08",
+          "title": "Prime Minister of Burkina Faso"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "aboubacar-sangoule-lamizana-p3",
+          "ministry": "Ministry of Foreign Affairs of Burkina Faso",
+          "portfolio": "foreign_affairs",
+          "startDate": null,
+          "title": "Minister of Foreign Affairs of Burkina Faso",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q529272"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sangoul%C3%A9_Lamizana"
+        }
+      ],
+      "summary": "Aboubacar Sangoulé Lamizana (31 January 1916 – 26 May 2005) was an Upper Voltan military officer who served as the President of Upper Volta (since 1984 renamed Burkina Faso), in power from 3 January 1966, to 25 November 1980. He held the additional position of Prime Minister from 8 February 1974, to 7 July 1978.",
+      "wikidataId": "Q529272"
     },
     {
       "aliases": [],
@@ -349,7 +423,7 @@
       ],
       "countryCode": "BFA",
       "fullName": "Gérard Kango Ouédraogo",
-      "id": "gerard-kango-ouedraogo",
+      "id": "gerard-kango-ouedraogo-fra",
       "party": "Alliance for Democracy and Federation – African Democratic Rally",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/G%C3%A9rard_Kango_Ouedraogo_(c._1971).jpg?width=160",
       "positions": [
@@ -358,7 +432,7 @@
             "head_of_government"
           ],
           "endDate": "1974-02-08",
-          "id": "gerard-kango-ouedraogo-p1",
+          "id": "gerard-kango-ouedraogo-fra-p1",
           "ministry": null,
           "portfolio": null,
           "startDate": "1971-02-13",
@@ -368,11 +442,24 @@
           "categories": [
             "legislator"
           ],
-          "endDate": "1959-01-01",
-          "id": "gerard-kango-ouedraogo-p2",
+          "countryCode": "FRA",
+          "endDate": "1959-07-15",
+          "id": "gerard-kango-ouedraogo-fra-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1956-01-01",
+          "startDate": "1958-12-09",
+          "title": "Member of the French National Assembly"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "countryCode": "FRA",
+          "endDate": "1958-12-08",
+          "id": "gerard-kango-ouedraogo-fra-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1956-01-02",
           "title": "Member of the French National Assembly"
         }
       ],
@@ -424,13 +511,48 @@
     },
     {
       "aliases": [
+        "Jean-Baptiste Ouedraogo"
+      ],
+      "countryCode": "BFA",
+      "fullName": "Jean-Baptiste Ouédraogo",
+      "id": "jean-baptiste-ouedraogo",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Baptiste_Ou%C3%A9draogo_at_book_signing.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "1983-08-04",
+          "id": "jean-baptiste-ouedraogo-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1982-11-08",
+          "title": "President of Upper Volta"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q558209"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jean-Baptiste_Ou%C3%A9draogo"
+        }
+      ],
+      "summary": "Jean-Baptiste Philippe Ouédraogo, also referred to by his initials JBO, is a Burkinabé physician and retired military officer who served as President of Upper Volta (now Burkina Faso) from 8 November 1982 to 4 August 1983. He has since mediated a few national political disputes and operates a clinic in Somgandé.",
+      "wikidataId": "Q558209"
+    },
+    {
+      "aliases": [
         "Dr Issoufou Joseph Conombo",
         "Issoufou Conombo",
         "Joseph Issoufou Conombo"
       ],
       "countryCode": "BFA",
       "fullName": "Joseph Conombo",
-      "id": "joseph-conombo",
+      "id": "joseph-conombo-fra",
       "party": null,
       "photoUrl": null,
       "positions": [
@@ -439,7 +561,7 @@
             "head_of_government"
           ],
           "endDate": "1980-11-25",
-          "id": "joseph-conombo-p1",
+          "id": "joseph-conombo-fra-p1",
           "ministry": null,
           "portfolio": null,
           "startDate": "1978-07-07",
@@ -449,20 +571,44 @@
           "categories": [
             "legislator"
           ],
-          "endDate": null,
-          "id": "joseph-conombo-p2",
+          "countryCode": "FRA",
+          "endDate": "1959-07-15",
+          "id": "joseph-conombo-fra-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
-          "title": "Member of the French National Assembly",
-          "undated": true
+          "startDate": "1958-12-09",
+          "title": "Member of the French National Assembly"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "countryCode": "FRA",
+          "endDate": "1958-12-08",
+          "id": "joseph-conombo-fra-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1956-01-02",
+          "title": "Member of the French National Assembly"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "countryCode": "FRA",
+          "endDate": "1955-12-01",
+          "id": "joseph-conombo-fra-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1951-06-17",
+          "title": "Member of the French National Assembly"
         },
         {
           "categories": [
             "minister"
           ],
           "endDate": null,
-          "id": "joseph-conombo-p3",
+          "id": "joseph-conombo-fra-p5",
           "ministry": "Ministry of Foreign Affairs of Burkina Faso",
           "portfolio": "foreign_affairs",
           "startDate": null,
@@ -473,8 +619,9 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "FRA",
           "endDate": null,
-          "id": "joseph-conombo-p4",
+          "id": "joseph-conombo-fra-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -755,6 +902,62 @@
       ],
       "summary": "Paul Kaba Thieba (born 28 July 1960) is a Burkinabé economist and politician who was appointed and served as Prime Minister of Burkina Faso from 6 January 2016 to 18 January 2019. Thieba was appointed by President Roch Marc Christian Kaboré on 6 January 2016, shortly after Kaboré took office.",
       "wikidataId": "Q22043905"
+    },
+    {
+      "aliases": [],
+      "countryCode": "BFA",
+      "fullName": "Saye Zerbo",
+      "id": "saye-zerbo",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Saye_Zerbo_with_U.S._ambassador_(cropped).png?width=160",
+      "positions": [
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "1982-11-07",
+          "id": "saye-zerbo-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1980-11-25",
+          "title": "President of Upper Volta"
+        },
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "1982-11-07",
+          "id": "saye-zerbo-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1980-11-25",
+          "title": "Prime Minister of Burkina Faso"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "saye-zerbo-p3",
+          "ministry": "Ministry of Foreign Affairs of Burkina Faso",
+          "portfolio": "foreign_affairs",
+          "startDate": null,
+          "title": "Minister of Foreign Affairs of Burkina Faso",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q557941"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Saye_Zerbo"
+        }
+      ],
+      "summary": "Saye Zerbo (27 August 1932 – 19 September 2013) was a Burkinabé military officer who was the third President of the Republic of Upper Volta (now Burkina Faso) from 25 November 1980 until 7 November 1982. He led a coup in 1980, but was resisted by trade unions and was overthrown by Major Jean-Baptiste Ouédraogo and the Council of Popular Salvation (CSP).",
+      "wikidataId": "Q557941"
     },
     {
       "aliases": [],
@@ -2295,7 +2498,10 @@
       "wikidataId": "Q120478126"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Edmond Ki",
+        "Ky Edmond"
+      ],
       "countryCode": "BFA",
       "fullName": "Edmond Ky",
       "id": "edmond-ky",
@@ -2320,7 +2526,7 @@
           "url": "https://www.wikidata.org/wiki/Q137723146"
         }
       ],
-      "summary": "Burkina Faso politician.",
+      "summary": "Burkinabé politician and civil servant, Minister of Finance of Upper Volta from 1980 to 1982.",
       "wikidataId": "Q137723146"
     },
     {
@@ -2980,9 +3186,13 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q108292420"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jean-Marc_Palm"
         }
       ],
-      "summary": "Burkinabe politician.",
+      "summary": "Jean-Marc Palm (31 December 1950 – 14 May 2026) was a Burkinabé politician. He was minister of foreign affairs of Burkina Faso from 1987 to 1989.",
       "wikidataId": "Q108292420"
     },
     {
@@ -3730,6 +3940,7 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "CHN",
           "endDate": null,
           "id": "maxime-lomboza-kone-p2",
           "ministry": null,
@@ -4525,7 +4736,7 @@
           "url": "https://www.wikidata.org/wiki/Q112391604"
         }
       ],
-      "summary": "Politician, Burkina Faso.",
+      "summary": "Burkinabe politician.",
       "wikidataId": "Q112391604"
     },
     {
@@ -5256,69 +5467,6 @@
       "wikidataId": "Q131419895"
     },
     {
-      "aliases": [
-        "Aboubacar Lamizana",
-        "Aboubakar Sangoule Lamizana",
-        "Aboubakar Sangoulé Lamizana",
-        "Sangoule Lamizana",
-        "Sangoulé Aboubacar Lamizana",
-        "Sangoulé Lamizana"
-      ],
-      "countryCode": "BFA",
-      "fullName": "Aboubacar Sangoulé Lamizana",
-      "id": "aboubacar-sangoule-lamizana",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sangoul%C3%A9_Lamizana_1971.png?width=160",
-      "positions": [
-        {
-          "categories": [
-            "senior_official"
-          ],
-          "endDate": "1980-11-25",
-          "id": "aboubacar-sangoule-lamizana-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1966-01-03",
-          "title": "President of Burkina Faso"
-        },
-        {
-          "categories": [
-            "head_of_government"
-          ],
-          "endDate": "1978-07-07",
-          "id": "aboubacar-sangoule-lamizana-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1974-02-08",
-          "title": "Prime Minister of Burkina Faso"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "aboubacar-sangoule-lamizana-p3",
-          "ministry": "Ministry of Foreign Affairs of Burkina Faso",
-          "portfolio": "foreign_affairs",
-          "startDate": null,
-          "title": "Minister of Foreign Affairs of Burkina Faso",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q529272"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Sangoul%C3%A9_Lamizana"
-        }
-      ],
-      "summary": "Aboubacar Sangoulé Lamizana (31 January 1916 – 26 May 2005) was an Upper Voltan military officer who served as the President of Upper Volta (since 1984 renamed Burkina Faso), in power from 3 January 1966, to 25 November 1980. He held the additional position of Prime Minister from 8 February 1974, to 7 July 1978.",
-      "wikidataId": "Q529272"
-    },
-    {
       "aliases": [],
       "countryCode": "BFA",
       "fullName": "Djibrill Ypènè Bassolé",
@@ -5388,7 +5536,7 @@
           "url": "https://en.wikipedia.org/wiki/Kassoum_Coulibaly"
         }
       ],
-      "summary": "Kassoum Coulibaly is a Burkinabe politician and educator. He served as Minister of Defense and Veterans Affairs in Burkina Faso from 2022 until his replacement by Prime Minister Jean Emmanuel Ouédraogo on 8 December 2024.",
+      "summary": "Kassoum Coulibaly is a Burkinabe politician and military figure who served as Minister of Defense and Veterans Affairs in Burkina Faso from the September 2022 Burkina Faso coup d'état to 2024. Since 2025, he has been the Burkinabe ambassador to the United States.",
       "wikidataId": "Q117734082"
     },
     {
@@ -5492,62 +5640,6 @@
       ],
       "summary": "Roch Marc Christian Kaboré is a Burkinabé banker and politician who served as the President of Burkina Faso from 2015 until he was deposed in 2022. He was the Prime Minister of Burkina Faso between 1994 and 1996 and President of the National Assembly of Burkina Faso from 2002 to 2012.",
       "wikidataId": "Q599988"
-    },
-    {
-      "aliases": [],
-      "countryCode": "BFA",
-      "fullName": "Saye Zerbo",
-      "id": "saye-zerbo",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Saye_Zerbo_with_U.S._ambassador_(cropped).png?width=160",
-      "positions": [
-        {
-          "categories": [
-            "senior_official"
-          ],
-          "endDate": "1982-11-07",
-          "id": "saye-zerbo-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1980-11-25",
-          "title": "President of Burkina Faso"
-        },
-        {
-          "categories": [
-            "head_of_government"
-          ],
-          "endDate": "1982-11-07",
-          "id": "saye-zerbo-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1980-11-25",
-          "title": "Prime Minister of Burkina Faso"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "saye-zerbo-p3",
-          "ministry": "Ministry of Foreign Affairs of Burkina Faso",
-          "portfolio": "foreign_affairs",
-          "startDate": null,
-          "title": "Minister of Foreign Affairs of Burkina Faso",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q557941"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Saye_Zerbo"
-        }
-      ],
-      "summary": "Saye Zerbo (27 August 1932 – 19 September 2013) was a Burkinabé military officer who was the third President of the Republic of Upper Volta (now Burkina Faso) from 25 November 1980 until 7 November 1982. He led a coup in 1980, but was resisted by trade unions and was overthrown by Major Jean-Baptiste Ouédraogo and the Council of Popular Salvation (CSP).",
-      "wikidataId": "Q557941"
     },
     {
       "aliases": [],
@@ -5728,6 +5820,7 @@
           "categories": [
             "regional_leader"
           ],
+          "countryCode": "ESP",
           "endDate": "1999-10-08",
           "id": "victor-suanzes-pardo-p1",
           "ministry": null,
@@ -12597,8 +12690,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -13408,8 +13501,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -14046,8 +14139,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -14720,8 +14813,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",

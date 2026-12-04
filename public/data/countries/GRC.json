@@ -87,7 +87,7 @@
           "url": "https://en.wikipedia.org/wiki/Constantine_II_of_Greece"
         }
       ],
-      "summary": "Constantine II (Greek: Κωνσταντίνος Βʹ, romanised: Konstantínos II, pronounced [ˌkonsta(n)ˈdinos o ˈðefteros]; 2 June 1940 – 10 January 2023) was the last king of Greece, reigning from 6 March 1964 until the abolition of the Greek monarchy on 1 June 1973. Constantine was born in Athens as the only son of Crown Prince Paul and Crown Princess Frederica of Greece.",
+      "summary": "Constantine II (Greek: Κωνσταντίνος Βʹ, romanised: Konstantínos II, pronounced [ˌkonsta(n)ˈdinos o ˈðefteros]; 2 June 1940 – 10 January 2023) was the last King of Greece, reigning from 6 March 1964 until the abolition of the Greek monarchy on 1 June 1973. Constantine was born in Athens as the only son of Crown Prince Paul and Crown Princess Frederica of Greece.",
       "wikidataId": "Q151773"
     },
     {
@@ -139,7 +139,7 @@
       "fullName": "Georgios Papadopoulos",
       "id": "georgios-papadopoulos",
       "party": "independent politician",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Georgios_Papadopoulos_speaking.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/1967_Press_Photo_George_Papadopoulos%2C_leader_in_Greece's_new_government_(cropped).png?width=160",
       "positions": [
         {
           "categories": [
@@ -994,7 +994,7 @@
           "url": "https://en.wikipedia.org/wiki/Prokopis_Pavlopoulos"
         }
       ],
-      "summary": "Prokopios \"Prokopis\" Pavlopoulos is a Greek retired politician, who served as the president of Greece from 2015 to 2020. A member of New Democracy, he previously was Minister of the Interior from 2004 to 2009.",
+      "summary": "Prokopios \"Prokopis\" Pavlopoulos is a Greek retired politician, who served as the President of Greece from 2015 to 2020. A member of New Democracy, he previously was Minister of the Interior from 2004 to 2009.",
       "wikidataId": "Q3407316"
     },
     {
@@ -3457,7 +3457,7 @@
           "id": "stylianos-pattakos-p4",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1967-04-21",
+          "startDate": "1973-05-10",
           "title": "Greek Minister of the Interior"
         },
         {
@@ -3468,7 +3468,7 @@
           "id": "stylianos-pattakos-p5",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1973-05-10",
+          "startDate": "1967-04-21",
           "title": "Greek Minister of the Interior"
         }
       ],
@@ -3730,7 +3730,7 @@
           "url": "https://en.wikipedia.org/wiki/Adonis_Georgiadis"
         }
       ],
-      "summary": "Spyridon-Adonis Georgiadis, commonly known as Adonis Georgiadis, is a Greek politician, author, publisher and former telemarketer. Often described as being on the right wing of the political spectrum, he currently serves as Vice President of New Democracy and Minister for Health in the Second Cabinet of Kyriakos Mitsotakis.",
+      "summary": "Spyridon-Adonis Georgiadis, commonly known as Adonis Georgiadis, is a Greek politician, author, publisher and former telemarketer. Often described as being on the far-right of the political spectrum, he currently serves as Vice President of New Democracy and Minister for Health in the Second Cabinet of Kyriakos Mitsotakis.",
       "wikidataId": "Q4684534"
     },
     {
@@ -3983,8 +3983,19 @@
           "categories": [
             "minister"
           ],
-          "endDate": "1996-09-25",
+          "endDate": "2002-01-01",
           "id": "alekos-papadopoulos-p1",
+          "ministry": "Ministry of Health, Welfare and Social Security of Greece",
+          "portfolio": "health",
+          "startDate": "2000-01-01",
+          "title": "Minister of Health, Welfare and Social Security of Greece"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1996-09-25",
+          "id": "alekos-papadopoulos-p2",
           "ministry": "Ministry of Finance of Greece",
           "portfolio": "finance",
           "startDate": "1994-02-25",
@@ -3995,7 +4006,7 @@
             "junior_minister"
           ],
           "endDate": null,
-          "id": "alekos-papadopoulos-p2",
+          "id": "alekos-papadopoulos-p3",
           "ministry": null,
           "portfolio": "finance",
           "startDate": null,
@@ -4007,23 +4018,11 @@
             "legislator"
           ],
           "endDate": null,
-          "id": "alekos-papadopoulos-p3",
+          "id": "alekos-papadopoulos-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
           "title": "Member of the Hellenic Parliament",
-          "undated": true
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "alekos-papadopoulos-p4",
-          "ministry": "Ministry of Health, Welfare and Social Security of Greece",
-          "portfolio": "health",
-          "startDate": null,
-          "title": "Minister of Health, Welfare and Social Security of Greece",
           "undated": true
         },
         {
@@ -6955,7 +6954,7 @@
           "url": "https://www.wikidata.org/wiki/Q14423914"
         }
       ],
-      "summary": "Judge, Greece.",
+      "summary": "",
       "wikidataId": "Q14423914"
     },
     {
@@ -12288,7 +12287,7 @@
           "url": "https://www.wikidata.org/wiki/Q98867874"
         }
       ],
-      "summary": "Economist, Greece.",
+      "summary": "",
       "wikidataId": "Q98867874"
     },
     {
@@ -12373,7 +12372,7 @@
           "url": "https://www.wikidata.org/wiki/Q66818164"
         }
       ],
-      "summary": "Judge, Greece.",
+      "summary": "",
       "wikidataId": "Q66818164"
     },
     {
@@ -12723,94 +12722,35 @@
       "wikidataId": "Q12879704"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Κωνσταντίνος Σκιαδόπουλος"
+      ],
       "countryCode": "GRC",
-      "fullName": "Konstantinos Spyridis",
-      "id": "konstantinos-spyridis",
-      "party": "National Liberal Party",
+      "fullName": "Konstantinos Skiadopoylos",
+      "id": "konstantinos-skiadopoylos",
+      "party": null,
       "photoUrl": null,
       "positions": [
         {
           "categories": [
             "minister"
           ],
-          "endDate": null,
-          "id": "konstantinos-spyridis-p1",
-          "ministry": null,
+          "endDate": "1974-07-23",
+          "id": "konstantinos-skiadopoylos-p1",
+          "ministry": "Ministry of Marine",
           "portfolio": null,
-          "startDate": null,
-          "title": "Greek minister",
-          "undated": true
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "konstantinos-spyridis-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the Hellenic Parliament",
-          "undated": true
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "konstantinos-spyridis-p3",
-          "ministry": "Ministry of Agriculture of Greece",
-          "portfolio": "agriculture",
-          "startDate": null,
-          "title": "Minister of Agriculture of Greece",
-          "undated": true
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "konstantinos-spyridis-p4",
-          "ministry": "Ministry of Church affairs and Public Education of Greece",
-          "portfolio": "education",
-          "startDate": null,
-          "title": "Minister of Church affairs and Public Education of Greece",
-          "undated": true
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "konstantinos-spyridis-p5",
-          "ministry": "Ministry of Education",
-          "portfolio": "education",
-          "startDate": null,
-          "title": "Minister of Education",
-          "undated": true
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "konstantinos-spyridis-p6",
-          "ministry": "Ministry of the National Economy of Greece",
-          "portfolio": "trade",
-          "startDate": null,
-          "title": "Minister of the National Economy of Greece",
-          "undated": true
+          "startDate": "1973-11-25",
+          "title": "Minister of Marine"
         }
       ],
       "sources": [
         {
           "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q23636384"
+          "url": "https://www.wikidata.org/wiki/Q61060091"
         }
       ],
-      "summary": "Greek politician (1875-1951).",
-      "wikidataId": "Q23636384"
+      "summary": "",
+      "wikidataId": "Q61060091"
     },
     {
       "aliases": [
@@ -14531,7 +14471,7 @@
           "url": "https://en.wikipedia.org/wiki/Niki_Goulandris"
         }
       ],
-      "summary": "Niki Goulandris was a Greek philanthropist and an accomplished botanical painter. She co-founded the Goulandris Naturial History Museum in 1965, and was deputy minister for social services, secretary of state of health.",
+      "summary": "Niki Goulandris was a Greek philanthropist and botanical painter. She co-founded the Goulandris Naturial History Museum in 1965, and was deputy minister for social services and secretary of state of health.",
       "wikidataId": "Q7034935"
     },
     {
@@ -15506,7 +15446,7 @@
       "fullName": "Nikos Kazantzakis",
       "id": "nikos-kazantzakis",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nikos_Kazantzakis_1904.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nikos_Kazantzakis_(1956).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -19012,9 +18952,7 @@
       "wikidataId": "Q526202"
     },
     {
-      "aliases": [
-        "Mikroutsikos Thanos"
-      ],
+      "aliases": [],
       "countryCode": "GRC",
       "fullName": "Thanos Mikroutsikos",
       "id": "thanos-mikroutsikos",
@@ -23470,60 +23408,6 @@
     {
       "aliases": [],
       "countryCode": "GRC",
-      "fullName": "Dimitrios Pitsioris",
-      "id": "dimitrios-pitsioris",
-      "party": "Panhellenic Socialist Movement",
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "junior_minister"
-          ],
-          "endDate": null,
-          "id": "dimitrios-pitsioris-p1",
-          "ministry": null,
-          "portfolio": "finance",
-          "startDate": null,
-          "title": "Deputy Minister of Finance of Greece",
-          "undated": true
-        },
-        {
-          "categories": [
-            "junior_minister"
-          ],
-          "endDate": null,
-          "id": "dimitrios-pitsioris-p2",
-          "ministry": null,
-          "portfolio": "trade",
-          "startDate": null,
-          "title": "Deputy minister of Industry and Energy",
-          "undated": true
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "dimitrios-pitsioris-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the Hellenic Parliament",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q19635560"
-        }
-      ],
-      "summary": "Greek politician.",
-      "wikidataId": "Q19635560"
-    },
-    {
-      "aliases": [],
-      "countryCode": "GRC",
       "fullName": "Dimitrios Voudouris",
       "id": "dimitrios-voudouris",
       "party": "New Democracy",
@@ -23795,7 +23679,7 @@
     {
       "aliases": [],
       "countryCode": "GRC",
-      "fullName": "Dimosthenis_Dimosthenopoulos",
+      "fullName": "Dimosthenis Dimosthenopoulos",
       "id": "dimosthenis-dimosthenopoulos",
       "party": "Centre Union",
       "photoUrl": null,
@@ -23843,7 +23727,7 @@
           "url": "https://www.wikidata.org/wiki/Q19635549"
         }
       ],
-      "summary": "Greek lawyer and politician.",
+      "summary": "Greek lawyer and politician (1929–2026).",
       "wikidataId": "Q19635549"
     },
     {
@@ -25018,9 +24902,13 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q15633733"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gerasimos_Lychnos"
         }
       ],
-      "summary": "Greek politician and journalist.",
+      "summary": "Gerasimos Lychnos was a Greek journalist, writer and politician.",
       "wikidataId": "Q15633733"
     },
     {
@@ -25475,7 +25363,7 @@
           "url": "https://en.wikipedia.org/wiki/Giorgos_Lianis"
         }
       ],
-      "summary": "Giorgos Lianis is a Greek journalist ,writer and politician",
+      "summary": "Giorgos Lianis is a Greek journalist, writer and politician",
       "wikidataId": "Q16329248"
     },
     {
@@ -31099,9 +30987,13 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q16331916"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Virginia_Tsouderou"
         }
       ],
-      "summary": "Greek journalist, politician and economist.",
+      "summary": "Virginia Tsouderou was a Greek politician.",
       "wikidataId": "Q16331916"
     },
     {
@@ -31447,6 +31339,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "LUX",
           "endDate": null,
           "id": "efthimios-christodoulou-p2",
           "ministry": "Ministry of the Economy",
@@ -31580,7 +31473,7 @@
           "url": "https://en.wikipedia.org/wiki/Spyridon_Flogaitis"
         }
       ],
-      "summary": "Spyridon Flogaitis, is a Greek lawyer, jurist and academic who is currently a professor of public law at the University of Athens. He is the Director of the European Public Law Organisation (EPLO), an intergovernmental organisation headquartered in Athens, and also serves as President of its Board of Directors.",
+      "summary": "Spyridon Flogaitis, is a Greek lawyer, jurist and academic who is currently a professor of public law at the University of Athens. He is the editor and founder of numerous legal journals, and is also a judge in the Greek Council of State.",
       "wikidataId": "Q16328921"
     },
     {
@@ -31781,7 +31674,7 @@
           "id": "alexis-tsipras-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2015-09-20",
+          "startDate": "2008-02-10",
           "title": "Member of the Hellenic Parliament"
         },
         {
@@ -31792,7 +31685,7 @@
           "id": "alexis-tsipras-p3",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2008-02-10",
+          "startDate": "2015-09-20",
           "title": "Member of the Hellenic Parliament"
         },
         {
@@ -32661,6 +32554,7 @@
           "categories": [
             "diplomat"
           ],
+          "countryCode": "ROU",
           "endDate": "1977-01-01",
           "id": "pompiliu-macovei-p1",
           "ministry": null,
@@ -37317,7 +37211,8 @@
       "aliases": [
         "Dora Bakogianni",
         "Ntora Bakogianni",
-        "Theodora Bakogianni"
+        "Theodora Bakogianni",
+        "Ντόρα Μπακογιάννη"
       ],
       "countryCode": "GRC",
       "fullName": "Dora Bakoyannis",
@@ -39724,88 +39619,6 @@
     {
       "aliases": [],
       "countryCode": "GRC",
-      "fullName": "Georgios Kartalis",
-      "id": "georgios-kartalis",
-      "party": "People's Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Georgios_Kartalis_1.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "georgios-kartalis-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the Hellenic Parliament",
-          "undated": true
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "georgios-kartalis-p2",
-          "ministry": "Ministry of Finance of Greece",
-          "portfolio": "finance",
-          "startDate": null,
-          "title": "Minister of Finance of Greece",
-          "undated": true
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "georgios-kartalis-p3",
-          "ministry": "Ministry of Supplies",
-          "portfolio": null,
-          "startDate": null,
-          "title": "Minister of Supplies",
-          "undated": true
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "georgios-kartalis-p4",
-          "ministry": "Ministry of the Press of Greece",
-          "portfolio": null,
-          "startDate": null,
-          "title": "Minister of the Press of Greece",
-          "undated": true
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "georgios-kartalis-p5",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Ministry of Labour and Social Security",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q826343"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Georgios_Kartalis"
-        }
-      ],
-      "summary": "Georgios Kartalis was a Greek politician.",
-      "wikidataId": "Q826343"
-    },
-    {
-      "aliases": [],
-      "countryCode": "GRC",
       "fullName": "Georgios Lazanias",
       "id": "georgios-lazanias",
       "party": "People's Party",
@@ -40683,6 +40496,48 @@
       ],
       "summary": "Georgios Ioannou Rallis, anglicised to George Rallis, was a Greek conservative politician and Prime Minister of Greece from 1980 to 1981.",
       "wikidataId": "Q252657"
+    },
+    {
+      "aliases": [],
+      "countryCode": "GRC",
+      "fullName": "Geórgios Soúrlas",
+      "id": "georgios-sourlas",
+      "party": "New Democracy",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "georgios-sourlas-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the Hellenic Parliament",
+          "undated": true
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "georgios-sourlas-p2",
+          "ministry": "Ministry of Health, Welfare and Social Security of Greece",
+          "portfolio": "health",
+          "startDate": null,
+          "title": "Minister of Health, Welfare and Social Security of Greece",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q16727265"
+        }
+      ],
+      "summary": "Greek politician.",
+      "wikidataId": "Q16727265"
     },
     {
       "aliases": [],
@@ -45381,7 +45236,7 @@
           "url": "https://en.wikipedia.org/wiki/Makis_Voridis"
         }
       ],
-      "summary": "Mavroudis (Makis) Voridis (Greek: Μαυρουδής (Μάκης) Βορίδης; born 1964) is a Greek far-right politician with New Democracy. He was previously involved in far-right politics and associated with dictator Georgios Papadopoulos.",
+      "summary": "Mavroudis (Makis) Voridis (Greek: Μαυρουδής (Μάκης) Βορίδης; born 1964) is a Greek far-right politician, currently a member of New Democracy. He has a long history in far-right politics and was associated with military dictator Georgios Papadopoulos.",
       "wikidataId": "Q1886385"
     },
     {
@@ -45802,7 +45657,7 @@
           "url": "https://en.wikipedia.org/wiki/Melina_Mercouri"
         }
       ],
-      "summary": "Maria Amalia \"Melina\" Mercouri (Greek: Μαρία Αμαλία \"Μελίνα\" Μερκούρη, 18 October 1920 – 6 March 1994) was a Greek actress, singer, activist, and politician. She came from a prominent political family for multiple generations.",
+      "summary": "Maria Amalia \"Melina\" Mercouri was a Greek actress, singer, activist, and politician. She came from a prominent political family for multiple generations.",
       "wikidataId": "Q228611"
     },
     {
@@ -48533,7 +48388,7 @@
           "url": "https://www.wikidata.org/wiki/Q16332475"
         }
       ],
-      "summary": "Greek politician.",
+      "summary": "Greek politician (1925–1984).",
       "wikidataId": "Q16332475"
     },
     {
@@ -50980,7 +50835,8 @@
     },
     {
       "aliases": [
-        "Theódōros Rousópoulos"
+        "Theódōros Rousópoulos",
+        "Θεόδωρος Ρουσόπουλος"
       ],
       "countryCode": "GRC",
       "fullName": "Theodoros Roussopoulos",
@@ -51435,7 +51291,7 @@
           "url": "https://en.wikipedia.org/wiki/Vangelis_Meimarakis"
         }
       ],
-      "summary": "Evangelos-Vasileios \"Vangelis\" Meimarakis is a Greek politician who served as the acting President of New Democracy and Leader of the Opposition in Greece from 5 July to 24 November 2015, competing as the challenger to Prime Minister Alexis Tsipras in the September 2015 Greek legislative election. He lost in the run-off of the New Democracy leadership election, 2015–16.",
+      "summary": "Evangelos-Vasileios \"Vangelis\" Meimarakis is a Greek politician who served as the interim President of New Democracy and Leader of the Opposition in Greece from 5 July to 24 November 2015, competing as the challenger to Prime Minister Alexis Tsipras in the September 2015 Greek legislative election. He lost in the run-off of the New Democracy leadership election, 2015–16.",
       "wikidataId": "Q1895909"
     },
     {
@@ -52895,7 +52751,7 @@
       "fullName": "Yiangos Pesmazoglou",
       "id": "yiangos-pesmazoglou",
       "party": "Centre Union",
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ioannis_PESMAZOGLOU_(MEP).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -52926,9 +52782,13 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q12875198"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Yiangos_Pesmazoglou"
         }
       ],
-      "summary": "Greek politician and economist.",
+      "summary": "Ioannis Pesmazoglou, better known as Yiangos or Giangos Pesmazoglou (Greek: Γιάγκος Πεσμαζόγλου) was a Greek politician. He was well known for his activism against the Greek Military Junta (1967–1974) and his role in Greece's accession to the European Community in 1981.",
       "wikidataId": "Q12875198"
     },
     {
@@ -53110,48 +52970,6 @@
       ],
       "summary": "Greek politician.",
       "wikidataId": "Q23636356"
-    },
-    {
-      "aliases": [],
-      "countryCode": "GRC",
-      "fullName": "Zisis Zisakis",
-      "id": "zisis-zisakis",
-      "party": "National Radical Union",
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "zisis-zisakis-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the Hellenic Parliament",
-          "undated": true
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "zisis-zisakis-p2",
-          "ministry": "Ministry of Industry of Greece",
-          "portfolio": "trade",
-          "startDate": null,
-          "title": "Minister of Industry of Greece",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q14829159"
-        }
-      ],
-      "summary": "Greek politician.",
-      "wikidataId": "Q14829159"
     },
     {
       "aliases": [],
@@ -67139,8 +66957,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -72228,8 +72046,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -72322,8 +72140,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -73312,8 +73130,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -74826,7 +74644,7 @@
       "eventName": "European Council Summit",
       "id": "kyriakos-mitsotakis--2023-06-29--BEL",
       "officialId": "kyriakos-mitsotakis",
-      "purpose": "Attened European People's Party summit.",
+      "purpose": "Attended European People's Party summit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -75651,13 +75469,13 @@
       },
       "endDate": "2024-02-22",
       "engagements": [
-        "PM Mitsotakis was the chief guest and keynote speaker at the 2024 Raisina Dialogue.",
-        "This was the first Head of State or Government-level visit from Greece to India in 15 years."
+        "This was the first Head of State or Government-level visit from Greece to India in 15 years.",
+        "PM Mitsotakis was the chief guest and keynote speaker at the 2024 Raisina Dialogue."
       ],
       "eventName": null,
       "id": "kyriakos-mitsotakis--2024-02-21--IND",
       "officialId": "kyriakos-mitsotakis",
-      "purpose": "State visit, Raisina Dialogue 2024",
+      "purpose": "He was the chief guest and keynote speaker at the 2024 Raisina Dialogue.",
       "sources": [
         {
           "label": "Ministry of External Affairs, India",
@@ -75665,7 +75483,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_India"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Kyriakos_Mitsotakis"
         },
         {
           "label": "COLT dataset",
@@ -75739,8 +75557,8 @@
       "destination": {
         "city": "Odesa",
         "coordinates": [
-          30.73262,
-          46.47747
+          30.7325,
+          46.484166666
         ],
         "countryCode": "UKR",
         "region": "Europe"
@@ -76677,8 +76495,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -77161,8 +76979,8 @@
       "destination": {
         "city": "Odesa",
         "coordinates": [
-          30.73262,
-          46.47747
+          30.7325,
+          46.484166666
         ],
         "countryCode": "UKR",
         "region": "Europe"
@@ -77413,8 +77231,8 @@
       "destination": {
         "city": "Sharm El Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -77804,11 +77622,11 @@
       "eventName": "AI Impact Summit",
       "id": "kyriakos-mitsotakis--2026-02-17--IND",
       "officialId": "kyriakos-mitsotakis",
-      "purpose": "AI Impact Summit",
+      "purpose": "Attended AI Impact Summit.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_India"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Kyriakos_Mitsotakis"
         }
       ],
       "startDate": "2026-02-17",
@@ -77982,137 +77800,30 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Split",
+        "city": "Brussels",
         "coordinates": [
-          16.44,
-          43.51
+          4.351666666,
+          50.846666666
         ],
-        "countryCode": "HRV",
+        "countryCode": "BEL",
+        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2026-10-07",
+      "endDate": "2026-10-16",
       "engagements": [],
       "eventName": null,
-      "id": "kyriakos-mitsotakis--2026-10-07--HRV",
+      "id": "kyriakos-mitsotakis--2026-10-15--BEL",
       "officialId": "kyriakos-mitsotakis",
-      "purpose": "Mitsotakis is scheduled to attend the 13th EU Med Summit.",
+      "purpose": "Mitsotakis attended the European Council.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Kyriakos_Mitsotakis"
         }
       ],
-      "startDate": "2026-10-07",
-      "statusHint": "planned",
-      "type": "summit"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
-        "city": "Budapest",
-        "coordinates": [
-          19.040833333,
-          47.498333333
-        ],
-        "countryCode": "HUN",
-        "region": "Europe"
-      },
-      "endDate": "2026-10-23",
-      "engagements": [],
-      "eventName": null,
-      "id": "kyriakos-mitsotakis--2026-10-22--HUN",
-      "officialId": "kyriakos-mitsotakis",
-      "purpose": "Mitsotakis is expected to attend the 70th Anniversary Commemoration Ceremony Hungarian Revolution of 1956.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Kyriakos_Mitsotakis"
-        }
-      ],
-      "startDate": "2026-10-22",
-      "statusHint": "planned",
+      "startDate": "2026-10-15",
+      "statusHint": null,
       "type": "other"
-    },
-    {
-      "datePrecision": "month",
-      "destination": {
-        "city": "Antalya",
-        "coordinates": [
-          30.69556,
-          36.90812
-        ],
-        "countryCode": "TUR",
-        "region": "Asia"
-      },
-      "endDate": "2026-11-30",
-      "engagements": [],
-      "eventName": null,
-      "id": "kyriakos-mitsotakis--2026-11-01--TUR",
-      "officialId": "kyriakos-mitsotakis",
-      "purpose": "Mitsotakis is scheduled to attend the 2026 United Nations Climate Change Conference.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Kyriakos_Mitsotakis"
-        }
-      ],
-      "startDate": "2026-11-01",
-      "statusHint": "planned",
-      "type": "conference"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
-        "city": "Dublin",
-        "coordinates": [
-          -6.260277777,
-          53.349722222
-        ],
-        "countryCode": "IRL",
-        "region": "Europe"
-      },
-      "endDate": "2026-11-12",
-      "engagements": [],
-      "eventName": null,
-      "id": "kyriakos-mitsotakis--2026-11-12--IRL",
-      "officialId": "kyriakos-mitsotakis",
-      "purpose": "Mitsotakis is scheduled to attend the 9th European Political Community Summit.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Kyriakos_Mitsotakis"
-        }
-      ],
-      "startDate": "2026-11-12",
-      "statusHint": "planned",
-      "type": "summit"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
-        "city": "Phnom Penh",
-        "coordinates": [
-          104.921027777,
-          11.569583333
-        ],
-        "countryCode": "KHM",
-        "region": "Asia"
-      },
-      "endDate": "2026-11-16",
-      "engagements": [],
-      "eventName": null,
-      "id": "kyriakos-mitsotakis--2026-11-15--KHM",
-      "officialId": "kyriakos-mitsotakis",
-      "purpose": "Mitsotakis is scheduled to attend the 20th Organisation internationale de la Francophonie summit.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Kyriakos_Mitsotakis"
-        }
-      ],
-      "startDate": "2026-11-15",
-      "statusHint": "planned",
-      "type": "summit"
     },
     {
       "datePrecision": "year",
@@ -78138,6 +77849,141 @@
         }
       ],
       "startDate": "2027-01-01",
+      "statusHint": "planned",
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Split",
+        "coordinates": [
+          16.44,
+          43.51
+        ],
+        "countryCode": "HRV",
+        "region": "Europe"
+      },
+      "endDate": "2027-10-07",
+      "engagements": [],
+      "eventName": null,
+      "id": "kyriakos-mitsotakis--2027-10-07--HRV",
+      "officialId": "kyriakos-mitsotakis",
+      "purpose": "Mitsotakis is scheduled to attend the 13th EU Med Summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Kyriakos_Mitsotakis"
+        }
+      ],
+      "startDate": "2027-10-07",
+      "statusHint": "planned",
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Budapest",
+        "coordinates": [
+          19.040833333,
+          47.498333333
+        ],
+        "countryCode": "HUN",
+        "region": "Europe"
+      },
+      "endDate": "2027-10-23",
+      "engagements": [],
+      "eventName": null,
+      "id": "kyriakos-mitsotakis--2027-10-22--HUN",
+      "officialId": "kyriakos-mitsotakis",
+      "purpose": "Mitsotakis is expected to attend the 70th Anniversary Commemoration Ceremony Hungarian Revolution of 1956.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Kyriakos_Mitsotakis"
+        }
+      ],
+      "startDate": "2027-10-22",
+      "statusHint": "planned",
+      "type": "other"
+    },
+    {
+      "datePrecision": "month",
+      "destination": {
+        "city": "Antalya",
+        "coordinates": [
+          30.69556,
+          36.90812
+        ],
+        "countryCode": "TUR",
+        "region": "Asia"
+      },
+      "endDate": "2027-11-30",
+      "engagements": [],
+      "eventName": null,
+      "id": "kyriakos-mitsotakis--2027-11-01--TUR",
+      "officialId": "kyriakos-mitsotakis",
+      "purpose": "Mitsotakis is scheduled to attend the 2026 United Nations Climate Change Conference.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Kyriakos_Mitsotakis"
+        }
+      ],
+      "startDate": "2027-11-01",
+      "statusHint": "planned",
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Dublin",
+        "coordinates": [
+          -6.260277777,
+          53.349722222
+        ],
+        "countryCode": "IRL",
+        "region": "Europe"
+      },
+      "endDate": "2027-11-12",
+      "engagements": [],
+      "eventName": null,
+      "id": "kyriakos-mitsotakis--2027-11-12--IRL",
+      "officialId": "kyriakos-mitsotakis",
+      "purpose": "Mitsotakis is scheduled to attend the 9th European Political Community Summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Kyriakos_Mitsotakis"
+        }
+      ],
+      "startDate": "2027-11-12",
+      "statusHint": "planned",
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Phnom Penh",
+        "coordinates": [
+          104.921027777,
+          11.569583333
+        ],
+        "countryCode": "KHM",
+        "region": "Asia"
+      },
+      "endDate": "2027-11-16",
+      "engagements": [],
+      "eventName": null,
+      "id": "kyriakos-mitsotakis--2027-11-15--KHM",
+      "officialId": "kyriakos-mitsotakis",
+      "purpose": "Mitsotakis is scheduled to attend the 20th Organisation internationale de la Francophonie summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Kyriakos_Mitsotakis"
+        }
+      ],
+      "startDate": "2027-11-15",
       "statusHint": "planned",
       "type": "summit"
     },

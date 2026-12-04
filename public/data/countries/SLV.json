@@ -655,7 +655,7 @@
           "url": "https://en.wikipedia.org/wiki/F%C3%A9lix_Ulloa"
         }
       ],
-      "summary": "Félix Augusto Antonio Ulloa Garay (born 6 April 1951) is a Salvadoran politician, speaker, professor, and lawyer who has been the 50th Vice President of El Salvador since 2019. Prior to his tenure as vice president worked as a lawyer and university professor.",
+      "summary": "Félix Augusto Antonio Ulloa Garay (born 6 April 1951) is a Salvadoran politician, speaker, professor, and lawyer who has been the 50th Vice President of El Salvador since 2019. Prior to his tenure as vice president, he worked as a lawyer and university professor.",
       "wikidataId": "Q61022687"
     },
     {
@@ -1344,13 +1344,12 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2008-01-16",
           "id": "francisco-lainez-p1",
           "ministry": "Ministry of Foreign Affairs of El Salvador",
           "portfolio": "foreign_affairs",
-          "startDate": null,
-          "title": "Minister of Foreign Affairs of El Salvador",
-          "undated": true
+          "startDate": "2004-06-01",
+          "title": "Minister of Foreign Affairs of El Salvador"
         }
       ],
       "sources": [
@@ -2652,7 +2651,7 @@
           "url": "https://www.wikidata.org/wiki/Q18027443"
         }
       ],
-      "summary": "Civil servant, El Salvador.",
+      "summary": "",
       "wikidataId": "Q18027443"
     },
     {

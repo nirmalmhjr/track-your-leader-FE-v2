@@ -2626,7 +2626,7 @@
           "url": "https://en.wikipedia.org/wiki/Walther_Stampfli"
         }
       ],
-      "summary": "Walther Stampfli (3 December 1884 in Büren, Solothurn – 11 October 1965) was a Swiss politician and member of the Swiss Federal Council (1940–1947). He was elected to the Federal Council on 18 July 1940 and handed over office on 31 December 1947.",
+      "summary": "Walther Stampfli (3 December 1884 – 11 October 1965) was a Swiss politician and member of the Swiss Federal Council (1940–1947). He was elected to the Federal Council on 18 July 1940 and handed over office on 31 December 1947.",
       "wikidataId": "Q205316"
     },
     {
@@ -4301,7 +4301,7 @@
           "url": "https://www.wikidata.org/wiki/Q96473636"
         }
       ],
-      "summary": "Politician, Switzerland.",
+      "summary": "",
       "wikidataId": "Q96473636"
     },
     {
@@ -4359,7 +4359,7 @@
           "url": "https://www.wikidata.org/wiki/Q137210418"
         }
       ],
-      "summary": "Politician, Switzerland.",
+      "summary": "",
       "wikidataId": "Q137210418"
     },
     {
@@ -4469,7 +4469,7 @@
       "countryCode": "CHE",
       "fullName": "Armin Hartmann",
       "id": "armin-hartmann",
-      "party": null,
+      "party": "Swiss People's Party",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Armin_Hartmann_1000px.jpg?width=160",
       "positions": [
         {
@@ -4492,6 +4492,48 @@
       ],
       "summary": "",
       "wikidataId": "Q123670057"
+    },
+    {
+      "aliases": [],
+      "countryCode": "CHE",
+      "fullName": "Arnold Schneider",
+      "id": "arnold-schneider",
+      "party": "Free Democratic Party",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "arnold-schneider-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Councillor of State",
+          "undated": true
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "arnold-schneider-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the Swiss National Council",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q94832547"
+        }
+      ],
+      "summary": "Swiss politician (1920-1992).",
+      "wikidataId": "Q94832547"
     },
     {
       "aliases": [],
@@ -4570,7 +4612,7 @@
           "url": "https://www.wikidata.org/wiki/Q133689314"
         }
       ],
-      "summary": "Politician, Switzerland.",
+      "summary": "",
       "wikidataId": "Q133689314"
     },
     {
@@ -4669,7 +4711,7 @@
           "id": "august-roth-p3",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1928-01-01",
+          "startDate": "1935-01-01",
           "title": "Member of the Swiss National Council"
         },
         {
@@ -4680,7 +4722,7 @@
           "id": "august-roth-p4",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1935-01-01",
+          "startDate": "1928-01-01",
           "title": "Member of the Swiss National Council"
         }
       ],
@@ -4765,7 +4807,7 @@
           "url": "https://www.wikidata.org/wiki/Q135686873"
         }
       ],
-      "summary": "Politician, Switzerland.",
+      "summary": "",
       "wikidataId": "Q135686873"
     },
     {
@@ -4784,7 +4826,7 @@
           "id": "bernard-ziegler-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1985-11-11",
+          "startDate": "1985-11-25",
           "title": "Councillor of State of Geneva"
         },
         {
@@ -5007,7 +5049,7 @@
           "url": "https://www.wikidata.org/wiki/Q117797582"
         }
       ],
-      "summary": "Politician, Switzerland.",
+      "summary": "",
       "wikidataId": "Q117797582"
     },
     {
@@ -5446,6 +5488,35 @@
       "wikidataId": "Q138722263"
     },
     {
+      "aliases": [],
+      "countryCode": "CHE",
+      "fullName": "Christian Vitta",
+      "id": "christian-vitta",
+      "party": "FDP.The Liberals",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Christian.Vitta.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2027-01-01",
+          "id": "christian-vitta-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2015-01-01",
+          "title": "Councillor of State of Ticino"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q37470679"
+        }
+      ],
+      "summary": "Swiss politician.",
+      "wikidataId": "Q37470679"
+    },
+    {
       "aliases": [
         "Christine Haesler"
       ],
@@ -5542,6 +5613,36 @@
       ],
       "summary": "Swiss politician.",
       "wikidataId": "Q27468237"
+    },
+    {
+      "aliases": [],
+      "countryCode": "CHE",
+      "fullName": "Christoph Brutschin",
+      "id": "christoph-brutschin",
+      "party": "Social Democratic Party of Switzerland",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "christoph-brutschin-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Councillor of State",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q121599"
+        }
+      ],
+      "summary": "Swiss politician.",
+      "wikidataId": "Q121599"
     },
     {
       "aliases": [],
@@ -5769,7 +5870,7 @@
           "url": "https://www.wikidata.org/wiki/Q51023032"
         }
       ],
-      "summary": "Politician, Switzerland.",
+      "summary": "",
       "wikidataId": "Q51023032"
     },
     {
@@ -5809,7 +5910,7 @@
           "url": "https://www.wikidata.org/wiki/Q111342310"
         }
       ],
-      "summary": "Politician, Switzerland.",
+      "summary": "",
       "wikidataId": "Q111342310"
     },
     {
@@ -6419,7 +6520,7 @@
           "url": "https://www.wikidata.org/wiki/Q137210454"
         }
       ],
-      "summary": "Politician, Switzerland.",
+      "summary": "",
       "wikidataId": "Q137210454"
     },
     {
@@ -6998,7 +7099,7 @@
           "url": "https://www.wikidata.org/wiki/Q132860426"
         }
       ],
-      "summary": "Politician, Switzerland.",
+      "summary": "",
       "wikidataId": "Q132860426"
     },
     {
@@ -7924,7 +8025,7 @@
           "url": "https://www.wikidata.org/wiki/Q4668150"
         }
       ],
-      "summary": "Politician (1889-1950).",
+      "summary": "Swiss politician (1889-1950).",
       "wikidataId": "Q4668150"
     },
     {
@@ -8686,7 +8787,7 @@
           "url": "https://www.wikidata.org/wiki/Q134606552"
         }
       ],
-      "summary": "Politician, Switzerland.",
+      "summary": "",
       "wikidataId": "Q134606552"
     },
     {
@@ -9032,7 +9133,7 @@
           "url": "https://www.wikidata.org/wiki/Q114356312"
         }
       ],
-      "summary": "Politician, Switzerland.",
+      "summary": "",
       "wikidataId": "Q114356312"
     },
     {
@@ -9193,6 +9294,50 @@
       ],
       "summary": "Swiss politician (1902-1969).",
       "wikidataId": "Q59467437"
+    },
+    {
+      "aliases": [],
+      "countryCode": "CHE",
+      "fullName": "Maja Riniker",
+      "id": "maja-riniker",
+      "party": "FDP.The Liberals",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Maja_Riniker_(2023).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "maja-riniker-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2027-01-01",
+          "title": "Councillor of State of Aargau"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2026-12-31",
+          "id": "maja-riniker-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2019-12-02",
+          "title": "Member of the Swiss National Council"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q77074968"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Maja_Riniker"
+        }
+      ],
+      "summary": "Maja Regula Riniker is a Swiss economist and politician who currently serves on the National Council (Switzerland) for The Liberals since 2019. She was President of the National Council from 2024 to 2025.",
+      "wikidataId": "Q77074968"
     },
     {
       "aliases": [
@@ -9396,6 +9541,61 @@
     {
       "aliases": [],
       "countryCode": "CHE",
+      "fullName": "Marina Carobbio Guscetti",
+      "id": "marina-carobbio-guscetti",
+      "party": "Social Democratic Party of Switzerland",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Marina_Carobbio_Guscetti_(2019).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "marina-carobbio-guscetti-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2023-06-01",
+          "title": "Councillor of State of Ticino"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2023-04-06",
+          "id": "marina-carobbio-guscetti-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2019-12-02",
+          "title": "Member of the Swiss Council of States"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2019-11-01",
+          "id": "marina-carobbio-guscetti-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2007-06-04",
+          "title": "Member of the Swiss National Council"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q118310"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Marina_Carobbio_Guscetti"
+        }
+      ],
+      "summary": "Marina Carobbio Guscetti (born 12 June 1966) is a Swiss politician of the Social Democratic Party of Switzerland (SP/PS) of which she has been the vice-chairwoman since 1 March 2008. She was the president of the National Council in 2018–2019 and became a Councillor of States in December 2019.",
+      "wikidataId": "Q118310"
+    },
+    {
+      "aliases": [],
+      "countryCode": "CHE",
       "fullName": "Marina Masoni",
       "id": "marina-masoni",
       "party": "Free Democratic Party of Switzerland",
@@ -9520,6 +9720,35 @@
     {
       "aliases": [],
       "countryCode": "CHE",
+      "fullName": "Markus Eigenmann",
+      "id": "markus-eigenmann",
+      "party": "FDP.The Liberals",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "markus-eigenmann-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-01-01",
+          "title": "Councillor of State of Basel-Land"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141930599"
+        }
+      ],
+      "summary": "",
+      "wikidataId": "Q141930599"
+    },
+    {
+      "aliases": [],
+      "countryCode": "CHE",
       "fullName": "Markus Heer",
       "id": "markus-heer",
       "party": "Social Democratic Party of Switzerland",
@@ -9543,7 +9772,7 @@
           "url": "https://www.wikidata.org/wiki/Q115593332"
         }
       ],
-      "summary": "Politician, Switzerland.",
+      "summary": "",
       "wikidataId": "Q115593332"
     },
     {
@@ -9612,7 +9841,7 @@
           "url": "https://www.wikidata.org/wiki/Q112065220"
         }
       ],
-      "summary": "Politician, Switzerland.",
+      "summary": "",
       "wikidataId": "Q112065220"
     },
     {
@@ -9766,7 +9995,7 @@
           "url": "https://www.wikidata.org/wiki/Q130598706"
         }
       ],
-      "summary": "Politician, Switzerland.",
+      "summary": "",
       "wikidataId": "Q130598706"
     },
     {
@@ -9898,7 +10127,7 @@
       "countryCode": "CHE",
       "fullName": "Michaela Tschuor",
       "id": "michaela-tschuor",
-      "party": null,
+      "party": "The Centre",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/MichaelaTschuor-1.jpg?width=160",
       "positions": [
         {
@@ -10131,6 +10360,46 @@
       ],
       "summary": "Swiss politician.",
       "wikidataId": "Q24703507"
+    },
+    {
+      "aliases": [],
+      "countryCode": "CHE",
+      "fullName": "Norman Gobbi",
+      "id": "norman-gobbi",
+      "party": "Ticino League",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Norman_Gobbi%2C_2017_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "norman-gobbi-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2011-01-01",
+          "title": "Councillor of State of Ticino"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2011-04-14",
+          "id": "norman-gobbi-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2010-03-01",
+          "title": "Member of the Swiss National Council"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q117269"
+        }
+      ],
+      "summary": "Swiss politician and entrepreneur.",
+      "wikidataId": "Q117269"
     },
     {
       "aliases": [],
@@ -10609,7 +10878,7 @@
           "url": "https://www.wikidata.org/wiki/Q111509883"
         }
       ],
-      "summary": "Politician, Switzerland.",
+      "summary": "",
       "wikidataId": "Q111509883"
     },
     {
@@ -10810,8 +11079,52 @@
           "url": "https://www.wikidata.org/wiki/Q107096409"
         }
       ],
-      "summary": "Politician, Switzerland.",
+      "summary": "",
       "wikidataId": "Q107096409"
+    },
+    {
+      "aliases": [],
+      "countryCode": "CHE",
+      "fullName": "Piero Marchesi",
+      "id": "piero-marchesi",
+      "party": "Swiss People's Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Piero_Marchesi_(2023).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "piero-marchesi-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-10-01",
+          "title": "Councillor of State of Ticino"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2026-09-24",
+          "id": "piero-marchesi-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2019-12-02",
+          "title": "Member of the Swiss National Council"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q77073233"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Piero_Marchesi"
+        }
+      ],
+      "summary": "Piero Marchesi (born 19 September 1981) is a Swiss businessman and politician. He currently serves as a member of the National Council (Switzerland) for the Swiss People's Party since 2019.",
+      "wikidataId": "Q77073233"
     },
     {
       "aliases": [],
@@ -11008,6 +11321,46 @@
     {
       "aliases": [],
       "countryCode": "CHE",
+      "fullName": "Raffaele De Rosa",
+      "id": "raffaele-de-rosa",
+      "party": "Christian Democratic People's Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Raffaele_De_Rosa.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "raffaele-de-rosa-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2019-01-01",
+          "title": "Councillor of State of Ticino"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2019-01-01",
+          "id": "raffaele-de-rosa-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2003-01-01",
+          "title": "Member of the Grand Council of Ticino"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q63093018"
+        }
+      ],
+      "summary": "",
+      "wikidataId": "Q63093018"
+    },
+    {
+      "aliases": [],
+      "countryCode": "CHE",
       "fullName": "Raphaël Ciocchi",
       "id": "raphael-ciocchi",
       "party": "Social Democratic Party of Switzerland",
@@ -11042,7 +11395,7 @@
           "url": "https://www.wikidata.org/wiki/Q137221724"
         }
       ],
-      "summary": "Politician, Switzerland.",
+      "summary": "",
       "wikidataId": "Q137221724"
     },
     {
@@ -11312,7 +11665,7 @@
           "url": "https://www.wikidata.org/wiki/Q136653163"
         }
       ],
-      "summary": "Politician, Switzerland.",
+      "summary": "",
       "wikidataId": "Q136653163"
     },
     {
@@ -11505,7 +11858,7 @@
           "url": "https://www.wikidata.org/wiki/Q109814370"
         }
       ],
-      "summary": "Politician, Switzerland.",
+      "summary": "",
       "wikidataId": "Q109814370"
     },
     {
@@ -11830,7 +12183,7 @@
           "url": "https://www.wikidata.org/wiki/Q133295302"
         }
       ],
-      "summary": "Commercial, Switzerland.",
+      "summary": "",
       "wikidataId": "Q133295302"
     },
     {
@@ -11862,7 +12215,7 @@
           "url": "https://www.wikidata.org/wiki/Q133228177"
         }
       ],
-      "summary": "Politician, Switzerland.",
+      "summary": "",
       "wikidataId": "Q133228177"
     },
     {
@@ -12099,7 +12452,7 @@
           "url": "https://www.wikidata.org/wiki/Q109781783"
         }
       ],
-      "summary": "Politician, Switzerland.",
+      "summary": "",
       "wikidataId": "Q109781783"
     },
     {
@@ -12230,7 +12583,7 @@
           "url": "https://www.wikidata.org/wiki/Q116771480"
         }
       ],
-      "summary": "Politician, Switzerland.",
+      "summary": "",
       "wikidataId": "Q116771480"
     },
     {
@@ -12417,7 +12770,7 @@
           "url": "https://www.wikidata.org/wiki/Q111551912"
         }
       ],
-      "summary": "Politician, Switzerland.",
+      "summary": "",
       "wikidataId": "Q111551912"
     },
     {
@@ -12508,7 +12861,7 @@
           "url": "https://www.wikidata.org/wiki/Q111580278"
         }
       ],
-      "summary": "Politician, Switzerland.",
+      "summary": "",
       "wikidataId": "Q111580278"
     },
     {
@@ -12743,6 +13096,36 @@
     {
       "aliases": [],
       "countryCode": "CHE",
+      "fullName": "Werner Spitteler",
+      "id": "werner-spitteler",
+      "party": "Swiss People's Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/ETH-BIB-Werner_Spitteler%2C_Regierungsrat%2C_Basel-Landschaft-Com_LC1501-00S-018-001.tif?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "werner-spitteler-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Councillor of State",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q71269620"
+        }
+      ],
+      "summary": "(1940-2019).",
+      "wikidataId": "Q71269620"
+    },
+    {
+      "aliases": [],
+      "countryCode": "CHE",
       "fullName": "Wilhelm Schnyder",
       "id": "wilhelm-schnyder",
       "party": "Neo – The Social-liberal Centre",
@@ -12777,7 +13160,7 @@
           "url": "https://www.wikidata.org/wiki/Q133460225"
         }
       ],
-      "summary": "Politician, Switzerland.",
+      "summary": "",
       "wikidataId": "Q133460225"
     },
     {
@@ -12809,7 +13192,7 @@
           "url": "https://www.wikidata.org/wiki/Q3568369"
         }
       ],
-      "summary": "(1897-1972).",
+      "summary": "Swiss politician (1897-1972).",
       "wikidataId": "Q3568369"
     },
     {
@@ -13598,6 +13981,47 @@
     {
       "aliases": [],
       "countryCode": "CHE",
+      "fullName": "Alfred Müller",
+      "id": "alfred-muller-che",
+      "party": "Free Democratic Party of Switzerland",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1951-01-01",
+          "id": "alfred-muller-che-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1935-01-01",
+          "title": "Member of the Swiss National Council"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "alfred-muller-che-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Councillor of State",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q99214367"
+        }
+      ],
+      "summary": "Swiss politician (1887-1945).",
+      "wikidataId": "Q99214367"
+    },
+    {
+      "aliases": [],
+      "countryCode": "CHE",
       "fullName": "Benjamin Mühlemann",
       "id": "benjamin-muhlemann",
       "party": "FDP.The Liberals",
@@ -13959,6 +14383,18 @@
           "portfolio": null,
           "startDate": "2008-04-27",
           "title": "Councillor of State of Appenzell Innerrhoden"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": null,
+          "id": "daniel-fassler-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Landammann",
+          "undated": true
         }
       ],
       "sources": [
@@ -14072,6 +14508,59 @@
       ],
       "summary": "Eva Herzog (born 25 December 1961) is a Swiss politician who has represented the Basel-Stadt canton in the Council of States since 2019 and served as President of the Council in 2023–2024. She is a member of the Social Democratic Party (SP/PS).",
       "wikidataId": "Q117833"
+    },
+    {
+      "aliases": [
+        "François Maurice Peyrot"
+      ],
+      "countryCode": "CHE",
+      "fullName": "François Peyrot",
+      "id": "francois-peyrot",
+      "party": "Liberal Party of Switzerland",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/ETH-BIB-Fran%C3%A7ois_Peyrot-Com_L20-0941-0108.tif?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1975-11-30",
+          "id": "francois-peyrot-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1971-11-29",
+          "title": "Member of the Swiss National Council"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1969-12-15",
+          "id": "francois-peyrot-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1961-12-18",
+          "title": "Councillor of State of Geneva"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1961-11-01",
+          "id": "francois-peyrot-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1954-11-07",
+          "title": "Member of the Grand Council of Geneva"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q78068499"
+        }
+      ],
+      "summary": "Swiss architect and politician (1918-1998).",
+      "wikidataId": "Q78068499"
     },
     {
       "aliases": [],
@@ -14901,6 +15390,19 @@
           "portfolio": null,
           "startDate": "1944-01-01",
           "title": "Councillor of State of Schaffhausen"
+        },
+        {
+          "categories": [
+            "judiciary"
+          ],
+          "countryCode": "DEU",
+          "endDate": null,
+          "id": "kurt-schoch-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Federal judge",
+          "undated": true
         }
       ],
       "sources": [
@@ -21287,8 +21789,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -28229,8 +28731,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -29737,8 +30239,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",

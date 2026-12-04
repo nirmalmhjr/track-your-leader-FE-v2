@@ -12,7 +12,7 @@
           "categories": [
             "head_of_state"
           ],
-          "endDate": null,
+          "endDate": "2026-10-12",
           "id": "alar-karis-p1",
           "ministry": null,
           "portfolio": null,
@@ -30,7 +30,7 @@
           "url": "https://en.wikipedia.org/wiki/Alar_Karis"
         }
       ],
-      "summary": "Alar Karis is the sixth president of Estonia, having taken office on 11 October 2021. He previously worked as molecular geneticist, developmental biologist, and Estonian civil servant.",
+      "summary": "Alar Karis is an Estonian scientist (molecular geneticist and developmental biologist), civil servant and politician who served as the sixth president of Estonia from 11 October 2021 to 12 October 2026.",
       "wikidataId": "Q12358575"
     },
     {
@@ -622,6 +622,41 @@
     },
     {
       "aliases": [
+        "Ülle Anton"
+      ],
+      "countryCode": "EST",
+      "fullName": "Ülle Madise",
+      "id": "ulle-madise",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Visit_of_%C3%9Clle_Madise_to_Latvia%2C_13_October_2026_-_03_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "endDate": null,
+          "id": "ulle-madise-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-10-12",
+          "title": "President of Estonia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q16407395"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/%C3%9Clle_Madise"
+        }
+      ],
+      "summary": "Ülle Madise is an Estonian legal scholar and politician who is the seventh president of Estonia, since 12 October 2026. She previously served as Chancellor of Justice from 2015 to 2026, having left the position upon assuming the presidency.",
+      "wikidataId": "Q16407395"
+    },
+    {
+      "aliases": [
         "Arnold Tynuvich Veimer"
       ],
       "countryCode": "EST",
@@ -781,7 +816,7 @@
           "id": "kristen-michal-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2016-11-23",
+          "startDate": "2019-04-04",
           "title": "Member of the Riigikogu"
         },
         {
@@ -792,7 +827,7 @@
           "id": "kristen-michal-p3",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2019-04-04",
+          "startDate": "2016-11-23",
           "title": "Member of the Riigikogu"
         },
         {
@@ -1030,7 +1065,7 @@
           "url": "https://en.wikipedia.org/wiki/Valter_Klauson"
         }
       ],
-      "summary": "Valter Klauson (2 January 1914 – 5 December 1988) was a Soviet and Estonian politician. From 1961 to 1984, he was a Chairman of the Council of Ministers of the Estonian Soviet Socialist Republic.",
+      "summary": "Valter Klauson (2 January 1914 – 5 December 1988) was a Soviet and Estonian politician. From 1961 to 1984, he was the Chairman of the Council of Ministers of the Estonian Soviet Socialist Republic.",
       "wikidataId": "Q2509578"
     },
     {
@@ -1759,6 +1794,17 @@
           ],
           "endDate": null,
           "id": "erkki-keldo-p1",
+          "ministry": "Ministry of Energy and Environment",
+          "portfolio": "energy",
+          "startDate": "2026-12-01",
+          "title": "Minister of Energy and Environment"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-12-01",
+          "id": "erkki-keldo-p2",
           "ministry": "Ministry of Economy and Industry",
           "portfolio": "trade",
           "startDate": null,
@@ -1769,7 +1815,7 @@
             "legislator"
           ],
           "endDate": "2024-07-22",
-          "id": "erkki-keldo-p2",
+          "id": "erkki-keldo-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2023-04-03",
@@ -1780,7 +1826,7 @@
             "legislator"
           ],
           "endDate": "2023-04-03",
-          "id": "erkki-keldo-p3",
+          "id": "erkki-keldo-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2019-04-04",
@@ -1968,21 +2014,10 @@
         },
         {
           "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "hanno-pevkur-p2",
-          "ministry": "Ministry of Defense",
-          "portfolio": "defence",
-          "startDate": null,
-          "title": "Minister of Defense"
-        },
-        {
-          "categories": [
             "legislator"
           ],
           "endDate": null,
-          "id": "hanno-pevkur-p3",
+          "id": "hanno-pevkur-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "2007-04-05",
@@ -1993,11 +2028,22 @@
             "legislator"
           ],
           "endDate": null,
-          "id": "hanno-pevkur-p4",
+          "id": "hanno-pevkur-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2016-11-23",
           "title": "Member of the Riigikogu"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-12-01",
+          "id": "hanno-pevkur-p4",
+          "ministry": "Ministry of Defense",
+          "portfolio": "defence",
+          "startDate": null,
+          "title": "Minister of Defense"
         },
         {
           "categories": [
@@ -2203,7 +2249,7 @@
           "id": "heidy-purga-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2015-03-30",
+          "startDate": "2019-04-04",
           "title": "Member of the Riigikogu"
         },
         {
@@ -2214,7 +2260,7 @@
           "id": "heidy-purga-p3",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2019-04-04",
+          "startDate": "2015-03-30",
           "title": "Member of the Riigikogu"
         }
       ],
@@ -2297,6 +2343,39 @@
     {
       "aliases": [],
       "countryCode": "EST",
+      "fullName": "Hendrik Johannes Terras",
+      "id": "hendrik-johannes-terras",
+      "party": "Estonia 200",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hendrik_Johannes_Terras.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "hendrik-johannes-terras-p1",
+          "ministry": "Ministry of Regional Affairs and Agriculture",
+          "portfolio": "agriculture",
+          "startDate": "2026-12-01",
+          "title": "Minister of Regional Affairs and Agriculture"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/estonia/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hendrik_Johannes_Terras"
+        }
+      ],
+      "summary": "Hendrik Johannes Terras (born 14 June 1993) is an Estonian politician, he is the current Minister of Regional Affairs and Agriculture (since 25 March 2025). He was previously a member of the XV Riigikogu.",
+      "wikidataId": "Q117404882"
+    },
+    {
+      "aliases": [],
+      "countryCode": "EST",
       "fullName": "Henrik Hololei",
       "id": "henrik-hololei",
       "party": "National Coalition Party Pro Patria",
@@ -2326,6 +2405,73 @@
       ],
       "summary": "Henrik Hololei (born 1 April 1970) is an Estonian civil servant and former politician. He served as director-general for mobility and transport of the European Commission (DG MOVE) from 2015 to 2023, then as a senior adviser (hors classe) in the commission's Directorate-General for International Partnerships (DG INTPA).",
       "wikidataId": "Q20528712"
+    },
+    {
+      "aliases": [],
+      "countryCode": "EST",
+      "fullName": "Igor Taro",
+      "id": "igor-taro",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Justice_and_Home_Affairs_Council_Trilateral_meeting%2C_DK-EE-LV_2025-06-13_(cropped)_(2).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "igor-taro-p1",
+          "ministry": "Ministry of the Interior",
+          "portfolio": "home_affairs",
+          "startDate": "2026-12-01",
+          "title": "Minister of the Interior"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2025-01-01",
+          "id": "igor-taro-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2023-01-01",
+          "title": "Member of the Riigikogu"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2017-10-25",
+          "id": "igor-taro-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2016-07-01",
+          "title": "Põlva county governor"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "igor-taro-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the Riigikogu",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/estonia/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Igor_Taro"
+        }
+      ],
+      "summary": "Igor Taro (1 August 1981) is an Estonian journalist and politician, who is the current Minister of the Interior. He previously served as a member of the XV Riigikogu.",
+      "wikidataId": "Q29419756"
     },
     {
       "aliases": [],
@@ -3135,6 +3281,52 @@
       "wikidataId": "Q73278011"
     },
     {
+      "aliases": [
+        "Karmen Palts"
+      ],
+      "countryCode": "EST",
+      "fullName": "Karmen Joller",
+      "id": "karmen-joller",
+      "party": "Estonian Reform Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Karmen_Joller_2021._aasta_Arvamusfestivali_vaimse_tervise_alal.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "karmen-joller-p1",
+          "ministry": "Ministry of Social Affairs (covers health)",
+          "portfolio": "health",
+          "startDate": "2026-12-01",
+          "title": "Minister of Social Affairs (covers health)"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2025-03-25",
+          "id": "karmen-joller-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2023-04-01",
+          "title": "Member of the Riigikogu"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/estonia/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Karmen_Joller"
+        }
+      ],
+      "summary": "Karmen Joller is an Estonian family doctor and politician. A member of the Reform Party, currently serves as the Minister of Social Affairs of Estonia.",
+      "wikidataId": "Q61110111"
+    },
+    {
       "aliases": [],
       "countryCode": "EST",
       "fullName": "Kristian Jaani",
@@ -3164,7 +3356,7 @@
           "url": "https://en.wikipedia.org/wiki/Kristian_Jaani"
         }
       ],
-      "summary": "Kristian Jaani (born 11 December 1976) is an Estonian politician and a former high-ranking police officer. He served as Minister of the Interior in the cabinet of Prime Minister Kaja Kallas from 2021 to 2022.",
+      "summary": "Kristian Jaani (born 11 December 1976) is an Estonian high-ranking police officer and former Minister of the Interior. He served as Minister of the Interior in the cabinet of Prime Minister Kaja Kallas from 2021 to 2022.",
       "wikidataId": "Q98122403"
     },
     {
@@ -3232,6 +3424,39 @@
       ],
       "summary": "Kristjan Järvan (born 10 October 1990) is an Estonian politician. Deputy mayor of Tallinn in charge of transportation since 14 April 2024.",
       "wikidataId": "Q113138530"
+    },
+    {
+      "aliases": [],
+      "countryCode": "EST",
+      "fullName": "Kuldar Leis",
+      "id": "kuldar-leis",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kuldar_Leis_(P-067812-00-23)_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "kuldar-leis-p1",
+          "ministry": "Ministry of Infrastructure",
+          "portfolio": null,
+          "startDate": "2026-12-01",
+          "title": "Minister of Infrastructure"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/estonia/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kuldar_Leis"
+        }
+      ],
+      "summary": "Kuldar Leis (born 29 May 1968) is an Estonian politician serving as minister of infrastructure since 2025. From 2017 to 2020, he served as chairman of Operail.",
+      "wikidataId": "Q133519379"
     },
     {
       "aliases": [],
@@ -3309,7 +3534,7 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2026-12-01",
           "id": "lauri-laanemets-est-p1",
           "ministry": "Ministry of the Interior",
           "portfolio": "home_affairs",
@@ -3489,6 +3714,39 @@
       ],
       "summary": "Liia Hänni is an Estonian astrophysicist, social activist and former politician who voted for the Estonian restoration of Independence.",
       "wikidataId": "Q955751"
+    },
+    {
+      "aliases": [],
+      "countryCode": "EST",
+      "fullName": "Liina Vahtras",
+      "id": "liina-vahtras",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "liina-vahtras-p1",
+          "ministry": "Ministry of Economy and Industry",
+          "portfolio": "trade",
+          "startDate": "2026-12-01",
+          "title": "Minister of Economy and Industry"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/estonia/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Liina_Vahtras"
+        }
+      ],
+      "summary": "Liina Vahtras (born 18 January 1979) is an Estonian civil servant, entrepreneur and politician serving as Minister of Economy and Industry since 2026. From 2023 to 2026, she served as head of the e-residency department of the Estonian Business and Innovation Agency.",
+      "wikidataId": "Q141478327"
     },
     {
       "aliases": [],
@@ -3954,6 +4212,50 @@
     {
       "aliases": [],
       "countryCode": "EST",
+      "fullName": "Martin Herem",
+      "id": "martin-herem",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Estonia_Independence_Day_Parade_(5127690)_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "martin-herem-p1",
+          "ministry": "Ministry of Defense",
+          "portfolio": "defence",
+          "startDate": "2026-12-01",
+          "title": "Minister of Defense"
+        },
+        {
+          "categories": [
+            "military_leader"
+          ],
+          "endDate": "2024-06-30",
+          "id": "martin-herem-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2018-12-05",
+          "title": "Commander of the Estonian Defence Forces"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/estonia/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Martin_Herem"
+        }
+      ],
+      "summary": "Martin Herem (born 17 December 1973) is an Estonian General and has served as Minister of Defence since September 2026. He was the Commander of the Estonian Defence Forces from 2018 to 2024.",
+      "wikidataId": "Q28790814"
+    },
+    {
+      "aliases": [],
+      "countryCode": "EST",
       "fullName": "Mihkel Pärnoja",
       "id": "mihkel-parnoja",
       "party": null,
@@ -4320,7 +4622,7 @@
       "fullName": "Paul Varul",
       "id": "paul-varul",
       "party": "Estonian Coalition Party",
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul_Varul_2022.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -4484,21 +4786,21 @@
           ],
           "endDate": null,
           "id": "piret-hartman-p1",
-          "ministry": "Ministry of Regional Affairs and Agriculture",
-          "portfolio": "agriculture",
-          "startDate": null,
-          "title": "Minister of Regional Affairs and Agriculture"
+          "ministry": "Ministry of Rural Affairs",
+          "portfolio": null,
+          "startDate": "2024-04-29",
+          "title": "Minister of Rural Affairs"
         },
         {
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2026-12-01",
           "id": "piret-hartman-p2",
-          "ministry": "Ministry of Rural Affairs",
-          "portfolio": null,
-          "startDate": "2024-04-29",
-          "title": "Minister of Rural Affairs"
+          "ministry": "Ministry of Regional Affairs and Agriculture",
+          "portfolio": "agriculture",
+          "startDate": null,
+          "title": "Minister of Regional Affairs and Agriculture"
         },
         {
           "categories": [
@@ -4759,7 +5061,7 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2026-12-01",
           "id": "riina-sikkut-p1",
           "ministry": "Ministry of Health",
           "portfolio": "health",
@@ -5019,11 +5321,11 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2026-12-01",
           "id": "signe-riisalo-p1",
           "ministry": "Ministry of Social Protection",
           "portfolio": "social_affairs",
-          "startDate": "2022-07-18",
+          "startDate": null,
           "title": "Minister of Social Protection"
         },
         {
@@ -5805,7 +6107,7 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2026-12-01",
           "id": "vladimir-svet-p1",
           "ministry": "Ministry of Infrastructure",
           "portfolio": null,
@@ -5904,61 +6206,6 @@
       "wikidataId": "Q16405288"
     },
     {
-      "aliases": [],
-      "countryCode": "EST",
-      "fullName": "Yoko Alender",
-      "id": "yoko-alender",
-      "party": "Estonian Reform Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alender%2C_Yoko.IMG_2599.JPG?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "yoko-alender-p1",
-          "ministry": "Ministry of Climate",
-          "portfolio": "environment",
-          "startDate": null,
-          "title": "Minister of Climate"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "yoko-alender-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2019-04-04",
-          "title": "Member of the Riigikogu"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "yoko-alender-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2015-03-30",
-          "title": "Member of the Riigikogu"
-        }
-      ],
-      "sources": [
-        {
-          "label": "CIA World Leaders",
-          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/estonia/"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Yoko_Alender"
-        }
-      ],
-      "summary": "Yoko Alender (born 13 June 1979) is an Estonian architect and politician, member of the XIII, XIV and XV Riigikogu, publisher, educator. Yoko Alender is standing as a candidate in the June 2024 European Parliament elections on the Reform Party list.",
-      "wikidataId": "Q17446896"
-    },
-    {
       "aliases": [
         "Aleksander Varma"
       ],
@@ -6032,6 +6279,76 @@
       ],
       "summary": "",
       "wikidataId": null
+    },
+    {
+      "aliases": [],
+      "countryCode": "EST",
+      "fullName": "Hannes Hanso",
+      "id": "hannes-hanso",
+      "party": "Social Democratic Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/RK_Hannes_Hanso.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "diplomat"
+          ],
+          "endDate": null,
+          "id": "hannes-hanso-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-12-01",
+          "title": "Ambassador to the US"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "hannes-hanso-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2016-11-23",
+          "title": "Member of the Riigikogu"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2016-11-23",
+          "id": "hannes-hanso-p3",
+          "ministry": "Ministry of Defence",
+          "portfolio": "defence",
+          "startDate": "2015-09-14",
+          "title": "Minister of Defence"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2015-09-14",
+          "id": "hannes-hanso-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2015-03-30",
+          "title": "Member of the Riigikogu"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q17446918"
+        },
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/estonia/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hannes_Hanso"
+        }
+      ],
+      "summary": "Hannes Hanso (born 6 October 1971) is an Estonian politician and diplomat, a former member of the Estonian Social Democratic Party. Hanso was the Minister of Defence in Taavi Rõivas' cabinet from September 2015 to November 2016.",
+      "wikidataId": "Q17446918"
     },
     {
       "aliases": [],
@@ -6162,7 +6479,7 @@
           "url": "https://en.wikipedia.org/wiki/Jonatan_Vseviov"
         }
       ],
-      "summary": "Jonatan Vseviov (born 14 August 1981) is an Estonian diplomat. He has a degree in political science from the University of Tartu.",
+      "summary": "Jonatan Vseviov (born 14 August 1981) is an Estonian diplomat and politician who is the Prime Ministerial candidate for the Social Democrats in the 2027 parliamentary election. He served as the Secretary General of the Estonian Ministry of Foreign Affairs from 2021 to 2026.",
       "wikidataId": "Q107033991"
     },
     {
@@ -6188,7 +6505,7 @@
           "categories": [
             "diplomat"
           ],
-          "endDate": null,
+          "endDate": "2026-12-01",
           "id": "kristjan-prikk-est-p2",
           "ministry": null,
           "portfolio": null,
@@ -6684,7 +7001,7 @@
           "url": "https://en.wikipedia.org/wiki/Aleksander_Jaakson"
         }
       ],
-      "summary": "Aleksander Jaakson (29 January 1892 – 2 October 1942) was an Estonian general and educator. After beginnings as a teacher in Türi, he served with the Imperial Russian Army in World War I, and was advanced to Staff Captain.",
+      "summary": "Aleksander Jaakson (29 January 1892 – 2 October 1942) was an Estonian general and educator. After beginnings as a teacher in Türi, he served with the Imperial Russian Army in World War I, and was advanced to staff captain.",
       "wikidataId": "Q2011942"
     },
     {
@@ -6905,7 +7222,7 @@
           "url": "https://en.wikipedia.org/wiki/Andres_Sutt"
         }
       ],
-      "summary": "Andres Sutt (born 11 November 1967) is an Estonian politician, the current Minister of Energy and the Environment (since 25 March 2025). He served as Minister of Entrepreneurship and Information Technology in the cabinet of Prime Minister Kaja Kallas.",
+      "summary": "Andres Sutt (born 11 November 1967) is an Estonian politician. He served as Minister of Energy and the Environment in the cabinet of Prime Minister Kristen Michal, and previously as Minister of Entrepreneurship and Information Technology in the cabinet of Prime Minister Kaja Kallas.",
       "wikidataId": "Q62975823"
     },
     {
@@ -7446,7 +7763,7 @@
           "id": "eiki-nestor-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2015-03-30",
+          "startDate": "2007-03-27",
           "title": "Member of the Riigikogu"
         },
         {
@@ -7457,7 +7774,7 @@
           "id": "eiki-nestor-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2007-03-27",
+          "startDate": "2015-03-30",
           "title": "Member of the Riigikogu"
         },
         {
@@ -7557,7 +7874,7 @@
       "fullName": "Endel Lippmaa",
       "id": "endel-lippmaa",
       "party": "Popular Front of Estonia",
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Endel_Lippmaa_2006.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -7622,7 +7939,7 @@
           "id": "erki-savisaar-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2015-03-30",
+          "startDate": "2022-06-03",
           "title": "Member of the Riigikogu"
         },
         {
@@ -7633,7 +7950,7 @@
           "id": "erki-savisaar-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2022-06-03",
+          "startDate": "2015-03-30",
           "title": "Member of the Riigikogu"
         },
         {
@@ -7726,61 +8043,6 @@
       ],
       "summary": "Ester Tuiksoo (born 5 March 1965, in Põlva) is an Estonian politician and business executive. She has been a member of the XI and XII Riigikogu, representing the People's Union of Estonia and from 2010, the Estonian Centre Party.",
       "wikidataId": "Q293175"
-    },
-    {
-      "aliases": [],
-      "countryCode": "EST",
-      "fullName": "Hannes Hanso",
-      "id": "hannes-hanso",
-      "party": "Social Democratic Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/RK_Hannes_Hanso.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "hannes-hanso-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2016-11-23",
-          "title": "Member of the Riigikogu"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2016-11-23",
-          "id": "hannes-hanso-p2",
-          "ministry": "Ministry of Defence",
-          "portfolio": "defence",
-          "startDate": "2015-09-14",
-          "title": "Minister of Defence"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2015-09-14",
-          "id": "hannes-hanso-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2015-03-30",
-          "title": "Member of the Riigikogu"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q17446918"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Hannes_Hanso"
-        }
-      ],
-      "summary": "Hannes Hanso (born 6 October 1971) is an Estonian politician and diplomat, a former member of the Estonian Social Democratic Party. Hanso was the Minister of Defence in Taavi Rõivas' cabinet from September 2015 to November 2016.",
-      "wikidataId": "Q17446918"
     },
     {
       "aliases": [
@@ -7911,7 +8173,7 @@
           "id": "helir-valdor-seeder-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2004-01-01",
+          "startDate": "2019-04-04",
           "title": "Member of the Riigikogu"
         },
         {
@@ -7933,7 +8195,7 @@
           "id": "helir-valdor-seeder-p3",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2019-04-04",
+          "startDate": "2004-01-01",
           "title": "Member of the Riigikogu"
         },
         {
@@ -8010,7 +8272,7 @@
           "id": "helmen-kutt-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2019-04-04",
+          "startDate": "2015-03-30",
           "title": "Member of the Riigikogu"
         },
         {
@@ -8021,7 +8283,7 @@
           "id": "helmen-kutt-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2015-03-30",
+          "startDate": "2019-04-04",
           "title": "Member of the Riigikogu"
         },
         {
@@ -8117,7 +8379,7 @@
           "url": "https://en.wikipedia.org/wiki/Hugo_Villi_Kukke"
         }
       ],
-      "summary": "Hugo Villi Kukke (1 March 1898, in Pala Parish (now Peipsiääre Parish), Kreis Dorpat – 3 August 1942, Sverdlovsk, Russian SFSR) was an Estonian politician and newspaper editor. He was a member of the IV Riigikogu and V Riigikogu.",
+      "summary": "Hugo Villi Kukke (1 March 1898 in Pala Parish (now Peipsiääre Parish), Kreis Dorpat – 3 August 1942 in Sverdlovsk, Russian SFSR) was an Estonian politician and newspaper editor. He was a member of the IV Riigikogu and V Riigikogu.",
       "wikidataId": "Q12364101"
     },
     {
@@ -8136,7 +8398,7 @@
           "id": "indrek-saar-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2007-03-27",
+          "startDate": "2019-04-04",
           "title": "Member of the Riigikogu"
         },
         {
@@ -8147,7 +8409,7 @@
           "id": "indrek-saar-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2019-04-04",
+          "startDate": "2007-03-27",
           "title": "Member of the Riigikogu"
         },
         {
@@ -9142,7 +9404,7 @@
           "id": "juri-ratas-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2021-01-26",
+          "startDate": "2007-03-27",
           "title": "Member of the Riigikogu"
         },
         {
@@ -9153,7 +9415,7 @@
           "id": "juri-ratas-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2007-03-27",
+          "startDate": "2021-01-26",
           "title": "Member of the Riigikogu"
         },
         {
@@ -9290,7 +9552,7 @@
           "url": "https://en.wikipedia.org/wiki/Kadri_Simson"
         }
       ],
-      "summary": "Kadri Simson (née Must, born 22 January 1977) is an Estonian politician, formerly from the Centre Party, who served as the European Commissioner for Energy in the von der Leyen Commission between 2019 and 2024.",
+      "summary": "Kadri Simson (née Must, born 22 January 1977) is an Estonian politician of the Social Democratic Party, who served as the European Commissioner for Energy in the von der Leyen Commission between 2019 and 2024, then as a member of the Centre Party.",
       "wikidataId": "Q13570003"
     },
     {
@@ -9519,7 +9781,7 @@
           "id": "kalle-laanet-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2007-03-27",
+          "startDate": "2022-07-18",
           "title": "Member of the Riigikogu"
         },
         {
@@ -9530,7 +9792,7 @@
           "id": "kalle-laanet-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2022-07-18",
+          "startDate": "2015-03-30",
           "title": "Member of the Riigikogu"
         },
         {
@@ -9541,7 +9803,7 @@
           "id": "kalle-laanet-p3",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2015-03-30",
+          "startDate": "2007-03-27",
           "title": "Member of the Riigikogu"
         },
         {
@@ -10403,7 +10665,7 @@
           "categories": [
             "regional_leader"
           ],
-          "endDate": null,
+          "endDate": "2026-12-01",
           "id": "madis-muller-est-p1",
           "ministry": null,
           "portfolio": null,
@@ -10453,7 +10715,7 @@
           "id": "mailis-reps-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2020-11-22",
+          "startDate": "2007-03-27",
           "title": "Member of the Riigikogu"
         },
         {
@@ -10464,7 +10726,7 @@
           "id": "mailis-reps-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2007-03-27",
+          "startDate": "2020-11-22",
           "title": "Member of the Riigikogu"
         },
         {
@@ -11470,7 +11732,7 @@
           "id": "mati-raidma-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2021-01-27",
+          "startDate": "2007-03-27",
           "title": "Member of the Riigikogu"
         },
         {
@@ -11481,7 +11743,7 @@
           "id": "mati-raidma-p3",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2007-03-27",
+          "startDate": "2021-01-27",
           "title": "Member of the Riigikogu"
         },
         {
@@ -11950,7 +12212,7 @@
           "id": "peeter-kreitzberg-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2007-03-27",
+          "startDate": "2011-03-27",
           "title": "Member of the Riigikogu"
         },
         {
@@ -11961,7 +12223,7 @@
           "id": "peeter-kreitzberg-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2011-03-27",
+          "startDate": "2007-03-27",
           "title": "Member of the Riigikogu"
         },
         {
@@ -12013,6 +12275,7 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "SWE",
           "endDate": "1994-10-07",
           "id": "peeter-luksep-p1",
           "ministry": null,
@@ -12024,6 +12287,7 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "SWE",
           "endDate": "1994-10-03",
           "id": "peeter-luksep-p2",
           "ministry": null,
@@ -12431,10 +12695,21 @@
         },
         {
           "categories": [
+            "legislator"
+          ],
+          "endDate": "2005-01-01",
+          "id": "signe-kivi-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2003-01-01",
+          "title": "Member of the Riigikogu"
+        },
+        {
+          "categories": [
             "minister"
           ],
           "endDate": "2002-08-29",
-          "id": "signe-kivi-p3",
+          "id": "signe-kivi-p4",
           "ministry": "Ministry of Culture",
           "portfolio": "culture",
           "startDate": "1999-03-24",
@@ -12528,7 +12803,7 @@
           "url": "https://en.wikipedia.org/wiki/Siim_Kallas"
         }
       ],
-      "summary": "Siim Kallas (2 October 1948 – 22 August 2026) was an Estonian politician who served as Prime Minister of Estonia from 2002 to 2003 and as a European Commissioner from 2004 to 2014. From 1972 to 1990 Kallas was a member of the Communist Party of the Soviet Union.",
+      "summary": "Siim Kallas (2 October 1948 – 22 August 2026) was an Estonian politician who served as Prime Minister of Estonia from 2002 to 2003 and as a European Commissioner from 2004 to 2014. His daughter, Kaja Kallas, was the prime minister of Estonia from 2021 to 2024.",
       "wikidataId": "Q156469"
     },
     {
@@ -12828,7 +13103,7 @@
           "id": "sven-sester-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2017-06-12",
+          "startDate": "2019-04-04",
           "title": "Member of the Riigikogu"
         },
         {
@@ -12839,7 +13114,7 @@
           "id": "sven-sester-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2019-04-04",
+          "startDate": "2009-10-01",
           "title": "Member of the Riigikogu"
         },
         {
@@ -12850,7 +13125,7 @@
           "id": "sven-sester-p3",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2009-10-01",
+          "startDate": "2017-06-12",
           "title": "Member of the Riigikogu"
         },
         {
@@ -13500,6 +13775,37 @@
       "wikidataId": "Q1387518"
     },
     {
+      "aliases": [
+        "Ulo Kaasik (check)"
+      ],
+      "countryCode": "EST",
+      "fullName": "Ulo Kaasik",
+      "id": "ulo-kaasik-check",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": null,
+          "id": "ulo-kaasik-check-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-12-01",
+          "title": "Governor, Bank of Estonia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/estonia/"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
+    },
+    {
       "aliases": [],
       "countryCode": "EST",
       "fullName": "Urmas Kruuse",
@@ -13980,7 +14286,7 @@
           "id": "urve-tiidus-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2015-03-30",
+          "startDate": "2019-04-04",
           "title": "Member of the Riigikogu"
         },
         {
@@ -13991,7 +14297,7 @@
           "id": "urve-tiidus-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2019-04-04",
+          "startDate": "2015-03-30",
           "title": "Member of the Riigikogu"
         },
         {
@@ -14095,6 +14401,61 @@
       ],
       "summary": "Villu Reiljan (born 23 May 1953 in Võru) is a former Estonian politician. He has been member of VIII, IX and X Riigikogu.",
       "wikidataId": "Q1670898"
+    },
+    {
+      "aliases": [],
+      "countryCode": "EST",
+      "fullName": "Yoko Alender",
+      "id": "yoko-alender",
+      "party": "Estonian Reform Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alender%2C_Yoko.IMG_2599.JPG?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "yoko-alender-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2015-03-30",
+          "title": "Member of the Riigikogu"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "yoko-alender-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2019-04-04",
+          "title": "Member of the Riigikogu"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-12-01",
+          "id": "yoko-alender-p3",
+          "ministry": "Ministry of Climate",
+          "portfolio": "environment",
+          "startDate": null,
+          "title": "Minister of Climate"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/estonia/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Yoko_Alender"
+        }
+      ],
+      "summary": "Yoko Alender (born 13 June 1979) is an Estonian architect and politician, member of the XIII, XIV and XV Riigikogu, publisher, educator. Yoko Alender is standing as a candidate in the June 2024 European Parliament elections on the Reform Party list.",
+      "wikidataId": "Q17446896"
     },
     {
       "aliases": [],
@@ -15035,8 +15396,8 @@
       "destination": {
         "city": "Sharm el Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -15678,8 +16039,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -16003,7 +16364,7 @@
       "endDate": "2024-09-14",
       "engagements": [
         "The president of Ukraine Volodymyr Zelenskyy presented the Order of Prince Yaroslav the Wise, 1st Class, to Alar Karis, which he received on Ukraine's Independence Day for his sig…",
-        "Alar Karis visited the annual meeting of the “Yalta European Strategy XX” and met with former president of Ukraine Leonid Kuchma, where Volodymyr Zelensky spoke."
+        "Alar Karis visited the annual meeting of the “Yalta European Strategy XX” and met with former president of Ukraine Leonid Kuchma, where Volodymyr Zelenskyy spoke."
       ],
       "eventName": null,
       "id": "alar-karis--2024-09-12--UKR",
@@ -17410,7 +17771,7 @@
       },
       "endDate": "2026-08-24",
       "engagements": [
-        "Alar Karis, together with First Lady Sirje Karis, participated in the sixth summit of first ladies and gentlemen in Kiev, which was attended by Ukrainian President Volodymyr Zelen…"
+        "Alar Karis, together with First Lady Sirje Karis, participated in the sixth summit of first ladies and gentlemen in Kyiv, which was attended by Ukrainian president Volodymyr Zelen…"
       ],
       "eventName": null,
       "id": "alar-karis--2026-08-24--UKR",
@@ -17524,75 +17885,174 @@
         "countryCode": "USA",
         "region": "Americas"
       },
-      "endDate": "2026-09-23",
-      "engagements": [],
+      "endDate": "2026-09-24",
+      "engagements": [
+        "After the meeting, Alar Karis, Permanent Representative of the State of Kuwait to the UN, visited the Jazz Record Center record store , 8th floor, room 804, in Manhattan, Chelsea…",
+        "In the afternoon, he and his wife Sirje Karis visited the Estonian House for the last time, where it celebrated its 80th anniversary and performed at a reception hosted by the Est…"
+      ],
       "eventName": "UN General Assembly general debate",
-      "id": "alar-karis--2026-09-23--USA",
+      "id": "alar-karis--2026-09-20--USA",
       "officialId": "alar-karis",
-      "purpose": "Addressed the general debate of the eighty-first session of the UN General Assembly",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/General_debate_of_the_eighty-first_session_of_the_United_Nations_General_Assembly"
-        }
-      ],
-      "startDate": "2026-09-23",
-      "statusHint": null,
-      "type": "multilateral_meeting"
-    },
-    {
-      "datePrecision": "year",
-      "destination": {
-        "city": "Tirana",
-        "coordinates": [
-          19.818055555,
-          41.328333333
-        ],
-        "countryCode": "ALB",
-        "region": "Europe"
-      },
-      "endDate": "2027-12-31",
-      "engagements": [],
-      "eventName": "2027 Tirana NATO summit",
-      "id": "alar-karis--2027-01-01--ALB",
-      "officialId": "alar-karis",
-      "purpose": "Attended the 2027 Tirana NATO summit",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/2027_Tirana_NATO_summit"
-        }
-      ],
-      "startDate": "2027-01-01",
-      "statusHint": "planned",
-      "type": "summit"
-    },
-    {
-      "datePrecision": "month",
-      "destination": {
-        "city": "New York City",
-        "coordinates": [
-          -74.006111111,
-          40.712777777
-        ],
-        "countryCode": "USA",
-        "region": "Americas"
-      },
-      "endDate": "2027-09-30",
-      "engagements": [],
-      "eventName": null,
-      "id": "alar-karis--2027-09-01--USA",
-      "officialId": "alar-karis",
-      "purpose": "Karis is scheduled to attend the 81th United Nations General Assembly.",
+      "purpose": "Before the UN General Assembly on the 21 September, Alar Karis, Permanent Representative of the State of Kuwait to the UN (located at 321 E…",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Alar_Karis"
         }
       ],
-      "startDate": "2027-09-01",
-      "statusHint": "planned",
-      "type": "conference"
+      "startDate": "2026-09-20",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Berlin",
+        "coordinates": [
+          13.383333333,
+          52.516666666
+        ],
+        "countryCode": "DEU",
+        "region": "Europe"
+      },
+      "endDate": "2026-09-28",
+      "engagements": [
+        "HB-VJT) of the Finnish airline ACXJET.",
+        "They met with German President Frank-Walter Steinmeier and his wife Elke Büdenbender, who were on their final visit to Berlin, where they discussed close relations, shared values,…"
+      ],
+      "eventName": null,
+      "id": "alar-karis--2026-09-28--DEU",
+      "officialId": "alar-karis",
+      "purpose": "Karis and his wife Sirje Karis flew to Berlin Airport on a Cessna Citation CJ4 Gen2 (reg.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Alar_Karis"
+        }
+      ],
+      "startDate": "2026-09-28",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Vilnius",
+        "coordinates": [
+          25.28,
+          54.687222222
+        ],
+        "countryCode": "LTU",
+        "region": "Europe"
+      },
+      "endDate": "2026-09-29",
+      "engagements": [
+        "HB-VJT) of the Finnish airline ACXJET.",
+        "They met with the President of Lithuania Gitanas Nausėda and his wife Diana Nausėdienė, where they discussed strengthening NATO's eastern flank, increasing its defense capabilitie…"
+      ],
+      "eventName": null,
+      "id": "alar-karis--2026-09-29--LTU",
+      "officialId": "alar-karis",
+      "purpose": "In the afternoon, Karis and his wife Sirje Karis flew to Vilnius Airport on a Cessna Citation CJ4 Gen2 (reg.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Alar_Karis"
+        }
+      ],
+      "startDate": "2026-09-29",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Warsaw",
+        "coordinates": [
+          21.011111111,
+          52.23
+        ],
+        "countryCode": "POL",
+        "region": "Europe"
+      },
+      "endDate": "2026-09-29",
+      "engagements": [
+        "HB-VJT) commercial aircraft of the Finnish airline ACXJET.",
+        "They met with the outgoing President of Poland, Karol Nawrocki, and his wife Marta Nawrocki, where they discussed security, connections, and people-to-people ties."
+      ],
+      "eventName": null,
+      "id": "alar-karis--2026-09-29--POL",
+      "officialId": "alar-karis",
+      "purpose": "In the morning, Karis and his wife Sirje Karis flew to Warsaw Airport on a Cessna Citation CJ4 Gen2 (reg.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Alar_Karis"
+        }
+      ],
+      "startDate": "2026-09-29",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Helsinki",
+        "coordinates": [
+          24.9375,
+          60.170833333
+        ],
+        "countryCode": "FIN",
+        "region": "Europe"
+      },
+      "endDate": "2026-10-01",
+      "engagements": [
+        "They visited the Estonian Embassy in Helsinki for the last time.",
+        "At lunch, they met with Finnish President Alexander Stubb and his wife Suzanne Innes-Stubb, where they discussed culture and education, close economic cooperation, and common secu…"
+      ],
+      "eventName": null,
+      "id": "alar-karis--2026-10-01--FIN",
+      "officialId": "alar-karis",
+      "purpose": "In the morning, Karis and his wife Sirje Karis started from Terminal D of the Port of Tallinn, where they boarded the Estonian fast passeng…",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Alar_Karis"
+        }
+      ],
+      "startDate": "2026-10-01",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Stockholm",
+        "coordinates": [
+          18.068611111,
+          59.329444444
+        ],
+        "countryCode": "SWE",
+        "region": "Europe"
+      },
+      "endDate": "2026-10-02",
+      "engagements": [
+        "They visited the Estonian Embassy in Stockholm for the last time.",
+        "In the afternoon, they met with King Carl XVI Gustaf and his wife Queen Silvia, who were on their final visit to Stockholm, where they discussed their long history and friendship."
+      ],
+      "eventName": null,
+      "id": "alar-karis--2026-10-02--SWE",
+      "officialId": "alar-karis",
+      "purpose": "In the morning, Alar Karis and his wife Sirje Karis flew to Stockholm Airport by passenger plane.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Alar_Karis"
+        }
+      ],
+      "startDate": "2026-10-02",
+      "statusHint": null,
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
@@ -35510,8 +35970,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "region": "Oceania"
@@ -36474,7 +36934,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Kersti_Kaljulaid"
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_Holy_See_under_Pope_Francis"
         }
       ],
       "startDate": "2019-11-28",
@@ -38942,28 +39402,29 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Budapest",
+        "city": "Brussels",
         "coordinates": [
-          19.040833333,
-          47.498333333
+          4.351666666,
+          50.846666666
         ],
-        "countryCode": "HUN",
+        "countryCode": "BEL",
+        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2026-10-23",
+      "endDate": "2026-10-16",
       "engagements": [],
       "eventName": null,
-      "id": "kristen-michal--2026-10-22--HUN",
+      "id": "kristen-michal--2026-10-14--BEL",
       "officialId": "kristen-michal",
-      "purpose": "Michael' is with President Ulle Madise expected to attend the 70th Anniversary Commemoration Ceremony Hungarian Revolution of 1956.",
+      "purpose": "Michal attended the European Council.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Kristen_Michal"
         }
       ],
-      "startDate": "2026-10-22",
-      "statusHint": "planned",
+      "startDate": "2026-10-14",
+      "statusHint": null,
       "type": "other"
     },
     {
@@ -38977,21 +39438,54 @@
         "countryCode": "IRL",
         "region": "Europe"
       },
-      "endDate": "2026-11-12",
-      "engagements": [],
+      "endDate": "2026-11-13",
+      "engagements": [
+        "Kristen Michal visited the Estonian Embassy, where he gave an interview to the news agency AFP.",
+        "Michal attended the 9th European Political Community Summit and an informal meeting of the European Council."
+      ],
       "eventName": null,
-      "id": "kristen-michal--2026-11-12--IRL",
+      "id": "kristen-michal--2026-11-11--IRL",
       "officialId": "kristen-michal",
-      "purpose": "Michael' is plan to attend the 9th European Political Community Summit.",
+      "purpose": "Kristen Michal and Finnish Prime Minister Petteri Orpo flew to Dublin Airport on a Finnair Airbus A319 (registration number OH-LVH, flight…",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Kristen_Michal"
         }
       ],
-      "startDate": "2026-11-12",
-      "statusHint": "planned",
+      "startDate": "2026-11-11",
+      "statusHint": null,
       "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "San Francisco",
+        "coordinates": [
+          -122.419444444,
+          37.775
+        ],
+        "countryCode": "USA",
+        "region": "Americas"
+      },
+      "endDate": "2026-11-18",
+      "engagements": [
+        "Kristen Michal visited Silicon Valley for the technology conference \"Silicon Valley and the World\", the purpose of which was to meet with entrepreneurs and investors.",
+        "On November 16, Kristen Michal met with Eesti.ai board member Anima Anandkumar in San Francisco."
+      ],
+      "eventName": null,
+      "id": "kristen-michal--2026-11-15--USA",
+      "officialId": "kristen-michal",
+      "purpose": "On November 15, Kristen Michal visited the San Francisco Estonian Society building, where he met with Estonians from the San Francisco Bay…",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Kristen_Michal"
+        }
+      ],
+      "startDate": "2026-11-15",
+      "statusHint": null,
+      "type": "conference"
     },
     {
       "datePrecision": "day",
@@ -39102,7 +39596,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://sv.wikipedia.org/wiki/Lista_%C3%B6ver_statsbes%C3%B6k_av_Carl_XVI_Gustaf_av_Sverige"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Carl_XVI_Gustaf"
         }
       ],
       "startDate": "1995-09-11",
@@ -47113,7 +47607,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://sv.wikipedia.org/wiki/Lista_%C3%B6ver_statsbes%C3%B6k_av_Carl_XVI_Gustaf_av_Sverige"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Carl_XVI_Gustaf"
         }
       ],
       "startDate": "2011-01-18",
@@ -47397,6 +47891,33 @@
       "startDate": "2016-09-21",
       "statusHint": null,
       "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "year",
+      "destination": {
+        "city": "Tirana",
+        "coordinates": [
+          19.818055555,
+          41.328333333
+        ],
+        "countryCode": "ALB",
+        "region": "Europe"
+      },
+      "endDate": "2027-12-31",
+      "engagements": [],
+      "eventName": "2027 Tirana NATO summit",
+      "id": "ulle-madise--2027-01-01--ALB",
+      "officialId": "ulle-madise",
+      "purpose": "Attended the 2027 Tirana NATO summit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2027_Tirana_NATO_summit"
+        }
+      ],
+      "startDate": "2027-01-01",
+      "statusHint": "planned",
+      "type": "summit"
     },
     {
       "datePrecision": "year",

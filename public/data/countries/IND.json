@@ -888,7 +888,7 @@
           "id": "shankar-dayal-sharma-p7",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1980-01-18",
+          "startDate": "1971-03-15",
           "title": "Member of the Lok Sabha"
         },
         {
@@ -899,7 +899,7 @@
           "id": "shankar-dayal-sharma-p8",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1971-03-15",
+          "startDate": "1980-01-18",
           "title": "Member of the Lok Sabha"
         },
         {
@@ -910,7 +910,7 @@
           "id": "shankar-dayal-sharma-p9",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1971-03-15",
+          "startDate": "1980-01-18",
           "title": "Member of the Lok Sabha"
         },
         {
@@ -921,7 +921,7 @@
           "id": "shankar-dayal-sharma-p10",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1980-01-18",
+          "startDate": "1971-03-15",
           "title": "Member of the Lok Sabha"
         },
         {
@@ -1313,7 +1313,7 @@
           "url": "https://en.wikipedia.org/wiki/Atal_Bihari_Vajpayee"
         }
       ],
-      "summary": "Atal Bihari Vajpayee (25 December 1924 – 16 August 2018) was an Indian statesman and a poet who served as the prime minister of India, from 1998 to 2004, and previously for two weeks in 1996. He was the first non-Congress prime minister to serve a full term in the office.",
+      "summary": "Atal Bihari Vajpayee (25 December 1924 – 16 August 2018) was an Indian statesman and a poet who served as prime minister of India, from 1998 to 2004, and previously for two weeks in 1996. He was the first non-Congress prime minister to serve a full term in the office.",
       "wikidataId": "Q233289"
     },
     {
@@ -1537,7 +1537,7 @@
           "url": "https://en.wikipedia.org/wiki/Narendra_Modi"
         }
       ],
-      "summary": "Narendra Damodardas Modi (born 17 September 1950) is an Indian politician and statesman who has served as the prime minister of India since 26 May 2014. Modi was the chief minister of Gujarat from 2001 to 2014 and is the Member of Parliament (MP) for Varanasi.",
+      "summary": "Narendra Damodardas Modi (born 17 September 1950) is an Indian politician who has served as the prime minister of India since 26 May 2014. Modi was the chief minister of Gujarat from 2001 to 2014 and is the Member of Parliament (MP) for Varanasi.",
       "wikidataId": "Q1058"
     },
     {
@@ -1723,8 +1723,19 @@
           "categories": [
             "regional_leader"
           ],
-          "endDate": "2024-07-30",
+          "endDate": "2025-09-11",
           "id": "c-p-radhakrishnan-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2024-07-31",
+          "title": "Governor of Maharashtra"
+        },
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": "2024-07-30",
+          "id": "c-p-radhakrishnan-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2023-02-18",
@@ -1735,7 +1746,7 @@
             "legislator"
           ],
           "endDate": null,
-          "id": "c-p-radhakrishnan-p4",
+          "id": "c-p-radhakrishnan-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -1747,7 +1758,7 @@
             "legislator"
           ],
           "endDate": null,
-          "id": "c-p-radhakrishnan-p5",
+          "id": "c-p-radhakrishnan-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -2294,7 +2305,7 @@
           "url": "https://en.wikipedia.org/wiki/L._K._Advani"
         }
       ],
-      "summary": "Lal Krishna Advani (born 8 November 1927) is an Indian lawyer, journalist, trade unionist and politician who served as the 7th deputy prime minister of India from 2002 to 2004. He is one of the co-founders of the Bharatiya Janata Party (BJP) and a lifelong member of the Rashtriya Swayamsevak Sangh (RSS), a nationalist organisation.",
+      "summary": "Lal Krishna Advani (born 8 November 1927) is an Indian lawyer, journalist, trade unionist and politician who served as the 7th deputy prime minister of India from 2002 to 2004. In 2024, he was awarded India's highest civilian honour, the Bharat Ratna, for his monumental contributions to the nation.",
       "wikidataId": "Q468324"
     },
     {
@@ -2533,7 +2544,7 @@
           "categories": [
             "deputy_leader"
           ],
-          "endDate": "6767-12-15",
+          "endDate": "1950-12-15",
           "id": "sardar-vallabhbhai-patel-p1",
           "ministry": null,
           "portfolio": null,
@@ -2574,7 +2585,7 @@
           "url": "https://en.wikipedia.org/wiki/Vallabhbhai_Patel"
         }
       ],
-      "summary": "Vallabhbhai Patel (31 October 1875 – 15 December 1950), commonly known as Sardar Patel, was a Gandhian Indian independence activist, lawyer and statesman who served as the first Deputy Prime Minister and Home Minister of India from 1947 to 1950. He was a senior leader of the Indian National Congress, who played a significant role in the Indian independence movement and India's political integration.",
+      "summary": "Vallabhbhai Patel (31 October 1875 – 15 December 1950), commonly known as Sardar Patel, was an Indian independence activist, lawyer and statesman who served as the first Deputy Prime Minister and Home Minister of India from 1947 to 1950. He was a senior leader of the Indian National Congress, who played a significant role in the Indian independence movement and India's political integration.",
       "wikidataId": "Q9455"
     },
     {
@@ -3639,77 +3650,6 @@
       ],
       "summary": "Bhupender Yadav (born 30 June 1969) is an Indian politician who is serving as the 20th Minister of Environment, Forest and Climate Change since 2024. He is a Member of Parliament, Lok Sabha from Alwar.",
       "wikidataId": "Q16208337"
-    },
-    {
-      "aliases": [
-        "Bussy Anand",
-        "N. Anand"
-      ],
-      "countryCode": "IND",
-      "fullName": "Bussy N. Anand",
-      "id": "bussy-n-anand",
-      "party": "Tamilaga Vettri Kazhagam",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tvk-23.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "bussy-n-anand-p1",
-          "ministry": "Ministry of Rural Development and Panchayat Raj, Tamil Nadu",
-          "portfolio": null,
-          "startDate": "2026-05-10",
-          "title": "Minister for Rural Development and Panchayat Raj, Tamil Nadu"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "bussy-n-anand-p2",
-          "ministry": "Ministry of Water Resources, Tamil Nadu",
-          "portfolio": null,
-          "startDate": "2026-05-10",
-          "title": "Minister of Water Resources, Tamil Nadu"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "bussy-n-anand-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2026-05-10",
-          "title": "Member of the 17th Tamil Nadu Legislative Assembly",
-          "undated": true
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "bussy-n-anand-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the Puducherry Legislative Assembly",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q130249058"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/N._Anand"
-        }
-      ],
-      "summary": "Narayanasamy Anand (born 18 July 1964), popularly known as Bussy Anand, is an Indian politician and the General Secretary of the Tamilaga Vettri Kazhagam (TVK). He is serving as a Cabinet Minister in the Government of Tamil Nadu, holding the portfolio of Rural Development and Water Resources.",
-      "wikidataId": "Q130249058"
     },
     {
       "aliases": [
@@ -6178,7 +6118,7 @@
           "url": "https://en.wikipedia.org/wiki/Natwar_Singh"
         }
       ],
-      "summary": "Natwar Singh (16 May 1931 – 10 August 2024) was an Indian politician and diplomat of the Indian Foreign Service who later served as India's Minister of External Affairs from May 2004 to December 2005. Having been suspended by the Indian National Congress (INC) in 2006, he joined the Bahujan Samaj Party (BSP) in 2008 but was removed from the party within four months.",
+      "summary": "Kunwar Natwar Singh (16 May 1931 – 10 August 2024) was an Indian politician and diplomat of the Indian Foreign Service who later served as India's Minister of External Affairs from May 2004 to December 2005. Having been suspended by the Indian National Congress (INC) in 2006, he joined the Bahujan Samaj Party (BSP) in 2008 but was removed from the party within four months.",
       "wikidataId": "Q1285090"
     },
     {
@@ -6247,7 +6187,7 @@
           "url": "https://en.wikipedia.org/wiki/Kapil_Sibal"
         }
       ],
-      "summary": "Kapil Sibal (born 8 August 1948) is an Indian lawyer and politician. A designated Senior Advocate, he served as a Union Minister in the Manmohan Singh government and also as the President of Supreme Court Bar Association (SCBA) from 1995 to 1998, 2001 to 2002, and from 2024 to 2025.",
+      "summary": "Kapil Sibal (born 8 August 1948) is an Indian lawyer, politician and statesman. A designated Senior Advocate, he served as a Union Minister in the Manmohan Singh government and also as the President of Supreme Court Bar Association (SCBA) from 1995 to 1998, 2001 to 2002, and from 2024 to 2025.",
       "wikidataId": "Q1206954"
     },
     {
@@ -6638,6 +6578,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "PAK",
           "endDate": "1951-10-16",
           "id": "liaquat-ali-khan-ind-p1",
           "ministry": null,
@@ -6649,6 +6590,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "PAK",
           "endDate": "1951-10-16",
           "id": "liaquat-ali-khan-ind-p2",
           "ministry": null,
@@ -6660,6 +6602,7 @@
           "categories": [
             "head_of_government"
           ],
+          "countryCode": "PAK",
           "endDate": "1951-10-16",
           "id": "liaquat-ali-khan-ind-p3",
           "ministry": null,
@@ -6671,6 +6614,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "PAK",
           "endDate": "1949-12-27",
           "id": "liaquat-ali-khan-ind-p4",
           "ministry": null,
@@ -7259,9 +7203,8 @@
     },
     {
       "aliases": [
-        "Desai",
-        "Morarji",
-        "Morarji Ranchhodji Desai"
+        "Morarji Ranchhodji Desai",
+        "Shri Morarji Ranchhodji Desai"
       ],
       "countryCode": "IND",
       "fullName": "Morarji Desai",
@@ -7435,6 +7378,76 @@
       ],
       "summary": "Mukhtar Abbas Naqvi (born 15 October 1957) is an Indian politician and was the Union Minister of Minority Affairs. He had served as a Member of Parliament in the Rajya Sabha from 2002 to 2022 and was Deputy Leader of the House in Rajya Sabha between 2021 and 2022.",
       "wikidataId": "Q6933491"
+    },
+    {
+      "aliases": [
+        "Bussy Anand"
+      ],
+      "countryCode": "IND",
+      "fullName": "N. Anand",
+      "id": "bussy-n-anand",
+      "party": "Tamilaga Vettri Kazhagam",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tvk-23.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "bussy-n-anand-p1",
+          "ministry": "Ministry of Rural Development and Panchayat Raj, Tamil Nadu",
+          "portfolio": null,
+          "startDate": "2026-05-10",
+          "title": "Minister for Rural Development and Panchayat Raj, Tamil Nadu"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "bussy-n-anand-p2",
+          "ministry": "Ministry of Water Resources, Tamil Nadu",
+          "portfolio": null,
+          "startDate": "2026-05-10",
+          "title": "Minister of Water Resources, Tamil Nadu"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "bussy-n-anand-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-05-10",
+          "title": "Member of the 17th Tamil Nadu Legislative Assembly",
+          "undated": true
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "bussy-n-anand-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the Puducherry Legislative Assembly",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q130249058"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/N._Anand"
+        }
+      ],
+      "summary": "Narayanasamy Anand (born 18 July 1964), popularly known as Bussy Anand, is an Indian politician and the General Secretary of the Tamilaga Vettri Kazhagam (TVK). He is serving as a Cabinet Minister in the Government of Tamil Nadu, holding the portfolio of Rural Development and Water Resources.",
+      "wikidataId": "Q130249058"
     },
     {
       "aliases": [
@@ -9807,7 +9820,7 @@
           "url": "https://en.wikipedia.org/wiki/Shripad_Naik"
         }
       ],
-      "summary": "Shripad Yesso Naik (born 4 October 1952) is an Indian politician who has served as a member of parliament from North Goa constituency, representing the Bharatiya Janata Party. He's held the role since 1999.",
+      "summary": "Shripad Yesso Naik (born 4 October 1952) is an Indian politician who has served as a member of parliament from North Goa, representing the Bharatiya Janata Party since 1999. He is currently Minister of State for New and Renewable Energy, and previously held a number of other ministerial positions.",
       "wikidataId": "Q7504173"
     },
     {
@@ -9879,6 +9892,85 @@
       ],
       "summary": "Shyam Nandan Mishra (20 October 1920 – 25 October 2004) was an Indian independence activist and politician from Bihar. He was Member of Parliament for many years in both the Lok Sabha and Rajya Sabha.",
       "wikidataId": "Q288528"
+    },
+    {
+      "aliases": [],
+      "countryCode": "IND",
+      "fullName": "Sis Ram Ola",
+      "id": "sis-ram-ola",
+      "party": "Indian National Congress",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Shri_Sis_Ram_Ola_in_his_office_after_taking_over_the_charge_as_the_Union_Minister_of_Labour_%26_Employment_in_New_Delhi_on_May_24%2C_2004.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2013-12-15",
+          "id": "sis-ram-ola-p1",
+          "ministry": "Ministry of Labour and Employment",
+          "portfolio": "labour",
+          "startDate": "2013-06-17",
+          "title": "Minister of Labour and Employment"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2009-05-22",
+          "id": "sis-ram-ola-p2",
+          "ministry": "Ministry of Mines",
+          "portfolio": null,
+          "startDate": "2004-11-27",
+          "title": "Minister of Mines"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2004-11-27",
+          "id": "sis-ram-ola-p3",
+          "ministry": "Ministry of Labour and Employment",
+          "portfolio": "labour",
+          "startDate": "2004-05-23",
+          "title": "Minister of Labour and Employment"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "sis-ram-ola-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the 11th Lok Sabha",
+          "undated": true
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "sis-ram-ola-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the 13th Lok Sabha",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q6024265"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Shish_Ram_Ola"
+        }
+      ],
+      "summary": "Shish Ram Ola (30 July 1927 – 15 December 2013) was a politician from Jhunjhunu district in Rajasthan. Ola dominated the Jat politics of Shekhawati region for a period of more than four decades.",
+      "wikidataId": "Q6024265"
     },
     {
       "aliases": [
@@ -10021,7 +10113,7 @@
           "url": "https://en.wikipedia.org/wiki/S._Jaishankar"
         }
       ],
-      "summary": "Subrahmanyam Jaishankar (born 9 January 1955) is an Indian retired diplomat who currently serves as the Minister of External Affairs of India since 2019. He is the longest-serving minister for external affairs to hold the portfolio exclusively.",
+      "summary": "Subrahmanyam Jaishankar (born 9 January 1955) is an Indian politician and retired diplomat who currently serves as the Minister of External Affairs of India since 2019. He is the longest-serving minister for external affairs to hold the portfolio exclusively.",
       "wikidataId": "Q16186720"
     },
     {
@@ -10280,63 +10372,6 @@
       ],
       "summary": "Suresh Prabhakar Prabhu (born 11 July 1953) is an Indian politician. He served as a Member of Parliament (MP) from 1996 to 2009, representing Rajapur in the Lok Sabha.",
       "wikidataId": "Q7645772"
-    },
-    {
-      "aliases": [],
-      "countryCode": "IND",
-      "fullName": "Sushila Nayyar",
-      "id": "sushila-nayyar",
-      "party": "Indian National Congress",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dr_Sushila_Nayyar%2C_1947.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1967-03-13",
-          "id": "sushila-nayyar-p1",
-          "ministry": "Ministry of Health and Family Welfare",
-          "portfolio": "health",
-          "startDate": "1962-04-10",
-          "title": "Minister of Health and Family Welfare"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "sushila-nayyar-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the Delhi Legislative Assembly",
-          "undated": true
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "sushila-nayyar-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the Lok Sabha",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q4969032"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Sushila_Nayyar"
-        }
-      ],
-      "summary": "Sushila Nayyar, also spelt 'Nayar' (26 December 1914 – 3 January 2001), was an Indian physician, Gandhian and politician who served as the Minister of State for Health and Family welfare. She played a leading role in public health, medical education and social and rural reconstruction in India.",
-      "wikidataId": "Q4969032"
     },
     {
       "aliases": [
@@ -10766,78 +10801,6 @@
       "wikidataId": "Q13114748"
     },
     {
-      "aliases": [
-        "General V K Singh",
-        "General V.K Singh",
-        "General Vijay Kumar Singh"
-      ],
-      "countryCode": "IND",
-      "fullName": "Vijay Kumar Singh",
-      "id": "vijay-kumar-singh",
-      "party": "Bharatiya Janata Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/General_Vijay_Kumar_Singh.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2014-11-09",
-          "id": "vijay-kumar-singh-p1",
-          "ministry": "Ministry of Development of North Eastern Region",
-          "portfolio": null,
-          "startDate": "2014-05-27",
-          "title": "Minister of Development of North Eastern Region"
-        },
-        {
-          "categories": [
-            "military_leader"
-          ],
-          "endDate": "2012-05-31",
-          "id": "vijay-kumar-singh-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2010-04-01",
-          "title": "Chief of the Army Staff"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "vijay-kumar-singh-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the 16th Lok Sabha",
-          "undated": true
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "vijay-kumar-singh-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the 17th Lok Sabha",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q7929176"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/V._K._Singh"
-        }
-      ],
-      "summary": "General Vijay Kumar Singh PVSM, AVSM, YSM, ADC (born 10 May 1951) is a retired Indian Army general and politician who has served as the 16th governor of Mizoram since 2025. A former member of Parliament, and a former four-star general in the Indian Army.",
-      "wikidataId": "Q7929176"
-    },
-    {
       "aliases": [],
       "countryCode": "IND",
       "fullName": "Virendra Kumar",
@@ -11173,7 +11136,7 @@
           "url": "https://en.wikipedia.org/wiki/Arjun_Ram_Meghwal"
         }
       ],
-      "summary": "Arjun Ram Meghwal is an Indian politician who is serving as the 34th Minister of Law and Justice since 2024. A member of the Bharatiya Janata Party, Meghwal formerly served as Chief Whip, minister of State for Heavy Industries and Public Enterprises from 2019 to 2021, minister of State for Finance and Corporate Affairs from 2016 to 2017 and minister of State for Water Resources from 2016 to 2017.",
+      "summary": "Arjun Ram Meghwal is an Indian politician and former bureaucrat who is serving as the 34th Minister of Law and Justice since 2024. A member of the Bharatiya Janata Party, Meghwal was IAS officer of 1999 Rajasthan Cadre, he served at various administrative posts.",
       "wikidataId": "Q4791582"
     },
     {
@@ -11290,7 +11253,7 @@
           "url": "https://en.wikipedia.org/wiki/Jitendra_Singh"
         }
       ],
-      "summary": "Jitendra Singh Rana (born 6 November 1956) is an Indian physician and politician who is serving as the 18th Minister of Science and Technology and 12th Minister of Earth Sciences since 2024. For Prime Minister's Office; Personnel, Public Grievances and Pensions; Department of Atomic Energy and Department of Space.",
+      "summary": "Jitendra Singh Rana (born 6 November 1956) is an Indian physician and politician who is serving as the Minister of Science and Technology and Minister of Earth Sciences since 2024; and Minister of State for the Prime Minister's Office, Ministry of Personnel, Public Grievances and Pensions, Department of Atomic Energy and Department of Space. He was elected to the 18th Lok Sabha from Udhampur with a majority of 124,373 votes.",
       "wikidataId": "Q6203277"
     },
     {
@@ -11820,7 +11783,7 @@
           "url": "https://en.wikipedia.org/wiki/A._R._Menon"
         }
       ],
-      "summary": "Ambat Ravunni Menon (1886-1960), popularly known as Dr. A. R. Menon, was a politician and a doctor from Thrissur City in Kerala, India.",
+      "summary": "Ambat Ravunni Menon (1886–1960), popularly known as Dr. A. R. Menon, was a politician and a doctor from Thrissur City in Kerala, India.",
       "wikidataId": "Q4648296"
     },
     {
@@ -13513,7 +13476,7 @@
           "url": "https://en.wikipedia.org/wiki/George_Fernandes"
         }
       ],
-      "summary": "George Mathew Fernandes (3 June 1930 – 29 January 2019) was an Indian politician, trade unionist, statesman, and journalist, who served as the Minister of Defence (India) from 1998 until 2004. A veteran socialist, he was a member of the Lok Sabha for over 30 years, starting from Mumbai in 1967 till 2009 mostly representing constituencies from Bihar.",
+      "summary": "George Mathew Fernandes (3 June 1930 – 29 January 2019) was an Indian politician, trade unionist, statesman, and journalist, who served as the Minister of Defence from 1998 until 2004. A veteran socialist, he was a member of the Lok Sabha for over 30 years, starting from Mumbai in 1967 till 2009 mostly representing constituencies from Bihar.",
       "wikidataId": "Q3056379"
     },
     {
@@ -14222,7 +14185,7 @@
           "url": "https://en.wikipedia.org/wiki/I._Periyasamy"
         }
       ],
-      "summary": "I. Periyasamy is an Indian politician serving as the Rural Development Minister of Tamil Nadu. He was the minister for Co-Operation from 2021 to 2022; Revenue and Housing under the DMK government from 2006 to 2011.",
+      "summary": "Irulappan Periyasamy is an Indian politician serving as the Rural Development Minister of Tamil Nadu. He was the minister for Co-Operation from 2021 to 2022; Revenue and Housing under the DMK government from 2006 to 2011.",
       "wikidataId": "Q5968067"
     },
     {
@@ -15267,7 +15230,7 @@
       ],
       "countryCode": "IND",
       "fullName": "Louis Mountbatten, 1st Earl Mountbatten of Burma",
-      "id": "louis-mountbatten-1st-earl-mountbatten-of-burma",
+      "id": "louis-mountbatten-1st-earl-mountbatten-of-burma-gbr",
       "party": null,
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lord_Mountbatten_Naval_in_colour_Allan_Warren.jpg?width=160",
       "positions": [
@@ -15275,8 +15238,9 @@
           "categories": [
             "regional_leader"
           ],
+          "countryCode": "GBR",
           "endDate": "1979-08-27",
-          "id": "louis-mountbatten-1st-earl-mountbatten-of-burma-p1",
+          "id": "louis-mountbatten-1st-earl-mountbatten-of-burma-gbr-p1",
           "ministry": null,
           "portfolio": null,
           "startDate": "1965-07-19",
@@ -15286,8 +15250,9 @@
           "categories": [
             "regional_leader"
           ],
+          "countryCode": "GBR",
           "endDate": "1979-01-01",
-          "id": "louis-mountbatten-1st-earl-mountbatten-of-burma-p2",
+          "id": "louis-mountbatten-1st-earl-mountbatten-of-burma-gbr-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "1974-04-01",
@@ -15297,8 +15262,9 @@
           "categories": [
             "military_leader"
           ],
+          "countryCode": "GBR",
           "endDate": "1965-01-01",
-          "id": "louis-mountbatten-1st-earl-mountbatten-of-burma-p3",
+          "id": "louis-mountbatten-1st-earl-mountbatten-of-burma-gbr-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "1959-01-01",
@@ -15309,7 +15275,7 @@
             "head_of_state"
           ],
           "endDate": "1948-06-21",
-          "id": "louis-mountbatten-1st-earl-mountbatten-of-burma-p4",
+          "id": "louis-mountbatten-1st-earl-mountbatten-of-burma-gbr-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "1947-08-15",
@@ -15319,8 +15285,9 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "GBR",
           "endDate": null,
-          "id": "louis-mountbatten-1st-earl-mountbatten-of-burma-p5",
+          "id": "louis-mountbatten-1st-earl-mountbatten-of-burma-gbr-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "1947-01-01",
@@ -15672,6 +15639,74 @@
     },
     {
       "aliases": [
+        "Mapanna Mallikarjun Kharge"
+      ],
+      "countryCode": "IND",
+      "fullName": "Mallikarjun Kharge",
+      "id": "mallikarjun-kharge",
+      "party": "Indian National Congress",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/MallikarjunKharge.png?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2019-01-01",
+          "id": "mallikarjun-kharge-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2014-01-01",
+          "title": "Member of the 16th Lok Sabha"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2014-05-26",
+          "id": "mallikarjun-kharge-p2",
+          "ministry": "Ministry of Railways",
+          "portfolio": "transport",
+          "startDate": "2013-06-17",
+          "title": "Minister of Railways"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2014-01-01",
+          "id": "mallikarjun-kharge-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2009-01-01",
+          "title": "Member of the 15th Lok Sabha"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2013-06-17",
+          "id": "mallikarjun-kharge-p4",
+          "ministry": "Ministry of Labour and Employment",
+          "portfolio": "labour",
+          "startDate": "2009-05-28",
+          "title": "Minister of Labour and Employment"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q6744197"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mallikarjun_Kharge"
+        }
+      ],
+      "summary": "Mapanna Mallikarjun Kharge is an Indian politician and lawyer from the Indian state of Karnataka serving as the 61st President of the Indian National Congress since 2022 and Leader of the Opposition in Rajya Sabha since 2021. He has been a Member of Parliament, Rajya Sabha from Karnataka since 2020.",
+      "wikidataId": "Q6744197"
+    },
+    {
+      "aliases": [
         "Mamata Bandyopadhyay"
       ],
       "countryCode": "IND",
@@ -15948,7 +15983,7 @@
           "url": "https://en.wikipedia.org/wiki/Manmohan_Singh"
         }
       ],
-      "summary": "Manmohan Singh (26 September 1932 – 26 December 2024) was an Indian economist, bureaucrat, academician and politician who served as the prime minister of India from 2004 to 2014. He was the fourth longest-serving prime minister after Jawaharlal Nehru, Indira Gandhi, and Narendra Modi.",
+      "summary": "Manmohan Singh (26 September 1932 – 26 December 2024) was an Indian economist, bureaucrat, academician and statesman who served as the prime minister of India from 2004 to 2014. He was the fourth longest-serving prime minister after Jawaharlal Nehru, Indira Gandhi, and Narendra Modi.",
       "wikidataId": "Q41914"
     },
     {
@@ -16266,7 +16301,7 @@
           "url": "https://en.wikipedia.org/wiki/Mulayam_Singh_Yadav"
         }
       ],
-      "summary": "Mulayam Singh Yadav (22 November 1939 – 10 October 2022) also known \"Neta ji\" was an Indian politician, schoolmaster, lecturer and a socialist figure and the founder of the Samajwadi Party. Over the course of his political career spanning more than six decades, he served for three terms as the Chief Minister of Uttar Pradesh, and also as the Union Minister of Defence in the Government of India.",
+      "summary": "Mulayam Singh Yadav (22 November 1939 – 10 October 2022) also known \"Neta ji\" was an Indian politician, schoolmaster, lecturer and a socialist figure and the founder of the Samajwadi Party. Over the course of a political career spanning more than six decades, he served three terms as the Chief Minister of Uttar Pradesh, and also as the Union Minister of Defence in the Government of India.",
       "wikidataId": "Q2736550"
     },
     {
@@ -17066,7 +17101,9 @@
       "wikidataId": "Q19895533"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Rajiv Ratna Gandhi"
+      ],
       "countryCode": "IND",
       "fullName": "Rajiv Gandhi",
       "id": "rajiv-gandhi",
@@ -17174,7 +17211,7 @@
           "url": "https://en.wikipedia.org/wiki/Rajiv_Gandhi"
         }
       ],
-      "summary": "Rajiv Ratna Gandhi (20 August 1944 – 21 May 1991) was an Indian aircraft pilot and politician who served as the prime minister of India from 1984 to 1989 for two terms. He took office after the assassination of his mother, then–prime minister Indira Gandhi, to become the youngest Indian prime minister at the age of 40.",
+      "summary": "Rajiv Ratna Gandhi (20 August 1944 – 21 May 1991) was an Indian aircraft pilot, technocrat and statesman who served as the prime minister of India from 1984 to 1989 for two terms. He took office after the assassination of his mother, then–prime minister Indira Gandhi, to become the youngest Indian prime minister at the age of 40.",
       "wikidataId": "Q4593"
     },
     {
@@ -18091,6 +18128,7 @@
           "categories": [
             "junior_minister"
           ],
+          "countryCode": "DEU",
           "endDate": "1972-03-16",
           "id": "shobha-ram-kumawat-p3",
           "ministry": null,
@@ -18102,6 +18140,7 @@
           "categories": [
             "junior_minister"
           ],
+          "countryCode": "DEU",
           "endDate": "1971-07-10",
           "id": "shobha-ram-kumawat-p4",
           "ministry": null,
@@ -18124,6 +18163,7 @@
           "categories": [
             "junior_minister"
           ],
+          "countryCode": "DEU",
           "endDate": "1968-06-22",
           "id": "shobha-ram-kumawat-p6",
           "ministry": null,
@@ -18316,64 +18356,6 @@
     {
       "aliases": [],
       "countryCode": "IND",
-      "fullName": "Sis Ram Ola",
-      "id": "sis-ram-ola",
-      "party": "Indian National Congress",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Shri_Sis_Ram_Ola_in_his_office_after_taking_over_the_charge_as_the_Union_Minister_of_Labour_%26_Employment_in_New_Delhi_on_May_24%2C_2004.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "sis-ram-ola-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the 11th Lok Sabha",
-          "undated": true
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "sis-ram-ola-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the 13th Lok Sabha",
-          "undated": true
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "sis-ram-ola-p3",
-          "ministry": "Ministry of Labour and Employment",
-          "portfolio": "labour",
-          "startDate": null,
-          "title": "Minister of Labour and Employment",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q6024265"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Shish_Ram_Ola"
-        }
-      ],
-      "summary": "Shish Ram Ola (30 July 1927 – 15 December 2013) was a politician from Jhunjhunu district in Rajasthan. Ola dominated the Jat politics of Shekhawati region for a period of more than four decades.",
-      "wikidataId": "Q6024265"
-    },
-    {
-      "aliases": [],
-      "countryCode": "IND",
       "fullName": "Surjit Singh Barnala",
       "id": "surjit-singh-barnala",
       "party": "Shiromani Akali Dal",
@@ -18516,6 +18498,76 @@
       ],
       "summary": "Surjit Singh Barnala (21 October 1925 – 14 January 2017) was an Indian politician who served as the 11th chief minister of Punjab state from 1985 to 1987. Following that he served as the governor of Tamil Nadu, Uttarakhand, Andhra Pradesh, lieutenant governor of Andaman and Nicobar Islands and a Union Minister on handling various portfolios.",
       "wikidataId": "Q3534319"
+    },
+    {
+      "aliases": [
+        "Sushila Naiyar",
+        "Sushila Nayar"
+      ],
+      "countryCode": "IND",
+      "fullName": "Sushila Nayyar",
+      "id": "sushila-nayyar",
+      "party": "Indian National Congress",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dr_Sushila_Nayyar%2C_1947.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1979-01-01",
+          "id": "sushila-nayyar-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1977-01-01",
+          "title": "Member of the Lok Sabha"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1967-03-13",
+          "id": "sushila-nayyar-p2",
+          "ministry": "Ministry of Health and Family Welfare",
+          "portfolio": "health",
+          "startDate": "1962-04-10",
+          "title": "Minister of Health and Family Welfare"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1956-01-01",
+          "id": "sushila-nayyar-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1952-01-01",
+          "title": "Member of the Delhi Legislative Assembly"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "sushila-nayyar-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the Lok Sabha",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4969032"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sushila_Nayyar"
+        }
+      ],
+      "summary": "Sushila Nayyar, also spelt 'Nayar' (26 December 1914 – 3 January 2001), was an Indian physician, Gandhian and politician who served as the Minister of State for Health and Family welfare. She played a leading role in public health, medical education and social and rural reconstruction in India.",
+      "wikidataId": "Q4969032"
     },
     {
       "aliases": [
@@ -19117,7 +19169,7 @@
           "url": "https://en.wikipedia.org/wiki/V._P._Singh"
         }
       ],
-      "summary": "Vishwanath Pratap Singh (25 June 1931 – 27 November 2008) was an Indian politician who served as the Prime Minister of India from 1989 to 1990 and the Raja Bahadur of Manda. Some Pakistani historians state that Singh's family originated from a village in the Yaqubi area of District Peshawar (present-day Swabi, Pakistan), and that after the Partition of India in 1947 he moved with his mother to live at his uncle's home.",
+      "summary": "Vishwanath Pratap Singh (25 June 1931 – 27 November 2008) was an Indian politician who served as the Prime Minister of India from 1989 to 1990 and the Raja Bahadur of Manda. He was educated at Allahabad University and Fergusson College in Pune.",
       "wikidataId": "Q315338"
     },
     {
@@ -19327,6 +19379,89 @@
       ],
       "summary": "Vidya Charan Shukla (2 August 1929 – 11 June 2013) was an Indian politician whose political career spanned six decades. He was predominantly a member of the Indian National Congress, but also had spells in Jan Morcha, Janata Dal, Samajwadi Janata Party (Rashtriya), Nationalist Congress Party and Bharatiya Janata Party.",
       "wikidataId": "Q7928167"
+    },
+    {
+      "aliases": [
+        "General V K Singh",
+        "General V.K Singh",
+        "General Vijay Kumar Singh"
+      ],
+      "countryCode": "IND",
+      "fullName": "Vijay Kumar Singh",
+      "id": "vijay-kumar-singh",
+      "party": "Bharatiya Janata Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/General_Vijay_Kumar_Singh.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": null,
+          "id": "vijay-kumar-singh-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2025-01-16",
+          "title": "Governor of Mizoram"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2014-11-09",
+          "id": "vijay-kumar-singh-p2",
+          "ministry": "Ministry of Development of North Eastern Region",
+          "portfolio": null,
+          "startDate": "2014-05-27",
+          "title": "Minister of Development of North Eastern Region"
+        },
+        {
+          "categories": [
+            "military_leader"
+          ],
+          "endDate": "2012-05-31",
+          "id": "vijay-kumar-singh-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2010-04-01",
+          "title": "Chief of the Army Staff"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "vijay-kumar-singh-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the 16th Lok Sabha",
+          "undated": true
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "vijay-kumar-singh-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the 17th Lok Sabha",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q7929176"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/V._K._Singh"
+        }
+      ],
+      "summary": "General Vijay Kumar Singh PVSM, AVSM, YSM, ADC (born 10 May 1951) is a retired Indian Army general and politician who has served as the 16th governor of Mizoram since 2025. A former member of Parliament, and a former four-star general in the Indian Army.",
+      "wikidataId": "Q7929176"
     },
     {
       "aliases": [
@@ -21916,8 +22051,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "region": "Oceania"
@@ -22241,8 +22376,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -25071,8 +25206,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "region": "Oceania"
@@ -25298,8 +25433,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -26768,8 +26903,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -27737,6 +27872,60 @@
       "startDate": "2005-10-02",
       "statusHint": null,
       "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Valletta",
+        "coordinates": [
+          14.5125,
+          35.897777777
+        ],
+        "countryCode": "MLT",
+        "region": "Europe"
+      },
+      "endDate": "2005-11-27",
+      "engagements": [],
+      "eventName": "2005 Commonwealth Heads of Government Meeting",
+      "id": "kamal-nath--2005-11-25--MLT",
+      "officialId": "kamal-nath",
+      "purpose": "Attended the 2005 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2005_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2005-11-25",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Apia",
+        "coordinates": [
+          -171.833333333,
+          -13.833333333
+        ],
+        "countryCode": "WSM",
+        "region": "Oceania"
+      },
+      "endDate": "2024-10-26",
+      "engagements": [],
+      "eventName": "2024 Commonwealth Heads of Government Meeting",
+      "id": "kiren-rijiju--2024-10-25--WSM",
+      "officialId": "kiren-rijiju",
+      "purpose": "Attended the 2024 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2024-10-25",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "month",
@@ -29872,8 +30061,8 @@
       "destination": {
         "city": "Sharm El Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -30176,8 +30365,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -30298,7 +30487,7 @@
         "Addressed SAARC heads of state and government plenary and retreat.",
         "Met and held talks with host Prime Minister Jigme Thinley and attended banquet hosted by him."
       ],
-      "eventName": "South Asian Association for Regional Cooperation (SAARC) Summit",
+      "eventName": "16th SAARC summit",
       "id": "manmohan-singh--2010-04-28--BTN",
       "officialId": "manmohan-singh",
       "purpose": "Attended 16th SAARC Summit.",
@@ -32880,33 +33069,6 @@
       "type": "other"
     },
     {
-      "datePrecision": "month",
-      "destination": {
-        "city": "Frankfurt",
-        "coordinates": [
-          8.682222222,
-          50.110555555
-        ],
-        "countryCode": "DEU",
-        "region": "Europe"
-      },
-      "endDate": "1979-06-30",
-      "engagements": [],
-      "eventName": null,
-      "id": "morarji-desai--1979-06-01--DEU",
-      "officialId": "morarji-desai",
-      "purpose": "Visit to Germany",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Morarji_Desai"
-        }
-      ],
-      "startDate": "1979-06-01",
-      "statusHint": null,
-      "type": "other"
-    },
-    {
       "datePrecision": "day",
       "destination": {
         "city": "Moscow",
@@ -33988,8 +34150,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "region": "Oceania"
@@ -35267,8 +35429,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -37786,8 +37948,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -38142,11 +38304,11 @@
       "eventName": null,
       "id": "narendra-modi--2021-10-30--VAT",
       "officialId": "narendra-modi",
-      "purpose": "Working visit",
+      "purpose": "Pope Francis met India’s Prime Minister Narendra Modi to discuss cordial bilateral relations between the Holy See and India.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Narendra_Modi"
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_Holy_See_under_Pope_Francis"
         },
         {
           "label": "COLT dataset",
@@ -38155,7 +38317,7 @@
       ],
       "startDate": "2021-10-30",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "bilateral_meeting"
     },
     {
       "datePrecision": "day",
@@ -39440,7 +39602,7 @@
       },
       "endDate": "2024-09-21",
       "engagements": [
-        "Prime Minister Modi attended the Quad Leaders' Summit on September 21 in Wilmington, Delaware.",
+        "Prime Minister Modi attended the Quad leaders' summit on September 21 in Wilmington, Delaware.",
         "On September 22, he addressed a gathering of Indian Americans at the Nassau Coliseum and interacted with business leaders and CEOs of leading US-based companies."
       ],
       "eventName": "Attended Quad Leaders' Summit in Claymont, DE.",
@@ -40640,6 +40802,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Lapu-Lapu City",
+        "coordinates": [
+          123.9488,
+          10.3127
+        ],
+        "countryCode": "PHL",
+        "region": "Asia"
+      },
+      "endDate": "2026-05-08",
+      "engagements": [],
+      "eventName": "2026 ASEAN Summits",
+      "id": "narendra-modi--2026-05-06--PHL",
+      "officialId": "narendra-modi",
+      "purpose": "Attended the 2026 ASEAN Summits",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_ASEAN_Summits"
+        }
+      ],
+      "startDate": "2026-05-06",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Abu Dhabi",
         "coordinates": [
           54.396944444,
@@ -41056,86 +41245,36 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "St. John's",
+        "city": "Metro Manila",
         "coordinates": [
-          -61.844722222,
-          17.121111111
-        ],
-        "countryCode": "ATG",
-        "region": "Americas"
-      },
-      "endDate": "2026-11-04",
-      "engagements": [],
-      "eventName": "2026 Commonwealth Heads of Government Meeting",
-      "id": "narendra-modi--2026-11-01--ATG",
-      "officialId": "narendra-modi",
-      "purpose": "2026 Commonwealth Heads of Government Meeting",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Narendra_Modi"
-        }
-      ],
-      "startDate": "2026-11-01",
-      "statusHint": "planned",
-      "type": "summit"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
-        "city": "Manila",
-        "coordinates": [
-          120.977222222,
-          14.595833333
+          121,
+          14.583333333
         ],
         "countryCode": "PHL",
         "region": "Asia"
       },
-      "endDate": "2026-11-18",
+      "endDate": "2026-11-17",
       "engagements": [],
       "eventName": "23rd ASEAN–India summit",
       "id": "narendra-modi--2026-11-16--PHL",
       "officialId": "narendra-modi",
-      "purpose": "21st East Asia summit, 23rd ASEAN–India summit",
+      "purpose": "21st East Asia summit, 23rd ASEAN–India summit, 7th Quad leaders' summit",
       "sources": [
+        {
+          "label": "Ministry of External Affairs, India",
+          "url": "https://www.mea.gov.in/outgoing-visit-info?2/1621/Visit_of_Prime_Minister_to_Manila_Philippines_November_1617_2026"
+        },
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Narendra_Modi"
         }
       ],
       "startDate": "2026-11-16",
-      "statusHint": "planned",
+      "statusHint": null,
       "type": "summit"
     },
     {
-      "datePrecision": "month",
-      "destination": {
-        "city": "Brussels",
-        "coordinates": [
-          4.3525,
-          50.846666666
-        ],
-        "countryCode": "BEL",
-        "region": "Europe"
-      },
-      "endDate": "2026-12-31",
-      "engagements": [],
-      "eventName": null,
-      "id": "narendra-modi--2026-12-01--BEL",
-      "officialId": "narendra-modi",
-      "purpose": "Working visit",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Narendra_Modi"
-        }
-      ],
-      "startDate": "2026-12-01",
-      "statusHint": "planned",
-      "type": "official_visit"
-    },
-    {
-      "datePrecision": "month",
+      "datePrecision": "day",
       "destination": {
         "city": "Ottawa",
         "coordinates": [
@@ -41145,10 +41284,10 @@
         "countryCode": "CAN",
         "region": "Americas"
       },
-      "endDate": "2026-12-31",
+      "endDate": "2026-12-12",
       "engagements": [],
       "eventName": null,
-      "id": "narendra-modi--2026-12-01--CAN",
+      "id": "narendra-modi--2026-12-11--CAN",
       "officialId": "narendra-modi",
       "purpose": "Working visit",
       "sources": [
@@ -41157,34 +41296,7 @@
           "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Narendra_Modi"
         }
       ],
-      "startDate": "2026-12-01",
-      "statusHint": "planned",
-      "type": "official_visit"
-    },
-    {
-      "datePrecision": "month",
-      "destination": {
-        "city": "Berlin",
-        "coordinates": [
-          13.383333333,
-          52.516666666
-        ],
-        "countryCode": "DEU",
-        "region": "Europe"
-      },
-      "endDate": "2026-12-31",
-      "engagements": [],
-      "eventName": null,
-      "id": "narendra-modi--2026-12-01--DEU",
-      "officialId": "narendra-modi",
-      "purpose": "Working visit",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Narendra_Modi"
-        }
-      ],
-      "startDate": "2026-12-01",
+      "startDate": "2026-12-11",
       "statusHint": "planned",
       "type": "official_visit"
     },
@@ -41202,7 +41314,7 @@
       "endDate": "2026-12-15",
       "engagements": [],
       "eventName": "2026 G20 Miami summit",
-      "id": "narendra-modi--2026-12-14--USA",
+      "id": "narendra-modi--2026-12-13--USA",
       "officialId": "narendra-modi",
       "purpose": "2026 G20 Miami summit",
       "sources": [
@@ -41211,9 +41323,36 @@
           "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Narendra_Modi"
         }
       ],
-      "startDate": "2026-12-14",
+      "startDate": "2026-12-13",
       "statusHint": "planned",
       "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2026-12-17",
+      "engagements": [],
+      "eventName": null,
+      "id": "narendra-modi--2026-12-16--BEL",
+      "officialId": "narendra-modi",
+      "purpose": "Working visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Narendra_Modi"
+        }
+      ],
+      "startDate": "2026-12-16",
+      "statusHint": "planned",
+      "type": "official_visit"
     },
     {
       "datePrecision": "year",
@@ -43530,8 +43669,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -45545,8 +45684,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -48306,8 +48445,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -52139,8 +52278,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -52559,8 +52698,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -54550,8 +54689,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -55588,8 +55727,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -57237,7 +57376,7 @@
       "eventName": null,
       "id": "subrahmanyam-jaishankar--2026-07-05--QAT",
       "officialId": "subrahmanyam-jaishankar",
-      "purpose": "Working visit",
+      "purpose": "Official visit",
       "sources": [
         {
           "label": "Ministry of External Affairs, India",
@@ -57269,7 +57408,7 @@
       "eventName": null,
       "id": "subrahmanyam-jaishankar--2026-07-06--BHR",
       "officialId": "subrahmanyam-jaishankar",
-      "purpose": "Working visit",
+      "purpose": "Official visit",
       "sources": [
         {
           "label": "Ministry of External Affairs, India",
@@ -57301,7 +57440,7 @@
       "eventName": null,
       "id": "subrahmanyam-jaishankar--2026-07-08--KWT",
       "officialId": "subrahmanyam-jaishankar",
-      "purpose": "Working visit",
+      "purpose": "Official visit",
       "sources": [
         {
           "label": "Ministry of External Affairs, India",
@@ -57333,7 +57472,7 @@
       "eventName": null,
       "id": "subrahmanyam-jaishankar--2026-07-10--OMN",
       "officialId": "subrahmanyam-jaishankar",
-      "purpose": "Working visit",
+      "purpose": "Official visit",
       "sources": [
         {
           "label": "Ministry of External Affairs, India",
@@ -57630,19 +57769,19 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Tashkent",
+        "city": "Thimphu",
         "coordinates": [
-          69.279722222,
-          41.311111111
+          89.63367,
+          27.47135
         ],
-        "countryCode": "UZB",
+        "countryCode": "BTN",
         "precision": "country",
         "region": "Asia"
       },
       "endDate": "2026-09-17",
       "engagements": [],
       "eventName": null,
-      "id": "subrahmanyam-jaishankar--2026-09-16--UZB",
+      "id": "subrahmanyam-jaishankar--2026-09-16--BTN",
       "officialId": "subrahmanyam-jaishankar",
       "purpose": "Met King Jigme Khesar Namgyel Wangchuck and Prime Minister Tshering Tobgay.",
       "sources": [
@@ -57683,63 +57822,7 @@
       "type": "multilateral_meeting"
     },
     {
-      "datePrecision": "month",
-      "destination": {
-        "city": "Yamoussoukro",
-        "coordinates": [
-          -5.274166666,
-          6.816111111
-        ],
-        "countryCode": "CIV",
-        "precision": "country",
-        "region": "Africa"
-      },
-      "endDate": "2026-10-31",
-      "engagements": [],
-      "eventName": null,
-      "id": "subrahmanyam-jaishankar--2026-10-01--CIV",
-      "officialId": "subrahmanyam-jaishankar",
-      "purpose": "Visit to Ivory Coast",
-      "sources": [
-        {
-          "label": "Ministry of External Affairs, India",
-          "url": "https://www.mea.gov.in/outgoing-visit-info?2/1610/Official_Visit_of_External_Affairs_Minister_to_Ghana_Cte_dIvoire_and_Ethiopia_October_0610_2026"
-        }
-      ],
-      "startDate": "2026-10-01",
-      "statusHint": null,
-      "type": "official_visit"
-    },
-    {
-      "datePrecision": "month",
-      "destination": {
-        "city": "Addis Ababa",
-        "coordinates": [
-          38.7525,
-          9.035833333
-        ],
-        "countryCode": "ETH",
-        "precision": "country",
-        "region": "Africa"
-      },
-      "endDate": "2026-10-31",
-      "engagements": [],
-      "eventName": null,
-      "id": "subrahmanyam-jaishankar--2026-10-01--ETH",
-      "officialId": "subrahmanyam-jaishankar",
-      "purpose": "Visit to Ethiopia",
-      "sources": [
-        {
-          "label": "Ministry of External Affairs, India",
-          "url": "https://www.mea.gov.in/outgoing-visit-info?2/1610/Official_Visit_of_External_Affairs_Minister_to_Ghana_Cte_dIvoire_and_Ethiopia_October_0610_2026"
-        }
-      ],
-      "startDate": "2026-10-01",
-      "statusHint": null,
-      "type": "official_visit"
-    },
-    {
-      "datePrecision": "month",
+      "datePrecision": "day",
       "destination": {
         "city": "Accra",
         "coordinates": [
@@ -57750,19 +57833,238 @@
         "precision": "country",
         "region": "Africa"
       },
-      "endDate": "2026-10-31",
+      "endDate": "2026-10-08",
       "engagements": [],
       "eventName": null,
-      "id": "subrahmanyam-jaishankar--2026-10-01--GHA",
+      "id": "subrahmanyam-jaishankar--2026-10-06--GHA",
       "officialId": "subrahmanyam-jaishankar",
-      "purpose": "Visit to Ghana",
+      "purpose": "Official visit",
       "sources": [
         {
           "label": "Ministry of External Affairs, India",
           "url": "https://www.mea.gov.in/outgoing-visit-info?2/1610/Official_Visit_of_External_Affairs_Minister_to_Ghana_Cte_dIvoire_and_Ethiopia_October_0610_2026"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_S._Jaishankar_as_Minister_of_External_Affairs_of_India"
         }
       ],
-      "startDate": "2026-10-01",
+      "startDate": "2026-10-06",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Yamoussoukro",
+        "coordinates": [
+          -5.274166666,
+          6.816111111
+        ],
+        "countryCode": "CIV",
+        "precision": "country",
+        "region": "Africa"
+      },
+      "endDate": "2026-10-09",
+      "engagements": [],
+      "eventName": null,
+      "id": "subrahmanyam-jaishankar--2026-10-08--CIV",
+      "officialId": "subrahmanyam-jaishankar",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Ministry of External Affairs, India",
+          "url": "https://www.mea.gov.in/outgoing-visit-info?2/1610/Official_Visit_of_External_Affairs_Minister_to_Ghana_Cte_dIvoire_and_Ethiopia_October_0610_2026"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_S._Jaishankar_as_Minister_of_External_Affairs_of_India"
+        }
+      ],
+      "startDate": "2026-10-08",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Addis Ababa",
+        "coordinates": [
+          38.7525,
+          9.035833333
+        ],
+        "countryCode": "ETH",
+        "precision": "country",
+        "region": "Africa"
+      },
+      "endDate": "2026-10-10",
+      "engagements": [],
+      "eventName": null,
+      "id": "subrahmanyam-jaishankar--2026-10-09--ETH",
+      "officialId": "subrahmanyam-jaishankar",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Ministry of External Affairs, India",
+          "url": "https://www.mea.gov.in/outgoing-visit-info?2/1610/Official_Visit_of_External_Affairs_Minister_to_Ghana_Cte_dIvoire_and_Ethiopia_October_0610_2026"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_S._Jaishankar_as_Minister_of_External_Affairs_of_India"
+        }
+      ],
+      "startDate": "2026-10-09",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Abu Dhabi",
+        "coordinates": [
+          54.396944444,
+          24.451111111
+        ],
+        "countryCode": "ARE",
+        "precision": "country",
+        "region": "Asia"
+      },
+      "endDate": "2026-10-16",
+      "engagements": [],
+      "eventName": null,
+      "id": "subrahmanyam-jaishankar--2026-10-14--ARE",
+      "officialId": "subrahmanyam-jaishankar",
+      "purpose": "Attended the Raisina Dialogues Middle East.",
+      "sources": [
+        {
+          "label": "Ministry of External Affairs, India",
+          "url": "https://www.mea.gov.in/outgoing-visit-info?2/1612/EAMs_visit_to_the_UAE_October_1416_2026"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_S._Jaishankar_as_Minister_of_External_Affairs_of_India"
+        }
+      ],
+      "startDate": "2026-10-14",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Baku",
+        "coordinates": [
+          49.835183333,
+          40.366655555
+        ],
+        "countryCode": "AZE",
+        "precision": "country",
+        "region": "Asia"
+      },
+      "endDate": "2026-10-23",
+      "engagements": [],
+      "eventName": null,
+      "id": "subrahmanyam-jaishankar--2026-10-23--AZE",
+      "officialId": "subrahmanyam-jaishankar",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Ministry of External Affairs, India",
+          "url": "https://www.mea.gov.in/outgoing-visit-info?2/1616/Visit_of_External_Affairs_Minister_to_Azerbaijan_October_23_2026"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_S._Jaishankar_as_Minister_of_External_Affairs_of_India"
+        }
+      ],
+      "startDate": "2026-10-23",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Washington",
+        "coordinates": [
+          -77.0369,
+          38.9072
+        ],
+        "countryCode": "USA",
+        "precision": "country",
+        "region": "Americas"
+      },
+      "endDate": "2026-10-31",
+      "engagements": [],
+      "eventName": null,
+      "id": "subrahmanyam-jaishankar--2026-10-30--USA",
+      "officialId": "subrahmanyam-jaishankar",
+      "purpose": "Attended the Quad Foreign Ministers meet.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_S._Jaishankar_as_Minister_of_External_Affairs_of_India"
+        }
+      ],
+      "startDate": "2026-10-30",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "St. John's",
+        "coordinates": [
+          -61.844722222,
+          17.121111111
+        ],
+        "countryCode": "ATG",
+        "region": "Americas"
+      },
+      "endDate": "2026-11-04",
+      "engagements": [],
+      "eventName": "2026 Commonwealth Heads of Government Meeting",
+      "id": "subrahmanyam-jaishankar--2026-11-03--ATG",
+      "officialId": "subrahmanyam-jaishankar",
+      "purpose": "Attended the 2026 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_S._Jaishankar_as_Minister_of_External_Affairs_of_India"
+        }
+      ],
+      "startDate": "2026-11-03",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Tokyo",
+        "coordinates": [
+          139.6917,
+          35.6895
+        ],
+        "countryCode": "JPN",
+        "precision": "country",
+        "region": "Asia"
+      },
+      "endDate": "2026-11-19",
+      "engagements": [],
+      "eventName": null,
+      "id": "subrahmanyam-jaishankar--2026-11-18--JPN",
+      "officialId": "subrahmanyam-jaishankar",
+      "purpose": "Official visit for the fourth India-Japan 2+2 Dialogue.",
+      "sources": [
+        {
+          "label": "Ministry of External Affairs, India",
+          "url": "https://www.mea.gov.in/outgoing-visit-info?2/1623/Visit_of_External_Affairs_Minister_Dr_S_Jaishankar_to_Japan_November_1819_2026"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_S._Jaishankar_as_Minister_of_External_Affairs_of_India"
+        }
+      ],
+      "startDate": "2026-11-18",
       "statusHint": null,
       "type": "official_visit"
     },
@@ -58508,24 +58810,27 @@
           35.897777777
         ],
         "countryCode": "MLT",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2015-11-29",
       "engagements": [],
-      "eventName": null,
+      "eventName": "2015 Commonwealth Heads of Government Meeting",
       "id": "sushma-swaraj--2015-11-26--MLT",
       "officialId": "sushma-swaraj",
-      "purpose": "Visit to Malta",
+      "purpose": "Attended the 2015 Commonwealth Heads of Government Meeting",
       "sources": [
         {
           "label": "Ministry of External Affairs, India",
           "url": "https://www.mea.gov.in/outgoing-visit-info?2/832/Visit_of_External_Affairs_Minister_to_Malta_November_2629_2015"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015_Commonwealth_Heads_of_Government_Meeting"
         }
       ],
       "startDate": "2015-11-26",
       "statusHint": null,
-      "type": "other"
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -59150,8 +59455,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",

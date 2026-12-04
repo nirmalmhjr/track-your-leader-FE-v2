@@ -403,53 +403,6 @@
     },
     {
       "aliases": [
-        "Barthelemy Boganda"
-      ],
-      "countryCode": "CAF",
-      "fullName": "Barthélemy Boganda",
-      "id": "barthelemy-boganda",
-      "party": "Movement for the Social Evolution of Black Africa",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Barth%C3%A9lemy_Boganda_in_1958.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "head_of_government"
-          ],
-          "endDate": "1959-03-29",
-          "id": "barthelemy-boganda-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1958-12-08",
-          "title": "Prime Minister of the Central African Republic"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "barthelemy-boganda-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the French National Assembly",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q346690"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Barth%C3%A9lemy_Boganda"
-        }
-      ],
-      "summary": "Barthélemy Boganda (c. 1910 – 29 March 1959) was a Central African politician and independence activist. Boganda was active prior to his country's independence, during the period when the area, part of French Equatorial Africa, was administered by France under the name of Oubangui-Chari.",
-      "wikidataId": "Q346690"
-    },
-    {
-      "aliases": [
         "Bernard Christian Ayandho",
         "Bernard-Christian Ayandho"
       ],
@@ -749,7 +702,7 @@
           "url": "https://en.wikipedia.org/wiki/F%C3%A9lix_Moloua"
         }
       ],
-      "summary": "Félix Moloua (born 1 June 1957) is a Central African politician and mathematician who has served as the prime minister of the Central African Republic from 7 February 2022 and 12 May 2026. He was the previous minister of planning, economy and cooperation of the Central African Republic.",
+      "summary": "Félix Moloua (born 1 June 1957) is a Central African politician and mathematician who has served as the prime minister of the Central African Republic since 7 February 2022. He was the previous minister of planning, economy and cooperation of the Central African Republic.",
       "wikidataId": "Q88310768"
     },
     {
@@ -952,7 +905,7 @@
           "url": "https://en.wikipedia.org/wiki/Nicolas_Tiangaye"
         }
       ],
-      "summary": "Nicolas Tiangaye (born 13 September 1956) is a Central African politician and lawyer who was Prime Minister of the Central African Republic from 17 January 2013 until his resignation on 10 January 2014. He was President of the National Transitional Council from 2003 to 2005.",
+      "summary": "Nicolas Tiangaye (13 September 1956 – 16 November 2026) was a Central African politician and lawyer who was Prime Minister of the Central African Republic from 17 January 2013 until his resignation on 10 January 2014. He was President of the National Transitional Council from 2003 to 2005.",
       "wikidataId": "Q3277446"
     },
     {
@@ -996,7 +949,7 @@
       ],
       "countryCode": "CAF",
       "fullName": "Abel Goumba",
-      "id": "abel-goumba",
+      "id": "abel-goumba-fra",
       "party": "Movement for the Social Evolution of Black Africa",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/AbelGoumba.png?width=160",
       "positions": [
@@ -1005,7 +958,7 @@
             "deputy_leader"
           ],
           "endDate": "2005-03-15",
-          "id": "abel-goumba-p1",
+          "id": "abel-goumba-fra-p1",
           "ministry": null,
           "portfolio": null,
           "startDate": "2003-12-12",
@@ -1016,7 +969,7 @@
             "head_of_government"
           ],
           "endDate": "2003-12-11",
-          "id": "abel-goumba-p2",
+          "id": "abel-goumba-fra-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "2003-03-15",
@@ -1027,7 +980,7 @@
             "legislator"
           ],
           "endDate": "2003-03-15",
-          "id": "abel-goumba-p3",
+          "id": "abel-goumba-fra-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "1999-10-01",
@@ -1038,7 +991,7 @@
             "minister"
           ],
           "endDate": "2003-01-01",
-          "id": "abel-goumba-p4",
+          "id": "abel-goumba-fra-p4",
           "ministry": "Ministry of Finance",
           "portfolio": "finance",
           "startDate": "2003-01-01",
@@ -1049,7 +1002,7 @@
             "head_of_government"
           ],
           "endDate": "1959-04-30",
-          "id": "abel-goumba-p5",
+          "id": "abel-goumba-fra-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "1959-03-30",
@@ -1060,7 +1013,7 @@
             "minister"
           ],
           "endDate": "1959-01-01",
-          "id": "abel-goumba-p6",
+          "id": "abel-goumba-fra-p6",
           "ministry": "Ministry of Finance",
           "portfolio": "finance",
           "startDate": "1957-01-01",
@@ -1070,8 +1023,9 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "FRA",
           "endDate": null,
-          "id": "abel-goumba-p7",
+          "id": "abel-goumba-fra-p7",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -1427,7 +1381,7 @@
           "url": "https://www.wikidata.org/wiki/Q138035779"
         }
       ],
-      "summary": "Central African Republic politican.",
+      "summary": "Central African Republic politician.",
       "wikidataId": "Q138035779"
     },
     {
@@ -2027,7 +1981,7 @@
           "url": "https://www.wikidata.org/wiki/Q138035736"
         }
       ],
-      "summary": "Central African Republic politican.",
+      "summary": "Central African Republic politician.",
       "wikidataId": "Q138035736"
     },
     {
@@ -2402,7 +2356,7 @@
           "url": "https://www.wikidata.org/wiki/Q138035264"
         }
       ],
-      "summary": "Central African Republic politican.",
+      "summary": "Central African Republic politician.",
       "wikidataId": "Q138035264"
     },
     {
@@ -2874,7 +2828,7 @@
           "url": "https://www.wikidata.org/wiki/Q138035430"
         }
       ],
-      "summary": "Central African Republic politican.",
+      "summary": "Central African Republic politician.",
       "wikidataId": "Q138035430"
     },
     {
@@ -3042,7 +2996,7 @@
           "url": "https://www.wikidata.org/wiki/Q138035804"
         }
       ],
-      "summary": "Central African Republic politican.",
+      "summary": "Central African Republic politician.",
       "wikidataId": "Q138035804"
     },
     {
@@ -3141,7 +3095,7 @@
       "sources": [
         {
           "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q139788390"
+          "url": "https://www.wikidata.org/wiki/Q112074956"
         },
         {
           "label": "Wikipedia",
@@ -3149,7 +3103,7 @@
         }
       ],
       "summary": "Dorothée Aimée Malenzapa (1951 - 23 December 2025) was a Central African politician, women's activist, and professor. During Bozize's administration, she served as Minister of Rural Development (2013) and Minister of International Cooperation, Regional Integration and Francophonie (2011–2013).",
-      "wikidataId": "Q139788390"
+      "wikidataId": "Q112074956"
     },
     {
       "aliases": [],
@@ -6030,6 +5984,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "CMR",
           "endDate": "2011-12-08",
           "id": "michel-ngako-tomdjo-p1",
           "ministry": "Ministry of Energy and Water Ressources",
@@ -7253,7 +7208,7 @@
           "url": "https://www.wikidata.org/wiki/Q138035785"
         }
       ],
-      "summary": "Central African Republic politican.",
+      "summary": "Central African Republic politician.",
       "wikidataId": "Q138035785"
     },
     {
@@ -7642,6 +7597,89 @@
       ],
       "summary": "Anicet-Georges Dologuélé is a Central African politician who was Prime Minister of the Central African Republic from 4 January 1999 to 1 April 2001. Subsequently, he was President of the Development Bank of Central African States from 2001 to 2010.",
       "wikidataId": "Q546278"
+    },
+    {
+      "aliases": [
+        "Barthelemy Boganda"
+      ],
+      "countryCode": "CAF",
+      "fullName": "Barthélemy Boganda",
+      "id": "barthelemy-boganda-fra",
+      "party": "Movement for the Social Evolution of Black Africa",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Barth%C3%A9lemy_Boganda_in_1958.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "countryCode": "FRA",
+          "endDate": "1959-03-29",
+          "id": "barthelemy-boganda-fra-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1958-12-09",
+          "title": "Member of the French National Assembly"
+        },
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "1959-03-29",
+          "id": "barthelemy-boganda-fra-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1958-12-08",
+          "title": "Prime Minister of the Central African Republic"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "countryCode": "FRA",
+          "endDate": "1958-12-08",
+          "id": "barthelemy-boganda-fra-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1956-01-02",
+          "title": "Member of the French National Assembly"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "countryCode": "FRA",
+          "endDate": "1955-12-01",
+          "id": "barthelemy-boganda-fra-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1951-06-17",
+          "title": "Member of the French National Assembly"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "countryCode": "FRA",
+          "endDate": "1951-07-04",
+          "id": "barthelemy-boganda-fra-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1946-11-10",
+          "title": "Member of the French National Assembly"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q346690"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Barth%C3%A9lemy_Boganda"
+        }
+      ],
+      "summary": "Barthélemy Boganda (c. 1910 – 29 March 1959) was a Central African politician and independence activist. Boganda was active prior to his country's independence, during the period when the area, part of French Equatorial Africa, was administered by France under the name of Oubangui-Chari.",
+      "wikidataId": "Q346690"
     },
     {
       "aliases": [
@@ -12082,8 +12120,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -12316,8 +12354,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -12469,8 +12507,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -12767,8 +12805,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -13147,8 +13185,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -14416,8 +14454,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -14622,8 +14660,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -14650,8 +14688,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -14736,8 +14774,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -14794,8 +14832,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -14855,8 +14893,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -14946,8 +14984,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -15535,8 +15573,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -15630,8 +15668,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -16000,8 +16038,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -16692,8 +16730,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -18299,6 +18337,34 @@
         }
       ],
       "startDate": "2026-10-01",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Moscow",
+        "coordinates": [
+          37.6175,
+          55.750555555
+        ],
+        "countryCode": "RUS",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2026-10-30",
+      "engagements": [],
+      "eventName": null,
+      "id": "faustin-archange-touadera--2026-10-30--RUS",
+      "officialId": "faustin-archange-touadera",
+      "purpose": "Conversation with President of the Central African Republic Faustin-Archange Touadéra",
+      "sources": [
+        {
+          "label": "Kremlin (CC BY 4.0)",
+          "url": "http://en.kremlin.ru/events/president/news/81128"
+        }
+      ],
+      "startDate": "2026-10-30",
       "statusHint": null,
       "type": "other"
     },
@@ -20846,8 +20912,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -20992,8 +21058,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",

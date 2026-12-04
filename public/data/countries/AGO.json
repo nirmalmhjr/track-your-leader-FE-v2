@@ -204,8 +204,7 @@
       "positions": [
         {
           "categories": [
-            "head_of_state",
-            "head_of_government"
+            "head_of_state"
           ],
           "endDate": "1979-09-20",
           "id": "lucio-lara-p1",
@@ -503,6 +502,17 @@
           "portfolio": "trade",
           "startDate": "2010-09-27",
           "title": "Minister of Economy of Angola"
+        },
+        {
+          "categories": [
+            "central_banker"
+          ],
+          "endDate": "2010-01-01",
+          "id": "abraao-gourgel-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2009-01-01",
+          "title": "Governor of the National Bank of Angola"
         }
       ],
       "sources": [
@@ -546,6 +556,39 @@
       ],
       "summary": "Angolan politician.",
       "wikidataId": "Q111954167"
+    },
+    {
+      "aliases": [],
+      "countryCode": "AGO",
+      "fullName": "Adão Francisco Correia de Almeida",
+      "id": "adao-francisco-correia-de-almeida-ago",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2020-01-01",
+          "id": "adao-francisco-correia-de-almeida-ago-p1",
+          "ministry": "Ministry of Territory Administration and State Reform of Angola",
+          "portfolio": null,
+          "startDate": "2017-01-01",
+          "title": "Minister of Territory Administration and State Reform of Angola"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q124632998"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ad%C3%A3o_Francisco_Correia_de_Almeida"
+        }
+      ],
+      "summary": "Adão Francisco Correia de Almeida is an Angolan politician. He is the current Minister of Territory Administration and State Reform of Angola, as well as a member of parliament.",
+      "wikidataId": "Q124632998"
     },
     {
       "aliases": [],
@@ -623,8 +666,19 @@
           "categories": [
             "minister"
           ],
-          "endDate": "2010-02-06",
+          "endDate": "2016-09-01",
           "id": "afonso-pedro-canga-p1",
+          "ministry": "Ministry of Agriculture and Forestry of Angola",
+          "portfolio": "agriculture",
+          "startDate": "2007-01-01",
+          "title": "Minister of Agriculture and Forestry of Angola"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2010-02-06",
+          "id": "afonso-pedro-canga-p2",
           "ministry": "Ministry of Agriculture and Rural Development of Angola",
           "portfolio": "agriculture",
           "startDate": "2008-10-03",
@@ -643,6 +697,50 @@
       ],
       "summary": "Afonso Pedro Canga (born February 10, 1959) is an Angolan politician who served as the Minister of Agriculture and Forestry between 2007 and 2016.",
       "wikidataId": "Q4689381"
+    },
+    {
+      "aliases": [],
+      "countryCode": "AGO",
+      "fullName": "Afonso Van-Dunem",
+      "id": "afonso-van-dunem",
+      "party": "People's Movement for the Liberation of Angola",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1989-01-01",
+          "id": "afonso-van-dunem-p1",
+          "ministry": "Ministry of External Relations",
+          "portfolio": "foreign_affairs",
+          "startDate": "1985-01-01",
+          "title": "Minister of External Relations"
+        },
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": "1979-01-01",
+          "id": "afonso-van-dunem-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1977-01-01",
+          "title": "Governor of Luanda"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4689392"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Afonso_Van-D%C3%BAnem"
+        }
+      ],
+      "summary": "Afonso Van-Dúnem aka M'Binda (7 September 1941 – 14 November 2014) was an Angolan politician. Van-Dúnem worked as the MPLA-Workers' Party representative in Zambia and Tanzania from 1970 to 1972, as well as being elected to the Central Committee of the MPLA from 1976 onwards.",
+      "wikidataId": "Q4689392"
     },
     {
       "aliases": [],
@@ -975,6 +1073,84 @@
     {
       "aliases": [],
       "countryCode": "AGO",
+      "fullName": "Anastácio Artur Ruben Sicato",
+      "id": "anastacio-artur-ruben-sicato",
+      "party": "National Union for the Total Independence of Angola",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2008-01-01",
+          "id": "anastacio-artur-ruben-sicato-p1",
+          "ministry": "Ministry of Health of Angola",
+          "portfolio": "health",
+          "startDate": "2007-01-01",
+          "title": "Minister of Health of Angola"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "anastacio-artur-ruben-sicato-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the National Assembly of Angola",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q59660258"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Anast%C3%A1cio_Artur_Ruben_Sicato"
+        }
+      ],
+      "summary": "Anastácio Artur Ruben Sicato is an Angolan politician for the UNITA and a member of the National Assembly of Angola.",
+      "wikidataId": "Q59660258"
+    },
+    {
+      "aliases": [],
+      "countryCode": "AGO",
+      "fullName": "André Luís Brandão",
+      "id": "andre-luis-brandao",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2008-01-01",
+          "id": "andre-luis-brandao-p1",
+          "ministry": "Ministry of Transport of Angola",
+          "portfolio": "transport",
+          "startDate": "1992-01-01",
+          "title": "Minister of Transport of Angola"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q59155786"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Andr%C3%A9_Lu%C3%ADs_Brand%C3%A3o"
+        }
+      ],
+      "summary": "André Luís Brandão was the Angolan minister for transport from 1992 to 2008.",
+      "wikidataId": "Q59155786"
+    },
+    {
+      "aliases": [],
+      "countryCode": "AGO",
       "fullName": "Angelo Barros da Veiga Tavares",
       "id": "angelo-barros-da-veiga-tavares",
       "party": null,
@@ -1014,7 +1190,8 @@
     },
     {
       "aliases": [
-        "Antero Alberto Ervedosa de Abreu"
+        "Antero Alberto Ervedosa de Abreu",
+        "Antero de Abreu"
       ],
       "countryCode": "AGO",
       "fullName": "Antero Abreu",
@@ -1245,6 +1422,17 @@
           "portfolio": "finance",
           "startDate": "2013-05-09",
           "title": "Minister of Finance of Angola"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2013-01-01",
+          "id": "armando-manuel-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2010-01-01",
+          "title": "Secretary to the President of the Republic for Economic Affairs"
         }
       ],
       "sources": [
@@ -1357,10 +1545,21 @@
         },
         {
           "categories": [
+            "legislator"
+          ],
+          "endDate": "2007-01-01",
+          "id": "augusto-da-silva-tomas-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1996-01-01",
+          "title": "Member of the National Assembly of Angola"
+        },
+        {
+          "categories": [
             "minister"
           ],
           "endDate": "1996-03-01",
-          "id": "augusto-da-silva-tomas-p3",
+          "id": "augusto-da-silva-tomas-p4",
           "ministry": "Ministry of Finance of Angola",
           "portfolio": "finance",
           "startDate": "1995-05-01",
@@ -1371,7 +1570,7 @@
             "regional_leader"
           ],
           "endDate": "1995-01-01",
-          "id": "augusto-da-silva-tomas-p4",
+          "id": "augusto-da-silva-tomas-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "1990-01-01",
@@ -1798,6 +1997,37 @@
       "wikidataId": "Q5290422"
     },
     {
+      "aliases": [
+        "Eduardo Severim de Morais"
+      ],
+      "countryCode": "AGO",
+      "fullName": "Eduardo Leopoldo Severim de Morais",
+      "id": "eduardo-leopoldo-severim-de-morais",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2010-02-01",
+          "id": "eduardo-leopoldo-severim-de-morais-p1",
+          "ministry": "Ministry of Finance of Angola",
+          "portfolio": "finance",
+          "startDate": "2008-10-01",
+          "title": "Minister of Finance of Angola"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q134699706"
+        }
+      ],
+      "summary": "Angolan economist, university lecturer and former Minister of Finance (died 2021).",
+      "wikidataId": "Q134699706"
+    },
+    {
       "aliases": [],
       "countryCode": "AGO",
       "fullName": "Eduardo Leopoldo Severin de Morais",
@@ -1854,6 +2084,37 @@
       ],
       "summary": "Angolan politician.",
       "wikidataId": "Q111954377"
+    },
+    {
+      "aliases": [
+        "Erika Linete Batalha de Carvalho Aires"
+      ],
+      "countryCode": "AGO",
+      "fullName": "Erika Aires",
+      "id": "erika-aires",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "erika-aires-p1",
+          "ministry": "Ministry of Education of Angola",
+          "portfolio": "education",
+          "startDate": "2026-02-06",
+          "title": "Minister of Education of Angola"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q139976105"
+        }
+      ],
+      "summary": "Angolan academic and civil servant.",
+      "wikidataId": "Q139976105"
     },
     {
       "aliases": [],
@@ -1927,6 +2188,17 @@
           "portfolio": "home_affairs",
           "startDate": "2019-07-25",
           "title": "Minister of the Interior of Angola"
+        },
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": "2019-01-01",
+          "id": "eugenio-cesar-laborinho-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2017-01-01",
+          "title": "Governor of Cabinda"
         }
       ],
       "sources": [
@@ -2152,6 +2424,50 @@
       "wikidataId": "Q109984862"
     },
     {
+      "aliases": [],
+      "countryCode": "AGO",
+      "fullName": "Francisco Manuel Monteiro de Queiróz",
+      "id": "francisco-manuel-monteiro-de-queiroz-ago",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Delega%C3%A7%C3%A3o_Diplom%C3%A1tica_do_Minist%C3%A9rio_da_Justi%C3%A7a_e_dos_Direitos_Humanos_de_Angola_e_Funcion%C3%A1rios_da_Embaixada_de_angola_na_Z%C3%A2mbia.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2022-01-01",
+          "id": "francisco-manuel-monteiro-de-queiroz-ago-p1",
+          "ministry": "Ministry of Justice of Angola",
+          "portfolio": "justice",
+          "startDate": "2017-09-01",
+          "title": "Minister of Justice of Angola"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2017-09-01",
+          "id": "francisco-manuel-monteiro-de-queiroz-ago-p2",
+          "ministry": "Ministry of Geology and Mines of Angola",
+          "portfolio": null,
+          "startDate": "2012-08-01",
+          "title": "Minister of Geology and Mines of Angola"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q124632999"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Francisco_Manuel_de_Queir%C3%B3z"
+        }
+      ],
+      "summary": "Francisco Manuel Monteiro de Queiróz is an Angolan politician and cabinet minister. He is a member of parliament.",
+      "wikidataId": "Q124632999"
+    },
+    {
       "aliases": [
         "Georges Rebelo Pinto Chikoti"
       ],
@@ -2220,6 +2536,41 @@
       ],
       "summary": "Gilberto Buta Lutucuta (c. 1942 in Bailundo – 18 February 2022 in Luanda) was Angola's Minister of Agriculture and Rural Development from 1999 to 2007 and the ambassador of Angola to Côte d'Ivoire from 2007 to 2019.",
       "wikidataId": "Q5561350"
+    },
+    {
+      "aliases": [
+        "Guilhermina Contreiras da Costa Prata"
+      ],
+      "countryCode": "AGO",
+      "fullName": "Guilhermina Prata",
+      "id": "guilhermina-prata",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2012-01-01",
+          "id": "guilhermina-prata-p1",
+          "ministry": "Ministry of Justice of Angola",
+          "portfolio": "justice",
+          "startDate": "2008-01-01",
+          "title": "Minister of Justice of Angola"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q137543797"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Guilhermina_Prata"
+        }
+      ],
+      "summary": "Guilhermina Contreiras da Costa Prata (born 8 May 1952) is an Angolan lawyer, politician and diplomat. She was a Member of the Angolan National Assembly, Minister of Justice and Vice-president of the Constitutional Court.",
+      "wikidataId": "Q137543797"
     },
     {
       "aliases": [
@@ -2337,6 +2688,119 @@
       ],
       "summary": "General Henrique Alberto Quádrios Teles Carreira (June 2, 1933 – May 30, 2000), better known by his nickname as Iko Carreira, was an Angolan military officer and diplomat who served as the first Defense Minister of Angola from 1975 to 1980 during the civil war. After the death of Angola's first president, Agostinho Neto, his position in the MPLA weakened.",
       "wikidataId": "Q5996066"
+    },
+    {
+      "aliases": [],
+      "countryCode": "AGO",
+      "fullName": "Isaac Maria dos Anjos",
+      "id": "isaac-maria-dos-anjos",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "isaac-maria-dos-anjos-p1",
+          "ministry": "Ministry of Agriculture of Angola",
+          "portfolio": "agriculture",
+          "startDate": "2024-11-01",
+          "title": "Minister of Agriculture of Angola"
+        },
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": "2017-01-01",
+          "id": "isaac-maria-dos-anjos-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2013-01-01",
+          "title": "Governor of Benguela"
+        },
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": "2013-01-01",
+          "id": "isaac-maria-dos-anjos-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2012-01-01",
+          "title": "Governor of Namibe"
+        },
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": "2012-01-01",
+          "id": "isaac-maria-dos-anjos-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2008-01-01",
+          "title": "Governor of Huíla"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2007-01-01",
+          "id": "isaac-maria-dos-anjos-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2005-01-01",
+          "title": "Member of the National Assembly of Angola"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q59102975"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Isaac_Maria_dos_Anjos"
+        }
+      ],
+      "summary": "Isaac Maria dos Anjos was the Angolan minister for agriculture and rural development in the 1994 government of Jose Eduardo dos Santos.",
+      "wikidataId": "Q59102975"
+    },
+    {
+      "aliases": [
+        "Ismael Abraão Gaspar Martins",
+        "Ismael Gaspar Martins"
+      ],
+      "countryCode": "AGO",
+      "fullName": "Ismael Martins",
+      "id": "ismael-martins",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1982-08-14",
+          "id": "ismael-martins-p1",
+          "ministry": "Ministry of Finance of Angola",
+          "portfolio": "finance",
+          "startDate": "1977-05-26",
+          "title": "Minister of Finance of Angola"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q5526551"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ismael_Martins"
+        }
+      ],
+      "summary": "Ismael Abraão Gaspar Martins (born 12 January 1940) is an Angolan diplomat and political figure who has been Angola's Permanent Representative to the United Nations since 2001. Previously he was Minister of Finance from 1977 to 1982, Minister of External Trade from 1982 to 1987, and Executive Director of the African Development Bank from 1989 to 1995.",
+      "wikidataId": "Q5526551"
     },
     {
       "aliases": [],
@@ -2957,8 +3421,19 @@
           "categories": [
             "minister"
           ],
-          "endDate": "2002-12-05",
+          "endDate": "2008-01-01",
           "id": "jose-maria-botelho-de-vasconcelos-p1",
+          "ministry": "Ministry of Energy and Water of Angola",
+          "portfolio": "energy",
+          "startDate": "2002-01-01",
+          "title": "Minister of Energy and Water of Angola"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2002-12-05",
+          "id": "jose-maria-botelho-de-vasconcelos-p2",
           "ministry": "Ministry of Mineral Resources and Petroleum of Angola",
           "portfolio": "energy",
           "startDate": "1999-01-29",
@@ -2977,41 +3452,6 @@
       ],
       "summary": "José Maria Botelho de Vasconcelos is an Angolan politician. He was the Minister of Petroleum.",
       "wikidataId": "Q1527454"
-    },
-    {
-      "aliases": [
-        "Jose Pedro de Morais"
-      ],
-      "countryCode": "AGO",
-      "fullName": "José Pedro de Morais",
-      "id": "jose-pedro-de-morais",
-      "party": "People's Movement for the Liberation of Angola",
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2008-10-01",
-          "id": "jose-pedro-de-morais-p1",
-          "ministry": "Ministry of Finance of Angola",
-          "portfolio": "finance",
-          "startDate": "2002-12-01",
-          "title": "Minister of Finance of Angola"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q3186515"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Pedro_de_Morais"
-        }
-      ],
-      "summary": "José Pedro de Morais (born 20 December 1955 in Kuito, Bie Province) is an Angolan politician, who served as Minister of Finance from December 2002 to October 2008, replacing Júlio Marcelino Vieira Bessa. In January 2015, he was appointed Governor of the National Bank of Angola.",
-      "wikidataId": "Q3186515"
     },
     {
       "aliases": [],
@@ -3438,8 +3878,30 @@
           "categories": [
             "minister"
           ],
-          "endDate": "2022-09-16",
+          "endDate": null,
           "id": "manuel-homem-p1",
+          "ministry": "Ministry of the Interior of Angola",
+          "portfolio": "home_affairs",
+          "startDate": "2024-01-01",
+          "title": "Minister of the Interior of Angola"
+        },
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": "2024-10-31",
+          "id": "manuel-homem-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-09-16",
+          "title": "Governor of Luanda"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2022-09-16",
+          "id": "manuel-homem-p3",
           "ministry": "Ministry of Telecommunications and Information Technologies of Angola",
           "portfolio": null,
           "startDate": "2020-03-03",
@@ -3456,7 +3918,7 @@
           "url": "https://en.wikipedia.org/wiki/Manuel_Homem"
         }
       ],
-      "summary": "Manuel Gomes da Conceição Homem (born 24 November 1979) is an Angolan engineer and politician. He has been, since September 2022, the provincial governor of Luanda.",
+      "summary": "Manuel Gomes da Conceição Homem (born 24 November 1979), commonly known as Manuel Homem, is an Angolan computer engineer and politician. He has served as Minister of the Interior of the Republic of Angola since 31 October 2024.",
       "wikidataId": "Q96269893"
     },
     {
@@ -3554,15 +4016,26 @@
           "id": "marcy-claudio-lopes-p1",
           "ministry": "Ministry of Justice and Human Rights",
           "portfolio": "justice",
-          "startDate": null,
+          "startDate": "2022-01-01",
           "title": "Minister of Justice and Human Rights"
         },
         {
           "categories": [
             "minister"
           ],
-          "endDate": "2022-09-16",
+          "endDate": null,
           "id": "marcy-claudio-lopes-p2",
+          "ministry": "Ministry of Justice of Angola",
+          "portfolio": "justice",
+          "startDate": "2022-01-01",
+          "title": "Minister of Justice of Angola"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2022-09-16",
+          "id": "marcy-claudio-lopes-p3",
           "ministry": "Ministry of Territory Administration and State Reform of Angola",
           "portfolio": null,
           "startDate": "2020-04-06",
@@ -3686,15 +4159,26 @@
           "id": "maria-do-rosario-braganca-sambo-p1",
           "ministry": "Ministry of Higher Education, Science, Technology and Innovation",
           "portfolio": "education",
-          "startDate": "2017-01-01",
+          "startDate": null,
           "title": "Minister of Higher Education, Science, Technology and Innovation"
+        },
+        {
+          "categories": [
+            "junior_minister"
+          ],
+          "endDate": null,
+          "id": "maria-do-rosario-braganca-sambo-p2",
+          "ministry": null,
+          "portfolio": "social_affairs",
+          "startDate": "2024-01-01",
+          "title": "Minister of State for Social Affairs"
         },
         {
           "categories": [
             "minister"
           ],
-          "endDate": null,
-          "id": "maria-do-rosario-braganca-sambo-p2",
+          "endDate": "2024-01-01",
+          "id": "maria-do-rosario-braganca-sambo-p3",
           "ministry": "Ministry of Higher Education, Science, Technology and Innovation of Angola",
           "portfolio": "education",
           "startDate": "2017-01-01",
@@ -3948,7 +4432,7 @@
           "url": "https://en.wikipedia.org/wiki/Osvaldo_de_Jesus_Serra_Van-D%C3%BAnem"
         }
       ],
-      "summary": "Osvaldo de Jesus Serra Van-Dúnem (8 August 1950 – 4 February 2006) was an Angolan politician and diplomat. His surname is of Flemish origin, from the well known Angolan Family, \"the Van-Dúnem family\".",
+      "summary": "Osvaldo de Jesus Serra Van-Dúnem (8 August 1950 – 4 February 2006) was an Angolan politician and diplomat. His surname is of Flemish origin, from the well-known Angolan Family, \"the Van-Dúnem family\".",
       "wikidataId": "Q6222208"
     },
     {
@@ -4034,6 +4518,41 @@
       ],
       "summary": "Paula Cristina Francisco Coelho (born July 7, 1981) was appointed the Minister of Environment of the Republic of Angola in September 2017 under João Lourenço Government. Prior to her mandate as Minister of Environment, she was the Secretary of State for Biodiversity and Protected Areas.",
       "wikidataId": "Q54913987"
+    },
+    {
+      "aliases": [
+        "Paulino Domingos Baptista"
+      ],
+      "countryCode": "AGO",
+      "fullName": "Paulino Baptista",
+      "id": "paulino-baptista",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2017-01-01",
+          "id": "paulino-baptista-p1",
+          "ministry": "Ministry of Hotel and Tourism of Angola",
+          "portfolio": "tourism",
+          "startDate": "2016-01-01",
+          "title": "Minister of Hotel and Tourism of Angola"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q112625465"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Paulino_Baptista"
+        }
+      ],
+      "summary": "Paulino Domingos Baptista (born 8 July 1951 in Luanda) is an Angolan politician who served as minister of Hotel and Tourism and currently serves as ambassador of Angola to the Holy See.",
+      "wikidataId": "Q112625465"
     },
     {
       "aliases": [],
@@ -5337,6 +5856,52 @@
       "wikidataId": "Q105491321"
     },
     {
+      "aliases": [
+        "Jose Pedro de Morais"
+      ],
+      "countryCode": "AGO",
+      "fullName": "José Pedro de Morais",
+      "id": "jose-pedro-de-morais",
+      "party": "People's Movement for the Liberation of Angola",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "central_banker"
+          ],
+          "endDate": "2016-01-01",
+          "id": "jose-pedro-de-morais-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2015-01-01",
+          "title": "Governor of the National Bank of Angola"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2008-10-01",
+          "id": "jose-pedro-de-morais-p2",
+          "ministry": "Ministry of Finance of Angola",
+          "portfolio": "finance",
+          "startDate": "2002-12-01",
+          "title": "Minister of Finance of Angola"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q3186515"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Pedro_de_Morais"
+        }
+      ],
+      "summary": "José Pedro de Morais (born 20 December 1955 in Kuito, Bie Province) is an Angolan politician, who served as Minister of Finance from December 2002 to October 2008, replacing Júlio Marcelino Vieira Bessa. In January 2015, he was appointed Governor of the National Bank of Angola.",
+      "wikidataId": "Q3186515"
+    },
+    {
       "aliases": [],
       "countryCode": "AGO",
       "fullName": "Manuel Tiago Dias",
@@ -5470,61 +6035,6 @@
     {
       "aliases": [],
       "countryCode": "AGO",
-      "fullName": "Afonso Van-Dunem",
-      "id": "afonso-van-dunem",
-      "party": "People's Movement for the Liberation of Angola",
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": "2000-03-19",
-          "id": "afonso-van-dunem-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1991-07-16",
-          "title": "Permanent Representative of Angola to the United Nations"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1989-01-01",
-          "id": "afonso-van-dunem-p2",
-          "ministry": "Ministry of External Relations",
-          "portfolio": "foreign_affairs",
-          "startDate": "1985-01-01",
-          "title": "Minister of External Relations"
-        },
-        {
-          "categories": [
-            "regional_leader"
-          ],
-          "endDate": "1979-01-01",
-          "id": "afonso-van-dunem-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1977-01-01",
-          "title": "Governor of Luanda"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q4689392"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Afonso_Van-D%C3%BAnem"
-        }
-      ],
-      "summary": "Afonso Van-Dúnem aka M'Binda (7 September 1941 – 14 November 2014) was an Angolan politician. Van-Dúnem worked as the MPLA-Workers' Party representative in Zambia and Tanzania from 1970 to 1972, as well as being elected to the Central Committee of the MPLA from 1976 onwards.",
-      "wikidataId": "Q4689392"
-    },
-    {
-      "aliases": [],
-      "countryCode": "AGO",
       "fullName": "Agostinho de Carvalho dos Santo Van-Dunem",
       "id": "agostinho-de-carvalho-dos-santo-van-dunem",
       "party": null,
@@ -5615,53 +6125,6 @@
       ],
       "summary": "Politician in Angola.",
       "wikidataId": "Q111974728"
-    },
-    {
-      "aliases": [
-        "Ismael Abraão Gaspar Martins",
-        "Ismael Gaspar Martins"
-      ],
-      "countryCode": "AGO",
-      "fullName": "Ismael Martins",
-      "id": "ismael-martins",
-      "party": null,
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": "2018-02-01",
-          "id": "ismael-martins-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2001-05-01",
-          "title": "Permanent Representative of Angola to the United Nations"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1982-08-14",
-          "id": "ismael-martins-p2",
-          "ministry": "Ministry of Finance of Angola",
-          "portfolio": "finance",
-          "startDate": "1977-05-26",
-          "title": "Minister of Finance of Angola"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q5526551"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Ismael_Martins"
-        }
-      ],
-      "summary": "Ismael Abraão Gaspar Martins (born 12 January 1940) is an Angolan diplomat and political figure who has been Angola's Permanent Representative to the United Nations since 2001. Previously he was Minister of Finance from 1977 to 1982, Minister of External Trade from 1982 to 1987, and Executive Director of the African Development Bank from 1989 to 1995.",
-      "wikidataId": "Q5526551"
     },
     {
       "aliases": [
@@ -5787,26 +6250,25 @@
         },
         {
           "categories": [
+            "regional_leader"
+          ],
+          "endDate": "2012-01-01",
+          "id": "boaventura-cardoso-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2008-01-01",
+          "title": "Governor of Malanje"
+        },
+        {
+          "categories": [
             "minister"
           ],
           "endDate": "2008-10-03",
-          "id": "boaventura-cardoso-p2",
+          "id": "boaventura-cardoso-p3",
           "ministry": "Ministry of Culture of Angola",
           "portfolio": "culture",
           "startDate": "2002-12-05",
           "title": "Minister of Culture of Angola"
-        },
-        {
-          "categories": [
-            "regional_leader"
-          ],
-          "endDate": null,
-          "id": "boaventura-cardoso-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Governor of Malanje",
-          "undated": true
         },
         {
           "categories": [
@@ -6153,10 +6615,21 @@
         },
         {
           "categories": [
+            "senior_official"
+          ],
+          "endDate": "2012-01-01",
+          "id": "francisco-lopes-higino-carneiro-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2010-01-01",
+          "title": "Vice-President of the National Assembly of Angola"
+        },
+        {
+          "categories": [
             "minister"
           ],
           "endDate": "2010-02-06",
-          "id": "francisco-lopes-higino-carneiro-p4",
+          "id": "francisco-lopes-higino-carneiro-p5",
           "ministry": "Ministry of Construction and Public Works of Angola",
           "portfolio": null,
           "startDate": "2002-12-05",
@@ -6167,7 +6640,7 @@
             "regional_leader"
           ],
           "endDate": "2002-01-01",
-          "id": "francisco-lopes-higino-carneiro-p5",
+          "id": "francisco-lopes-higino-carneiro-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": "1999-01-01",
@@ -6178,7 +6651,7 @@
             "regional_leader"
           ],
           "endDate": null,
-          "id": "francisco-lopes-higino-carneiro-p6",
+          "id": "francisco-lopes-higino-carneiro-p7",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -6190,7 +6663,7 @@
             "regional_leader"
           ],
           "endDate": null,
-          "id": "francisco-lopes-higino-carneiro-p7",
+          "id": "francisco-lopes-higino-carneiro-p8",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -6202,7 +6675,7 @@
             "regional_leader"
           ],
           "endDate": null,
-          "id": "francisco-lopes-higino-carneiro-p8",
+          "id": "francisco-lopes-higino-carneiro-p9",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -6214,7 +6687,7 @@
             "legislator"
           ],
           "endDate": null,
-          "id": "francisco-lopes-higino-carneiro-p9",
+          "id": "francisco-lopes-higino-carneiro-p10",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -7444,6 +7917,33 @@
     }
   ],
   "trips": [
+    {
+      "datePrecision": "month",
+      "destination": {
+        "city": "Geneva",
+        "coordinates": [
+          6.15,
+          46.2
+        ],
+        "countryCode": "CHE",
+        "region": "Europe"
+      },
+      "endDate": "2007-05-31",
+      "engagements": [],
+      "eventName": "World Health Assembly",
+      "id": "anastacio-artur-ruben-sicato--2007-05-01--CHE",
+      "officialId": "anastacio-artur-ruben-sicato",
+      "purpose": "Led or joined their country's delegation to the World Health Assembly (WHA60)",
+      "sources": [
+        {
+          "label": "World Health Organization",
+          "url": "https://apps.who.int/gb/ebwha/pdf_files/WHA60/A60_DIV1.pdf"
+        }
+      ],
+      "startDate": "2007-05-01",
+      "statusHint": null,
+      "type": "multilateral_meeting"
+    },
     {
       "datePrecision": "year",
       "destination": {
@@ -15597,8 +16097,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",

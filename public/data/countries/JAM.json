@@ -661,7 +661,7 @@
           "url": "https://en.wikipedia.org/wiki/Michael_Manley"
         }
       ],
-      "summary": "Michael Norman Manley (10 December 1924 – 6 March 1997) was a Jamaican politician, trade unionist and journalist who served as the fourth Prime Minister of Jamaica, from 1972 to 1980, and from 1989 to 1992. Manley championed a democratic socialist programme, and has been described as a populist, although many in the country feared he would turn Jamaica into a communist state.",
+      "summary": "Michael Norman Manley (10 December 1924 – 6 March 1997) was a Jamaican politician, trade unionist, and journalist who served as the fourth Prime Minister of Jamaica, from 1972 to 1980, and from 1989 to 1992. Manley championed a democratic socialist programme, and has been described as a populist, although many in the country feared he would turn Jamaica into a communist state.",
       "wikidataId": "Q365395"
     },
     {
@@ -1165,7 +1165,7 @@
           "url": "https://en.wikipedia.org/wiki/Dana_Morris_Dixon"
         }
       ],
-      "summary": "Dana Morris Dixon is a Jamaican politician from the Jamaica Labour Party, Who currently serves as a Minister of Education, Skills, Youth & Information. Dixon has previously served as a member of the Senate of Jamaica from May 2023 to October 30, 2024.",
+      "summary": "Dana Morris Dixon is a Jamaican politician from the Jamaica Labour Party, who currently serves as a Minister of Education, Skills, Youth & Information. Dixon has previously served as a member of the Senate of Jamaica from May 2023 to October 30, 2024.",
       "wikidataId": "Q123333596"
     },
     {
@@ -6119,8 +6119,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -6479,6 +6479,33 @@
       "startDate": "2025-12-04",
       "statusHint": null,
       "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "St. John's",
+        "coordinates": [
+          -61.844722222,
+          17.121111111
+        ],
+        "countryCode": "ATG",
+        "region": "Americas"
+      },
+      "endDate": "2026-11-04",
+      "engagements": [],
+      "eventName": "2026 Commonwealth Heads of Government Meeting",
+      "id": "andrew-holness--2026-11-03--ATG",
+      "officialId": "andrew-holness",
+      "purpose": "Attended the 2026 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2026-11-03",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -7869,6 +7896,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Melbourne",
+        "coordinates": [
+          144.963055555,
+          -37.814166666
+        ],
+        "countryCode": "AUS",
+        "region": "Oceania"
+      },
+      "endDate": "1981-10-07",
+      "engagements": [],
+      "eventName": "1981 Commonwealth Heads of Government Meeting",
+      "id": "edward-seaga--1981-09-30--AUS",
+      "officialId": "edward-seaga",
+      "purpose": "Attended the 1981 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1981_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1981-09-30",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Washington",
         "coordinates": [
           -77.0369,
@@ -7959,6 +8013,33 @@
         }
       ],
       "startDate": "1984-07-17",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Nassau",
+        "coordinates": [
+          -77.338611111,
+          25.078055555
+        ],
+        "countryCode": "BHS",
+        "region": "Americas"
+      },
+      "endDate": "1985-10-22",
+      "engagements": [],
+      "eventName": "1985 Commonwealth Heads of Government Meeting",
+      "id": "edward-seaga--1985-10-16--BHS",
+      "officialId": "edward-seaga",
+      "purpose": "Attended the 1985 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1985-10-16",
       "statusHint": null,
       "type": "summit"
     },
@@ -8121,6 +8202,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "New Delhi",
+        "coordinates": [
+          77.208888888,
+          28.613888888
+        ],
+        "countryCode": "IND",
+        "region": "Asia"
+      },
+      "endDate": "1983-11-29",
+      "engagements": [],
+      "eventName": "1983 Commonwealth Heads of Government Meeting",
+      "id": "hugh-shearer--1983-11-23--IND",
+      "officialId": "hugh-shearer",
+      "purpose": "Attended the 1983 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1983_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1983-11-23",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "New York City",
         "coordinates": [
           -74.006111111,
@@ -8254,6 +8362,33 @@
       "startDate": "2024-09-24",
       "statusHint": null,
       "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Apia",
+        "coordinates": [
+          -171.833333333,
+          -13.833333333
+        ],
+        "countryCode": "WSM",
+        "region": "Oceania"
+      },
+      "endDate": "2024-10-26",
+      "engagements": [],
+      "eventName": "2024 Commonwealth Heads of Government Meeting",
+      "id": "kamina-johnson-smith--2024-10-25--WSM",
+      "officialId": "kamina-johnson-smith",
+      "purpose": "Attended the 2024 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2024-10-25",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -12019,16 +12154,19 @@
           35.897777777
         ],
         "countryCode": "MLT",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2005-11-27",
       "engagements": [],
-      "eventName": "Commonwealth Heads of Government Meeting (CHOGM)",
+      "eventName": "2005 Commonwealth Heads of Government Meeting",
       "id": "p-j-patterson--2005-11-25--MLT",
       "officialId": "p-j-patterson",
-      "purpose": "Attended Commonwealth Heads of Government Meeting (CHOGM)",
+      "purpose": "Attended the 2005 Commonwealth Heads of Government Meeting",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2005_Commonwealth_Heads_of_Government_Meeting"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"

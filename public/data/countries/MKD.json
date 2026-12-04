@@ -459,7 +459,9 @@
       "wikidataId": "Q110288715"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Hari Kostow"
+      ],
       "countryCode": "MKD",
       "fullName": "Hari Kostov",
       "id": "hari-kostov",
@@ -532,7 +534,7 @@
           "url": "https://en.wikipedia.org/wiki/Hristijan_Mickoski"
         }
       ],
-      "summary": "Hristijan Mickoski (born 29 September 1977) is a Macedonian mechanical engineer, professor, and government official serving as Prime Minister of North Macedonia, a position he has held since June 2024. He is the party leader of VMRO-DPMNE. In 2016, Mickoski became the director of Power Plants of Macedonia, and in the period from 2015 to 2017, he was an energy advisor to prime ministers Nikola Gruevski and Emil Dimitriev.",
+      "summary": "Hristijan Mickoski (born 29 September 1977) is a Macedonian politician, mechanical engineer and university professor serving as Prime Minister of North Macedonia, a position he has held since June 2024. He is the party leader of VMRO-DPMNE. In 2016, Mickoski became the director of Power Plants of Macedonia, and in the period from 2015 to 2017, he was an energy advisor to prime ministers Nikola Gruevski and Emil Dimitriev.",
       "wikidataId": "Q46675558"
     },
     {
@@ -4464,7 +4466,7 @@
       "fullName": "Vesna Janevska",
       "id": "vesna-janevska",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vesna_Janevska_official_portrait_2024_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -4482,10 +4484,14 @@
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/north-macedonia/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Vesna_Janevska"
         }
       ],
-      "summary": "",
-      "wikidataId": null
+      "summary": "Vesna Janevska is a Macedonian pathologist, academic and politician. She has been serving as Minister of Education and Science of North Macedonia since 2024 and was the first woman leader of the VMRO – People's Party.",
+      "wikidataId": "Q110133307"
     },
     {
       "aliases": [],
@@ -4601,7 +4607,7 @@
           "url": "https://en.wikipedia.org/wiki/Vlado_Misajlovski"
         }
       ],
-      "summary": "Vlado Misajlovski-Misajlo (born 21 January 1985) is a politician from North Macedonia. He served as Minister of Transport and Communications in the cabinet of Nikola Gruevski from 13 May 2015, until 31 May 2017.",
+      "summary": "Vlado Misajlovski-Misajlo (born 21 January 1985) is a Macedonian politician. He served as Minister of Transport and Communications in the cabinet of Nikola Gruevski from 13 May 2015 until 31 May 2017.",
       "wikidataId": "Q20011531"
     },
     {
@@ -10295,7 +10301,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Gjorge_Ivanov"
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_Holy_See_under_Pope_Francis"
         }
       ],
       "startDate": "2015-10-31",
@@ -11585,6 +11591,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Copenhagen",
+        "coordinates": [
+          12.568888888,
+          55.676111111
+        ],
+        "countryCode": "DNK",
+        "region": "Europe"
+      },
+      "endDate": "2025-10-02",
+      "engagements": [],
+      "eventName": null,
+      "id": "hristijan-mickoski--2025-10-02--DNK",
+      "officialId": "hristijan-mickoski",
+      "purpose": "Mickoski attended the 7th European Political Community Summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Hristijan_Mickoski"
+        }
+      ],
+      "startDate": "2025-10-02",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "London",
         "coordinates": [
           -0.1275,
@@ -11621,7 +11654,7 @@
       "destination": {
         "city": "Brussels",
         "coordinates": [
-          4.351666666,
+          4.3525,
           50.846666666
         ],
         "countryCode": "BEL",
@@ -11634,8 +11667,12 @@
       "eventName": "Euronews European Union (EU) Enlargement Summit",
       "id": "hristijan-mickoski--2025-11-04--BEL",
       "officialId": "hristijan-mickoski",
-      "purpose": "Attended Euronews European Union (EU) Enlargement Summit",
+      "purpose": "Mickoski visited Brussels amid the stalemate in North Macedonia's EU accession process.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Hristijan_Mickoski"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -11702,6 +11739,141 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Munich",
+        "coordinates": [
+          11.575,
+          48.1375
+        ],
+        "countryCode": "DEU",
+        "region": "Europe"
+      },
+      "endDate": "2026-02-15",
+      "engagements": [],
+      "eventName": null,
+      "id": "hristijan-mickoski--2026-02-13--DEU",
+      "officialId": "hristijan-mickoski",
+      "purpose": "Attended the 62nd Munich Security Conference.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Hristijan_Mickoski"
+        }
+      ],
+      "startDate": "2026-02-13",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Budapest",
+        "coordinates": [
+          19.040833333,
+          47.498333333
+        ],
+        "countryCode": "HUN",
+        "region": "Europe"
+      },
+      "endDate": "2026-03-30",
+      "engagements": [],
+      "eventName": null,
+      "id": "hristijan-mickoski--2026-03-30--HUN",
+      "officialId": "hristijan-mickoski",
+      "purpose": "Mickoski made a political and economic visit to Hungary.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Hristijan_Mickoski"
+        }
+      ],
+      "startDate": "2026-03-30",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Vienna",
+        "coordinates": [
+          16.3725,
+          48.208333333
+        ],
+        "countryCode": "AUT",
+        "region": "Europe"
+      },
+      "endDate": "2026-04-21",
+      "engagements": [],
+      "eventName": null,
+      "id": "hristijan-mickoski--2026-04-21--AUT",
+      "officialId": "hristijan-mickoski",
+      "purpose": "Mickoski led a government delegation on a visit to Vienna.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Hristijan_Mickoski"
+        }
+      ],
+      "startDate": "2026-04-21",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Tivat",
+        "coordinates": [
+          18.7,
+          42.43
+        ],
+        "countryCode": "MNE",
+        "region": "Europe"
+      },
+      "endDate": "2026-06-05",
+      "engagements": [],
+      "eventName": null,
+      "id": "hristijan-mickoski--2026-06-05--MNE",
+      "officialId": "hristijan-mickoski",
+      "purpose": "Mickoski attended the EU–Western Balkans summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Hristijan_Mickoski"
+        }
+      ],
+      "startDate": "2026-06-05",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Pustec",
+        "coordinates": [
+          20.905,
+          40.787777777
+        ],
+        "countryCode": "ALB",
+        "region": "Europe"
+      },
+      "endDate": "2026-08-20",
+      "engagements": [],
+      "eventName": null,
+      "id": "hristijan-mickoski--2026-08-20--ALB",
+      "officialId": "hristijan-mickoski",
+      "purpose": "Mickoski visited Pustec, in the Prespa region.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Hristijan_Mickoski"
+        }
+      ],
+      "startDate": "2026-08-20",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "New York City",
         "coordinates": [
           -74.006111111,
@@ -11725,6 +11897,60 @@
       "startDate": "2026-09-25",
       "statusHint": null,
       "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Berlin",
+        "coordinates": [
+          13.383333333,
+          52.516666666
+        ],
+        "countryCode": "DEU",
+        "region": "Europe"
+      },
+      "endDate": "2026-11-19",
+      "engagements": [],
+      "eventName": null,
+      "id": "hristijan-mickoski--2026-11-19--DEU",
+      "officialId": "hristijan-mickoski",
+      "purpose": "Mickoski reaffirmed support for a just and lasting peace in Ukraine.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Hristijan_Mickoski"
+        }
+      ],
+      "startDate": "2026-11-19",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2026-11-25",
+      "engagements": [],
+      "eventName": null,
+      "id": "hristijan-mickoski--2026-11-25--BEL",
+      "officialId": "hristijan-mickoski",
+      "purpose": "Mickoski spoke about the region's potential.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Hristijan_Mickoski"
+        }
+      ],
+      "startDate": "2026-11-25",
+      "statusHint": null,
+      "type": "other"
     },
     {
       "datePrecision": "day",
@@ -16873,8 +17099,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",

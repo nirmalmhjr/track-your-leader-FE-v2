@@ -1230,7 +1230,7 @@
       "fullName": "Sarra Zaafrani",
       "id": "sarra-zaafrani",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sara_Zaafarani_(cropped).jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sara_Zaafarani_Moscow_2026.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -8490,9 +8490,13 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q132560656"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mechket_Slama"
         }
       ],
-      "summary": "Tunisian magistrate and politician.",
+      "summary": "Mechket Slama Khaldi (Arabic: مشكاة سلامة الخالدي) is a Tunisian magistrate and politician. She has been Minister of Finance since February 2025.",
       "wikidataId": "Q132560656"
     },
     {
@@ -8788,9 +8792,13 @@
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/tunisia/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mohamed_Ali_Nafti"
         }
       ],
-      "summary": "Tunisian diplomat and politician.",
+      "summary": "Mohamed Ali Nafti is a Tunisian diplomat and politician. He has been the Foreign Minister of Tunisia since 25 August 2024.",
       "wikidataId": "Q109045280"
     },
     {
@@ -14595,7 +14603,7 @@
           "url": "https://en.wikipedia.org/wiki/Slaheddine_Ben_Mbarek"
         }
       ],
-      "summary": "Slaheddine Ben Mbarek (27 July 1920, in Béja – 22 July 2014) was a Tunisian minister, diplomat and the president of his hometown soccer team Olympique Béja from 1984 until 1985. He was the ambassador of Tunisia to Belgium then to West Germany He was Minister of Economy and Trade from 1977 until 1980.",
+      "summary": "Slaheddine Ben Mbarek (27 July 1936, in Béja – 22 July 2014) was a Tunisian minister, diplomat and the president of his hometown soccer team Olympique Béja from 1984 until 1985. He was the ambassador of Tunisia to Belgium then to West Germany He was Minister of Economy and Trade from 1977 until 1980.",
       "wikidataId": "Q17425841"
     },
     {
@@ -14785,7 +14793,7 @@
           "url": "https://en.wikipedia.org/wiki/Slim_Chaker"
         }
       ],
-      "summary": "Slim Chaker (24 August 1961 – 8 October 2017) was a Tunisian politician who served as the Minister of Health from 12 September to 8 October 2017 before his death. A member of Nidaa Tounes, he was the minister of Youth and Sports from 1 July, until 24 December 2011, in the government of Beji Caid Essebsi.",
+      "summary": "Slim Chaker (24 August 1961 – 8 October 2017) was a Tunisian politician who served as the Minister of Health of Tunisia from 12 September to 8 October 2017 before his death. A member of Nidaa Tounes, he was the minister of Youth and Sports from 1 July, until 24 December 2011, in the government of Beji Caid Essebsi.",
       "wikidataId": "Q3486677"
     },
     {
@@ -18151,7 +18159,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://sv.wikipedia.org/wiki/Lista_%C3%B6ver_statsbes%C3%B6k_av_Carl_XVI_Gustaf_av_Sverige"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Carl_XVI_Gustaf"
         },
         {
           "label": "COLT dataset",
@@ -18882,8 +18890,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -19720,8 +19728,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -20787,8 +20795,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -21091,8 +21099,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -23551,8 +23559,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -23795,8 +23803,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",

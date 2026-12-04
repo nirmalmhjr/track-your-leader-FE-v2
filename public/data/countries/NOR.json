@@ -133,7 +133,7 @@
       "fullName": "Olav V of Norway",
       "id": "olav-v-of-norway",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Olav_V_of_Norway_restored.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Olav_V_of_Norway.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -468,6 +468,17 @@
           "portfolio": null,
           "startDate": "1969-01-01",
           "title": "Deputy member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "1973-01-01",
+          "id": "kjell-magne-bondevik-p16",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1970-01-01",
+          "title": "President of Norwegian Young Christian Democrats"
         }
       ],
       "sources": [
@@ -494,7 +505,7 @@
       "fullName": "Vidkun Quisling",
       "id": "vidkun-quisling",
       "party": "Centre Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrett_av_Vidkun_Quisling_i_sivile_kl%C3%A6r%2C_ukjent_datering.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrett_av_Vidkun_Quisling_i_sivile_kl%C3%A6r%2C_ukjent_datering_(3x4_cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -717,6 +728,17 @@
           "portfolio": null,
           "startDate": "2011-02-14",
           "title": "State Secretary"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "2002-01-01",
+          "id": "anne-beathe-tvinnereim-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2000-01-01",
+          "title": "President of Centre Youth"
         }
       ],
       "sources": [
@@ -1094,21 +1116,10 @@
         },
         {
           "categories": [
-            "diplomat"
-          ],
-          "endDate": "1955-01-01",
-          "id": "arne-skaug-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1952-01-01",
-          "title": "Permanent representative of Norway to NATO"
-        },
-        {
-          "categories": [
             "senior_official"
           ],
           "endDate": "1949-02-01",
-          "id": "arne-skaug-p3",
+          "id": "arne-skaug-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "1948-05-07",
@@ -1129,7 +1140,9 @@
       "wikidataId": "Q4794668"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Arne Willy Osola Dahl"
+      ],
       "countryCode": "NOR",
       "fullName": "Arne Willy Dahl",
       "id": "arne-willy-dahl",
@@ -2141,6 +2154,17 @@
           "portfolio": null,
           "startDate": "1965-01-01",
           "title": "Deputy member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "1961-01-01",
+          "id": "bjartmar-gjerde-p6",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1958-01-01",
+          "title": "President of Workers' Youth League"
         }
       ],
       "sources": [
@@ -2339,6 +2363,17 @@
           "portfolio": null,
           "startDate": "1985-01-01",
           "title": "Deputy member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "1973-01-01",
+          "id": "bj-rn-tore-godal-p9",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1971-01-01",
+          "title": "President of Workers' Youth League"
         }
       ],
       "sources": [
@@ -2555,6 +2590,17 @@
           "portfolio": null,
           "startDate": "1989-01-01",
           "title": "Deputy member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "1990-01-01",
+          "id": "b-rge-brende-p9",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1988-01-01",
+          "title": "President of Norwegian Young Conservatives"
         }
       ],
       "sources": [
@@ -2836,9 +2882,13 @@
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/norway/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Eileen_Fugelsnes"
         }
       ],
-      "summary": "Norwegian politician.",
+      "summary": "Eileen Fugelsnes (born 12 October 1970) is a Norwegian politician and associate professor who has served as the Minister of Research and Higher Education since September 2026. A member of the Labour Party, she previously served as the State Secretary to her predecessor from 2025 to 2026.",
       "wikidataId": "Q132348479"
     },
     {
@@ -2938,6 +2988,17 @@
           "portfolio": null,
           "startDate": "1983-06-17",
           "title": "State Secretary"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "1980-01-01",
+          "id": "eivind-reiten-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1979-01-01",
+          "title": "President of Centre Youth"
         }
       ],
       "sources": [
@@ -3040,51 +3101,6 @@
       ],
       "summary": "Eldrid Nordbø (12 August 1942 – 8 April 2026) was a Norwegian civil servant and politician for the Labour Party.",
       "wikidataId": "Q5354163"
-    },
-    {
-      "aliases": [],
-      "countryCode": "NOR",
-      "fullName": "Elisabeth Schweigaard Selmer",
-      "id": "elisabeth-schweigaard-selmer",
-      "party": "Conservative Party of Norway",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/68870_Elisabeth_Selmer.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1970-10-03",
-          "id": "elisabeth-schweigaard-selmer-p1",
-          "ministry": "Ministry of Justice and Public Security",
-          "portfolio": "home_affairs",
-          "startDate": "1965-10-12",
-          "title": "Minister of Justice and Public Security"
-        },
-        {
-          "categories": [
-            "judiciary"
-          ],
-          "endDate": null,
-          "id": "elisabeth-schweigaard-selmer-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Justice of the Supreme Court of Norway",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q291814"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Elisabeth_Schweigaard_Selmer"
-        }
-      ],
-      "summary": "Elisabeth Schweigaard Selmer (born Ragnhild Elisabeth Schweigaard, 18 October 1923 – 18 June 2009) was a Norwegian jurist and politician for the Conservative Party. During the Nazi occupation of Norway, Elisabeth Schweigaard worked with the Norwegian resistance movement \"Hjemmefronten\" against the Nazi collaborationist Quisling regime.",
-      "wikidataId": "Q291814"
     },
     {
       "aliases": [],
@@ -4453,6 +4469,17 @@
           "portfolio": "environment",
           "startDate": "1997-10-17",
           "title": "Minister of Climate and the Environment"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "1988-01-01",
+          "id": "guro-fjellanger-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1986-01-01",
+          "title": "President of Young Liberals of Norway"
         }
       ],
       "sources": [
@@ -4533,51 +4560,6 @@
       ],
       "summary": "Hanne Harlem (born 20 November 1964) is a Norwegian politician for the Labour Party. She was personal secretary to Minister of Family and Consumer Affairs in 1990, personal secretary to the Minister of Children and Family Affairs in 1991 and Minister of Justice from 2000 to 2001, in Jens Stoltenberg's first cabinet.",
       "wikidataId": "Q1780809"
-    },
-    {
-      "aliases": [],
-      "countryCode": "NOR",
-      "fullName": "Hans Methlie Michelsen",
-      "id": "hans-methlie-michelsen",
-      "party": null,
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1972-01-01",
-          "id": "hans-methlie-michelsen-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1962-01-01",
-          "title": "Attorney General of Norway"
-        },
-        {
-          "categories": [
-            "judiciary"
-          ],
-          "endDate": null,
-          "id": "hans-methlie-michelsen-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Justice of the Supreme Court of Norway",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q5650480"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Hans_Methlie_Michelsen"
-        }
-      ],
-      "summary": "Hans Methlie Michelsen (March 29, 1920 – January 31, 2014) was a Norwegian judge. He was born in Bergen.",
-      "wikidataId": "Q5650480"
     },
     {
       "aliases": [],
@@ -5547,6 +5529,17 @@
           "portfolio": null,
           "startDate": "1990-11-12",
           "title": "State Secretary"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "1989-01-01",
+          "id": "jens-stoltenberg-p16",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1985-01-01",
+          "title": "President of Workers' Youth League"
         }
       ],
       "sources": [
@@ -5911,6 +5904,17 @@
           "portfolio": null,
           "startDate": "1967-02-13",
           "title": "State Secretary"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "1952-01-01",
+          "id": "jon-ola-norbom-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1950-01-01",
+          "title": "President of Young Liberals of Norway"
         }
       ],
       "sources": [
@@ -5969,7 +5973,7 @@
       "fullName": "Kamzy Gunaratnam",
       "id": "kamzy-gunaratnam",
       "party": "Norwegian Labour Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/NMD_2019_Aarebrotsamtalen_17_(40851056673)_(cropped2).jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kamzy_Gunaratnam%2C_2026_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -6283,7 +6287,7 @@
           "id": "kari-nordheim-larsen-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1986-01-01",
+          "startDate": "1990-01-01",
           "title": "Deputy member of the Norwegian Broadcasting Council"
         },
         {
@@ -6294,7 +6298,7 @@
           "id": "kari-nordheim-larsen-p3",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1990-01-01",
+          "startDate": "1986-01-01",
           "title": "Deputy member of the Norwegian Broadcasting Council"
         },
         {
@@ -9361,7 +9365,7 @@
           "url": "https://en.wikipedia.org/wiki/Petter_M%C3%B8rch_Koren"
         }
       ],
-      "summary": "Petter Mørch Koren (22 January 1910 – 14 November 2004) was a Norwegian politician for the Christian Democratic Party. He was a deputy member of Hedrum municipality council in the period 1937–1938 and held various positions in Oslo city council between 1947 and 1965.",
+      "summary": "Petter Mørch Koren (22 January 1910 – 14 November 2004) was a Norwegian politician for the Christian Democratic Party. He was a deputy member of the municipal council in Hedrum Municipality in the period 1937–1938 and held various positions in Oslo city council between 1947 and 1965.",
       "wikidataId": "Q3422575"
     },
     {
@@ -9539,7 +9543,7 @@
           "url": "https://en.wikipedia.org/wiki/Rasmus_Nordb%C3%B8"
         }
       ],
-      "summary": "Rasmus Mathias Nordbø (5 February 1915 – 23 February 1983) was a Norwegian administrator and government minister. He served as state secretary to the Minister of Agriculture in the second cabinet of Einar Gerhardsen (1948-1951), and later himself as Minister of Agriculture in the cabinet of Oscar Torp (1951-1955).",
+      "summary": "Rasmus Mathias Nordbø (5 February 1915 – 23 February 1983) was a Norwegian administrator and government minister. He served as state secretary to the Minister of Agriculture in the second cabinet of Einar Gerhardsen (1948–1951), and later himself as Minister of Agriculture in the cabinet of Oscar Torp (1951–1955).",
       "wikidataId": "Q7295116"
     },
     {
@@ -10083,6 +10087,17 @@
           "portfolio": null,
           "startDate": "1977-10-01",
           "title": "Member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "1977-01-01",
+          "id": "sissel-r-nbeck-p8",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1975-01-01",
+          "title": "President of Workers' Youth League"
         }
       ],
       "sources": [
@@ -10230,6 +10245,17 @@
           "portfolio": "agriculture",
           "startDate": "1985-10-04",
           "title": "Minister of Agriculture and Food"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "1971-01-01",
+          "id": "svein-sundsb-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1970-01-01",
+          "title": "President of Centre Youth"
         }
       ],
       "sources": [
@@ -10411,10 +10437,21 @@
         },
         {
           "categories": [
+            "party_leader"
+          ],
+          "endDate": "1954-01-01",
+          "id": "svenn-stray-p11",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1950-01-01",
+          "title": "President of Norwegian Young Conservatives"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": "1953-01-01",
-          "id": "svenn-stray-p11",
+          "id": "svenn-stray-p12",
           "ministry": null,
           "portfolio": null,
           "startDate": "1950-01-01",
@@ -10464,7 +10501,7 @@
           "url": "https://en.wikipedia.org/wiki/Sverre_Riisn%C3%A6s"
         }
       ],
-      "summary": "Sverre Parelius Riisnæs (6 November 1897 – 21 June 1988) was a Norwegian lawyer and public prosecutor. A member of Nasjonal Samling, he was Minister of Justice in the collaborationist government of Vidkun Quisling in occupied Norway during World War II, and a Standartenführer (Colonel) in the Schutzstaffel.",
+      "summary": "Sverre Parelius Riisnæs (6 November 1897 – 21 June 1988) was a Norwegian collaborationist Minister of Justice in the government of Vidkun Quisling in occupied Norway during World War II, and a Standartenführer (Colonel) in the Schutzstaffel.. Before collaberating with the Nazis he was a lawyer and public prosecutor.",
       "wikidataId": "Q4584763"
     },
     {
@@ -11527,6 +11564,17 @@
           "portfolio": null,
           "startDate": "2005-01-01",
           "title": "Deputy member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "2008-01-01",
+          "id": "torbj-rn-r-e-isaksen-p8",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2004-01-01",
+          "title": "President of Norwegian Young Conservatives"
         }
       ],
       "sources": [
@@ -12245,10 +12293,21 @@
         },
         {
           "categories": [
+            "party_leader"
+          ],
+          "endDate": "1992-01-01",
+          "id": "turid-birkeland-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1989-01-01",
+          "title": "President of Workers' Youth League"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": "1989-09-30",
-          "id": "turid-birkeland-p2",
+          "id": "turid-birkeland-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "1986-05-09",
@@ -12259,7 +12318,7 @@
             "legislator"
           ],
           "endDate": "1989-01-01",
-          "id": "turid-birkeland-p3",
+          "id": "turid-birkeland-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "1985-01-01",
@@ -12629,6 +12688,116 @@
     {
       "aliases": [],
       "countryCode": "NOR",
+      "fullName": "Bjarne Mørk-Eidem",
+      "id": "bjarne-m-rk-eidem",
+      "party": "Norwegian Labour Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bjarne_M%C3%B8rk-Eidem_Torgar_N%C3%A6ringshage_02.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2004-12-31",
+          "id": "bjarne-m-rk-eidem-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1990-01-01",
+          "title": "Chair of the board of the National Audit Office of Norway"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1993-09-30",
+          "id": "bjarne-m-rk-eidem-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1989-10-01",
+          "title": "Member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1989-10-10",
+          "id": "bjarne-m-rk-eidem-p3",
+          "ministry": "Ministry of Fisheries and Seafood",
+          "portfolio": "agriculture",
+          "startDate": "1986-05-09",
+          "title": "Minister of Fisheries and Seafood"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1989-09-30",
+          "id": "bjarne-m-rk-eidem-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1985-10-01",
+          "title": "Member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1985-09-30",
+          "id": "bjarne-m-rk-eidem-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1981-10-01",
+          "title": "Member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1981-09-30",
+          "id": "bjarne-m-rk-eidem-p6",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1977-10-01",
+          "title": "Member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1977-09-30",
+          "id": "bjarne-m-rk-eidem-p7",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1973-10-01",
+          "title": "Member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1973-09-30",
+          "id": "bjarne-m-rk-eidem-p8",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1969-10-01",
+          "title": "Member of the Parliament of Norway"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4919543"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bjarne_M%C3%B8rk_Eidem"
+        }
+      ],
+      "summary": "Bjarne Mørk Eidem (4 October 1936 – 2 October 2022) was a Norwegian politician for the Labour Party. He was chairman of the Norwegian Aquaculture Center in Brønnøy Municipality.",
+      "wikidataId": "Q4919543"
+    },
+    {
+      "aliases": [],
+      "countryCode": "NOR",
       "fullName": "Erik Brofoss",
       "id": "erik-brofoss",
       "party": "Norwegian Labour Party",
@@ -12855,7 +13024,7 @@
       "fullName": "Gro Harlem Brundtland",
       "id": "gro-harlem-brundtland",
       "party": "Norwegian Labour Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gro_Harlem_Brundtland_(cropped).jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gro_Harlem_Brundtland_in_2025_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -13279,6 +13448,17 @@
           "portfolio": "women",
           "startDate": "2020-06-01",
           "title": "Minister of Children and Families"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "2017-01-01",
+          "id": "ida-lindtveit-r-se-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2015-01-01",
+          "title": "President of Norwegian Young Christian Democrats"
         }
       ],
       "sources": [
@@ -13341,39 +13521,28 @@
     {
       "aliases": [],
       "countryCode": "NOR",
-      "fullName": "Karl Eirik Schjøtt-Pedersen",
-      "id": "karl-eirik-schj-tt-pedersen",
+      "fullName": "Jørgen Kosmo",
+      "id": "j-rgen-kosmo",
       "party": "Norwegian Labour Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Karl_Eirik_Schj%C3%B8tt-Pedersen_2022_(cropped).jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jorgen-Kosmo_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
             "senior_official"
           ],
-          "endDate": "2009-10-20",
-          "id": "karl-eirik-schj-tt-pedersen-p1",
+          "endDate": "2013-12-31",
+          "id": "j-rgen-kosmo-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2006-12-01",
-          "title": "State Secretary"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2009-09-30",
-          "id": "karl-eirik-schj-tt-pedersen-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2005-10-01",
-          "title": "Member of the Parliament of Norway"
+          "startDate": "2005-01-01",
+          "title": "Chair of the board of the National Audit Office of Norway"
         },
         {
           "categories": [
             "legislator"
           ],
           "endDate": "2005-09-30",
-          "id": "karl-eirik-schj-tt-pedersen-p3",
+          "id": "j-rgen-kosmo-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "2001-10-01",
@@ -13381,21 +13550,32 @@
         },
         {
           "categories": [
+            "senior_official"
+          ],
+          "endDate": "2005-09-30",
+          "id": "j-rgen-kosmo-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2001-10-09",
+          "title": "President of the Parliament of Norway"
+        },
+        {
+          "categories": [
             "minister"
           ],
-          "endDate": "2001-10-19",
-          "id": "karl-eirik-schj-tt-pedersen-p4",
-          "ministry": "Ministry of Finance of Norway",
-          "portfolio": "finance",
+          "endDate": "2001-10-05",
+          "id": "j-rgen-kosmo-p4",
+          "ministry": "Ministry of Government Administration, Reform and Church Affairs",
+          "portfolio": null,
           "startDate": "2000-03-17",
-          "title": "Minister of Finance of Norway"
+          "title": "Minister of Government Administration, Reform and Church Affairs"
         },
         {
           "categories": [
             "legislator"
           ],
           "endDate": "2001-09-30",
-          "id": "karl-eirik-schj-tt-pedersen-p5",
+          "id": "j-rgen-kosmo-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "1997-10-01",
@@ -13406,18 +13586,18 @@
             "minister"
           ],
           "endDate": "1997-10-17",
-          "id": "karl-eirik-schj-tt-pedersen-p6",
-          "ministry": "Ministry of Fisheries and Seafood",
-          "portfolio": "agriculture",
-          "startDate": "1996-10-25",
-          "title": "Minister of Fisheries and Seafood"
+          "id": "j-rgen-kosmo-p6",
+          "ministry": "Ministry of Defence",
+          "portfolio": "defence",
+          "startDate": "1993-04-02",
+          "title": "Minister of Defence"
         },
         {
           "categories": [
             "legislator"
           ],
           "endDate": "1997-09-30",
-          "id": "karl-eirik-schj-tt-pedersen-p7",
+          "id": "j-rgen-kosmo-p7",
           "ministry": null,
           "portfolio": null,
           "startDate": "1993-10-01",
@@ -13428,7 +13608,7 @@
             "legislator"
           ],
           "endDate": "1993-09-30",
-          "id": "karl-eirik-schj-tt-pedersen-p8",
+          "id": "j-rgen-kosmo-p8",
           "ministry": null,
           "portfolio": null,
           "startDate": "1989-10-01",
@@ -13439,7 +13619,7 @@
             "legislator"
           ],
           "endDate": "1989-09-30",
-          "id": "karl-eirik-schj-tt-pedersen-p9",
+          "id": "j-rgen-kosmo-p9",
           "ministry": null,
           "portfolio": null,
           "startDate": "1985-10-01",
@@ -13450,7 +13630,150 @@
             "legislator"
           ],
           "endDate": "1985-01-01",
+          "id": "j-rgen-kosmo-p10",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1981-01-01",
+          "title": "Deputy member of the Parliament of Norway"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1350827"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/J%C3%B8rgen_Kosmo"
+        }
+      ],
+      "summary": "Jørgen Hårek Kosmo (5 December 1947 – 24 July 2017) was a Norwegian politician. From 2005 to 2013 he was Auditor General of Norway, after representing the Labour Party in the Storting (parliament) for 20 years, of which the final 4 years were as President of the Storting.",
+      "wikidataId": "Q1350827"
+    },
+    {
+      "aliases": [],
+      "countryCode": "NOR",
+      "fullName": "Karl Eirik Schjøtt-Pedersen",
+      "id": "karl-eirik-schj-tt-pedersen",
+      "party": "Norwegian Labour Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Karl_Eirik_Schj%C3%B8tt-Pedersen_2022_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": null,
+          "id": "karl-eirik-schj-tt-pedersen-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-01-01",
+          "title": "Chair of the board of the National Audit Office of Norway"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2009-10-20",
+          "id": "karl-eirik-schj-tt-pedersen-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2006-12-01",
+          "title": "State Secretary"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2009-09-30",
+          "id": "karl-eirik-schj-tt-pedersen-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2005-10-01",
+          "title": "Member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2005-09-30",
+          "id": "karl-eirik-schj-tt-pedersen-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2001-10-01",
+          "title": "Member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2001-10-19",
+          "id": "karl-eirik-schj-tt-pedersen-p5",
+          "ministry": "Ministry of Finance of Norway",
+          "portfolio": "finance",
+          "startDate": "2000-03-17",
+          "title": "Minister of Finance of Norway"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2001-09-30",
+          "id": "karl-eirik-schj-tt-pedersen-p6",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1997-10-01",
+          "title": "Member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1997-10-17",
+          "id": "karl-eirik-schj-tt-pedersen-p7",
+          "ministry": "Ministry of Fisheries and Seafood",
+          "portfolio": "agriculture",
+          "startDate": "1996-10-25",
+          "title": "Minister of Fisheries and Seafood"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1997-09-30",
+          "id": "karl-eirik-schj-tt-pedersen-p8",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1993-10-01",
+          "title": "Member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1993-09-30",
+          "id": "karl-eirik-schj-tt-pedersen-p9",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1989-10-01",
+          "title": "Member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1989-09-30",
           "id": "karl-eirik-schj-tt-pedersen-p10",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1985-10-01",
+          "title": "Member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1985-01-01",
+          "id": "karl-eirik-schj-tt-pedersen-p11",
           "ministry": null,
           "portfolio": null,
           "startDate": "1981-01-01",
@@ -14280,6 +14603,160 @@
       "wikidataId": "Q11991465"
     },
     {
+      "aliases": [],
+      "countryCode": "NOR",
+      "fullName": "Per-Kristian Foss",
+      "id": "per-kristian-foss",
+      "party": "Conservative Party of Norway",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Per-Kristian_Foss_Sentralbanksjefens_%C3%A5rstale_2018_(190659).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2021-12-31",
+          "id": "per-kristian-foss-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2014-01-01",
+          "title": "Chair of the board of the National Audit Office of Norway"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2013-09-30",
+          "id": "per-kristian-foss-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2009-10-01",
+          "title": "Member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2009-09-30",
+          "id": "per-kristian-foss-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2005-10-01",
+          "title": "Member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2005-10-17",
+          "id": "per-kristian-foss-p4",
+          "ministry": "Ministry of Finance of Norway",
+          "portfolio": "finance",
+          "startDate": "2001-10-19",
+          "title": "Minister of Finance of Norway"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2005-09-30",
+          "id": "per-kristian-foss-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2001-10-01",
+          "title": "Member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2001-09-30",
+          "id": "per-kristian-foss-p6",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1997-10-01",
+          "title": "Member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1997-09-30",
+          "id": "per-kristian-foss-p7",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1993-10-01",
+          "title": "Member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1993-09-30",
+          "id": "per-kristian-foss-p8",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1989-10-01",
+          "title": "Member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1989-09-30",
+          "id": "per-kristian-foss-p9",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1985-10-01",
+          "title": "Member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1985-09-30",
+          "id": "per-kristian-foss-p10",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1981-10-01",
+          "title": "Member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1981-01-01",
+          "id": "per-kristian-foss-p11",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1977-01-01",
+          "title": "Deputy member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "1977-01-01",
+          "id": "per-kristian-foss-p12",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1973-01-01",
+          "title": "President of Norwegian Young Conservatives"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1082481"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Per-Kristian_Foss"
+        }
+      ],
+      "summary": "Per-Kristian Foss (born 19 July 1950) is a Norwegian politician for the Conservative Party and from 2014 to 2021 the Auditor General of Norway. He was elected to the Norwegian Parliament from Oslo in 1981, and was re-elected on six occasions.",
+      "wikidataId": "Q1082481"
+    },
+    {
       "aliases": [
         "Queen Sonja",
         "Sonja",
@@ -14451,6 +14928,105 @@
       ],
       "summary": "Ragnar Karl Viktor Christiansen (28 December 1922 in Drammen – 17 February 2019) was a Norwegian politician for the Labour Party.",
       "wikidataId": "Q4585294"
+    },
+    {
+      "aliases": [],
+      "countryCode": "NOR",
+      "fullName": "Solveig Horne",
+      "id": "solveig-horne",
+      "party": "Progress Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Solveig_Horne.JPG?width=160",
+      "positions": [
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2029-12-31",
+          "id": "solveig-horne-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-01-01",
+          "title": "Riksrevisor"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2021-09-30",
+          "id": "solveig-horne-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2017-10-01",
+          "title": "Member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2018-01-17",
+          "id": "solveig-horne-p3",
+          "ministry": "Ministry of Children and Families",
+          "portfolio": "women",
+          "startDate": "2013-10-16",
+          "title": "Minister of Children and Families"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2017-09-30",
+          "id": "solveig-horne-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2013-10-01",
+          "title": "Member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2013-09-30",
+          "id": "solveig-horne-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2009-10-01",
+          "title": "Member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2009-09-30",
+          "id": "solveig-horne-p6",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2005-10-01",
+          "title": "Member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2005-01-01",
+          "id": "solveig-horne-p7",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2001-01-01",
+          "title": "Deputy member of the Parliament of Norway"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q6980426"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Solveig_Horne"
+        }
+      ],
+      "summary": "Solveig Horne (born 12 January 1969) is a Norwegian politician for the Progress Party who served as Minister of Children and Equality in the Solberg Cabinet from 2013 to 2018. She was also an MP for Rogaland from 2005 to 2021.",
+      "wikidataId": "Q6980426"
     },
     {
       "aliases": [],
@@ -14926,10 +15502,21 @@
         },
         {
           "categories": [
+            "party_leader"
+          ],
+          "endDate": "2000-01-01",
+          "id": "anniken-huitfeldt-p12",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1996-01-01",
+          "title": "President of Workers' Youth League"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": "1997-01-01",
-          "id": "anniken-huitfeldt-p12",
+          "id": "anniken-huitfeldt-p13",
           "ministry": null,
           "portfolio": null,
           "startDate": "1993-01-01",
@@ -15081,6 +15668,17 @@
           "portfolio": null,
           "startDate": "1970-08-29",
           "title": "Minister of Local Government and Regional Development"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "1948-01-01",
+          "id": "helge-rognlien-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1946-01-01",
+          "title": "President of Young Liberals of Norway"
         }
       ],
       "sources": [
@@ -15611,7 +16209,7 @@
           "id": "andreas-bjelland-eriksen-p3",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2023-07-01",
+          "startDate": "2022-08-01",
           "title": "State Secretary"
         },
         {
@@ -15622,7 +16220,7 @@
           "id": "andreas-bjelland-eriksen-p4",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2022-08-01",
+          "startDate": "2023-07-01",
           "title": "State Secretary"
         },
         {
@@ -15990,7 +16588,9 @@
       "wikidataId": "Q4776012"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Arne Ragnar Nilsen"
+      ],
       "countryCode": "NOR",
       "fullName": "Arne Nilsen",
       "id": "arne-nilsen",
@@ -16780,105 +17380,6 @@
     {
       "aliases": [],
       "countryCode": "NOR",
-      "fullName": "Bjarne Mørk-Eidem",
-      "id": "bjarne-m-rk-eidem",
-      "party": "Norwegian Labour Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bjarne_M%C3%B8rk-Eidem_Torgar_N%C3%A6ringshage_02.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1993-09-30",
-          "id": "bjarne-m-rk-eidem-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1989-10-01",
-          "title": "Member of the Parliament of Norway"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1989-10-10",
-          "id": "bjarne-m-rk-eidem-p2",
-          "ministry": "Ministry of Fisheries and Seafood",
-          "portfolio": "agriculture",
-          "startDate": "1986-05-09",
-          "title": "Minister of Fisheries and Seafood"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1989-09-30",
-          "id": "bjarne-m-rk-eidem-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1985-10-01",
-          "title": "Member of the Parliament of Norway"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1985-09-30",
-          "id": "bjarne-m-rk-eidem-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1981-10-01",
-          "title": "Member of the Parliament of Norway"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1981-09-30",
-          "id": "bjarne-m-rk-eidem-p5",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1977-10-01",
-          "title": "Member of the Parliament of Norway"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1977-09-30",
-          "id": "bjarne-m-rk-eidem-p6",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1973-10-01",
-          "title": "Member of the Parliament of Norway"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1973-09-30",
-          "id": "bjarne-m-rk-eidem-p7",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1969-10-01",
-          "title": "Member of the Parliament of Norway"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q4919543"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Bjarne_M%C3%B8rk_Eidem"
-        }
-      ],
-      "summary": "Bjarne Mørk Eidem (4 October 1936 – 2 October 2022) was a Norwegian politician for the Labour Party. He was chairman of the Norwegian Aquaculture Center in Brønnøy Municipality.",
-      "wikidataId": "Q4919543"
-    },
-    {
-      "aliases": [],
-      "countryCode": "NOR",
       "fullName": "Bjørn Arild Gram",
       "id": "bj-rn-arild-gram",
       "party": "Centre Party",
@@ -16985,10 +17486,21 @@
         },
         {
           "categories": [
+            "party_leader"
+          ],
+          "endDate": "1998-01-01",
+          "id": "bj-rn-arild-gram-p10",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1996-01-01",
+          "title": "President of Centre Youth"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": "1997-01-01",
-          "id": "bj-rn-arild-gram-p10",
+          "id": "bj-rn-arild-gram-p11",
           "ministry": null,
           "portfolio": null,
           "startDate": "1993-01-01",
@@ -17181,7 +17693,7 @@
           "url": "https://en.wikipedia.org/wiki/Dag_Terje_Andersen"
         }
       ],
-      "summary": "Dag Terje Andersen (born 27 May 1957 in Frogn, Akershus) is a Norwegian politician for the Norwegian Labour Party. In addition to professional politics he has worked at a steel mill and as a lumberjack, something that has given him a reputation for politically representing the average citizen.",
+      "summary": "Dag Terje Andersen (born 27 May 1957 in Frogn Municipality, Akershus) is a Norwegian politician for the Norwegian Labour Party. In addition to professional politics he has worked at a steel mill and as a lumberjack, something that has given him a reputation for politically representing the average citizen.",
       "wikidataId": "Q1157171"
     },
     {
@@ -17314,6 +17826,17 @@
           "portfolio": null,
           "startDate": "1989-10-16",
           "title": "State Secretary"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "1982-01-01",
+          "id": "dagfinn-h-ybraten-p7",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1979-01-01",
+          "title": "President of Norwegian Young Christian Democrats"
         }
       ],
       "sources": [
@@ -17405,73 +17928,6 @@
       ],
       "summary": "(12 December 1912 – 19 July 1990) was a Norwegian newspaper editor, author and politician for the Christian Democratic Party. He served as Chairman of the Norwegian Nobel Committee from 1982 to 1990.",
       "wikidataId": "Q1777889"
-    },
-    {
-      "aliases": [],
-      "countryCode": "NOR",
-      "fullName": "Egil Endresen",
-      "id": "egil-endresen",
-      "party": "Conservative Party of Norway",
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1973-09-30",
-          "id": "egil-endresen-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1969-10-01",
-          "title": "Member of the Parliament of Norway"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1971-03-17",
-          "id": "egil-endresen-p2",
-          "ministry": "Ministry of Justice and Public Security",
-          "portfolio": "home_affairs",
-          "startDate": "1970-10-03",
-          "title": "Minister of Justice and Public Security"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1969-09-30",
-          "id": "egil-endresen-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1965-10-01",
-          "title": "Member of the Parliament of Norway"
-        },
-        {
-          "categories": [
-            "judiciary"
-          ],
-          "endDate": null,
-          "id": "egil-endresen-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Justice of the Supreme Court of Norway",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q4580342"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Egil_Endresen"
-        }
-      ],
-      "summary": "Egil Endresen (28 April 1920 – 10 May 1992) was a Norwegian judge and politician for the Conservative Party. He was born in Stavanger as a son of Gustav Adolf Emil Endresen (1882–1955) and Alida Anda (1883–1974).",
-      "wikidataId": "Q4580342"
     },
     {
       "aliases": [],
@@ -18099,7 +18555,9 @@
       "wikidataId": "Q1321485"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Erna Eleonore Bjartveit"
+      ],
       "countryCode": "NOR",
       "fullName": "Eleonore Bjartveit",
       "id": "eleonore-bjartveit",
@@ -20268,6 +20726,17 @@
           "portfolio": null,
           "startDate": "2009-01-01",
           "title": "Deputy member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "2012-01-01",
+          "id": "henrik-asheim-p8",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2008-01-01",
+          "title": "President of Norwegian Young Conservatives"
         }
       ],
       "sources": [
@@ -20494,10 +20963,21 @@
         },
         {
           "categories": [
+            "party_leader"
+          ],
+          "endDate": "2004-01-01",
+          "id": "ine-eriksen-s-reide-p11",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2000-01-01",
+          "title": "President of Norwegian Young Conservatives"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": "2001-01-01",
-          "id": "ine-eriksen-s-reide-p11",
+          "id": "ine-eriksen-s-reide-p12",
           "ministry": null,
           "portfolio": null,
           "startDate": "1997-01-01",
@@ -21077,6 +21557,17 @@
           "portfolio": null,
           "startDate": "1965-01-01",
           "title": "Deputy member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "1963-01-01",
+          "id": "jan-p-syse-p13",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1959-01-01",
+          "title": "President of Norwegian Young Conservatives"
         }
       ],
       "sources": [
@@ -21198,6 +21689,17 @@
           "portfolio": null,
           "startDate": "1973-01-01",
           "title": "Deputy member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "1973-01-01",
+          "id": "jan-petersen-p10",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1971-01-01",
+          "title": "President of Norwegian Young Conservatives"
         }
       ],
       "sources": [
@@ -21344,10 +21846,21 @@
         },
         {
           "categories": [
+            "party_leader"
+          ],
+          "endDate": "1994-01-01",
+          "id": "jan-tore-sanner-p12",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1990-01-01",
+          "title": "President of Norwegian Young Conservatives"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": "1993-01-01",
-          "id": "jan-tore-sanner-p12",
+          "id": "jan-tore-sanner-p13",
           "ministry": null,
           "portfolio": null,
           "startDate": "1989-01-01",
@@ -21358,7 +21871,7 @@
             "legislator"
           ],
           "endDate": "1990-11-03",
-          "id": "jan-tore-sanner-p13",
+          "id": "jan-tore-sanner-p14",
           "ministry": null,
           "portfolio": null,
           "startDate": "1989-10-16",
@@ -22210,127 +22723,6 @@
     {
       "aliases": [],
       "countryCode": "NOR",
-      "fullName": "Jørgen Kosmo",
-      "id": "j-rgen-kosmo",
-      "party": "Norwegian Labour Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jorgen-Kosmo_(cropped).jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2005-09-30",
-          "id": "j-rgen-kosmo-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2001-10-01",
-          "title": "Member of the Parliament of Norway"
-        },
-        {
-          "categories": [
-            "senior_official"
-          ],
-          "endDate": "2005-09-30",
-          "id": "j-rgen-kosmo-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2001-10-09",
-          "title": "President of the Parliament of Norway"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2001-10-05",
-          "id": "j-rgen-kosmo-p3",
-          "ministry": "Ministry of Government Administration, Reform and Church Affairs",
-          "portfolio": null,
-          "startDate": "2000-03-17",
-          "title": "Minister of Government Administration, Reform and Church Affairs"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2001-09-30",
-          "id": "j-rgen-kosmo-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1997-10-01",
-          "title": "Member of the Parliament of Norway"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1997-10-17",
-          "id": "j-rgen-kosmo-p5",
-          "ministry": "Ministry of Defence",
-          "portfolio": "defence",
-          "startDate": "1993-04-02",
-          "title": "Minister of Defence"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1997-09-30",
-          "id": "j-rgen-kosmo-p6",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1993-10-01",
-          "title": "Member of the Parliament of Norway"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1993-09-30",
-          "id": "j-rgen-kosmo-p7",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1989-10-01",
-          "title": "Member of the Parliament of Norway"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1989-09-30",
-          "id": "j-rgen-kosmo-p8",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1985-10-01",
-          "title": "Member of the Parliament of Norway"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1985-01-01",
-          "id": "j-rgen-kosmo-p9",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1981-01-01",
-          "title": "Deputy member of the Parliament of Norway"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q1350827"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/J%C3%B8rgen_Kosmo"
-        }
-      ],
-      "summary": "Jørgen Hårek Kosmo (5 December 1947 – 24 July 2017) was a Norwegian politician. From 2005 to 2013 he was Auditor General of Norway, after representing the Labour Party in the Storting (parliament) for 20 years, of which the final 4 years were as President of the Storting.",
-      "wikidataId": "Q1350827"
-    },
-    {
-      "aliases": [],
-      "countryCode": "NOR",
       "fullName": "Kaare Fostervoll",
       "id": "kaare-fostervoll",
       "party": "Norwegian Labour Party",
@@ -22515,6 +22907,17 @@
           "portfolio": null,
           "startDate": "1977-01-01",
           "title": "Deputy member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "1979-01-01",
+          "id": "kaci-kullmann-five-p7",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1977-01-01",
+          "title": "President of Norwegian Young Conservatives"
         }
       ],
       "sources": [
@@ -22616,6 +23019,17 @@
           "portfolio": null,
           "startDate": "1965-10-15",
           "title": "State Secretary"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "1956-01-01",
+          "id": "kare-kristiansen-p8",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1955-01-01",
+          "title": "President of Norwegian Young Christian Democrats"
         }
       ],
       "sources": [
@@ -22628,7 +23042,7 @@
           "url": "https://en.wikipedia.org/wiki/K%C3%A5re_Kristiansen"
         }
       ],
-      "summary": "Kåre Gulbrand Kristiansen (11 March 1920 – 3 December 2005) was a Norwegian politician who was the leader of the Christian Democratic Party from 1975 to 1977, and again from 1979 to 1983, and Minister of Petroleum and Energy from 1983 to 1986. Noted as a right-wing conservative within his own party, he was known to take controversial positions at odds with the prevailing consensus.",
+      "summary": "Kåre Gulbrand Kristiansen (11 March 1920 – 3 December 2005) was a Norwegian politician who was the leader of the Christian Democratic Party from 1975 to 1977 and again from 1979 to 1983 and Minister of Petroleum and Energy from 1983 to 1986. Noted as a right-wing conservative within his own party, he was known to take controversial positions at odds with the prevailing consensus.",
       "wikidataId": "Q1367511"
     },
     {
@@ -23226,10 +23640,21 @@
         },
         {
           "categories": [
+            "party_leader"
+          ],
+          "endDate": "2010-01-01",
+          "id": "kjell-ingolf-ropstad-p6",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2007-01-01",
+          "title": "President of Norwegian Young Christian Democrats"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": "2009-01-01",
-          "id": "kjell-ingolf-ropstad-p6",
+          "id": "kjell-ingolf-ropstad-p7",
           "ministry": null,
           "portfolio": null,
           "startDate": "2005-01-01",
@@ -24964,6 +25389,17 @@
           "portfolio": null,
           "startDate": "1993-10-01",
           "title": "Member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "1987-01-01",
+          "id": "marit-arnstad-p9",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1986-01-01",
+          "title": "President of Centre Youth"
         }
       ],
       "sources": [
@@ -25571,6 +26007,17 @@
           "portfolio": null,
           "startDate": "1977-10-01",
           "title": "Member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "1972-01-01",
+          "id": "odd-einar-d-rum-p10",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1970-01-01",
+          "title": "President of Young Liberals of Norway"
         }
       ],
       "sources": [
@@ -26103,6 +26550,17 @@
           "portfolio": "education",
           "startDate": "1963-08-28",
           "title": "Minister of Education and Church Affairs"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "1950-01-01",
+          "id": "olaf-kortner-p6",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1948-01-01",
+          "title": "President of Young Liberals of Norway"
         }
       ],
       "sources": [
@@ -26917,138 +27375,6 @@
       "wikidataId": "Q380659"
     },
     {
-      "aliases": [],
-      "countryCode": "NOR",
-      "fullName": "Per-Kristian Foss",
-      "id": "per-kristian-foss",
-      "party": "Conservative Party of Norway",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Per-Kristian_Foss_Sentralbanksjefens_%C3%A5rstale_2018_(190659).jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2013-09-30",
-          "id": "per-kristian-foss-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2009-10-01",
-          "title": "Member of the Parliament of Norway"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2009-09-30",
-          "id": "per-kristian-foss-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2005-10-01",
-          "title": "Member of the Parliament of Norway"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2005-10-17",
-          "id": "per-kristian-foss-p3",
-          "ministry": "Ministry of Finance of Norway",
-          "portfolio": "finance",
-          "startDate": "2001-10-19",
-          "title": "Minister of Finance of Norway"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2005-09-30",
-          "id": "per-kristian-foss-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2001-10-01",
-          "title": "Member of the Parliament of Norway"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2001-09-30",
-          "id": "per-kristian-foss-p5",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1997-10-01",
-          "title": "Member of the Parliament of Norway"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1997-09-30",
-          "id": "per-kristian-foss-p6",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1993-10-01",
-          "title": "Member of the Parliament of Norway"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1993-09-30",
-          "id": "per-kristian-foss-p7",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1989-10-01",
-          "title": "Member of the Parliament of Norway"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1989-09-30",
-          "id": "per-kristian-foss-p8",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1985-10-01",
-          "title": "Member of the Parliament of Norway"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1985-09-30",
-          "id": "per-kristian-foss-p9",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1981-10-01",
-          "title": "Member of the Parliament of Norway"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "1981-01-01",
-          "id": "per-kristian-foss-p10",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1977-01-01",
-          "title": "Deputy member of the Parliament of Norway"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q1082481"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Per-Kristian_Foss"
-        }
-      ],
-      "summary": "Per-Kristian Foss (born 19 July 1950) is a Norwegian politician for the Conservative Party and from 2014 to 2021 the Auditor General of Norway. He was elected to the Norwegian Parliament from Oslo in 1981, and was re-elected on six occasions.",
-      "wikidataId": "Q1082481"
-    },
-    {
       "aliases": [
         "Per-Willy Trudvang Amundsen"
       ],
@@ -27741,6 +28067,17 @@
           "portfolio": null,
           "startDate": "1961-01-01",
           "title": "Deputy member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "1964-01-01",
+          "id": "reiulf-steen-p8",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1961-01-01",
+          "title": "President of Workers' Youth League"
         }
       ],
       "sources": [
@@ -28062,6 +28399,17 @@
           "portfolio": null,
           "startDate": "2009-01-01",
           "title": "Deputy member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "2013-01-01",
+          "id": "sandra-borch-p6",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2011-01-01",
+          "title": "President of Centre Youth"
         }
       ],
       "sources": [
@@ -28117,6 +28465,17 @@
           "portfolio": null,
           "startDate": "2017-10-01",
           "title": "Member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "2000-01-01",
+          "id": "sigbj-rn-gjelsvik-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1998-01-01",
+          "title": "President of Centre Youth"
         }
       ],
       "sources": [
@@ -28307,94 +28666,6 @@
       ],
       "summary": "Siv Jensen (born 1 June 1969) is a Norwegian politician who served as the leader of the Progress Party from 2006 to 2021. She also held the position as Minister of Finance from 2013 to 2020 in the Solberg Cabinet.",
       "wikidataId": "Q272938"
-    },
-    {
-      "aliases": [],
-      "countryCode": "NOR",
-      "fullName": "Solveig Horne",
-      "id": "solveig-horne",
-      "party": "Progress Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Solveig_Horne.JPG?width=160",
-      "positions": [
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2021-09-30",
-          "id": "solveig-horne-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2017-10-01",
-          "title": "Member of the Parliament of Norway"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2018-01-17",
-          "id": "solveig-horne-p2",
-          "ministry": "Ministry of Children and Families",
-          "portfolio": "women",
-          "startDate": "2013-10-16",
-          "title": "Minister of Children and Families"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2017-09-30",
-          "id": "solveig-horne-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2013-10-01",
-          "title": "Member of the Parliament of Norway"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2013-09-30",
-          "id": "solveig-horne-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2009-10-01",
-          "title": "Member of the Parliament of Norway"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2009-09-30",
-          "id": "solveig-horne-p5",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2005-10-01",
-          "title": "Member of the Parliament of Norway"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2005-01-01",
-          "id": "solveig-horne-p6",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2001-01-01",
-          "title": "Deputy member of the Parliament of Norway"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q6980426"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Solveig_Horne"
-        }
-      ],
-      "summary": "Solveig Horne (born 12 January 1969) is a Norwegian politician for the Progress Party who served as Minister of Children and Equality in the Solberg Cabinet from 2013 to 2018. She was also an MP for Rogaland from 2005 to 2021.",
-      "wikidataId": "Q6980426"
     },
     {
       "aliases": [],
@@ -28625,6 +28896,17 @@
           "portfolio": null,
           "startDate": "2013-10-01",
           "title": "Member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "2013-01-01",
+          "id": "sveinung-rotevatn-p6",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2010-01-01",
+          "title": "President of Young Liberals of Norway"
         }
       ],
       "sources": [
@@ -28830,7 +29112,7 @@
           "categories": [
             "legislator"
           ],
-          "endDate": "2025-09-30",
+          "endDate": "2025-10-01",
           "id": "sylvi-listhaug-p2",
           "ministry": null,
           "portfolio": null,
@@ -28841,11 +29123,11 @@
           "categories": [
             "legislator"
           ],
-          "endDate": "2021-09-30",
+          "endDate": "2021-10-01",
           "id": "sylvi-listhaug-p3",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2017-10-01",
+          "startDate": "2017-10-02",
           "title": "Member of the Parliament of Norway"
         },
         {
@@ -29038,6 +29320,17 @@
           "portfolio": null,
           "startDate": "1993-10-01",
           "title": "Member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "1981-01-01",
+          "id": "thorbj-rn-jagland-p8",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1977-01-01",
+          "title": "President of Workers' Youth League"
         }
       ],
       "sources": [
@@ -29590,6 +29883,17 @@
           "portfolio": null,
           "startDate": "1997-10-01",
           "title": "Member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "1996-01-01",
+          "id": "trond-giske-p11",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1992-01-01",
+          "title": "President of Workers' Youth League"
         }
       ],
       "sources": [
@@ -29768,6 +30072,17 @@
           "portfolio": null,
           "startDate": "1950-01-11",
           "title": "Member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "1946-01-01",
+          "id": "trygve-bratteli-p15",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1945-01-01",
+          "title": "President of Workers' Youth League"
         }
       ],
       "sources": [
@@ -29883,10 +30198,21 @@
         },
         {
           "categories": [
+            "party_leader"
+          ],
+          "endDate": "2004-01-01",
+          "id": "trygve-slagsvold-vedum-p9",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2002-01-01",
+          "title": "President of Centre Youth"
+        },
+        {
+          "categories": [
             "senior_official"
           ],
           "endDate": "2003-01-01",
-          "id": "trygve-slagsvold-vedum-p9",
+          "id": "trygve-slagsvold-vedum-p10",
           "ministry": null,
           "portfolio": null,
           "startDate": "1999-01-01",
@@ -30162,6 +30488,160 @@
       "wikidataId": "Q4586210"
     },
     {
+      "aliases": [],
+      "countryCode": "NOR",
+      "fullName": "Egil Endresen",
+      "id": "egil-endresen",
+      "party": "Conservative Party of Norway",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "judiciary"
+          ],
+          "endDate": "1988-01-01",
+          "id": "egil-endresen-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1977-01-01",
+          "title": "Justice of the Supreme Court of Norway"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1973-09-30",
+          "id": "egil-endresen-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1969-10-01",
+          "title": "Member of the Parliament of Norway"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1971-03-17",
+          "id": "egil-endresen-p3",
+          "ministry": "Ministry of Justice and Public Security",
+          "portfolio": "home_affairs",
+          "startDate": "1970-10-03",
+          "title": "Minister of Justice and Public Security"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "1969-09-30",
+          "id": "egil-endresen-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1965-10-01",
+          "title": "Member of the Parliament of Norway"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4580342"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Egil_Endresen"
+        }
+      ],
+      "summary": "Egil Endresen (28 April 1920 – 10 May 1992) was a Norwegian judge and politician for the Conservative Party. He was born in Stavanger as a son of Gustav Adolf Emil Endresen (1882–1955) and Alida Anda (1883–1974).",
+      "wikidataId": "Q4580342"
+    },
+    {
+      "aliases": [],
+      "countryCode": "NOR",
+      "fullName": "Elisabeth Schweigaard Selmer",
+      "id": "elisabeth-schweigaard-selmer",
+      "party": "Conservative Party of Norway",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/68870_Elisabeth_Selmer.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "judiciary"
+          ],
+          "endDate": "1990-01-01",
+          "id": "elisabeth-schweigaard-selmer-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1971-01-01",
+          "title": "Justice of the Supreme Court of Norway"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1970-10-03",
+          "id": "elisabeth-schweigaard-selmer-p2",
+          "ministry": "Ministry of Justice and Public Security",
+          "portfolio": "home_affairs",
+          "startDate": "1965-10-12",
+          "title": "Minister of Justice and Public Security"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q291814"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Elisabeth_Schweigaard_Selmer"
+        }
+      ],
+      "summary": "Elisabeth Schweigaard Selmer (born Ragnhild Elisabeth Schweigaard, 18 October 1923 – 18 June 2009) was a Norwegian jurist and politician for the Conservative Party. During the Nazi occupation of Norway, Elisabeth Schweigaard worked with the Norwegian resistance movement \"Hjemmefronten\" against the Nazi collaborationist Quisling regime.",
+      "wikidataId": "Q291814"
+    },
+    {
+      "aliases": [],
+      "countryCode": "NOR",
+      "fullName": "Hans Methlie Michelsen",
+      "id": "hans-methlie-michelsen",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "judiciary"
+          ],
+          "endDate": "1990-01-01",
+          "id": "hans-methlie-michelsen-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1972-01-01",
+          "title": "Justice of the Supreme Court of Norway"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1972-01-01",
+          "id": "hans-methlie-michelsen-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1962-01-01",
+          "title": "Attorney General of Norway"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q5650480"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hans_Methlie_Michelsen"
+        }
+      ],
+      "summary": "Hans Methlie Michelsen (March 29, 1920 – January 31, 2014) was a Norwegian judge. He was born in Bergen.",
+      "wikidataId": "Q5650480"
+    },
+    {
       "aliases": [
         "Kai Birger Knudsen"
       ],
@@ -30250,10 +30730,21 @@
         },
         {
           "categories": [
+            "judiciary"
+          ],
+          "endDate": "1977-01-01",
+          "id": "oscar-christian-gundersen-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1953-01-01",
+          "title": "Justice of the Supreme Court of Norway"
+        },
+        {
+          "categories": [
             "minister"
           ],
           "endDate": "1965-10-12",
-          "id": "oscar-christian-gundersen-p2",
+          "id": "oscar-christian-gundersen-p3",
           "ministry": "Ministry of Justice and Public Security",
           "portfolio": "home_affairs",
           "startDate": "1963-09-25",
@@ -30264,7 +30755,7 @@
             "minister"
           ],
           "endDate": "1963-08-28",
-          "id": "oscar-christian-gundersen-p3",
+          "id": "oscar-christian-gundersen-p4",
           "ministry": "Ministry of Trade and Shipping",
           "portfolio": "trade",
           "startDate": "1962-01-13",
@@ -30275,7 +30766,7 @@
             "judiciary"
           ],
           "endDate": "1958-01-01",
-          "id": "oscar-christian-gundersen-p4",
+          "id": "oscar-christian-gundersen-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "1953-01-01",
@@ -30283,10 +30774,21 @@
         },
         {
           "categories": [
+            "judiciary"
+          ],
+          "endDate": "1958-01-01",
+          "id": "oscar-christian-gundersen-p6",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1967-01-01",
+          "title": "Justice of the Supreme Court of Norway"
+        },
+        {
+          "categories": [
             "minister"
           ],
           "endDate": "1952-12-20",
-          "id": "oscar-christian-gundersen-p5",
+          "id": "oscar-christian-gundersen-p7",
           "ministry": "Ministry of Justice and Public Security",
           "portfolio": "home_affairs",
           "startDate": "1945-11-05",
@@ -30327,10 +30829,21 @@
         },
         {
           "categories": [
+            "judiciary"
+          ],
+          "endDate": "1969-01-01",
+          "id": "terje-wold-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1945-01-01",
+          "title": "Justice of the Supreme Court of Norway"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": "1950-01-10",
-          "id": "terje-wold-p2",
+          "id": "terje-wold-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "1945-12-04",
@@ -30341,7 +30854,7 @@
             "minister"
           ],
           "endDate": "1945-06-25",
-          "id": "terje-wold-p3",
+          "id": "terje-wold-p4",
           "ministry": "Ministry of Justice and Public Security",
           "portfolio": "home_affairs",
           "startDate": "1939-07-01",
@@ -33436,8 +33949,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -37844,7 +38357,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_made_and_received_by_Harald_V"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Carl_XVI_Gustaf"
         }
       ],
       "startDate": "1992-05-12",
@@ -38048,7 +38561,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_United_States%3A_Europe"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_made_and_received_by_Harald_V"
         }
       ],
       "startDate": "1995-10-30",
@@ -38104,7 +38617,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://nl.wikipedia.org/wiki/Lijst_van_staatsbezoeken_van_Beatrix_der_Nederlanden"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_made_and_received_by_Harald_V"
         }
       ],
       "startDate": "1996-04-15",
@@ -44067,10 +44580,10 @@
         "countryCode": "USA",
         "region": "Americas"
       },
-      "endDate": "2023-09-17",
+      "endDate": "2023-09-21",
       "engagements": [
         "Amy Klobuchar for a fireside chat at the Norway House on East Franklin Avenue in Minneapolis.",
-        "Signed agreements"
+        "On 19 September, he attended 78th United Nations General Assembly."
       ],
       "eventName": "United Nations (UN) General Assembly",
       "id": "jonas-gahr-st-re--2023-09-17--USA",
@@ -45529,8 +46042,8 @@
       "destination": {
         "city": "Sharm El Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -46024,6 +46537,37 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Amsterdam",
+        "coordinates": [
+          4.883333333,
+          52.366666666
+        ],
+        "countryCode": "NLD",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2026-09-07",
+      "engagements": [
+        "In Middelburg, Støre and Jetten held a bilateral meeting and signed a joint declaration establishing a strategic partnership between Norway and the Netherlands, covering cooperati…",
+        "They also discussed the war in Ukraine and the situation in the Middle East."
+      ],
+      "eventName": null,
+      "id": "jonas-gahr-st-re--2026-09-07--NLD",
+      "officialId": "jonas-gahr-st-re",
+      "purpose": "Jonas Gahr Støre in Sluiskil, attended the opening of Yara's new carbon capture and storage (CCS) facility together with Dutch Prime Minist…",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Jonas_Gahr_St%C3%B8re"
+        }
+      ],
+      "startDate": "2026-09-07",
+      "statusHint": null,
+      "type": "bilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Rovaniemi",
         "coordinates": [
           25.7284789,
@@ -46060,11 +46604,14 @@
         "region": "Americas"
       },
       "endDate": "2026-09-20",
-      "engagements": [],
+      "engagements": [
+        "The leaders also announced their intention to pursue an enhanced defence cooperation agreement and welcomed the establishment of an Arctic dialogue and increased cooperation in Ar…",
+        "They also discussed industrial and economic cooperation, including the Canadian decision to join the German-Norwegian Type 212CD submarine programme."
+      ],
       "eventName": null,
       "id": "jonas-gahr-st-re--2026-09-20--CAN",
       "officialId": "jonas-gahr-st-re",
-      "purpose": "Met with Prime Minister Mark Carney.",
+      "purpose": "Met with Prime Minister Mark Carney to reaffirm the Canada–Norway partnership and discuss cooperation on Arctic security and defence, criti…",
       "sources": [
         {
           "label": "Wikipedia",
@@ -46105,83 +46652,29 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Budapest",
+        "city": "Liverpool",
         "coordinates": [
-          19.040833333,
-          47.498333333
+          -2.991666666,
+          53.407222222
         ],
-        "countryCode": "HUN",
+        "countryCode": "GBR",
         "region": "Europe"
       },
-      "endDate": "2026-10-23",
+      "endDate": "2026-09-27",
       "engagements": [],
       "eventName": null,
-      "id": "jonas-gahr-st-re--2026-10-22--HUN",
+      "id": "jonas-gahr-st-re--2026-09-27--GBR",
       "officialId": "jonas-gahr-st-re",
-      "purpose": "Støre is plan to attend the 70th Anniversary Commemoration Ceremony Hungarian Revolution of 1956.",
+      "purpose": "Met with Prime Minister Andy Burnham for a bilateral meeting in the Royal Liver Building.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Jonas_Gahr_St%C3%B8re"
         }
       ],
-      "startDate": "2026-10-22",
-      "statusHint": "planned",
-      "type": "other"
-    },
-    {
-      "datePrecision": "month",
-      "destination": {
-        "city": "Antalya",
-        "coordinates": [
-          30.69556,
-          36.90812
-        ],
-        "countryCode": "TUR",
-        "region": "Asia"
-      },
-      "endDate": "2026-11-30",
-      "engagements": [],
-      "eventName": null,
-      "id": "jonas-gahr-st-re--2026-11-01--TUR",
-      "officialId": "jonas-gahr-st-re",
-      "purpose": "Støre is scheduled to attend the 2026 United Nations Climate Change Conference.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Jonas_Gahr_St%C3%B8re"
-        }
-      ],
-      "startDate": "2026-11-01",
-      "statusHint": "planned",
-      "type": "conference"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
-        "city": "Dublin",
-        "coordinates": [
-          -6.260277777,
-          53.349722222
-        ],
-        "countryCode": "IRL",
-        "region": "Europe"
-      },
-      "endDate": "2026-11-12",
-      "engagements": [],
-      "eventName": null,
-      "id": "jonas-gahr-st-re--2026-11-12--IRL",
-      "officialId": "jonas-gahr-st-re",
-      "purpose": "Støre is plan to attend the 9th European Political Community Summit.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Jonas_Gahr_St%C3%B8re"
-        }
-      ],
-      "startDate": "2026-11-12",
-      "statusHint": "planned",
-      "type": "summit"
+      "startDate": "2026-09-27",
+      "statusHint": null,
+      "type": "bilateral_meeting"
     },
     {
       "datePrecision": "day",
@@ -46234,6 +46727,87 @@
         }
       ],
       "startDate": "2027-01-01",
+      "statusHint": "planned",
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Budapest",
+        "coordinates": [
+          19.040833333,
+          47.498333333
+        ],
+        "countryCode": "HUN",
+        "region": "Europe"
+      },
+      "endDate": "2027-10-23",
+      "engagements": [],
+      "eventName": null,
+      "id": "jonas-gahr-st-re--2027-10-22--HUN",
+      "officialId": "jonas-gahr-st-re",
+      "purpose": "Støre is plan to attend the 70th Anniversary Commemoration Ceremony Hungarian Revolution of 1956.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Jonas_Gahr_St%C3%B8re"
+        }
+      ],
+      "startDate": "2027-10-22",
+      "statusHint": "planned",
+      "type": "other"
+    },
+    {
+      "datePrecision": "month",
+      "destination": {
+        "city": "Antalya",
+        "coordinates": [
+          30.69556,
+          36.90812
+        ],
+        "countryCode": "TUR",
+        "region": "Asia"
+      },
+      "endDate": "2027-11-30",
+      "engagements": [],
+      "eventName": null,
+      "id": "jonas-gahr-st-re--2027-11-01--TUR",
+      "officialId": "jonas-gahr-st-re",
+      "purpose": "Støre is scheduled to attend the 2026 United Nations Climate Change Conference.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Jonas_Gahr_St%C3%B8re"
+        }
+      ],
+      "startDate": "2027-11-01",
+      "statusHint": "planned",
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Dublin",
+        "coordinates": [
+          -6.260277777,
+          53.349722222
+        ],
+        "countryCode": "IRL",
+        "region": "Europe"
+      },
+      "endDate": "2027-11-12",
+      "engagements": [],
+      "eventName": null,
+      "id": "jonas-gahr-st-re--2027-11-12--IRL",
+      "officialId": "jonas-gahr-st-re",
+      "purpose": "Støre is plan to attend the 9th European Political Community Summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Jonas_Gahr_St%C3%B8re"
+        }
+      ],
+      "startDate": "2027-11-12",
       "statusHint": "planned",
       "type": "summit"
     },
@@ -49107,7 +49681,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Elizabeth_II"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_made_and_received_by_Olav_V"
         }
       ],
       "startDate": "1962-10-16",
@@ -49303,7 +49877,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_Iran"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_made_and_received_by_Olav_V"
         }
       ],
       "startDate": "1965-01-07",
@@ -50643,7 +51217,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Elizabeth_II"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_made_and_received_by_Olav_V"
         }
       ],
       "startDate": "1988-04-12",

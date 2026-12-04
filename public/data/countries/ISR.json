@@ -87,7 +87,7 @@
           "url": "https://en.wikipedia.org/wiki/Chaim_Weizmann"
         }
       ],
-      "summary": "Chaim Azriel Weizmann was an Israeli statesman, biochemist, and Zionist leader who served as president of the Zionist Organization and later as the first president of Israel. He was elected on 16 February 1949, and served until his death in 1952.",
+      "summary": "Chaim Azriel Weizmann was a Russian-born British and Israeli Zionist leader, statesman, and biochemist who served as president of the Zionist Organization and later as the first president of Israel from 1949 until his death in 1952. As the foremost Zionist statesman after Theodor Herzl, Weizmann was instrumental in obtaining the Balfour Declaration of 1917 and convincing the United States government to recognize the newly formed State of Israel in 1948.",
       "wikidataId": "Q172183"
     },
     {
@@ -323,7 +323,7 @@
           "url": "https://en.wikipedia.org/wiki/Isaac_Herzog"
         }
       ],
-      "summary": "Isaac Herzog is an Israeli politician who has been serving since 2021 as the president of Israel. He is the first president to have been born in Israel after its Declaration of Independence.",
+      "summary": "Isaac Herzog, also known as Buji, is an Israeli politician who has served as the president of Israel since 2021. Son of former Israeli president Chaim Herzog, he is a lawyer by profession and had served as Cabinet Secretary from 1999 to 2001.",
       "wikidataId": "Q983258"
     },
     {
@@ -926,6 +926,7 @@
       "aliases": [
         "Ben Nitai",
         "Ben Nitay",
+        "Benjamin Netanjahu",
         "Benjamin Nitai",
         "Benyamin Netanyahu",
         "Bibi",
@@ -1336,7 +1337,7 @@
           "url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu"
         }
       ],
-      "summary": "Benjamin \"Bibi\" Netanyahu (born 21 October 1949) is an Israeli politician and diplomat who has served as Prime Minister of Israel since 2022. Having previously held office from 1996 to 1999 and from 2009 to 2021, Netanyahu is Israel's longest-serving prime minister.",
+      "summary": "Benjamin \"Bibi\" Netanyahu (born 21 October 1949) is an Israeli politician and diplomat who has served as prime minister of Israel since 2022. Having previously held office from 1996 to 1999 and from 2009 to 2021, Netanyahu is Israel's longest-serving prime minister.",
       "wikidataId": "Q43723"
     },
     {
@@ -4527,7 +4528,7 @@
           "url": "https://en.wikipedia.org/wiki/Eli_Cohen_(politician%2C_born_1972)"
         }
       ],
-      "summary": "Eliahu \"Eli\" Cohen is an Israeli politician serving as the Minister of Energy and Infrastructure for the Likud party and a member of the Security Cabinet. He previously served as Minister of Foreign Affairs, Minister of Economy and Industry, Minister of Intelligence, and Chair of the Reforms Committee.",
+      "summary": "Eliahu \"Eli\" Cohen is an Israeli politician serving as the Minister of Energy and Infrastructure for the Likud party and a member of the Security Cabinet. He previously served as Minister of Foreign Affairs, Minister of Economy and Industry, Minister of Intelligence, and chair of the Reforms Committee.",
       "wikidataId": "Q19634024"
     },
     {
@@ -5130,7 +5131,7 @@
           "url": "https://en.wikipedia.org/wiki/Idit_Silman"
         }
       ],
-      "summary": "Idit Silman is an Israeli politician and Likud member who currently serves as the Minister of Environmental Protection. She previously served in the Knesset for Likud from 2022 to 2023, for Yamina from 2021 to 2022, and for the Union of Right-Wing Parties in 2019.",
+      "summary": "Idit Silman is an Israeli far-right politician and Likud member who currently serves as the Minister of Environmental Protection. She previously served in the Knesset for Likud from 2022 to 2023, for Yamina from 2021 to 2022, and for the Union of Right-Wing Parties in 2019.",
       "wikidataId": "Q63181940"
     },
     {
@@ -6876,7 +6877,7 @@
           "url": "https://en.wikipedia.org/wiki/Michael_Malchieli"
         }
       ],
-      "summary": "Michael Malchieli is an Israeli politician who currently serves as a member of the Knesset for the Sephardi ultra-Orthodox Shas party and was Minister of Religious Affairs in the thirty-seventh government from 2022 until 2025. Malchieli also served as the acting Minister of Interior between January and April 2023.",
+      "summary": "Michael Malchieli is an Israeli politician who currently serves as a member of the Knesset for the Sephardi ultra-Orthodox Shas party and has served as a deputy speaker since November 2026. He was Minister of Religious Affairs in the thirty-seventh government from 2022 until 2025.",
       "wikidataId": "Q27670547"
     },
     {
@@ -7821,6 +7822,17 @@
           "id": "nir-barkat-p2",
           "ministry": null,
           "portfolio": null,
+          "startDate": "2026-11-10",
+          "title": "Knesset member"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2026-11-10",
+          "id": "nir-barkat-p3",
+          "ministry": null,
+          "portfolio": null,
           "startDate": "2022-11-15",
           "title": "Knesset member"
         },
@@ -7829,7 +7841,7 @@
             "legislator"
           ],
           "endDate": "2022-11-15",
-          "id": "nir-barkat-p3",
+          "id": "nir-barkat-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2021-04-06",
@@ -7840,7 +7852,7 @@
             "legislator"
           ],
           "endDate": "2021-04-06",
-          "id": "nir-barkat-p4",
+          "id": "nir-barkat-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "2020-03-16",
@@ -7851,7 +7863,7 @@
             "legislator"
           ],
           "endDate": "2020-03-16",
-          "id": "nir-barkat-p5",
+          "id": "nir-barkat-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": "2019-10-03",
@@ -7862,7 +7874,7 @@
             "legislator"
           ],
           "endDate": "2019-10-03",
-          "id": "nir-barkat-p6",
+          "id": "nir-barkat-p7",
           "ministry": null,
           "portfolio": null,
           "startDate": "2019-04-30",
@@ -7873,7 +7885,7 @@
             "local_leader"
           ],
           "endDate": "2018-12-04",
-          "id": "nir-barkat-p7",
+          "id": "nir-barkat-p8",
           "ministry": null,
           "portfolio": null,
           "startDate": "2008-11-11",
@@ -8000,7 +8012,7 @@
           "url": "https://en.wikipedia.org/wiki/Nitzan_Horowitz"
         }
       ],
-      "summary": "Nitzan Horowitz is a politician and former journalist who served as Israel's Minister of Health from 2021 to 2022. A former leader of Meretz, he previously served as the chief U.S. correspondent and commentator for Channel 2 News.",
+      "summary": "Nitzan Horowitz is an author, journalist and former politician who served as Israel's Minister of Health from 2021 to 2022. A former leader of Meretz, he previously served as the chief U.S. correspondent and commentator for Haaretz and Channel 2 News.",
       "wikidataId": "Q2916662"
     },
     {
@@ -8276,7 +8288,7 @@
           "url": "https://en.wikipedia.org/wiki/Ofir_Sofer"
         }
       ],
-      "summary": "Ofir Sofer is an Israeli politician. He is currently the Minister of Aliyah and Integration and a member of the Knesset for the Religious Zionist Party.",
+      "summary": "Ofir Sofer is an Israeli politician. He is currently the Minister of Aliyah and Integration, and served as a member of the Knesset for the Religious Zionist Party from 2019 to 2026.",
       "wikidataId": "Q63176626"
     },
     {
@@ -8578,7 +8590,7 @@
           "url": "https://en.wikipedia.org/wiki/Ron_Dermer"
         }
       ],
-      "summary": "Ron Dermer is an Israeli politician and diplomat who served as the Minister of Strategic Affairs from 2022 until 2025 and as head of the negotiations for hostages' release in 2025. He served as the Israeli Ambassador to the United States from 2013 to 2021.",
+      "summary": "Ron Dermer is an American-born Israeli politician and diplomat who served as the Minister of Strategic Affairs from 2022 until 2025 and as head of the negotiations for hostages' release in 2025. He served as the Israeli Ambassador to the United States from 2013 to 2021.",
       "wikidataId": "Q7363705"
     },
     {
@@ -9336,6 +9348,7 @@
     {
       "aliases": [
         "Uriel Bosso",
+        "Uriel Buso",
         "Uriel Menachem Buso"
       ],
       "countryCode": "ISR",
@@ -9352,7 +9365,7 @@
           "id": "uriel-busso-p1",
           "ministry": "Ministry of Health",
           "portfolio": "health",
-          "startDate": "2023-10-12",
+          "startDate": null,
           "title": "Minister of Health"
         },
         {
@@ -9363,6 +9376,17 @@
           "id": "uriel-busso-p2",
           "ministry": null,
           "portfolio": null,
+          "startDate": "2026-10-11",
+          "title": "Knesset member"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2026-10-11",
+          "id": "uriel-busso-p3",
+          "ministry": null,
+          "portfolio": null,
           "startDate": "2022-11-15",
           "title": "Knesset member"
         },
@@ -9371,7 +9395,7 @@
             "legislator"
           ],
           "endDate": "2022-11-15",
-          "id": "uriel-busso-p3",
+          "id": "uriel-busso-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2021-04-06",
@@ -9382,7 +9406,7 @@
             "legislator"
           ],
           "endDate": "2021-04-06",
-          "id": "uriel-busso-p4",
+          "id": "uriel-busso-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "2020-06-21",
@@ -9625,7 +9649,7 @@
       "countryCode": "ISR",
       "fullName": "Ya'akov Ben-Yezri",
       "id": "ya-akov-ben-yezri",
-      "party": "Dor",
+      "party": "Gimlaim",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ya'akov_Ben-Yezri_(00390031).jpg?width=160",
       "positions": [
         {
@@ -10005,7 +10029,7 @@
           "url": "https://en.wikipedia.org/wiki/Yoav_Kisch"
         }
       ],
-      "summary": "Yoav Kisch is an Israeli politician. Previously a military and then civil pilot, he served as a member of the Knesset for Likud from 2015 to 2023 and has been Minister of Education since December 2022.",
+      "summary": "Yoav Kisch is an Israeli politician. Previously a military and then civil pilot, he serves as a member of the Knesset for Likud and previously was an MK from 2015 to 2023.",
       "wikidataId": "Q18785311"
     },
     {
@@ -10839,7 +10863,7 @@
           "id": "moshe-abutbul-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2022-11-15",
+          "startDate": "2019-10-03",
           "title": "Knesset member"
         },
         {
@@ -10850,7 +10874,7 @@
           "id": "moshe-abutbul-p3",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2019-10-03",
+          "startDate": "2022-11-15",
           "title": "Knesset member"
         },
         {
@@ -10909,7 +10933,7 @@
           "url": "https://en.wikipedia.org/wiki/Moshe_Abutbul_(politician)"
         }
       ],
-      "summary": "Moshe Abutbul is an Israeli politician. He has been elected to the Knesset since 2019 and served as the Deputy minister of the Israeli Ministry of Agriculture and Rural Development.",
+      "summary": "Moshe Abutbul is an Israeli politician. He served as a Knesset member from 2019 until 2026 and served as the Deputy minister of the Israeli Ministry of Agriculture and Rural Development.",
       "wikidataId": "Q7054034"
     },
     {
@@ -10961,6 +10985,7 @@
           "categories": [
             "junior_minister"
           ],
+          "countryCode": "JOR",
           "endDate": "1950-04-12",
           "id": "raghib-al-nashashibi-p1",
           "ministry": null,
@@ -11117,118 +11142,6 @@
       ],
       "summary": "Yehuda Ben-Meir was an Israeli academic and politician who served as a member of the Knesset for the National Religious Party and Gesher – Zionist Religious Centre between 1971 and 1984.",
       "wikidataId": "Q2904656"
-    },
-    {
-      "aliases": [
-        "Yoav Ben Tzur"
-      ],
-      "countryCode": "ISR",
-      "fullName": "Yoav Ben-Tzur",
-      "id": "yoav-ben-tzur",
-      "party": "Shas",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Yoav_Ben-Tzur_1.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "junior_minister"
-          ],
-          "endDate": "2023-01-30",
-          "id": "yoav-ben-tzur-p1",
-          "ministry": null,
-          "portfolio": "social_affairs",
-          "startDate": "2022-12-29",
-          "title": "Deputy Minister of Welfare and Social Services"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2023-01-03",
-          "id": "yoav-ben-tzur-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2022-11-15",
-          "title": "Knesset member"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2022-11-15",
-          "id": "yoav-ben-tzur-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2021-04-06",
-          "title": "Knesset member"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2020-07-01",
-          "id": "yoav-ben-tzur-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2020-03-16",
-          "title": "Knesset member"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2020-03-16",
-          "id": "yoav-ben-tzur-p5",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2019-10-03",
-          "title": "Knesset member"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2019-10-03",
-          "id": "yoav-ben-tzur-p6",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2019-04-30",
-          "title": "Knesset member"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2019-04-30",
-          "id": "yoav-ben-tzur-p7",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2015-03-31",
-          "title": "Knesset member"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2015-03-31",
-          "id": "yoav-ben-tzur-p8",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2014-06-22",
-          "title": "Knesset member"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q17280189"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Yoav_Ben-Tzur"
-        }
-      ],
-      "summary": "Rabbi Yoav Ben-Tzur is an Israeli politician who currently serves as a member of the Knesset for Shas. Ben-Tzur previously served as the acting Minister of Health between January and April 2023 and as a minister in the Ministry of Labor from 2022 until 2025.",
-      "wikidataId": "Q17280189"
     },
     {
       "aliases": [],
@@ -11525,19 +11438,19 @@
           "id": "michael-herzog-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2021-11-15",
-          "title": "Ambassador of Israel to the United States"
+          "startDate": "2026-10-05",
+          "title": "Ambassador to the US"
         },
         {
           "categories": [
             "diplomat"
           ],
-          "endDate": null,
+          "endDate": "2025-01-24",
           "id": "michael-herzog-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2026-10-05",
-          "title": "Ambassador to the US"
+          "startDate": "2021-11-15",
+          "title": "Ambassador of Israel to the United States"
         }
       ],
       "sources": [
@@ -11550,7 +11463,7 @@
           "url": "https://en.wikipedia.org/wiki/Michael_Herzog_(ambassador)"
         }
       ],
-      "summary": "Michael \"Mike\" Herzog (Hebrew: מיכאל (מייק) הרצוג; born July 15, 1952) is an Israeli retired brigadier general in the Israeli Defense Forces who was the Israeli Ambassador to the United States from November 2021 to January 2025. He is the son of Chaim Herzog, the sixth president of Israel, and brother of Isaac Herzog, the 11th president of Israel.",
+      "summary": "Michael Herzog (Hebrew: מיכאל (מייק) הרצוג; born July 15, 1952) is an Israeli retired brigadier general in the Israeli Defense Forces who was the Israeli Ambassador to the United States from November 2021 to January 2025. He is the son of Chaim Herzog, the sixth president of Israel, and brother of Isaac Herzog, the 11th president of Israel.",
       "wikidataId": "Q12409090"
     },
     {
@@ -12696,7 +12609,7 @@
           "url": "https://en.wikipedia.org/wiki/Alon_Schuster"
         }
       ],
-      "summary": "Alon Natan Schuster is an Israeli politician currently serving as a member of the Knesset for National Unity. He was mayor of Sha'ar HaNegev Regional Council between 2002 and 2018, the Minister of Agriculture from 2020 to 2021 and the Deputy Minister of Defense from 2021 to 2022.",
+      "summary": "Alon Natan Schuster is an Israeli politician who served as a member of the Knesset for National Unity from 2019 to 2026. He was mayor of Sha'ar HaNegev Regional Council between 2002 and 2018, the Minister of Agriculture from 2020 to 2021 and the Deputy Minister of Defense from 2021 to 2022.",
       "wikidataId": "Q6965078"
     },
     {
@@ -12861,7 +12774,7 @@
           "url": "https://en.wikipedia.org/wiki/Amir_Ohana"
         }
       ],
-      "summary": "Amir Ohana is an Israeli lawyer, former Shin Bet official and politician who has served as the Speaker of the Knesset since 2022, and as a member of the Knesset for Likud. He previously held the posts of Minister of Justice and Minister of Public Security.",
+      "summary": "Amir Ohana is an Israeli lawyer, former Shin Bet official and politician who serves as a member of the Knesset for Likud. He also served as the Speaker of the Knesset from 2022 to 2026, and previously held the posts of Minister of Justice and Minister of Public Security.",
       "wikidataId": "Q21794010"
     },
     {
@@ -13215,7 +13128,7 @@
           "url": "https://en.wikipedia.org/wiki/Ariel_Sharon"
         }
       ],
-      "summary": "Ariel \"Arik\" Sharon (Hebrew: אֲרִיאֵל \"אָרִיק\" שָׁרוֹן, [aʁiˈ(ʔ)el ʃaˈʁon] ; 26 February 1928 – 11 January 2014) was an Israeli general and politician who served as the prime minister of Israel from March 2001 until April 2006. Born in Kfar Malal in Mandatory Palestine to Russian Jewish immigrants, he rose in the ranks of the Israeli Army from its creation in 1948, participating in the 1948 Palestine war as platoon commander of the Alexandroni Brigade and taking part in several battles.",
+      "summary": "Ariel \"Arik\" Sharon (Hebrew: אֲרִיאֵל \"אָרִיק\" שָׁרוֹן, [aʁiˈ(ʔ)el ʃaˈʁon] ; 26 February 1928 – 11 January 2014) was an Israeli general and politician who served as the prime minister of Israel from March 2001 until April 2006. Born in Kfar Malal in Mandatory Palestine to Jewish immigrants from the Russian Empire, he rose in the ranks of the Israeli Army from its creation in 1948, participating in the 1948 Palestine war as platoon commander of the Alexandroni Brigade and taking part in several battles.",
       "wikidataId": "Q60206"
     },
     {
@@ -13431,7 +13344,7 @@
           "url": "https://en.wikipedia.org/wiki/Aryeh_Deri"
         }
       ],
-      "summary": "Aryeh Makhlouf Deri, also Arie Deri, Arye Deri, or Arieh Deri (born 17 February 1959), is an Israeli politician and one of the founders of the Shas political party who served as the Vice Prime Minister, Minister of Health, and Minister of the Interior and Periphery under Prime Minister Benjamin Netanyahu from December 2022 to January 2023. Previously he served as the Minister of the Interior, Minister of the Development of the Negev and Galilee, Minister of the Economy, as well as a member in the Security Cabinet of Israel.",
+      "summary": "Aryeh Makhlouf Deri, also Arie Deri, Arye Deri, or Arieh Deri (born 17 February 1959), is an Israeli politician and one of the founders of the Shas political party who served as the Minister of the Interior from 1988 to 1992, from 2015 to 2021, and December 2022 to January 2023. Deri held other ministerial roles in different Israeli governments, including Vice Prime Minister, Minister of Health, Minister of the Development of the Negev and Galilee, Minister of the Economy, as well as a member in the Security Cabinet of Israel.",
       "wikidataId": "Q2670985"
     },
     {
@@ -13949,7 +13862,7 @@
           "url": "https://en.wikipedia.org/wiki/Avigdor_Lieberman"
         }
       ],
-      "summary": "Avigdor Lieberman is an Israeli politician who served as Minister of Finance between 2021 and 2022, having previously served twice as Deputy Prime Minister of Israel from 2006 to 2008 and 2009 to 2012. Born and raised in Soviet Moldova, Lieberman immigrated to Israel with his family in 1978.",
+      "summary": "Avigdor Lieberman is an Israeli politician who served as minister of finance between 2021 and 2022, having previously served twice as deputy prime minister of Israel from 2006 to 2008 and 2009 to 2012. Born and raised in Soviet Moldova, Lieberman immigrated to Israel with his family in 1978.",
       "wikidataId": "Q58311"
     },
     {
@@ -14597,7 +14510,7 @@
           "categories": [
             "legislator"
           ],
-          "endDate": null,
+          "endDate": "2026-11-10",
           "id": "benny-gantz-p1",
           "ministry": null,
           "portfolio": null,
@@ -16478,7 +16391,7 @@
           "url": "https://en.wikipedia.org/wiki/Elazar_Stern"
         }
       ],
-      "summary": "Elazar Stern is an Israeli politician. He was a major general (res.) in the Israel Defense Forces, serving as Head of the Personnel Directorate, commander of the IDF Officers Training School, and Chief Education Officer, as well as a combat soldier and commander in the Paratroopers Brigade.",
+      "summary": "Elazar Stern is an Israeli politician who serves as a member of the Knesset for Yashar. He was a major general (res.) in the Israel Defense Forces, serving as Head of the Personnel Directorate, commander of the IDF Officers Training School, and Chief Education Officer, as well as a combat soldier and commander in the Paratroopers Brigade.",
       "wikidataId": "Q4358424"
     },
     {
@@ -17271,7 +17184,7 @@
           "url": "https://en.wikipedia.org/wiki/Galit_Distel-Atbaryan"
         }
       ],
-      "summary": "Galit Distel-Atbaryan is an Israeli writer and politician currently serving as a member of the Knesset for Likud. She was Minister of Information from 2022 to 2023.",
+      "summary": "Galit Distel-Atbaryan is an Israeli writer and politician who served as a member of the Knesset for Likud from 2021 to 2026 with a short break during 2023. She was Minister of Information from 2022 to 2023.",
       "wikidataId": "Q18822566"
     },
     {
@@ -18172,8 +18085,19 @@
           "categories": [
             "minister"
           ],
-          "endDate": "2002-09-18",
+          "endDate": "2003-02-28",
           "id": "isaac-levy-p2",
+          "ministry": "Ministry of Tourism",
+          "portfolio": "tourism",
+          "startDate": "2002-09-18",
+          "title": "Minister of Tourism"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2002-09-18",
+          "id": "isaac-levy-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2002-04-08",
@@ -18181,10 +18105,21 @@
         },
         {
           "categories": [
+            "minister"
+          ],
+          "endDate": "2000-07-12",
+          "id": "isaac-levy-p4",
+          "ministry": "Ministry of Construction",
+          "portfolio": null,
+          "startDate": "1999-07-06",
+          "title": "Minister of Construction"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": "1999-07-15",
-          "id": "isaac-levy-p3",
+          "id": "isaac-levy-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "1988-11-21",
@@ -18194,8 +18129,19 @@
           "categories": [
             "minister"
           ],
+          "endDate": "1999-07-06",
+          "id": "isaac-levy-p6",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1998-02-25",
+          "title": "Education Minister of Israel"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
           "endDate": "1998-09-13",
-          "id": "isaac-levy-p4",
+          "id": "isaac-levy-p7",
           "ministry": "Ministry of Religious Services",
           "portfolio": null,
           "startDate": "1998-02-25",
@@ -18206,7 +18152,7 @@
             "minister"
           ],
           "endDate": "1996-07-08",
-          "id": "isaac-levy-p5",
+          "id": "isaac-levy-p8",
           "ministry": "Ministry of Energy",
           "portfolio": "energy",
           "startDate": "1996-06-18",
@@ -19762,6 +19708,7 @@
       "aliases": [
         "Julian Yuryevich Edelstein",
         "July-Joel Edelstein",
+        "Yuli Edelstein",
         "Yulian Yuryevich Edelstein"
       ],
       "countryCode": "ISR",
@@ -20026,7 +19973,7 @@
           "url": "https://en.wikipedia.org/wiki/Kadish_Luz"
         }
       ],
-      "summary": "Kadish Luz was an Israeli politician who served as Minister of Agriculture between 1955 and 1959 and as Speaker of the Knesset from 1959 and 1969.",
+      "summary": "Kadish Luz was an Israeli politician who served as Minister of Agriculture between 1955 and 1959 and as Speaker of the Knesset from 1959 and 1969. He is the longest-serving speaker of the Knesset.",
       "wikidataId": "Q1720966"
     },
     {
@@ -20160,7 +20107,7 @@
           "url": "https://en.wikipedia.org/wiki/Karine_Elharrar"
         }
       ],
-      "summary": "Karine Elharrar-Hartstein is an Israeli lawyer and politician who currently serves as a member of the Knesset for Yesh Atid. She was Minister of National Infrastructures, Energy and Water Resources from 2021 to 2022.",
+      "summary": "Karine Elharrar-Hartstein is an Israeli lawyer and politician who served as a member of the Knesset for Yesh Atid from 2013 to 2026. She was Minister of National Infrastructures, Energy and Water Resources from 2021 to 2022.",
       "wikidataId": "Q3663042"
     },
     {
@@ -20495,7 +20442,7 @@
           "url": "https://en.wikipedia.org/wiki/Matan_Kahana"
         }
       ],
-      "summary": "Matan Kahana is an Israeli politician who served as a member of the Knesset for the National Unity, New Right and Yamina. He also served as Minister of Religious Services.",
+      "summary": "Matan Kahana is an Israeli politician and retired IDF colonel who has served as Speaker of the Knesset since November 2026. He represents the Yashar party in the Knesset, having previously served as an MK for the New Right, Yamina, and National Unity, and as Minister of Religious Services from 2021 to 2022.",
       "wikidataId": "Q60951122"
     },
     {
@@ -20726,7 +20673,7 @@
           "url": "https://en.wikipedia.org/wiki/Meir_Cohen_(politician)"
         }
       ],
-      "summary": "Meir Cohen is an Israeli politician currently serving as a member of the Knesset for Yesh Atid. A former mayor of Dimona, Cohen served as Minister of Welfare and Social Affairs from 2013 to 2014, and again from 2021 to 2022.",
+      "summary": "Meir Cohen is an Israeli politician who served as a member of the Knesset for Yesh Atid from 2013 to 2026. A former mayor of Dimona, Cohen served as Minister of Welfare and Social Affairs from 2013 to 2014, and again from 2021 to 2022.",
       "wikidataId": "Q3663051"
     },
     {
@@ -20880,7 +20827,7 @@
           "url": "https://en.wikipedia.org/wiki/Meirav_Cohen"
         }
       ],
-      "summary": "Meirav Cohen (Hebrew: מֵירַב כֹּהֵן; born (1983-08-26)26 August 1983) is an Israeli politician and social equality activist. She is currently a member of the Knesset for Yesh Atid and served as Minister for Social Equality from May 2020 to January 2021.",
+      "summary": "Meirav Cohen (Hebrew: מֵירַב כֹּהֵן; born (1983-08-26)26 August 1983) is an Israeli politician and social equality activist. She is currently a member of the Knesset for Together and previously was an MK for Yesh Atid and served as Minister for Social Equality from May 2020 to January 2021.",
       "wikidataId": "Q7030786"
     },
     {
@@ -21235,7 +21182,7 @@
           "url": "https://en.wikipedia.org/wiki/Merav_Michaeli"
         }
       ],
-      "summary": "Merav Michaeli is an Israeli public leader, politician, journalist, media personality, TV anchor, radio broadcaster, feminist, and activist. She is currently serving as a member of the Knesset for the Democrats, which was formed in 2024 by a merger of Labor and Meretz.",
+      "summary": "Merav Michaeli is an Israeli public leader, politician, journalist, media personality, TV anchor, radio broadcaster, feminist, and activist. She served as a member of the Knesset for the Labor from 2015 to 2026.",
       "wikidataId": "Q391262"
     },
     {
@@ -21571,6 +21518,7 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "LVA",
           "endDate": null,
           "id": "mordechai-nurock-p3",
           "ministry": null,
@@ -22288,7 +22236,7 @@
           "url": "https://en.wikipedia.org/wiki/Natan_Sharansky"
         }
       ],
-      "summary": "Natan Sharansky is a Ukrainian-born, Israeli politician, professional chess player and author. He served as Chairman of the Executive for the Jewish Agency from June 2009 to August 2018, and currently serves as Chairman for the Institute for the Study of Global Antisemitism and Policy (ISGAP), an American non-partisan organization.",
+      "summary": "Natan Sharansky is a Ukrainian-born Israeli politician, professional chess player, and author. He served as Chairman of the Executive for the Jewish Agency from June 2009 to August 2018, and currently serves as Chairman for the Institute for the Study of Global Antisemitism and Policy (ISGAP), an American non-partisan organization.",
       "wikidataId": "Q360961"
     },
     {
@@ -22642,7 +22590,7 @@
           "url": "https://en.wikipedia.org/wiki/Orit_Farkash-Hacohen"
         }
       ],
-      "summary": "Orit Farkash-Hacohen is an Israeli lawyer and politician who currently serves as a member of the Knesset for National Unity. She has previously served as Minister of Science, Technology and Space, Minister of Strategic Affairs and Minister of Tourism, and as chairwoman of the Electricity Authority.",
+      "summary": "Orit Farkash-Hacohen is an Israeli lawyer and politician who currently serves as a member of the Knesset for Yashar and previously served as a member of the Knesset for National Unity. She has previously served as Minister of Science, Technology and Space, Minister of Strategic Affairs and Minister of Tourism, and as chairwoman of the Electricity Authority.",
       "wikidataId": "Q20071724"
     },
     {
@@ -26191,6 +26139,140 @@
     },
     {
       "aliases": [
+        "Yoav Ben Tzur"
+      ],
+      "countryCode": "ISR",
+      "fullName": "Yoav Ben-Tzur",
+      "id": "yoav-ben-tzur",
+      "party": "Shas",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Yoav_Ben-Tzur_1.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "yoav-ben-tzur-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-10-11",
+          "title": "Knesset member"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2026-10-11",
+          "id": "yoav-ben-tzur-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2025-07-20",
+          "title": "Knesset member"
+        },
+        {
+          "categories": [
+            "junior_minister"
+          ],
+          "endDate": "2023-01-30",
+          "id": "yoav-ben-tzur-p3",
+          "ministry": null,
+          "portfolio": "social_affairs",
+          "startDate": "2022-12-29",
+          "title": "Deputy Minister of Welfare and Social Services"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2023-01-03",
+          "id": "yoav-ben-tzur-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-11-15",
+          "title": "Knesset member"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2022-11-15",
+          "id": "yoav-ben-tzur-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2021-04-06",
+          "title": "Knesset member"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2020-07-01",
+          "id": "yoav-ben-tzur-p6",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2020-03-16",
+          "title": "Knesset member"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2020-03-16",
+          "id": "yoav-ben-tzur-p7",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2019-10-03",
+          "title": "Knesset member"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2019-10-03",
+          "id": "yoav-ben-tzur-p8",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2019-04-30",
+          "title": "Knesset member"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2019-04-30",
+          "id": "yoav-ben-tzur-p9",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2015-03-31",
+          "title": "Knesset member"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2015-03-31",
+          "id": "yoav-ben-tzur-p10",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2014-06-22",
+          "title": "Knesset member"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q17280189"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Yoav_Ben-Tzur"
+        }
+      ],
+      "summary": "Rabbi Yoav Ben-Tzur is an Israeli politician who currently serves as a member of the Knesset for Shas. Ben-Tzur previously served as the acting Minister of Health between January and April 2023 and as a minister in the Ministry of Labor from 2022 until 2025.",
+      "wikidataId": "Q17280189"
+    },
+    {
+      "aliases": [
         "Joav Galant",
         "Yo'av Galant",
         "Yoav Galant"
@@ -26311,7 +26393,7 @@
           "url": "https://en.wikipedia.org/wiki/Yoav_Gallant"
         }
       ],
-      "summary": "Yoav Gallant is an Israeli politician and former military officer who served as minister of defense between 2022 and 2024. Gallant was an officer in the Southern Command of the Israel Defense Forces, serving in the Israeli Navy.",
+      "summary": "Yoav Gallant (born 8 November 1958) is an Israeli politician and former military officer who served as minister of defense between 2022 and 2024. Gallant was an officer in the Southern Command of the Israel Defense Forces, serving in the Israeli Navy.",
       "wikidataId": "Q723506"
     },
     {
@@ -26321,8 +26403,8 @@
       "countryCode": "ISR",
       "fullName": "Yoav Segalovich",
       "id": "yoav-segalovich",
-      "party": "Yesh Atid",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Yoav_Segalovic_-_Israel_Police.jpg?width=160",
+      "party": "United Arab List",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Yoav_Segalovitz_2026_by_Sharon_Gabay.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -26330,6 +26412,17 @@
           ],
           "endDate": null,
           "id": "yoav-segalovich-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-11-10",
+          "title": "Knesset member"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2026-11-08",
+          "id": "yoav-segalovich-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "2022-11-15",
@@ -26340,7 +26433,7 @@
             "junior_minister"
           ],
           "endDate": "2022-12-29",
-          "id": "yoav-segalovich-p2",
+          "id": "yoav-segalovich-p3",
           "ministry": null,
           "portfolio": "home_affairs",
           "startDate": "2021-06-28",
@@ -26351,7 +26444,7 @@
             "legislator"
           ],
           "endDate": "2022-11-15",
-          "id": "yoav-segalovich-p3",
+          "id": "yoav-segalovich-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2021-04-06",
@@ -26362,7 +26455,7 @@
             "legislator"
           ],
           "endDate": "2021-04-06",
-          "id": "yoav-segalovich-p4",
+          "id": "yoav-segalovich-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "2020-03-29",
@@ -26373,7 +26466,7 @@
             "legislator"
           ],
           "endDate": "2020-03-29",
-          "id": "yoav-segalovich-p5",
+          "id": "yoav-segalovich-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": "2020-03-16",
@@ -26384,7 +26477,7 @@
             "legislator"
           ],
           "endDate": "2020-03-16",
-          "id": "yoav-segalovich-p6",
+          "id": "yoav-segalovich-p7",
           "ministry": null,
           "portfolio": null,
           "startDate": "2019-10-03",
@@ -26395,7 +26488,7 @@
             "legislator"
           ],
           "endDate": "2019-10-03",
-          "id": "yoav-segalovich-p7",
+          "id": "yoav-segalovich-p8",
           "ministry": null,
           "portfolio": null,
           "startDate": "2019-04-30",
@@ -27243,7 +27336,7 @@
           "url": "https://en.wikipedia.org/wiki/Ze'ev_Elkin"
         }
       ],
-      "summary": "Ze'ev Elkin (born 3 April 1971) is an Israeli politician who currently serves as a Member of the Knesset for the New Hope Party. He was previously a member of the Knesset for Kadima, Likud, and the National Unity Party, and served as Minister of Jerusalem Affairs, Minister of Housing and Construction, Minister of Immigrant Absorption, Minister of Environmental Protection, Minister of Higher Education, and Minister of Water Resources.",
+      "summary": "Ze'ev Elkin (born 3 April 1971) is an Israeli politician who served as a Member of the Knesset for the New Hope Party. He was previously a member of the Knesset for Kadima, Likud, and the National Unity Party, and served as Minister of Jerusalem Affairs, Minister of Housing and Construction, Minister of Immigrant Absorption, Minister of Environmental Protection, Minister of Higher Education, and Minister of Water Resources.",
       "wikidataId": "Q2583898"
     },
     {
@@ -28866,8 +28959,12 @@
       "eventName": null,
       "id": "benjamin-netanyahu--1996-08-05--JOR",
       "officialId": "benjamin-netanyahu",
-      "purpose": "Visit to Jordan",
+      "purpose": "Official diplomatic visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Benjamin_Netanyahu"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -28875,7 +28972,35 @@
       ],
       "startDate": "1996-08-05",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Beirut",
+        "coordinates": [
+          35.513055555,
+          33.886944444
+        ],
+        "countryCode": "LBN",
+        "precision": "country",
+        "region": "Asia"
+      },
+      "endDate": "1996-08-19",
+      "engagements": [],
+      "eventName": null,
+      "id": "benjamin-netanyahu--1996-08-19--LBN",
+      "officialId": "benjamin-netanyahu",
+      "purpose": "Military and security inspection",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Benjamin_Netanyahu"
+        }
+      ],
+      "startDate": "1996-08-19",
+      "statusHint": null,
+      "type": "other"
     },
     {
       "datePrecision": "day",
@@ -28913,7 +29038,7 @@
       ],
       "startDate": "1996-09-06",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
@@ -29085,11 +29210,15 @@
       "engagements": [
         "Gave a public address"
       ],
-      "eventName": "Organization for Security and Cooperation in Europe (OSCE) Summit",
+      "eventName": "Participation in the OSCE Summit",
       "id": "benjamin-netanyahu--1996-12-02--PRT",
       "officialId": "benjamin-netanyahu",
-      "purpose": "Attended Organization for Security and Cooperation in Europe (OSCE) Summit",
+      "purpose": "Participation in the OSCE Summit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Benjamin_Netanyahu"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -29111,21 +29240,25 @@
         "precision": "country",
         "region": "Europe"
       },
-      "endDate": "1996-12-04",
+      "endDate": "1996-12-03",
       "engagements": [],
       "eventName": null,
-      "id": "benjamin-netanyahu--1996-12-04--ESP",
+      "id": "benjamin-netanyahu--1996-12-03--ESP",
       "officialId": "benjamin-netanyahu",
-      "purpose": "Visit to Spain",
+      "purpose": "Diplomatic visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Benjamin_Netanyahu"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "1996-12-04",
+      "startDate": "1996-12-03",
       "statusHint": null,
-      "type": "other"
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
@@ -29139,13 +29272,17 @@
         "precision": "country",
         "region": "Europe"
       },
-      "endDate": "1996-12-05",
+      "endDate": "1996-12-04",
       "engagements": [],
       "eventName": null,
       "id": "benjamin-netanyahu--1996-12-04--IRL",
       "officialId": "benjamin-netanyahu",
-      "purpose": "Visit to Ireland",
+      "purpose": "Official diplomatic visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Benjamin_Netanyahu"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -29153,7 +29290,7 @@
       ],
       "startDate": "1996-12-04",
       "statusHint": null,
-      "type": "other"
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
@@ -29303,8 +29440,12 @@
       "eventName": null,
       "id": "benjamin-netanyahu--1997-02-23--JOR",
       "officialId": "benjamin-netanyahu",
-      "purpose": "Visit to Jordan",
+      "purpose": "Working visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Benjamin_Netanyahu"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -29648,6 +29789,34 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Amman",
+        "coordinates": [
+          35.926084,
+          31.930983
+        ],
+        "countryCode": "JOR",
+        "precision": "country",
+        "region": "Asia"
+      },
+      "endDate": "1997-09-29",
+      "engagements": [],
+      "eventName": null,
+      "id": "benjamin-netanyahu--1997-09-28--JOR",
+      "officialId": "benjamin-netanyahu",
+      "purpose": "Secret visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Benjamin_Netanyahu"
+        }
+      ],
+      "startDate": "1997-09-28",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "London",
         "coordinates": [
           -0.1276,
@@ -29657,24 +29826,28 @@
         "precision": "country",
         "region": "Europe"
       },
-      "endDate": "1997-11-15",
+      "endDate": "1997-11-14",
       "engagements": [
         "Met Prime Minister Tony Blair",
         "Gave a public address"
       ],
       "eventName": null,
-      "id": "benjamin-netanyahu--1997-11-13--GBR",
+      "id": "benjamin-netanyahu--1997-11-12--GBR",
       "officialId": "benjamin-netanyahu",
-      "purpose": "Visit to United Kingdom",
+      "purpose": "Official diplomatic visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Benjamin_Netanyahu"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "1997-11-13",
+      "startDate": "1997-11-12",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
@@ -29688,21 +29861,25 @@
         "precision": "country",
         "region": "Americas"
       },
-      "endDate": "1997-11-18",
+      "endDate": "1997-11-17",
       "engagements": [
         "Gave a public address"
       ],
       "eventName": null,
-      "id": "benjamin-netanyahu--1997-11-16--USA",
+      "id": "benjamin-netanyahu--1997-11-17--USA",
       "officialId": "benjamin-netanyahu",
-      "purpose": "Visit to United States",
+      "purpose": "Address American Jewish leaders",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Benjamin_Netanyahu"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "1997-11-16",
+      "startDate": "1997-11-17",
       "statusHint": null,
       "type": "other"
     },
@@ -29718,21 +29895,25 @@
         "precision": "country",
         "region": "Europe"
       },
-      "endDate": "1997-11-19",
+      "endDate": "1997-11-18",
       "engagements": [],
       "eventName": null,
-      "id": "benjamin-netanyahu--1997-11-19--GBR",
+      "id": "benjamin-netanyahu--1997-11-18--GBR",
       "officialId": "benjamin-netanyahu",
-      "purpose": "Visit to United Kingdom",
+      "purpose": "Official working visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Benjamin_Netanyahu"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "1997-11-19",
+      "startDate": "1997-11-18",
       "statusHint": null,
-      "type": "other"
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
@@ -29852,8 +30033,12 @@
       "eventName": null,
       "id": "benjamin-netanyahu--1998-03-05--ESP",
       "officialId": "benjamin-netanyahu",
-      "purpose": "Visit to Spain",
+      "purpose": "Official diplomatic visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Benjamin_Netanyahu"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -29861,7 +30046,7 @@
       ],
       "startDate": "1998-03-05",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
@@ -29882,8 +30067,12 @@
       "eventName": null,
       "id": "benjamin-netanyahu--1998-03-06--DEU",
       "officialId": "benjamin-netanyahu",
-      "purpose": "Visit to Germany",
+      "purpose": "Official diplomatic visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Benjamin_Netanyahu"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -29891,7 +30080,7 @@
       ],
       "startDate": "1998-03-06",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
@@ -29905,15 +30094,19 @@
         "precision": "country",
         "region": "Europe"
       },
-      "endDate": "1998-03-08",
+      "endDate": "1998-03-07",
       "engagements": [
         "Met Prime Minister Kjell Magne Bondevik"
       ],
       "eventName": null,
       "id": "benjamin-netanyahu--1998-03-06--NOR",
       "officialId": "benjamin-netanyahu",
-      "purpose": "Visit to Norway",
+      "purpose": "Official diplomatic visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Benjamin_Netanyahu"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -29921,7 +30114,7 @@
       ],
       "startDate": "1998-03-06",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
@@ -29942,8 +30135,12 @@
       "eventName": null,
       "id": "benjamin-netanyahu--1998-03-08--GBR",
       "officialId": "benjamin-netanyahu",
-      "purpose": "Visit to United Kingdom",
+      "purpose": "Official diplomatic visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Benjamin_Netanyahu"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -29951,7 +30148,7 @@
       ],
       "startDate": "1998-03-08",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
@@ -30184,7 +30381,7 @@
       },
       "endDate": "1998-10-23",
       "engagements": [],
-      "eventName": null,
+      "eventName": "Diplomatic summit / private visit",
       "id": "benjamin-netanyahu--1998-10-15--USA",
       "officialId": "benjamin-netanyahu",
       "purpose": "Discussed the Middle East peace process with President Clinton and Palestinian Authority President Yasir Arafat in Washington and at Wye Pl…",
@@ -30200,7 +30397,7 @@
       ],
       "startDate": "1998-10-15",
       "statusHint": null,
-      "type": "other"
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -30222,8 +30419,12 @@
       "eventName": null,
       "id": "benjamin-netanyahu--1998-11-26--GBR",
       "officialId": "benjamin-netanyahu",
-      "purpose": "Visit to United Kingdom",
+      "purpose": "Official visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Benjamin_Netanyahu"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -30312,8 +30513,12 @@
       "eventName": null,
       "id": "benjamin-netanyahu--1999-03-21--RUS",
       "officialId": "benjamin-netanyahu",
-      "purpose": "Visit to Russia",
+      "purpose": "Official diplomatic visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Benjamin_Netanyahu"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -30321,7 +30526,7 @@
       ],
       "startDate": "1999-03-21",
       "statusHint": null,
-      "type": "other"
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
@@ -30342,8 +30547,12 @@
       "eventName": null,
       "id": "benjamin-netanyahu--1999-03-21--UKR",
       "officialId": "benjamin-netanyahu",
-      "purpose": "Visit to Ukraine",
+      "purpose": "Working Visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Benjamin_Netanyahu"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -30365,7 +30574,7 @@
         "precision": "country",
         "region": "Asia"
       },
-      "endDate": "1999-03-23",
+      "endDate": "1999-03-22",
       "engagements": [
         "Met President Eduard Shevardnadze",
         "Signed agreements"
@@ -30373,8 +30582,12 @@
       "eventName": null,
       "id": "benjamin-netanyahu--1999-03-22--GEO",
       "officialId": "benjamin-netanyahu",
-      "purpose": "Visit to Georgia",
+      "purpose": "Stopover and Working visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Benjamin_Netanyahu"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -30494,15 +30707,19 @@
         "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2009-06-24",
+      "endDate": "2009-06-23",
       "engagements": [
         "Met Prime Minister Silvio Berlusconi"
       ],
       "eventName": null,
       "id": "benjamin-netanyahu--2009-06-23--ITA",
       "officialId": "benjamin-netanyahu",
-      "purpose": "Visit to Italy",
+      "purpose": "Discussions and working visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Benjamin_Netanyahu"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -30744,7 +30961,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_United_States%3A_Asia"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Benjamin_Netanyahu"
         },
         {
           "label": "COLT dataset",
@@ -30774,8 +30991,12 @@
       "eventName": null,
       "id": "benjamin-netanyahu--2009-11-11--FRA",
       "officialId": "benjamin-netanyahu",
-      "purpose": "Visit to France",
+      "purpose": "Discussion and working visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Benjamin_Netanyahu"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -30832,8 +31053,12 @@
       "eventName": null,
       "id": "benjamin-netanyahu--2009-12-29--EGY",
       "officialId": "benjamin-netanyahu",
-      "purpose": "Visit to Egypt",
+      "purpose": "Discussion and working visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Benjamin_Netanyahu"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -31397,6 +31622,10 @@
           "url": "http://en.kremlin.ru/events/president/news/10733"
         },
         {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Benjamin_Netanyahu"
+        },
+        {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
@@ -31447,7 +31676,7 @@
         "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2011-04-07",
+      "endDate": "2011-04-08",
       "engagements": [
         "Met Prime Minister Petr Necas"
       ],
@@ -31716,23 +31945,27 @@
         "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2012-01-21",
+      "endDate": "2012-01-19",
       "engagements": [
         "Met Prime Minister Mark Rutte"
       ],
       "eventName": null,
-      "id": "benjamin-netanyahu--2012-01-19--NLD",
+      "id": "benjamin-netanyahu--2012-01-18--NLD",
       "officialId": "benjamin-netanyahu",
-      "purpose": "Visit to Netherlands",
+      "purpose": "Official diplomatic visit",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Benjamin_Netanyahu"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2012-01-19",
+      "startDate": "2012-01-18",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
@@ -32077,11 +32310,15 @@
       "engagements": [
         "Met Prime Minister David Cameron"
       ],
-      "eventName": null,
+      "eventName": "Attended Margaret Thatcher's funeral",
       "id": "benjamin-netanyahu--2013-04-16--GBR",
       "officialId": "benjamin-netanyahu",
-      "purpose": "Visit to United Kingdom",
+      "purpose": "Attended Margaret Thatcher's funeral",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Benjamin_Netanyahu"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -32149,6 +32386,10 @@
         {
           "label": "Kremlin (CC BY 4.0)",
           "url": "http://en.kremlin.ru/events/president/news/18109"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Benjamin_Netanyahu"
         },
         {
           "label": "COLT dataset",
@@ -32220,7 +32461,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_United_States%3A_Asia"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Benjamin_Netanyahu"
         },
         {
           "label": "COLT dataset",
@@ -32383,10 +32624,10 @@
       "engagements": [
         "Met King Abdullah II bin Al-Hussein"
       ],
-      "eventName": null,
+      "eventName": "Diplomatic meeting",
       "id": "benjamin-netanyahu--2014-01-16--JOR",
       "officialId": "benjamin-netanyahu",
-      "purpose": "Discussions regarding Temple Mount tensions",
+      "purpose": "Diplomatic meeting",
       "sources": [
         {
           "label": "Wikipedia",
@@ -32399,7 +32640,7 @@
       ],
       "startDate": "2014-01-16",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
@@ -35562,8 +35803,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -36527,7 +36768,7 @@
       },
       "endDate": "2026-09-27",
       "engagements": [
-        "It was reported that Netanyahu also asked bin Zayed to deny reports that the UAE had warned Israel of the October 7 attacks in advance."
+        "It was reported that Netanyahu also asked bin Zayed to deny reports that the UAE had warned Israel in advance of the October 7 attacks."
       ],
       "eventName": null,
       "id": "benjamin-netanyahu--2026-09-27--ARE",
@@ -36656,7 +36897,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://sv.wikipedia.org/wiki/Lista_%C3%B6ver_statsbes%C3%B6k_av_Carl_XVI_Gustaf_av_Sverige"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Carl_XVI_Gustaf"
         }
       ],
       "startDate": "1990-05-21",

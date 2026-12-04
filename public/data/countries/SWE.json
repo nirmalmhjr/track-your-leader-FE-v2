@@ -37,7 +37,7 @@
           "url": "https://en.wikipedia.org/wiki/Carl_XVI_Gustaf"
         }
       ],
-      "summary": "Carl XVI Gustaf is King of Sweden since 15 September 1973. Having reigned for 53 years, he is the longest-reigning monarch in Swedish history and the second longest-serving current head of state.",
+      "summary": "Carl XVI Gustaf is King of Sweden, reigning since 15 September 1973. He is the longest-reigning monarch in Swedish history and the second longest-serving current head of state.",
       "wikidataId": "Q45068"
     },
     {
@@ -536,6 +536,36 @@
       "wikidataId": "Q53713"
     },
     {
+      "aliases": [],
+      "countryCode": "SWE",
+      "fullName": "Pavel Šiško",
+      "id": "pavel-sisko",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": null,
+          "id": "pavel-sisko-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Governor-General of Finland",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q28653824"
+        }
+      ],
+      "summary": "",
+      "wikidataId": "Q28653824"
+    },
+    {
       "aliases": [
         "Kjell Stefan Löfven",
         "Stefan Löfvén"
@@ -747,7 +777,7 @@
           "url": "https://en.wikipedia.org/wiki/Ulf_Kristersson"
         }
       ],
-      "summary": "Ulf Hjalmar Kristersson (born 29 December 1963) is a Swedish politician who has served as Prime Minister of Sweden since October 2022, and since 17 September 2026 in a caretaker capacity, following the defeat of his governing bloc in the September 2026 general election. He has been the leader of the Moderate Party since 2017.",
+      "summary": "Ulf Hjalmar Kristersson (born 29 December 1963) is a Swedish politician who has served as Prime Minister of Sweden since October 2022. He has been the leader of the Moderate Party since 2017.",
       "wikidataId": "Q1780398"
     },
     {
@@ -2165,7 +2195,7 @@
           "url": "https://en.wikipedia.org/wiki/Andreas_Carlson"
         }
       ],
-      "summary": "Andreas Thomas Carlson (born 13 February 1987) is a Swedish politician who serves as Minister for Infrastructure and Minister for Housing in the cabinet of Prime Minister Ulf Kristersson since October 2022. A member of the Christian Democrats, he was a member of the Riksdag from 2010 to 2022 and parliamentary group leader in the Riksdag from 2015 to 2022.",
+      "summary": "Andreas Thomas Carlson (born 13 February 1987) is a Swedish politician who has served as Minister for Infrastructure and Minister for Housing in the cabinet of Prime Minister Ulf Kristersson since October 2022. A member of the Christian Democrats, he was a member of the Riksdag from 2010 to 2022 and parliamentary group leader in the Riksdag from 2015 to 2022.",
       "wikidataId": "Q5602835"
     },
     {
@@ -3503,7 +3533,10 @@
       "wikidataId": "Q447653"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Christian E. Günther",
+        "Christian Ernst Günther"
+      ],
       "countryCode": "SWE",
       "fullName": "Christian Günther",
       "id": "christian-gunther",
@@ -6595,7 +6628,7 @@
           "url": "https://en.wikipedia.org/wiki/Lena_Micko"
         }
       ],
-      "summary": "Lena Micko (born 18 June 1955, officially Eva-Lena Micko) is a Swedish Social Democratic politician from Umeå. She served the Löfven cabinet as Minister for Public Administration from 2019 to 2021.",
+      "summary": "Eva-Lena Micko (born 18 June 1955) is a Swedish politician. A member of the Social Democratic Party, she served the Löfven cabinet as Minister for Public Administration from 2019 to 2021.",
       "wikidataId": "Q4967237"
     },
     {
@@ -8203,7 +8236,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Peter_Eriksson_(politician)"
+          "url": "https://en.wikipedia.org/wiki/Peter_Eriksson_(Swedish_Green_Party_politician)"
         }
       ],
       "summary": "Lars-Johan Peter Eriksson (born 3 August 1958) is a Swedish politician who served as Minister for International Development Cooperation from January 2019 to December 2020. He previously served as Minister for Housing and Digital Development from 2016 to 2019 and was a member of Swedish Parliament (1994–1998 and 2002–2014) and European Parliament 2014–2016.",
@@ -9521,7 +9554,7 @@
           "url": "https://www.wikidata.org/wiki/Q121538855"
         }
       ],
-      "summary": "Politician, Ottoman Empire.",
+      "summary": "",
       "wikidataId": "Q121538855"
     },
     {
@@ -22666,7 +22699,7 @@
           "url": "https://en.wikipedia.org/wiki/Gunnar_Myrdal"
         }
       ],
-      "summary": "Karl Gunnar Myrdal was a Swedish economist and sociologist. In 1974, he received the Nobel Memorial Prize in Economic Sciences along with Friedrich Hayek for \"their pioneering work in the theory of money and economic fluctuations and for their penetrating analysis of the interdependence of economic, social and institutional phenomena.\" When his wife, Alva Myrdal, received the Nobel Peace Prize in 1982, they became the fourth ever married couple to have won Nobel Prizes, and the first and only to win independent of each other (versus a shared Nobel Prize by scientist spouses).",
+      "summary": "Karl Gunnar Myrdal was a Swedish economist and sociologist. In 1974, he received the Nobel Memorial Prize in Economic Sciences along with Friedrich Hayek for \"their pioneering work in the theory of money and economic fluctuations and for their penetrating analysis of the interdependence of economic, social and institutional phenomena.\" When his wife, Alva Myrdal, received the Nobel Peace Prize in 1982, they became the fourth married couple to have won Nobel Prizes, and the first and only to win independent of each other (versus a shared Nobel Prize by scientist spouses).",
       "wikidataId": "Q152452"
     },
     {
@@ -25364,7 +25397,7 @@
           "url": "https://www.wikidata.org/wiki/Q6338909"
         }
       ],
-      "summary": "School teacher in the swedish school system, Sweden.",
+      "summary": "",
       "wikidataId": "Q6338909"
     },
     {
@@ -28271,6 +28304,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "CHL",
           "endDate": "2018-08-13",
           "id": "mauricio-rojas-p3",
           "ministry": "Ministry of Culture and the Arts",
@@ -36516,7 +36550,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_made_and_received_by_Olav_V"
+          "url": "https://en.wikipedia.org/wiki/List_of_official_overseas_trips_made_by_Carl_XVI_Gustaf"
         }
       ],
       "startDate": "1974-10-08",
@@ -36872,8 +36906,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -37872,7 +37906,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://fr.wikipedia.org/wiki/Liste_des_visites_d'%C3%89tat_re%C3%A7ues_par_le_roi_Albert_II_de_Belgique"
+          "url": "https://en.wikipedia.org/wiki/List_of_official_overseas_trips_made_by_Carl_XVI_Gustaf"
         }
       ],
       "startDate": "2001-05-08",
@@ -38580,7 +38614,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://nl.wikipedia.org/wiki/Lijst_van_staatsbezoeken_van_Beatrix_der_Nederlanden"
+          "url": "https://en.wikipedia.org/wiki/List_of_official_overseas_trips_made_by_Carl_XVI_Gustaf"
         }
       ],
       "startDate": "2009-04-21",
@@ -55985,8 +56019,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -59072,6 +59106,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Pristina",
+        "coordinates": [
+          21.166666666,
+          42.666666666
+        ],
+        "countryCode": "XKX",
+        "region": "Europe"
+      },
+      "endDate": "2023-04-20",
+      "engagements": [],
+      "eventName": null,
+      "id": "tobias-billstrom--2023-04-19--XKX",
+      "officialId": "tobias-billstrom",
+      "purpose": "Visit to Kosovo",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_Tobias_Billstr%C3%B6m_as_Minister_for_Foreign_Affairs_of_Sweden"
+        }
+      ],
+      "startDate": "2023-04-19",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Chișinău",
         "coordinates": [
           28.835277777,
@@ -59561,8 +59622,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -60575,8 +60636,8 @@
       "destination": {
         "city": "Sharm El Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -64139,6 +64200,118 @@
       "startDate": "2026-09-09",
       "statusHint": null,
       "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2026-10-16",
+      "engagements": [],
+      "eventName": null,
+      "id": "ulf-kristersson--2026-10-15--BEL",
+      "officialId": "ulf-kristersson",
+      "purpose": "Kristersson attended the European Council.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ulf_Kristersson"
+        }
+      ],
+      "startDate": "2026-10-15",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Helsinki",
+        "coordinates": [
+          24.9375,
+          60.170833333
+        ],
+        "countryCode": "FIN",
+        "region": "Europe"
+      },
+      "endDate": "2026-10-27",
+      "engagements": [],
+      "eventName": null,
+      "id": "ulf-kristersson--2026-10-27--FIN",
+      "officialId": "ulf-kristersson",
+      "purpose": "Kristersson attended the Nordic Council session in Helsinki and met with Prime Ministers Petteri Orpo, Mette Fredriksen, Jonas Gahr Støre,…",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ulf_Kristersson"
+        }
+      ],
+      "startDate": "2026-10-27",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Copenhagen",
+        "coordinates": [
+          12.568888888,
+          55.676111111
+        ],
+        "countryCode": "DNK",
+        "region": "Europe"
+      },
+      "endDate": "2026-11-10",
+      "engagements": [
+        "The discussions focused on military assistance to Ukraine, European security, and Ukraine's urgent need for air defence and protection of its energy infrastructure."
+      ],
+      "eventName": null,
+      "id": "ulf-kristersson--2026-11-10--DNK",
+      "officialId": "ulf-kristersson",
+      "purpose": "Kristersson travelled to Copenhagen to attend a meeting with the Nordic heads of state and government and Ukrainian President Volodymyr Zel…",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ulf_Kristersson"
+        }
+      ],
+      "startDate": "2026-11-10",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Dublin",
+        "coordinates": [
+          -6.260277777,
+          53.349722222
+        ],
+        "countryCode": "IRL",
+        "region": "Europe"
+      },
+      "endDate": "2026-11-13",
+      "engagements": [
+        "The European Council discussions focused on artificial intelligence, particularly its impact on European competitiveness and society."
+      ],
+      "eventName": null,
+      "id": "ulf-kristersson--2026-11-12--IRL",
+      "officialId": "ulf-kristersson",
+      "purpose": "Kristersson travelled to Dublin to attend the 9th European Political Community Summit and an informal meeting of the European Council.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Ulf_Kristersson"
+        }
+      ],
+      "startDate": "2026-11-12",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "year",

@@ -717,7 +717,13 @@
       "wikidataId": "Q152777"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Luang Pradit",
+        "Luang Praditmanutham",
+        "Luang Praditmanutham (Pridi Banomyong)",
+        "Luang Praditmanutham (Pridi Phanomyong)",
+        "Pridi Phanomyong"
+      ],
       "countryCode": "THA",
       "fullName": "Pridi Banomyong",
       "id": "pridi-banomyong",
@@ -911,11 +917,11 @@
       "sources": [
         {
           "label": "Kremlin (CC BY 4.0)",
-          "url": "http://en.kremlin.ru/events/president/news/35446"
+          "url": "http://en.kremlin.ru/events/president/news/35752"
         },
         {
           "label": "Kremlin (CC BY 4.0)",
-          "url": "http://en.kremlin.ru/events/president/news/35752"
+          "url": "http://en.kremlin.ru/events/president/news/35446"
         }
       ],
       "summary": "",
@@ -1834,7 +1840,7 @@
           "url": "https://en.wikipedia.org/wiki/Niwatthamrong_Boonsongpaisan"
         }
       ],
-      "summary": "Niwatthamrong Boonsongpaisan is a Thai businessman and politician who served as the acting Prime Minister of Thailand following Yingluck Shinawatra's removal from office by the Constitutional Court of Thailand on 7 May 2014 until his deposition in a coup d'état three weeks after taking office. Before becoming acting premier, he was Deputy Prime Minister and Minister of Commerce, and before that managed the country's rice pledging scheme.",
+      "summary": "Niwatthamrong Boonsongpaisan is a Thai businessman and politician who served as the acting Prime Minister of Thailand following Yingluck Shinawatra's removal from office by the Constitutional Court of Thailand on 7 May 2014 until his deposition in a coup d'état 15 days after taking office. Before becoming acting premier, he was Deputy Prime Minister and Minister of Commerce, and before that managed the country's rice pledging scheme.",
       "wikidataId": "Q16140300"
     },
     {
@@ -2261,7 +2267,7 @@
           "url": "https://en.wikipedia.org/wiki/Pote_Sarasin"
         }
       ],
-      "summary": "Pote Sarasin (25 March 1905 – 28 September 2000) served as the Prime Minister of Thailand from September 1957 to December 1957. He belonged to the influential Sarasin family, and also served as foreign minister from 1949 to 1950, as well as ambassador to the United States.",
+      "summary": "Pote Sarasin (25 March 1905 – 28 September 2000) was Prime Minister of Thailand from September 1957 to December 1957. He belonged to the influential Sarasin family, and also served as foreign minister from 1949 to 1950, as well as ambassador to the United States.",
       "wikidataId": "Q982335"
     },
     {
@@ -4321,7 +4327,7 @@
           "url": "https://en.wikipedia.org/wiki/Akanat_Promphan"
         }
       ],
-      "summary": "Akanat Promphan is a Thai politician and Democrat MP who served as Private Secretary to his stepfater Deputy Prime Minister Suthep Thaugsuban in the government of Abhisit Vejjajiva and as a spokesman for the People's Democratic Reform Committee protest movement.",
+      "summary": "Akanat Promphan is a Thai politician and Democrat MP who served as Private Secretary to his stepfather Deputy Prime Minister Suthep Thaugsuban in the government of Abhisit Vejjajiva and as a spokesman for the People's Democratic Reform Committee protest movement.",
       "wikidataId": "Q13025997"
     },
     {
@@ -4972,35 +4978,6 @@
     {
       "aliases": [],
       "countryCode": "THA",
-      "fullName": "Banjob Bunnag",
-      "id": "banjob-bunnag",
-      "party": null,
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "1992-09-22",
-          "id": "banjob-bunnag-p1",
-          "ministry": "Ministry of Defence of Thailand",
-          "portfolio": "defence",
-          "startDate": "1992-06-10",
-          "title": "Minister of Defence of Thailand"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q13016212"
-        }
-      ],
-      "summary": "",
-      "wikidataId": "Q13016212"
-    },
-    {
-      "aliases": [],
-      "countryCode": "THA",
       "fullName": "Banyat Thephahastin Na Ayutthaya",
       "id": "banyat-thephahastin-na-ayutthaya",
       "party": null,
@@ -5066,6 +5043,39 @@
       ],
       "summary": "Thai guitarist.",
       "wikidataId": "Q13016420"
+    },
+    {
+      "aliases": [],
+      "countryCode": "THA",
+      "fullName": "Bunjop Bunnag",
+      "id": "banjob-bunnag",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1992-09-22",
+          "id": "banjob-bunnag-p1",
+          "ministry": "Ministry of Defence of Thailand",
+          "portfolio": "defence",
+          "startDate": "1992-06-10",
+          "title": "Minister of Defence of Thailand"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q13016212"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bunjop_Bunnag"
+        }
+      ],
+      "summary": "Bunjop Bunnag was a Thai politician.",
+      "wikidataId": "Q13016212"
     },
     {
       "aliases": [],
@@ -5738,7 +5748,7 @@
       "fullName": "Chitchai Wannasathit",
       "id": "chitchai-wannasathit",
       "party": "Thai Rak Thai Party",
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E0%B8%8A%E0%B8%B4%E0%B8%94%E0%B8%8A%E0%B8%B1%E0%B8%A2_%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%93%E0%B8%AA%E0%B8%96%E0%B8%B4%E0%B8%95%E0%B8%A2%E0%B9%8C_%E0%B9%83%E0%B8%99%E0%B8%9B%E0%B8%B5_2568.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -5927,7 +5937,7 @@
         "Direk Chaiyanam"
       ],
       "countryCode": "THA",
-      "fullName": "Direk Jayanama",
+      "fullName": "Direck Jayanama",
       "id": "direk-jayanama",
       "party": "Khana Ratsadon",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Direk_Jayanama_(1).jpg?width=160",
@@ -5973,7 +5983,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Direk_Jayanama"
+          "url": "https://en.wikipedia.org/wiki/Direck_Jayanama"
         }
       ],
       "summary": "Direck Jayanama was a Thai diplomat and politician. He was one of the civilian Promoters of the Siamese Revolution of 1932 that changed the country's form of government from absolute to constitutional monarchy.",
@@ -6444,7 +6454,7 @@
       "fullName": "Jatuporn Burutpat",
       "id": "jatuporn-burutpat",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jatuporn_Buruspat.jpg?width=160",
+      "photoUrl": null,
       "positions": [
         {
           "categories": [
@@ -6462,13 +6472,9 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q135108217"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Jatuporn_Buruspat"
         }
       ],
-      "summary": "Jatuporn Buruspat is a Thai civil servant and government minister, he has served as Minister of Commerce. A career government official, he previously served as Permanent Secretary of the Ministry of Natural Resources and Environment from 2019 to 2025.",
+      "summary": "Thai government official and cabinet minister (born 1964).",
       "wikidataId": "Q135108217"
     },
     {
@@ -7777,7 +7783,7 @@
           "url": "https://en.wikipedia.org/wiki/Maris_Sangiampongsa"
         }
       ],
-      "summary": "Maris Sangiampongsa (Thai: มาริษ เสงี่ยมพงษ์, RTGS: Marit Sa-ngiamphong) is a Thai career diplomat who has served as Minister of Foreign Affairs from 30 April 2024 under Srettha Thavisin's cabinet and under Paetongtarn Shinawatra's cabinet from 1 May 2024 to 19 September 2025.",
+      "summary": "Maris Sangiampongsa (Thai: มาริษ เสงี่ยมพงษ์, RTGS: Marit Sa-ngiamphong) is a Thai career diplomat who has served as Minister of Foreign Affairs from 30 April 2024 under Srettha Thavisin's cabinet and under Paetongtarn Shinawatra's cabinet from 3 September 2024 to 19 September 2025.",
       "wikidataId": "Q125726173"
     },
     {
@@ -9756,7 +9762,7 @@
           "url": "https://en.wikipedia.org/wiki/Poonpirom_Liptapanlop"
         }
       ],
-      "summary": "Poonpirom Liptapanlop, also known as Madam Ting, is a Thailand politician who serves as minister of Energy in 2008. She is the wife of former Thailand's deputy prime minister Suwat Liptapanlop, who was banned from politics for five years after the Thai Rak Thai Party was dissolved by military coup and found guilty of election fraud in 2007.",
+      "summary": "Poonpirom Liptapanlop, also known as Madam Ting, is a Thailand politician who serves as minister of Energy in 2008. She is married to Thailand's former deputy prime minister Suwat Liptapanlop, who was banned from politics for five years after the Thai Rak Thai Party was dissolved by military coup and found guilty of election fraud in 2007.",
       "wikidataId": "Q13018323"
     },
     {
@@ -9998,7 +10004,7 @@
           "url": "https://www.wikidata.org/wiki/Q61117914"
         }
       ],
-      "summary": "Politician, Thailand.",
+      "summary": "Thai politician.",
       "wikidataId": "Q61117914"
     },
     {
@@ -11109,7 +11115,7 @@
           "url": "https://en.wikipedia.org/wiki/Sabida_Thaised"
         }
       ],
-      "summary": "Sabida Thaised is a Thai politician currently serving as the deputy minister of interior since 2024. Sabida is the third member of her family to serve in three successive cabinets, following her father Chada Thaised, who served as Deputy Minister of Interior from 2023 to 2024, and her aunt Mananya Thaiseth, who served as Deputy Minister of Agriculture from 2019 to 2023.",
+      "summary": "Sabida Thaised is a Thai politician who has served as the minister of culture since September 2025. From 2024 to 2025, she previously served as the deputy minister of interior.",
       "wikidataId": "Q130240862"
     },
     {
@@ -11190,7 +11196,7 @@
           "url": "https://www.wikidata.org/wiki/Q61117909"
         }
       ],
-      "summary": "Physician, Thailand.",
+      "summary": "Thai physician.",
       "wikidataId": "Q61117909"
     },
     {
@@ -15922,9 +15928,13 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q126423527"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Naree_Tantasathien"
         }
       ],
-      "summary": "Attorney General of Thailand.",
+      "summary": "Naree Tantasathien is a Thai prosecutor. She served as the first woman attorney general of Thailand between 2022 and 2023.",
       "wikidataId": "Q126423527"
     },
     {
@@ -17937,7 +17947,7 @@
           "url": "https://www.wikidata.org/wiki/Q141341811"
         }
       ],
-      "summary": "",
+      "summary": "Thai politician.",
       "wikidataId": "Q141341811"
     },
     {
@@ -20445,7 +20455,7 @@
       "fullName": "Nipon Bunyamanee",
       "id": "nipon-bunyamanee",
       "party": "Democrat Party",
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Niphon_Bunyamanee_2012.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -21102,6 +21112,35 @@
       ],
       "summary": "",
       "wikidataId": "Q13016570"
+    },
+    {
+      "aliases": [],
+      "countryCode": "THA",
+      "fullName": "Prakob Prayoonphokharat",
+      "id": "q61117947",
+      "party": "Matubhum Party",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "junior_minister"
+          ],
+          "endDate": "1976-01-12",
+          "id": "q61117947-p1",
+          "ministry": null,
+          "portfolio": "home_affairs",
+          "startDate": "1975-03-17",
+          "title": "Deputy Minister of Interior of Thailand"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q61117947"
+        }
+      ],
+      "summary": "Thai politician.",
+      "wikidataId": "Q61117947"
     },
     {
       "aliases": [],
@@ -22523,6 +22562,35 @@
       ],
       "summary": "Former Deputy Minister of Agriculture and Cooperatives.",
       "wikidataId": "Q13021232"
+    },
+    {
+      "aliases": [],
+      "countryCode": "THA",
+      "fullName": "Wong Phonnikon",
+      "id": "q16141196",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E0%B8%A7%E0%B8%87%E0%B8%A8%E0%B9%8C_%E0%B8%9E%E0%B8%A5%E0%B8%99%E0%B8%B4%E0%B8%81%E0%B8%A3.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "junior_minister"
+          ],
+          "endDate": "1980-02-29",
+          "id": "q16141196-p1",
+          "ministry": null,
+          "portfolio": "agriculture",
+          "startDate": "1979-05-24",
+          "title": "Deputy Minister of Agriculture and Cooperatives of Thailand"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q16141196"
+        }
+      ],
+      "summary": "Thai politician.",
+      "wikidataId": "Q16141196"
     },
     {
       "aliases": [],
@@ -23996,35 +24064,6 @@
     {
       "aliases": [],
       "countryCode": "THA",
-      "fullName": "ประกอบ ประยูรโภคราช",
-      "id": "q61117947",
-      "party": "Matubhum Party",
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "junior_minister"
-          ],
-          "endDate": "1976-01-12",
-          "id": "q61117947-p1",
-          "ministry": null,
-          "portfolio": "home_affairs",
-          "startDate": "1975-03-17",
-          "title": "Deputy Minister of Interior of Thailand"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q61117947"
-        }
-      ],
-      "summary": "",
-      "wikidataId": "Q61117947"
-    },
-    {
-      "aliases": [],
-      "countryCode": "THA",
       "fullName": "ประกายพฤกษ์ ศรุตานนท์",
       "id": "q25539202",
       "party": null,
@@ -24620,35 +24659,6 @@
     {
       "aliases": [],
       "countryCode": "THA",
-      "fullName": "วงศ์ พลนิกร",
-      "id": "q16141196",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E0%B8%A7%E0%B8%87%E0%B8%A8%E0%B9%8C_%E0%B8%9E%E0%B8%A5%E0%B8%99%E0%B8%B4%E0%B8%81%E0%B8%A3.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "junior_minister"
-          ],
-          "endDate": "1980-02-29",
-          "id": "q16141196-p1",
-          "ministry": null,
-          "portfolio": "agriculture",
-          "startDate": "1979-05-24",
-          "title": "Deputy Minister of Agriculture and Cooperatives of Thailand"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q16141196"
-        }
-      ],
-      "summary": "Thai politician.",
-      "wikidataId": "Q16141196"
-    },
-    {
-      "aliases": [],
-      "countryCode": "THA",
       "fullName": "วัชรินทร์ เกตะวันดี",
       "id": "q16138744",
       "party": "Democrat Party",
@@ -25028,7 +25038,7 @@
           "url": "https://www.wikidata.org/wiki/Q16141700"
         }
       ],
-      "summary": "",
+      "summary": "Thai lawyer.",
       "wikidataId": "Q16141700"
     },
     {
@@ -30094,7 +30104,7 @@
           "url": "https://en.wikipedia.org/wiki/Chuan_Leekpai"
         }
       ],
-      "summary": "Chuan Leekpai MPCh MVM ThChW is a Thai politician who was Prime Minister of Thailand from 1992 to 1995, and from 1997 to 2001. He was President of the National Assembly of Thailand and speaker of the Thai House of Representatives from 2019 to 2023; he also held the latter role from 1986 to 1988.",
+      "summary": "Chuan Leekpai MPCh MVM ThChW Thai: ชวน หลีกภัย, RTGS: Chuan Likphai, pronounced [tɕʰūan lìːk.pʰāj]; born 28 July 1938) is a Thai politician who was Prime Minister of Thailand from 1992 to 1995, and from 1997 to 2001. He was President of the National Assembly of Thailand and speaker of the Thai House of Representatives from 2019 to 2023; he also held the latter role from 1986 to 1988.",
       "wikidataId": "Q464301"
     },
     {
@@ -31205,9 +31215,11 @@
       "wikidataId": "Q13020386"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Mallika Chiraphanwanich"
+      ],
       "countryCode": "THA",
-      "fullName": "Mallika Chiraphanwanich",
+      "fullName": "Mallika Jirapunvanit",
       "id": "mallika-chiraphanwanich",
       "party": "Bhumjaithai Party",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mallika_Jirapunvanit_2026.jpg?width=160",
@@ -31283,9 +31295,13 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q97227306"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mallika_Jirapunvanit"
         }
       ],
-      "summary": "Thai Deputy Speaker of the House of Representatives.",
+      "summary": "Mallika Jirapunvanit nicknamed Ple (Thai: เปิ้ล) is a Thai politician. She served as the Deputy speaker of the House of Representatives in the 2026 Thai House of Representatives for the Bhumjaithai Party.",
       "wikidataId": "Q97227306"
     },
     {
@@ -32293,7 +32309,8 @@
     {
       "aliases": [
         "Phot Phahonyothin",
-        "Phraya Phahon"
+        "Phraya Phahon",
+        "Phraya Phahonphonphayuhasena (Phot Phahonyothin)"
       ],
       "countryCode": "THA",
       "fullName": "Phraya Phahonphonphayuhasena",
@@ -37013,10 +37030,10 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Thamanat_Prompow"
+          "url": "https://en.wikipedia.org/wiki/Thammanat_Prompao"
         }
       ],
-      "summary": "Thamanat Prompow, is a Thai politician who currently serves as the Deputy Prime Minister of Thailand. He served as the Minister for Agriculture and Cooperatives of Thailand from 1 September 2023 to 3 September 2024.",
+      "summary": "Thammanat Prompao, is a Thai politician who previously served as the Deputy Prime Minister of Thailand as part of the First Anutin cabinet (2025-26) and as Minister for Agriculture and Cooperatives from 1 September 2023 to 3 September 2024. He formerly served as the Deputy Minister of the Agriculture and Cooperatives Ministry of Thailand under Second Prayut cabinet until 2021.",
       "wikidataId": "Q67421101"
     },
     {
@@ -43506,7 +43523,7 @@
           "url": "https://www.wikidata.org/wiki/Q6576552"
         }
       ],
-      "summary": "Judge, Thailand.",
+      "summary": "",
       "wikidataId": "Q6576552"
     }
   ],
@@ -44812,28 +44829,27 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Manila",
+        "city": "Lapu-Lapu City",
         "coordinates": [
-          120.977222222,
-          14.595833333
+          123.9488,
+          10.3127
         ],
         "countryCode": "PHL",
-        "precision": "country",
         "region": "Asia"
       },
-      "endDate": "2026-05-09",
+      "endDate": "2026-05-08",
       "engagements": [],
-      "eventName": null,
-      "id": "anutin-charnvirakul--2026-05-07--PHL",
+      "eventName": "2026 ASEAN Summits",
+      "id": "anutin-charnvirakul--2026-05-06--PHL",
       "officialId": "anutin-charnvirakul",
-      "purpose": "Attended the 48th ASEAN Summit and related meetings in Lapu-Lapu City",
+      "purpose": "Attended the 2026 ASEAN Summits",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_the_Philippines"
+          "url": "https://en.wikipedia.org/wiki/2026_ASEAN_Summits"
         }
       ],
-      "startDate": "2026-05-07",
+      "startDate": "2026-05-06",
       "statusHint": null,
       "type": "summit"
     },
@@ -44916,7 +44932,7 @@
         }
       ],
       "startDate": "2026-11-18",
-      "statusHint": "planned",
+      "statusHint": null,
       "type": "summit"
     },
     {
@@ -45899,7 +45915,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_official_overseas_trips_made_by_Bhumibol_Adulyadej"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Hirohito"
         }
       ],
       "startDate": "1963-05-27",
@@ -50223,7 +50239,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_the_Philippines"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Prayut_Chan-o-cha"
         },
         {
           "label": "COLT dataset",
@@ -50575,7 +50591,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_India"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Prayut_Chan-o-cha"
         },
         {
           "label": "COLT dataset",
@@ -50811,7 +50827,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_the_Philippines"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Prayut_Chan-o-cha"
         },
         {
           "label": "COLT dataset",
@@ -51018,7 +51034,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_the_Philippines"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Prayut_Chan-o-cha"
         },
         {
           "label": "COLT dataset",
@@ -52065,8 +52081,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -53554,8 +53570,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"

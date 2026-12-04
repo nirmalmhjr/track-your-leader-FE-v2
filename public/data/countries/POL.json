@@ -211,7 +211,7 @@
       "fullName": "Karol Nawrocki",
       "id": "karol-nawrocki",
       "party": "independent politician",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Karol_Nawrocki_(2025)_(cropped).jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Karol_Nawrocki_i_Roberta_Metsola_(2026)_(cropped2).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -235,7 +235,7 @@
           "url": "https://en.wikipedia.org/wiki/Karol_Nawrocki"
         }
       ],
-      "summary": "Karol Tadeusz Nawrocki (born 3 March 1983) is a Polish historian and politician who has served as the 7th president of Poland since 2025. He served as the director of the Institute of National Remembrance (IPN) from 2021 to 2025, and was the director of the Museum of the Second World War in Gdańsk from 2017 to 2021.",
+      "summary": "Karol Tadeusz Nawrocki (born 3 March 1983) is a Polish historian and politician who has served as the president of Poland since 2025. He served as the director of the Institute of National Remembrance (IPN) from 2021 to 2025, and was the director of the Museum of the Second World War in Gdańsk from 2017 to 2021.",
       "wikidataId": "Q17704749"
     },
     {
@@ -258,6 +258,50 @@
           "portfolio": null,
           "startDate": "1986-04-08",
           "title": "President of the Republic of Poland"
+        },
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "1986-04-08",
+          "id": "kazimierz-sabbat-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1984-01-17",
+          "title": "Prime Minister of Poland"
+        },
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "1983-12-17",
+          "id": "kazimierz-sabbat-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1979-06-20",
+          "title": "Prime Minister of Poland"
+        },
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "1979-04-09",
+          "id": "kazimierz-sabbat-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1978-07-12",
+          "title": "Prime Minister of Poland"
+        },
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "1978-06-12",
+          "id": "kazimierz-sabbat-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1976-08-05",
+          "title": "Prime Minister of Poland"
         }
       ],
       "sources": [
@@ -349,7 +393,7 @@
           "url": "https://en.wikipedia.org/wiki/Lech_Kaczy%C5%84ski"
         }
       ],
-      "summary": "Lech Aleksander Kaczyński (18 June 1949 – 10 April 2010) was a Polish politician who served as the 4th president of Poland from 2005 to 2010, when he died in the Smolensk air disaster. Earlier, he served as the city mayor of Warsaw from 2002 to 2005.",
+      "summary": "Lech Aleksander Kaczyński was a Polish politician who served as the 4th president of Poland from 2005 to 2010, when he died in the Smolensk air disaster. Earlier, he served as the city mayor of Warsaw from 2002 to 2005.",
       "wikidataId": "Q2757"
     },
     {
@@ -489,7 +533,7 @@
           "url": "https://en.wikipedia.org/wiki/W%C5%82adys%C5%82aw_Gomu%C5%82ka"
         }
       ],
-      "summary": "Władysław Gomułka was a Polish communist politician. He was the de facto leader of post-war Poland from 1956 to 1970.",
+      "summary": "Władysław Gomułka was a Polish communist politician. He was the de facto leader of the Polish People's Republic from 1956 to 1970.",
       "wikidataId": "Q159603"
     },
     {
@@ -602,8 +646,41 @@
           "url": "https://en.wikipedia.org/wiki/Wojciech_Jaruzelski"
         }
       ],
-      "summary": "Wojciech Witold Jaruzelski (6 July 1923 – 25 May 2014) was a Polish military general, politician and de facto leader of the Polish People's Republic from 1981 until 1990, serving as a military dictator from 13 December 1981 until 22 July 1983. He was the First Secretary of the Polish United Workers' Party between 1981 and 1989, making him the last leader of the Polish People's Republic.",
+      "summary": "Wojciech Witold Jaruzelski (6 July 1923 – 25 May 2014) was a Polish military general, politician and de facto leader of the Polish People's Republic from 1981 until 1989, serving as a military dictator from 13 December 1981 until 22 July 1983. He was the First Secretary of the Polish United Workers' Party between 1981 and 1989, making him the last leader of the Polish People's Republic.",
       "wikidataId": "Q55834"
+    },
+    {
+      "aliases": [],
+      "countryCode": "POL",
+      "fullName": "Aleksander Zawisza",
+      "id": "aleksander-zawisza",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Zawisza_Aleksander.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "1970-06-09",
+          "id": "aleksander-zawisza-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1965-06-25",
+          "title": "Prime Minister of Poland"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q357571"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Aleksander_Zawisza"
+        }
+      ],
+      "summary": "Aleksander Zawisza (12 December 1896 – 28 March 1977) was the prime minister of the Polish Government in Exile from 25 June 1965 to 16 July 1970. Previously the minister of foreign affairs, in 1959 he played a part in moving the wartime archives of the Ministry of Information and Documentation from the UK to the Hoover Institution at Stanford University.",
+      "wikidataId": "Q357571"
     },
     {
       "aliases": [
@@ -698,6 +775,41 @@
       ],
       "summary": "Bolesław Bierut was a Polish communist activist and politician who was the leader of communist-ruled Poland from 1948 until 1956. He was President of the State National Council from 1944 to 1947, President of Poland from 1947 to 1952, General Secretary of the Central Committee of the Polish United Workers' Party from 1948 to 1956, and Prime Minister of Poland from 1952 to 1954.",
       "wikidataId": "Q55832"
+    },
+    {
+      "aliases": [
+        "Czesław Jan Kiszczak"
+      ],
+      "countryCode": "POL",
+      "fullName": "Czesław Kiszczak",
+      "id": "czes-aw-kiszczak",
+      "party": "Polish United Workers' Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Czes%C5%82aw_Kiszczak.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "1989-08-24",
+          "id": "czes-aw-kiszczak-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1989-08-02",
+          "title": "Prime Minister of Poland"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q455656"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Czes%C5%82aw_Kiszczak"
+        }
+      ],
+      "summary": "Czesław Jan Kiszczak (19 October 1925 – 5 November 2015) was a Polish general, communist-era interior minister (1981–1990) and prime minister (1989). In 1981 he played a key role in imposing martial law and suppression of the Solidarity movement in Poland.",
+      "wikidataId": "Q455656"
     },
     {
       "aliases": [
@@ -846,6 +958,39 @@
       ],
       "summary": "Edward Mikołaj Babiuch was a Polish Communist political figure. He was one of four deputy chairmen of the Polish Council of State 1976–1980.",
       "wikidataId": "Q323292"
+    },
+    {
+      "aliases": [],
+      "countryCode": "POL",
+      "fullName": "Hugon Hanke",
+      "id": "hugon-hanke",
+      "party": "Labor Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Grob_Hugona_Hanke.JPG?width=160",
+      "positions": [
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "1955-09-10",
+          "id": "hugon-hanke-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1955-08-08",
+          "title": "Prime Minister of Poland"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1375538"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hugon_Hanke"
+        }
+      ],
+      "summary": "Hugon Hanke (26 March 1904 – 19 December 1964) was a Polish politician, best known for being 38th Prime Minister of Poland and 8th Prime Minister of the Republic of Poland in Exile (in 1955) and for his unexpected return to the Communist-ruled country while serving as PM. He was involved in politics during the Second Polish Republic before World War II. He was an active member of the Christian Workers Union (Chrześcijańskie Związki Zawodowe) and of the Labour Party (Stronnictwo Pracy) in Silesia. During the war he served as a soldier in the Polish army in the West.",
+      "wikidataId": "Q1375538"
     },
     {
       "aliases": [
@@ -1183,6 +1328,39 @@
     {
       "aliases": [],
       "countryCode": "POL",
+      "fullName": "Roman Odzierzyński",
+      "id": "roman-odzierzynski",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Roman_Odzierzy%C5%84ski.JPG?width=160",
+      "positions": [
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "1953-12-08",
+          "id": "roman-odzierzynski-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1950-09-25",
+          "title": "Prime Minister of Poland"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q888367"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Roman_Odzierzy%C5%84ski"
+        }
+      ],
+      "summary": "Roman Władysław Odzierzyński (28 February 1892, Lwów – 9 July 1975, London) was a Polish politician. He was the 35th Prime Minister of Poland and 5th prime minister in the Polish Government in Exile from 1950 until 1953.",
+      "wikidataId": "Q888367"
+    },
+    {
+      "aliases": [],
+      "countryCode": "POL",
       "fullName": "Stanisław Mackiewicz",
       "id": "stanis-aw-mackiewicz",
       "party": "Nonpartisan Bloc for Cooperation with the Government",
@@ -1250,6 +1428,107 @@
       ],
       "summary": "Generał Tadeusz Komorowski (1 June 1895 – 24 August 1966), better known by the name Bór-Komorowski (after one of his wartime code names: Bór – \"The Forest\") was a Polish military leader. He was appointed commander-in-chief a day before the capitulation of the Warsaw Uprising and following World War II, 32nd Prime Minister of Poland, 3rd Polish government-in-exile in London.",
       "wikidataId": "Q170356"
+    },
+    {
+      "aliases": [],
+      "countryCode": "POL",
+      "fullName": "Tadeusz Tomaszewski",
+      "id": "tadeusz-tomaszewski",
+      "party": "Polish Socialist Party (in exile)",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tadeusz_Tomaszewski%2C_cz%C5%82onek_Trybuna%C5%82u_Stanu.JPG?width=160",
+      "positions": [
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "1950-08-10",
+          "id": "tadeusz-tomaszewski-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1949-04-07",
+          "title": "Prime Minister of Poland"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q577291"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tadeusz_Tomaszewski_(prime_minister)"
+        }
+      ],
+      "summary": "Tadeusz Tomaszewski (26 November 1881 in Sacin – 10 August 1950 in London) was 33rd Prime Minister of Poland and 3rd Prime Minister of the Polish Government in Exile (1949-1950). He died in London.",
+      "wikidataId": "Q577291"
+    },
+    {
+      "aliases": [
+        "Tomasz Stefan Arciszewski"
+      ],
+      "countryCode": "POL",
+      "fullName": "Tomasz Arciszewski",
+      "id": "tomasz-arciszewski",
+      "party": "Polish Socialist Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tomasz_Arciszewski%2C_foto_z_1906_r..jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "1947-07-02",
+          "id": "tomasz-arciszewski-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1944-11-29",
+          "title": "Prime Minister of Poland"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q888350"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tomasz_Arciszewski"
+        }
+      ],
+      "summary": "Tomasz Stefan Arciszewski was a Polish socialist politician, a member of the Polish Socialist Party and the 31st Prime Minister of Poland, 3rd Prime Minister of the Polish government-in-exile in London from 1944 to 1947 during which the government lost the recognition of the Western powers.",
+      "wikidataId": "Q888350"
+    },
+    {
+      "aliases": [],
+      "countryCode": "POL",
+      "fullName": "Zygmunt Muchniewski",
+      "id": "zygmunt-muchniewski",
+      "party": "Labor Party",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "1972-07-14",
+          "id": "zygmunt-muchniewski-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1970-07-16",
+          "title": "Prime Minister of Poland"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q245374"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Zygmunt_Muchniewski"
+        }
+      ],
+      "summary": "Zygmunt Muchniewski (30 July 1896 – 5 January 1979) was a Polish politician who headed the Christian Democratic Party and was the prime minister of the Polish Government in Exile from 16 July 1970 to 14 July 1972. He was awarded the Grand Ribbon in 1972.",
+      "wikidataId": "Q245374"
     },
     {
       "aliases": [
@@ -1326,7 +1605,7 @@
           "id": "krzysztof-gawkowski-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
+          "startDate": "2023-12-13",
           "title": "Deputy Prime Minister and Minister of Digital Affairs"
         },
         {
@@ -4706,7 +4985,7 @@
           "url": "https://www.wikidata.org/wiki/Q7944395"
         }
       ],
-      "summary": "Journalist, Polish People's Republic.",
+      "summary": "",
       "wikidataId": "Q7944395"
     },
     {
@@ -5350,7 +5629,7 @@
           "url": "https://www.wikidata.org/wiki/Q11730002"
         }
       ],
-      "summary": "Politician, Poland.",
+      "summary": "",
       "wikidataId": "Q11730002"
     },
     {
@@ -5550,7 +5829,7 @@
           "url": "https://en.wikipedia.org/wiki/Karol_Kuryluk"
         }
       ],
-      "summary": "Karol Kuryluk (27 October 1910 – 9 December 1967) was a Polish journalist, editor, activist, politician and diplomat. In 2002, he was honored by Yad Vashem for saving Jews in the Holocaust.",
+      "summary": "Karol Kuryluk (27 October 1910 – 9 December 1967) was a Polish journalist, editor, activist, politician and diplomat. In 2002, he was recognized by Yad Vashem for saving Jews in the Holocaust.",
       "wikidataId": "Q6373049"
     },
     {
@@ -6320,7 +6599,7 @@
       "fullName": "Maciej Berek",
       "id": "maciej-berek",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/MaciejBerek2.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Maciej_Berek_(2026).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -6511,7 +6790,7 @@
           "id": "marcin-kierwinski-p1",
           "ministry": "Ministry of the Interior and Administration",
           "portfolio": "home_affairs",
-          "startDate": null,
+          "startDate": "2025-07-24",
           "title": "Minister of the Interior and Administration"
         },
         {
@@ -6666,6 +6945,65 @@
       "wikidataId": "Q245792"
     },
     {
+      "aliases": [
+        "Marek Kuchcinski",
+        "Marek Tadeusz Kuchciński"
+      ],
+      "countryCode": "POL",
+      "fullName": "Marek Kuchciński",
+      "id": "marek-kuchcinski",
+      "party": "Law and Justice",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Marek_Kuchci%C5%84ski_(2017).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2023-11-27",
+          "id": "marek-kuchcinski-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-10-13",
+          "title": "Chief of the Chancellery of the Prime Minister of Poland"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2023-11-27",
+          "id": "marek-kuchcinski-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-10-12",
+          "title": "Polish minister without portfolio"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "marek-kuchcinski-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2001-10-19",
+          "title": "Member of the Sejm",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q932772"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Marek_Kuchci%C5%84ski"
+        }
+      ],
+      "summary": "Marek Tadeusz Kuchciński (born 9 August 1955) is a Polish politician and member of the Sejm, first elected in 2001. Prior to 2015, he served as one of the Deputy Marshals of the Sejm, nominated by the Law and Justice (PiS) parliamentary club, and also held the position of head of the party's parliamentary caucus.",
+      "wikidataId": "Q932772"
+    },
+    {
       "aliases": [],
       "countryCode": "POL",
       "fullName": "Marek Rostworowski",
@@ -6720,7 +7058,7 @@
           "url": "https://www.wikidata.org/wiki/Q11768442"
         }
       ],
-      "summary": "Judge, Poland.",
+      "summary": "",
       "wikidataId": "Q11768442"
     },
     {
@@ -7060,7 +7398,7 @@
           "url": "https://en.wikipedia.org/wiki/Mateusz_Szczurek"
         }
       ],
-      "summary": "Mateusz Szczurek (born 11 August 1975 in Warsaw, Poland) is a Polish economist and politician. He was the Polish Minister of Finance in the governments of successive prime ministers Donald Tusk and Ewa Kopacz from 2013 to 2015.",
+      "summary": "Mateusz Szczurek (born 11 August 1975) is a Polish economist and politician. He was the Polish Minister of Finance in the governments of successive prime ministers Donald Tusk and Ewa Kopacz from 2013 to 2015.",
       "wikidataId": "Q15214281"
     },
     {
@@ -7177,7 +7515,7 @@
           "url": "https://www.wikidata.org/wiki/Q11778935"
         }
       ],
-      "summary": "Politician, Poland.",
+      "summary": "",
       "wikidataId": "Q11778935"
     },
     {
@@ -7383,7 +7721,7 @@
           "url": "https://www.wikidata.org/wiki/Q11781796"
         }
       ],
-      "summary": "Economist, Poland.",
+      "summary": "",
       "wikidataId": "Q11781796"
     },
     {
@@ -7822,7 +8160,7 @@
           "url": "https://en.wikipedia.org/wiki/Rados%C5%82aw_Sikorski"
         }
       ],
-      "summary": "Radosław Tomasz \"Radek\" Sikorski (born 23 February 1963) is a Polish politician, journalist and statesman who is the longest-serving Polish Minister of Foreign Affairs since 2023, previously holding the office between 2007 and 2014, since 2025 also serving as Deputy Prime Minister. He was a Member of the European Parliament between 2019 and 2023.",
+      "summary": "Radosław Tomasz \"Radek\" Sikorski (born 23 February 1963) is a Polish politician, journalist and statesman who has been Polish Minister of Foreign Affairs since 2023, previously holding the office between 2007 and 2014, which makes him the person to serve longest in the office. Since 2025, he has also been serving as Deputy Prime Minister.",
       "wikidataId": "Q58085"
     },
     {
@@ -8702,7 +9040,7 @@
           "url": "https://en.wikipedia.org/wiki/Tomasz_Siemoniak"
         }
       ],
-      "summary": "Tomasz Siemoniak (born 2 July 1967) is a Polish politician of the Civic Platform (PO) served as Minister of the Interior and Administration in the government of Donald Tusk from May 2024 to July 2025. he also served as Minister of National Defence in the governments of Prime Ministers Donald Tusk and Ewa Kopacz from 2 August 2011 to 16 November 2015 and Deputy Prime Minister of Poland under Kopacz from 22 September 2014 to 16 November 2015.",
+      "summary": "Tomasz Siemoniak (born 2 July 1967) is a Polish politician of the Civic Platform (PO) who served as Minister of the Interior and Administration in the government of Donald Tusk from May 2024 to July 2025. He also served as Minister of National Defence in the governments of Prime Ministers Donald Tusk and Ewa Kopacz from 2 August 2011 to 16 November 2015 and as Deputy Prime Minister of Poland under Kopacz from 22 September 2014 to 16 November 2015.",
       "wikidataId": "Q984160"
     },
     {
@@ -12726,7 +13064,7 @@
           "url": "https://en.wikipedia.org/wiki/Jaros%C5%82aw_Kaczy%C5%84ski"
         }
       ],
-      "summary": "Jarosław Aleksander Kaczyński (born 18 June 1949) is a Polish politician. He co-founded the Law and Justice (PiS) party in 2001 with his twin brother, Lech Kaczyński, and has served as its leader since 2003.",
+      "summary": "Jarosław Aleksander Kaczyński is a Polish politician. He co-founded the Law and Justice (PiS) party in 2001 with his twin brother, Lech Kaczyński, and has served as its leader since 2003.",
       "wikidataId": "Q55917"
     },
     {
@@ -13601,64 +13939,6 @@
       ],
       "summary": "Marek Biernacki (born 28 April 1959 in Sopot) is a Polish lawyer and politician. Biernacki previously served as the Minister of Justice in the cabinet of Prime Minister Donald Tusk between 2013 and 2014 and the Minister of Internal Affairs and Administration under the government of Prime Minister Jerzy Buzek between 1999 and 2001.",
       "wikidataId": "Q364643"
-    },
-    {
-      "aliases": [
-        "Marek Kuchcinski",
-        "Marek Tadeusz Kuchciński"
-      ],
-      "countryCode": "POL",
-      "fullName": "Marek Kuchciński",
-      "id": "marek-kuchcinski",
-      "party": "Law and Justice",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Marek_Kuchci%C5%84ski_(2017).jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "marek-kuchcinski-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2001-10-19",
-          "title": "Member of the Sejm"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2023-11-27",
-          "id": "marek-kuchcinski-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2022-10-13",
-          "title": "Chief of the Chancellery of the Prime Minister of Poland"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2023-11-27",
-          "id": "marek-kuchcinski-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2022-10-12",
-          "title": "Polish minister without portfolio"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q932772"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Marek_Kuchci%C5%84ski"
-        }
-      ],
-      "summary": "Marek Tadeusz Kuchciński (born 9 August 1955) is a Polish politician and member of the Sejm, first elected in 2001. Prior to 2015, he served as one of the Deputy Marshals of the Sejm, nominated by the Law and Justice (PiS) parliamentary club, and also held the position of head of the party's parliamentary caucus.",
-      "wikidataId": "Q932772"
     },
     {
       "aliases": [],
@@ -19559,10 +19839,10 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Ivano-Frankivsk",
+        "city": "Ivano-Frankivsk Raion",
         "coordinates": [
-          24.710555555,
-          48.922777777
+          24.710713,
+          49.034694
         ],
         "countryCode": "UKR",
         "region": "Europe"
@@ -20590,8 +20870,8 @@
       "destination": {
         "city": "Sharm El Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -20755,12 +21035,13 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Lviv",
+        "city": "Kyiv",
         "coordinates": [
-          24.0315921,
-          49.841952
+          30.5234,
+          50.4501
         ],
         "countryCode": "UKR",
+        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2023-01-11",
@@ -23362,7 +23643,7 @@
       },
       "endDate": "2024-04-18",
       "engagements": [
-        "He met with Ukrainian President Volodymyr Zelensky and European Parliament President Roberta Metsola."
+        "He met with Ukrainian president Volodymyr Zelenskyy and European Parliament President Roberta Metsola."
       ],
       "eventName": null,
       "id": "donald-tusk--2024-04-17--BEL",
@@ -23695,12 +23976,13 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Lviv",
+        "city": "Kyiv",
         "coordinates": [
-          24.0315921,
-          49.841952
+          30.5234,
+          50.4501
         ],
         "countryCode": "UKR",
+        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2024-12-17",
@@ -24361,8 +24643,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -24901,22 +25183,22 @@
       },
       "endDate": "2026-05-07",
       "engagements": [
-        "The situation in the Middle East and the war in Ukraine were discussed.",
-        "They also discussed the social and economic condition of Poland, and the relations between the local Church and the state, especially in regard to education and ethical issues."
+        "They also discussed the social and economic condition of Poland, and the relations between the local Church and the state, especially in regard to education and ethical issues.",
+        "The situation in the Middle East and the war in Ukraine were discussed."
       ],
       "eventName": null,
       "id": "donald-tusk--2026-05-07--VAT",
       "officialId": "donald-tusk",
-      "purpose": "The meeting with Pope Leo XIV focused on peace and world unity.",
+      "purpose": "PM Tusk expressed appreciate for good bilateral relations with the Holy See.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Donald_Tusk"
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_Holy_See_under_Pope_Leo_XIV"
         }
       ],
       "startDate": "2026-05-07",
       "statusHint": null,
-      "type": "diplomatic_visit"
+      "type": "bilateral_meeting"
     },
     {
       "datePrecision": "day",
@@ -25092,12 +25374,13 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Ivano-Frankivsk",
+        "city": "Kyiv",
         "coordinates": [
-          24.710555555,
-          48.922777777
+          30.5234,
+          50.4501
         ],
         "countryCode": "UKR",
+        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2026-09-18",
@@ -25119,29 +25402,61 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Budapest",
+        "city": "Brussels",
         "coordinates": [
-          19.040833333,
-          47.498333333
+          4.351666666,
+          50.846666666
         ],
-        "countryCode": "HUN",
+        "countryCode": "BEL",
+        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2026-10-23",
+      "endDate": "2026-10-16",
       "engagements": [],
       "eventName": null,
-      "id": "donald-tusk--2026-10-22--HUN",
+      "id": "donald-tusk--2026-10-15--BEL",
       "officialId": "donald-tusk",
-      "purpose": "Tusk is with President Karol Nawrocki expected to attend the 70th Anniversary Commemoration Ceremony Hungarian Revolution of 1956.",
+      "purpose": "Tusk attended the European Council.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Donald_Tusk"
         }
       ],
-      "startDate": "2026-10-22",
-      "statusHint": "planned",
+      "startDate": "2026-10-15",
+      "statusHint": null,
       "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "New Delhi",
+        "coordinates": [
+          77.208888888,
+          28.613888888
+        ],
+        "countryCode": "IND",
+        "region": "Asia"
+      },
+      "endDate": "2026-10-23",
+      "engagements": [],
+      "eventName": null,
+      "id": "donald-tusk--2026-10-21--IND",
+      "officialId": "donald-tusk",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Ministry of External Affairs, India",
+          "url": "https://www.mea.gov.in/incoming-visit-info?1/1613/Visit_of_the_Prime_Minister_of_Poland_to_India_October_2123_2026"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_India"
+        }
+      ],
+      "startDate": "2026-10-21",
+      "statusHint": null,
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
@@ -25154,10 +25469,10 @@
         "countryCode": "IRL",
         "region": "Europe"
       },
-      "endDate": "2026-11-12",
+      "endDate": "2027-11-12",
       "engagements": [],
       "eventName": null,
-      "id": "donald-tusk--2026-11-12--IRL",
+      "id": "donald-tusk--2027-11-12--IRL",
       "officialId": "donald-tusk",
       "purpose": "Tusk is plan to attend the 9th European Political Community Summit.",
       "sources": [
@@ -25166,7 +25481,7 @@
           "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Donald_Tusk"
         }
       ],
-      "startDate": "2026-11-12",
+      "startDate": "2027-11-12",
       "statusHint": "planned",
       "type": "summit"
     },
@@ -26390,7 +26705,7 @@
       "eventName": null,
       "id": "karol-nawrocki--2025-09-08--LTU",
       "officialId": "karol-nawrocki",
-      "purpose": "Visited Rasos Cemetery and met with polish people living in Lithuania.",
+      "purpose": "Visited Rasos Cemetery and met with Polish people living in Lithuania.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -26971,7 +27286,7 @@
       },
       "endDate": "2026-05-19",
       "engagements": [
-        "Peter's Basilica in honour of the106th anniversary since his birth.",
+        "Peter's Basilica in honour of the 106th anniversary since his birth.",
         "He also met with Italian President Sergio Mattarella and Italian Prime Minister Giorgia Meloni with both of which he discussed security, Polish-Italian cooperation and affairs wit…"
       ],
       "eventName": null,
@@ -27002,7 +27317,7 @@
       },
       "endDate": "2026-05-19",
       "engagements": [
-        "Peter's Basilica in honour of the106th anniversary since his birth.",
+        "Peter's Basilica in honour of the 106th anniversary since his birth.",
         "He also met with Italian President Sergio Mattarella and Italian Prime Minister Giorgia Meloni with both of which he discussed security, Polish-Italian cooperation and affairs wit…"
       ],
       "eventName": null,
@@ -27124,7 +27439,7 @@
       "eventName": "UN General Assembly general debate",
       "id": "karol-nawrocki--2026-09-19--USA",
       "officialId": "karol-nawrocki",
-      "purpose": "Nawrocki is attended to the 81th United Nations General Assembly.",
+      "purpose": "Nawrocki attended the 81th United Nations General Assembly.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -27148,12 +27463,13 @@
       },
       "endDate": "2026-10-08",
       "engagements": [
-        "Nawrocki will be the first Polish head of state to visit the Philippines."
+        "Met with Philippine President Bongbong Marcos and First Lady Liza Araneta Marcos at Malacañang Palace for a state visit.",
+        "The two presidents agreed to pursue a strategic partnership aimed at expanding bilateral cooperation in political, defense, economic, technological, and other areas."
       ],
       "eventName": null,
       "id": "karol-nawrocki--2026-10-05--PHL",
       "officialId": "karol-nawrocki",
-      "purpose": "Nawrocki is scheduled to meet with President Bongbong Marcos for a state visit.",
+      "purpose": "First sitting Polish head of state to visit the Philippines.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -27161,7 +27477,7 @@
         }
       ],
       "startDate": "2026-10-05",
-      "statusHint": "planned",
+      "statusHint": null,
       "type": "state_visit"
     },
     {
@@ -27180,7 +27496,7 @@
       "eventName": null,
       "id": "karol-nawrocki--2026-10-22--HUN",
       "officialId": "karol-nawrocki",
-      "purpose": "Nawrocki is scheduled to meet with Prime Minister Donald Tusk attend to the 70th Anniversary Commemoration Ceremony Hungarian Revolution of…",
+      "purpose": "Met with Prime Minister Donald Tusk and attended the 70th Anniversary Commemoration Ceremony of the Hungarian Revolution of 1956.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -27188,7 +27504,7 @@
         }
       ],
       "startDate": "2026-10-22",
-      "statusHint": "planned",
+      "statusHint": null,
       "type": "diplomatic_visit"
     },
     {
@@ -27811,7 +28127,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://sv.wikipedia.org/wiki/Lista_%C3%B6ver_statsbes%C3%B6k_av_Carl_XVI_Gustaf_av_Sverige"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Carl_XVI_Gustaf"
         }
       ],
       "startDate": "1995-03-29",

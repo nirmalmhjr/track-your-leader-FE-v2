@@ -848,11 +848,9 @@
       "wikidataId": "Q365326"
     },
     {
-      "aliases": [
-        "Juan Domingo Perón"
-      ],
+      "aliases": [],
       "countryCode": "ARG",
-      "fullName": "Juan Perón",
+      "fullName": "Juan Domingo Perón",
       "id": "juan-peron",
       "party": "Justicialist Party",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Juan_Domingo_Per%C3%B3n_(cropped_2).jpg?width=160",
@@ -1628,6 +1626,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "CMR",
           "endDate": null,
           "id": "juan-pistarini-p2",
           "ministry": null,
@@ -1845,7 +1844,7 @@
           "url": "https://en.wikipedia.org/wiki/Agust%C3%ADn_Rossi"
         }
       ],
-      "summary": "Agustín Oscar Rossi (born 18 October 1959) is an Argentine Justicialist Party politician. Rossi has held a number of important political posts throughout his career, most notably as Minister of Defense during the presidencies of Cristina Fernández de Kirchner (2013–2015) and Alberto Fernández (2019–2021).",
+      "summary": "Agustín Oscar Rossi is an Argentine Justicialist Party politician. Rossi has held a number of important political posts throughout his career, most notably as Minister of Defense during the presidencies of Cristina Fernández de Kirchner (2013–2015) and Alberto Fernández (2019–2021).",
       "wikidataId": "Q19006869"
     },
     {
@@ -1913,7 +1912,7 @@
           "url": "https://en.wikipedia.org/wiki/Alejandra_Monteoliva"
         }
       ],
-      "summary": "Alejandra Susana Monteoliva (born 30 August 1970) is an Argentine politician, Minister of National Security of Argentina since 2025 under president Javier Milei. She previously served as Secretary of National Security between 2024 and 2025 and Minister of Security for the Córdoba Province in 2013.",
+      "summary": "Alejandra Susana Monteoliva is an Argentine politician, Minister of National Security of Argentina since 2025 under president Javier Milei. She previously served as Secretary of National Security between 2024 and 2025 and Minister of Security for the Córdoba Province in 2013.",
       "wikidataId": "Q136918631"
     },
     {
@@ -2131,7 +2130,7 @@
           "url": "https://en.wikipedia.org/wiki/An%C3%ADbal_Fern%C3%A1ndez"
         }
       ],
-      "summary": "Aníbal Domingo Fernández (born January 9, 1957) is an Argentine Justicialist Party politician, lawyer, and certified public accountant. Throughout his career, he has remained a close ally to the former Presidents Néstor Kirchner and Cristina Fernández de Kirchner.",
+      "summary": "Aníbal Domingo Fernández is an Argentine Justicialist Party politician, lawyer, and certified public accountant. Throughout his career, he has remained a close ally to the former Presidents Néstor Kirchner and Cristina Fernández de Kirchner.",
       "wikidataId": "Q2857937"
     },
     {
@@ -2227,7 +2226,7 @@
           "url": "https://en.wikipedia.org/wiki/Ayel%C3%A9n_Mazzina"
         }
       ],
-      "summary": "Ximena Ayelén Mazzina Guiñazú (born 7 September 1989) is an Argentine political scientist and politician who served as the country's Minister of Women, Genders and Diversity from 2022 to 2023, in the cabinet of President Alberto Fernández. She previously served as Secretary of Women, Diversity and Equality of San Luis Province, under Governor Alberto Rodríguez Saá, from 2019 to 2022, and as a member of the San Luis City Council.",
+      "summary": "Ximena Ayelén Mazzina Guiñazú is an Argentine political scientist and politician who served as the country's Minister of Women, Genders and Diversity from 2022 to 2023, in the cabinet of President Alberto Fernández. She previously served as Secretary of Women, Diversity and Equality of San Luis Province, under Governor Alberto Rodríguez Saá, from 2019 to 2022, and as a member of the San Luis City Council.",
       "wikidataId": "Q114582959"
     },
     {
@@ -2262,7 +2261,7 @@
           "url": "https://en.wikipedia.org/wiki/Carla_Vizzotti"
         }
       ],
-      "summary": "Carla Vizzotti (born 1 June 1972) is an Argentine physician specialized in vaccine-preventable diseases. She was the Secretary of Health Access and Vice Minister of Health in Argentina's Health Ministry, working under Minister Ginés González García, until February 2021.",
+      "summary": "Carla Vizzotti is an Argentine physician specialized in vaccine-preventable diseases. She was the Secretary of Health Access and Vice Minister of Health in Argentina's Health Ministry, working under Minister Ginés González García, until February 2021.",
       "wikidataId": "Q93147520"
     },
     {
@@ -2339,7 +2338,7 @@
           "url": "https://en.wikipedia.org/wiki/Carlos_Presti"
         }
       ],
-      "summary": "Carlos Presti (born 23 June 1966) is an Argentine Army general who served as Chief of the Argentine Army from 2024 to 2025. He was later appointed Minister of Defense of Argentina by President Javier Milei, taking office on 10 December 2025.",
+      "summary": "Carlos Alberto Presti is an Argentine Army general who served as Chief of the Argentine Army from 2024 to 2025. He was later appointed Minister of Defense of Argentina by President Javier Milei, taking office on 10 December 2025.",
       "wikidataId": "Q124176360"
     },
     {
@@ -2814,7 +2813,7 @@
           "url": "https://en.wikipedia.org/wiki/Diana_Mondino"
         }
       ],
-      "summary": "Diana Elena Mondino (born 8 August 1958) is an Argentine economist, academic, and politician, formerly serving as the Minister of Foreign Affairs of the Argentine Republic from 2023 to 2024 under President Javier Milei. Mondino was previously the Director of Institutional Affairs at the University of CEMA. In the 2023 Argentine general election, she was elected as a national deputy for Buenos Aires city for the La Libertad Avanza coalition.",
+      "summary": "Diana Elena Mondino is an Argentine economist, academic, and politician, formerly serving as the Minister of Foreign Affairs of the Argentine Republic from 2023 to 2024 under President Javier Milei. Mondino was previously the Director of Institutional Affairs at the University of CEMA. In the 2023 Argentine general election, she was elected as a national deputy for Buenos Aires city for the La Libertad Avanza coalition.",
       "wikidataId": "Q123163193"
     },
     {
@@ -2891,7 +2890,7 @@
           "url": "https://en.wikipedia.org/wiki/Diego_Santilli"
         }
       ],
-      "summary": "Diego César Santilli (born 6 April 1967) is an Argentine accountant and politician. A member of the political coalition La Libertad Avanza, Santilli has served in a number of posts in the Buenos Aires city government, most notably as Deputy Deputy Chief of Government (deputy mayor) under Horacio Rodríguez Larreta from 2015 to 2021.",
+      "summary": "Diego César Santilli is an Argentine accountant and politician. A member of the political coalition La Libertad Avanza, Santilli has served in a number of posts in the Buenos Aires city government, most notably as Deputy Deputy Chief of Government (deputy mayor) under Horacio Rodríguez Larreta from 2015 to 2021.",
       "wikidataId": "Q5274808"
     },
     {
@@ -3025,7 +3024,7 @@
           "url": "https://en.wikipedia.org/wiki/Elizabeth_G%C3%B3mez_Alcorta"
         }
       ],
-      "summary": "Elizabeth Gómez Alcorta (born 18 November 1972) is an Argentine lawyer, professor and politician. She was the first Minister of Women, Genders and Diversity of Argentina, serving under President Alberto Fernández from 10 December 2019 to 7 October 2022.",
+      "summary": "Elizabeth Victoria Gómez Alcorta is an Argentine lawyer, professor and politician. She was the first Minister of Women, Genders and Diversity of Argentina, serving under President Alberto Fernández from 10 December 2019 to 7 October 2022.",
       "wikidataId": "Q77432169"
     },
     {
@@ -3113,7 +3112,7 @@
           "url": "https://en.wikipedia.org/wiki/Federico_Sturzenegger"
         }
       ],
-      "summary": "Federico Sturzenegger (born 11 February 1966) is an Argentine economist who is the current head of the Ministry of Deregulation and State Transformation under Javier Milei's presidency. He previously served as President of the Central Bank between 2015 and 2018.",
+      "summary": "Federico Adolfo Sturzenegger is an Argentine economist who is the current head of the Ministry of Deregulation and State Transformation under Javier Milei's presidency. He previously served as President of the Central Bank between 2015 and 2018.",
       "wikidataId": "Q16302129"
     },
     {
@@ -3237,7 +3236,7 @@
           "url": "https://en.wikipedia.org/wiki/Felipe_Sol%C3%A1"
         }
       ],
-      "summary": "Felipe Solá (born 23 July 1950) is an Argentine agricultural engineer and politician. He previously served as Governor of Buenos Aires Province, from 2002 to 2007, and as Minister of Foreign Affairs and Worship under President Alberto Fernández, from 2019 to 2021.",
+      "summary": "Felipe Carlos Solá is an Argentine agricultural engineer and politician. He previously served as Governor of Buenos Aires Province, from 2002 to 2007, and as Minister of Foreign Affairs and Worship under President Alberto Fernández, from 2019 to 2021.",
       "wikidataId": "Q1403237"
     },
     {
@@ -3304,7 +3303,7 @@
           "url": "https://en.wikipedia.org/wiki/Flavia_Roy%C3%B3n"
         }
       ],
-      "summary": "Flavia Gabriela Royón (born 31 March 1976) is an Argentine industrial engineer and politician. She served as the national secretary of energy from August 2022 to December 2023, during the presidency of Alberto Fernández, under Economy Minister Sergio Massa at the Ministry of Economy.",
+      "summary": "Flavia Gabriela Royón is an Argentine industrial engineer and politician. She served as the national secretary of energy from August 2022 to December 2023, during the presidency of Alberto Fernández, under Economy Minister Sergio Massa at the Ministry of Economy.",
       "wikidataId": "Q115009491"
     },
     {
@@ -3366,7 +3365,7 @@
           "url": "https://en.wikipedia.org/wiki/Gabriel_Katopodis"
         }
       ],
-      "summary": "Gabriel Katopodis is an Argentine lawyer and politician, who served as the country's Minister of Public Works from 2019 to 2023, in the cabinet of President Alberto Fernández. From 2011 to 2019, Katopodis was intendente (mayor) of General San Martín, a partido in the Greater Buenos Aires metropolitan area.",
+      "summary": "Gabriel Nicolás Katopodis is an Argentine lawyer and politician, who served as the country's Minister of Public Works from 2019 to 2023, in the cabinet of President Alberto Fernández. From 2011 to 2019, Katopodis was intendente (mayor) of General San Martín, a partido in the Greater Buenos Aires metropolitan area.",
       "wikidataId": "Q2844048"
     },
     {
@@ -3399,7 +3398,7 @@
           "url": "https://en.wikipedia.org/wiki/Gerardo_Werthein"
         }
       ],
-      "summary": "Gerardo Werthein (born 3 December 1955) is an Argentine businessman and diplomat who served as the minister of foreign affairs, international trade and worship of Argentina between October 2024 and his resignation in October 2025. He previously served as the ambassador of Argentina to the United States from April to October 2024.",
+      "summary": "Gerardo Werthein is an Argentine businessman and diplomat who served as the minister of foreign affairs, international trade and worship of Argentina between October 2024 and his resignation in October 2025. He previously served as the ambassador of Argentina to the United States from April to October 2024.",
       "wikidataId": "Q5550326"
     },
     {
@@ -3478,7 +3477,7 @@
           "url": "https://en.wikipedia.org/wiki/Gin%C3%A9s_Gonz%C3%A1lez_Garc%C3%ADa"
         }
       ],
-      "summary": "Ginés González García (31 August 1945 – 18 October 2024) was an Argentine politician and physician who served twice as the country's Minister of Health under the successive presidencies of Eduardo Duhalde and Néstor Kirchner, from 2002 to 2007, and under President Alberto Fernández, from 2019 to 2021. A specialist in public healthcare, González García also served as Argentine Ambassador to Chile from 2007 to 2015.",
+      "summary": "Ginés Mario González García was an Argentine politician and physician who served twice as the country's Minister of Health under the successive presidencies of Eduardo Duhalde and Néstor Kirchner, from 2002 to 2007, and under President Alberto Fernández, from 2019 to 2021. A specialist in public healthcare, González García also served as Argentine Ambassador to Chile from 2007 to 2015.",
       "wikidataId": "Q941258"
     },
     {
@@ -3575,7 +3574,7 @@
           "url": "https://www.wikidata.org/wiki/Q60242500"
         }
       ],
-      "summary": "Accountant, Argentina.",
+      "summary": "",
       "wikidataId": "Q60242500"
     },
     {
@@ -3754,7 +3753,7 @@
           "url": "https://www.wikidata.org/wiki/Q27955998"
         }
       ],
-      "summary": "Lawyer, Argentina.",
+      "summary": "",
       "wikidataId": "Q27955998"
     },
     {
@@ -3787,7 +3786,7 @@
           "url": "https://en.wikipedia.org/wiki/Jaime_Perczyk"
         }
       ],
-      "summary": "Jaime Perczyk (born 21 January 1964) is an Argentine educator and politician who served as Argentina's Minister of Education from 2021 to 2023, in the cabinet of President Alberto Fernández. Perczyk previously served as Secretary of University Policies under his predecessor Nicolás Trotta, and as Secretary of Education from 2011 to 2015, under Alberto Sileoni.",
+      "summary": "Jaime Perczyk is an Argentine educator and politician who served as Argentina's Minister of Education from 2021 to 2023, in the cabinet of President Alberto Fernández. Perczyk previously served as Secretary of University Policies under his predecessor Nicolás Trotta, and as Secretary of Education from 2011 to 2015, under Alberto Sileoni.",
       "wikidataId": "Q108578647"
     },
     {
@@ -4054,7 +4053,7 @@
           "url": "https://en.wikipedia.org/wiki/Jorge_Taiana"
         }
       ],
-      "summary": "Jorge Enrique Taiana (born 31 May 1950) is an Argentine Justicialist Party politician who served as the country's Minister of Defense from 2021 to 2023. Taiana previously served as Foreign Minister in the administrations of President Néstor Kirchner and his successor, Cristina Fernández de Kirchner, from 2005 to 2010, and as a National Senator for Buenos Aires from 2019 to 2021.",
+      "summary": "Jorge Enrique Taiana is an Argentine Justicialist Party politician who served as the country's Minister of Defense from 2021 to 2023. Taiana previously served as Foreign Minister in the administrations of President Néstor Kirchner and his successor, Cristina Fernández de Kirchner, from 2005 to 2010, and as a National Senator for Buenos Aires from 2019 to 2021.",
       "wikidataId": "Q721561"
     },
     {
@@ -4243,7 +4242,7 @@
           "url": "https://en.wikipedia.org/wiki/Juan_Cabandi%C3%A9"
         }
       ],
-      "summary": "Juan Cabandié Alfonsín (Buenos Aires, 16 March, 1978) is an Argentine politician, human rights activist and teacher. A member of the Justicialist Party and a founding member of La Cámpora, a kirchnerist youth organization, Cabandié served two terms in the Argentine Chamber of Deputies before serving as Minister of the Environment and Sustainable Development by President Alberto Fernández from 2019 to 2023.",
+      "summary": "Juan Cabandié is an Argentine politician, human rights activist and teacher. A member of the Justicialist Party and a founding member of La Cámpora, a kirchnerist youth organization, Cabandié served two terms in the Argentine Chamber of Deputies before serving as Minister of the Environment and Sustainable Development by President Alberto Fernández from 2019 to 2023.",
       "wikidataId": "Q5948039"
     },
     {
@@ -4276,7 +4275,7 @@
           "url": "https://en.wikipedia.org/wiki/Juan_Zabaleta"
         }
       ],
-      "summary": "Juan Horacio \"Juanchi\" Zabaleta (born 29 April 1967) is an Argentine politician and retired racing driver, currently serving as intendente (mayor) of Hurlingham, a partido in the Greater Buenos Aires metropolitan area. He was first elected in 2015 and re-elected in 2019.",
+      "summary": "Juan Horacio \"Juanchi\" Zabaleta is an Argentine politician and retired racing driver, currently serving as intendente (mayor) of Hurlingham, a partido in the Greater Buenos Aires metropolitan area. He was first elected in 2015 and re-elected in 2019.",
       "wikidataId": "Q17635667"
     },
     {
@@ -4356,7 +4355,7 @@
           "url": "https://en.wikipedia.org/wiki/Juli%C3%A1n_Dom%C3%ADnguez"
         }
       ],
-      "summary": "Julián Andrés Domínguez (born 24 November 1963) is an Argentine politician of the Justicialist Party. He was twice Minister of Agriculture, in the cabinets of presidents Alberto Fernández (2021–2022) and Cristina Fernández de Kirchner (2009–2011).",
+      "summary": "Julián Andrés Domínguez is an Argentine politician of the Justicialist Party. He was twice Minister of Agriculture, in the cabinets of presidents Alberto Fernández (2021–2022) and Cristina Fernández de Kirchner (2009–2011).",
       "wikidataId": "Q5474594"
     },
     {
@@ -4469,7 +4468,7 @@
           "url": "https://en.wikipedia.org/wiki/Kelly_Olmos"
         }
       ],
-      "summary": "Raquel Cecilia Kismer de Olmos (born 12 December 1952), better known as Kelly Olmos, is an Argentine economist and politician who served as the country's Minister of Labour, Employment and Social Security from 2022 to 2023, in the cabinet of President Alberto Fernández. A member of the Justicialist Party (PJ), she has spent most of her political career in Buenos Aires, where she has served as a member of the Deliberative Council (1993–1997), and later, after the adoption of the city's new constitution in 1996, as a member of the City Legislature (1997–2000).",
+      "summary": "Raquel Cecilia Kismer de Olmos, better known as Kelly Olmos, is an Argentine economist and politician who served as the country's Minister of Labour, Employment and Social Security from 2022 to 2023, in the cabinet of President Alberto Fernández. A member of the Justicialist Party (PJ), she has spent most of her political career in Buenos Aires, where she has served as a member of the Deliberative Council (1993–1997), and later, after the adoption of the city's new constitution in 1996, as a member of the City Legislature (1997–2000).",
       "wikidataId": "Q114580430"
     },
     {
@@ -4526,7 +4525,7 @@
           "url": "https://en.wikipedia.org/wiki/Luis_Basterra"
         }
       ],
-      "summary": "Luis Eugenio Basterra (born 14 October 1958) is an Argentine agricultural engineer and politician. He was the country's Minister of Agriculture, Livestock and Fisheries from 10 December 2019 to 20 September 2021, in the cabinet of President Alberto Fernández.",
+      "summary": "Luis Eugenio Basterra is an Argentine agricultural engineer and politician. He was the country's Minister of Agriculture, Livestock and Fisheries from 10 December 2019 to 20 September 2021, in the cabinet of President Alberto Fernández.",
       "wikidataId": "Q5982877"
     },
     {
@@ -4570,7 +4569,7 @@
           "url": "https://en.wikipedia.org/wiki/Luis_Caputo"
         }
       ],
-      "summary": "Luis Andrés \"Toto\" Caputo (born 21 April 1965) is an Argentine economist who is the current Minister of Economy under Javier Milei's presidency, having assumed office on 10 December 2023. He previously served as Minister of Public Finances from 2017 to 2018 and President of the Central Bank of Argentina in 2018.",
+      "summary": "Luis Andrés \"Toto\" Caputo is an Argentine economist who is the current Minister of Economy under Javier Milei's presidency, having assumed office on 10 December 2023. He previously served as Minister of Public Finances from 2017 to 2018 and President of the Central Bank of Argentina in 2018.",
       "wikidataId": "Q28058800"
     },
     {
@@ -4665,7 +4664,7 @@
           "url": "https://en.wikipedia.org/wiki/Luis_Petri"
         }
       ],
-      "summary": "Luis Alfonso Petri (born 1 April 1977) is an Argentine lawyer and politician who is serving as the country's Minister of Defence since 2023 under president Javier Milei. Previously, from 2013 to 2021, he was a National Deputy elected in Mendoza Province.",
+      "summary": "Luis Alfonso Petri is an Argentine lawyer and politician who is serving as the country's Minister of Defence since 2023 under president Javier Milei. Previously, from 2013 to 2021, he was a National Deputy elected in Mendoza Province.",
       "wikidataId": "Q21856230"
     },
     {
@@ -4809,7 +4808,7 @@
           "url": "https://en.wikipedia.org/wiki/Mariano_C%C3%BAneo_Libarona"
         }
       ],
-      "summary": "Mariano Cúneo Libarona (born 1961) is an Argentine lawyer who is serving as the country's Minister of Justice since 2023 under president Javier Milei.",
+      "summary": "Mariano Cúneo Libarona is an Argentine lawyer who is serving as the country's Minister of Justice since 2023 under president Javier Milei.",
       "wikidataId": "Q123496958"
     },
     {
@@ -4873,7 +4872,7 @@
           "url": "https://www.wikidata.org/wiki/Q130374746"
         }
       ],
-      "summary": "Physician, Argentina.",
+      "summary": "",
       "wikidataId": "Q130374746"
     },
     {
@@ -4917,7 +4916,7 @@
           "url": "https://en.wikipedia.org/wiki/Mario_Meoni"
         }
       ],
-      "summary": "Mario Andrés Meoni (22 January 1965 – 23 April 2021) was an Argentine politician who served as Minister of Transport from 2019 until his death in 2021. He had previously served as intendente (mayor) of Junín, a partido in Buenos Aires Province, from 2003 to 2015.",
+      "summary": "Mario Andrés Meoni was an Argentine politician who served as Minister of Transport from 2019 until his death in 2021. He had previously served as intendente (mayor) of Junín, a partido in Buenos Aires Province, from 2003 to 2015.",
       "wikidataId": "Q5998873"
     },
     {
@@ -4950,7 +4949,7 @@
           "url": "https://en.wikipedia.org/wiki/Mario_Russo"
         }
       ],
-      "summary": "Mario Antonio Russo (born April 1, 1967, in Catriel) is an Argentine cardiologist and civil servant. He was the Minister of Health in the Administration of Javier Milei from 10 December 2023 until his resignation in 27 September 2024.",
+      "summary": "Mario Antonio Russo is an Argentine cardiologist and civil servant. He was the Minister of Health in the Administration of Javier Milei from 10 December 2023 until his resignation in 27 September 2024.",
       "wikidataId": "Q123747232"
     },
     {
@@ -4983,7 +4982,7 @@
           "url": "https://en.wikipedia.org/wiki/Mart%C3%ADn_Guzm%C3%A1n"
         }
       ],
-      "summary": "Martín Maximiliano Guzmán (born 12 October 1982) is an Argentine economist, who served as Minister of Economy in the cabinet of President Alberto Fernández from December 2019 to July 2022.",
+      "summary": "Martín Maximiliano Guzmán is an Argentine economist, who served as Minister of Economy in the cabinet of President Alberto Fernández from December 2019 to July 2022.",
       "wikidataId": "Q77605455"
     },
     {
@@ -5040,7 +5039,7 @@
           "url": "https://en.wikipedia.org/wiki/Mart%C3%ADn_Soria"
         }
       ],
-      "summary": "Martín Ignacio Soria (born 15 December 1975) is an Argentine lawyer and politician, who served as a Minister of Justice and Human Rights of Argentina from 29 March 2021 to 10 December 2023. Having previously served as a member of the Argentine Chamber of Deputies elected in Río Negro Province, Soria was designated to succeed Marcela Losardo following her resignation.",
+      "summary": "Martín Ignacio Soria is an Argentine lawyer and politician, who served as a Minister of Justice and Human Rights of Argentina from 29 March 2021 to 10 December 2023. Having previously served as a member of the Argentine Chamber of Deputies elected in Río Negro Province, Soria was designated to succeed Marcela Losardo following her resignation.",
       "wikidataId": "Q105969717"
     },
     {
@@ -5118,7 +5117,7 @@
       "aliases": [],
       "countryCode": "ARG",
       "fullName": "Mor Ngom",
-      "id": "mor-ngom",
+      "id": "mor-ngom-aus",
       "party": "Alliance for the Republic",
       "photoUrl": null,
       "positions": [
@@ -5127,7 +5126,7 @@
             "minister"
           ],
           "endDate": "2014-07-06",
-          "id": "mor-ngom-p1",
+          "id": "mor-ngom-aus-p1",
           "ministry": "Ministry of the Environment and Sustainable Development",
           "portfolio": "environment",
           "startDate": "2013-09-02",
@@ -5137,8 +5136,9 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "AUS",
           "endDate": "2013-09-02",
-          "id": "mor-ngom-p2",
+          "id": "mor-ngom-aus-p2",
           "ministry": "Ministry of Infrastructure and Transport",
           "portfolio": "transport",
           "startDate": "2012-04-05",
@@ -5161,7 +5161,7 @@
       "countryCode": "ARG",
       "fullName": "Nicolás Dujovne",
       "id": "nicolas-dujovne",
-      "party": "Republican Proposal",
+      "party": null,
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/NicolasDujovne_(cropped).jpg?width=160",
       "positions": [
         {
@@ -5265,7 +5265,7 @@
           "url": "https://en.wikipedia.org/wiki/Nicol%C3%A1s_Trotta"
         }
       ],
-      "summary": "Nicolás Alfredo Trotta (born 20 January 1976) is an Argentine politician. He was Argentina's Minister of Education from 10 December 2019 to 20 September 2021, in the cabinet of President Alberto Fernández.",
+      "summary": "Nicolás Alfredo Trotta is an Argentine politician. He was Argentina's Minister of Education from 10 December 2019 to 20 September 2021, in the cabinet of President Alberto Fernández.",
       "wikidataId": "Q68999413"
     },
     {
@@ -5384,7 +5384,9 @@
       "wikidataId": "Q7106223"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Pablo Quirno Magrane"
+      ],
       "countryCode": "ARG",
       "fullName": "Pablo Quirno",
       "id": "pablo-quirno",
@@ -5413,7 +5415,7 @@
           "url": "https://en.wikipedia.org/wiki/Pablo_Quirno"
         }
       ],
-      "summary": "Pablo Quirno Magrane (born 24 August 1966) is an Argentine economist, currently serving as Foreign Minister of Argentina under President Javier Milei. He previously served as Secretary of Finance under Milei and held other positions in economics during the presidency of Mauricio Macri (2015–2019).",
+      "summary": "Pablo Quirno is an Argentine economist, currently serving as Foreign Minister of Argentina under President Javier Milei. He previously served as Secretary of Finance under Milei and held other positions in economics during the presidency of Mauricio Macri (2015–2019).",
       "wikidataId": "Q136572559"
     },
     {
@@ -5534,7 +5536,7 @@
           "url": "https://en.wikipedia.org/wiki/Roberto_Salvarezza"
         }
       ],
-      "summary": "Roberto Carlos Salvarezza (born 30 January 1952) is an Argentine biochemist, researcher and politician. He was Argentina's Minister of Science, Technology and Innovation from 2019 to 2021, in the cabinet of President Alberto Fernández.",
+      "summary": "Roberto Carlos Salvarezza is an Argentine biochemist, researcher and politician. He was Argentina's Minister of Science, Technology and Innovation from 2019 to 2021, in the cabinet of President Alberto Fernández.",
       "wikidataId": "Q51003630"
     },
     {
@@ -5645,7 +5647,7 @@
           "url": "https://en.wikipedia.org/wiki/Sabina_Frederic"
         }
       ],
-      "summary": "Sabina Andrea Frederic (born 13 October 1965) is an Argentine social anthropologist, university professor and politician. A specialist on military and security personnel, she was Argentina's Minister of Security from 2019 to 2021, in the cabinet of President Alberto Fernández.",
+      "summary": "Sabina Andrea Frederic is an Argentine social anthropologist, university professor and politician. A specialist on military and security personnel, she was Argentina's Minister of Security from 2019 to 2021, in the cabinet of President Alberto Fernández.",
       "wikidataId": "Q77605707"
     },
     {
@@ -5680,7 +5682,7 @@
           "url": "https://en.wikipedia.org/wiki/Sandra_Pettovello"
         }
       ],
-      "summary": "Sandra Viviana Pettovello (born 6 April 1968) is an Argentine journalist, consultant, and politician who has served as the Minister of Human Capital since 10 December 2023 under the appointment by President Javier Milei. Pettovello has previously served as a vice president of the Union of the Democratic Centre political party in Buenos Aires from 2021 to 2023.",
+      "summary": "Sandra Viviana Pettovello is an Argentine journalist, consultant, and politician who has served as the Minister of Human Capital since 10 December 2023 under the appointment by President Javier Milei. Pettovello has previously served as a vice president of the Union of the Democratic Centre political party in Buenos Aires from 2021 to 2023.",
       "wikidataId": "Q123488695"
     },
     {
@@ -5726,7 +5728,7 @@
           "url": "https://en.wikipedia.org/wiki/Santiago_Cafiero"
         }
       ],
-      "summary": "Santiago Andrés Cafiero (born 30 August 1979) is an Argentine political scientist and politician, currently serving as a National Deputy elected in Buenos Aires Province. He previously served as Minister of Foreign Affairs and Worship (2021–2023) and as Cabinet Chief (2019–2021) in the cabinet of President Alberto Fernández.",
+      "summary": "Santiago Andrés Cafiero is an Argentine political scientist and politician, currently serving as a National Deputy elected in Buenos Aires Province. He previously served as Minister of Foreign Affairs and Worship (2021–2023) and as Cabinet Chief (2019–2021) in the cabinet of President Alberto Fernández.",
       "wikidataId": "Q68869954"
     },
     {
@@ -5761,7 +5763,7 @@
           "url": "https://en.wikipedia.org/wiki/Santiago_Maggiotti"
         }
       ],
-      "summary": "Santiago Alejandro Maggiotti (born 9 December 1974) is an Argentine politician and economist who served as Minister of Territorial Development and Habitat from 2022 to 2023 in the cabinet of Alberto Fernández.",
+      "summary": "Santiago Alejandro Maggiotti is an Argentine politician and economist who served as Minister of Territorial Development and Habitat from 2022 to 2023 in the cabinet of Alberto Fernández.",
       "wikidataId": "Q115009397"
     },
     {
@@ -5970,7 +5972,7 @@
           "url": "https://en.wikipedia.org/wiki/Silvina_Batakis"
         }
       ],
-      "summary": "Silvina Aída Batakis (born 27 December 1968) is an Argentine economist and politician. She currently works as the Minister of Habitat and Urban Development of Buenos Aires Province.",
+      "summary": "Silvina Aída Batakis is an Argentine economist and politician. She currently works as the Minister of Habitat and Urban Development of Buenos Aires Province.",
       "wikidataId": "Q21480472"
     },
     {
@@ -6075,7 +6077,7 @@
           "url": "https://en.wikipedia.org/wiki/Trist%C3%A1n_Bauer"
         }
       ],
-      "summary": "Tristán Bauer (born 22 June 1959) is an Argentine film maker, screenwriter and politician. From 2019 to 2023, he served as Argentina's Minister of Culture in the cabinet of President Alberto Fernández.",
+      "summary": "Tristán Bauer is an Argentine film maker, screenwriter and politician. From 2019 to 2023, he served as Argentina's Minister of Culture in the cabinet of President Alberto Fernández.",
       "wikidataId": "Q2454290"
     },
     {
@@ -6111,15 +6113,15 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Argentina%E2%80%93Spain_relations"
-        },
-        {
-          "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Argentina%E2%80%93Italy_relations"
         },
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Argentina%E2%80%93Portugal_relations"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Argentina%E2%80%93Spain_relations"
         },
         {
           "label": "Wikipedia",
@@ -6226,7 +6228,7 @@
           "url": "https://en.wikipedia.org/wiki/Guillermo_Francos"
         }
       ],
-      "summary": "Guillermo Alberto Francos (born 20 April 1950) is an Argentine politician and lawyer who served as Minister of Interior for Javier Milei from December 2023 until May 2024 when he was designated Chief of Cabinet to replace Nicolás Posse.",
+      "summary": "Guillermo Alberto Francos is an Argentine politician and lawyer who served as Minister of Interior for Javier Milei from December 2023 until May 2024 when he was designated Chief of Cabinet to replace Nicolás Posse.",
       "wikidataId": "Q121549024"
     },
     {
@@ -7072,7 +7074,7 @@
           "url": "https://en.wikipedia.org/wiki/Daniel_Arroyo"
         }
       ],
-      "summary": "Daniel Fernando Arroyo (born 6 October 1966) is an Argentine political scientist, professor and politician. He was the country's Minister of Social Development, in the cabinet of President Alberto Fernández, from 2019 to 2021.",
+      "summary": "Daniel Fernando Arroyo is an Argentine political scientist, professor and politician. He was the country's Minister of Social Development, in the cabinet of President Alberto Fernández, from 2019 to 2021.",
       "wikidataId": "Q47117980"
     },
     {
@@ -7162,7 +7164,7 @@
           "url": "https://en.wikipedia.org/wiki/Diego_Giuliano"
         }
       ],
-      "summary": "Diego Giuliano (born 14 January 1965) is an Argentine politician who is a member of the Chamber of Deputies of Argentina. Previously, he served as Minister of Transport designated by President Alberto Fernández between 2022 and 2024.",
+      "summary": "Diego Alberto Giuliano is an Argentine politician who is a member of the Chamber of Deputies of Argentina. Previously, he served as Minister of Transport designated by President Alberto Fernández between 2022 and 2024.",
       "wikidataId": "Q115358814"
     },
     {
@@ -7231,7 +7233,7 @@
           "url": "https://en.wikipedia.org/wiki/Eduardo_de_Pedro"
         }
       ],
-      "summary": "Eduardo Enrique \"Wado\" de Pedro (born 11 November 1976) is an Argentine lawyer and Justicialist Party politician who has served as National Senator since 2023. He previously served as the country's Minister of the Interior from 2019 to 2023, National Deputy for Buenos Aires Province, as member of the Council of Magistracy, and General Secretary to President Cristina Fernández de Kirchner.",
+      "summary": "Eduardo Enrique \"Wado\" de Pedro is an Argentine lawyer and Justicialist Party politician who has served as National Senator since 2023. He previously served as the country's Minister of the Interior from 2019 to 2023, National Deputy for Buenos Aires Province, as member of the Council of Magistracy, and General Secretary to President Cristina Fernández de Kirchner.",
       "wikidataId": "Q12164058"
     },
     {
@@ -7648,6 +7650,7 @@
     {
       "aliases": [
         "Nestor Kirchner",
+        "Néstor Carlos Kirchner Ostoich",
         "Néstor Carlos Kirchner Ostoić"
       ],
       "countryCode": "ARG",
@@ -12318,7 +12321,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://sv.wikipedia.org/wiki/Lista_%C3%B6ver_statsbes%C3%B6k_av_Carl_XVI_Gustaf_av_Sverige"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Carl_XVI_Gustaf"
         },
         {
           "label": "COLT dataset",
@@ -15755,8 +15758,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -17257,8 +17260,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -19277,8 +19280,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -21569,33 +21572,6 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Washington, D.C.",
-        "coordinates": [
-          -77.036666666,
-          38.895
-        ],
-        "countryCode": "USA",
-        "region": "Americas"
-      },
-      "endDate": "2026-10-14",
-      "engagements": [],
-      "eventName": null,
-      "id": "javier-milei--2026-10-13--USA",
-      "officialId": "javier-milei",
-      "purpose": "Milei will attend a Hispanic Heritage event in Washington, and it is expected that he will express his support for President Trump and the…",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Javier_Milei"
-        }
-      ],
-      "startDate": "2026-10-13",
-      "statusHint": "planned",
-      "type": "other"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
         "city": "Miami",
         "coordinates": [
           -80.193611111,
@@ -21619,6 +21595,33 @@
       "startDate": "2026-12-14",
       "statusHint": "planned",
       "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Washington, D.C.",
+        "coordinates": [
+          -77.036666666,
+          38.895
+        ],
+        "countryCode": "USA",
+        "region": "Americas"
+      },
+      "endDate": "2027-10-14",
+      "engagements": [],
+      "eventName": null,
+      "id": "javier-milei--2027-10-13--USA",
+      "officialId": "javier-milei",
+      "purpose": "Milei will attend a Hispanic Heritage event in Washington, and it is expected that he will express his support for President Trump and the…",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Javier_Milei"
+        }
+      ],
+      "startDate": "2027-10-13",
+      "statusHint": "planned",
+      "type": "other"
     },
     {
       "datePrecision": "year",
@@ -21784,6 +21787,34 @@
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Argentina%E2%80%93China_relations"
+        }
+      ],
+      "startDate": "1980-01-01",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "year",
+      "destination": {
+        "city": "Wellington",
+        "coordinates": [
+          174.7762,
+          -41.2865
+        ],
+        "countryCode": "NZL",
+        "precision": "country",
+        "region": "Oceania"
+      },
+      "endDate": "1980-12-31",
+      "engagements": [],
+      "eventName": null,
+      "id": "jorge-rafael-videla--1980-01-01--NZL",
+      "officialId": "jorge-rafael-videla",
+      "purpose": "Visit to New Zealand",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Argentina%E2%80%93New_Zealand_relations"
         }
       ],
       "startDate": "1980-01-01",
@@ -22104,8 +22135,8 @@
       "destination": {
         "city": "Colonia del Sacramento",
         "coordinates": [
-          -57.807108,
-          -34.448644
+          -57.843369444,
+          -34.469886111
         ],
         "countryCode": "URY",
         "region": "Americas"
@@ -26070,6 +26101,34 @@
     {
       "datePrecision": "year",
       "destination": {
+        "city": "Wellington",
+        "coordinates": [
+          174.7762,
+          -41.2865
+        ],
+        "countryCode": "NZL",
+        "precision": "country",
+        "region": "Oceania"
+      },
+      "endDate": "1986-12-31",
+      "engagements": [],
+      "eventName": null,
+      "id": "raul-alfonsin--1986-01-01--NZL",
+      "officialId": "raul-alfonsin",
+      "purpose": "Visit to New Zealand",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Argentina%E2%80%93New_Zealand_relations"
+        }
+      ],
+      "startDate": "1986-01-01",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "year",
+      "destination": {
         "city": "Manila",
         "coordinates": [
           120.977222222,
@@ -26089,6 +26148,34 @@
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Argentina%E2%80%93Philippines_relations"
+        }
+      ],
+      "startDate": "1986-01-01",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "year",
+      "destination": {
+        "city": "Lisbon",
+        "coordinates": [
+          -9.139016,
+          38.708042
+        ],
+        "countryCode": "PRT",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "1986-12-31",
+      "engagements": [],
+      "eventName": null,
+      "id": "raul-alfonsin--1986-01-01--PRT",
+      "officialId": "raul-alfonsin",
+      "purpose": "Visit to Portugal",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Argentina%E2%80%93Portugal_relations"
         }
       ],
       "startDate": "1986-01-01",

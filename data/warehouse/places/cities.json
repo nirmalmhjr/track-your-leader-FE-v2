@@ -157,6 +157,7 @@
     "countryCode": "ARM",
     "region": "Asia"
   },
+  "ARM:yeveran": null,
   "ATA:mcmurdo sound south pole": null,
   "ATG:codrington": {
     "city": "Codrington",
@@ -169,6 +170,15 @@
   },
   "ATG:osbourn": null,
   "ATG:saint john s": null,
+  "ATG:st john s": {
+    "city": "St. John's",
+    "coordinates": [
+      -61.844722222,
+      17.121111111
+    ],
+    "countryCode": "ATG",
+    "region": "Americas"
+  },
   "AUS:adelaide": {
     "city": "Adelaide",
     "coordinates": [
@@ -2418,6 +2428,15 @@
     "region": "Americas"
   },
   "FRA:algiers algeria": null,
+  "FRA:arras": {
+    "city": "Arras",
+    "coordinates": [
+      2.78,
+      50.289166666
+    ],
+    "countryCode": "FRA",
+    "region": "Europe"
+  },
   "FRA:beaumont hamel": {
     "city": "Beaumont-Hamel",
     "coordinates": [
@@ -2747,6 +2766,15 @@
     "coordinates": [
       2.32194,
       48.8825
+    ],
+    "countryCode": "FRA",
+    "region": "Europe"
+  },
+  "FRA:saint pierre": {
+    "city": "Saint-Pierre",
+    "coordinates": [
+      -56.177777777,
+      46.777777777
     ],
     "countryCode": "FRA",
     "region": "Europe"
@@ -3847,6 +3875,15 @@
     "coordinates": [
       75.82,
       26.915
+    ],
+    "countryCode": "IND",
+    "region": "Asia"
+  },
+  "IND:jamnagar": {
+    "city": "Jamnagar",
+    "coordinates": [
+      70.07,
+      22.47
     ],
     "countryCode": "IND",
     "region": "Asia"
@@ -5957,6 +5994,7 @@
     "countryCode": "NZL",
     "region": "Oceania"
   },
+  "NZL:frenc polynesia": null,
   "NZL:queenstown": {
     "city": "Queenstown",
     "coordinates": [
@@ -6095,6 +6133,15 @@
   "PHL:boracay": null,
   "PHL:hanoi": null,
   "PHL:kuala lumpur": null,
+  "PHL:lapu lapu city": {
+    "city": "Lapu-Lapu City",
+    "coordinates": [
+      123.9488,
+      10.3127
+    ],
+    "countryCode": "PHL",
+    "region": "Asia"
+  },
   "PHL:makati": null,
   "PHL:mandaue": {
     "city": "Mandaue",
@@ -6175,6 +6222,7 @@
     "countryCode": "POL",
     "region": "Europe"
   },
+  "POL:choczewo": null,
   "POL:gdansk": {
     "city": "Gdansk",
     "coordinates": [
@@ -7383,6 +7431,15 @@
     "countryCode": "USA",
     "region": "Americas"
   },
+  "USA:asheville": {
+    "city": "Asheville",
+    "coordinates": [
+      -82.551944444,
+      35.595555555
+    ],
+    "countryCode": "USA",
+    "region": "Americas"
+  },
   "USA:aspen": {
     "city": "Aspen",
     "coordinates": [
@@ -7806,6 +7863,15 @@
     "region": "Americas"
   },
   "USA:saguenay": null,
+  "USA:salt lake city": {
+    "city": "Salt Lake City",
+    "coordinates": [
+      -111.883333333,
+      40.75
+    ],
+    "countryCode": "USA",
+    "region": "Americas"
+  },
   "USA:san antonio": {
     "city": "San Antonio",
     "coordinates": [
@@ -8146,6 +8212,7 @@
     "countryCode": "WSM",
     "region": "Oceania"
   },
+  "XKX:hani i elezit": null,
   "XKX:pristina": {
     "city": "Pristina",
     "coordinates": [
@@ -8187,6 +8254,7 @@
   "ZAF:cape town johannesburg pretoria": null,
   "ZAF:cape town johannesburg soweto": null,
   "ZAF:cape town pretoria": null,
+  "ZAF:capetown": null,
   "ZAF:cote d ivoire": null,
   "ZAF:durban": {
     "city": "Durban",

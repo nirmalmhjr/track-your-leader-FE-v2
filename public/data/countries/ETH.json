@@ -122,6 +122,7 @@
         "Haile Selassie I of Ethiopia",
         "Lij Tafari Makonnen",
         "Ras Tafari",
+        "Ras Tafari Makonnen",
         "Tafari",
         "Tafari Makonnen"
       ],
@@ -247,7 +248,7 @@
           "url": "https://en.wikipedia.org/wiki/Mengistu_Haile_Mariam"
         }
       ],
-      "summary": "Mengistu Haile Mariam is an Ethiopian communist revolutionary, military officer, and former statesman who served as the head of state of Ethiopia from 1977 to 1991. He was General Secretary of the Workers' Party of Ethiopia from 1984 to 1991, chairman of the Derg—the Marxist–Leninist military junta that ruled Ethiopia—from 1977 to 1987, and president of the People's Democratic Republic of Ethiopia (PDRE) from 1987 to 1991.",
+      "summary": "Mengistu Haile Mariam is an Ethiopian former military officer and retired communist politician who was the leader of Ethiopia from 1977 to 1991. He was General Secretary of the Workers' Party of Ethiopia from 1984 to 1991, chairman of the Derg—the Marxist–Leninist military junta that ruled Ethiopia—from 1977 to 1987, and president of the People's Democratic Republic of Ethiopia (PDRE) from 1987 to 1991.",
       "wikidataId": "Q192512"
     },
     {
@@ -1571,7 +1572,9 @@
       "wikidataId": null
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Ato Bekele Tamirat"
+      ],
       "countryCode": "ETH",
       "fullName": "Bekele Tamirat",
       "id": "bekele-tamirat",
@@ -1596,7 +1599,7 @@
           "url": "https://www.wikidata.org/wiki/Q138357461"
         }
       ],
-      "summary": "Politician from Ethiopia.",
+      "summary": "Ethiopian civil servant and politician.",
       "wikidataId": "Q138357461"
     },
     {
@@ -1872,6 +1875,7 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "EGY",
           "endDate": "2021-01-01",
           "id": "chaltu-sani-ibrahim-p3",
           "ministry": null,
@@ -2179,7 +2183,7 @@
           "url": "https://en.wikipedia.org/wiki/Fitsum_Assefa"
         }
       ],
-      "summary": "Fitsum Assefa Adela (Ge'ez: ፍፁም አሰፋ አዴላ, born 12 May 1979) is an Ethiopian teacher and politician who leads the FDRE Minister of Planning and Development since 16 October 2018. Fitsum also has been a member of Commercial Bank of Ethiopia's Board of directors since 24 December 2018.",
+      "summary": "Fitsum Assefa Adela is an Ethiopian teacher and politician who is the Minister of Finance since 2026. She also leads the Minister of Planning and Development since 16 October 2018.",
       "wikidataId": "Q104794313"
     },
     {
@@ -2261,11 +2265,12 @@
     },
     {
       "aliases": [
-        "Gedion Timothewos",
+        "Gedion Timotheos",
+        "Gedion Timothewos Hessebon",
         "Gedion Timotios"
       ],
       "countryCode": "ETH",
-      "fullName": "Gedion Timotheos",
+      "fullName": "Gedion Timothewos",
       "id": "gedion-timotheos",
       "party": null,
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Minister_of_Foreign_Affairs_Gedion_Timothewos.jpg?width=160",
@@ -2276,6 +2281,17 @@
           ],
           "endDate": null,
           "id": "gedion-timotheos-p1",
+          "ministry": "Ministry of Foreign Affairs",
+          "portfolio": "foreign_affairs",
+          "startDate": null,
+          "title": "Minister of Foreign Affairs"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "gedion-timotheos-p2",
           "ministry": "Ministry of Justice of Ethiopia",
           "portfolio": "justice",
           "startDate": "2021-10-06",
@@ -2284,8 +2300,8 @@
       ],
       "sources": [
         {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q109339517"
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/ethiopia/"
         },
         {
           "label": "Wikipedia",
@@ -2294,35 +2310,6 @@
       ],
       "summary": "Gedion Timothewos is an Ethiopian politician who is serving as Minister of Foreign Affairs since 18 October 2024 and Attorney General from 2 November 2021. He has served as Minister of Justice from 6 October 2021 until Hanna Arayaselassie succeeding his position in 2024, Timothewos previously was the Ethiopian Attorney General before the position again was renamed to the Minister of Justice.",
       "wikidataId": "Q109339517"
-    },
-    {
-      "aliases": [],
-      "countryCode": "ETH",
-      "fullName": "Gedion Timothewos Hessebon",
-      "id": "gedion-timothewos-hessebon",
-      "party": null,
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "gedion-timothewos-hessebon-p1",
-          "ministry": "Ministry of Foreign Affairs",
-          "portfolio": "foreign_affairs",
-          "startDate": null,
-          "title": "Minister of Foreign Affairs"
-        }
-      ],
-      "sources": [
-        {
-          "label": "CIA World Leaders",
-          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/ethiopia/"
-        }
-      ],
-      "summary": "",
-      "wikidataId": null
     },
     {
       "aliases": [
@@ -3089,10 +3076,14 @@
       "wikidataId": "Q15997515"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Mahtema Selassie Wolde Meskel",
+        "Mahteme Selassie Wolde Meskel",
+        "Māh̲tama Śelāsé Walda Masqal"
+      ],
       "countryCode": "ETH",
-      "fullName": "Mahtema Selassie Wolde Meskel",
-      "id": "mahtema-selassie-wolde-meskel",
+      "fullName": "Mahteme Selassie Wolde Maskal",
+      "id": "mahteme-selassie-wolde-maskal",
       "party": null,
       "photoUrl": null,
       "positions": [
@@ -3101,7 +3092,7 @@
             "minister"
           ],
           "endDate": "1960-01-01",
-          "id": "mahtema-selassie-wolde-meskel-p1",
+          "id": "mahteme-selassie-wolde-maskal-p1",
           "ministry": "Ministry of Finance and Economic Development",
           "portfolio": "finance",
           "startDate": "1960-01-01",
@@ -3111,11 +3102,11 @@
       "sources": [
         {
           "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q138359561"
+          "url": "https://www.wikidata.org/wiki/Q20606368"
         }
       ],
-      "summary": "Politician from Ethiopia.",
-      "wikidataId": "Q138359561"
+      "summary": "Ethiopian politician.",
+      "wikidataId": "Q20606368"
     },
     {
       "aliases": [],
@@ -3147,7 +3138,9 @@
       "wikidataId": "Q136203283"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Ato Mammo Tadesse"
+      ],
       "countryCode": "ETH",
       "fullName": "Mamo Taddesse",
       "id": "mamo-taddesse",
@@ -4228,7 +4221,7 @@
           "url": "https://en.wikipedia.org/wiki/Yilma_Deressa"
         }
       ],
-      "summary": "Yilma Deressa (21 September 1907 – January 1979) was an Ethiopian politician and a member of the Welega aristocracy. He served as Finance Minister (1957–1970) and Minister of Foreign Affairs (1958-1960), Ambassador to the United States, and member of the Ethiopian Senate.",
+      "summary": "Yilma Deressa (21 September 1907 – January 1979) was an Ethiopian politician and a member of the Welega aristocracy. He served as Finance Minister (1957–1970) and Minister of Foreign Affairs (1958–1960), Ambassador to the United States, and member of the Ethiopian Senate.",
       "wikidataId": "Q8053607"
     },
     {
@@ -4732,13 +4725,12 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Djibouti",
+        "city": "Djibouti City",
         "coordinates": [
           43.148055555,
           11.595
         ],
         "countryCode": "DJI",
-        "precision": "country",
         "region": "Africa"
       },
       "endDate": "2018-04-29",
@@ -4749,8 +4741,12 @@
       "eventName": null,
       "id": "abiy-ahmed--2018-04-28--DJI",
       "officialId": "abiy-ahmed",
-      "purpose": "Visit to Djibouti",
+      "purpose": "Official visit to Djibouti.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -4769,24 +4765,27 @@
           15.60308
         ],
         "countryCode": "SDN",
-        "precision": "country",
         "region": "Africa"
       },
-      "endDate": "2018-05-01",
+      "endDate": "2018-05-03",
       "engagements": [
         "Met President Omar al-Bashir"
       ],
       "eventName": null,
-      "id": "abiy-ahmed--2018-04-30--SDN",
+      "id": "abiy-ahmed--2018-05-02--SDN",
       "officialId": "abiy-ahmed",
-      "purpose": "Visit to Sudan",
+      "purpose": "Official visit to Sudan.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2018-04-30",
+      "startDate": "2018-05-02",
       "statusHint": null,
       "type": "official_visit"
     },
@@ -4795,28 +4794,59 @@
       "destination": {
         "city": "Nairobi",
         "coordinates": [
-          36.8219,
-          -1.2921
+          36.817222222,
+          -1.286388888
         ],
         "countryCode": "KEN",
-        "precision": "country",
         "region": "Africa"
       },
-      "endDate": "2018-05-08",
+      "endDate": "2018-05-07",
       "engagements": [
+        "Bilateral and regional issues were top of the agenda.",
         "Met President Uhuru Kenyatta"
       ],
       "eventName": null,
-      "id": "abiy-ahmed--2018-05-07--KEN",
+      "id": "abiy-ahmed--2018-05-06--KEN",
       "officialId": "abiy-ahmed",
-      "purpose": "Visit to Kenya",
+      "purpose": "Official visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2018-05-07",
+      "startDate": "2018-05-06",
+      "statusHint": null,
+      "type": "bilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Riyadh",
+        "coordinates": [
+          46.715,
+          24.638333333
+        ],
+        "countryCode": "SAU",
+        "region": "Asia"
+      },
+      "endDate": "2018-05-18",
+      "engagements": [],
+      "eventName": null,
+      "id": "abiy-ahmed--2018-05-17--SAU",
+      "officialId": "abiy-ahmed",
+      "purpose": "Official visit to Saudi Arabia.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        }
+      ],
+      "startDate": "2018-05-17",
       "statusHint": null,
       "type": "official_visit"
     },
@@ -4829,16 +4859,19 @@
           24.451111111
         ],
         "countryCode": "ARE",
-        "precision": "country",
         "region": "Asia"
       },
-      "endDate": "2018-05-19",
+      "endDate": "2018-05-18",
       "engagements": [],
       "eventName": null,
       "id": "abiy-ahmed--2018-05-18--ARE",
       "officialId": "abiy-ahmed",
-      "purpose": "Visit to United Arab Emirates",
+      "purpose": "Working visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -4846,7 +4879,7 @@
       ],
       "startDate": "2018-05-18",
       "statusHint": null,
-      "type": "other"
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
@@ -4883,28 +4916,32 @@
       "destination": {
         "city": "Cairo",
         "coordinates": [
-          31.2357,
-          30.0444
+          31.235833333,
+          30.044444444
         ],
         "countryCode": "EGY",
-        "precision": "country",
         "region": "Africa"
       },
-      "endDate": "2018-06-12",
+      "endDate": "2018-06-10",
       "engagements": [
+        "Met with President Abdel Fattah el-Sisi.",
         "Met President Abdel Fattah al-Sisi"
       ],
       "eventName": null,
-      "id": "abiy-ahmed--2018-06-10--EGY",
+      "id": "abiy-ahmed--2018-06-09--EGY",
       "officialId": "abiy-ahmed",
-      "purpose": "Visit to Egypt",
+      "purpose": "Official visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2018-06-10",
+      "startDate": "2018-06-09",
       "statusHint": null,
       "type": "official_visit"
     },
@@ -4947,18 +4984,22 @@
           15.333333333
         ],
         "countryCode": "ERI",
-        "precision": "country",
         "region": "Africa"
       },
       "endDate": "2018-07-09",
       "engagements": [
+        "Attended the 2018 Eritrea–Ethiopia summit and met with President Isaias Afwerki.",
         "Met President Isaias Afewerki"
       ],
       "eventName": null,
       "id": "abiy-ahmed--2018-07-08--ERI",
       "officialId": "abiy-ahmed",
-      "purpose": "Visit to Eritrea",
+      "purpose": "Official visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -4966,37 +5007,40 @@
       ],
       "startDate": "2018-07-08",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "summit"
     },
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Washington",
+        "city": "Washington, D.C.",
         "coordinates": [
-          -77.0369,
-          38.9072
+          -77.036666666,
+          38.895
         ],
         "countryCode": "USA",
-        "precision": "country",
         "region": "Americas"
       },
-      "endDate": "2018-07-30",
+      "endDate": "2018-08-01",
       "engagements": [
         "Gave a public address"
       ],
       "eventName": null,
-      "id": "abiy-ahmed--2018-07-28--USA",
+      "id": "abiy-ahmed--2018-07-26--USA",
       "officialId": "abiy-ahmed",
-      "purpose": "Visit to United States",
+      "purpose": "Official visit to the United States.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2018-07-28",
+      "startDate": "2018-07-26",
       "statusHint": null,
-      "type": "other"
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
@@ -5033,31 +5077,34 @@
       "destination": {
         "city": "Beijing",
         "coordinates": [
-          116.4074,
-          39.9042
+          116.407526,
+          39.90403
         ],
         "countryCode": "CHN",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2018-09-04",
       "engagements": [
-        "Met General Secretary Xi Jinping",
-        "Signed agreements"
+        "Attended the 2018 Forum on China–Africa Cooperation summit.",
+        "Met General Secretary Xi Jinping"
       ],
       "eventName": "Forum on China-Africa Cooperation (FOCAC)",
-      "id": "abiy-ahmed--2018-09-01--CHN",
+      "id": "abiy-ahmed--2018-09-03--CHN",
       "officialId": "abiy-ahmed",
-      "purpose": "Attended Forum on China-Africa Cooperation (FOCAC)",
+      "purpose": "Working visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2018-09-01",
+      "startDate": "2018-09-03",
       "statusHint": null,
-      "type": "conference"
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -5068,18 +5115,21 @@
           15.333333333
         ],
         "countryCode": "ERI",
-        "precision": "country",
         "region": "Africa"
       },
-      "endDate": "2018-09-06",
+      "endDate": "2018-09-05",
       "engagements": [
         "Met President Isaias Afewerki"
       ],
       "eventName": "Eritrea-Ethiopia-Somalia Trilateral Meeting",
       "id": "abiy-ahmed--2018-09-05--ERI",
       "officialId": "abiy-ahmed",
-      "purpose": "Attended Eritrea-Ethiopia-Somalia Trilateral Meeting",
+      "purpose": "Working visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -5087,59 +5137,67 @@
       ],
       "startDate": "2018-09-05",
       "statusHint": null,
-      "type": "multilateral_meeting"
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Riyadh",
+        "city": "Jeddah",
         "coordinates": [
-          46.71,
-          24.65
+          39.161111111,
+          21.529166666
         ],
         "countryCode": "SAU",
-        "precision": "country",
         "region": "Asia"
       },
-      "endDate": "2018-09-16",
+      "endDate": "2018-09-15",
       "engagements": [
+        "Attended the signing of the Ethiopia–Eritrea peace agreement.",
         "Signed agreements"
       ],
       "eventName": "Eritrea-Ethiopia-Saudi Arabia Trilateral Meeting",
-      "id": "abiy-ahmed--2018-09-16--SAU",
+      "id": "abiy-ahmed--2018-09-15--SAU",
       "officialId": "abiy-ahmed",
-      "purpose": "Attended Eritrea-Ethiopia-Saudi Arabia Trilateral Meeting",
+      "purpose": "Working visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2018-09-16",
+      "startDate": "2018-09-15",
       "statusHint": null,
-      "type": "multilateral_meeting"
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
       "destination": {
         "city": "Paris",
         "coordinates": [
-          2.3522,
-          48.8566
+          2.352222222,
+          48.856666666
         ],
         "countryCode": "FRA",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2018-10-29",
       "engagements": [
+        "Signed a joint declaration on a special partnership between France and Ethiopia with President Emmanuel Macron.",
         "Met President Emmanuel Macron"
       ],
       "eventName": null,
       "id": "abiy-ahmed--2018-10-29--FRA",
       "officialId": "abiy-ahmed",
-      "purpose": "Visit to France",
+      "purpose": "Official visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -5154,22 +5212,25 @@
       "destination": {
         "city": "Berlin",
         "coordinates": [
-          13.405,
-          52.52
+          13.383333333,
+          52.516666666
         ],
         "countryCode": "DEU",
-        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2018-10-30",
+      "endDate": "2018-10-31",
       "engagements": [
         "Met Chancellor Angela Merkel"
       ],
       "eventName": "Compact with Africa (CwA) Summit",
       "id": "abiy-ahmed--2018-10-30--DEU",
       "officialId": "abiy-ahmed",
-      "purpose": "Attended Compact with Africa (CwA) Summit",
+      "purpose": "Official visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -5177,35 +5238,38 @@
       ],
       "startDate": "2018-10-30",
       "statusHint": null,
-      "type": "summit"
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
       "destination": {
         "city": "Rome",
         "coordinates": [
-          12.4964,
-          41.9028
+          12.482777777,
+          41.893055555
         ],
         "countryCode": "ITA",
-        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2019-01-22",
+      "endDate": "2019-01-21",
       "engagements": [
         "Met Prime Minister Giuseppe Conte"
       ],
       "eventName": null,
-      "id": "abiy-ahmed--2019-01-21--ITA",
+      "id": "abiy-ahmed--2019-01-20--ITA",
       "officialId": "abiy-ahmed",
-      "purpose": "Visit to Italy",
+      "purpose": "Official visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2019-01-21",
+      "startDate": "2019-01-20",
       "statusHint": null,
       "type": "official_visit"
     },
@@ -5223,16 +5287,17 @@
       },
       "endDate": "2019-01-21",
       "engagements": [
+        "Met with Pope Francis.",
         "Met Pope Francis"
       ],
       "eventName": null,
       "id": "abiy-ahmed--2019-01-21--VAT",
       "officialId": "abiy-ahmed",
-      "purpose": "Pope Francis met Ethiopian PM Abiy Ahmed to discuss Vatican-Ethiopia ties, reconciliation, Christian contributions, regional peace, and Hor…",
+      "purpose": "Official visit.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_Holy_See_under_Pope_Francis"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
         },
         {
           "label": "COLT dataset",
@@ -5246,24 +5311,61 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Bern",
+        "city": "Brussels",
         "coordinates": [
-          7.44743,
-          46.94798
+          4.3525,
+          50.846666666
         ],
-        "countryCode": "CHE",
-        "precision": "country",
+        "countryCode": "BEL",
         "region": "Europe"
       },
-      "endDate": "2019-01-23",
+      "endDate": "2019-01-25",
       "engagements": [
+        "Signed agreements"
+      ],
+      "eventName": null,
+      "id": "abiy-ahmed--2019-01-22--BEL",
+      "officialId": "abiy-ahmed",
+      "purpose": "Official visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
+        {
+          "label": "COLT dataset",
+          "url": "https://doi.org/10.7910/DVN/HJK7DN"
+        }
+      ],
+      "startDate": "2019-01-22",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Davos",
+        "coordinates": [
+          9.839833333,
+          46.809055555
+        ],
+        "countryCode": "CHE",
+        "region": "Europe"
+      },
+      "endDate": "2019-01-25",
+      "engagements": [
+        "Attended the World Economic Forum annual meeting.",
         "Gave a public address"
       ],
       "eventName": "World Economic Forum (WEF)",
       "id": "abiy-ahmed--2019-01-22--CHE",
       "officialId": "abiy-ahmed",
-      "purpose": "Attended World Economic Forum (WEF)",
+      "purpose": "Working visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -5276,54 +5378,28 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Brussels",
-        "coordinates": [
-          4.351666666,
-          50.846666666
-        ],
-        "countryCode": "BEL",
-        "precision": "country",
-        "region": "Europe"
-      },
-      "endDate": "2019-01-24",
-      "engagements": [
-        "Signed agreements"
-      ],
-      "eventName": null,
-      "id": "abiy-ahmed--2019-01-24--BEL",
-      "officialId": "abiy-ahmed",
-      "purpose": "Visit to Belgium",
-      "sources": [
-        {
-          "label": "COLT dataset",
-          "url": "https://doi.org/10.7910/DVN/HJK7DN"
-        }
-      ],
-      "startDate": "2019-01-24",
-      "statusHint": null,
-      "type": "other"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
         "city": "Asmara",
         "coordinates": [
           38.916666666,
           15.333333333
         ],
         "countryCode": "ERI",
-        "precision": "country",
         "region": "Africa"
       },
-      "endDate": "2019-03-04",
+      "endDate": "2019-03-03",
       "engagements": [
+        "Attended a mini-summit with President Isaias Afwerki and President Uhuru Kenyatta.",
         "Met President Isaias Afewerki"
       ],
       "eventName": "Tripartite Summit",
       "id": "abiy-ahmed--2019-03-03--ERI",
       "officialId": "abiy-ahmed",
-      "purpose": "Attended Tripartite Summit",
+      "purpose": "Working visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -5396,54 +5472,61 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Doha",
-        "coordinates": [
-          51.529444444,
-          25.286111111
-        ],
-        "countryCode": "QAT",
-        "precision": "country",
-        "region": "Asia"
-      },
-      "endDate": "2019-03-20",
-      "engagements": [
-        "Met Emir Tamim bin Hamad Al Thani"
-      ],
-      "eventName": "Ethiopia-Qatar Investment Forum",
-      "id": "abiy-ahmed--2019-03-19--QAT",
-      "officialId": "abiy-ahmed",
-      "purpose": "Attended Ethiopia-Qatar Investment Forum",
-      "sources": [
-        {
-          "label": "COLT dataset",
-          "url": "https://doi.org/10.7910/DVN/HJK7DN"
-        }
-      ],
-      "startDate": "2019-03-19",
-      "statusHint": null,
-      "type": "conference"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
         "city": "Abu Dhabi",
         "coordinates": [
           54.396944444,
           24.451111111
         ],
         "countryCode": "ARE",
-        "precision": "country",
         "region": "Asia"
       },
-      "endDate": "2019-03-21",
+      "endDate": "2019-03-20",
       "engagements": [
         "Met President Khalifa bin Zayed Al Nahyan"
       ],
       "eventName": null,
       "id": "abiy-ahmed--2019-03-20--ARE",
       "officialId": "abiy-ahmed",
-      "purpose": "Visit to United Arab Emirates",
+      "purpose": "Working visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
+        {
+          "label": "COLT dataset",
+          "url": "https://doi.org/10.7910/DVN/HJK7DN"
+        }
+      ],
+      "startDate": "2019-03-20",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Doha",
+        "coordinates": [
+          51.529444444,
+          25.286111111
+        ],
+        "countryCode": "QAT",
+        "region": "Asia"
+      },
+      "endDate": "2019-03-20",
+      "engagements": [
+        "Met with Prime Minister Abdullah bin Nasser bin Khalifa Al Thani.",
+        "Met Emir Tamim bin Hamad Al Thani"
+      ],
+      "eventName": "Ethiopia-Qatar Investment Forum",
+      "id": "abiy-ahmed--2019-03-20--QAT",
+      "officialId": "abiy-ahmed",
+      "purpose": "Working visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -5462,26 +5545,30 @@
           -1.9525
         ],
         "countryCode": "RWA",
-        "precision": "country",
         "region": "Africa"
       },
-      "endDate": "2019-04-12",
+      "endDate": "2019-04-06",
       "engagements": [
+        "Attended the 25th commemoration of the Rwandan genocide.",
         "Gave a public address"
       ],
       "eventName": null,
-      "id": "abiy-ahmed--2019-04-07--RWA",
+      "id": "abiy-ahmed--2019-04-06--RWA",
       "officialId": "abiy-ahmed",
-      "purpose": "Visit to Rwanda",
+      "purpose": "Working visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2019-04-07",
+      "startDate": "2019-04-06",
       "statusHint": null,
-      "type": "other"
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
@@ -5523,7 +5610,6 @@
           15.60308
         ],
         "countryCode": "SDN",
-        "precision": "country",
         "region": "Africa"
       },
       "endDate": "2019-06-07",
@@ -5533,14 +5619,45 @@
       "eventName": null,
       "id": "abiy-ahmed--2019-06-07--SDN",
       "officialId": "abiy-ahmed",
-      "purpose": "Visit to Sudan",
+      "purpose": "Working visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
       "startDate": "2019-06-07",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Asmara",
+        "coordinates": [
+          38.916666666,
+          15.333333333
+        ],
+        "countryCode": "ERI",
+        "region": "Africa"
+      },
+      "endDate": "2019-07-19",
+      "engagements": [],
+      "eventName": null,
+      "id": "abiy-ahmed--2019-07-18--ERI",
+      "officialId": "abiy-ahmed",
+      "purpose": "Working visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        }
+      ],
+      "startDate": "2019-07-18",
       "statusHint": null,
       "type": "official_visit"
     },
@@ -5580,14 +5697,13 @@
       "destination": {
         "city": "Seoul",
         "coordinates": [
-          126.978,
-          37.5665
+          126.99,
+          37.56
         ],
         "countryCode": "KOR",
-        "precision": "country",
         "region": "Asia"
       },
-      "endDate": "2019-08-28",
+      "endDate": "2019-08-27",
       "engagements": [
         "Met President Moon Jae-in",
         "Signed agreements"
@@ -5595,8 +5711,12 @@
       "eventName": null,
       "id": "abiy-ahmed--2019-08-25--KOR",
       "officialId": "abiy-ahmed",
-      "purpose": "Visit to South Korea",
+      "purpose": "Official visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -5609,30 +5729,34 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Tokyo",
+        "city": "Yokohama",
         "coordinates": [
-          139.6917,
-          35.6895
+          139.634222222,
+          35.450333333
         ],
         "countryCode": "JPN",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2019-08-30",
       "engagements": [
+        "Attended the Tokyo International Conference on African Development (TICAD 7).",
         "Met Prime Minister Abe Shinzo"
       ],
       "eventName": "Tokyo International Conference on African Development (TICAD)",
-      "id": "abiy-ahmed--2019-08-29--JPN",
+      "id": "abiy-ahmed--2019-08-27--JPN",
       "officialId": "abiy-ahmed",
-      "purpose": "Attended Tokyo International Conference on African Development (TICAD)",
+      "purpose": "Official visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2019-08-29",
+      "startDate": "2019-08-27",
       "statusHint": null,
       "type": "conference"
     },
@@ -5669,19 +5793,18 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Moscow",
+        "city": "Sochi",
         "coordinates": [
-          37.6175,
-          55.750555555
+          39.720277777,
+          43.585277777
         ],
         "countryCode": "RUS",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2019-10-23",
       "engagements": [
-        "Met President Vladimir Putin",
-        "Gave a public address"
+        "Attended the 2019 Russia–Africa Summit and met with President Vladimir Putin.",
+        "Met President Vladimir Putin"
       ],
       "eventName": "Meeting with Prime Minister of Ethiopia Abiy Ahmed",
       "id": "abiy-ahmed--2019-10-23--RUS",
@@ -5691,6 +5814,10 @@
         {
           "label": "Kremlin (CC BY 4.0)",
           "url": "http://en.kremlin.ru/events/president/news/61883"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
         },
         {
           "label": "COLT dataset",
@@ -5704,30 +5831,29 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Stockholm",
+        "city": "Berlin",
         "coordinates": [
-          18.068611111,
-          59.329444444
+          13.383333333,
+          52.516666666
         ],
-        "countryCode": "SWE",
-        "precision": "country",
+        "countryCode": "DEU",
         "region": "Europe"
       },
-      "endDate": "2019-12-09",
+      "endDate": "2019-11-20",
       "engagements": [
-        "Met Prime Minister Stefan Lofven"
+        "Met with Chancellor Angela Merkel."
       ],
       "eventName": null,
-      "id": "abiy-ahmed--2019-12-09--SWE",
+      "id": "abiy-ahmed--2019-11-19--DEU",
       "officialId": "abiy-ahmed",
-      "purpose": "Visit to Sweden",
+      "purpose": "Official visit.",
       "sources": [
         {
-          "label": "COLT dataset",
-          "url": "https://doi.org/10.7910/DVN/HJK7DN"
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
         }
       ],
-      "startDate": "2019-12-09",
+      "startDate": "2019-11-19",
       "statusHint": null,
       "type": "official_visit"
     },
@@ -5740,24 +5866,63 @@
           59.913333333
         ],
         "countryCode": "NOR",
-        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2019-12-10",
-      "engagements": [],
+      "endDate": "2019-12-11",
+      "engagements": [
+        "Received the Nobel Peace Prize."
+      ],
       "eventName": null,
-      "id": "abiy-ahmed--2019-12-10--NOR",
+      "id": "abiy-ahmed--2019-12-09--NOR",
       "officialId": "abiy-ahmed",
-      "purpose": "Visit to Norway",
+      "purpose": "Official visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2019-12-10",
+      "startDate": "2019-12-09",
       "statusHint": null,
-      "type": "other"
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Stockholm",
+        "coordinates": [
+          18.068611111,
+          59.329444444
+        ],
+        "countryCode": "SWE",
+        "region": "Europe"
+      },
+      "endDate": "2019-12-09",
+      "engagements": [
+        "Met with Prime Minister Stefan Löfven.",
+        "Met Prime Minister Stefan Lofven"
+      ],
+      "eventName": null,
+      "id": "abiy-ahmed--2019-12-09--SWE",
+      "officialId": "abiy-ahmed",
+      "purpose": "Working visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
+        {
+          "label": "COLT dataset",
+          "url": "https://doi.org/10.7910/DVN/HJK7DN"
+        }
+      ],
+      "startDate": "2019-12-09",
+      "statusHint": null,
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
@@ -5825,29 +5990,32 @@
       "destination": {
         "city": "Pretoria",
         "coordinates": [
-          28.2293,
-          -25.7479
+          28.188055555,
+          -25.746388888
         ],
         "countryCode": "ZAF",
-        "precision": "country",
         "region": "Africa"
       },
       "endDate": "2020-01-12",
       "engagements": [
-        "Met President Cyril Ramaphosa",
-        "Signed agreements"
+        "Met with President Cyril Ramaphosa.",
+        "Met President Cyril Ramaphosa"
       ],
       "eventName": null,
-      "id": "abiy-ahmed--2020-01-10--ZAF",
+      "id": "abiy-ahmed--2020-01-11--ZAF",
       "officialId": "abiy-ahmed",
-      "purpose": "Visit to South Africa",
+      "purpose": "Official visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2020-01-10",
+      "startDate": "2020-01-11",
       "statusHint": null,
       "type": "official_visit"
     },
@@ -5890,18 +6058,21 @@
           24.451111111
         ],
         "countryCode": "ARE",
-        "precision": "country",
         "region": "Asia"
       },
-      "endDate": "2020-02-16",
+      "endDate": "2020-02-15",
       "engagements": [
         "Met Prime Minister Muhammad bin Rashid Al Maktum"
       ],
       "eventName": null,
       "id": "abiy-ahmed--2020-02-13--ARE",
       "officialId": "abiy-ahmed",
-      "purpose": "Visit to United Arab Emirates",
+      "purpose": "Working visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -5944,13 +6115,39 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Asmara",
+        "coordinates": [
+          38.916666666,
+          15.333333333
+        ],
+        "countryCode": "ERI",
+        "region": "Africa"
+      },
+      "endDate": "2020-07-19",
+      "engagements": [],
+      "eventName": null,
+      "id": "abiy-ahmed--2020-07-18--ERI",
+      "officialId": "abiy-ahmed",
+      "purpose": "Working visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        }
+      ],
+      "startDate": "2020-07-18",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Khartoum",
         "coordinates": [
           32.52654,
           15.60308
         ],
         "countryCode": "SDN",
-        "precision": "country",
         "region": "Africa"
       },
       "endDate": "2020-08-25",
@@ -5960,8 +6157,12 @@
       "eventName": null,
       "id": "abiy-ahmed--2020-08-25--SDN",
       "officialId": "abiy-ahmed",
-      "purpose": "Visit to Sudan",
+      "purpose": "Working visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -6004,24 +6205,28 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Djibouti",
+        "city": "Djibouti City",
         "coordinates": [
           43.148055555,
           11.595
         ],
         "countryCode": "DJI",
-        "precision": "country",
         "region": "Africa"
       },
-      "endDate": "2020-12-21",
+      "endDate": "2020-12-20",
       "engagements": [
+        "Attended the 38th extraordinary summit of the Intergovernmental Authority on Development (IGAD).",
         "Met President Ismail Omar Guelleh"
       ],
       "eventName": "Intergovernmental Authority on Development (IGAD) Summit",
       "id": "abiy-ahmed--2020-12-20--DJI",
       "officialId": "abiy-ahmed",
-      "purpose": "Attended Intergovernmental Authority on Development (IGAD) Summit",
+      "purpose": "Working visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -6040,18 +6245,22 @@
           15.333333333
         ],
         "countryCode": "ERI",
-        "precision": "country",
         "region": "Africa"
       },
       "endDate": "2021-03-26",
       "engagements": [
+        "Eritrea agreed to withdraw its forces from Tigray.",
         "Met President Isaias Afewerki"
       ],
       "eventName": null,
       "id": "abiy-ahmed--2021-03-25--ERI",
       "officialId": "abiy-ahmed",
-      "purpose": "Visit to Eritrea",
+      "purpose": "Working visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -6094,11 +6303,10 @@
       "destination": {
         "city": "Ankara",
         "coordinates": [
-          32.8597,
-          39.9334
+          32.83869,
+          39.93576
         ],
         "countryCode": "TUR",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2021-08-18",
@@ -6109,8 +6317,12 @@
       "eventName": null,
       "id": "abiy-ahmed--2021-08-18--TUR",
       "officialId": "abiy-ahmed",
-      "purpose": "Visit to Türkiye",
+      "purpose": "Official visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -6159,54 +6371,28 @@
           0.313611111
         ],
         "countryCode": "UGA",
-        "precision": "country",
         "region": "Africa"
       },
       "endDate": "2021-08-29",
       "engagements": [
+        "Met with President Yoweri Museveni.",
         "Met President Yoweri Museveni"
       ],
       "eventName": null,
       "id": "abiy-ahmed--2021-08-29--UGA",
       "officialId": "abiy-ahmed",
-      "purpose": "Visit to Uganda",
+      "purpose": "Working visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
       "startDate": "2021-08-29",
-      "statusHint": null,
-      "type": "official_visit"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
-        "city": "Accra",
-        "coordinates": [
-          -0.1969,
-          5.55602
-        ],
-        "countryCode": "GHA",
-        "precision": "country",
-        "region": "Africa"
-      },
-      "endDate": "2021-09-08",
-      "engagements": [
-        "Met President Nana Akufo-Addo"
-      ],
-      "eventName": null,
-      "id": "abiy-ahmed--2021-09-07--GHA",
-      "officialId": "abiy-ahmed",
-      "purpose": "Visit to Ghana",
-      "sources": [
-        {
-          "label": "COLT dataset",
-          "url": "https://doi.org/10.7910/DVN/HJK7DN"
-        }
-      ],
-      "startDate": "2021-09-07",
       "statusHint": null,
       "type": "official_visit"
     },
@@ -6239,6 +6425,40 @@
       "startDate": "2021-09-07",
       "statusHint": null,
       "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Accra",
+        "coordinates": [
+          -0.1969,
+          5.55602
+        ],
+        "countryCode": "GHA",
+        "region": "Africa"
+      },
+      "endDate": "2021-09-08",
+      "engagements": [
+        "Held bilateral discussions with President Nana Akufo-Addo.",
+        "Met President Nana Akufo-Addo"
+      ],
+      "eventName": null,
+      "id": "abiy-ahmed--2021-09-08--GHA",
+      "officialId": "abiy-ahmed",
+      "purpose": "Working visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
+        {
+          "label": "COLT dataset",
+          "url": "https://doi.org/10.7910/DVN/HJK7DN"
+        }
+      ],
+      "startDate": "2021-09-08",
+      "statusHint": null,
+      "type": "bilateral_meeting"
     },
     {
       "datePrecision": "day",
@@ -6279,16 +6499,19 @@
           24.451111111
         ],
         "countryCode": "ARE",
-        "precision": "country",
         "region": "Asia"
       },
-      "endDate": "2022-01-30",
+      "endDate": "2022-01-29",
       "engagements": [],
       "eventName": null,
       "id": "abiy-ahmed--2022-01-29--ARE",
       "officialId": "abiy-ahmed",
-      "purpose": "Visit to United Arab Emirates",
+      "purpose": "Working visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -6296,7 +6519,7 @@
       ],
       "startDate": "2022-01-29",
       "statusHint": null,
-      "type": "other"
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
@@ -6331,11 +6554,10 @@
       "destination": {
         "city": "Abuja",
         "coordinates": [
-          7.3986,
-          9.0765
+          7.491388888,
+          9.055555555
         ],
         "countryCode": "NGA",
-        "precision": "country",
         "region": "Africa"
       },
       "endDate": "2022-05-26",
@@ -6345,8 +6567,12 @@
       "eventName": null,
       "id": "abiy-ahmed--2022-05-25--NGA",
       "officialId": "abiy-ahmed",
-      "purpose": "Visit to Nigeria",
+      "purpose": "Working visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -6359,22 +6585,27 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Ciudad de la Paz",
+        "city": "Malabo",
         "coordinates": [
-          10.822222222,
-          1.591666666
+          8.7737,
+          3.752063888
         ],
         "countryCode": "GNQ",
-        "precision": "country",
         "region": "Africa"
       },
-      "endDate": "2022-05-27",
-      "engagements": [],
+      "endDate": "2022-05-28",
+      "engagements": [
+        "Attended the African Union extraordinary summit."
+      ],
       "eventName": "African Union (AU) Summit",
       "id": "abiy-ahmed--2022-05-26--GNQ",
       "officialId": "abiy-ahmed",
-      "purpose": "Attended African Union (AU) Summit",
+      "purpose": "Working visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -6389,22 +6620,26 @@
       "destination": {
         "city": "Nairobi",
         "coordinates": [
-          36.8219,
-          -1.2921
+          36.817222222,
+          -1.286388888
         ],
         "countryCode": "KEN",
-        "precision": "country",
         "region": "Africa"
       },
       "endDate": "2022-05-28",
       "engagements": [
+        "Made an appearance with President Uhuru Kenyatta at the Museum Airshow Festival.",
         "Met President Uhuru Kenyatta"
       ],
       "eventName": null,
       "id": "abiy-ahmed--2022-05-28--KEN",
       "officialId": "abiy-ahmed",
-      "purpose": "Visit to Kenya",
+      "purpose": "Working visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -6423,18 +6658,22 @@
           2.039166666
         ],
         "countryCode": "SOM",
-        "precision": "country",
         "region": "Africa"
       },
       "endDate": "2022-06-09",
       "engagements": [
+        "Attended the inauguration of President Hassan Sheikh Mohamud.",
         "Gave a public address"
       ],
       "eventName": null,
       "id": "abiy-ahmed--2022-06-09--SOM",
       "officialId": "abiy-ahmed",
-      "purpose": "Visit to Somalia",
+      "purpose": "Working visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -6442,27 +6681,59 @@
       ],
       "startDate": "2022-06-09",
       "statusHint": null,
-      "type": "other"
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Djibouti City",
+        "coordinates": [
+          43.148055555,
+          11.595
+        ],
+        "countryCode": "DJI",
+        "region": "Africa"
+      },
+      "endDate": "2022-06-10",
+      "engagements": [],
+      "eventName": null,
+      "id": "abiy-ahmed--2022-06-10--DJI",
+      "officialId": "abiy-ahmed",
+      "purpose": "Working visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        }
+      ],
+      "startDate": "2022-06-10",
+      "statusHint": null,
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
       "destination": {
         "city": "Nairobi",
         "coordinates": [
-          36.8219,
-          -1.2921
+          36.817222222,
+          -1.286388888
         ],
         "countryCode": "KEN",
-        "precision": "country",
         "region": "Africa"
       },
       "endDate": "2022-07-05",
-      "engagements": [],
+      "engagements": [
+        "Met with Sudanese leader Abdel Fattah al-Burhan in Nairobi."
+      ],
       "eventName": "Intergovernmental Authority on Development (IGAD) Summit",
       "id": "abiy-ahmed--2022-07-05--KEN",
       "officialId": "abiy-ahmed",
-      "purpose": "Attended Intergovernmental Authority on Development (IGAD) Summit",
+      "purpose": "Working visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -6470,7 +6741,7 @@
       ],
       "startDate": "2022-07-05",
       "statusHint": null,
-      "type": "summit"
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
@@ -6533,13 +6804,12 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Djibouti",
+        "city": "Djibouti City",
         "coordinates": [
           43.148055555,
           11.595
         ],
         "countryCode": "DJI",
-        "precision": "country",
         "region": "Africa"
       },
       "endDate": "2022-09-14",
@@ -6549,8 +6819,12 @@
       "eventName": null,
       "id": "abiy-ahmed--2022-09-14--DJI",
       "officialId": "abiy-ahmed",
-      "purpose": "Visit to Djibouti",
+      "purpose": "Official visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -6593,17 +6867,18 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Washington",
+        "city": "Washington, D.C.",
         "coordinates": [
-          -77.0369,
-          38.9072
+          -77.036666666,
+          38.895
         ],
         "countryCode": "USA",
-        "precision": "country",
         "region": "Americas"
       },
       "endDate": "2022-12-15",
-      "engagements": [],
+      "engagements": [
+        "Attended the United States–Africa Leaders Summit 2022."
+      ],
       "eventName": "Attended the U.S.-Africa Leaders' Summit.",
       "id": "abiy-ahmed--2022-12-13--USA",
       "officialId": "abiy-ahmed",
@@ -6612,6 +6887,10 @@
         {
           "label": "US Office of the Historian",
           "url": "https://history.state.gov/departmenthistory/visits"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
         },
         {
           "label": "COLT dataset",
@@ -6662,18 +6941,21 @@
           15.60308
         ],
         "countryCode": "SDN",
-        "precision": "country",
         "region": "Africa"
       },
-      "endDate": "2023-01-27",
+      "endDate": "2023-01-26",
       "engagements": [
         "Met Chairman of the Transitional Sovereignty Council Abdel Fattah al-Burhan"
       ],
       "eventName": null,
       "id": "abiy-ahmed--2023-01-26--SDN",
       "officialId": "abiy-ahmed",
-      "purpose": "Visit to Sudan",
+      "purpose": "Working visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -6747,22 +7029,26 @@
       "destination": {
         "city": "Paris",
         "coordinates": [
-          2.3522,
-          48.8566
+          2.352222222,
+          48.856666666
         ],
         "countryCode": "FRA",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2023-02-08",
       "engagements": [
+        "Met with President Emmanuel Macron.",
         "Met President Emmanuel Macron"
       ],
       "eventName": null,
       "id": "abiy-ahmed--2023-02-07--FRA",
       "officialId": "abiy-ahmed",
-      "purpose": "Visit to France",
+      "purpose": "Official visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -6841,24 +7127,28 @@
           4.853888888
         ],
         "countryCode": "SSD",
-        "precision": "country",
         "region": "Africa"
       },
-      "endDate": "2023-03-13",
+      "endDate": "2023-03-14",
       "engagements": [
+        "Met with President Salva Kiir.",
         "Met President Salva Kiir"
       ],
       "eventName": null,
-      "id": "abiy-ahmed--2023-03-13--SSD",
+      "id": "abiy-ahmed--2023-03-14--SSD",
       "officialId": "abiy-ahmed",
-      "purpose": "Visit to South Sudan",
+      "purpose": "Working visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2023-03-13",
+      "startDate": "2023-03-14",
       "statusHint": null,
       "type": "official_visit"
     },
@@ -6925,23 +7215,26 @@
       "destination": {
         "city": "Paris",
         "coordinates": [
-          2.3522,
-          48.8566
+          2.352222222,
+          48.856666666
         ],
         "countryCode": "FRA",
-        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2023-06-24",
+      "endDate": "2023-06-23",
       "engagements": [
-        "Met President Emmanuel Macron",
-        "Gave a public address"
+        "Attended the Summit for a New Global Financing Pact.",
+        "Met President Emmanuel Macron"
       ],
       "eventName": "Summit for a New Global Financing Pact",
       "id": "abiy-ahmed--2023-06-22--FRA",
       "officialId": "abiy-ahmed",
-      "purpose": "Attended Summit for a New Global Financing Pact",
+      "purpose": "Working visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -6956,23 +7249,26 @@
       "destination": {
         "city": "Cairo",
         "coordinates": [
-          31.2357,
-          30.0444
+          31.235833333,
+          30.044444444
         ],
         "countryCode": "EGY",
-        "precision": "country",
         "region": "Africa"
       },
       "endDate": "2023-07-13",
       "engagements": [
-        "Met President Abdel Fattah al-Sisi",
-        "Gave a public address"
+        "Met with President Abdel Fattah el-Sisi and discussed the Grand Ethiopian Renaissance Dam (GERD) and bilateral ties.",
+        "Met President Abdel Fattah al-Sisi"
       ],
       "eventName": "Summit of Leaders of the Neighboring Countries of Sudan",
       "id": "abiy-ahmed--2023-07-12--EGY",
       "officialId": "abiy-ahmed",
-      "purpose": "Attended Summit of Leaders of the Neighboring Countries of Sudan",
+      "purpose": "Official visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -6980,29 +7276,33 @@
       ],
       "startDate": "2023-07-12",
       "statusHint": null,
-      "type": "summit"
+      "type": "bilateral_meeting"
     },
     {
       "datePrecision": "day",
       "destination": {
         "city": "Rome",
         "coordinates": [
-          12.4964,
-          41.9028
+          12.482777777,
+          41.893055555
         ],
         "countryCode": "ITA",
-        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2023-07-24",
+      "endDate": "2023-07-25",
       "engagements": [
-        "Met Prime Minister Giorgia Meloni"
+        "Attended the UN Food Systems Summit and the International Conference on Development and Migration.",
+        "Attended the UN Food Systems Summit and the International Development and Migration Conference."
       ],
       "eventName": "International Conference on Development and Migration",
       "id": "abiy-ahmed--2023-07-23--ITA",
       "officialId": "abiy-ahmed",
-      "purpose": "Attended International Conference on Development and Migration and Italy-Horn of Africa Meeting",
+      "purpose": "Working visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -7010,29 +7310,33 @@
       ],
       "startDate": "2023-07-23",
       "statusHint": null,
-      "type": "conference"
+      "type": "summit"
     },
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Moscow",
+        "city": "Saint Petersburg",
         "coordinates": [
-          37.6175,
-          55.750555555
+          30.316666666,
+          59.95
         ],
         "countryCode": "RUS",
-        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2023-07-29",
+      "endDate": "2023-07-26",
       "engagements": [
+        "Attended the 2023 Russia–Africa Summit.",
         "Met President Vladimir Putin"
       ],
       "eventName": "Russia-Africa Summit",
       "id": "abiy-ahmed--2023-07-26--RUS",
       "officialId": "abiy-ahmed",
-      "purpose": "Attended Russia-Africa Summit",
+      "purpose": "Working visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -7055,6 +7359,7 @@
       },
       "endDate": "2023-08-24",
       "engagements": [
+        "Attended the 15th BRICS summit.",
         "Gave a public address"
       ],
       "eventName": "15th BRICS summit",
@@ -7080,29 +7385,32 @@
       "destination": {
         "city": "Beijing",
         "coordinates": [
-          116.4074,
-          39.9042
+          116.407526,
+          39.90403
         ],
         "countryCode": "CHN",
-        "precision": "country",
         "region": "Asia"
       },
-      "endDate": "2023-10-21",
+      "endDate": "2023-10-20",
       "engagements": [
-        "Met General Secretary Xi Jinping",
-        "Gave a public address"
+        "Attended the Belt and Road Forum for International Cooperation and met with President Xi Jinping.",
+        "Met General Secretary Xi Jinping"
       ],
       "eventName": "Belt and Road Forum for International Cooperation",
-      "id": "abiy-ahmed--2023-10-16--CHN",
+      "id": "abiy-ahmed--2023-10-17--CHN",
       "officialId": "abiy-ahmed",
-      "purpose": "Attended Belt and Road Forum for International Cooperation",
+      "purpose": "Official visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2023-10-16",
+      "startDate": "2023-10-17",
       "statusHint": null,
       "type": "conference"
     },
@@ -7111,8 +7419,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -7175,7 +7483,6 @@
           48.208333333
         ],
         "countryCode": "AUT",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2023-11-27",
@@ -7184,18 +7491,22 @@
         "Gave a public address"
       ],
       "eventName": "General Conference of the UN Industrial Development Organisation",
-      "id": "abiy-ahmed--2023-11-27--AUT",
+      "id": "abiy-ahmed--2023-11-26--AUT",
       "officialId": "abiy-ahmed",
-      "purpose": "Attended General Conference of the UN Industrial Development Organisation",
+      "purpose": "Official visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2023-11-27",
+      "startDate": "2023-11-26",
       "statusHint": null,
-      "type": "conference"
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
@@ -7206,16 +7517,21 @@
           50.0875
         ],
         "countryCode": "CZE",
-        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2023-11-29",
-      "engagements": [],
+      "endDate": "2023-11-28",
+      "engagements": [
+        "Received a ceremonial welcome from Prime Minister Petr Fiala."
+      ],
       "eventName": null,
       "id": "abiy-ahmed--2023-11-27--CZE",
       "officialId": "abiy-ahmed",
-      "purpose": "Visit to Czechia",
+      "purpose": "Official visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -7223,7 +7539,7 @@
       ],
       "startDate": "2023-11-27",
       "statusHint": null,
-      "type": "other"
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
@@ -7323,22 +7639,26 @@
       "destination": {
         "city": "Rome",
         "coordinates": [
-          12.4964,
-          41.9028
+          12.482777777,
+          41.893055555
         ],
         "countryCode": "ITA",
-        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2024-01-31",
+      "endDate": "2024-01-29",
       "engagements": [
+        "Attended the 2024 Italy–Africa Summit.",
         "Met Prime Minister Giorgia Meloni"
       ],
       "eventName": "Italy-Africa Summit",
       "id": "abiy-ahmed--2024-01-28--ITA",
       "officialId": "abiy-ahmed",
-      "purpose": "Attended Italy-Africa Summit",
+      "purpose": "Working visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -7353,22 +7673,25 @@
       "destination": {
         "city": "Nairobi",
         "coordinates": [
-          36.8219,
-          -1.2921
+          36.817222222,
+          -1.286388888
         ],
         "countryCode": "KEN",
-        "precision": "country",
         "region": "Africa"
       },
-      "endDate": "2024-02-29",
+      "endDate": "2024-02-28",
       "engagements": [
         "Met President William Ruto"
       ],
       "eventName": null,
       "id": "abiy-ahmed--2024-02-27--KEN",
       "officialId": "abiy-ahmed",
-      "purpose": "Visit to Kenya",
+      "purpose": "Official visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -7387,10 +7710,9 @@
           -6.1835
         ],
         "countryCode": "TZA",
-        "precision": "country",
         "region": "Africa"
       },
-      "endDate": "2024-03-01",
+      "endDate": "2024-03-02",
       "engagements": [
         "Met President Samia Suluhu Hassan",
         "Signed agreements"
@@ -7398,8 +7720,12 @@
       "eventName": null,
       "id": "abiy-ahmed--2024-02-29--TZA",
       "officialId": "abiy-ahmed",
-      "purpose": "Visit to Tanzania",
+      "purpose": "Official visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -7418,18 +7744,22 @@
           -1.9525
         ],
         "countryCode": "RWA",
-        "precision": "country",
         "region": "Africa"
       },
       "endDate": "2024-04-07",
       "engagements": [
+        "Attended the 30th commemoration of the Rwandan genocide (Kwibuka 30).",
         "Met President Paul Kagame"
       ],
       "eventName": null,
       "id": "abiy-ahmed--2024-04-06--RWA",
       "officialId": "abiy-ahmed",
-      "purpose": "Visit to Rwanda",
+      "purpose": "Working visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -7474,29 +7804,32 @@
       "destination": {
         "city": "Seoul",
         "coordinates": [
-          126.978,
-          37.5665
+          126.99,
+          37.56
         ],
         "countryCode": "KOR",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2024-06-04",
       "engagements": [
-        "Met President Yoon Suk-yeol",
-        "Signed agreements"
+        "Attended the 2024 South Korea–Africa Summit.",
+        "Met President Yoon Suk-yeol"
       ],
       "eventName": "Korea-Africa Summit",
-      "id": "abiy-ahmed--2024-06-01--KOR",
+      "id": "abiy-ahmed--2024-06-02--KOR",
       "officialId": "abiy-ahmed",
-      "purpose": "Attended Korea-Africa Summit",
+      "purpose": "Working visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2024-06-01",
+      "startDate": "2024-06-02",
       "statusHint": null,
       "type": "summit"
     },
@@ -7520,8 +7853,12 @@
       "eventName": null,
       "id": "abiy-ahmed--2024-06-04--SGP",
       "officialId": "abiy-ahmed",
-      "purpose": "Visit to Singapore",
+      "purpose": "Official visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -7534,24 +7871,28 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Khartoum",
+        "city": "Port Sudan",
         "coordinates": [
-          32.52654,
-          15.60308
+          37.21644,
+          19.61745
         ],
         "countryCode": "SDN",
-        "precision": "country",
         "region": "Africa"
       },
-      "endDate": "2024-07-10",
+      "endDate": "2024-07-09",
       "engagements": [
+        "Visited Sudanese army chief Abdel Fattah al-Burhan on the Red Sea coast.",
         "Met Chairman of the Transitional Sovereignty Council Abdel Fattah al-Burhan"
       ],
       "eventName": null,
       "id": "abiy-ahmed--2024-07-09--SDN",
       "officialId": "abiy-ahmed",
-      "purpose": "Visit to Sudan",
+      "purpose": "Working visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -7566,30 +7907,34 @@
       "destination": {
         "city": "Beijing",
         "coordinates": [
-          116.4074,
-          39.9042
+          116.407526,
+          39.90403
         ],
         "countryCode": "CHN",
-        "precision": "country",
         "region": "Asia"
       },
-      "endDate": "2024-09-05",
+      "endDate": "2024-09-06",
       "engagements": [
+        "Attended the 2024 Forum on China–Africa Cooperation summit.",
         "Met General Secretary Xi Jinping"
       ],
       "eventName": "Forum on China-Africa Cooperation (FOCAC)",
-      "id": "abiy-ahmed--2024-09-03--CHN",
+      "id": "abiy-ahmed--2024-09-04--CHN",
       "officialId": "abiy-ahmed",
-      "purpose": "Attended Forum on China-Africa Cooperation (FOCAC)",
+      "purpose": "Working visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2024-09-03",
+      "startDate": "2024-09-04",
       "statusHint": null,
-      "type": "conference"
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -7604,8 +7949,8 @@
       },
       "endDate": "2024-10-23",
       "engagements": [
-        "Met President Vladimir Putin",
-        "Signed agreements"
+        "Attended the 16th BRICS summit and met with President Vladimir Putin.",
+        "Met President Vladimir Putin"
       ],
       "eventName": "Meeting with Prime Minister of Ethiopia Abiy Ahmed",
       "id": "abiy-ahmed--2024-10-23--RUS",
@@ -7618,7 +7963,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/16th_BRICS_summit"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
         },
         {
           "label": "COLT dataset",
@@ -7638,7 +7983,6 @@
           3.147777777
         ],
         "countryCode": "MYS",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2024-10-26",
@@ -7648,8 +7992,12 @@
       "eventName": null,
       "id": "abiy-ahmed--2024-10-25--MYS",
       "officialId": "abiy-ahmed",
-      "purpose": "Visit to Malaysia",
+      "purpose": "Official visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -7759,21 +8107,26 @@
         "countryCode": "FRA",
         "region": "Europe"
       },
-      "endDate": "2025-05-25",
+      "endDate": "2025-05-22",
       "engagements": [
+        "Met with President Emmanuel Macron.",
         "Met President Emmanuel Macron"
       ],
       "eventName": null,
-      "id": "abiy-ahmed--2025-05-22--FRA",
+      "id": "abiy-ahmed--2025-05-21--FRA",
       "officialId": "abiy-ahmed",
-      "purpose": "Visit to France",
+      "purpose": "Official visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2025-05-22",
+      "startDate": "2025-05-21",
       "statusHint": null,
       "type": "official_visit"
     },
@@ -7788,21 +8141,26 @@
         "countryCode": "ITA",
         "region": "Europe"
       },
-      "endDate": "2025-05-27",
+      "endDate": "2025-05-26",
       "engagements": [
+        "Met with Prime Minister Giorgia Meloni.",
         "Met Prime Minister Giorgia Meloni"
       ],
       "eventName": null,
-      "id": "abiy-ahmed--2025-05-26--ITA",
+      "id": "abiy-ahmed--2025-05-25--ITA",
       "officialId": "abiy-ahmed",
-      "purpose": "Visit to Italy",
+      "purpose": "Official visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2025-05-26",
+      "startDate": "2025-05-25",
       "statusHint": null,
       "type": "official_visit"
     },
@@ -7847,17 +8205,17 @@
       },
       "endDate": "2025-07-07",
       "engagements": [
-        "Met President Luiz Inacio Lula da Silva",
-        "Gave a public address"
+        "Met with President Luiz Inácio Lula da Silva ahead of the summit.",
+        "Met President Luiz Inacio Lula da Silva"
       ],
       "eventName": "17th BRICS summit",
       "id": "abiy-ahmed--2025-07-06--BRA",
       "officialId": "abiy-ahmed",
-      "purpose": "Attended the 17th BRICS summit",
+      "purpose": "Attended the 17th BRICS summit.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/17th_BRICS_summit"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
         },
         {
           "label": "COLT dataset",
@@ -7944,24 +8302,136 @@
       },
       "endDate": "2025-11-23",
       "engagements": [
-        "Met President Cyril Ramaphosa",
-        "Gave a public address"
+        "Attended the pre-G20 African leaders' meeting.",
+        "Met President Cyril Ramaphosa"
       ],
       "eventName": "2025 G20 Johannesburg summit",
-      "id": "abiy-ahmed--2025-11-22--ZAF",
+      "id": "abiy-ahmed--2025-11-21--ZAF",
       "officialId": "abiy-ahmed",
-      "purpose": "Attended the 2025 G20 Johannesburg summit",
+      "purpose": "Working visit.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/2025_G20_Johannesburg_summit"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
         },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2025-11-22",
+      "startDate": "2025-11-21",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Baku",
+        "coordinates": [
+          49.835183333,
+          40.366655555
+        ],
+        "countryCode": "AZE",
+        "region": "Asia"
+      },
+      "endDate": "2026-02-28",
+      "engagements": [],
+      "eventName": null,
+      "id": "abiy-ahmed--2026-02-26--AZE",
+      "officialId": "abiy-ahmed",
+      "purpose": "Official visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        }
+      ],
+      "startDate": "2026-02-26",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Abu Dhabi",
+        "coordinates": [
+          54.396944444,
+          24.451111111
+        ],
+        "countryCode": "ARE",
+        "region": "Asia"
+      },
+      "endDate": "2026-03-12",
+      "engagements": [],
+      "eventName": null,
+      "id": "abiy-ahmed--2026-03-12--ARE",
+      "officialId": "abiy-ahmed",
+      "purpose": "Working visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        }
+      ],
+      "startDate": "2026-03-12",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Djibouti City",
+        "coordinates": [
+          43.148055555,
+          11.595
+        ],
+        "countryCode": "DJI",
+        "region": "Africa"
+      },
+      "endDate": "2026-05-09",
+      "engagements": [
+        "Attended the presidential inauguration of President Ismaïl Omar Guelleh."
+      ],
+      "eventName": null,
+      "id": "abiy-ahmed--2026-05-09--DJI",
+      "officialId": "abiy-ahmed",
+      "purpose": "Working visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        }
+      ],
+      "startDate": "2026-05-09",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Nairobi",
+        "coordinates": [
+          36.817222222,
+          -1.286388888
+        ],
+        "countryCode": "KEN",
+        "region": "Africa"
+      },
+      "endDate": "2026-05-12",
+      "engagements": [
+        "Attended the Africa Forward Summit."
+      ],
+      "eventName": null,
+      "id": "abiy-ahmed--2026-05-12--KEN",
+      "officialId": "abiy-ahmed",
+      "purpose": "Working visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        }
+      ],
+      "startDate": "2026-05-12",
       "statusHint": null,
       "type": "summit"
     },
@@ -7978,6 +8448,7 @@
       },
       "endDate": "2026-09-12",
       "engagements": [
+        "Attended the 18th BRICS summit.",
         "Leaders of full member countries"
       ],
       "eventName": "18th BRICS Summit",
@@ -7991,10 +8462,102 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_India"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
         }
       ],
       "startDate": "2026-09-12",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Nairobi",
+        "coordinates": [
+          36.817222222,
+          -1.286388888
+        ],
+        "countryCode": "KEN",
+        "region": "Africa"
+      },
+      "endDate": "2026-10-22",
+      "engagements": [
+        "Met with President William Ruto."
+      ],
+      "eventName": null,
+      "id": "abiy-ahmed--2026-10-20--KEN",
+      "officialId": "abiy-ahmed",
+      "purpose": "Working visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        }
+      ],
+      "startDate": "2026-10-20",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Moscow",
+        "coordinates": [
+          37.6175,
+          55.750555555
+        ],
+        "countryCode": "RUS",
+        "region": "Europe"
+      },
+      "endDate": "2026-10-28",
+      "engagements": [
+        "Attended the third Russia–Africa Summit, where he delivered an address highlighting food security, energy and skills transfer, and cooperation on a nuclear power plant.",
+        "Held talks with President Vladimir Putin at the Kremlin on the sidelines."
+      ],
+      "eventName": "Meeting with Prime Minister of Ethiopia Abiy Ahmed",
+      "id": "abiy-ahmed--2026-10-28--RUS",
+      "officialId": "abiy-ahmed",
+      "purpose": "Meeting with Prime Minister of Ethiopia Abiy Ahmed",
+      "sources": [
+        {
+          "label": "Kremlin (CC BY 4.0)",
+          "url": "http://en.kremlin.ru/events/president/news/81112"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        }
+      ],
+      "startDate": "2026-10-28",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Antalya",
+        "coordinates": [
+          30.69556,
+          36.90812
+        ],
+        "countryCode": "TUR",
+        "region": "Asia"
+      },
+      "endDate": "2026-11-11",
+      "engagements": [
+        "Attended the COP31 Leaders' Summit and held bilateral talks with President Recep Tayyip Erdoğan on the sidelines."
+      ],
+      "eventName": null,
+      "id": "abiy-ahmed--2026-11-10--TUR",
+      "officialId": "abiy-ahmed",
+      "purpose": "Working visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Abiy_Ahmed"
+        }
+      ],
+      "startDate": "2026-11-10",
       "statusHint": null,
       "type": "summit"
     },
@@ -10645,8 +11208,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",

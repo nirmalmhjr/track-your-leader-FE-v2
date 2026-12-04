@@ -23,10 +23,21 @@
         },
         {
           "categories": [
+            "legislator"
+          ],
+          "endDate": "2015-03-21",
+          "id": "hage-geingob-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1990-03-21",
+          "title": "Member of the National Assembly of Namibia"
+        },
+        {
+          "categories": [
             "head_of_government"
           ],
           "endDate": "2015-03-20",
-          "id": "hage-geingob-p2",
+          "id": "hage-geingob-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2012-12-04",
@@ -37,7 +48,7 @@
             "minister"
           ],
           "endDate": "2012-12-04",
-          "id": "hage-geingob-p3",
+          "id": "hage-geingob-p4",
           "ministry": "Ministry of Trade and Industry",
           "portfolio": "trade",
           "startDate": "2008-04-08",
@@ -48,7 +59,7 @@
             "head_of_government"
           ],
           "endDate": "2002-08-28",
-          "id": "hage-geingob-p4",
+          "id": "hage-geingob-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "1990-03-21",
@@ -250,10 +261,32 @@
         },
         {
           "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2025-03-21",
+          "id": "netumbo-nandi-ndaitwah-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2024-02-04",
+          "title": "Vice President of Namibia"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2012-12-04",
+          "id": "netumbo-nandi-ndaitwah-p5",
+          "ministry": "Ministry of Environment and Tourism",
+          "portfolio": "environment",
+          "startDate": "2010-03-21",
+          "title": "Minister of Environment and Tourism"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": null,
-          "id": "netumbo-nandi-ndaitwah-p4",
+          "id": "netumbo-nandi-ndaitwah-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": "1990-01-01",
@@ -418,65 +451,6 @@
       "wikidataId": "Q5360975"
     },
     {
-      "aliases": [
-        "Saara Kuugongelwa-Amadhila",
-        "Sara kuugongelwa-Amandhila"
-      ],
-      "countryCode": "NAM",
-      "fullName": "Saara Kuugongelwa",
-      "id": "saara-kuugongelwa",
-      "party": "SWAPO Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2020_Saara_Kuugongelwa-Amadhila_(cropped)_2.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "head_of_government"
-          ],
-          "endDate": "2025-03-21",
-          "id": "saara-kuugongelwa-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2015-03-21",
-          "title": "Prime Minister of the Republic of Namibia"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2015-03-21",
-          "id": "saara-kuugongelwa-p2",
-          "ministry": "Ministry of Finance",
-          "portfolio": "finance",
-          "startDate": "2003-01-01",
-          "title": "Minister of Finance"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "saara-kuugongelwa-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the National Assembly of Namibia",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q7395683"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Saara_Kuugongelwa"
-        }
-      ],
-      "summary": "Saara Kuugongelwa-Amadhila (born 12 October 1967) is a Namibian politician serving as the Speaker of the National Assembly of Namibia since 21 March 2025. She served as the Prime Minister of Namibia from 2015 to 2025.",
-      "wikidataId": "Q7395683"
-    },
-    {
       "aliases": [],
       "countryCode": "NAM",
       "fullName": "Lucia Witbooi",
@@ -492,15 +466,26 @@
           "id": "lucia-witbooi-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
+          "startDate": "2025-03-22",
           "title": "Vice President"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": null,
+          "id": "lucia-witbooi-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2025-03-22",
+          "title": "Vice President of Namibia"
         },
         {
           "categories": [
             "legislator"
           ],
-          "endDate": null,
-          "id": "lucia-witbooi-p2",
+          "endDate": "2025-03-21",
+          "id": "lucia-witbooi-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2009-01-01",
@@ -508,6 +493,10 @@
         }
       ],
       "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q6696677"
+        },
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/namibia/"
@@ -519,6 +508,76 @@
       ],
       "summary": "Lucia Witbooi (born 21 March 1961) is a Namibian teacher and politician has been the 4th Vice President of Namibia since 2025. Prior to her tenure as vice president she was a member of the National Assembly from 2009 to 2025.",
       "wikidataId": "Q6696677"
+    },
+    {
+      "aliases": [
+        "Marco Mukoso Hausiku"
+      ],
+      "countryCode": "NAM",
+      "fullName": "Marco Hausiku",
+      "id": "marco-hausiku",
+      "party": "SWAPO Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Marco_Hausiku_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2015-03-21",
+          "id": "marco-hausiku-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2010-03-21",
+          "title": "Deputy Prime Minister of Namibia"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2010-03-21",
+          "id": "marco-hausiku-p2",
+          "ministry": "Ministry of Foreign Affairs of Namibia",
+          "portfolio": "foreign_affairs",
+          "startDate": "2004-05-27",
+          "title": "Minister of Foreign Affairs of Namibia"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "marco-hausiku-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the National Assembly of Namibia",
+          "undated": true
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "marco-hausiku-p4",
+          "ministry": "Ministry of Labour",
+          "portfolio": "labour",
+          "startDate": null,
+          "title": "Minister of Labour",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1893781"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Marco_Hausiku"
+        }
+      ],
+      "summary": "Marco Mukoso Hausiku (25 November 1953 – 26 August 2021) was a Namibian politician who was Deputy-Prime Minister of Namibia from 2010 to 2015. Previously, he served as Minister of Foreign Affairs from 2004 to 2010.",
+      "wikidataId": "Q1893781"
     },
     {
       "aliases": [],
@@ -688,8 +747,19 @@
           "categories": [
             "minister"
           ],
-          "endDate": "2015-03-21",
+          "endDate": "2018-02-08",
           "id": "albert-kawana-p4",
+          "ministry": "Ministry of Justice",
+          "portfolio": "justice",
+          "startDate": "2015-03-21",
+          "title": "Minister of Justice"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2015-03-21",
+          "id": "albert-kawana-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "2008-01-01",
@@ -697,10 +767,21 @@
         },
         {
           "categories": [
+            "minister"
+          ],
+          "endDate": "2015-03-21",
+          "id": "albert-kawana-p6",
+          "ministry": "Ministry of Presidential Affairs",
+          "portfolio": null,
+          "startDate": "2005-03-21",
+          "title": "Minister of Presidential Affairs"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": null,
-          "id": "albert-kawana-p5",
+          "id": "albert-kawana-p7",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -742,10 +823,21 @@
         },
         {
           "categories": [
+            "minister"
+          ],
+          "endDate": "2018-01-01",
+          "id": "alpheus-naruseb-p2",
+          "ministry": "Ministry of Works and Transport",
+          "portfolio": "transport",
+          "startDate": "2015-01-01",
+          "title": "Minister of Works and Transport"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": null,
-          "id": "alpheus-naruseb-p2",
+          "id": "alpheus-naruseb-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -814,94 +906,50 @@
       "wikidataId": "Q88371956"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Bernhardt Martin Esau"
+      ],
       "countryCode": "NAM",
-      "fullName": "Anton von Wietersheim",
-      "id": "anton-von-wietersheim",
+      "fullName": "Bernhardt Esau",
+      "id": "bernhardt-esau",
       "party": "SWAPO Party",
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bernard_Esau%2C_Minister_of_Fisheries_and_Marine_Resources%2C_Namibia.jpg?width=160",
       "positions": [
         {
           "categories": [
             "minister"
           ],
-          "endDate": "1993-01-01",
-          "id": "anton-von-wietersheim-p1",
-          "ministry": "Ministry of Agriculture, Water and Forestry of Namibia",
+          "endDate": "2019-11-13",
+          "id": "bernhardt-esau-p1",
+          "ministry": "Ministry of Fisheries and Marine Resources",
           "portfolio": "agriculture",
-          "startDate": "1992-01-01",
-          "title": "Minister of Agriculture, Water and Forestry of Namibia"
+          "startDate": "2010-03-21",
+          "title": "Minister of Fisheries and Marine Resources"
         },
         {
           "categories": [
             "legislator"
           ],
-          "endDate": null,
-          "id": "anton-von-wietersheim-p2",
+          "endDate": "2019-01-01",
+          "id": "bernhardt-esau-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
-          "title": "Member of the National Assembly of Namibia",
-          "undated": true
+          "startDate": "1995-01-01",
+          "title": "Member of the National Assembly of Namibia"
         }
       ],
       "sources": [
         {
           "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q596524"
+          "url": "https://www.wikidata.org/wiki/Q16189036"
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Anton_von_Wietersheim"
+          "url": "https://en.wikipedia.org/wiki/Bernhardt_Esau"
         }
       ],
-      "summary": "Anton von Wietersheim (born 10 June 1951) is a Namibian politician. Wietersheim was a member of the Constituent Assembly of Namibia from 1989 to 1990 and was elected to the National Assembly as a SWAPO candidate in 1990.",
-      "wikidataId": "Q596524"
-    },
-    {
-      "aliases": [],
-      "countryCode": "NAM",
-      "fullName": "Bernard Haufiku",
-      "id": "bernard-haufiku",
-      "party": "SWAPO Party",
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2018-12-19",
-          "id": "bernard-haufiku-p1",
-          "ministry": "Ministry of Health and Social Services",
-          "portfolio": "health",
-          "startDate": "2015-01-01",
-          "title": "Minister of Health and Social Services"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "bernard-haufiku-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the National Assembly of Namibia",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q50356043"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Bernard_Haufiku"
-        }
-      ],
-      "summary": "Bernard Shidute Haufiku is a Namibian medical doctor and politician. He served as Minister of Health and Social Services from 2015 to 2018.",
-      "wikidataId": "Q50356043"
+      "summary": "Bernhardt Martin Esau (born 9 December 1957) is a Namibian politician. A member of the South West Africa People's Organization (SWAPO), Esau has been a member of the National Assembly since being nominated by President Sam Nujoma and subsequently elected in the 1994 Namibian general election.",
+      "wikidataId": "Q16189036"
     },
     {
       "aliases": [
@@ -934,6 +982,17 @@
           "portfolio": "finance",
           "startDate": "2015-03-21",
           "title": "Minister of Finance"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2015-03-21",
+          "id": "calle-schlettwein-p3",
+          "ministry": "Ministry of Trade and Industry",
+          "portfolio": "trade",
+          "startDate": "2012-12-04",
+          "title": "Minister of Trade and Industry"
         }
       ],
       "sources": [
@@ -967,6 +1026,17 @@
           "portfolio": null,
           "startDate": null,
           "title": "Minister in the Presidency"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "charles-mubita-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2025-03-20",
+          "title": "Member of the National Assembly of Namibia"
         }
       ],
       "sources": [
@@ -1183,13 +1253,12 @@
           "categories": [
             "legislator"
           ],
-          "endDate": null,
+          "endDate": "2025-03-21",
           "id": "doreen-sioka-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
-          "title": "Member of the National Assembly of Namibia",
-          "undated": true
+          "startDate": "1994-01-01",
+          "title": "Member of the National Assembly of Namibia"
         }
       ],
       "sources": [
@@ -1371,51 +1440,6 @@
     {
       "aliases": [],
       "countryCode": "NAM",
-      "fullName": "Erkki Nghimtina",
-      "id": "erkki-nghimtina",
-      "party": "SWAPO Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Erkki_Nghimtina.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2005-01-01",
-          "id": "erkki-nghimtina-p1",
-          "ministry": "Ministry of Defence",
-          "portfolio": "defence",
-          "startDate": "1997-01-01",
-          "title": "Minister of Defence"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "erkki-nghimtina-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the National Assembly of Namibia",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q1325785"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Erkki_Nghimtina"
-        }
-      ],
-      "summary": "Erkki Nghimtina (16 September 1947 – 8 February 2026) was a Namibian politician and military officer in the Namibia Defence Force (NDF). A member of the South West Africa People's Organization (SWAPO), Nghimtina served as member of the National Assembly of Namibia from 1995 to 2020.",
-      "wikidataId": "Q1325785"
-    },
-    {
-      "aliases": [],
-      "countryCode": "NAM",
       "fullName": "Esperance Luvindao",
       "id": "esperance-luvindao",
       "party": null,
@@ -1429,7 +1453,7 @@
           "id": "esperance-luvindao-p1",
           "ministry": "Ministry of Health and Social Services",
           "portfolio": "health",
-          "startDate": null,
+          "startDate": "2025-03-22",
           "title": "Minister of Health and Social Services"
         }
       ],
@@ -1443,7 +1467,7 @@
           "url": "https://en.wikipedia.org/wiki/Esperance_Luvindao"
         }
       ],
-      "summary": "Esperance Luvindao is a Namibian politician, medical doctor, public health advocate, humanitarian, and international speaker. In March 2025, Luvindao was appointed as Namibia's Minister of Health and Social Services, making her the youngest health minister in African history, and the second youngest Health Minister in global history, second to Minister Ariana Campero of Bolivia, appointed at the age of 28.",
+      "summary": "Esperance Luvindao is a Namibian politician, medical doctor, public health advocate, and international speaker. In March 2025, Luvindao was appointed Namibia's Minister of Health and Social Services, making her the youngest health minister in African history.",
       "wikidataId": "Q110935245"
     },
     {
@@ -1510,6 +1534,17 @@
           "portfolio": "labour",
           "startDate": null,
           "title": "Minister of Justice and Labor Relations"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "fillemon-wise-emmanuel-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2025-01-01",
+          "title": "Member of the National Assembly of Namibia"
         }
       ],
       "sources": [
@@ -1570,13 +1605,23 @@
           "categories": [
             "legislator"
           ],
-          "endDate": null,
+          "endDate": "2020-01-01",
           "id": "frans-kapofi-p4",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
-          "title": "Member of the National Assembly of Namibia",
-          "undated": true
+          "startDate": "2015-01-01",
+          "title": "Member of the National Assembly of Namibia"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2018-02-08",
+          "id": "frans-kapofi-p5",
+          "ministry": "Ministry of Presidential Affairs",
+          "portfolio": null,
+          "startDate": "2015-03-21",
+          "title": "Minister of Presidential Affairs"
         }
       ],
       "sources": [
@@ -1692,8 +1737,19 @@
           "categories": [
             "minister"
           ],
-          "endDate": "2004-01-01",
+          "endDate": "2010-01-01",
           "id": "helmut-angula-p1",
+          "ministry": "Ministry of Works and Transport",
+          "portfolio": "transport",
+          "startDate": "2008-01-01",
+          "title": "Minister of Works and Transport"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2004-01-01",
+          "id": "helmut-angula-p2",
           "ministry": "Ministry of Agriculture, Water and Forestry of Namibia",
           "portfolio": "agriculture",
           "startDate": "1996-01-01",
@@ -1704,7 +1760,7 @@
             "minister"
           ],
           "endDate": "1996-01-01",
-          "id": "helmut-angula-p2",
+          "id": "helmut-angula-p3",
           "ministry": "Ministry of Finance",
           "portfolio": "finance",
           "startDate": "1995-01-01",
@@ -1715,7 +1771,7 @@
             "legislator"
           ],
           "endDate": null,
-          "id": "helmut-angula-p3",
+          "id": "helmut-angula-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -1808,6 +1864,84 @@
     {
       "aliases": [],
       "countryCode": "NAM",
+      "fullName": "Immanuel Ngatjizeko",
+      "id": "immanuel-ngatjizeko",
+      "party": "SWAPO Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/ImmanuelNgatjizeko.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2018-02-01",
+          "id": "immanuel-ngatjizeko-p1",
+          "ministry": "Ministry of Presidential Affairs",
+          "portfolio": null,
+          "startDate": "2018-02-01",
+          "title": "Minister of Presidential Affairs"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2018-01-01",
+          "id": "immanuel-ngatjizeko-p2",
+          "ministry": "Ministry of Trade and Industry",
+          "portfolio": "trade",
+          "startDate": "2015-01-01",
+          "title": "Minister of Trade and Industry"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2012-01-01",
+          "id": "immanuel-ngatjizeko-p3",
+          "ministry": "Ministry of Labour",
+          "portfolio": "labour",
+          "startDate": "2008-01-01",
+          "title": "Minister of Labour"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2008-01-01",
+          "id": "immanuel-ngatjizeko-p4",
+          "ministry": "Ministry of Trade and Industry",
+          "portfolio": "trade",
+          "startDate": "2005-01-01",
+          "title": "Minister of Trade and Industry"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "immanuel-ngatjizeko-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the National Assembly of Namibia",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q6004709"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Immanuel_Ngatjizeko"
+        }
+      ],
+      "summary": "Immanuel Ngatjizeko (30 May 1952 – 5 March 2022) was a Namibian politician and member of the ruling SWAPO Party. He held five ministerial portfolios from 2003 until his retirement in 2018.",
+      "wikidataId": "Q6004709"
+    },
+    {
+      "aliases": [],
+      "countryCode": "NAM",
       "fullName": "Indileni Daniel",
       "id": "indileni-daniel",
       "party": null,
@@ -1823,6 +1957,17 @@
           "portfolio": "environment",
           "startDate": null,
           "title": "Minister of Environment and Tourism"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "indileni-daniel-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2025-03-20",
+          "title": "Member of the National Assembly of Namibia"
         }
       ],
       "sources": [
@@ -1952,6 +2097,53 @@
       "wikidataId": "Q19375811"
     },
     {
+      "aliases": [
+        "Henry Isak Amalovu Katali"
+      ],
+      "countryCode": "NAM",
+      "fullName": "Isak Katali",
+      "id": "isak-katali",
+      "party": "SWAPO Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Isak_Katali_%26_Yukiya_Amano_(01910368).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2015-01-01",
+          "id": "isak-katali-p1",
+          "ministry": "Ministry of Mines and Energy",
+          "portfolio": "energy",
+          "startDate": "2010-01-01",
+          "title": "Minister of Mines and Energy"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "isak-katali-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the National Assembly of Namibia",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q16192788"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Isak_Katali"
+        }
+      ],
+      "summary": "Henry Isak Amalovu Katali (born 5 January 1958 in Eunda, Omusati Region) is a Namibian politician. From 1988 to 1990, Katali studied for a bachelor's degree with honours at the University of Bristol in the United Kingdom.",
+      "wikidataId": "Q16192788"
+    },
+    {
       "aliases": [],
       "countryCode": "NAM",
       "fullName": "Itah Kandjii-Murangi",
@@ -2008,7 +2200,7 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2025-03-21",
           "id": "john-mutorwa-p1",
           "ministry": "Ministry of Works and Transport",
           "portfolio": "transport",
@@ -2126,6 +2318,17 @@
           "portfolio": "education",
           "startDate": "2015-01-01",
           "title": "Minister of Education, Arts and Culture"
+        },
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": "2015-03-20",
+          "id": "katrina-hanse-himarwa-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2004-01-01",
+          "title": "Governor of Hardap Region"
         }
       ],
       "sources": [
@@ -2185,55 +2388,6 @@
       ],
       "summary": "Leon Jooste (born 18 February 1969 in Grootfontein, Otjozondjupa Region) is a Namibian politician and businessperson who served as Minister of Public Enterprises until 1 December 2022.",
       "wikidataId": "Q6524722"
-    },
-    {
-      "aliases": [
-        "Appolus",
-        "Libertina Amathila",
-        "Libertina Inaviposa Amathila"
-      ],
-      "countryCode": "NAM",
-      "fullName": "Libertine Amathila",
-      "id": "libertine-amathila",
-      "party": "SWAPO Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Libertine_Appolus_Amathila_(cropped).jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2005-01-01",
-          "id": "libertine-amathila-p1",
-          "ministry": "Ministry of Health and Social Services",
-          "portfolio": "health",
-          "startDate": "1996-01-01",
-          "title": "Minister of Health and Social Services"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "libertine-amathila-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the National Assembly of Namibia",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q521436"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Libertina_Amathila"
-        }
-      ],
-      "summary": "Libertina Inaviposa Amathila (née Appolus, born 10 December 1940) is a Namibian physician and politician. She was Namibia's first female doctor and served as the Deputy-Prime Minister of Namibia from March 2005 to March 2010.",
-      "wikidataId": "Q521436"
     },
     {
       "aliases": [
@@ -2333,65 +2487,6 @@
       "wikidataId": "Q135114570"
     },
     {
-      "aliases": [
-        "Marco Mukoso Hausiku"
-      ],
-      "countryCode": "NAM",
-      "fullName": "Marco Hausiku",
-      "id": "marco-hausiku",
-      "party": "SWAPO Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Marco_Hausiku_(cropped).jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2010-03-21",
-          "id": "marco-hausiku-p1",
-          "ministry": "Ministry of Foreign Affairs of Namibia",
-          "portfolio": "foreign_affairs",
-          "startDate": "2004-05-27",
-          "title": "Minister of Foreign Affairs of Namibia"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "marco-hausiku-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the National Assembly of Namibia",
-          "undated": true
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "marco-hausiku-p3",
-          "ministry": "Ministry of Labour",
-          "portfolio": "labour",
-          "startDate": null,
-          "title": "Minister of Labour",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q1893781"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Marco_Hausiku"
-        }
-      ],
-      "summary": "Marco Mukoso Hausiku (25 November 1953 – 26 August 2021) was a Namibian politician who was Deputy-Prime Minister of Namibia from 2010 to 2015. Previously, he served as Minister of Foreign Affairs from 2004 to 2010.",
-      "wikidataId": "Q1893781"
-    },
-    {
       "aliases": [],
       "countryCode": "NAM",
       "fullName": "Martin Andjaba",
@@ -2454,6 +2549,28 @@
           "portfolio": "trade",
           "startDate": null,
           "title": "Minister of Mines, Energy and Industry"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2025-01-01",
+          "id": "modestus-amutse-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2020-01-01",
+          "title": "Member of the National Assembly of Namibia"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2020-01-01",
+          "id": "modestus-amutse-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2015-01-01",
+          "title": "Member of the National Assembly of Namibia"
         }
       ],
       "sources": [
@@ -2666,7 +2783,7 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2020-03-01",
           "id": "obeth-kandjoze-p1",
           "ministry": null,
           "portfolio": null,
@@ -2675,10 +2792,21 @@
         },
         {
           "categories": [
+            "minister"
+          ],
+          "endDate": "2018-01-01",
+          "id": "obeth-kandjoze-p2",
+          "ministry": "Ministry of Mines and Energy",
+          "portfolio": "energy",
+          "startDate": "2015-01-01",
+          "title": "Minister of Mines and Energy"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": null,
-          "id": "obeth-kandjoze-p2",
+          "id": "obeth-kandjoze-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -2794,8 +2922,19 @@
           "categories": [
             "minister"
           ],
-          "endDate": "2008-01-01",
+          "endDate": "2012-12-04",
           "id": "pendukeni-iivula-ithana-p1",
+          "ministry": "Ministry of Justice",
+          "portfolio": "justice",
+          "startDate": "2005-01-01",
+          "title": "Minister of Justice"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2008-01-01",
+          "id": "pendukeni-iivula-ithana-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "2001-01-26",
@@ -2806,7 +2945,7 @@
             "legislator"
           ],
           "endDate": null,
-          "id": "pendukeni-iivula-ithana-p2",
+          "id": "pendukeni-iivula-ithana-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -2946,9 +3085,30 @@
           "id": "peya-mushelenga-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
-          "title": "Member of the National Assembly of Namibia",
-          "undated": true
+          "startDate": "2026-04-24",
+          "title": "Member of the National Assembly of Namibia"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2025-03-20",
+          "id": "peya-mushelenga-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2005-01-01",
+          "title": "Member of the National Assembly of Namibia"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2020-03-21",
+          "id": "peya-mushelenga-p4",
+          "ministry": "Ministry of Urban and Rural Development",
+          "portfolio": null,
+          "startDate": "2018-02-08",
+          "title": "Minister of Urban and Rural Development"
         }
       ],
       "sources": [
@@ -3023,7 +3183,7 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2025-03-21",
           "id": "pohamba-shifeta-p1",
           "ministry": "Ministry of Environment and Tourism",
           "portfolio": "environment",
@@ -3176,6 +3336,17 @@
           "portfolio": "education",
           "startDate": "2025-01-01",
           "title": "Minister of Education, Innovation, Youth, Sport, Art and Culture"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "sanet-steenkamp-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2025-01-01",
+          "title": "Member of the National Assembly of Namibia"
         }
       ],
       "sources": [
@@ -3209,8 +3380,19 @@
           "id": "james-sankwasa-p1",
           "ministry": "Ministry of Urban and Rural Development",
           "portfolio": null,
-          "startDate": null,
+          "startDate": "2025-03-22",
           "title": "Minister of Urban and Rural Development"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2020-01-01",
+          "id": "james-sankwasa-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2015-01-01",
+          "title": "Member of the National Assembly of Namibia"
         }
       ],
       "sources": [
@@ -3244,6 +3426,17 @@
           "portfolio": "foreign_affairs",
           "startDate": null,
           "title": "Minister of International Relations and Trade"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "selma-ashipala-musavyi-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2025-03-21",
+          "title": "Member of the National Assembly of Namibia"
         }
       ],
       "sources": [
@@ -3260,6 +3453,107 @@
       "wikidataId": "Q133515914"
     },
     {
+      "aliases": [],
+      "countryCode": "NAM",
+      "fullName": "Sophia Shaningwa",
+      "id": "sophia-shaningwa",
+      "party": "SWAPO Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sophia_Shaningwa_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2018-02-01",
+          "id": "sophia-shaningwa-p1",
+          "ministry": "Ministry of Urban and Rural Development",
+          "portfolio": null,
+          "startDate": "2015-03-21",
+          "title": "Minister of Urban and Rural Development"
+        },
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": "2010-01-01",
+          "id": "sophia-shaningwa-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2004-01-01",
+          "title": "Governor of Khomas"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "sophia-shaningwa-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the National Assembly of Namibia",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q35495764"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sophia_Shaningwa"
+        }
+      ],
+      "summary": "Sophia Shaningwa (born 13 May 1959 in Outapi) is a Namibian politician, currently serving as secretary general of the SWAPO party.",
+      "wikidataId": "Q35495764"
+    },
+    {
+      "aliases": [],
+      "countryCode": "NAM",
+      "fullName": "Tjekero Tweya",
+      "id": "tjekero-tweya",
+      "party": "SWAPO Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tjekero_Tweya_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2018-01-01",
+          "id": "tjekero-tweya-p1",
+          "ministry": "Ministry of Information and Communication Technology",
+          "portfolio": "science",
+          "startDate": "2015-01-01",
+          "title": "Minister of Information and Communication Technology"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "tjekero-tweya-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the National Assembly of Namibia",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q7810605"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tjekero_Tweya"
+        }
+      ],
+      "summary": "Tjekero Tweya (born 18 June 1960 in Shamundambo, Okavango Region), is a Namibian politician and trade unionist. Tweya is a member of parliament for SWAPO. He served in the Cabinet of Namibia as Minister of Industrialization, Trade and SME Development and as Minister of Information and Communication Technology.",
+      "wikidataId": "Q7810605"
+    },
+    {
       "aliases": [
         "Thomas Kavaningilamo Alweendo"
       ],
@@ -3273,7 +3567,7 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2025-03-21",
           "id": "tom-alweendo-p1",
           "ministry": "Ministry of Mines and Energy",
           "portfolio": "energy",
@@ -3293,10 +3587,21 @@
         },
         {
           "categories": [
+            "regional_leader"
+          ],
+          "endDate": "2010-03-25",
+          "id": "tom-alweendo-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1997-01-01",
+          "title": "Governor of the Bank of Namibia"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": null,
-          "id": "tom-alweendo-p3",
+          "id": "tom-alweendo-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -3364,13 +3669,12 @@
           "categories": [
             "legislator"
           ],
-          "endDate": null,
+          "endDate": "2010-01-01",
           "id": "utoni-nujoma-p4",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
-          "title": "Member of the National Assembly of Namibia",
-          "undated": true
+          "startDate": "2005-01-01",
+          "title": "Member of the National Assembly of Namibia"
         }
       ],
       "sources": [
@@ -3387,9 +3691,42 @@
       "wikidataId": "Q58304"
     },
     {
+      "aliases": [],
+      "countryCode": "NAM",
+      "fullName": "Veikko Nekundi",
+      "id": "veikko-nekundi",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "veikko-nekundi-p1",
+          "ministry": "Ministry of Works and Transport",
+          "portfolio": "transport",
+          "startDate": "2025-03-22",
+          "title": "Minister of Works and Transport"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q123569787"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Veikko_Nekundi"
+        }
+      ],
+      "summary": "Veikko Nekundi (born 24 November 1977) is a Namibian politician serving in the Cabinet of Namibia as Minister of Works and Transport since 22 March 2025. He has also been a legislator in the National Assembly since 2015.",
+      "wikidataId": "Q123569787"
+    },
+    {
       "aliases": [
-        "Vekuii  Reinhart Rukoro",
-        "Vekuii Reinhard Rukoro"
+        "Vekuii Reinhard Rukoro",
+        "Vekuii Reinhart Rukoro"
       ],
       "countryCode": "NAM",
       "fullName": "Vekuii Rukoro",
@@ -3466,6 +3803,51 @@
     {
       "aliases": [],
       "countryCode": "NAM",
+      "fullName": "Willem Konjore",
+      "id": "willem-konjore",
+      "party": "SWAPO Party",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2008-03-01",
+          "id": "willem-konjore-p1",
+          "ministry": "Ministry of Environment and Tourism",
+          "portfolio": "environment",
+          "startDate": "2005-03-01",
+          "title": "Minister of Environment and Tourism"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "willem-konjore-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the National Assembly of Namibia",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q8003575"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Willem_Konjore"
+        }
+      ],
+      "summary": "Reverend Willem Konjore (30 July 1945—11 June 2021) was a Namibian politician. He was a member and a deputy speaker of the National Assembly of Namibia, and served in cabinet from 2005 to 2010.",
+      "wikidataId": "Q8003575"
+    },
+    {
+      "aliases": [],
+      "countryCode": "NAM",
       "fullName": "Yvonne Dausab",
       "id": "yvonne-dausab",
       "party": null,
@@ -3486,13 +3868,12 @@
           "categories": [
             "legislator"
           ],
-          "endDate": null,
+          "endDate": "2025-01-01",
           "id": "yvonne-dausab-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
-          "title": "Member of the National Assembly of Namibia",
-          "undated": true
+          "startDate": "2020-01-01",
+          "title": "Member of the National Assembly of Namibia"
         }
       ],
       "sources": [
@@ -3507,6 +3888,51 @@
       ],
       "summary": "Yvonne Dausab is a Namibian lawyer and politician who served as the Minister of Justice of Namibia from 21 March 2020 to 21 March 2025",
       "wikidataId": "Q88371920"
+    },
+    {
+      "aliases": [],
+      "countryCode": "NAM",
+      "fullName": "Zephania Kameeta",
+      "id": "zephania-kameeta",
+      "party": "SWAPO Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Zephania_Kameeta.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2020-03-01",
+          "id": "zephania-kameeta-p1",
+          "ministry": "Ministry of Poverty Eradication and Social Welfare",
+          "portfolio": "social_affairs",
+          "startDate": "2015-03-01",
+          "title": "Minister of Poverty Eradication and Social Welfare"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "zephania-kameeta-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the National Assembly of Namibia",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q191343"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Zephania_Kameeta"
+        }
+      ],
+      "summary": "Zephania Kameeta (born 7 August 1945 in Otjimbingwe, Erongo Region) is a Namibian religious and political leader. Since March 2015, he has been the Namibian Minister of Poverty Eradication and Social Welfare.",
+      "wikidataId": "Q191343"
     },
     {
       "aliases": [],
@@ -3664,13 +4090,12 @@
           "categories": [
             "legislator"
           ],
-          "endDate": null,
+          "endDate": "2023-12-01",
           "id": "margaret-mensah-williams-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
-          "title": "Member of the National Assembly of Namibia",
-          "undated": true
+          "title": "Member of the National Assembly of Namibia"
         }
       ],
       "sources": [
@@ -3714,6 +4139,254 @@
       ],
       "summary": "",
       "wikidataId": null
+    },
+    {
+      "aliases": [],
+      "countryCode": "NAM",
+      "fullName": "Anton von Wietersheim",
+      "id": "anton-von-wietersheim",
+      "party": "SWAPO Party",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2015-01-01",
+          "id": "anton-von-wietersheim-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2010-01-01",
+          "title": "Member of the National Assembly of Namibia"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1993-01-01",
+          "id": "anton-von-wietersheim-p2",
+          "ministry": "Ministry of Agriculture, Water and Forestry of Namibia",
+          "portfolio": "agriculture",
+          "startDate": "1992-01-01",
+          "title": "Minister of Agriculture, Water and Forestry of Namibia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q596524"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Anton_von_Wietersheim"
+        }
+      ],
+      "summary": "Anton von Wietersheim (born 10 June 1951) is a Namibian politician. Wietersheim was a member of the Constituent Assembly of Namibia from 1989 to 1990 and was elected to the National Assembly as a SWAPO candidate in 1990.",
+      "wikidataId": "Q596524"
+    },
+    {
+      "aliases": [],
+      "countryCode": "NAM",
+      "fullName": "Bernard Haufiku",
+      "id": "bernard-haufiku",
+      "party": "SWAPO Party",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2018-12-20",
+          "id": "bernard-haufiku-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2015-01-01",
+          "title": "Member of the National Assembly of Namibia"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2018-12-19",
+          "id": "bernard-haufiku-p2",
+          "ministry": "Ministry of Health and Social Services",
+          "portfolio": "health",
+          "startDate": "2015-01-01",
+          "title": "Minister of Health and Social Services"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q50356043"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bernard_Haufiku"
+        }
+      ],
+      "summary": "Bernard Shidute Haufiku is a Namibian medical doctor and politician. He served as Minister of Health and Social Services from 2015 to 2018.",
+      "wikidataId": "Q50356043"
+    },
+    {
+      "aliases": [],
+      "countryCode": "NAM",
+      "fullName": "Erkki Nghimtina",
+      "id": "erkki-nghimtina",
+      "party": "SWAPO Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Erkki_Nghimtina.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2020-01-01",
+          "id": "erkki-nghimtina-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1995-01-01",
+          "title": "Member of the National Assembly of Namibia"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2015-01-01",
+          "id": "erkki-nghimtina-p2",
+          "ministry": "Ministry of Works and Transport",
+          "portfolio": "transport",
+          "startDate": "2010-01-01",
+          "title": "Minister of Works and Transport"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2010-01-01",
+          "id": "erkki-nghimtina-p3",
+          "ministry": "Ministry of Mines and Energy",
+          "portfolio": "energy",
+          "startDate": "2005-01-01",
+          "title": "Minister of Mines and Energy"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2005-01-01",
+          "id": "erkki-nghimtina-p4",
+          "ministry": "Ministry of Defence",
+          "portfolio": "defence",
+          "startDate": "1997-01-01",
+          "title": "Minister of Defence"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1325785"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Erkki_Nghimtina"
+        }
+      ],
+      "summary": "Erkki Nghimtina (16 September 1947 – 8 February 2026) was a Namibian politician and military officer in the Namibia Defence Force (NDF). A member of the South West Africa People's Organization (SWAPO), Nghimtina served as member of the National Assembly of Namibia from 1995 to 2020.",
+      "wikidataId": "Q1325785"
+    },
+    {
+      "aliases": [
+        "Joel Natangwe Kaapanda"
+      ],
+      "countryCode": "NAM",
+      "fullName": "Joel Kaapanda",
+      "id": "joel-kaapanda",
+      "party": "SWAPO Party",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2020-03-01",
+          "id": "joel-kaapanda-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2020-01-01",
+          "title": "Member of the National Assembly of Namibia"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2015-01-01",
+          "id": "joel-kaapanda-p2",
+          "ministry": "Ministry of Information and Communication Technology",
+          "portfolio": "science",
+          "startDate": "2008-01-01",
+          "title": "Minister of Information and Communication Technology"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q6213626"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Joel_Kaapanda"
+        }
+      ],
+      "summary": "Joel Natangwe Kaapanda (born 12 June 1945) is a Namibian diplomat and politician. A member of the South West Africa People's Organization (SWAPO), Kaapanda was Namibia's first High Commissioner to India from 1995 to 2002 before becoming member of parliament, and subsequently minister.",
+      "wikidataId": "Q6213626"
+    },
+    {
+      "aliases": [
+        "Appolus",
+        "Libertina Inaviposa Amathila",
+        "Libertina Inaviposa Appolus-Amathila"
+      ],
+      "countryCode": "NAM",
+      "fullName": "Libertina Amathila",
+      "id": "libertine-amathila",
+      "party": "SWAPO Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Libertine_Appolus_Amathila_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2013-01-01",
+          "id": "libertine-amathila-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1990-03-01",
+          "title": "Member of the National Assembly of Namibia"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2005-01-01",
+          "id": "libertine-amathila-p2",
+          "ministry": "Ministry of Health and Social Services",
+          "portfolio": "health",
+          "startDate": "1996-01-01",
+          "title": "Minister of Health and Social Services"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q521436"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Libertina_Amathila"
+        }
+      ],
+      "summary": "Libertina Inaviposa Amathila was a Namibian physician and politician. She was Namibia's first female doctor and served as the Deputy-Prime Minister of Namibia from March 2005 to March 2010.",
+      "wikidataId": "Q521436"
     },
     {
       "aliases": [
@@ -3762,8 +4435,19 @@
           "categories": [
             "legislator"
           ],
-          "endDate": null,
+          "endDate": "2010-01-01",
           "id": "penda-ya-ndakolo-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2004-01-01",
+          "title": "Member of the National Council of Namibia"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "penda-ya-ndakolo-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -3783,6 +4467,122 @@
       ],
       "summary": "Jafet Penda Ya Ndakolo (born 23 March 1960 at Oshigambo) is a Namibian SWAPO politician and a former governor of Oshikoto Region. He served as Minister of Defence from 2015 to 2020.",
       "wikidataId": "Q17626895"
+    },
+    {
+      "aliases": [
+        "Saara Kuugongelwa-Amadhila",
+        "Sara kuugongelwa-Amandhila"
+      ],
+      "countryCode": "NAM",
+      "fullName": "Saara Kuugongelwa",
+      "id": "saara-kuugongelwa",
+      "party": "SWAPO Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2020_Saara_Kuugongelwa-Amadhila_(cropped)_2.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "saara-kuugongelwa-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2025-03-21",
+          "title": "Speaker of the National Assembly"
+        },
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "2025-03-21",
+          "id": "saara-kuugongelwa-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2015-03-21",
+          "title": "Prime Minister of the Republic of Namibia"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2015-03-21",
+          "id": "saara-kuugongelwa-p3",
+          "ministry": "Ministry of Finance",
+          "portfolio": "finance",
+          "startDate": "2003-01-01",
+          "title": "Minister of Finance"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "saara-kuugongelwa-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2025-03-21",
+          "title": "Member of the National Assembly of Namibia",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q7395683"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Saara_Kuugongelwa"
+        }
+      ],
+      "summary": "Saara Kuugongelwa-Amadhila (born 12 October 1967) is a Namibian politician serving as the Speaker of the National Assembly of Namibia since 21 March 2025. She served as the Prime Minister of Namibia from 2015 to 2025.",
+      "wikidataId": "Q7395683"
+    },
+    {
+      "aliases": [
+        "Stanley Mutumba Simataa"
+      ],
+      "countryCode": "NAM",
+      "fullName": "Stanley Simataa",
+      "id": "stanley-simataa",
+      "party": "SWAPO Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Stanley_Simataa_-_2014_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2020-03-26",
+          "id": "stanley-simataa-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2010-01-01",
+          "title": "Member of the National Assembly of Namibia"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2020-03-01",
+          "id": "stanley-simataa-p2",
+          "ministry": "Ministry of Information and Communication Technology",
+          "portfolio": "science",
+          "startDate": "2018-02-01",
+          "title": "Minister of Information and Communication Technology"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q53724629"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Stanley_Simataa"
+        }
+      ],
+      "summary": "Stanley Mutumba Simataa (born 5 June 1960) is a Namibian politician and former minister of information and communication technology. He served as deputy minister for information from 2010 until his appointment as minister in 2018.",
+      "wikidataId": "Q53724629"
     },
     {
       "aliases": [],
@@ -3851,13 +4651,23 @@
           "categories": [
             "legislator"
           ],
-          "endDate": null,
+          "endDate": "2020-01-01",
           "id": "uahekua-herunga-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
-          "title": "Member of the National Assembly of Namibia",
-          "undated": true
+          "startDate": "2010-01-01",
+          "title": "Member of the National Assembly of Namibia"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2015-03-21",
+          "id": "uahekua-herunga-p2",
+          "ministry": "Ministry of Environment and Tourism",
+          "portfolio": "environment",
+          "startDate": "2012-12-04",
+          "title": "Minister of Environment and Tourism"
         }
       ],
       "sources": [
@@ -3984,6 +4794,33 @@
       "type": "multilateral_meeting"
     },
     {
+      "datePrecision": "day",
+      "destination": {
+        "city": "St. John's",
+        "coordinates": [
+          -61.844722222,
+          17.121111111
+        ],
+        "countryCode": "ATG",
+        "region": "Americas"
+      },
+      "endDate": "2026-11-04",
+      "engagements": [],
+      "eventName": "2026 Commonwealth Heads of Government Meeting",
+      "id": "elijah-ngurare--2026-11-03--ATG",
+      "officialId": "elijah-ngurare",
+      "purpose": "Attended the 2026 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2026-11-03",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
       "datePrecision": "month",
       "destination": {
         "city": "Geneva",
@@ -4042,8 +4879,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -4451,8 +5288,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -4473,6 +5310,33 @@
       "startDate": "2015-11-11",
       "statusHint": null,
       "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Valletta",
+        "coordinates": [
+          14.5125,
+          35.897777777
+        ],
+        "countryCode": "MLT",
+        "region": "Europe"
+      },
+      "endDate": "2015-11-29",
+      "engagements": [],
+      "eventName": "2015 Commonwealth Heads of Government Meeting",
+      "id": "hage-geingob--2015-11-27--MLT",
+      "officialId": "hage-geingob",
+      "purpose": "Attended the 2015 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2015-11-27",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -5187,8 +6051,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -5365,8 +6229,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -6465,8 +7329,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -7002,8 +7866,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -7389,8 +8253,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -7661,8 +8525,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -8054,22 +8918,25 @@
           35.897777777
         ],
         "countryCode": "MLT",
-        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2005-11-25",
+      "endDate": "2005-11-27",
       "engagements": [],
-      "eventName": "Commonwealth Heads of Government Meeting (CHOGM)",
-      "id": "hifikepunye-pohamba--2005-11-23--MLT",
+      "eventName": "2005 Commonwealth Heads of Government Meeting",
+      "id": "hifikepunye-pohamba--2005-11-25--MLT",
       "officialId": "hifikepunye-pohamba",
-      "purpose": "Attended Commonwealth Heads of Government Meeting (CHOGM)",
+      "purpose": "Attended the 2005 Commonwealth Heads of Government Meeting",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2005_Commonwealth_Heads_of_Government_Meeting"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2005-11-23",
+      "startDate": "2005-11-25",
       "statusHint": null,
       "type": "summit"
     },
@@ -8314,8 +9181,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -9396,8 +10263,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -9446,6 +10313,34 @@
       "startDate": "2010-01-14",
       "statusHint": null,
       "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Moscow",
+        "coordinates": [
+          37.6175,
+          55.750555555
+        ],
+        "countryCode": "RUS",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2010-02-05",
+      "engagements": [],
+      "eventName": null,
+      "id": "hifikepunye-pohamba--2010-02-05--RUS",
+      "officialId": "hifikepunye-pohamba",
+      "purpose": "Dmitry Medvedev met with the first president of Namibia Sam Nujoma",
+      "sources": [
+        {
+          "label": "Kremlin (CC BY 4.0)",
+          "url": "http://en.kremlin.ru/events/president/news/6797"
+        }
+      ],
+      "startDate": "2010-02-05",
+      "statusHint": null,
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
@@ -9887,8 +10782,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -9945,8 +10840,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -9975,8 +10870,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -11306,8 +12201,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -12280,6 +13175,61 @@
       "type": "multilateral_meeting"
     },
     {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Moscow",
+        "coordinates": [
+          37.6175,
+          55.750555555
+        ],
+        "countryCode": "RUS",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2026-10-29",
+      "engagements": [],
+      "eventName": null,
+      "id": "netumbo-nandi-ndaitwah--2026-10-29--RUS",
+      "officialId": "netumbo-nandi-ndaitwah",
+      "purpose": "Conversation with President of Namibia Netumbo Nandi-Ndaitwah",
+      "sources": [
+        {
+          "label": "Kremlin (CC BY 4.0)",
+          "url": "http://en.kremlin.ru/events/president/news/81115"
+        }
+      ],
+      "startDate": "2026-10-29",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Apia",
+        "coordinates": [
+          -171.833333333,
+          -13.833333333
+        ],
+        "countryCode": "WSM",
+        "region": "Oceania"
+      },
+      "endDate": "2024-10-26",
+      "engagements": [],
+      "eventName": "2024 Commonwealth Heads of Government Meeting",
+      "id": "peya-mushelenga--2024-10-25--WSM",
+      "officialId": "peya-mushelenga",
+      "purpose": "Attended the 2024 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2024-10-25",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
       "datePrecision": "month",
       "destination": {
         "city": "Geneva",
@@ -12715,8 +13665,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -12777,8 +13727,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -12984,8 +13934,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -13604,8 +14554,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -14050,8 +15000,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -14140,8 +15090,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -14256,8 +15206,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -15076,8 +16026,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -15192,8 +16142,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -15281,8 +16231,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -15752,8 +16702,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -15841,8 +16791,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -15899,8 +16849,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -15987,8 +16937,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -16333,8 +17283,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -16423,8 +17373,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -16573,8 +17523,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -16751,8 +17701,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -17040,8 +17990,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -17305,8 +18255,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -17512,8 +18462,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -18207,8 +19157,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -18237,8 +19187,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -18355,8 +19305,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -18472,8 +19422,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -18588,8 +19538,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -18732,8 +19682,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -18762,8 +19712,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -18792,8 +19742,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -18966,8 +19916,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -19230,8 +20180,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -19781,8 +20731,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -19869,8 +20819,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -20164,8 +21114,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -20549,8 +21499,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -20635,8 +21585,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -20719,34 +21669,6 @@
       "startDate": "2005-03-03",
       "statusHint": null,
       "type": "official_visit"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
-        "city": "Moscow",
-        "coordinates": [
-          37.6175,
-          55.750555555
-        ],
-        "countryCode": "RUS",
-        "precision": "country",
-        "region": "Europe"
-      },
-      "endDate": "2010-02-05",
-      "engagements": [],
-      "eventName": null,
-      "id": "sam-nujoma--2010-02-05--RUS",
-      "officialId": "sam-nujoma",
-      "purpose": "Dmitry Medvedev met with the first president of Namibia Sam Nujoma",
-      "sources": [
-        {
-          "label": "Kremlin (CC BY 4.0)",
-          "url": "http://en.kremlin.ru/events/president/news/6797"
-        }
-      ],
-      "startDate": "2010-02-05",
-      "statusHint": null,
-      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "year",

@@ -1225,7 +1225,7 @@
       "fullName": "Rebeca Grynspan",
       "id": "rebeca-grynspan",
       "party": "National Liberation Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/UN_Trade_and_Development_(UNCTAD)_Secretary-General_Rebeca_Grynspan_(cropped).jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rebeca_Grynspan_during_the_5th_United_Nations_Ocean_Forum_(cropped_version).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -1249,7 +1249,7 @@
           "url": "https://en.wikipedia.org/wiki/Rebeca_Grynspan"
         }
       ],
-      "summary": "Rebeca Grynspan Mayufis (born December 14, 1955) is a Costa Rican economist and diplomat who has served as Secretary-General of UN Trade and Development (UNCTAD) since 2021, the first woman to hold that post. She previously served as Secretary-General of the Ibero-American General Secretariat from 2014 to 2021 and as Second Vice President of Costa Rica from 1994 to 1998, in addition to holding several cabinet and United Nations Development Programme (UNDP) posts.",
+      "summary": "Rebeca Grynspan Mayufis (born December 14, 1955) is a Costa Rican economist and diplomat who has served as Secretary-General of the United Nations Conference on Trade and Development (UNCTAD) since 2021, the first woman to hold that post. She previously served as Secretary-General of the Ibero-American General Secretariat from 2014 to 2021 and as Second Vice President of Costa Rica from 1994 to 1998, in addition to holding several cabinet and United Nations Development Programme (UNDP) posts.",
       "wikidataId": "Q5675594"
     },
     {
@@ -1318,6 +1318,35 @@
           "portfolio": "health",
           "startDate": null,
           "title": "Minister of Health"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/costa-rica/"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
+    },
+    {
+      "aliases": [],
+      "countryCode": "CRI",
+      "fullName": "Ana Elena Pinto Lizano",
+      "id": "ana-elena-pinto-lizano",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "ana-elena-pinto-lizano-p1",
+          "ministry": "Ministry of Foreign Relations and Worship",
+          "portfolio": "foreign_affairs",
+          "startDate": "2026-12-01",
+          "title": "Minister of Foreign Relations and Worship"
         }
       ],
       "sources": [
@@ -1782,6 +1811,17 @@
           ],
           "endDate": null,
           "id": "gerald-campos-valverde-p1",
+          "ministry": "Ministry of the Interior, Police and Public Security",
+          "portfolio": "home_affairs",
+          "startDate": "2026-12-01",
+          "title": "Minister of the Interior, Police and Public Security"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-12-01",
+          "id": "gerald-campos-valverde-p2",
           "ministry": "Ministry of Public Security",
           "portfolio": "home_affairs",
           "startDate": null,
@@ -1792,7 +1832,7 @@
             "minister"
           ],
           "endDate": "2026-05-08",
-          "id": "gerald-campos-valverde-p2",
+          "id": "gerald-campos-valverde-p3",
           "ministry": "Ministry of Justice and Peace of Costa Rica",
           "portfolio": "justice",
           "startDate": "2022-05-08",
@@ -1878,7 +1918,7 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2026-12-01",
           "id": "indiana-trejos-p1",
           "ministry": "Ministry of Foreign Trade",
           "portfolio": "foreign_affairs",
@@ -2240,21 +2280,21 @@
           ],
           "endDate": null,
           "id": "manuel-tovar-rivera-p1",
-          "ministry": "Ministry of Foreign Relations and Worship",
+          "ministry": "Ministry of Foreign Trade",
           "portfolio": "foreign_affairs",
           "startDate": "2022-05-08",
-          "title": "Minister of Foreign Relations and Worship"
+          "title": "Minister of Foreign Trade"
         },
         {
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2026-12-01",
           "id": "manuel-tovar-rivera-p2",
-          "ministry": "Ministry of Foreign Trade",
+          "ministry": "Ministry of Foreign Relations and Worship",
           "portfolio": "foreign_affairs",
-          "startDate": "2022-05-08",
-          "title": "Minister of Foreign Trade"
+          "startDate": null,
+          "title": "Minister of Foreign Relations and Worship"
         }
       ],
       "sources": [
@@ -2268,10 +2308,10 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Manuel_Tovar_Rivera"
+          "url": "https://en.wikipedia.org/wiki/Manuel_Tovar_(politician)"
         }
       ],
-      "summary": "Manuel Alejandro Tovar Rivera (born 28 March 1974) is a Costa Rican lawyer, political scientist and politician who has served as Minister of Foreign Affairs since 2026. He previously served as Minister of Foreign Trade from 2022 to 2026.",
+      "summary": "Manuel Alejandro Tovar Rivera (born 28 March 1974) is a Costa Rican lawyer, political scientist and politician who served as minister of foreign affairs and worship in 2026. He previously served as minister of foreign trade from 2022 to 2026 and as the head of Costa Rica's delegation to the Organisation for Economic Co-operation and Development from 2016 to 2021.",
       "wikidataId": "Q114705152"
     },
     {
@@ -2414,6 +2454,35 @@
       ],
       "summary": "Costa Rican politician.",
       "wikidataId": "Q114705153"
+    },
+    {
+      "aliases": [],
+      "countryCode": "CRI",
+      "fullName": "Mercedes Flores Badilla",
+      "id": "mercedes-flores-badilla",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "mercedes-flores-badilla-p1",
+          "ministry": "Ministry of Labor and Social Security",
+          "portfolio": "labour",
+          "startDate": "2026-12-01",
+          "title": "Minister of Labor and Social Security"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/costa-rica/"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
     },
     {
       "aliases": [],
@@ -2942,6 +3011,35 @@
       ],
       "summary": "Costa Rican politician.",
       "wikidataId": "Q114705158"
+    },
+    {
+      "aliases": [],
+      "countryCode": "CRI",
+      "fullName": "Arianna Arce Camacho",
+      "id": "arianna-arce-camacho",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": null,
+          "id": "arianna-arce-camacho-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-12-01",
+          "title": "Interim Minister of Foreign Trade"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/costa-rica/"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
     },
     {
       "aliases": [
@@ -8931,6 +9029,62 @@
       "startDate": "2014-04-02",
       "statusHint": null,
       "type": "conference"
+    },
+    {
+      "datePrecision": "year",
+      "destination": {
+        "city": "Madrid",
+        "coordinates": [
+          -3.703333333,
+          40.416944444
+        ],
+        "countryCode": "ESP",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2026-12-31",
+      "engagements": [],
+      "eventName": null,
+      "id": "laura-fernandez-delgado--2026-01-01--ESP",
+      "officialId": "laura-fernandez-delgado",
+      "purpose": "Visit to Spain",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Costa_Rica%E2%80%93Spain_relations"
+        }
+      ],
+      "startDate": "2026-01-01",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Vatican City",
+        "coordinates": [
+          12.453,
+          41.904
+        ],
+        "countryCode": "VAT",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2026-10-29",
+      "engagements": [],
+      "eventName": null,
+      "id": "laura-fernandez-delgado--2026-10-29--VAT",
+      "officialId": "laura-fernandez-delgado",
+      "purpose": "Visit to Vatican City",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_Holy_See_under_Pope_Leo_XIV"
+        }
+      ],
+      "startDate": "2026-10-29",
+      "statusHint": null,
+      "type": "other"
     },
     {
       "datePrecision": "day",

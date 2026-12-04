@@ -32,7 +32,7 @@
           "url": "https://en.wikipedia.org/wiki/Eddy_Kapend"
         }
       ],
-      "summary": "Eddy Kapend is a military officer from the Democratic Republic of the Congo who served as former president Laurent-Désiré Kabila's close military advisor and as the second-in-command of the Congolese army. In 2001, Kabila was assassinated by Rachidi Kasereka in his office, and Kapend killed Rachidi minutes later.",
+      "summary": "Eddy Kapend is a Congolese military officer who served as aide-de-camp to presidents Laurent-Désiré Kabila and Joseph Kabila until 2001. He was also briefly the chief of staff of the Congolese Armed Forces in 1998.",
       "wikidataId": "Q3047334"
     },
     {
@@ -191,7 +191,7 @@
           "url": "https://en.wikipedia.org/wiki/Laurent-D%C3%A9sir%C3%A9_Kabila"
         }
       ],
-      "summary": "Laurent-Désiré Kabila, usually known as Laurent Kabila or Kabila the Father (US: ), was a Congolese rebel and politician who served as the third president of the Democratic Republic of the Congo from 1997 until his assassination in 2001. Kabila initially gained prominence as an opponent of Mobutu Sese Seko during the Congo Crisis (1960–1965).",
+      "summary": "Laurent-Désiré Kabila, usually known as Laurent Kabila or Kabila the Father (US: ), was a Congolese rebel and politician who served as the third president of the Democratic Republic of the Congo from 1997 until his assassination in 2001. While serving as president, he was also the minister of defense.",
       "wikidataId": "Q135547"
     },
     {
@@ -469,7 +469,8 @@
     },
     {
       "aliases": [
-        "Evariste Kimba"
+        "Evariste Kimba",
+        "Évariste Kimba Mutombo"
       ],
       "countryCode": "COD",
       "fullName": "Évariste Kimba",
@@ -988,7 +989,7 @@
           "url": "https://en.wikipedia.org/wiki/Patrice_Lumumba"
         }
       ],
-      "summary": "Patrice Émery Lumumba was a Congolese politician, independence leader and revolutionary who served as the first prime minister of the First Congolese Republic (modern day Democratic Republic of the Congo) from June until September 1960, following his party's success in the May 1960 election. Lumumba was the leader of the Congolese National Movement (MNC) from 1958 until his assassination in 1961.",
+      "summary": "Patrice Émery Lumumba was a Congolese politician, independence leader, and revolutionary who served as the first prime minister of the First Congolese Republic (modern day Democratic Republic of the Congo) from June until September 1960, following his party's success in the May 1960 election. Lumumba was the leader of the Congolese National Movement (MNC) from 1958 until his assassination in 1961.",
       "wikidataId": "Q161672"
     },
     {
@@ -1286,6 +1287,7 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "COG",
           "endDate": null,
           "id": "emile-bongeli-p4",
           "ministry": null,
@@ -2561,49 +2563,6 @@
     },
     {
       "aliases": [
-        "Arlette Bahati Titi",
-        "Bahati Tito Arlette"
-      ],
-      "countryCode": "COD",
-      "fullName": "Arlette Bahati Tito",
-      "id": "arlette-bahati-tito",
-      "party": null,
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "arlette-bahati-tito-p1",
-          "ministry": "Ministry of the Environment",
-          "portfolio": "environment",
-          "startDate": "2025-08-08",
-          "title": "Minister for the Environment"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": "2025-08-08",
-          "id": "arlette-bahati-tito-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2024-04-29",
-          "title": "Member of the Senate of the Democratic Republic of the Congo"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q125357727"
-        }
-      ],
-      "summary": "Congolese politician.",
-      "wikidataId": "Q125357727"
-    },
-    {
-      "aliases": [
         "Astrid Madiya Ntumba"
       ],
       "countryCode": "COD",
@@ -2912,7 +2871,7 @@
           "url": "https://en.wikipedia.org/wiki/Azarias_Ruberwa"
         }
       ],
-      "summary": "Azarias Ruberwa Manywa (born August 20, 1964) is a Congolese politician, lawyer, and public figure. During the Second Congo War he was Secretary-General of the Rassemblement Congolais pour la Démocratie (RCD-G) rebel group.",
+      "summary": "Azarias Ruberwa Manywa (born August 20, 1964) is a Congolese lawyer, politician and public figure. During the Second Congo War he was Secretary-General of the Rassemblement Congolais pour la Démocratie (RCD-G) rebel group from 2000-2003.",
       "wikidataId": "Q2875098"
     },
     {
@@ -7317,39 +7276,6 @@
       "wikidataId": "Q105713042"
     },
     {
-      "aliases": [],
-      "countryCode": "COD",
-      "fullName": "Gisèle Ndaya Luseba",
-      "id": "gisele-ndaya-luseba",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gis%C3%A8le_Ndaya_Luseba_-_2022_(cropped).jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2023-03-24",
-          "id": "gisele-ndaya-luseba-p1",
-          "ministry": "Ministry of Family",
-          "portfolio": "social_affairs",
-          "startDate": "2021-04-26",
-          "title": "Minister of Family"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q106905203"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Gis%C3%A8le_Ndaya_Luseba"
-        }
-      ],
-      "summary": "Gisèle Ndaya Luseba is a politician and businessperson in the Democratic Republic of the Congo. She is head of the political party Convention of Unified Labor Democrats (CDTU), and vice-president of Dynafec.",
-      "wikidataId": "Q106905203"
-    },
-    {
       "aliases": [
         "Godefroid Mayobo Mpwene Ngatien"
       ],
@@ -7765,7 +7691,7 @@
           "url": "https://www.wikidata.org/wiki/Q52985495"
         }
       ],
-      "summary": "Civil servant, Democratic Republic of the Congo.",
+      "summary": "",
       "wikidataId": "Q52985495"
     },
     {
@@ -7898,7 +7824,7 @@
       "countryCode": "COD",
       "fullName": "Irène Esambo",
       "id": "irene-esambo",
-      "party": null,
+      "party": "Union for Democracy and Social Progress",
       "photoUrl": null,
       "positions": [
         {
@@ -8300,7 +8226,7 @@
       "fullName": "Jean Pierre Ondekane",
       "id": "jean-pierre-ondekane",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Pierre_Ondekane.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -9844,7 +9770,8 @@
     },
     {
       "aliases": [
-        "Julie Mbuyi Shiku"
+        "Julie Mbuyi Shiku",
+        "Julie mbuyi"
       ],
       "countryCode": "COD",
       "fullName": "Julie Shiku",
@@ -9870,7 +9797,7 @@
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/congo-democratic-republic-of-the/"
         }
       ],
-      "summary": "DRC politician.",
+      "summary": "Congolese politician (DRC) and Minister of Portfolio.",
       "wikidataId": "Q136479068"
     },
     {
@@ -11624,7 +11551,8 @@
     },
     {
       "aliases": [
-        "Marie-Therese Sombo"
+        "Marie-Therese Sombo",
+        "Marie-Thérèse Sombo"
       ],
       "countryCode": "COD",
       "fullName": "Marie-Thérèse Safi Sombo",
@@ -11650,7 +11578,7 @@
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/congo-democratic-republic-of-the/"
         }
       ],
-      "summary": "DRC politician.",
+      "summary": "Minister of Higher and University Education.",
       "wikidataId": "Q129956888"
     },
     {
@@ -11687,7 +11615,7 @@
           "url": "https://en.wikipedia.org/wiki/Mario-Philippe_Losembe"
         }
       ],
-      "summary": "Mario-Philippe Losembe Batwanyele (born Mario-Philippe Cardoso, 29 September 1933) is a Congolese politician and diplomat. He is currently serving as the second vice president of the Senate of the Democratic Republic of the Congo.",
+      "summary": "Mario-Philippe Losembe Batwanyele (born Mario-Philippe Cardoso, 29 September 1933 – 22 September 2026) was a Congolese politician and diplomat. He was serving as the second vice president of the Senate of the Democratic Republic of the Congo.",
       "wikidataId": "Q30301204"
     },
     {
@@ -15251,6 +15179,7 @@
     },
     {
       "aliases": [
+        "Thomas R. Kanza",
         "Thomas Rudolphe Kanza"
       ],
       "countryCode": "COD",
@@ -19056,7 +18985,7 @@
           "url": "https://www.wikidata.org/wiki/Q106688205"
         }
       ],
-      "summary": "DRC politician femme politique.",
+      "summary": "Congolese politician (DRC) and Minister of Land Affairs.",
       "wikidataId": "Q106688205"
     },
     {
@@ -19640,7 +19569,7 @@
           "url": "https://en.wikipedia.org/wiki/Th%C3%A9r%C3%A8se_Kayikwamba_Wagner"
         }
       ],
-      "summary": "Thérèse Kayikwamba Wagner (born 1983) is a political scientist and politician who was appointed as Foreign Minister of the Democratic Republic of the Congo on 13 June 2024. She replaced Christophe Lutundula.",
+      "summary": "Thérèse Kayikwamba Wagner (born 1983) is a political scientist and politician who was appointed Foreign Minister of the Democratic Republic of the Congo on 13 June 2024. She replaced Christophe Lutundula.",
       "wikidataId": "Q127687218"
     },
     {
@@ -20814,7 +20743,7 @@
       "fullName": "Malangu Kabedi",
       "id": "marie-france-malangu-kabedi-mbuyi",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Malangu_Kabedi_Mbuyi.png?width=160",
       "positions": [
         {
           "categories": [
@@ -21107,6 +21036,50 @@
       ],
       "summary": "",
       "wikidataId": null
+    },
+    {
+      "aliases": [
+        "Arlette Bahati Titi",
+        "Bahati Tito Arlette"
+      ],
+      "countryCode": "COD",
+      "fullName": "Arlette Bahati Tito",
+      "id": "arlette-bahati-tito",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2025-08-08",
+          "id": "arlette-bahati-tito-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2024-04-29",
+          "title": "Member of the Senate of the Democratic Republic of the Congo"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "countryCode": "SWE",
+          "endDate": null,
+          "id": "arlette-bahati-tito-p2",
+          "ministry": "Ministry of the Environment",
+          "portfolio": "environment",
+          "startDate": "2025-08-08",
+          "title": "Minister for the Environment"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q125357727"
+        }
+      ],
+      "summary": "Congolese politician.",
+      "wikidataId": "Q125357727"
     },
     {
       "aliases": [
@@ -21832,13 +21805,17 @@
         "precision": "country",
         "region": "Americas"
       },
-      "endDate": "1962-02-08",
+      "endDate": "1962-02-06",
       "engagements": [],
       "eventName": null,
       "id": "cyrille-adoula--1962-02-05--USA",
       "officialId": "cyrille-adoula",
-      "purpose": "Informal visit. Afterwards visited New York City.",
+      "purpose": "Informal visit. Afterwards visited New York City. Departed U.S. February 8.",
       "sources": [
+        {
+          "label": "US Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/visits"
+        },
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_United_States%3A_Africa"
@@ -21853,8 +21830,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -22345,8 +22322,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -22434,8 +22411,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -22812,8 +22789,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -22971,8 +22948,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -23182,8 +23159,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -24254,8 +24231,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -24760,8 +24737,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -24848,8 +24825,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -24942,8 +24919,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -25030,8 +25007,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -25293,8 +25270,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -25332,11 +25309,15 @@
         "Met President Joe Biden",
         "Signed agreements"
       ],
-      "eventName": "U.S.-Africa Leaders' Summit",
+      "eventName": "Attended the U.S.-Africa Leaders' Summit.",
       "id": "felix-tshisekedi--2022-12-13--USA",
       "officialId": "felix-tshisekedi",
-      "purpose": "Attended the United States–Africa Leaders Summit.",
+      "purpose": "Attended the U.S.-Africa Leaders' Summit.",
       "sources": [
+        {
+          "label": "US Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/visits"
+        },
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_United_States%3A_Africa"
@@ -25621,8 +25602,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -25651,8 +25632,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -25834,8 +25815,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -25916,8 +25897,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -25972,8 +25953,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -26064,8 +26045,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -26242,8 +26223,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -26383,8 +26364,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -27083,8 +27064,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -27113,8 +27094,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -28027,8 +28008,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -28056,8 +28037,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -28228,8 +28209,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -28280,6 +28261,33 @@
       "startDate": "2026-02-25",
       "statusHint": null,
       "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Chicago",
+        "coordinates": [
+          -87.627777777,
+          41.881944444
+        ],
+        "countryCode": "USA",
+        "region": "Americas"
+      },
+      "endDate": "2026-03-07",
+      "engagements": [],
+      "eventName": null,
+      "id": "felix-tshisekedi--2026-03-07--USA",
+      "officialId": "felix-tshisekedi",
+      "purpose": "Attended the funeral service and tribute ceremony for Reverend Jesse Jackson.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_F%C3%A9lix_Tshisekedi"
+        }
+      ],
+      "startDate": "2026-03-07",
+      "statusHint": null,
+      "type": "other"
     },
     {
       "datePrecision": "day",
@@ -28384,7 +28392,7 @@
       "eventName": null,
       "id": "felix-tshisekedi--2026-05-28--HUN",
       "officialId": "felix-tshisekedi",
-      "purpose": "Attended the 2026 UEFA Champions League Final at the Puskás Aréna as part of a high-level presidential delegation.",
+      "purpose": "Attended the 2026 UEFA Champions League Final at the Puskás Aréna.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -28566,6 +28574,182 @@
       "startDate": "2026-09-01",
       "statusHint": null,
       "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brazzaville",
+        "coordinates": [
+          15.271111111,
+          -4.269444444
+        ],
+        "countryCode": "COG",
+        "region": "Africa"
+      },
+      "endDate": "2026-10-03",
+      "engagements": [
+        "Met with President Denis Sassou Nguesso to discuss bilateral cooperation and regional issues, days after Minister of Regional Integration Floribert Anzuluni delivered a message fr…"
+      ],
+      "eventName": null,
+      "id": "felix-tshisekedi--2026-10-03--COG",
+      "officialId": "felix-tshisekedi",
+      "purpose": "Working visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_F%C3%A9lix_Tshisekedi"
+        }
+      ],
+      "startDate": "2026-10-03",
+      "statusHint": null,
+      "type": "bilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Moscow",
+        "coordinates": [
+          37.6175,
+          55.750555555
+        ],
+        "countryCode": "RUS",
+        "region": "Europe"
+      },
+      "endDate": "2026-10-30",
+      "engagements": [
+        "The visit came amid continued tensions between the DRC and Rwanda over the M23 conflict in the east of the country."
+      ],
+      "eventName": "Meeting with President of the Democratic Republic of the Congo Felix Tshisekedi",
+      "id": "felix-tshisekedi--2026-10-30--RUS",
+      "officialId": "felix-tshisekedi",
+      "purpose": "Meeting with President of the Democratic Republic of the Congo Felix Tshisekedi",
+      "sources": [
+        {
+          "label": "Kremlin (CC BY 4.0)",
+          "url": "http://en.kremlin.ru/events/president/news/81129"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_F%C3%A9lix_Tshisekedi"
+        }
+      ],
+      "startDate": "2026-10-30",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brazzaville",
+        "coordinates": [
+          15.271111111,
+          -4.269444444
+        ],
+        "countryCode": "COG",
+        "region": "Africa"
+      },
+      "endDate": "2026-11-06",
+      "engagements": [
+        "Took part in a mini-summit on environmental protection held on 6 November for the 40th National Tree Day, which coincided with the launch of the UN decade for afforestation and re…"
+      ],
+      "eventName": null,
+      "id": "felix-tshisekedi--2026-11-05--COG",
+      "officialId": "felix-tshisekedi",
+      "purpose": "Working visit at the invitation of President Denis Sassou Nguesso.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_F%C3%A9lix_Tshisekedi"
+        }
+      ],
+      "startDate": "2026-11-05",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Antalya",
+        "coordinates": [
+          30.69556,
+          36.90812
+        ],
+        "countryCode": "TUR",
+        "region": "Asia"
+      },
+      "endDate": "2026-11-12",
+      "engagements": [
+        "Addressed a forests roundtable on 11 November, calling for shared responsibility in bearing the cost of protecting tropical forests, and met with President Recep Tayyip Erdoğan on…"
+      ],
+      "eventName": null,
+      "id": "felix-tshisekedi--2026-11-10--TUR",
+      "officialId": "felix-tshisekedi",
+      "purpose": "Attended the 2026 United Nations Climate Change Conference (COP31).",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_F%C3%A9lix_Tshisekedi"
+        }
+      ],
+      "startDate": "2026-11-10",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Phnom Penh",
+        "coordinates": [
+          104.921027777,
+          11.569583333
+        ],
+        "countryCode": "KHM",
+        "region": "Asia"
+      },
+      "endDate": "2026-11-16",
+      "engagements": [],
+      "eventName": null,
+      "id": "felix-tshisekedi--2026-11-14--KHM",
+      "officialId": "felix-tshisekedi",
+      "purpose": "Attended the 20th Francophonie Summit, amid a dispute between the DR Congo and Rwanda over the election of the next Secretary-General of th…",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_F%C3%A9lix_Tshisekedi"
+        }
+      ],
+      "startDate": "2026-11-14",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "N'Djamena",
+        "coordinates": [
+          15.05,
+          12.11
+        ],
+        "countryCode": "TCD",
+        "region": "Africa"
+      },
+      "endDate": "2026-11-18",
+      "engagements": [
+        "Welcomed at Hassan Djamous International Airport by Prime Minister Allamaye Halina, then held a roughly 30-minute meeting with President Mahamat Déby to discuss bilateral cooperat…"
+      ],
+      "eventName": null,
+      "id": "felix-tshisekedi--2026-11-17--TCD",
+      "officialId": "felix-tshisekedi",
+      "purpose": "Stopover visit on his return from the Francophonie Summit in Phnom Penh.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_F%C3%A9lix_Tshisekedi"
+        }
+      ],
+      "startDate": "2026-11-17",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "year",
@@ -29036,8 +29220,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -29480,8 +29664,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -29628,8 +29812,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -29951,8 +30135,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -29988,21 +30172,25 @@
         "precision": "country",
         "region": "Americas"
       },
-      "endDate": "2002-09-16",
+      "endDate": "2002-09-13",
       "engagements": [
         "Gave a public address"
       ],
-      "eventName": "United Nations (UN) General Assembly",
-      "id": "joseph-kabila--2002-09-14--USA",
+      "eventName": "Met with President Bush at the UN General Assembly in New York City.",
+      "id": "joseph-kabila--2002-09-13--USA",
       "officialId": "joseph-kabila",
-      "purpose": "Attended United Nations (UN) General Assembly",
+      "purpose": "Met with President Bush at the UN General Assembly in New York City.",
       "sources": [
+        {
+          "label": "US Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/visits"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2002-09-14",
+      "startDate": "2002-09-13",
       "statusHint": null,
       "type": "conference"
     },
@@ -30102,8 +30290,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -30216,8 +30404,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -30331,8 +30519,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -30426,15 +30614,19 @@
         "precision": "country",
         "region": "Americas"
       },
-      "endDate": "2003-12-06",
+      "endDate": "2003-11-06",
       "engagements": [
         "Met President George W. Bush"
       ],
       "eventName": null,
       "id": "joseph-kabila--2003-11-02--USA",
       "officialId": "joseph-kabila",
-      "purpose": "Working visit; met with President Bush at the Oval Office.",
+      "purpose": "Working visit.",
       "sources": [
+        {
+          "label": "US Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/visits"
+        },
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_United_States%3A_Africa"
@@ -31291,8 +31483,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -31410,8 +31602,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -31571,8 +31763,12 @@
       "eventName": null,
       "id": "joseph-kabila--2007-10-24--USA",
       "officialId": "joseph-kabila",
-      "purpose": "Working visit",
+      "purpose": "Working visit.",
       "sources": [
+        {
+          "label": "US Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/visits"
+        },
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_United_States%3A_Africa"
@@ -31851,8 +32047,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -32178,8 +32374,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -32385,8 +32581,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -32476,8 +32672,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -32771,8 +32967,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -32917,8 +33113,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -33268,8 +33464,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -33296,8 +33492,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -33444,8 +33640,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -33591,8 +33787,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -33679,8 +33875,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -33765,8 +33961,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -33942,8 +34138,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -34181,8 +34377,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -34424,8 +34620,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -34657,8 +34853,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -34890,8 +35086,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -35332,8 +35528,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -35691,8 +35887,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -36160,8 +36356,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -36392,8 +36588,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -36422,8 +36618,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -36603,13 +36799,17 @@
         "precision": "country",
         "region": "Americas"
       },
-      "endDate": "1970-08-14",
+      "endDate": "1970-08-06",
       "engagements": [],
       "eventName": null,
       "id": "mobutu-sese-seko--1970-08-03--USA",
       "officialId": "mobutu-sese-seko",
-      "purpose": "Official visit; visited Annapolis, New York City, Fort Bragg, San Francisco, and Los Angeles.",
+      "purpose": "Official visit.",
       "sources": [
+        {
+          "label": "US Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/visits"
+        },
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_United_States%3A_Africa"
@@ -36692,8 +36892,12 @@
       "eventName": null,
       "id": "mobutu-sese-seko--1973-10-10--USA",
       "officialId": "mobutu-sese-seko",
-      "purpose": "Private visit; met with President Nixon at the White House.",
+      "purpose": "Private visit. Met with President Nixon at the White House.",
       "sources": [
+        {
+          "label": "US Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/visits"
+        },
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_United_States%3A_Africa"
@@ -36771,13 +36975,45 @@
         "precision": "country",
         "region": "Americas"
       },
+      "endDate": "1979-09-13",
+      "engagements": [],
+      "eventName": "Private visit; attended IMF meeting. Met with President Carter September 11.",
+      "id": "mobutu-sese-seko--1979-09-10--USA",
+      "officialId": "mobutu-sese-seko",
+      "purpose": "Private visit; attended IMF meeting. Met with President Carter September 11.",
+      "sources": [
+        {
+          "label": "US Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/visits"
+        }
+      ],
+      "startDate": "1979-09-10",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Washington",
+        "coordinates": [
+          -77.0369,
+          38.9072
+        ],
+        "countryCode": "USA",
+        "precision": "country",
+        "region": "Americas"
+      },
       "endDate": "1981-12-08",
       "engagements": [],
       "eventName": null,
       "id": "mobutu-sese-seko--1981-11-29--USA",
       "officialId": "mobutu-sese-seko",
-      "purpose": "Private visit; met with President Reagan on December 1.",
+      "purpose": "Private visit. Met with President Reagan December 1.",
       "sources": [
+        {
+          "label": "US Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/visits"
+        },
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_United_States%3A_Africa"
@@ -36804,8 +37040,12 @@
       "eventName": null,
       "id": "mobutu-sese-seko--1983-08-02--USA",
       "officialId": "mobutu-sese-seko",
-      "purpose": "Official working visit",
+      "purpose": "Official working visit.",
       "sources": [
+        {
+          "label": "US Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/visits"
+        },
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_United_States%3A_Africa"
@@ -36832,8 +37072,12 @@
       "eventName": null,
       "id": "mobutu-sese-seko--1984-09-23--USA",
       "officialId": "mobutu-sese-seko",
-      "purpose": "Private visit; met with President Reagan at a U.N. General Assembly reception in New York City.",
+      "purpose": "Private visit. Met with President Reagan at U.N. General Assembly reception in New York City.",
       "sources": [
+        {
+          "label": "US Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/visits"
+        },
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_United_States%3A_Africa"
@@ -36860,8 +37104,12 @@
       "eventName": null,
       "id": "mobutu-sese-seko--1986-12-06--USA",
       "officialId": "mobutu-sese-seko",
-      "purpose": "Official working visit",
+      "purpose": "Official Working Visit.",
       "sources": [
+        {
+          "label": "US Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/visits"
+        },
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_United_States%3A_Africa"
@@ -36911,13 +37159,45 @@
         "precision": "country",
         "region": "Americas"
       },
+      "endDate": "1988-06-09",
+      "engagements": [],
+      "eventName": null,
+      "id": "mobutu-sese-seko--1988-06-09--USA",
+      "officialId": "mobutu-sese-seko",
+      "purpose": "Official Working Visit. Discussion of region issues in the Oval Office.",
+      "sources": [
+        {
+          "label": "US Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/visits"
+        }
+      ],
+      "startDate": "1988-06-09",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Washington",
+        "coordinates": [
+          -77.0369,
+          38.9072
+        ],
+        "countryCode": "USA",
+        "precision": "country",
+        "region": "Americas"
+      },
       "endDate": "1989-06-30",
       "engagements": [],
       "eventName": null,
       "id": "mobutu-sese-seko--1989-06-28--USA",
       "officialId": "mobutu-sese-seko",
-      "purpose": "Official working visit",
+      "purpose": "Official Working Visit.",
       "sources": [
+        {
+          "label": "US Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/visits"
+        },
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_United_States%3A_Africa"
@@ -36946,6 +37226,10 @@
       "officialId": "mobutu-sese-seko",
       "purpose": "Met with President Bush during a private visit.",
       "sources": [
+        {
+          "label": "US Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/visits"
+        },
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_United_States%3A_Africa"
@@ -37028,8 +37312,12 @@
       "eventName": null,
       "id": "patrice-lumumba--1960-07-27--USA",
       "officialId": "patrice-lumumba",
-      "purpose": "Met with Secretary of State Christian Herter and United Nations Secretary-General Dag Hammarskjöld.",
+      "purpose": "Met with Secretary of State Herter while in U.S. to meet with the UN Secretary-General.",
       "sources": [
+        {
+          "label": "US Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/visits"
+        },
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_United_States%3A_Africa"

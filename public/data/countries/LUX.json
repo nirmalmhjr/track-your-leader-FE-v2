@@ -1637,7 +1637,7 @@
           "url": "https://en.wikipedia.org/wiki/Corinne_Cahen"
         }
       ],
-      "summary": "Corinne Cahen (born 16 May 1973) is a Luxembourgish politician, entrepreneur and former journalist. She served as Luxembourg's Minister for Family Affairs and Integration and Minister for the Greater Region from 2013 to 2023 in the Bettel I and II governments.",
+      "summary": "Corinne Cahen (born 16 May 1973) is a Luxembourgish politician, entrepreneur and former journalist. A member of the Democratic Party (DP), of which she was the president from 2015 to 2022, she served as Minister for Family Affairs and Integration and Minister for the Greater Region from 2013 to 2023 in the Bettel I and II governments.",
       "wikidataId": "Q15629005"
     },
     {
@@ -1696,7 +1696,7 @@
           "url": "https://www.wikidata.org/wiki/Q125617811"
         }
       ],
-      "summary": "Theatre manager, Sweden.",
+      "summary": "",
       "wikidataId": "Q125617811"
     },
     {
@@ -2612,6 +2612,18 @@
           "portfolio": "environment",
           "startDate": "2022-05-02",
           "title": "Minister for the Environment, Climate and Sustainable Development"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "joelle-welfring-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Deputy of the Chamber of Deputies of Luxembourg",
+          "undated": true
         }
       ],
       "sources": [
@@ -2624,7 +2636,7 @@
           "url": "https://en.wikipedia.org/wiki/Jo%C3%ABlle_Welfring"
         }
       ],
-      "summary": "Joëlle Welfring (born 22 June 1974) is a Luxembourgish politician. She has served as a member of the Chamber of Deputies from South since 2023.",
+      "summary": "Joëlle Welfring (born 22 June 1974) is a Luxembourgish politician. A member of The Greens, she served as a member of the Chamber of Deputies for the South from 2023 to 2026.",
       "wikidataId": "Q111805735"
     },
     {
@@ -2707,21 +2719,10 @@
         },
         {
           "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "leon-gloden-p2",
-          "ministry": "Ministry of Home Affairs",
-          "portfolio": "home_affairs",
-          "startDate": "2023-11-17",
-          "title": "Minister of Home Affairs"
-        },
-        {
-          "categories": [
             "legislator"
           ],
           "endDate": "2023-11-17",
-          "id": "leon-gloden-p3",
+          "id": "leon-gloden-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "2018-10-30",
@@ -2732,7 +2733,7 @@
             "legislator"
           ],
           "endDate": "2018-10-30",
-          "id": "leon-gloden-p4",
+          "id": "leon-gloden-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2013-11-13",
@@ -2743,7 +2744,7 @@
             "legislator"
           ],
           "endDate": "2013-10-06",
-          "id": "leon-gloden-p5",
+          "id": "leon-gloden-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2009-07-28",
@@ -2754,12 +2755,24 @@
             "senior_official"
           ],
           "endDate": null,
-          "id": "leon-gloden-p6",
+          "id": "leon-gloden-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
           "title": "Municipal councillor",
           "undated": true
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "countryCode": "IND",
+          "endDate": null,
+          "id": "leon-gloden-p6",
+          "ministry": "Ministry of Home Affairs",
+          "portfolio": "home_affairs",
+          "startDate": "2023-11-17",
+          "title": "Minister of Home Affairs"
         }
       ],
       "sources": [
@@ -3485,7 +3498,7 @@
           "url": "https://en.wikipedia.org/wiki/Norbert_Dumont"
         }
       ],
-      "summary": "Norbert Dumont was a Luxembourgish politician and jurist. Dumont held office in the governments of Pierre Prüm (1925–1926) and Joseph Bech (1926–1936).",
+      "summary": "Norbert Dumont (7 February 1883 — 15 May 1956) was a Luxembourgish politician and jurist. Dumont held office in the governments of Pierre Prüm (1925–1926) and Joseph Bech (1926–1936).",
       "wikidataId": "Q7050310"
     },
     {
@@ -4448,17 +4461,6 @@
           ],
           "endDate": null,
           "id": "olivier-maes-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2021-07-15",
-          "title": "Permanent Representative of Luxembourg to the United Nations"
-        },
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": null,
-          "id": "olivier-maes-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "2026-10-05",
@@ -5652,7 +5654,7 @@
           "url": "https://en.wikipedia.org/wiki/Victor_Bodson"
         }
       ],
-      "summary": "Joseph Hubert Victor Bodson (24 March 1902 – 29 June 1984) was a Luxembourgish socialist politician who held the posts of Minister of Justice, Public Works, and Transport for long periods of time in the 1940s and 1950s, including in exile during World War II, when Luxembourg was occupied by Nazi Germany. He is recognised as Righteous Among the Nations awarded by Yad Vashem for his actions during the Holocaust in occupied Luxembourg, in which he helped Jews escape persecution from the German government.",
+      "summary": "Victor Nicolas Bodson (24 March 1902 – 29 June 1984) was a Luxembourgish socialist politician who held the posts of Minister of Justice, Public Works, and Transport for long periods of time in the 1940s and 1950s, including in exile during World War II, when Luxembourg was occupied by Nazi Germany. He is recognised as Righteous Among the Nations awarded by Yad Vashem for his actions during the Holocaust in occupied Luxembourg, in which he helped Jews escape persecution from the German government.",
       "wikidataId": "Q649630"
     },
     {
@@ -19502,7 +19504,7 @@
       "eventName": null,
       "id": "luc-frieden--2025-05-06--FIN",
       "officialId": "luc-frieden",
-      "purpose": "Met with Prime Minister Petteri Orpo and with President Alexander Stubb",
+      "purpose": "Met with Prime Minister Petteri Orpo and with President Alexander Stubb.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -20659,83 +20661,30 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Budapest",
+        "city": "Brussels",
         "coordinates": [
-          19.040833333,
-          47.498333333
+          4.351666666,
+          50.846666666
         ],
-        "countryCode": "HUN",
+        "countryCode": "BEL",
+        "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2026-10-23",
+      "endDate": "2026-10-16",
       "engagements": [],
       "eventName": null,
-      "id": "luc-frieden--2026-10-22--HUN",
+      "id": "luc-frieden--2026-10-15--BEL",
       "officialId": "luc-frieden",
-      "purpose": "Frieden is plan to attend the 70th Anniversary Commemoration Ceremony Hungarian Revolution of 1956.",
+      "purpose": "Frieden attended the European Council.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Luc_Frieden"
         }
       ],
-      "startDate": "2026-10-22",
-      "statusHint": "planned",
+      "startDate": "2026-10-15",
+      "statusHint": null,
       "type": "other"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
-        "city": "Dublin",
-        "coordinates": [
-          -6.260277777,
-          53.349722222
-        ],
-        "countryCode": "IRL",
-        "region": "Europe"
-      },
-      "endDate": "2026-11-12",
-      "engagements": [],
-      "eventName": null,
-      "id": "luc-frieden--2026-11-12--IRL",
-      "officialId": "luc-frieden",
-      "purpose": "Frieden is plan to attend the 9th European Political Community Summit.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Luc_Frieden"
-        }
-      ],
-      "startDate": "2026-11-12",
-      "statusHint": "planned",
-      "type": "summit"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
-        "city": "Phnom Penh",
-        "coordinates": [
-          104.921027777,
-          11.569583333
-        ],
-        "countryCode": "KHM",
-        "region": "Asia"
-      },
-      "endDate": "2026-11-16",
-      "engagements": [],
-      "eventName": null,
-      "id": "luc-frieden--2026-11-15--KHM",
-      "officialId": "luc-frieden",
-      "purpose": "Frieden is scheduled to attend the 20th Organisation internationale de la Francophonie summit.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Luc_Frieden"
-        }
-      ],
-      "startDate": "2026-11-15",
-      "statusHint": "planned",
-      "type": "summit"
     },
     {
       "datePrecision": "year",
@@ -20761,6 +20710,60 @@
         }
       ],
       "startDate": "2027-01-01",
+      "statusHint": "planned",
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Dublin",
+        "coordinates": [
+          -6.260277777,
+          53.349722222
+        ],
+        "countryCode": "IRL",
+        "region": "Europe"
+      },
+      "endDate": "2027-11-12",
+      "engagements": [],
+      "eventName": null,
+      "id": "luc-frieden--2027-11-12--IRL",
+      "officialId": "luc-frieden",
+      "purpose": "Frieden is plan to attend the 9th European Political Community Summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Luc_Frieden"
+        }
+      ],
+      "startDate": "2027-11-12",
+      "statusHint": "planned",
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Phnom Penh",
+        "coordinates": [
+          104.921027777,
+          11.569583333
+        ],
+        "countryCode": "KHM",
+        "region": "Asia"
+      },
+      "endDate": "2027-11-16",
+      "engagements": [],
+      "eventName": null,
+      "id": "luc-frieden--2027-11-15--KHM",
+      "officialId": "luc-frieden",
+      "purpose": "Frieden is scheduled to attend the 20th Organisation internationale de la Francophonie summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Luc_Frieden"
+        }
+      ],
+      "startDate": "2027-11-15",
       "statusHint": "planned",
       "type": "summit"
     },
@@ -22483,11 +22486,11 @@
       "eventName": null,
       "id": "xavier-bettel--2015-09-17--VAT",
       "officialId": "xavier-bettel",
-      "purpose": "On 17 Sept 2015, Pope Francis met Luxembourg’s PM Bettel to strengthen Holy See-Luxembourg ties, discuss Church-State relations, religious…",
+      "purpose": "Met with Pope Francis to strengthen Holy See-Luxembourg ties, discuss Church-State relations, religious freedom, EU issues, conflicts, migr…",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_Holy_See_under_Pope_Francis"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Xavier_Bettel"
         },
         {
           "label": "COLT dataset",
@@ -27864,6 +27867,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Pristina",
+        "coordinates": [
+          21.166666666,
+          42.666666666
+        ],
+        "countryCode": "XKX",
+        "region": "Europe"
+      },
+      "endDate": "2023-07-04",
+      "engagements": [],
+      "eventName": null,
+      "id": "xavier-bettel--2023-07-04--XKX",
+      "officialId": "xavier-bettel",
+      "purpose": "Bettel visits Kosovan president Vjosa Osmani and Kosovan prime minister Albin Kurti together with Dutch prime minister Mark Rutte in light…",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Xavier_Bettel"
+        }
+      ],
+      "startDate": "2023-07-04",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Vilnius",
         "coordinates": [
           25.28,
@@ -28199,6 +28229,34 @@
       "startDate": "2024-09-24",
       "statusHint": null,
       "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "year",
+      "destination": {
+        "city": "Mexico City",
+        "coordinates": [
+          -99.1332,
+          19.4326
+        ],
+        "countryCode": "MEX",
+        "precision": "country",
+        "region": "Americas"
+      },
+      "endDate": "2026-12-31",
+      "engagements": [],
+      "eventName": null,
+      "id": "xavier-bettel--2026-01-01--MEX",
+      "officialId": "xavier-bettel",
+      "purpose": "Visit to Mexico",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Luxembourg%E2%80%93Mexico_relations"
+        }
+      ],
+      "startDate": "2026-01-01",
+      "statusHint": null,
+      "type": "other"
     }
   ]
 }

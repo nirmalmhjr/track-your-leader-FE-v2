@@ -197,7 +197,7 @@
           "url": "https://en.wikipedia.org/wiki/Kamisese_Mara"
         }
       ],
-      "summary": "Ratu Sir Kamisese Mara, (6 May 1920 – 18 April 2004) was a Fijian politician who served as Chief Minister from 1967 to 1970, when Fiji gained its independence from the United Kingdom, and, apart from one brief interruption in 1987, as the first Prime Minister from 1970 to 1992. He subsequently served as president from 1993 to 2000.",
+      "summary": "Ratu Sir Kamisese Mara, (6 May 1920 – 18 April 2004) was a Fijian politician who served as Chief Minister from 1967 to 1970, when Fiji gained its independence from the United Kingdom, and, apart from one brief interruption in 1987, as the first Prime Minister from 1970 to 1992. He subsequently served as president from 1993 until his resignation in 2000.",
       "wikidataId": "Q469507"
     },
     {
@@ -278,7 +278,7 @@
         },
         {
           "categories": [
-            "regional_leader"
+            "governor_general"
           ],
           "endDate": "1987-10-15",
           "id": "penaia-ganilau-p2",
@@ -346,6 +346,64 @@
       ],
       "summary": "Ratu Wiliame Maivalili Katonivere, CF is a Fijian chief and politician who served as the President of Fiji from 2021 to 2024. He has been chief of Macuata Province since 2013, succeeding his older brother Aisea Katonivere; he was previously involved in conservation initiatives of Fiji's Great Sea Reef.",
       "wikidataId": "Q109012733"
+    },
+    {
+      "aliases": [
+        "Ratu Sir George Kadavulevu Celua Antonio Kadavulevu Cakobau"
+      ],
+      "countryCode": "FJI",
+      "fullName": "George Cakobau",
+      "id": "george-cakobau",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Cakobau_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": "1983-02-12",
+          "id": "george-cakobau-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1973-01-13",
+          "title": "Governor-General of Fiji"
+        },
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": "1983-02-12",
+          "id": "george-cakobau-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1973-02-13",
+          "title": "Head of government"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "george-cakobau-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the House of Representatives of Fiji",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4208918"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/George_Cakobau"
+        }
+      ],
+      "summary": "Ratu Sir George Kadavulevu Cakobau (6 November 1912 – 25 November 1989) was a Fijian statesman and athlete. A great-grandson of Ratu Seru Epenisa Cakobau, the paramount chief of Bau who had unified all the tribes of Fiji under his reign in the mid-1800s, Ratu Sir George held the traditional titles of Vunivalu of Bau and Tui Levuka and thus was considered by many as Fiji's highest-ranking traditional chief.",
+      "wikidataId": "Q4208918"
     },
     {
       "aliases": [
@@ -464,6 +522,65 @@
     },
     {
       "aliases": [
+        "Sir Robert Sidney Foster"
+      ],
+      "countryCode": "FJI",
+      "fullName": "Robert Sidney Foster",
+      "id": "robert-sidney-foster-gbr",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "governor_general"
+          ],
+          "endDate": "1973-01-13",
+          "id": "robert-sidney-foster-gbr-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1970-10-10",
+          "title": "Governor-General of Fiji"
+        },
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "countryCode": "GBR",
+          "endDate": "1970-10-10",
+          "id": "robert-sidney-foster-gbr-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1968-12-01",
+          "title": "Governor of Fiji"
+        },
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "countryCode": "SLB",
+          "endDate": "1968-01-01",
+          "id": "robert-sidney-foster-gbr-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1964-06-16",
+          "title": "Governor of the Solomon Islands"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q7349788"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Robert_Sidney_Foster"
+        }
+      ],
+      "summary": "Sir Robert Sidney Foster (11 August 1913 – 12 October 2005) was a British colonial administrator, best remembered as the last colonial Governor of Fiji and the first Governor-General of the Dominion of Fiji. He had previously served as Governor of the Solomon Islands and as High Commissioner for the Western Pacific (positions that briefly overlapped with his tenure as Governor of Fiji).",
+      "wikidataId": "Q7349788"
+    },
+    {
+      "aliases": [
         "Sitiveni Ligamamada Rabuka"
       ],
       "countryCode": "FJI",
@@ -507,10 +624,21 @@
         },
         {
           "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "sitiveni-rabuka-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-12-14",
+          "title": "Member of the Parliament of Fiji"
+        },
+        {
+          "categories": [
             "head_of_government"
           ],
           "endDate": "1999-05-19",
-          "id": "sitiveni-rabuka-p4",
+          "id": "sitiveni-rabuka-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "1992-06-02",
@@ -613,7 +741,7 @@
           "url": "https://en.wikipedia.org/wiki/Timoci_Bavadra"
         }
       ],
-      "summary": "Timoci Uluivuda Bavadra (22 September 1934 – 3 November 1989) was a Fijian medical doctor who founded the Fiji Labour Party and served as the Prime Minister of Fiji for one month in 1987. He was born in Viseisei, Viti Levu, and was a medical doctor and politician by profession.",
+      "summary": "Timoci Uluivada Bavadra (22 September 1934 – 3 November 1989) was a Fijian medical doctor who founded the Fiji Labour Party and served as the prime minister of Fiji for one month in 1987.",
       "wikidataId": "Q2097052"
     },
     {
@@ -648,6 +776,17 @@
           "portfolio": "trade",
           "startDate": "2022-12-24",
           "title": "Minister of Economy"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "biman-prasad-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-12-14",
+          "title": "Member of the Parliament of Fiji"
         }
       ],
       "sources": [
@@ -716,6 +855,17 @@
           "portfolio": "trade",
           "startDate": null,
           "title": "Minister for Industries, Commerce, Business Development and Public Enterprises"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "manoa-kamikamica-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-12-14",
+          "title": "Member of the Parliament of Fiji"
         }
       ],
       "sources": [
@@ -777,6 +927,17 @@
           "portfolio": "tourism",
           "startDate": "2022-12-24",
           "title": "Minister for Tourism and Civil Aviation"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "viliame-gavoka-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-12-14",
+          "title": "Member of the Parliament of Fiji"
         }
       ],
       "sources": [
@@ -817,10 +978,21 @@
         },
         {
           "categories": [
-            "minister"
+            "legislator"
           ],
           "endDate": "2026-09-12",
           "id": "agni-deo-singh-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-12-14",
+          "title": "Member of the Parliament of Fiji"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-09-12",
+          "id": "agni-deo-singh-p3",
           "ministry": "Ministry of Employment, Productivity and Industrial Relations",
           "portfolio": "labour",
           "startDate": "2022-12-24",
@@ -831,7 +1003,7 @@
             "legislator"
           ],
           "endDate": null,
-          "id": "agni-deo-singh-p3",
+          "id": "agni-deo-singh-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -987,16 +1159,35 @@
           "portfolio": "agriculture",
           "startDate": null,
           "title": "Minister for Fisheries and Forests"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "alitia-bainivalu-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-12-14",
+          "title": "Member of the Parliament of Fiji"
         }
       ],
       "sources": [
         {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q116005363"
+        },
+        {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/fiji/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alitia_Bainivalu"
         }
       ],
-      "summary": "",
-      "wikidataId": null
+      "summary": "Alitia Vakatai Bavou Cirikiyasawa Bainivalu (born 1980 or 1981) is a Fijian politician and Cabinet Minister. She is a member of the People's Alliance.",
+      "wikidataId": "Q116005363"
     },
     {
       "aliases": [],
@@ -1056,9 +1247,8 @@
           "id": "aseri-radrodro-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
-          "title": "Member of the Parliament of Fiji",
-          "undated": true
+          "startDate": "2022-12-14",
+          "title": "Member of the Parliament of Fiji"
         }
       ],
       "sources": [
@@ -1073,6 +1263,53 @@
       ],
       "summary": "Aseri Masivou Radrodro (born 1972) is a Fijian politician and Cabinet Minister. Since April 2024 he has been the Leader of the Social Democratic Liberal Party (SODELPA).",
       "wikidataId": "Q58756341"
+    },
+    {
+      "aliases": [
+        "Dr Ratu Antonio Lalabalavu",
+        "Ratu Antonio Lalabalavu"
+      ],
+      "countryCode": "FJI",
+      "fullName": "Atonio Lalabalavu",
+      "id": "atonio-lalabalavu",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Atonio_Lalabalavu_March_2023.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "atonio-lalabalavu-p1",
+          "ministry": "Ministry of Health and Medical Services",
+          "portfolio": "health",
+          "startDate": "2022-12-24",
+          "title": "Minister for Health and Medical Services"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "atonio-lalabalavu-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-12-14",
+          "title": "Member of the Parliament of Fiji"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q115920214"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Atonio_Lalabalavu"
+        }
+      ],
+      "summary": "Ratu Atonio Rabici Lalabalavu (born 1978/1979) is a Fijian doctor, politician, and Cabinet Minister. He is a member of the People's Alliance.",
+      "wikidataId": "Q115920214"
     },
     {
       "aliases": [],
@@ -1112,7 +1349,18 @@
           "id": "charan-jeath-singh-p3",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
+          "startDate": "2022-12-14",
+          "title": "Member of the Parliament of Fiji"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "charan-jeath-singh-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-12-14",
           "title": "Member of the House of Representatives of Fiji",
           "undated": true
         }
@@ -1173,7 +1421,7 @@
       "fullName": "Esrom Immanuel",
       "id": "esrom-immanuel",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Esrom_Immanuel_EIB_2023.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -1185,60 +1433,35 @@
           "portfolio": "finance",
           "startDate": null,
           "title": "Minister for Finance"
-        }
-      ],
-      "sources": [
-        {
-          "label": "CIA World Leaders",
-          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/fiji/"
-        }
-      ],
-      "summary": "",
-      "wikidataId": null
-    },
-    {
-      "aliases": [],
-      "countryCode": "FJI",
-      "fullName": "Faiyaz Koya",
-      "id": "faiyaz-koya",
-      "party": "Fiji First Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Faiyaz_Koya_June_2015.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2022-12-24",
-          "id": "faiyaz-koya-p1",
-          "ministry": "Ministry of Commerce, Trade, Tourism and Transport",
-          "portfolio": "trade",
-          "startDate": "2020-04-16",
-          "title": "Minister for Commerce, Trade, Tourism and Transport"
         },
         {
           "categories": [
-            "judiciary"
+            "legislator"
           ],
-          "endDate": "2014-10-06",
-          "id": "faiyaz-koya-p2",
+          "endDate": null,
+          "id": "esrom-immanuel-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2014-09-24",
-          "title": "Attorney-General of Fiji"
+          "startDate": "2022-12-14",
+          "title": "Member of the Parliament of Fiji"
         }
       ],
       "sources": [
         {
           "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q18210195"
+          "url": "https://www.wikidata.org/wiki/Q116029167"
+        },
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/fiji/"
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Faiyaz_Koya"
+          "url": "https://en.wikipedia.org/wiki/Esrom_Immanuel"
         }
       ],
-      "summary": "Faiyaz Siddiq Koya is a Fijian politician and Member of the Parliament of Fiji. He served as Minister for Industry, Trade, Tourism, Lands & Mineral Resources from 2014 to 2018.",
-      "wikidataId": "Q18210195"
+      "summary": "Esrom Yosef Immanuel is a Fijian politician and member of the Parliament of Fiji. He is a member of the People's Alliance.",
+      "wikidataId": "Q116029167"
     },
     {
       "aliases": [],
@@ -1258,6 +1481,17 @@
           "portfolio": null,
           "startDate": "2022-12-24",
           "title": "Minister for Lands and Mineral Resources"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "filimoni-vosarogo-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-12-14",
+          "title": "Member of the Parliament of Fiji"
         }
       ],
       "sources": [
@@ -1322,10 +1556,21 @@
         },
         {
           "categories": [
+            "legislator"
+          ],
+          "endDate": "2023-03-08",
+          "id": "frank-bainimarama-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-12-14",
+          "title": "Member of the Parliament of Fiji"
+        },
+        {
+          "categories": [
             "minister"
           ],
           "endDate": "2022-12-24",
-          "id": "frank-bainimarama-p4",
+          "id": "frank-bainimarama-p5",
           "ministry": "Ministry of Foreign Affairs",
           "portfolio": "foreign_affairs",
           "startDate": "2016-09-09",
@@ -1336,7 +1581,7 @@
             "head_of_government"
           ],
           "endDate": "2022-12-24",
-          "id": "frank-bainimarama-p5",
+          "id": "frank-bainimarama-p6",
           "ministry": null,
           "portfolio": null,
           "startDate": "2007-01-05",
@@ -1347,7 +1592,7 @@
             "head_of_state"
           ],
           "endDate": "2007-01-04",
-          "id": "frank-bainimarama-p6",
+          "id": "frank-bainimarama-p7",
           "ministry": null,
           "portfolio": null,
           "startDate": "2006-12-05",
@@ -1358,23 +1603,11 @@
             "head_of_state"
           ],
           "endDate": "2000-07-13",
-          "id": "frank-bainimarama-p7",
+          "id": "frank-bainimarama-p8",
           "ministry": null,
           "portfolio": null,
           "startDate": "2000-05-29",
           "title": "President of Fiji"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "frank-bainimarama-p8",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the Parliament of Fiji",
-          "undated": true
         }
       ],
       "sources": [
@@ -1448,6 +1681,17 @@
           "portfolio": "culture",
           "startDate": null,
           "title": "Minister for Taukei Affairs, Culture, Heritage and Arts"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "ifereimi-vasu-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-12-14",
+          "title": "Member of the Parliament of Fiji"
         }
       ],
       "sources": [
@@ -1466,94 +1710,6 @@
       ],
       "summary": "Ifereimi Vasu (born ~1960) is a Fijian politician and Cabinet Minister. He is a member of the Social Democratic Liberal Party (SODELPA).",
       "wikidataId": "Q115861400"
-    },
-    {
-      "aliases": [],
-      "countryCode": "FJI",
-      "fullName": "Ifereimi Waqainabete",
-      "id": "ifereimi-waqainabete",
-      "party": "Fiji First Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ifereimi_Waqainabete_2019.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2022-12-24",
-          "id": "ifereimi-waqainabete-p1",
-          "ministry": "Ministry of Health and Medical Services",
-          "portfolio": "health",
-          "startDate": "2018-11-22",
-          "title": "Minister for Health and Medical Services"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q58974724"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Ifereimi_Waqainabete"
-        }
-      ],
-      "summary": "Ifereimi Waqainabete is a Fijian politician and former Member of the Parliament of Fiji who served as Minister for Health and Medical Services in the FijiFirst government from 2018 to 2022. Before entering politics Waqainabete was a general surgeon in Fiji and associate professor of general surgery at Fiji National University, former president of the Fiji Medical Association, president of the Pacific Island Surgeons Association, and former chairman of Fiji Medicinal Board.",
-      "wikidataId": "Q58974724"
-    },
-    {
-      "aliases": [],
-      "countryCode": "FJI",
-      "fullName": "Inia Seruiratu",
-      "id": "inia-seruiratu",
-      "party": "Fiji First Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Inia_Seruiratu_2022.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2022-12-24",
-          "id": "inia-seruiratu-p1",
-          "ministry": "Ministry of Defence, National Security and Policing",
-          "portfolio": "defence",
-          "startDate": "2018-11-22",
-          "title": "Minister for Defence, National Security and Policing"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2022-12-24",
-          "id": "inia-seruiratu-p2",
-          "ministry": "Ministry of Rural, Maritime Development and Disaster Management",
-          "portfolio": "transport",
-          "startDate": "2020-04-16",
-          "title": "Minister for Rural, Maritime Development and Disaster Management"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2020-04-16",
-          "id": "inia-seruiratu-p3",
-          "ministry": "Ministry of Foreign Affairs",
-          "portfolio": "foreign_affairs",
-          "startDate": "2019-01-28",
-          "title": "Minister for Foreign Affairs"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q59149050"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Inia_Seruiratu"
-        }
-      ],
-      "summary": "Inia Batikoto Seruiratu is a Fijian politician and member of the Parliament of Fiji for the FijiFirst party. He has been serving as the Opposition Leader.",
-      "wikidataId": "Q59149050"
     },
     {
       "aliases": [],
@@ -1642,89 +1798,50 @@
       "wikidataId": "Q140677900"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Kalaveti Vodo Ravu"
+      ],
       "countryCode": "FJI",
-      "fullName": "Jone Usamate",
-      "id": "jone-usamate",
-      "party": "Fiji First Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jone_Usamate_2014.jpg?width=160",
+      "fullName": "Kalaveti Ravu",
+      "id": "kalaveti-ravu",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kalaveti_Ravu_2023_(cropped).png?width=160",
       "positions": [
         {
           "categories": [
             "minister"
           ],
-          "endDate": "2022-12-24",
-          "id": "jone-usamate-p1",
-          "ministry": "Ministry of Infrastructure and Meteorological Services",
-          "portfolio": null,
-          "startDate": "2014-09-25",
-          "title": "Minister for Infrastructure and Meteorological Services"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2022-12-24",
-          "id": "jone-usamate-p2",
-          "ministry": "Ministry of Lands and Mineral Resources",
-          "portfolio": null,
-          "startDate": "2020-04-16",
-          "title": "Minister for Lands and Mineral Resources"
+          "endDate": null,
+          "id": "kalaveti-ravu-p1",
+          "ministry": "Ministry of Fisheries",
+          "portfolio": "agriculture",
+          "startDate": "2022-12-24",
+          "title": "Minister for Fisheries"
         },
         {
           "categories": [
             "legislator"
           ],
           "endDate": null,
-          "id": "jone-usamate-p3",
+          "id": "kalaveti-ravu-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
-          "title": "Member of the Parliament of Fiji",
-          "undated": true
+          "startDate": "2022-12-14",
+          "title": "Member of the Parliament of Fiji"
         }
       ],
       "sources": [
         {
           "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q17319028"
+          "url": "https://www.wikidata.org/wiki/Q116004662"
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Jone_Usamate"
+          "url": "https://en.wikipedia.org/wiki/Kalaveti_Ravu"
         }
       ],
-      "summary": "Jone Usamate (born 2 April 1962, in Suva) is a Fijian politician, who served as the Minister for Infrastructure and Meteorological Services from 2014 to 2022 and Minister for Lands and Mineral Resources from 2020 to 2022 in the Fijian government. Usamate studied at the Suva Infant School, Veiuto Primary, Levuka Public and the then Kalabu Fijian before attending Lelean Memorial School from 1974 to 1979.",
-      "wikidataId": "Q17319028"
-    },
-    {
-      "aliases": [],
-      "countryCode": "FJI",
-      "fullName": "Kalaveti Vodo Ravu",
-      "id": "kalaveti-vodo-ravu",
-      "party": null,
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "kalaveti-vodo-ravu-p1",
-          "ministry": "Ministry of Fisheries",
-          "portfolio": "agriculture",
-          "startDate": "2022-12-24",
-          "title": "Minister for Fisheries"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q115978643"
-        }
-      ],
-      "summary": "Politician in Fiji.",
-      "wikidataId": "Q115978643"
+      "summary": "Kalaveti Vodo Ravu is a Fijian politician, and former Cabinet Minister. He is a member of the People's Alliance.",
+      "wikidataId": "Q116004662"
     },
     {
       "aliases": [
@@ -1749,25 +1866,25 @@
         },
         {
           "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "lynda-tabuya-p2",
-          "ministry": "Ministry of Women, Children and Poverty Alleviation",
-          "portfolio": "women",
-          "startDate": "2022-12-24",
-          "title": "Minister for Women, Children and Poverty Alleviation"
-        },
-        {
-          "categories": [
             "legislator"
           ],
           "endDate": null,
-          "id": "lynda-tabuya-p3",
+          "id": "lynda-tabuya-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "2022-12-14",
           "title": "Member of the Parliament of Fiji"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2024-12-26",
+          "id": "lynda-tabuya-p3",
+          "ministry": "Ministry of Women, Children and Poverty Alleviation",
+          "portfolio": "women",
+          "startDate": "2022-12-24",
+          "title": "Minister for Women, Children and Poverty Alleviation"
         },
         {
           "categories": [
@@ -1812,6 +1929,17 @@
           "portfolio": null,
           "startDate": "2022-12-24",
           "title": "Minister for Local Government"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "maciu-katamotu-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-12-14",
+          "title": "Member of the Parliament of Fiji"
         }
       ],
       "sources": [
@@ -1855,50 +1983,6 @@
       ],
       "summary": "",
       "wikidataId": null
-    },
-    {
-      "aliases": [],
-      "countryCode": "FJI",
-      "fullName": "Mahendra Reddy",
-      "id": "mahendra-reddy",
-      "party": "Fiji First Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mahendra_Reddy_April_2015.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2022-12-24",
-          "id": "mahendra-reddy-p1",
-          "ministry": "Ministry of Agriculture, Waterways and Environment",
-          "portfolio": "environment",
-          "startDate": "2017-12-11",
-          "title": "Minister for Agriculture, Waterways and Environment"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2017-07-05",
-          "id": "mahendra-reddy-p2",
-          "ministry": "Ministry of Education, Heritage and Arts",
-          "portfolio": "education",
-          "startDate": "2014-09-25",
-          "title": "Minister for Education, Heritage and Arts"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q19665719"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Mahendra_Reddy"
-        }
-      ],
-      "summary": "Mahendra Reddy is a Fijian politician and former Member of the Parliament of Fiji. He served as the Minister for Agriculture, Waterways and Environment from 2017 to 2022.",
-      "wikidataId": "Q19665719"
     },
     {
       "aliases": [
@@ -1962,8 +2046,8 @@
       "countryCode": "FJI",
       "fullName": "Mosese Bulitavu",
       "id": "mosese-bulitavu",
-      "party": null,
-      "photoUrl": null,
+      "party": "Social Democratic Liberal Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mosese_Bulitavu.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -1975,16 +2059,35 @@
           "portfolio": "transport",
           "startDate": null,
           "title": "Minister for Rural and Maritime Development and Disaster Management"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "mosese-bulitavu-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-12-14",
+          "title": "Member of the Parliament of Fiji"
         }
       ],
       "sources": [
         {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q20983441"
+        },
+        {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/fiji/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mosese_Bulitavu"
         }
       ],
-      "summary": "",
-      "wikidataId": null
+      "summary": "Mosese Drecala Bulitavu is a Fijian politician and Member of the Parliament of Fiji. He is the current Minister for Environment & Climate Change.",
+      "wikidataId": "Q20983441"
     },
     {
       "aliases": [],
@@ -2022,39 +2125,6 @@
     {
       "aliases": [],
       "countryCode": "FJI",
-      "fullName": "Parveen Bala",
-      "id": "parveen-bala",
-      "party": "National Federation Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Parveen_Bala_May_2016.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2022-12-24",
-          "id": "parveen-bala-p1",
-          "ministry": "Ministry of Employment, Productivity, Industrial Relations, Youth and Sports",
-          "portfolio": "labour",
-          "startDate": "2018-11-21",
-          "title": "Minister for Employment, Productivity, Industrial Relations, Youth and Sports"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q7238848"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Parveen_Bala"
-        }
-      ],
-      "summary": "Parveen Kumar Bala is a Fijian politician and former Cabinet Minister. He served as Mayor of Ba from 1997 to 2009, and in the Cabinet of Frank Bainimarama from 2014 to 2022.",
-      "wikidataId": "Q7238848"
-    },
-    {
-      "aliases": [],
-      "countryCode": "FJI",
       "fullName": "Pio Tikoduadua",
       "id": "pio-tikoduadua",
       "party": "Fiji First Party",
@@ -2081,6 +2151,17 @@
           "portfolio": "home_affairs",
           "startDate": "2022-12-24",
           "title": "Minister for Home Affairs"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "pio-tikoduadua-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-12-14",
+          "title": "Member of the Parliament of Fiji"
         }
       ],
       "sources": [
@@ -2095,92 +2176,6 @@
       ],
       "summary": "Lt Col Pio Tikoduadua (born 12 September 1966) is a Fijian politician, cabinet minister and member of the Parliament of Fiji. He is the current president of the National Federation Party.",
       "wikidataId": "Q21062931"
-    },
-    {
-      "aliases": [],
-      "countryCode": "FJI",
-      "fullName": "Premila Kumar",
-      "id": "premila-kumar",
-      "party": "Fiji First Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Premila_Kumar.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2022-12-24",
-          "id": "premila-kumar-p1",
-          "ministry": "Ministry of Education, Heritage and Arts",
-          "portfolio": "education",
-          "startDate": "2021-08-24",
-          "title": "Minister for Education, Heritage and Arts"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2022-12-24",
-          "id": "premila-kumar-p2",
-          "ministry": "Ministry of Local Government",
-          "portfolio": null,
-          "startDate": "2018-11-22",
-          "title": "Minister for Local Government"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2021-08-24",
-          "id": "premila-kumar-p3",
-          "ministry": "Ministry of Housing and Community Development",
-          "portfolio": "social_affairs",
-          "startDate": "2018-11-22",
-          "title": "Minister for Housing and Community Development"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q59160142"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Premila_Kumar"
-        }
-      ],
-      "summary": "Premila Kumar is a Fijian consumer advocate, politician and former Cabinet Minister. She was chief executive of the Consumer Council of Fiji from 2006 to 2018, and then as a Cabinet Minister in the government of Frank Bainimarama from 2018 to 2022.",
-      "wikidataId": "Q59160142"
-    },
-    {
-      "aliases": [
-        "Dr Ratu Antonio Lalabalavu"
-      ],
-      "countryCode": "FJI",
-      "fullName": "Ratu Antonio Lalabalavu",
-      "id": "ratu-antonio-lalabalavu",
-      "party": null,
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "ratu-antonio-lalabalavu-p1",
-          "ministry": "Ministry of Health and Medical Services",
-          "portfolio": "health",
-          "startDate": "2022-12-24",
-          "title": "Minister for Health and Medical Services"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q115978648"
-        }
-      ],
-      "summary": "Politician in Fiji.",
-      "wikidataId": "Q115978648"
     },
     {
       "aliases": [],
@@ -2280,6 +2275,17 @@
           "portfolio": "transport",
           "startDate": "2022-12-24",
           "title": "Minister for Public Works, Communications, Transport and Meteorological Services"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "ro-filipe-tuisawau-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-12-14",
+          "title": "Member of the Parliament of Fiji"
         }
       ],
       "sources": [
@@ -2403,6 +2409,17 @@
           "portfolio": "transport",
           "startDate": "2022-12-24",
           "title": "Minister for Rural, Maritime Development and Disaster Management"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "sakiasi-ditoka-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-12-14",
+          "title": "Member of the Parliament of Fiji"
         }
       ],
       "sources": [
@@ -2465,6 +2482,17 @@
           "portfolio": "women",
           "startDate": null,
           "title": "Minister for Women, Children and Poverty Alleviation"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "sashi-kiran-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-12-14",
+          "title": "Member of the Parliament of Fiji"
         }
       ],
       "sources": [
@@ -2479,52 +2507,6 @@
       ],
       "summary": "Sashi Kiran is a Fijian politician of the National Federation Party. A member of the Parliament of Fiji, she is the current Minister for Women, Children and Social Protection.",
       "wikidataId": "Q55759954"
-    },
-    {
-      "aliases": [
-        "Semi Tuleca Koroilavesau"
-      ],
-      "countryCode": "FJI",
-      "fullName": "Semi Koroilavesau",
-      "id": "semi-koroilavesau",
-      "party": "Fiji First Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Semi_Koroilavesau_2022.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2022-12-24",
-          "id": "semi-koroilavesau-p1",
-          "ministry": "Ministry of Fisheries",
-          "portfolio": "agriculture",
-          "startDate": "2018-11-21",
-          "title": "Minister for Fisheries"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2018-11-21",
-          "id": "semi-koroilavesau-p2",
-          "ministry": "Ministry of Employment, Productivity and Industrial Relations",
-          "portfolio": "labour",
-          "startDate": "2015-10-16",
-          "title": "Minister for Employment, Productivity and Industrial Relations"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q18217983"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Semi_Koroilavesau"
-        }
-      ],
-      "summary": "Semi Tuleca Koroilavesau (born 1958) is a Fijian politician and Member of the Parliament of Fiji. He served the Minister for Fisheries from 2018 to 2022.",
-      "wikidataId": "Q18217983"
     },
     {
       "aliases": [],
@@ -2658,6 +2640,7 @@
           "categories": [
             "junior_minister"
           ],
+          "countryCode": "GRC",
           "endDate": null,
           "id": "nanise-nagusuca-p1",
           "ministry": null,
@@ -2852,43 +2835,239 @@
       "wikidataId": "Q373605"
     },
     {
-      "aliases": [
-        "Ratu Sir George Kadavulevu Celua Antonio Kadavulevu Cakobau"
-      ],
+      "aliases": [],
       "countryCode": "FJI",
-      "fullName": "George Cakobau",
-      "id": "george-cakobau",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Cakobau_(cropped).jpg?width=160",
+      "fullName": "Faiyaz Koya",
+      "id": "faiyaz-koya",
+      "party": "Fiji First Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Faiyaz_Koya_June_2015.jpg?width=160",
       "positions": [
-        {
-          "categories": [
-            "regional_leader"
-          ],
-          "endDate": "1983-02-12",
-          "id": "george-cakobau-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1973-01-13",
-          "title": "Governor-General of Fiji"
-        },
-        {
-          "categories": [
-            "head_of_government"
-          ],
-          "endDate": "1983-02-12",
-          "id": "george-cakobau-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1973-02-13",
-          "title": "Head of government"
-        },
         {
           "categories": [
             "legislator"
           ],
           "endDate": null,
-          "id": "george-cakobau-p3",
+          "id": "faiyaz-koya-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-12-14",
+          "title": "Member of the Parliament of Fiji"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2022-12-24",
+          "id": "faiyaz-koya-p2",
+          "ministry": "Ministry of Commerce, Trade, Tourism and Transport",
+          "portfolio": "trade",
+          "startDate": "2020-04-16",
+          "title": "Minister for Commerce, Trade, Tourism and Transport"
+        },
+        {
+          "categories": [
+            "judiciary"
+          ],
+          "endDate": "2014-10-06",
+          "id": "faiyaz-koya-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2014-09-24",
+          "title": "Attorney-General of Fiji"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q18210195"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Faiyaz_Koya"
+        }
+      ],
+      "summary": "Faiyaz Siddiq Koya is a Fijian politician and Member of the Parliament of Fiji. He served as Minister for Industry, Trade, Tourism, Lands & Mineral Resources from 2014 to 2018.",
+      "wikidataId": "Q18210195"
+    },
+    {
+      "aliases": [],
+      "countryCode": "FJI",
+      "fullName": "Ifereimi Waqainabete",
+      "id": "ifereimi-waqainabete",
+      "party": "Fiji First Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ifereimi_Waqainabete_2019.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2023-03-10",
+          "id": "ifereimi-waqainabete-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-12-14",
+          "title": "Member of the Parliament of Fiji"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2022-12-24",
+          "id": "ifereimi-waqainabete-p2",
+          "ministry": "Ministry of Health and Medical Services",
+          "portfolio": "health",
+          "startDate": "2018-11-22",
+          "title": "Minister for Health and Medical Services"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q58974724"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ifereimi_Waqainabete"
+        }
+      ],
+      "summary": "Ifereimi Waqainabete is a Fijian politician and former Member of the Parliament of Fiji who served as Minister for Health and Medical Services in the FijiFirst government from 2018 to 2022. Before entering politics Waqainabete was a general surgeon in Fiji and associate professor of general surgery at Fiji National University, former president of the Fiji Medical Association, president of the Pacific Island Surgeons Association, and former chairman of Fiji Medicinal Board.",
+      "wikidataId": "Q58974724"
+    },
+    {
+      "aliases": [],
+      "countryCode": "FJI",
+      "fullName": "Inia Seruiratu",
+      "id": "inia-seruiratu",
+      "party": "Fiji First Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Inia_Seruiratu_2022.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "inia-seruiratu-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-12-14",
+          "title": "Member of the Parliament of Fiji"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2022-12-24",
+          "id": "inia-seruiratu-p2",
+          "ministry": "Ministry of Defence, National Security and Policing",
+          "portfolio": "defence",
+          "startDate": "2018-11-22",
+          "title": "Minister for Defence, National Security and Policing"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2022-12-24",
+          "id": "inia-seruiratu-p3",
+          "ministry": "Ministry of Rural, Maritime Development and Disaster Management",
+          "portfolio": "transport",
+          "startDate": "2020-04-16",
+          "title": "Minister for Rural, Maritime Development and Disaster Management"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2020-04-16",
+          "id": "inia-seruiratu-p4",
+          "ministry": "Ministry of Foreign Affairs",
+          "portfolio": "foreign_affairs",
+          "startDate": "2019-01-28",
+          "title": "Minister for Foreign Affairs"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q59149050"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Inia_Seruiratu"
+        }
+      ],
+      "summary": "Inia Batikoto Seruiratu is a Fijian politician and member of the Parliament of Fiji for the FijiFirst party. He has been serving as the Opposition Leader.",
+      "wikidataId": "Q59149050"
+    },
+    {
+      "aliases": [],
+      "countryCode": "FJI",
+      "fullName": "Jone Usamate",
+      "id": "jone-usamate",
+      "party": "Fiji First Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jone_Usamate_2014.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "jone-usamate-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-12-14",
+          "title": "Member of the Parliament of Fiji"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2022-12-24",
+          "id": "jone-usamate-p2",
+          "ministry": "Ministry of Infrastructure and Meteorological Services",
+          "portfolio": null,
+          "startDate": "2014-09-25",
+          "title": "Minister for Infrastructure and Meteorological Services"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2022-12-24",
+          "id": "jone-usamate-p3",
+          "ministry": "Ministry of Lands and Mineral Resources",
+          "portfolio": null,
+          "startDate": "2020-04-16",
+          "title": "Minister for Lands and Mineral Resources"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q17319028"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jone_Usamate"
+        }
+      ],
+      "summary": "Jone Usamate (born 2 April 1962, in Suva) is a Fijian politician, who served as the Minister for Infrastructure and Meteorological Services from 2014 to 2022 and Minister for Lands and Mineral Resources from 2020 to 2022 in the Fijian government. Usamate studied at the Suva Infant School, Veiuto Primary, Levuka Public and the then Kalabu Fijian before attending Lelean Memorial School from 1974 to 1979.",
+      "wikidataId": "Q17319028"
+    },
+    {
+      "aliases": [],
+      "countryCode": "FJI",
+      "fullName": "Kaliopate Tavola",
+      "id": "kaliopate-tavola",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kaliopate_Tavola_2006.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "kaliopate-tavola-p1",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -2899,18 +3078,294 @@
       "sources": [
         {
           "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q4208918"
+          "url": "https://www.wikidata.org/wiki/Q1722282"
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/George_Cakobau"
+          "url": "https://en.wikipedia.org/wiki/Kaliopate_Tavola"
         }
       ],
-      "summary": "Ratu Sir George Kadavulevu Cakobau (6 November 1912 – 25 November 1989) was a Fijian statesman and athlete. A great-grandson of Ratu Seru Epenisa Cakobau, the paramount chief of Bau who had unified all the tribes of Fiji under his reign in the mid-1800s, Ratu Sir George held the traditional titles of Vunivalu of Bau and Tui Levuka and thus was considered by many as Fiji's highest-ranking traditional chief.",
-      "wikidataId": "Q4208918"
+      "summary": "Kaliopate Tavola (born 1946) is a Fijian Agricultural economist, diplomat, and politician, who was his country's Minister for Foreign Affairs from 2000 to 2006. He was also Minister for External Trade and Minister for Sugar.",
+      "wikidataId": "Q1722282"
+    },
+    {
+      "aliases": [],
+      "countryCode": "FJI",
+      "fullName": "Mahendra Reddy",
+      "id": "mahendra-reddy",
+      "party": "Fiji First Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mahendra_Reddy_April_2015.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2023-01-26",
+          "id": "mahendra-reddy-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-12-14",
+          "title": "Member of the Parliament of Fiji"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2022-12-24",
+          "id": "mahendra-reddy-p2",
+          "ministry": "Ministry of Agriculture, Waterways and Environment",
+          "portfolio": "environment",
+          "startDate": "2017-12-11",
+          "title": "Minister for Agriculture, Waterways and Environment"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2017-07-05",
+          "id": "mahendra-reddy-p3",
+          "ministry": "Ministry of Education, Heritage and Arts",
+          "portfolio": "education",
+          "startDate": "2014-09-25",
+          "title": "Minister for Education, Heritage and Arts"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q19665719"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mahendra_Reddy"
+        }
+      ],
+      "summary": "Mahendra Reddy is a Fijian politician and former Member of the Parliament of Fiji. He served as the Minister for Agriculture, Waterways and Environment from 2017 to 2022.",
+      "wikidataId": "Q19665719"
+    },
+    {
+      "aliases": [],
+      "countryCode": "FJI",
+      "fullName": "Parveen Bala",
+      "id": "parveen-bala",
+      "party": "National Federation Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Parveen_Bala_May_2016.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "parveen-bala-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-12-14",
+          "title": "Member of the Parliament of Fiji"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2022-12-24",
+          "id": "parveen-bala-p2",
+          "ministry": "Ministry of Employment, Productivity, Industrial Relations, Youth and Sports",
+          "portfolio": "labour",
+          "startDate": "2018-11-21",
+          "title": "Minister for Employment, Productivity, Industrial Relations, Youth and Sports"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q7238848"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Parveen_Bala"
+        }
+      ],
+      "summary": "Parveen Kumar Bala is a Fijian politician and former Cabinet Minister. He served as Mayor of Ba from 1997 to 2009, and in the Cabinet of Frank Bainimarama from 2014 to 2022.",
+      "wikidataId": "Q7238848"
+    },
+    {
+      "aliases": [],
+      "countryCode": "FJI",
+      "fullName": "Premila Kumar",
+      "id": "premila-kumar",
+      "party": "Fiji First Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Premila_Kumar.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "premila-kumar-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-12-14",
+          "title": "Member of the Parliament of Fiji"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2022-12-24",
+          "id": "premila-kumar-p2",
+          "ministry": "Ministry of Education, Heritage and Arts",
+          "portfolio": "education",
+          "startDate": "2021-08-24",
+          "title": "Minister for Education, Heritage and Arts"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2022-12-24",
+          "id": "premila-kumar-p3",
+          "ministry": "Ministry of Local Government",
+          "portfolio": null,
+          "startDate": "2018-11-22",
+          "title": "Minister for Local Government"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2021-08-24",
+          "id": "premila-kumar-p4",
+          "ministry": "Ministry of Housing and Community Development",
+          "portfolio": "social_affairs",
+          "startDate": "2018-11-22",
+          "title": "Minister for Housing and Community Development"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q59160142"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Premila_Kumar"
+        }
+      ],
+      "summary": "Premila Kumar is a Fijian consumer advocate, politician and former Cabinet Minister. She was chief executive of the Consumer Council of Fiji from 2006 to 2018, and then as a Cabinet Minister in the government of Frank Bainimarama from 2018 to 2022.",
+      "wikidataId": "Q59160142"
+    },
+    {
+      "aliases": [
+        "Semi Tuleca Koroilavesau"
+      ],
+      "countryCode": "FJI",
+      "fullName": "Semi Koroilavesau",
+      "id": "semi-koroilavesau",
+      "party": "Fiji First Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Semi_Koroilavesau_2022.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "semi-koroilavesau-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-12-14",
+          "title": "Member of the Parliament of Fiji"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2022-12-24",
+          "id": "semi-koroilavesau-p2",
+          "ministry": "Ministry of Fisheries",
+          "portfolio": "agriculture",
+          "startDate": "2018-11-21",
+          "title": "Minister for Fisheries"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2018-11-21",
+          "id": "semi-koroilavesau-p3",
+          "ministry": "Ministry of Employment, Productivity and Industrial Relations",
+          "portfolio": "labour",
+          "startDate": "2015-10-16",
+          "title": "Minister for Employment, Productivity and Industrial Relations"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q18217983"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Semi_Koroilavesau"
+        }
+      ],
+      "summary": "Semi Tuleca Koroilavesau (born 1958) is a Fijian politician and Member of the Parliament of Fiji. He served the Minister for Fisheries from 2018 to 2022.",
+      "wikidataId": "Q18217983"
     }
   ],
   "trips": [
+    {
+      "datePrecision": "month",
+      "destination": {
+        "city": "Geneva",
+        "coordinates": [
+          6.15,
+          46.2
+        ],
+        "countryCode": "CHE",
+        "region": "Europe"
+      },
+      "endDate": "2023-05-31",
+      "engagements": [],
+      "eventName": "World Health Assembly",
+      "id": "atonio-lalabalavu--2023-05-01--CHE",
+      "officialId": "atonio-lalabalavu",
+      "purpose": "Led or joined their country's delegation to the World Health Assembly (WHA76)",
+      "sources": [
+        {
+          "label": "World Health Organization",
+          "url": "https://apps.who.int/gb/ebwha/pdf_files/WHA76/A76_DIV1-en.pdf"
+        }
+      ],
+      "startDate": "2023-05-01",
+      "statusHint": null,
+      "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "month",
+      "destination": {
+        "city": "Geneva",
+        "coordinates": [
+          6.15,
+          46.2
+        ],
+        "countryCode": "CHE",
+        "region": "Europe"
+      },
+      "endDate": "2024-05-31",
+      "engagements": [],
+      "eventName": "World Health Assembly",
+      "id": "atonio-lalabalavu--2024-05-01--CHE",
+      "officialId": "atonio-lalabalavu",
+      "purpose": "Led or joined their country's delegation to the World Health Assembly (WHA77)",
+      "sources": [
+        {
+          "label": "World Health Organization",
+          "url": "https://apps.who.int/gb/ebwha/pdf_files/WHA77/A77_DIV1REV1-en.pdf"
+        }
+      ],
+      "startDate": "2024-05-01",
+      "statusHint": null,
+      "type": "multilateral_meeting"
+    },
     {
       "datePrecision": "day",
       "destination": {
@@ -3954,6 +4409,33 @@
       "startDate": "2015-09-30",
       "statusHint": null,
       "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Valletta",
+        "coordinates": [
+          14.5125,
+          35.897777777
+        ],
+        "countryCode": "MLT",
+        "region": "Europe"
+      },
+      "endDate": "2015-11-29",
+      "engagements": [],
+      "eventName": "2015 Commonwealth Heads of Government Meeting",
+      "id": "frank-bainimarama--2015-11-27--MLT",
+      "officialId": "frank-bainimarama",
+      "purpose": "Attended the 2015 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2015-11-27",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -5500,6 +5982,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "St. John's",
+        "coordinates": [
+          -61.844722222,
+          17.121111111
+        ],
+        "countryCode": "ATG",
+        "region": "Americas"
+      },
+      "endDate": "2026-11-04",
+      "engagements": [],
+      "eventName": "2026 Commonwealth Heads of Government Meeting",
+      "id": "inoke-kubuabola--2026-11-03--ATG",
+      "officialId": "inoke-kubuabola",
+      "purpose": "Attended the 2026 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2026-11-03",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Vatican City",
         "coordinates": [
           12.453,
@@ -5524,6 +6033,33 @@
       "startDate": "2017-03-24",
       "statusHint": null,
       "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Valletta",
+        "coordinates": [
+          14.5125,
+          35.897777777
+        ],
+        "countryCode": "MLT",
+        "region": "Europe"
+      },
+      "endDate": "2005-11-27",
+      "engagements": [],
+      "eventName": "2005 Commonwealth Heads of Government Meeting",
+      "id": "kaliopate-tavola--2005-11-25--MLT",
+      "officialId": "kaliopate-tavola",
+      "purpose": "Attended the 2005 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2005_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2005-11-25",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -5696,6 +6232,60 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Melbourne",
+        "coordinates": [
+          144.963055555,
+          -37.814166666
+        ],
+        "countryCode": "AUS",
+        "region": "Oceania"
+      },
+      "endDate": "1981-10-07",
+      "engagements": [],
+      "eventName": "1981 Commonwealth Heads of Government Meeting",
+      "id": "kamisese-mara--1981-09-30--AUS",
+      "officialId": "kamisese-mara",
+      "purpose": "Attended the 1981 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1981_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1981-09-30",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "New Delhi",
+        "coordinates": [
+          77.208888888,
+          28.613888888
+        ],
+        "countryCode": "IND",
+        "region": "Asia"
+      },
+      "endDate": "1983-11-29",
+      "engagements": [],
+      "eventName": "1983 Commonwealth Heads of Government Meeting",
+      "id": "kamisese-mara--1983-11-23--IND",
+      "officialId": "kamisese-mara",
+      "purpose": "Attended the 1983 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1983_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1983-11-23",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Washington",
         "coordinates": [
           -77.0369,
@@ -5724,6 +6314,33 @@
       "startDate": "1984-11-25",
       "statusHint": null,
       "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Nassau",
+        "coordinates": [
+          -77.338611111,
+          25.078055555
+        ],
+        "countryCode": "BHS",
+        "region": "Americas"
+      },
+      "endDate": "1985-10-22",
+      "engagements": [],
+      "eventName": "1985 Commonwealth Heads of Government Meeting",
+      "id": "kamisese-mara--1985-10-16--BHS",
+      "officialId": "kamisese-mara",
+      "purpose": "Attended the 1985 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1985-10-16",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -6765,60 +7382,6 @@
         }
       ],
       "startDate": "2026-09-24",
-      "statusHint": null,
-      "type": "multilateral_meeting"
-    },
-    {
-      "datePrecision": "month",
-      "destination": {
-        "city": "Geneva",
-        "coordinates": [
-          6.15,
-          46.2
-        ],
-        "countryCode": "CHE",
-        "region": "Europe"
-      },
-      "endDate": "2023-05-31",
-      "engagements": [],
-      "eventName": "World Health Assembly",
-      "id": "ratu-antonio-lalabalavu--2023-05-01--CHE",
-      "officialId": "ratu-antonio-lalabalavu",
-      "purpose": "Led or joined their country's delegation to the World Health Assembly (WHA76)",
-      "sources": [
-        {
-          "label": "World Health Organization",
-          "url": "https://apps.who.int/gb/ebwha/pdf_files/WHA76/A76_DIV1-en.pdf"
-        }
-      ],
-      "startDate": "2023-05-01",
-      "statusHint": null,
-      "type": "multilateral_meeting"
-    },
-    {
-      "datePrecision": "month",
-      "destination": {
-        "city": "Geneva",
-        "coordinates": [
-          6.15,
-          46.2
-        ],
-        "countryCode": "CHE",
-        "region": "Europe"
-      },
-      "endDate": "2024-05-31",
-      "engagements": [],
-      "eventName": "World Health Assembly",
-      "id": "ratu-antonio-lalabalavu--2024-05-01--CHE",
-      "officialId": "ratu-antonio-lalabalavu",
-      "purpose": "Led or joined their country's delegation to the World Health Assembly (WHA77)",
-      "sources": [
-        {
-          "label": "World Health Organization",
-          "url": "https://apps.who.int/gb/ebwha/pdf_files/WHA77/A77_DIV1REV1-en.pdf"
-        }
-      ],
-      "startDate": "2024-05-01",
       "statusHint": null,
       "type": "multilateral_meeting"
     },
@@ -8145,24 +8708,27 @@
           -13.833333333
         ],
         "countryCode": "WSM",
-        "precision": "country",
         "region": "Oceania"
       },
       "endDate": "2024-10-26",
       "engagements": [
         "Gave a public address"
       ],
-      "eventName": "Commonwealth Heads of Government Meeting (CHOGM)",
-      "id": "sitiveni-rabuka--2024-10-22--WSM",
+      "eventName": "2024 Commonwealth Heads of Government Meeting",
+      "id": "sitiveni-rabuka--2024-10-25--WSM",
       "officialId": "sitiveni-rabuka",
-      "purpose": "Attended Commonwealth Heads of Government Meeting (CHOGM)",
+      "purpose": "Attended the 2024 Commonwealth Heads of Government Meeting",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024_Commonwealth_Heads_of_Government_Meeting"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2024-10-22",
+      "startDate": "2024-10-25",
       "statusHint": null,
       "type": "summit"
     },

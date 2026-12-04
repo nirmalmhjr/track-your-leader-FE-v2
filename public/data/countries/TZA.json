@@ -798,7 +798,7 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2025-11-03",
           "id": "mwigulu-nchemba-p2",
           "ministry": "Ministry of Finance",
           "portfolio": "finance",
@@ -913,6 +913,53 @@
     },
     {
       "aliases": [
+        "Deogratius Ndejembi",
+        "Hon. Deogratius John Ndejembi"
+      ],
+      "countryCode": "TZA",
+      "fullName": "Deogratius John Ndejembi",
+      "id": "deogratius-ndejembi",
+      "party": "Party of the Revolution",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": null,
+          "id": "deogratius-ndejembi-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-12-01",
+          "title": "Vice President"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-12-01",
+          "id": "deogratius-ndejembi-p2",
+          "ministry": "Ministry of Energy",
+          "portfolio": "energy",
+          "startDate": null,
+          "title": "Minister for Energy"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/tanzania/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Deogratius_Ndejembi"
+        }
+      ],
+      "summary": "Deogratius John Ndejembi (born 12 July 1983) is a Tanzanian politician serving as the Vice-President of the United Republic of Tanzania since 4 September 2026, after being sworn-in and having taken the oath of office on 29 August 2026. He replaced Emmanuel Nchimbi, who resigned from office.",
+      "wikidataId": "Q114270117"
+    },
+    {
+      "aliases": [
         "Emmanuel Nchimbi"
       ],
       "countryCode": "TZA",
@@ -925,7 +972,7 @@
           "categories": [
             "deputy_leader"
           ],
-          "endDate": null,
+          "endDate": "2026-12-01",
           "id": "emmanuel-john-nchimbi-p1",
           "ministry": null,
           "portfolio": null,
@@ -1112,6 +1159,17 @@
           ],
           "endDate": null,
           "id": "abdallah-ulega-p1",
+          "ministry": "Ministry of Constitutional and Legal Affairs",
+          "portfolio": "justice",
+          "startDate": "2026-12-01",
+          "title": "Minister for Constitutional and Legal Affairs"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-12-01",
+          "id": "abdallah-ulega-p2",
           "ministry": "Ministry of Works",
           "portfolio": null,
           "startDate": null,
@@ -1122,7 +1180,7 @@
             "legislator"
           ],
           "endDate": "2020-06-16",
-          "id": "abdallah-ulega-p2",
+          "id": "abdallah-ulega-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2015-10-29",
@@ -1390,26 +1448,15 @@
           "id": "angellah-kairuki-p2",
           "ministry": "Ministry of Information and Communications Technology",
           "portfolio": "science",
-          "startDate": null,
+          "startDate": "2025-11-17",
           "title": "Minister for Information and Communications Technology"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "angellah-kairuki-p3",
-          "ministry": "Ministry of Crown Investments",
-          "portfolio": null,
-          "startDate": "2019-01-08",
-          "title": "Minister of Crown Investments"
         },
         {
           "categories": [
             "junior_minister"
           ],
           "endDate": "2023-09-01",
-          "id": "angellah-kairuki-p4",
+          "id": "angellah-kairuki-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2022-10-02",
@@ -1420,7 +1467,7 @@
             "legislator"
           ],
           "endDate": "2020-06-16",
-          "id": "angellah-kairuki-p5",
+          "id": "angellah-kairuki-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2015-10-29",
@@ -1431,7 +1478,7 @@
             "junior_minister"
           ],
           "endDate": "2020-06-16",
-          "id": "angellah-kairuki-p6",
+          "id": "angellah-kairuki-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "2019-01-09",
@@ -1442,7 +1489,7 @@
             "minister"
           ],
           "endDate": "2019-01-01",
-          "id": "angellah-kairuki-p7",
+          "id": "angellah-kairuki-p6",
           "ministry": "Ministry of Minerals",
           "portfolio": null,
           "startDate": "2017-10-01",
@@ -1453,11 +1500,23 @@
             "junior_minister"
           ],
           "endDate": "2017-10-07",
-          "id": "angellah-kairuki-p8",
+          "id": "angellah-kairuki-p7",
           "ministry": null,
           "portfolio": null,
           "startDate": "2015-12-12",
           "title": "Minister of State in the President's Office"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "countryCode": "CAN",
+          "endDate": null,
+          "id": "angellah-kairuki-p8",
+          "ministry": "Ministry of Crown Investments",
+          "portfolio": null,
+          "startDate": "2019-01-08",
+          "title": "Minister of Crown Investments"
         }
       ],
       "sources": [
@@ -1597,7 +1656,7 @@
           "id": "ashatu-kijaji-p1",
           "ministry": "Ministry of Natural Resources and Tourism",
           "portfolio": "tourism",
-          "startDate": null,
+          "startDate": "2025-11-07",
           "title": "Minister for Natural Resources and Tourism"
         },
         {
@@ -1665,7 +1724,7 @@
           "id": "bashiru-ally-kakurwa-p1",
           "ministry": "Ministry of Livestock and Fisheries",
           "portfolio": "agriculture",
-          "startDate": null,
+          "startDate": "2025-11-07",
           "title": "Minister for Livestock and Fisheries"
         }
       ],
@@ -1840,42 +1899,6 @@
       ],
       "summary": "Daniel Godfrey Chongolo is a Tanzanian politician and the Minister for Agriculture. He was also the Previous Secretary General of Chama Cha Mapinduzi political party in Tanzania, appointed by Samia Suluhu into office on April 30, 2021.",
       "wikidataId": "Q106685733"
-    },
-    {
-      "aliases": [
-        "Deogratius Ndejembi",
-        "Hon. Deogratius John Ndejembi"
-      ],
-      "countryCode": "TZA",
-      "fullName": "Deogratius John Ndejembi",
-      "id": "deogratius-ndejembi",
-      "party": "Party of the Revolution",
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "deogratius-ndejembi-p1",
-          "ministry": "Ministry of Energy",
-          "portfolio": "energy",
-          "startDate": null,
-          "title": "Minister for Energy"
-        }
-      ],
-      "sources": [
-        {
-          "label": "CIA World Leaders",
-          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/tanzania/"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Deogratius_Ndejembi"
-        }
-      ],
-      "summary": "Deogratius John Ndejembi (born 12 July 1983) is the Vice-President of the United Republic of Tanzania since 04 September 2026 after being sworn-in and took the oath of office on 29 August 2026. He replaced Emmanuel Nchimbi, who resigned from office.",
-      "wikidataId": "Q114270117"
     },
     {
       "aliases": [
@@ -2557,7 +2580,7 @@
           "id": "judith-kapinga-p1",
           "ministry": "Ministry of Industry and Trade",
           "portfolio": "trade",
-          "startDate": null,
+          "startDate": "2025-11-07",
           "title": "Minister for Industry and Trade"
         }
       ],
@@ -2629,6 +2652,17 @@
           ],
           "endDate": null,
           "id": "juma-homera-p1",
+          "ministry": "Ministry of Energy",
+          "portfolio": "energy",
+          "startDate": "2026-12-01",
+          "title": "Minister for Energy"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-12-01",
+          "id": "juma-homera-p2",
           "ministry": "Ministry of Constitutional and Legal Affairs",
           "portfolio": "justice",
           "startDate": null,
@@ -2704,8 +2738,8 @@
     {
       "aliases": [],
       "countryCode": "TZA",
-      "fullName": "Khamis Mussa Omar",
-      "id": "khamis-mussa-omar",
+      "fullName": "Khamis Omar",
+      "id": "khamis-omar",
       "party": null,
       "photoUrl": null,
       "positions": [
@@ -2714,21 +2748,36 @@
             "minister"
           ],
           "endDate": null,
-          "id": "khamis-mussa-omar-p1",
+          "id": "khamis-omar-p1",
           "ministry": "Ministry of Finance",
           "portfolio": "finance",
-          "startDate": null,
+          "startDate": "2025-11-17",
           "title": "Minister for Finance"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "khamis-omar-p2",
+          "ministry": "Ministry of Finance",
+          "portfolio": "finance",
+          "startDate": "2025-11-17",
+          "title": "Minister of Finance"
         }
       ],
       "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142155070"
+        },
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/tanzania/"
         }
       ],
-      "summary": "",
-      "wikidataId": null
+      "summary": "Politician.",
+      "wikidataId": "Q142155070"
     },
     {
       "aliases": [],
@@ -2775,7 +2824,7 @@
           "id": "leonard-akwilapo-p1",
           "ministry": "Ministry of Land, Housing and Human Settlements Development",
           "portfolio": "social_affairs",
-          "startDate": null,
+          "startDate": "2025-11-17",
           "title": "Minister for Land, Housing and Human Settlements Development"
         }
       ],
@@ -2785,15 +2834,18 @@
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/tanzania/"
         }
       ],
-      "summary": "",
-      "wikidataId": null
+      "summary": "Politician.",
+      "wikidataId": "Q142155152"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Hon. Eng. Dr. Leonard Madaraka Chamuriho",
+        "Leonard Madaraka Chamuriho"
+      ],
       "countryCode": "TZA",
       "fullName": "Leonard Chamuriho",
       "id": "leonard-chamuriho",
-      "party": null,
+      "party": "Party of the Revolution",
       "photoUrl": null,
       "positions": [
         {
@@ -2910,7 +2962,7 @@
           "id": "makame-mbarawa-p1",
           "ministry": "Ministry of Transport",
           "portfolio": "transport",
-          "startDate": null,
+          "startDate": "2025-11-17",
           "title": "Minister for Transport"
         },
         {
@@ -2981,6 +3033,35 @@
       ],
       "summary": "Judge Mark Bomani (2 January 1932 – 10 September 2020) served as the second Attorney General of Tanzania from 1965 to 1976. Later he was a judge and ran a private law practice.",
       "wikidataId": "Q27517632"
+    },
+    {
+      "aliases": [],
+      "countryCode": "TZA",
+      "fullName": "Masanja Kadogosa",
+      "id": "masanja-kadogosa",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "masanja-kadogosa-p1",
+          "ministry": "Ministry of Works",
+          "portfolio": null,
+          "startDate": "2026-12-01",
+          "title": "Minister for Works"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/tanzania/"
+        }
+      ],
+      "summary": "Politician.",
+      "wikidataId": "Q142154618"
     },
     {
       "aliases": [
@@ -3270,6 +3351,7 @@
     },
     {
       "aliases": [
+        "Oscar S. Kambona",
         "Oscar Salathiel Kambona"
       ],
       "countryCode": "TZA",
@@ -3323,7 +3405,7 @@
           "id": "patrobas-katambi-p1",
           "ministry": "Ministry of Home Affairs",
           "portfolio": "home_affairs",
-          "startDate": null,
+          "startDate": "2026-01-08",
           "title": "Minister for Home Affairs"
         }
       ],
@@ -3394,7 +3476,7 @@
           "id": "paul-makonda-p1",
           "ministry": "Ministry of Information, Culture, Arts and Sports",
           "portfolio": "culture",
-          "startDate": null,
+          "startDate": "2026-01-08",
           "title": "Minister for Information, Culture, Arts and Sports"
         }
       ],
@@ -3476,16 +3558,31 @@
           "portfolio": "defence",
           "startDate": null,
           "title": "Minister for Defense and National Service"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "rhimo-nyansaho-p2",
+          "ministry": "Ministry of Defence of Tanzania",
+          "portfolio": "defence",
+          "startDate": "2025-11-17",
+          "title": "Minister of Defence of Tanzania"
         }
       ],
       "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142155144"
+        },
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/tanzania/"
         }
       ],
-      "summary": "",
-      "wikidataId": null
+      "summary": "Politician.",
+      "wikidataId": "Q142155144"
     },
     {
       "aliases": [
@@ -10413,8 +10510,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -12090,16 +12187,19 @@
           35.897777777
         ],
         "countryCode": "MLT",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2005-11-27",
       "engagements": [],
-      "eventName": "Commonwealth Summit",
+      "eventName": "2005 Commonwealth Heads of Government Meeting",
       "id": "benjamin-mkapa--2005-11-25--MLT",
       "officialId": "benjamin-mkapa",
-      "purpose": "Attended Commonwealth Summit",
+      "purpose": "Attended the 2005 Commonwealth Heads of Government Meeting",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2005_Commonwealth_Heads_of_Government_Meeting"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -12755,8 +12855,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -12767,7 +12867,7 @@
       "eventName": null,
       "id": "jakaya-mrisho-kikwete--2006-08-20--AGO",
       "officialId": "jakaya-mrisho-kikwete",
-      "purpose": "Visit to Angola",
+      "purpose": "State visit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -12865,7 +12965,7 @@
       "eventName": null,
       "id": "jakaya-mrisho-kikwete--2006-11-01--KOR",
       "officialId": "jakaya-mrisho-kikwete",
-      "purpose": "South Korea - Africa Forum.",
+      "purpose": "Attended the South Korea - Africa Forum.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -13106,7 +13206,7 @@
         "Gave a public address"
       ],
       "eventName": null,
-      "id": "jakaya-mrisho-kikwete--2007-02-28--DNK",
+      "id": "jakaya-mrisho-kikwete--2007-03-01--DNK",
       "officialId": "jakaya-mrisho-kikwete",
       "purpose": "Kikwete gave a speech at the Copenhagen University.",
       "sources": [
@@ -13119,7 +13219,7 @@
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2007-02-28",
+      "startDate": "2007-03-01",
       "statusHint": null,
       "type": "official_visit"
     },
@@ -13731,7 +13831,7 @@
       "endDate": "2008-08-31",
       "engagements": [
         "Met with President George W.",
-        "Bush at the white house."
+        "Bush at the White House."
       ],
       "eventName": null,
       "id": "jakaya-mrisho-kikwete--2008-08-26--USA",
@@ -13990,8 +14090,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -14097,7 +14197,7 @@
       "eventName": null,
       "id": "jakaya-mrisho-kikwete--2009-05-09--ZAF",
       "officialId": "jakaya-mrisho-kikwete",
-      "purpose": "Jacob Zuma inauguration.",
+      "purpose": "Attended the inauguration of Jacob Zuma.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -14422,11 +14522,10 @@
       "destination": {
         "city": "Ankara",
         "coordinates": [
-          32.8597,
-          39.9334
+          32.83869,
+          39.93576
         ],
         "countryCode": "TUR",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2010-02-21",
@@ -14437,8 +14536,12 @@
       "eventName": null,
       "id": "jakaya-mrisho-kikwete--2010-02-17--TUR",
       "officialId": "jakaya-mrisho-kikwete",
-      "purpose": "Visit to Türkiye",
+      "purpose": "State visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Jakaya_Kikwete"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -14446,7 +14549,7 @@
       ],
       "startDate": "2010-02-17",
       "statusHint": null,
-      "type": "official_visit"
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
@@ -14929,7 +15032,7 @@
       "eventName": "2011 Commonwealth Heads of Government Meeting",
       "id": "jakaya-mrisho-kikwete--2011-10-28--AUS",
       "officialId": "jakaya-mrisho-kikwete",
-      "purpose": "2011 Commonwealth Heads of Government Meeting.",
+      "purpose": "Attended the 2011 Commonwealth Heads of Government Meeting.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -15089,8 +15192,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -15359,7 +15462,7 @@
       },
       "endDate": "2013-01-24",
       "engagements": [
-        "Invitation by François Hollande."
+        "Received an invitation by François Hollande."
       ],
       "eventName": null,
       "id": "jakaya-mrisho-kikwete--2013-01-20--FRA",
@@ -15689,7 +15792,7 @@
       "eventName": "Southern African Development Community (SADC) Summit",
       "id": "jakaya-mrisho-kikwete--2013-08-17--MWI",
       "officialId": "jakaya-mrisho-kikwete",
-      "purpose": "33rd Heads of State and Government SADC Summit.",
+      "purpose": "Attended the 33rd Heads of State and Government SADC Summit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -15951,7 +16054,7 @@
       "eventName": null,
       "id": "jakaya-mrisho-kikwete--2013-12-13--ZAF",
       "officialId": "jakaya-mrisho-kikwete",
-      "purpose": "Death and state funeral of Nelson Mandela.",
+      "purpose": "Attended the state funeral of Nelson Mandela.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -16116,8 +16219,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -16154,11 +16257,13 @@
         "region": "Africa"
       },
       "endDate": "2014-05-24",
-      "engagements": [],
+      "engagements": [
+        "Met with Prime Minister Matata Ponyo Mapon."
+      ],
       "eventName": null,
       "id": "jakaya-mrisho-kikwete--2014-05-23--COD",
       "officialId": "jakaya-mrisho-kikwete",
-      "purpose": "Visit to DR Congo",
+      "purpose": "Official visit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -16167,7 +16272,7 @@
       ],
       "startDate": "2014-05-23",
       "statusHint": null,
-      "type": "other"
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
@@ -16189,7 +16294,7 @@
       "eventName": "Maternal Newborn and Child Health Summit",
       "id": "jakaya-mrisho-kikwete--2014-05-28--CAN",
       "officialId": "jakaya-mrisho-kikwete",
-      "purpose": "Global Summit on Maternal, Newborn and Child Health",
+      "purpose": "Attended the Global Summit on Maternal, Newborn and Child Health.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -16663,12 +16768,14 @@
         "countryCode": "USA",
         "region": "Americas"
       },
-      "endDate": "2015-04-08",
-      "engagements": [],
+      "endDate": "2015-04-03",
+      "engagements": [
+        "Spoke at the Woodrow Wilson International Center for Scholars."
+      ],
       "eventName": null,
-      "id": "jakaya-mrisho-kikwete--2015-04-02--USA",
+      "id": "jakaya-mrisho-kikwete--2015-04-03--USA",
       "officialId": "jakaya-mrisho-kikwete",
-      "purpose": "Spoke at the Woodrow Wilson International Center for Scholars.",
+      "purpose": "Working visit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -16679,9 +16786,9 @@
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2015-04-02",
+      "startDate": "2015-04-03",
       "statusHint": null,
-      "type": "other"
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
@@ -16892,7 +16999,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_India"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Jakaya_Kikwete"
         },
         {
           "label": "COLT dataset",
@@ -17777,6 +17884,60 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Melbourne",
+        "coordinates": [
+          144.963055555,
+          -37.814166666
+        ],
+        "countryCode": "AUS",
+        "region": "Oceania"
+      },
+      "endDate": "1981-10-07",
+      "engagements": [],
+      "eventName": "1981 Commonwealth Heads of Government Meeting",
+      "id": "julius-nyerere--1981-09-30--AUS",
+      "officialId": "julius-nyerere",
+      "purpose": "Attended the 1981 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1981_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1981-09-30",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "New Delhi",
+        "coordinates": [
+          77.208888888,
+          28.613888888
+        ],
+        "countryCode": "IND",
+        "region": "Asia"
+      },
+      "endDate": "1983-11-29",
+      "engagements": [],
+      "eventName": "1983 Commonwealth Heads of Government Meeting",
+      "id": "julius-nyerere--1983-11-23--IND",
+      "officialId": "julius-nyerere",
+      "purpose": "Attended the 1983 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1983_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1983-11-23",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "New York City",
         "coordinates": [
           -74.006111111,
@@ -17800,6 +17961,33 @@
       "startDate": "2024-09-24",
       "statusHint": null,
       "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Apia",
+        "coordinates": [
+          -171.833333333,
+          -13.833333333
+        ],
+        "countryCode": "WSM",
+        "region": "Oceania"
+      },
+      "endDate": "2024-10-26",
+      "engagements": [],
+      "eventName": "2024 Commonwealth Heads of Government Meeting",
+      "id": "mahmoud-thabit-kombo--2024-10-25--WSM",
+      "officialId": "mahmoud-thabit-kombo",
+      "purpose": "Attended the 2024 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2024-10-25",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -17828,6 +18016,33 @@
       "startDate": "2026-01-28",
       "statusHint": null,
       "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "St. John's",
+        "coordinates": [
+          -61.844722222,
+          17.121111111
+        ],
+        "countryCode": "ATG",
+        "region": "Americas"
+      },
+      "endDate": "2026-11-04",
+      "engagements": [],
+      "eventName": "2026 Commonwealth Heads of Government Meeting",
+      "id": "mahmoud-thabit-kombo--2026-11-03--ATG",
+      "officialId": "mahmoud-thabit-kombo",
+      "purpose": "Attended the 2026 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2026-11-03",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "month",
@@ -18129,6 +18344,33 @@
       "startDate": "1975-01-01",
       "statusHint": null,
       "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Nassau",
+        "coordinates": [
+          -77.338611111,
+          25.078055555
+        ],
+        "countryCode": "BHS",
+        "region": "Americas"
+      },
+      "endDate": "1985-10-22",
+      "engagements": [],
+      "eventName": "1985 Commonwealth Heads of Government Meeting",
+      "id": "salim-ahmed-salim--1985-10-16--BHS",
+      "officialId": "salim-ahmed-salim",
+      "purpose": "Attended the 1985 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1985_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "1985-10-16",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -19032,8 +19274,8 @@
       "destination": {
         "city": "Sharm El Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -19619,8 +19861,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -19687,8 +19929,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -19731,7 +19973,7 @@
       },
       "endDate": "2023-12-03",
       "engagements": [
-        "Samia Suluhu attended the 2023 United Nations Climate Change Conference also knows as COP28.",
+        "Samia Suluhu attended the 2023 United Nations Climate Change Conference, also known as COP28.",
         "On the sidelines of the conference she held talks with: Cindy McCain executive director of the World Food Programme Abdel Fattah el-Sisi president of Egypt Mia Mottley president o…"
       ],
       "eventName": "2023 United Nations Climate Change Conference",
@@ -20361,7 +20603,7 @@
       "endDate": "2024-11-18",
       "engagements": [
         "Samia Suluhu attended the G20 Rio de Janeiro summit as invited guest.",
-        "She also held bilateral meeting with several head state/government including President of Indonesia Prabowo Subianto"
+        "She also held bilateral meetings with several head state/governments including Indonesian President Prabowo Subianto."
       ],
       "eventName": "G20 Rio de Janeiro summit",
       "id": "samia-suluhu-hassan--2024-11-16--BRA",
@@ -20729,6 +20971,95 @@
       "startDate": "2026-09-01",
       "statusHint": null,
       "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Antalya",
+        "coordinates": [
+          30.69556,
+          36.90812
+        ],
+        "countryCode": "TUR",
+        "region": "Asia"
+      },
+      "endDate": "2026-11-13",
+      "engagements": [
+        "President Samia Suluhu Hassan travelled to Antalya to attend the 31st Conference of the Parties to the United Nations Framework Convention on Climate Change (COP31).",
+        "She departed from Julius Nyerere International Airport in Dar es Salaam on 10 November."
+      ],
+      "eventName": "2026 United Nations Climate Change Conference",
+      "id": "samia-suluhu-hassan--2026-11-10--TUR",
+      "officialId": "samia-suluhu-hassan",
+      "purpose": "2026 United Nations Climate Change Conference",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Samia_Suluhu_Hassan"
+        }
+      ],
+      "startDate": "2026-11-10",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Kampala",
+        "coordinates": [
+          32.581111111,
+          0.313611111
+        ],
+        "countryCode": "UGA",
+        "region": "Africa"
+      },
+      "endDate": "2026-11-19",
+      "engagements": [
+        "Samia Suluhu Hassan made a two-day state visit to Uganda at the invitation of Yoweri Museveni, arriving at Entebbe International Airport on 18 November.",
+        "The two leaders discussed energy cooperation, infrastructure, railway connectivity, trade and investment, regional integration, and peace and security."
+      ],
+      "eventName": null,
+      "id": "samia-suluhu-hassan--2026-11-18--UGA",
+      "officialId": "samia-suluhu-hassan",
+      "purpose": "State Visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Samia_Suluhu_Hassan"
+        }
+      ],
+      "startDate": "2026-11-18",
+      "statusHint": null,
+      "type": "state_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Addis Ababa",
+        "coordinates": [
+          38.7525,
+          9.035833333
+        ],
+        "countryCode": "ETH",
+        "region": "Africa"
+      },
+      "endDate": "2026-11-23",
+      "engagements": [
+        "Samia Suluhu Hassan attended CPHIA 2026 in Addis Ababa, where she launched a continental roadmap to end preventable maternal and newborn deaths in Africa."
+      ],
+      "eventName": "5th International Conference on Public Health in Africa (CPHIA 2026)",
+      "id": "samia-suluhu-hassan--2026-11-22--ETH",
+      "officialId": "samia-suluhu-hassan",
+      "purpose": "5th International Conference on Public Health in Africa (CPHIA 2026)",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Samia_Suluhu_Hassan"
+        }
+      ],
+      "startDate": "2026-11-22",
+      "statusHint": null,
+      "type": "conference"
     },
     {
       "datePrecision": "month",

@@ -111,7 +111,7 @@
           "url": "https://en.wikipedia.org/wiki/Jozef_Tiso"
         }
       ],
-      "summary": "Jozef Gašpar Tiso was a Slovak politician, dictator, and Catholic priest who served as president of the First Slovak Republic, a client state of Nazi Germany during World War II, from 1939 to 1945. After the war, in 1947, he was convicted of treason and executed in Bratislava.",
+      "summary": "Jozef Gašpar Tiso was a Slovak politician and Catholic priest who served as president of the First Slovak Republic, a client state of Nazi Germany during World War II, from 1939 to 1945. He previously served as Prime Minister of the Autonomous Land of Slovakia from October 1938 to March 1939, where he then served as Prime Minister of the Slovak Republic until October 1939.",
       "wikidataId": "Q154346"
     },
     {
@@ -741,7 +741,7 @@
       "countryCode": "SVK",
       "fullName": "Igor Matovič",
       "id": "igor-matovic",
-      "party": "Slovakia",
+      "party": "Slovakia Movement",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Igor_Matovi%C4%8D_October_2020_(cropped).jpg?width=160",
       "positions": [
         {
@@ -2339,7 +2339,7 @@
       "countryCode": "SVK",
       "fullName": "Jaroslav Naď",
       "id": "jaroslav-nad",
-      "party": "Slovakia",
+      "party": "Slovakia Movement",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Defense_Minister_of_Slovakia_Jaroslav_Nad%E2%80%99_in_2022_(cropped).jpg?width=160",
       "positions": [
         {
@@ -3176,7 +3176,7 @@
       "countryCode": "SVK",
       "fullName": "Marek Krajčí",
       "id": "marek-krajci",
-      "party": "Slovakia",
+      "party": "Slovakia Movement",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Minister_Marek_Kraj%C4%8D%C3%AD.jpg?width=160",
       "positions": [
         {
@@ -3765,7 +3765,7 @@
       "countryCode": "SVK",
       "fullName": "Natália Milanová",
       "id": "natalia-milanova",
-      "party": "Slovakia",
+      "party": "Slovakia Movement",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nat%C3%A1lia_Milanov%C3%A1_(2025-03-31).png?width=160",
       "positions": [
         {
@@ -4427,7 +4427,7 @@
       "countryCode": "SVK",
       "fullName": "Soňa Gaborčáková",
       "id": "sona-gaborcakova",
-      "party": "Slovakia",
+      "party": "Slovakia Movement",
       "photoUrl": null,
       "positions": [
         {
@@ -5329,7 +5329,7 @@
       "countryCode": "SVK",
       "fullName": "Roman Mikulec",
       "id": "roman-mikulec",
-      "party": "Slovakia",
+      "party": "Slovakia Movement",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/RomanMikulec2020.jpg?width=160",
       "positions": [
         {
@@ -16292,6 +16292,87 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Tirana",
+        "coordinates": [
+          19.818055555,
+          41.328333333
+        ],
+        "countryCode": "ALB",
+        "region": "Europe"
+      },
+      "endDate": "2025-03-28",
+      "engagements": [],
+      "eventName": null,
+      "id": "peter-pellegrini--2025-03-28--ALB",
+      "officialId": "peter-pellegrini",
+      "purpose": "Official visit; first official visit to Albania by a Slovak president",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Peter_Pellegrini"
+        }
+      ],
+      "startDate": "2025-03-28",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Vilnius",
+        "coordinates": [
+          25.28,
+          54.687222222
+        ],
+        "countryCode": "LTU",
+        "region": "Europe"
+      },
+      "endDate": "2025-06-02",
+      "engagements": [],
+      "eventName": null,
+      "id": "peter-pellegrini--2025-06-02--LTU",
+      "officialId": "peter-pellegrini",
+      "purpose": "Bucharest Nine summit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Peter_Pellegrini"
+        }
+      ],
+      "startDate": "2025-06-02",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Koper",
+        "coordinates": [
+          13.7306571,
+          45.547542728
+        ],
+        "countryCode": "SVN",
+        "region": "Europe"
+      },
+      "endDate": "2025-06-20",
+      "engagements": [],
+      "eventName": null,
+      "id": "peter-pellegrini--2025-06-19--SVN",
+      "officialId": "peter-pellegrini",
+      "purpose": "Meeting with Slovenian president Nataša Pirc Musar; visit to the Port of Koper",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Peter_Pellegrini"
+        }
+      ],
+      "startDate": "2025-06-19",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Amsterdam",
         "coordinates": [
           4.883333333,
@@ -16306,11 +16387,11 @@
       "eventName": "2025 The Hague NATO summit",
       "id": "peter-pellegrini--2025-06-24--NLD",
       "officialId": "peter-pellegrini",
-      "purpose": "Attended the 2025 The Hague NATO summit",
+      "purpose": "NATO Summit The Hague 2025",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/2025_The_Hague_NATO_summit"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Peter_Pellegrini"
         }
       ],
       "startDate": "2025-06-24",
@@ -16347,6 +16428,60 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Tallinn",
+        "coordinates": [
+          24.745,
+          59.437222222
+        ],
+        "countryCode": "EST",
+        "region": "Europe"
+      },
+      "endDate": "2025-10-10",
+      "engagements": [],
+      "eventName": null,
+      "id": "peter-pellegrini--2025-10-09--EST",
+      "officialId": "peter-pellegrini",
+      "purpose": "Meeting of heads of state on artificial intelligence hosted by Estonian president Alar Karis",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Peter_Pellegrini"
+        }
+      ],
+      "startDate": "2025-10-09",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Skopje",
+        "coordinates": [
+          21.431666666,
+          41.996111111
+        ],
+        "countryCode": "MKD",
+        "region": "Europe"
+      },
+      "endDate": "2025-10-15",
+      "engagements": [],
+      "eventName": null,
+      "id": "peter-pellegrini--2025-10-14--MKD",
+      "officialId": "peter-pellegrini",
+      "purpose": "Official visit; meeting with North Macedonian president Gordana Siljanovska-Davkova",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Peter_Pellegrini"
+        }
+      ],
+      "startDate": "2025-10-14",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Tashkent",
         "coordinates": [
           69.279722222,
@@ -16375,6 +16510,63 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Lisbon",
+        "coordinates": [
+          -9.139016,
+          38.708042
+        ],
+        "countryCode": "PRT",
+        "region": "Europe"
+      },
+      "endDate": "2025-11-27",
+      "engagements": [],
+      "eventName": null,
+      "id": "peter-pellegrini--2025-11-25--PRT",
+      "officialId": "peter-pellegrini",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Peter_Pellegrini"
+        }
+      ],
+      "startDate": "2025-11-25",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Valletta",
+        "coordinates": [
+          14.5125,
+          35.897777777
+        ],
+        "countryCode": "MLT",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2025-12-05",
+      "engagements": [
+        "He also visited the Sovereign Military Order of Malta"
+      ],
+      "eventName": null,
+      "id": "peter-pellegrini--2025-12-03--MLT",
+      "officialId": "peter-pellegrini",
+      "purpose": "Private audience with Pope Leo XIV.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Peter_Pellegrini"
+        }
+      ],
+      "startDate": "2025-12-03",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Vatican City",
         "coordinates": [
           12.453,
@@ -16384,19 +16576,21 @@
         "precision": "country",
         "region": "Europe"
       },
-      "endDate": "2025-12-04",
-      "engagements": [],
+      "endDate": "2025-12-05",
+      "engagements": [
+        "He also visited the Sovereign Military Order of Malta"
+      ],
       "eventName": null,
-      "id": "peter-pellegrini--2025-12-04--VAT",
+      "id": "peter-pellegrini--2025-12-03--VAT",
       "officialId": "peter-pellegrini",
-      "purpose": "Pope Leo XIV met Slovak President Pellegrini, noting strong ties and the Basic Agreement's 25th year, reaffirming social cohesion and famil…",
+      "purpose": "Private audience with Pope Leo XIV.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_Holy_See_under_Pope_Leo_XIV"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Peter_Pellegrini"
         }
       ],
-      "startDate": "2025-12-04",
+      "startDate": "2025-12-03",
       "statusHint": null,
       "type": "other"
     },
@@ -16460,6 +16654,60 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Baku",
+        "coordinates": [
+          49.835183333,
+          40.366655555
+        ],
+        "countryCode": "AZE",
+        "region": "Asia"
+      },
+      "endDate": "2026-07-14",
+      "engagements": [],
+      "eventName": null,
+      "id": "peter-pellegrini--2026-07-14--AZE",
+      "officialId": "peter-pellegrini",
+      "purpose": "Meeting with Azerbaijani President Ilham Aliyev",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Peter_Pellegrini"
+        }
+      ],
+      "startDate": "2026-07-14",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Beijing",
+        "coordinates": [
+          116.407526,
+          39.90403
+        ],
+        "countryCode": "CHN",
+        "region": "Asia"
+      },
+      "endDate": "2026-07-29",
+      "engagements": [],
+      "eventName": null,
+      "id": "peter-pellegrini--2026-07-27--CHN",
+      "officialId": "peter-pellegrini",
+      "purpose": "Official visit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Peter_Pellegrini"
+        }
+      ],
+      "startDate": "2026-07-27",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "New York City",
         "coordinates": [
           -74.006111111,
@@ -16483,6 +16731,60 @@
       "startDate": "2026-09-23",
       "statusHint": null,
       "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Paris",
+        "coordinates": [
+          2.352222222,
+          48.856666666
+        ],
+        "countryCode": "FRA",
+        "region": "Europe"
+      },
+      "endDate": "2026-11-11",
+      "engagements": [],
+      "eventName": null,
+      "id": "peter-pellegrini--2026-11-11--FRA",
+      "officialId": "peter-pellegrini",
+      "purpose": "Meeting with French president Emmanuel MacronParis Peace Forum",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Peter_Pellegrini"
+        }
+      ],
+      "startDate": "2026-11-11",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Poznań",
+        "coordinates": [
+          16.933611111,
+          52.408333333
+        ],
+        "countryCode": "POL",
+        "region": "Europe"
+      },
+      "endDate": "2026-11-12",
+      "engagements": [],
+      "eventName": null,
+      "id": "peter-pellegrini--2026-11-12--POL",
+      "officialId": "peter-pellegrini",
+      "purpose": "Meeting with Polish president Karol NawrockiPoznań Economic Congress (PEC 2026) and Three Seas Digital Forum",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Peter_Pellegrini"
+        }
+      ],
+      "startDate": "2026-11-12",
+      "statusHint": null,
+      "type": "conference"
     },
     {
       "datePrecision": "year",
@@ -28222,12 +28524,13 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Frankfurt",
+        "city": "Berlin",
         "coordinates": [
-          8.682222222,
-          50.110555555
+          13.405,
+          52.52
         ],
         "countryCode": "DEU",
+        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2022-11-05",
@@ -28251,8 +28554,8 @@
       "destination": {
         "city": "Sharm El Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"

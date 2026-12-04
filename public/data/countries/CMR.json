@@ -94,40 +94,6 @@
       "wikidataId": "Q57272"
     },
     {
-      "aliases": [],
-      "countryCode": "CMR",
-      "fullName": "Augustine Ngom Jua",
-      "id": "augustine-ngom-jua",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Image_of_Augustine_Ngom_Jua.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "head_of_government"
-          ],
-          "endDate": null,
-          "id": "augustine-ngom-jua-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Prime Minister of Cameroon",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q28037394"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Augustine_Ngom_Jua"
-        }
-      ],
-      "summary": "Augustine Ngom Jua (24 November 1924 – 30 December 1977) was the prime minister of the state of West Cameroon (formerly Southern Cameroons) in the Federal Republic of Cameroon from 13 May 1965 to 11 January 1968.",
-      "wikidataId": "Q28037394"
-    },
-    {
       "aliases": [
         "Charles Assale"
       ],
@@ -352,7 +318,7 @@
       "fullName": "Philémon Yang",
       "id": "philemon-yang",
       "party": "Cameroon People's Democratic Movement",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Philemon_Yang%2C_Prime_Minister_of_Cameroon_in_London%2C_21_June_2010._(4720521915)_cropped.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Phil%C3%A9mon_Yang_UNGA_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -1227,7 +1193,7 @@
       "aliases": [],
       "countryCode": "CMR",
       "fullName": "Bello Bouba Maigari",
-      "id": "bello-bouba-maigari",
+      "id": "bello-bouba-maigari-fra",
       "party": "National Union for Democracy and Progress",
       "photoUrl": null,
       "positions": [
@@ -1236,7 +1202,7 @@
             "minister"
           ],
           "endDate": null,
-          "id": "bello-bouba-maigari-p1",
+          "id": "bello-bouba-maigari-fra-p1",
           "ministry": "Ministry of Tourism and Leisure",
           "portfolio": "tourism",
           "startDate": "2011-12-09",
@@ -1247,7 +1213,7 @@
             "junior_minister"
           ],
           "endDate": null,
-          "id": "bello-bouba-maigari-p2",
+          "id": "bello-bouba-maigari-fra-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "2011-12-09",
@@ -1258,7 +1224,7 @@
             "minister"
           ],
           "endDate": "2011-12-08",
-          "id": "bello-bouba-maigari-p3",
+          "id": "bello-bouba-maigari-fra-p3",
           "ministry": "Ministry of Transport",
           "portfolio": "transport",
           "startDate": "2009-06-30",
@@ -1269,7 +1235,7 @@
             "head_of_government"
           ],
           "endDate": "1983-08-22",
-          "id": "bello-bouba-maigari-p4",
+          "id": "bello-bouba-maigari-fra-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "1982-11-06",
@@ -1280,7 +1246,7 @@
             "legislator"
           ],
           "endDate": null,
-          "id": "bello-bouba-maigari-p5",
+          "id": "bello-bouba-maigari-fra-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "2011-12-09",
@@ -1501,7 +1467,7 @@
       "countryCode": "CMR",
       "fullName": "Cécile Bomba Nkolo",
       "id": "cecile-bomba-nkolo",
-      "party": null,
+      "party": "Cameroon People's Democratic Movement",
       "photoUrl": null,
       "positions": [
         {
@@ -1514,6 +1480,18 @@
           "portfolio": "social_affairs",
           "startDate": "2002-01-01",
           "title": "Minister of Social Affairs"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "cecile-bomba-nkolo-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the National Assembly of Cameroon",
+          "undated": true
         }
       ],
       "sources": [
@@ -1613,7 +1591,7 @@
       ],
       "countryCode": "CMR",
       "fullName": "Charles Okala",
-      "id": "charles-okala",
+      "id": "charles-okala-fra",
       "party": null,
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles_Okala_S%C3%A9nat.jpg?width=160",
       "positions": [
@@ -1622,7 +1600,7 @@
             "minister"
           ],
           "endDate": null,
-          "id": "charles-okala-p1",
+          "id": "charles-okala-fra-p1",
           "ministry": "Ministry of Foreign Affairs",
           "portfolio": "foreign_affairs",
           "startDate": null,
@@ -1633,8 +1611,9 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "FRA",
           "endDate": null,
-          "id": "charles-okala-p2",
+          "id": "charles-okala-fra-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -1855,7 +1834,7 @@
       "countryCode": "CMR",
       "fullName": "Dakolé Daïssala",
       "id": "dakole-daissala",
-      "party": null,
+      "party": "Movement for the Defence of the Republic",
       "photoUrl": null,
       "positions": [
         {
@@ -2012,7 +1991,7 @@
       "aliases": [],
       "countryCode": "CMR",
       "fullName": "Dirk Gerard Willem Spitzen",
-      "id": "dirk-gerard-willem-spitzen",
+      "id": "dirk-gerard-willem-spitzen-nld",
       "party": "independent politician",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Spitzer%2C_mr._D.G.W._-_SFA007000351.jpg?width=160",
       "positions": [
@@ -2021,7 +2000,7 @@
             "minister"
           ],
           "endDate": "1951-03-05",
-          "id": "dirk-gerard-willem-spitzen-p1",
+          "id": "dirk-gerard-willem-spitzen-nld-p1",
           "ministry": "Ministry of Transport, Public Works and Water Management",
           "portfolio": "transport",
           "startDate": "1948-11-01",
@@ -2568,7 +2547,7 @@
       "aliases": [],
       "countryCode": "CMR",
       "fullName": "Ferdinand Ngoh Ngoh",
-      "id": "ferdinand-ngoh-ngoh",
+      "id": "ferdinand-ngoh-ngoh-fra",
       "party": null,
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ferdinand_Ngoh_Ngoh_(cropped).jpg?width=160",
       "positions": [
@@ -2577,7 +2556,7 @@
             "minister"
           ],
           "endDate": null,
-          "id": "ferdinand-ngoh-ngoh-p1",
+          "id": "ferdinand-ngoh-ngoh-fra-p1",
           "ministry": null,
           "portfolio": null,
           "startDate": "2011-12-09",
@@ -2588,7 +2567,7 @@
             "junior_minister"
           ],
           "endDate": null,
-          "id": "ferdinand-ngoh-ngoh-p2",
+          "id": "ferdinand-ngoh-ngoh-fra-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "2019-01-04",
@@ -2599,7 +2578,7 @@
             "senior_official"
           ],
           "endDate": null,
-          "id": "ferdinand-ngoh-ngoh-p3",
+          "id": "ferdinand-ngoh-ngoh-fra-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2011-12-09",
@@ -3011,6 +2990,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "LBN",
           "endDate": null,
           "id": "george-naccache-p1",
           "ministry": "Ministry of Information of Lebanon",
@@ -3444,7 +3424,7 @@
       "aliases": [],
       "countryCode": "CMR",
       "fullName": "Hendrik Hermanus Wemmers",
-      "id": "hendrik-hermanus-wemmers",
+      "id": "hendrik-hermanus-wemmers-nld",
       "party": null,
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Wemmers%2C_H.H._-_SFA007000340.jpg?width=160",
       "positions": [
@@ -3453,7 +3433,7 @@
             "minister"
           ],
           "endDate": null,
-          "id": "hendrik-hermanus-wemmers-p1",
+          "id": "hendrik-hermanus-wemmers-nld-p1",
           "ministry": "Ministry of Transport, Public Works and Water Management",
           "portfolio": "transport",
           "startDate": null,
@@ -3792,7 +3772,7 @@
       "aliases": [],
       "countryCode": "CMR",
       "fullName": "Jacques Fame Ndongo",
-      "id": "jacques-fame-ndongo",
+      "id": "jacques-fame-ndongo-fra",
       "party": "Cameroon People's Democratic Movement",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacques_Fame_Ndongo.jpg?width=160",
       "positions": [
@@ -3801,7 +3781,7 @@
             "minister"
           ],
           "endDate": null,
-          "id": "jacques-fame-ndongo-p1",
+          "id": "jacques-fame-ndongo-fra-p1",
           "ministry": "Ministry of Higher Education",
           "portfolio": "education",
           "startDate": "2004-12-09",
@@ -3812,7 +3792,7 @@
             "junior_minister"
           ],
           "endDate": null,
-          "id": "jacques-fame-ndongo-p2",
+          "id": "jacques-fame-ndongo-fra-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "2019-01-04",
@@ -3823,7 +3803,7 @@
             "minister"
           ],
           "endDate": "2004-12-08",
-          "id": "jacques-fame-ndongo-p3",
+          "id": "jacques-fame-ndongo-fra-p3",
           "ministry": "Ministry of Communication",
           "portfolio": null,
           "startDate": "2000-03-18",
@@ -4212,7 +4192,7 @@
       "aliases": [],
       "countryCode": "CMR",
       "fullName": "Johannes Antonius Marie van Buuren",
-      "id": "johannes-antonius-marie-van-buuren",
+      "id": "johannes-antonius-marie-van-buuren-nld",
       "party": null,
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Johannes_Antonius_Marie_van_Buuren.jpg?width=160",
       "positions": [
@@ -4221,7 +4201,7 @@
             "minister"
           ],
           "endDate": null,
-          "id": "johannes-antonius-marie-van-buuren-p1",
+          "id": "johannes-antonius-marie-van-buuren-nld-p1",
           "ministry": "Ministry of Transport, Public Works and Water Management",
           "portfolio": "transport",
           "startDate": null,
@@ -4290,6 +4270,7 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "PRY",
           "endDate": "1998-01-01",
           "id": "jose-alderete-p2",
           "ministry": null,
@@ -4629,7 +4610,7 @@
       "aliases": [],
       "countryCode": "CMR",
       "fullName": "Laurent Esso",
-      "id": "laurent-esso",
+      "id": "laurent-esso-fra",
       "party": "Cameroon People's Democratic Movement",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Laurent_Esso_(cropped).jpeg?width=160",
       "positions": [
@@ -4638,7 +4619,7 @@
             "minister"
           ],
           "endDate": null,
-          "id": "laurent-esso-p1",
+          "id": "laurent-esso-fra-p1",
           "ministry": null,
           "portfolio": null,
           "startDate": "2011-12-09",
@@ -4649,7 +4630,7 @@
             "junior_minister"
           ],
           "endDate": null,
-          "id": "laurent-esso-p2",
+          "id": "laurent-esso-fra-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "2006-09-22",
@@ -4660,7 +4641,7 @@
             "minister"
           ],
           "endDate": "2011-12-08",
-          "id": "laurent-esso-p3",
+          "id": "laurent-esso-fra-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2009-06-30",
@@ -4671,7 +4652,7 @@
             "minister"
           ],
           "endDate": "2006-09-21",
-          "id": "laurent-esso-p4",
+          "id": "laurent-esso-fra-p4",
           "ministry": "Ministry of Foreign Affairs",
           "portfolio": "foreign_affairs",
           "startDate": "2004-12-08",
@@ -4682,7 +4663,7 @@
             "minister"
           ],
           "endDate": "2004-12-07",
-          "id": "laurent-esso-p5",
+          "id": "laurent-esso-fra-p5",
           "ministry": null,
           "portfolio": "defence",
           "startDate": "2001-04-27",
@@ -4693,7 +4674,7 @@
             "minister"
           ],
           "endDate": "2001-04-26",
-          "id": "laurent-esso-p6",
+          "id": "laurent-esso-fra-p6",
           "ministry": "Ministry of Public Health of Cameroon",
           "portfolio": "health",
           "startDate": "2000-03-18",
@@ -4704,7 +4685,7 @@
             "minister"
           ],
           "endDate": "2000-03-18",
-          "id": "laurent-esso-p7",
+          "id": "laurent-esso-fra-p7",
           "ministry": null,
           "portfolio": null,
           "startDate": "1996-09-19",
@@ -5230,7 +5211,7 @@
           "url": "https://en.wikipedia.org/wiki/Manuel_Bonoan"
         }
       ],
-      "summary": "Manuel Manligas Bonoan (born August 5, 1945) is a Filipino engineer and businessman who served as the 40th secretary of public works and highways from June 30, 2022 until his resignation on September 1, 2025. An associate of the DPWH since 1967, he had previously served as secretary in an acting capacity in 2007.",
+      "summary": "Manuel Manligas Bonoan (born August 5, 1945) is a Filipino engineer and businessman who served as the 40th secretary of public works and highways from June 30, 2022, until his resignation on September 1, 2025. An associate of the DPWH since 1967, he had previously served as secretary in an acting capacity in 2007.",
       "wikidataId": "Q112628861"
     },
     {
@@ -5348,17 +5329,6 @@
           "portfolio": null,
           "startDate": "2009-01-01",
           "title": "Director of the Civil Cabinet"
-        },
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": "2007-12-01",
-          "id": "martin-belinga-eboutou-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1998-03-01",
-          "title": "Permanent Representative of Cameroon to the United Nations"
         }
       ],
       "sources": [
@@ -5392,6 +5362,18 @@
           "portfolio": null,
           "startDate": "2019-01-04",
           "title": "Delegate General for National Security"
+        },
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "endDate": null,
+          "id": "martin-mbarga-nguele-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "President of Cameroon",
+          "undated": true
         }
       ],
       "sources": [
@@ -6038,7 +6020,7 @@
           "url": "https://en.wikipedia.org/wiki/Paul_Atanga_Nji"
         }
       ],
-      "summary": "Paul Atanga Nji (born 1960) is a Cameroonian politician who has served as the Minister of Territorial Administration since 2018. A member of the ruling Cameroon People's Democratic Movement (CPDM), he is known for his close ties to the inner circle of President Paul Biya's administration.",
+      "summary": "Paul Atanga Nji (born 1960) is a Cameroonian politician who has served as the Minister of Territorial Administration since 2018. A member of the Cameroon People's Democratic Movement (CPDM), he is known for his close ties to the inner circle of President Paul Biya's administration.",
       "wikidataId": "Q56310280"
     },
     {
@@ -7124,7 +7106,7 @@
       "aliases": [],
       "countryCode": "CMR",
       "fullName": "Theodoor Philibert Tromp",
-      "id": "theodoor-philibert-tromp",
+      "id": "theodoor-philibert-tromp-nld",
       "party": null,
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ir._Th._Ph._Tromp%2C_1937.jpg?width=160",
       "positions": [
@@ -7133,7 +7115,7 @@
             "minister"
           ],
           "endDate": "1945-01-01",
-          "id": "theodoor-philibert-tromp-p1",
+          "id": "theodoor-philibert-tromp-nld-p1",
           "ministry": "Ministry of Transport, Public Works and Water Management",
           "portfolio": "transport",
           "startDate": "1945-01-01",
@@ -7938,6 +7920,18 @@
           "portfolio": null,
           "startDate": "1970-01-01",
           "title": "Vice President of Cameroon"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "salomon-tandeng-muna-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the National Assembly of Cameroon",
+          "undated": true
         }
       ],
       "sources": [
@@ -8029,17 +8023,6 @@
           "id": "michel-tommo-monthe-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2008-09-08",
-          "title": "Permanent Representative of Cameroon to the United Nations"
-        },
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": null,
-          "id": "michel-tommo-monthe-p2",
-          "ministry": null,
-          "portfolio": null,
           "startDate": "2026-10-05",
           "title": "Permanent Representative to the UN, New York"
         }
@@ -8063,7 +8046,7 @@
       ],
       "countryCode": "CMR",
       "fullName": "André-Marie Mbida",
-      "id": "andre-marie-mbida",
+      "id": "andre-marie-mbida-fra",
       "party": "Cameroonian Party of Democrats",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mbida_discours.jpg?width=160",
       "positions": [
@@ -8071,20 +8054,20 @@
           "categories": [
             "legislator"
           ],
-          "endDate": null,
-          "id": "andre-marie-mbida-p1",
+          "countryCode": "FRA",
+          "endDate": "1958-12-08",
+          "id": "andre-marie-mbida-fra-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
-          "title": "Member of the French National Assembly",
-          "undated": true
+          "startDate": "1956-01-02",
+          "title": "Member of the French National Assembly"
         },
         {
           "categories": [
             "head_of_government"
           ],
           "endDate": null,
-          "id": "andre-marie-mbida-p2",
+          "id": "andre-marie-mbida-fra-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -8104,6 +8087,52 @@
       ],
       "summary": "Andre-Marie Mbida (25 December 1914 – 2 May 1980) was a Cameroonian statesman, a nationalist, the first Cameroonian to be elected Member of Parliament at the French National Assembly, a Prime Minister of Cameroon, the second African-born Prime Minister in Sub-Saharan Africa, the first Head of State of French-speaking autonomous Cameroon from 12 May 1957 to 16 February 1958, and the first political prisoner of independent Cameroon from 29 June 1962 to 29 June 1965.",
       "wikidataId": "Q2847097"
+    },
+    {
+      "aliases": [],
+      "countryCode": "CMR",
+      "fullName": "Augustine Ngom Jua",
+      "id": "augustine-ngom-jua",
+      "party": "Cameroon National Union",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Image_of_Augustine_Ngom_Jua.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "augustine-ngom-jua-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the National Assembly of Cameroon",
+          "undated": true
+        },
+        {
+          "categories": [
+            "head_of_government"
+          ],
+          "endDate": null,
+          "id": "augustine-ngom-jua-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Prime Minister of Cameroon",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q28037394"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Augustine_Ngom_Jua"
+        }
+      ],
+      "summary": "Augustine Ngom Jua (24 November 1924 – 30 December 1977) was the prime minister of the state of West Cameroon (formerly Southern Cameroons) in the Federal Republic of Cameroon from 13 May 1965 to 11 January 1968.",
+      "wikidataId": "Q28037394"
     },
     {
       "aliases": [
@@ -8218,6 +8247,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "IDN",
           "endDate": null,
           "id": "delphine-zanga-tsogo-p3",
           "ministry": "Ministry of social affairs",
@@ -8657,6 +8687,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Valletta",
+        "coordinates": [
+          14.5125,
+          35.897777777
+        ],
+        "countryCode": "MLT",
+        "region": "Europe"
+      },
+      "endDate": "2005-11-27",
+      "engagements": [],
+      "eventName": "2005 Commonwealth Heads of Government Meeting",
+      "id": "ephraim-inoni--2005-11-25--MLT",
+      "officialId": "ephraim-inoni",
+      "purpose": "Attended the 2005 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2005_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2005-11-25",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "New York City",
         "coordinates": [
           -74.006111111,
@@ -8680,6 +8737,33 @@
       "startDate": "2011-09-24",
       "statusHint": null,
       "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Colombo",
+        "coordinates": [
+          79.860555555,
+          6.926666666
+        ],
+        "countryCode": "LKA",
+        "region": "Asia"
+      },
+      "endDate": "2013-11-17",
+      "engagements": [],
+      "eventName": "2013 Commonwealth Heads of Government Meeting",
+      "id": "joseph-ngute--2013-11-15--LKA",
+      "officialId": "joseph-ngute",
+      "purpose": "Attended the 2013 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2013_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2013-11-15",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -8732,6 +8816,60 @@
         }
       ],
       "startDate": "2023-08-22",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Apia",
+        "coordinates": [
+          -171.833333333,
+          -13.833333333
+        ],
+        "countryCode": "WSM",
+        "region": "Oceania"
+      },
+      "endDate": "2024-10-26",
+      "engagements": [],
+      "eventName": "2024 Commonwealth Heads of Government Meeting",
+      "id": "joseph-ngute--2024-10-25--WSM",
+      "officialId": "joseph-ngute",
+      "purpose": "Attended the 2024 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2024-10-25",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "St. John's",
+        "coordinates": [
+          -61.844722222,
+          17.121111111
+        ],
+        "countryCode": "ATG",
+        "region": "Americas"
+      },
+      "endDate": "2026-11-04",
+      "engagements": [],
+      "eventName": "2026 Commonwealth Heads of Government Meeting",
+      "id": "joseph-ngute--2026-11-03--ATG",
+      "officialId": "joseph-ngute",
+      "purpose": "Attended the 2026 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2026-11-03",
       "statusHint": null,
       "type": "summit"
     },
@@ -13362,6 +13500,33 @@
         }
       ],
       "startDate": "2011-10-28",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Valletta",
+        "coordinates": [
+          14.5125,
+          35.897777777
+        ],
+        "countryCode": "MLT",
+        "region": "Europe"
+      },
+      "endDate": "2015-11-29",
+      "engagements": [],
+      "eventName": "2015 Commonwealth Heads of Government Meeting",
+      "id": "philemon-yang--2015-11-27--MLT",
+      "officialId": "philemon-yang",
+      "purpose": "Attended the 2015 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2015-11-27",
       "statusHint": null,
       "type": "summit"
     },

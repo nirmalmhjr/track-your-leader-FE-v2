@@ -377,7 +377,7 @@
           "url": "https://www.wikidata.org/wiki/Q106165258"
         }
       ],
-      "summary": "",
+      "summary": "Uzbek politician.",
       "wikidataId": "Q106165258"
     },
     {
@@ -388,7 +388,7 @@
       "fullName": "Jamshid Khodjayev",
       "id": "jamshid-khodjayev",
       "party": "Uzbekistan Liberal Democratic Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jamshid_Khodjaev.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Amarsaikhan_sainbuyan_with_uzbekistan_DPM_1_(cropped%2C_Jamshid_Khodjaev).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -594,7 +594,7 @@
       "fullName": "Shuhrat Gʻaniyev",
       "id": "shuhrat-g-aniyev",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sh._Ganiyev.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%C5%9Euhrat_%C4%9Eaniyev_in_Astana%2C_2026_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -625,7 +625,7 @@
       "fullName": "Shukrullo Mirsaidov",
       "id": "shukrullo-mirsaidov",
       "party": "Communist Party of the Soviet Union",
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Shukurullo_Mirsaidov.png?width=160",
       "positions": [
         {
           "categories": [
@@ -649,7 +649,7 @@
           "url": "https://en.wikipedia.org/wiki/Shukrullo_Mirsaidov"
         }
       ],
-      "summary": "Shukrullo Rahmatovich Mirsaidov (14 February 1939 – 2 November 2012) was a Soviet and Uzbek politician and the 1st Vice President of Uzbekistan from March 1990 until the abolishment of the office on 8 January 1992. Formerly mayor of Tashkent and a key ally of the first Uzbek President Islam Karimov, Mirsaidov had served as the last Chairman of the Council of Ministers (prime minister) of the Uzbek SSR (1990) and then as Vice President of Uzbekistan until Karimov abolished this office on 8 January 1992.",
+      "summary": "Shukrullo Rahmatovich Mirsaidov (14 February 1939 – 2 November 2012) was a Soviet and Uzbek politician and the Vice President of Uzbekistan from March 1990 until the abolishment of the office on 8 January 1992. Formerly mayor of Tashkent and a key ally of the first Uzbek President Islam Karimov, Mirsaidov had served as the last Chairman of the Council of Ministers (prime minister) of the Uzbek SSR (1990) and then as Vice President of Uzbekistan until Karimov abolished this office on 8 January 1992.",
       "wikidataId": "Q4296281"
     },
     {
@@ -1371,6 +1371,35 @@
           "portfolio": "trade",
           "startDate": null,
           "title": "Minister of the Mining Industry and Geology"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/uzbekistan/"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
+    },
+    {
+      "aliases": [],
+      "countryCode": "UZB",
+      "fullName": "Botir Kudratkhodjaev",
+      "id": "botir-kudratkhodjaev",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "botir-kudratkhodjaev-p1",
+          "ministry": "Ministry of Defense",
+          "portfolio": "defence",
+          "startDate": "2026-12-01",
+          "title": "Minister of Defense"
         }
       ],
       "sources": [
@@ -2294,7 +2323,7 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2026-12-01",
           "id": "shuhrat-xolmuhamedov-p1",
           "ministry": "Ministry of Defense",
           "portfolio": "defence",
@@ -3764,8 +3793,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -11232,8 +11261,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -12443,13 +12472,12 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Astana",
+        "city": "Saryagash",
         "coordinates": [
-          71.433333333,
-          51.133333333
+          69.16667,
+          41.45
         ],
         "countryCode": "KAZ",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2020-09-25",
@@ -12457,8 +12485,12 @@
       "eventName": null,
       "id": "shavkat-mirziyoyev--2020-09-25--KAZ",
       "officialId": "shavkat-mirziyoyev",
-      "purpose": "Visit to Kazakhstan",
+      "purpose": "Working visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Shavkat_Mirziyoyev"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -12466,7 +12498,7 @@
       ],
       "startDate": "2020-09-25",
       "statusHint": null,
-      "type": "other"
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
@@ -13651,8 +13683,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -13793,7 +13825,7 @@
       "eventName": null,
       "id": "shavkat-mirziyoyev--2023-09-14--TJK",
       "officialId": "shavkat-mirziyoyev",
-      "purpose": "Official visit",
+      "purpose": "Working visit",
       "sources": [
         {
           "label": "Wikipedia",
@@ -13858,7 +13890,7 @@
       "eventName": null,
       "id": "shavkat-mirziyoyev--2023-09-28--DEU",
       "officialId": "shavkat-mirziyoyev",
-      "purpose": "Official visit",
+      "purpose": "Working visit",
       "sources": [
         {
           "label": "Wikipedia",
@@ -14020,7 +14052,7 @@
       "engagements": [
         "Met President Kasymzhomart Tokayev"
       ],
-      "eventName": "2023 Organization of Turkic States summit",
+      "eventName": "Summit of the Heads of the Organization of Turkic States",
       "id": "shavkat-mirziyoyev--2023-11-02--KAZ",
       "officialId": "shavkat-mirziyoyev",
       "purpose": "Working visit",
@@ -14567,7 +14599,7 @@
       "engagements": [
         "Gave a public address"
       ],
-      "eventName": "2024 Organization of Turkic States summit",
+      "eventName": "Cooperation Council of Turkic-Speaking States (CCTS) Summit",
       "id": "shavkat-mirziyoyev--2024-11-05--KGZ",
       "officialId": "shavkat-mirziyoyev",
       "purpose": "Working visit",
@@ -14590,8 +14622,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -15031,8 +15063,12 @@
       "eventName": "Central Asia-Italy Summit",
       "id": "shavkat-mirziyoyev--2025-05-30--KAZ",
       "officialId": "shavkat-mirziyoyev",
-      "purpose": "Attended Central Asia-Italy Summit",
+      "purpose": "Attended the Italy-Central Asia Summit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Shavkat_Mirziyoyev"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -15181,13 +15217,12 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Ashgabat",
+        "city": "Awaza",
         "coordinates": [
-          58.383333333,
-          37.95
+          52.966666666,
+          40.016666666
         ],
         "countryCode": "TKM",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2025-08-05",
@@ -15198,8 +15233,12 @@
       "eventName": "United Nations (UN) Conference on Landlocked Developing Countries",
       "id": "shavkat-mirziyoyev--2025-08-04--TKM",
       "officialId": "shavkat-mirziyoyev",
-      "purpose": "Attended United Nations (UN) Conference on Landlocked Developing Countries",
+      "purpose": "Working visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Shavkat_Mirziyoyev"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -15207,21 +15246,20 @@
       ],
       "startDate": "2025-08-04",
       "statusHint": null,
-      "type": "conference"
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Ashgabat",
+        "city": "Awaza",
         "coordinates": [
-          58.383333333,
-          37.95
+          52.966666666,
+          40.016666666
         ],
         "countryCode": "TKM",
-        "precision": "country",
         "region": "Asia"
       },
-      "endDate": "2025-08-23",
+      "endDate": "2025-08-22",
       "engagements": [
         "Met President Serdar Berdimuhamedov",
         "Signed agreements"
@@ -15229,8 +15267,12 @@
       "eventName": "Azerbaijan-Turkmenistan-Uzbekistan Trilateral Summit",
       "id": "shavkat-mirziyoyev--2025-08-22--TKM",
       "officialId": "shavkat-mirziyoyev",
-      "purpose": "Attended Azerbaijan-Turkmenistan-Uzbekistan Trilateral Summit",
+      "purpose": "Working visit.",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Shavkat_Mirziyoyev"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -15238,7 +15280,7 @@
       ],
       "startDate": "2025-08-22",
       "statusHint": null,
-      "type": "summit"
+      "type": "official_visit"
     },
     {
       "datePrecision": "day",
@@ -15591,6 +15633,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Ankara",
+        "coordinates": [
+          32.83869,
+          39.93576
+        ],
+        "countryCode": "TUR",
+        "region": "Asia"
+      },
+      "endDate": "2026-01-29",
+      "engagements": [],
+      "eventName": null,
+      "id": "shavkat-mirziyoyev--2026-01-29--TUR",
+      "officialId": "shavkat-mirziyoyev",
+      "purpose": "State visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Shavkat_Mirziyoyev"
+        }
+      ],
+      "startDate": "2026-01-29",
+      "statusHint": null,
+      "type": "state_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Islamabad",
         "coordinates": [
           73.036944444,
@@ -15650,6 +15719,35 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Astana",
+        "coordinates": [
+          71.433333333,
+          51.133333333
+        ],
+        "countryCode": "KAZ",
+        "region": "Asia"
+      },
+      "endDate": "2026-04-22",
+      "engagements": [
+        "Attended the Regional Environmental Summit and the RES2026 EXPO."
+      ],
+      "eventName": null,
+      "id": "shavkat-mirziyoyev--2026-04-21--KAZ",
+      "officialId": "shavkat-mirziyoyev",
+      "purpose": "Working visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Shavkat_Mirziyoyev"
+        }
+      ],
+      "startDate": "2026-04-21",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Moscow",
         "coordinates": [
           37.6175,
@@ -15683,6 +15781,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Turkistan",
+        "coordinates": [
+          68.269166666,
+          43.301944444
+        ],
+        "countryCode": "KAZ",
+        "region": "Asia"
+      },
+      "endDate": "2026-05-15",
+      "engagements": [],
+      "eventName": null,
+      "id": "shavkat-mirziyoyev--2026-05-15--KAZ",
+      "officialId": "shavkat-mirziyoyev",
+      "purpose": "Working visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Shavkat_Mirziyoyev"
+        }
+      ],
+      "startDate": "2026-05-15",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Baku",
         "coordinates": [
           49.835183333,
@@ -15696,7 +15821,7 @@
         "Concluded regional economic and transit agreements."
       ],
       "eventName": null,
-      "id": "shavkat-mirziyoyev--2026-05-18--AZE",
+      "id": "shavkat-mirziyoyev--2026-05-17--AZE",
       "officialId": "shavkat-mirziyoyev",
       "purpose": "Working visit.",
       "sources": [
@@ -15705,7 +15830,7 @@
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Shavkat_Mirziyoyev"
         }
       ],
-      "startDate": "2026-05-18",
+      "startDate": "2026-05-17",
       "statusHint": null,
       "type": "official_visit"
     },
@@ -15805,6 +15930,118 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Minsk",
+        "coordinates": [
+          27.561837,
+          53.902246
+        ],
+        "countryCode": "BLR",
+        "region": "Europe"
+      },
+      "endDate": "2026-07-09",
+      "engagements": [],
+      "eventName": null,
+      "id": "shavkat-mirziyoyev--2026-07-08--BLR",
+      "officialId": "shavkat-mirziyoyev",
+      "purpose": "State visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Shavkat_Mirziyoyev"
+        }
+      ],
+      "startDate": "2026-07-08",
+      "statusHint": null,
+      "type": "state_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Doha",
+        "coordinates": [
+          51.529444444,
+          25.286111111
+        ],
+        "countryCode": "QAT",
+        "region": "Asia"
+      },
+      "endDate": "2026-07-14",
+      "engagements": [
+        "Gave condolences for the death of former Emir."
+      ],
+      "eventName": null,
+      "id": "shavkat-mirziyoyev--2026-07-14--QAT",
+      "officialId": "shavkat-mirziyoyev",
+      "purpose": "Working visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Shavkat_Mirziyoyev"
+        }
+      ],
+      "startDate": "2026-07-14",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Astana",
+        "coordinates": [
+          71.433333333,
+          51.133333333
+        ],
+        "countryCode": "KAZ",
+        "region": "Asia"
+      },
+      "endDate": "2026-07-29",
+      "engagements": [
+        "Attended the Games of the Future opening ceremony."
+      ],
+      "eventName": null,
+      "id": "shavkat-mirziyoyev--2026-07-29--KAZ",
+      "officialId": "shavkat-mirziyoyev",
+      "purpose": "Working visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Shavkat_Mirziyoyev"
+        }
+      ],
+      "startDate": "2026-07-29",
+      "statusHint": null,
+      "type": "official_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Cholpon-Ata",
+        "coordinates": [
+          77.082222222,
+          42.649444444
+        ],
+        "countryCode": "KGZ",
+        "region": "Asia"
+      },
+      "endDate": "2026-08-01",
+      "engagements": [],
+      "eventName": null,
+      "id": "shavkat-mirziyoyev--2026-07-30--KGZ",
+      "officialId": "shavkat-mirziyoyev",
+      "purpose": "State visit by invitation of president Sadyr Japarov.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Shavkat_Mirziyoyev"
+        }
+      ],
+      "startDate": "2026-07-30",
+      "statusHint": null,
+      "type": "state_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Bishkek",
         "coordinates": [
           74.566666666,
@@ -15838,6 +16075,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Belgrade",
+        "coordinates": [
+          20.456944444,
+          44.817777777
+        ],
+        "countryCode": "SRB",
+        "region": "Europe"
+      },
+      "endDate": "2026-09-08",
+      "engagements": [],
+      "eventName": null,
+      "id": "shavkat-mirziyoyev--2026-09-07--SRB",
+      "officialId": "shavkat-mirziyoyev",
+      "purpose": "State visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Shavkat_Mirziyoyev"
+        }
+      ],
+      "startDate": "2026-09-07",
+      "statusHint": null,
+      "type": "state_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Seoul",
         "coordinates": [
           126.99,
@@ -15867,7 +16131,7 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Avaza",
+        "city": "Awaza",
         "coordinates": [
           52.966666666,
           40.016666666
@@ -15876,19 +16140,50 @@
         "region": "Asia"
       },
       "endDate": "2026-10-09",
-      "engagements": [],
+      "engagements": [
+        "Attended the CIS summit."
+      ],
       "eventName": null,
-      "id": "shavkat-mirziyoyev--2026-10-09--TKM",
+      "id": "shavkat-mirziyoyev--2026-10-07--TKM",
       "officialId": "shavkat-mirziyoyev",
-      "purpose": "Mirziyoyev is plan to attend the 2026 CIS summit.",
+      "purpose": "Working visit.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Shavkat_Mirziyoyev"
         }
       ],
-      "startDate": "2026-10-09",
-      "statusHint": "planned",
+      "startDate": "2026-10-07",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Baku",
+        "coordinates": [
+          49.835183333,
+          40.366655555
+        ],
+        "countryCode": "AZE",
+        "region": "Asia"
+      },
+      "endDate": "2026-10-15",
+      "engagements": [
+        "Attended the CICA summit."
+      ],
+      "eventName": null,
+      "id": "shavkat-mirziyoyev--2026-10-14--AZE",
+      "officialId": "shavkat-mirziyoyev",
+      "purpose": "Working visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Shavkat_Mirziyoyev"
+        }
+      ],
+      "startDate": "2026-10-14",
+      "statusHint": null,
       "type": "summit"
     },
     {
@@ -15903,19 +16198,50 @@
         "region": "Asia"
       },
       "endDate": "2026-10-30",
-      "engagements": [],
+      "engagements": [
+        "Attended the 13th OTS summit."
+      ],
       "eventName": null,
-      "id": "shavkat-mirziyoyev--2026-10-30--TUR",
+      "id": "shavkat-mirziyoyev--2026-10-29--TUR",
       "officialId": "shavkat-mirziyoyev",
-      "purpose": "Mirziyoyev is plan to attend the 13th OTS summit.",
+      "purpose": "Working visit.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Shavkat_Mirziyoyev"
         }
       ],
-      "startDate": "2026-10-30",
-      "statusHint": "planned",
+      "startDate": "2026-10-29",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Astana",
+        "coordinates": [
+          71.433333333,
+          51.133333333
+        ],
+        "countryCode": "KAZ",
+        "region": "Asia"
+      },
+      "endDate": "2026-11-06",
+      "engagements": [
+        "Attended the Aqaba Process summit."
+      ],
+      "eventName": null,
+      "id": "shavkat-mirziyoyev--2026-11-05--KAZ",
+      "officialId": "shavkat-mirziyoyev",
+      "purpose": "Working visit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Shavkat_Mirziyoyev"
+        }
+      ],
+      "startDate": "2026-11-05",
+      "statusHint": null,
       "type": "summit"
     },
     {
@@ -15929,75 +16255,77 @@
         "countryCode": "TUR",
         "region": "Asia"
       },
-      "endDate": "2026-11-12",
-      "engagements": [],
+      "endDate": "2026-11-11",
+      "engagements": [
+        "Attended the 2026 United Nations Climate Change Conference."
+      ],
       "eventName": null,
-      "id": "shavkat-mirziyoyev--2026-11-11--TUR",
+      "id": "shavkat-mirziyoyev--2026-11-10--TUR",
       "officialId": "shavkat-mirziyoyev",
-      "purpose": "Mirziyoyev is scheduled to attend the 2026 United Nations Climate Change Conference.",
+      "purpose": "Working visit.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Shavkat_Mirziyoyev"
         }
       ],
-      "startDate": "2026-11-11",
-      "statusHint": "planned",
+      "startDate": "2026-11-10",
+      "statusHint": null,
       "type": "conference"
     },
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Shenzhen",
+        "city": "Muscat",
         "coordinates": [
-          114.054444444,
-          22.546666666
+          58.592222222,
+          23.613888888
         ],
-        "countryCode": "CHN",
+        "countryCode": "OMN",
         "region": "Asia"
       },
-      "endDate": "2026-11-19",
+      "endDate": "2026-11-17",
       "engagements": [],
       "eventName": null,
-      "id": "shavkat-mirziyoyev--2026-11-18--CHN",
+      "id": "shavkat-mirziyoyev--2026-11-16--OMN",
       "officialId": "shavkat-mirziyoyev",
-      "purpose": "Mirziyoyev is expected to attend the APEC China 2026.",
+      "purpose": "State visit by invitation of sultan Haitham bin Tariq Al Said.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Shavkat_Mirziyoyev"
         }
       ],
-      "startDate": "2026-11-18",
-      "statusHint": "planned",
-      "type": "summit"
+      "startDate": "2026-11-16",
+      "statusHint": null,
+      "type": "state_visit"
     },
     {
-      "datePrecision": "month",
+      "datePrecision": "day",
       "destination": {
-        "city": "Saint Petersburg",
+        "city": "Amman",
         "coordinates": [
-          30.316666666,
-          59.95
+          35.933333333,
+          31.95
         ],
-        "countryCode": "RUS",
-        "region": "Europe"
+        "countryCode": "JOR",
+        "region": "Asia"
       },
-      "endDate": "2026-12-31",
+      "endDate": "2026-11-24",
       "engagements": [],
       "eventName": null,
-      "id": "shavkat-mirziyoyev--2026-12-01--RUS",
+      "id": "shavkat-mirziyoyev--2026-11-23--JOR",
       "officialId": "shavkat-mirziyoyev",
-      "purpose": "Mirziyoyev is plan to attend the EAEU and informal CIS summit.",
+      "purpose": "State visit by invitation of King Abdullah II.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Shavkat_Mirziyoyev"
         }
       ],
-      "startDate": "2026-12-01",
-      "statusHint": "planned",
-      "type": "summit"
+      "startDate": "2026-11-23",
+      "statusHint": null,
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
@@ -16023,6 +16351,60 @@
         }
       ],
       "startDate": "2026-12-14",
+      "statusHint": "planned",
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Saint Petersburg",
+        "coordinates": [
+          30.316666666,
+          59.95
+        ],
+        "countryCode": "RUS",
+        "region": "Europe"
+      },
+      "endDate": "2026-12-22",
+      "engagements": [],
+      "eventName": null,
+      "id": "shavkat-mirziyoyev--2026-12-21--RUS",
+      "officialId": "shavkat-mirziyoyev",
+      "purpose": "Mirziyoyev is plan to attend the EAEU and informal CIS summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Shavkat_Mirziyoyev"
+        }
+      ],
+      "startDate": "2026-12-21",
+      "statusHint": "planned",
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Baku",
+        "coordinates": [
+          49.835183333,
+          40.366655555
+        ],
+        "countryCode": "AZE",
+        "region": "Asia"
+      },
+      "endDate": "2027-06-24",
+      "engagements": [],
+      "eventName": null,
+      "id": "shavkat-mirziyoyev--2027-06-23--AZE",
+      "officialId": "shavkat-mirziyoyev",
+      "purpose": "Mirziyoyev is scheduled to attend the 16th OIC summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Shavkat_Mirziyoyev"
+        }
+      ],
+      "startDate": "2027-06-23",
       "statusHint": "planned",
       "type": "summit"
     },

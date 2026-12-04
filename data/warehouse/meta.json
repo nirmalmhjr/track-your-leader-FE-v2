@@ -1,28 +1,28 @@
 {
   "counts": {
     "countries": 201,
-    "officials": 42053,
-    "people": 311895,
-    "trips": 108009
+    "officials": 42859,
+    "people": 313537,
+    "trips": 107765
   },
   "sinceYear": 1945,
   "sources": {
-    "au-ipea": 0,
-    "canada": 0,
-    "colt": 1491,
-    "danish-court": 2,
-    "gov-uk": 0,
-    "historian": 0,
-    "historian-visits": 58,
-    "india-mea": 12,
-    "kremlin": 33,
-    "nepal-mofa": 0,
-    "relations": 60,
-    "summits": 79,
-    "uk-parliament": 0,
-    "un-general-debate": 38,
-    "who-assembly": 32,
-    "wikipedia": 1727
+    "au-ipea": 158,
+    "canada": 1978,
+    "colt": 77705,
+    "danish-court": 209,
+    "gov-uk": 4316,
+    "historian": 4005,
+    "historian-visits": 3074,
+    "india-mea": 1201,
+    "kremlin": 1378,
+    "nepal-mofa": 10,
+    "relations": 3034,
+    "summits": 3941,
+    "uk-parliament": 439,
+    "un-general-debate": 3419,
+    "who-assembly": 3414,
+    "wikipedia": 40255
   },
-  "updatedOn": "2026-10-12"
+  "updatedOn": "2026-12-01"
 }

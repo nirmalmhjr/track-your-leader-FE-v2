@@ -182,7 +182,7 @@
       "fullName": "Cemal Gürsel",
       "id": "cemal-gursel",
       "party": "independent politician",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cemal_G%C3%BCrsel_(1960).jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cemal_G%C3%BCrsel_(1960)_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -335,7 +335,7 @@
       "fullName": "İbrahim Şevki Atasagun",
       "id": "ibrahim-sevki-atasagun",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicolae_Ceau%C8%99escu_and_Cevdet_Sunay.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -1291,6 +1291,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "CMR",
           "endDate": null,
           "id": "nihat-erim-p5",
           "ministry": null,
@@ -3562,7 +3563,7 @@
           "url": "https://www.wikidata.org/wiki/Q136464447"
         }
       ],
-      "summary": "Official, Togo.",
+      "summary": "",
       "wikidataId": "Q136464447"
     },
     {
@@ -5110,7 +5111,7 @@
           "url": "https://en.wikipedia.org/wiki/Fahri_Kas%C4%B1rga"
         }
       ],
-      "summary": "Fahri Kasırga (born 20 January 1953, Rize, Turkey) is a Turkish lawyer and the current Secretary General of the Presidency of Turkey. In accordance with Article 114 of the Constitution of Turkey, he has served as a non-party Minister of Justice until the 2007 general elections, after which he joined the Justice and Development Party of Prime Minister Recep Tayyip Erdoğan.",
+      "summary": "Fahri Kasırga (born 20 January 1953, Rize, Turkey) is a Turkish lawyer and the former Secretary General of the Turkish Presidency. In accordance with Article 114 of the Constitution of Turkey, he has served as a non-party Minister of Justice until the 2007 general elections, after which he joined the Justice and Development Party of Prime Minister Recep Tayyip Erdoğan.",
       "wikidataId": "Q5429626"
     },
     {
@@ -5316,7 +5317,7 @@
       "fullName": "Ferda Güley",
       "id": "ferda-guley",
       "party": "Republican People's Party",
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hasan_Ferda_G%C3%BCley'in_mezar%C4%B1%2C_Cebeci_Asri_Mezarl%C4%B1%C4%9F%C4%B1%2C_2026.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -5735,6 +5736,7 @@
     },
     {
       "aliases": [
+        "Fuad Köprülü",
         "Köprülü Zade, Mehemet Fuad",
         "Mehmed Fuad Köprülü",
         "Mehmet Fuat Köprülü"
@@ -7037,7 +7039,7 @@
           "url": "https://en.wikipedia.org/wiki/Hulusi_Akar"
         }
       ],
-      "summary": "Hulusi Akar (born 12 March 1952) is a retired four-star Turkish Armed Forces general who served as the Minister of National Defense from 2018 to 2023. He previously served as the 29th chief of the Turkish General Staff.",
+      "summary": "Hulusi Akar (born 12 March 1952) is a retired four-star Turkish Armed Forces general. He previously served as the 29th chief of the Turkish General Staff.",
       "wikidataId": "Q17045790"
     },
     {
@@ -9032,7 +9034,7 @@
       "fullName": "Mahmut Vural",
       "id": "mahmut-vural",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mahmut_Vural'%C4%B1n_mezar%C4%B1%2C_Cebeci_Asri_Mezarl%C4%B1%C4%9F%C4%B1%2C_2026.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -9278,7 +9280,7 @@
       "fullName": "Mehmet Faruk Sükan",
       "id": "mehmet-faruk-sukan",
       "party": "Justice Party",
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mehmet_Faruk_S%C3%BCkan'%C4%B1n_mezar%C4%B1%2C_Cebeci_Asri_Mezarl%C4%B1%C4%9F%C4%B1%2C_2026.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -9513,7 +9515,7 @@
       "fullName": "Mehmet İlhami Ertem",
       "id": "mehmet-ilhami-ertem",
       "party": "Justice Party",
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%C4%B0lhami_Ertem'in_mezar%C4%B1%2C_Cebeci_Asri_Mezarl%C4%B1%C4%9F%C4%B1%2C_2026.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -10451,7 +10453,7 @@
           "url": "https://en.wikipedia.org/wiki/Mevl%C3%BCt_%C3%87avu%C5%9Fo%C4%9Flu"
         }
       ],
-      "summary": "Mevlüt Çavuşoğlu is a Turkish diplomat and politician who is currently a member of the Grand National Assembly. He also served as the Minister of Foreign Affairs of Turkey from August 2014 to August 2015, and again from 24 November 2015 to 4 June 2023.",
+      "summary": "Mevlüt Çavuşoğlu is a Turkish diplomat and politician who served as served as Minister of Foreign Affairs of Turkey from August 2014 to August 2015, and again from 24 November 2015 to 4 June 2023. A founding member of Turkish Justice and Development Party (AKP), he has represented Antalya in the Grand National Assembly in several terms since 2002 and as of 2026, heads the Turkish delegation to the NATO Parliamentary Assembly.",
       "wikidataId": "Q249206"
     },
     {
@@ -11288,7 +11290,7 @@
           "url": "https://en.wikipedia.org/wiki/Mustafa_Varank"
         }
       ],
-      "summary": "Mustafa Varank is a Turkish politician and bureaucrat who previously served as the Minister of Industry and Technology. In the 2023 Turkish parliamentary election he was elected to the Grand National Assembly of Turkey from Bursa 2nd district.",
+      "summary": "Mustafa Varank is a Turkish politician and former civil servant who has been a member of the Grand National Assembly of Turkey for the Justice and Development Party (AKP) representing Bursa 2nd district since 2023. He served as Minister of Industry and Technology from 2018 to 2023.",
       "wikidataId": "Q55455996"
     },
     {
@@ -11652,7 +11654,7 @@
           "url": "https://en.wikipedia.org/wiki/Necmettin_Sadak"
         }
       ],
-      "summary": "Sadık Necmettin Sadak (1890 in Isparta, Ottoman Empire – 21 September 1953 in New York City) was a Turkish politician, former minister of Foreign Affairs of Turkey and former chairman of the Turkish sports club Galatasaray.",
+      "summary": "Sadık Necmettin Sadak (1890 in Isparta, Ottoman Empire – 21 September 1953 in New York City) was a Turkish politician, former minister of Foreign Affairs of Turkey, former chairman of the Turkish sports club Galatasaray and editor-in-chief of the newspaper Akşam.",
       "wikidataId": "Q1973822"
     },
     {
@@ -12069,7 +12071,7 @@
           "url": "https://en.wikipedia.org/wiki/Nureddin_Nebati"
         }
       ],
-      "summary": "Nureddin Nebati (born 1 January 1964), is a Turkish politician who served as the Minister of Finance and Treasury of Turkey from 2021 to 2023. He has previously served in the Grand National Assembly as a member of Justice and Development Party.",
+      "summary": "Nureddin Nebati (born 1 January 1964), is a Turkish politician anf businessman of the of Justice and Development Party who served as the Minister of Treasury and Finance of Turkey from December 2021 to June 2023. He has been a member of the Grand National Assembly for Mersin since 2023, having previously representing Istanbul and Şanlıurfa between 2011 and 2018.",
       "wikidataId": "Q109627433"
     },
     {
@@ -13130,7 +13132,7 @@
       "fullName": "Rıfkı Danışman",
       "id": "r-fk-dan-sman",
       "party": "Justice Party",
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Photo_of_RD.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -15552,7 +15554,7 @@
           "url": "https://en.wikipedia.org/wiki/Vedat_I%C5%9F%C4%B1khan"
         }
       ],
-      "summary": "Vedat Işıkhan (born 20 January 1966) is a Turkish politician and professor. He is the minister of labour and social security, Turkey.",
+      "summary": "Vedat Işıkhan (born 20 January 1966) is a Turkish politician and professor. He is the minister of labour and social security of Turkey.",
       "wikidataId": "Q119019418"
     },
     {
@@ -18355,7 +18357,7 @@
           "url": "https://en.wikipedia.org/wiki/Bekir_Bozda%C4%9F"
         }
       ],
-      "summary": "Bekir Bozdağ (born 1 April 1965) is a Turkish lawyer and politician of Kurdish origin and former Minister of Justice. On 6 July 2011 he was appointed the Deputy Prime Minister in the third cabinet of Prime Minister Recep Tayyip Erdoğan.",
+      "summary": "Bekir Bozdağ (born 1 April 1965) is a Turkish lawyer and politician of Kurdish origin of the Justice and Development Party (AKP). He served as Deputy Prime Minister from 2011 to 2013 and from 2017 to 2018.",
       "wikidataId": "Q4881622"
     },
     {
@@ -19003,7 +19005,7 @@
       "fullName": "Fatma Betül Sayan Kaya",
       "id": "fatma-betul-sayan-kaya",
       "party": "Justice and Development Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fatma_Bet%C3%BCl_Sayan_Kaya_(cropped).jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fatma_Bet%C3%BCl_Sayan_Kaya%2C_2017_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -19038,7 +19040,7 @@
           "url": "https://en.wikipedia.org/wiki/Fatma_Bet%C3%BCl_Sayan_Kaya"
         }
       ],
-      "summary": "Fatma Betül Sayan Kaya is a Turkish politician who served as the Minister of Family and Social Policies between 2016 and 2018. Sayan Kaya was the vice-chair of the Justice and Development Party (AKP) responsible for foreign affairs.",
+      "summary": "Fatma Betül Sayan Kaya is a Turkish politician who served as the Minister of Family and Social Policies between 2016 and 2018. In 2026 she resigned as vice-chair of the Justice and Development Party (AKP) responsible for foreign affairs amidst trade sharing allegations and later arrested.",
       "wikidataId": "Q24230049"
     },
     {
@@ -19297,7 +19299,7 @@
           "url": "https://en.wikipedia.org/wiki/Hikmet_%C3%87etin"
         }
       ],
-      "summary": "Hikmet Çetin (born 10 August 1937) is a Turkish retired politician of Kurdish origin. He held various national posts during his career, including Foreign Affairs Minister (1991–1994) and Speaker of the Grand National Assembly (1997–1999).",
+      "summary": "Hikmet Çetin (10 August 1937 – 24 November 2026) was a Turkish politician and economist of Kurdish origin. He held various national posts during his career, including Foreign Affairs Minister (1991–1994) and Speaker of the Grand National Assembly (1997–1999).",
       "wikidataId": "Q351674"
     },
     {
@@ -20602,7 +20604,7 @@
       "fullName": "Necmettin Cevheri",
       "id": "necmettin-cevheri",
       "party": "Democrat Party",
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Necmettin_Cevheri'nin_mezar%C4%B1%2C_Cebeci_Asri_Mezarl%C4%B1%C4%9F%C4%B1%2C_2026.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -21064,7 +21066,7 @@
           "url": "https://en.wikipedia.org/wiki/Recep_Akda%C4%9F"
         }
       ],
-      "summary": "Recep Akdağ (born 8 May 1960) is a Turkish physician and politician who is a member of the Justice and Development Party. He was one of the last Deputy Prime Ministers of Turkey from 19 July 2017 from 9 July 2018, and served as Minister of Health from 2016 to 2017, and from 2002 to 2013.",
+      "summary": "Recep Akdağ (born 8 May 1960) is a Turkish physician and politician who is a member of the Justice and Development Party. He was one of the last Deputy Prime Ministers of Turkey from 19 July 2017 to 9 July 2018 and served as Minister of Health from 2016 to 2017 and from 2002 to 2013.",
       "wikidataId": "Q713551"
     },
     {
@@ -22318,8 +22320,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -23136,12 +23138,13 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Frankfurt",
+        "city": "Berlin",
         "coordinates": [
-          8.682222222,
-          50.110555555
+          13.405,
+          52.52
         ],
         "countryCode": "DEU",
+        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2008-10-15",
@@ -23225,8 +23228,8 @@
       "destination": {
         "city": "Sharm el-Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -23254,8 +23257,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -23733,7 +23736,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://sv.wikipedia.org/wiki/Lista_%C3%B6ver_statsbes%C3%B6k_av_Carl_XVI_Gustaf_av_Sverige"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Carl_XVI_Gustaf"
         }
       ],
       "startDate": "2013-03-11",
@@ -24743,8 +24746,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -32000,8 +32003,8 @@
       "destination": {
         "city": "Sharm el-Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -32753,8 +32756,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -32835,8 +32838,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -34088,8 +34091,8 @@
       "destination": {
         "city": "Sharm el-Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -34121,8 +34124,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -35117,8 +35120,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -35216,8 +35219,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -35938,6 +35941,33 @@
       "startDate": "2010-10-21",
       "statusHint": null,
       "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Mamusha",
+        "coordinates": [
+          20.716666666,
+          42.316666666
+        ],
+        "countryCode": "XKX",
+        "region": "Europe"
+      },
+      "endDate": "2010-11-04",
+      "engagements": [],
+      "eventName": null,
+      "id": "recep-tayyip-erdogan--2010-11-03--XKX",
+      "officialId": "recep-tayyip-erdogan",
+      "purpose": "Visit to Kosovo",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Recep_Tayyip_Erdo%C4%9Fan"
+        }
+      ],
+      "startDate": "2010-11-03",
+      "statusHint": null,
+      "type": "other"
     },
     {
       "datePrecision": "day",
@@ -36774,8 +36804,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -37004,8 +37034,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -38390,6 +38420,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Pristina",
+        "coordinates": [
+          21.166666666,
+          42.666666666
+        ],
+        "countryCode": "XKX",
+        "region": "Europe"
+      },
+      "endDate": "2013-10-23",
+      "engagements": [],
+      "eventName": null,
+      "id": "recep-tayyip-erdogan--2013-10-23--XKX",
+      "officialId": "recep-tayyip-erdogan",
+      "purpose": "Visit to Kosovo",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Recep_Tayyip_Erdo%C4%9Fan"
+        }
+      ],
+      "startDate": "2013-10-23",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Helsinki",
         "coordinates": [
           24.9375,
@@ -39406,8 +39463,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -39573,8 +39630,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -40350,8 +40407,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -40740,7 +40797,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Kolinda_Grabar-Kitarovi%C4%87"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Recep_Tayyip_Erdo%C4%9Fan"
         },
         {
           "label": "COLT dataset",
@@ -41295,8 +41352,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -41453,7 +41510,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_India"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Recep_Tayyip_Erdo%C4%9Fan"
         },
         {
           "label": "COLT dataset",
@@ -41675,8 +41732,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -44591,8 +44648,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -46142,7 +46199,7 @@
         "Met President Kasymzhomart Tokayev",
         "Gave a public address"
       ],
-      "eventName": "2023 Organization of Turkic States summit",
+      "eventName": "Summit of the Heads of the Organization of Turkic States",
       "id": "recep-tayyip-erdogan--2023-11-03--KAZ",
       "officialId": "recep-tayyip-erdogan",
       "purpose": "Working visit. Attended Organization of Turkic States summit.",
@@ -46198,8 +46255,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -46857,7 +46914,7 @@
         "Met President Sadyr Japarov",
         "Signed agreements"
       ],
-      "eventName": "2024 Organization of Turkic States summit",
+      "eventName": "Organization of Turkic States (OTS) Summit",
       "id": "recep-tayyip-erdogan--2024-11-05--KGZ",
       "officialId": "recep-tayyip-erdogan",
       "purpose": "Working visit. Attended Organization of Turkic States summit.",
@@ -46947,8 +47004,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -47543,8 +47600,8 @@
       "destination": {
         "city": "Sharm El Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -47785,8 +47842,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -48003,54 +48060,82 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Budapest",
+        "city": "Seoul",
         "coordinates": [
-          19.040833333,
-          47.498333333
+          126.99,
+          37.56
         ],
-        "countryCode": "HUN",
-        "region": "Europe"
+        "countryCode": "KOR",
+        "region": "Asia"
       },
-      "endDate": "2026-10-23",
+      "endDate": "2026-11-04",
       "engagements": [],
       "eventName": null,
-      "id": "recep-tayyip-erdogan--2026-10-22--HUN",
+      "id": "recep-tayyip-erdogan--2026-11-02--KOR",
       "officialId": "recep-tayyip-erdogan",
-      "purpose": "Erdogan is expected to attend the 70th Anniversary Commemoration Ceremony Hungarian Revolution of 1956.",
+      "purpose": "State visit at the invitation of President Lee Jae Myung.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Recep_Tayyip_Erdo%C4%9Fan"
         }
       ],
-      "startDate": "2026-10-22",
-      "statusHint": "planned",
-      "type": "other"
+      "startDate": "2026-11-02",
+      "statusHint": null,
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Dublin",
+        "city": "Shusha",
         "coordinates": [
-          -6.260277777,
-          53.349722222
+          46.750376945,
+          39.760213203
         ],
-        "countryCode": "IRL",
-        "region": "Europe"
+        "countryCode": "AZE",
+        "region": "Asia"
       },
-      "endDate": "2026-11-12",
+      "endDate": "2026-11-08",
       "engagements": [],
       "eventName": null,
-      "id": "recep-tayyip-erdogan--2026-11-12--IRL",
+      "id": "recep-tayyip-erdogan--2026-11-08--AZE",
       "officialId": "recep-tayyip-erdogan",
-      "purpose": "Erdogan is plan to attend the 9th European Political Community Summit.",
+      "purpose": "At the invitation of President Aliyev, President Erdogan commemorated Azeri Victory Day in Shusha where they held bilateral meetings.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Recep_Tayyip_Erdo%C4%9Fan"
         }
       ],
-      "startDate": "2026-11-12",
+      "startDate": "2026-11-08",
+      "statusHint": null,
+      "type": "bilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Tripoli",
+        "coordinates": [
+          13.1875,
+          32.8875
+        ],
+        "countryCode": "LBY",
+        "precision": "country",
+        "region": "Africa"
+      },
+      "endDate": "2026-12-09",
+      "engagements": [],
+      "eventName": null,
+      "id": "recep-tayyip-erdogan--2026-12-08--LBY",
+      "officialId": "recep-tayyip-erdogan",
+      "purpose": "Erdogan plans to attend the 4th Africa–Türkiye Partnership Summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Recep_Tayyip_Erdo%C4%9Fan"
+        }
+      ],
+      "startDate": "2026-12-08",
       "statusHint": "planned",
       "type": "summit"
     },
@@ -48070,7 +48155,7 @@
       "eventName": "2026 G20 Miami summit",
       "id": "recep-tayyip-erdogan--2026-12-14--USA",
       "officialId": "recep-tayyip-erdogan",
-      "purpose": "Erdogan is plan to attend the 2026 G20 Miami summit.",
+      "purpose": "Erdogan plans to attend the 2026 G20 Miami summit.",
       "sources": [
         {
           "label": "Wikipedia",

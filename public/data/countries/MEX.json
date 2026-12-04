@@ -149,6 +149,17 @@
           "portfolio": null,
           "startDate": "2000-12-05",
           "title": "Head of Mexico City government"
+        },
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "1999-01-01",
+          "id": "andres-manuel-lopez-obrador-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1996-01-01",
+          "title": "President of the Democratic Revolution Party"
         }
       ],
       "sources": [
@@ -393,10 +404,21 @@
         },
         {
           "categories": [
+            "party_leader"
+          ],
+          "endDate": "1999-03-09",
+          "id": "felipe-calderon-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1996-03-09",
+          "title": "President of the National Action Party"
+        },
+        {
+          "categories": [
             "legislator"
           ],
           "endDate": "1994-10-31",
-          "id": "felipe-calderon-p4",
+          "id": "felipe-calderon-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "1991-11-01",
@@ -617,7 +639,7 @@
           "url": "https://en.wikipedia.org/wiki/Manuel_%C3%81vila_Camacho"
         }
       ],
-      "summary": "Manuel Ávila Camacho was a Mexican politician and military leader who served as the president of Mexico from 1940 to 1946. Having participated in the Mexican Revolution and achieving a high rank, he came to the presidency of Mexico because of his direct connection to General Lázaro Cárdenas and served him as the Chief of his General Staff during the Mexican Revolution and afterwards.",
+      "summary": "Manuel Ávila Camacho was a Mexican general and politician who served as the president of Mexico from 1940 to 1946. A participant in the Mexican Revolution, he rose to high rank, and served as chief of staff to his predecessor Lázaro Cárdenas.",
       "wikidataId": "Q315626"
     },
     {
@@ -1097,7 +1119,7 @@
           "url": "https://en.wikipedia.org/wiki/Alejandro_Gertz_Manero"
         }
       ],
-      "summary": "Alejandro Gertz Manero (born 31 October 1939) is a Mexican lawyer and politician. He served as secretary of public security from 2000 to 2004 during the first part of Vicente Fox's government.",
+      "summary": "Alejandro Gertz Manero (born 31 October 1939) is a Mexican luxury-car collector, lavish real-estate owner, art-collector, lawyer and politician. lawyer and politician.",
       "wikidataId": "Q1500199"
     },
     {
@@ -2349,7 +2371,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Ernestina_Godoy_Ramos"
+          "url": "https://en.wikipedia.org/wiki/Ernestina_Godoy"
         }
       ],
       "summary": "Ernestina Godoy Ramos (born 17 January 1954) is a Mexican lawyer and civil servant who serves as federal attorney general. She previously served as Attorney General of Mexico City from 2018 to 2024.",
@@ -2611,7 +2633,7 @@
           "url": "https://www.wikidata.org/wiki/Q5859707"
         }
       ],
-      "summary": "Engineer, Mexico.",
+      "summary": "",
       "wikidataId": "Q5859707"
     },
     {
@@ -2825,7 +2847,7 @@
           "url": "https://en.wikipedia.org/wiki/Francisco_Labastida"
         }
       ],
-      "summary": "Francisco Labastida Ochoa is a Mexican economist and politician affiliated with the Institutional Revolutionary Party (PRI), who became the first presidential candidate of his party to lose a presidential election, which he did in the 2000 presidential election to Vicente Fox. Labastida was born to Gloria Ochoa de Labastida and Eduardo Labastida Kofahl.",
+      "summary": "Francisco Labastida Ochoa is a Mexican economist and politician affiliated with the Institutional Revolutionary Party (PRI), who became the first presidential candidate of his party to lose a presidential election, which he did in the 2000 presidential election to Vicente Fox. Labastida was born to Gloria Ochoa de Labastida and Eduardo Labastida Kofahl, his family ancestry includes Spanish, Italian and partial German descent.",
       "wikidataId": "Q966913"
     },
     {
@@ -2860,7 +2882,7 @@
           "url": "https://en.wikipedia.org/wiki/Francisco_Luis_Urquizo"
         }
       ],
-      "summary": "Francisco Luis Urquizo Benavides (21 June 1891 in San Pedro de las Colonias, Coahuila – 6 April 1969 in Mexico City) was a Mexican soldier, writer and historian who fought in the Mexican Revolution, rose to the rank of major general, and served as Secretary of National Defense from September 1945 to November 1946. He was also one of the most significant authors in the genre of historical fiction known as the \"novela revolucionaria,\" a term used to describe works set during the Mexican Revolution.",
+      "summary": "Francisco Luis Urquizo Benavides (21 June 1891 – 6 April 1969) was a Mexican soldier, writer and historian who fought in the Mexican Revolution, rose to the rank of major general, and served as Secretary of National Defense from September 1945 to November 1946. He was also one of the most significant authors in the genre of historical fiction known as the \"novela revolucionaria,\" a term used to describe works set during the Mexican Revolution.",
       "wikidataId": "Q5483597"
     },
     {
@@ -4238,21 +4260,10 @@
         },
         {
           "categories": [
-            "diplomat"
-          ],
-          "endDate": "2023-09-13",
-          "id": "juan-ramon-de-la-fuente-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2019-02-18",
-          "title": "Permanent Representative of Mexico to the United Nations"
-        },
-        {
-          "categories": [
             "minister"
           ],
           "endDate": "1999-11-17",
-          "id": "juan-ramon-de-la-fuente-p3",
+          "id": "juan-ramon-de-la-fuente-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "1994-12-01",
@@ -4376,7 +4387,7 @@
         "Lázaro Cárdenas del Río"
       ],
       "countryCode": "MEX",
-      "fullName": "Lázaro Cárdenas",
+      "fullName": "Lázaro Cárdenas segundo",
       "id": "lazaro-cardenas",
       "party": "Institutional Revolutionary Party",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lazaro_cardenas2.jpg?width=160",
@@ -4562,7 +4573,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Luis_Donaldo_Colosio_Murrieta"
+          "url": "https://en.wikipedia.org/wiki/Luis_Donaldo_Colosio"
         }
       ],
       "summary": "Luis Donaldo Colosio Murrieta was a Mexican politician, economist, and Institutional Revolutionary Party (PRI) presidential candidate, who was assassinated at a campaign rally in Tijuana during the presidential campaign of 1994.",
@@ -5263,7 +5274,7 @@
           "url": "https://en.wikipedia.org/wiki/%C3%93scar_Espinosa_Villarreal"
         }
       ],
-      "summary": "Óscar Espinosa Villarreal (born 23 November 1953) is a Mexican former politician who served as the last Regent of Mexico City from 1994 to 1997 and Mexico's Secretary of Tourism from 1997 to 2000. In March 2000, he was accused of embezzling 420 million pesos from the city treasury by approving large financial transfers to an aide.",
+      "summary": "Óscar Espinosa Villarreal (born 23 November 1953) is a Mexican former politician who served as the last Regent of Mexico City from 1994 to 1997 and as Secretary of Tourism from 1997 to 2000. In March 2000, he was accused of embezzling 420 million pesos from the city treasury by approving large financial transfers to an aide.",
       "wikidataId": "Q2549871"
     },
     {
@@ -5560,7 +5571,7 @@
           "url": "https://en.wikipedia.org/wiki/Raquel_Buenrostro_S%C3%A1nchez"
         }
       ],
-      "summary": "Raquel Buenrostro Sánchez (born 23 March 1970) is a Mexican politician serving as secretary of anticorruption and good governance since 2024. From 2022 to 2024, she served as secretary of economy.",
+      "summary": "Raquel Buenrostro Sánchez (born 23 March 1970) is a Mexican politician serving as secretary of anticorruption and good governance since 2024. From 2022 to 2024, she served as secretary of economy, and supported the United States-Mexico-Canada Agreement (USCMA), noting in November 2022 its likely beneficial impact on the Mexican economy.",
       "wikidataId": "Q114515580"
     },
     {
@@ -6449,6 +6460,17 @@
           "portfolio": null,
           "startDate": "2024-10-01",
           "title": "Secretary of Health"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2024-09-30",
+          "id": "david-kershenobich-stalnikowitz-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2012-06-15",
+          "title": "Head of Instituto Nacional de Ciencias Médicas y Nutrición Salvador Zubirán"
         }
       ],
       "sources": [
@@ -6759,7 +6781,7 @@
       "fullName": "Luisa María Alcalde",
       "id": "luisa-maria-alcalde",
       "party": "Morena",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Luisa_Alcalde_(cropped).jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Luisa_Mar%C3%ADa_Alcalde_Luj%C3%A1n_-_2026_-_2.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -6845,9 +6867,13 @@
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/mexico/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Luz_Elena_Gonz%C3%A1lez_(economist)"
         }
       ],
-      "summary": "Mexican economist.",
+      "summary": "Luz Elena González Escobar (born 1 June 1974) is a Mexican economist and civil servant. Born in Mexico City, she has served as Secretary of Energy in President Claudia Sheinbaum's cabinet since October 2024.",
       "wikidataId": "Q126923163"
     },
     {
@@ -7330,7 +7356,7 @@
           "url": "https://en.wikipedia.org/wiki/Andr%C3%A9s_Rozental_Gutman"
         }
       ],
-      "summary": "Ambassador Andrés Rozental (born 1945) OBE (Hon.) OQ (Hon.) is a former Mexico's ambassador to the United Kingdom from 1995 to 1997. He was the Deputy Minister of Foreign Relations from 1988 to 1994, Ambassador to Sweden from 1983 to 1988 and the Permanent Representative of Mexico to the United Nations in Geneva from 1982 to 1983.",
+      "summary": "Ambassador Andrés Rozental (born 1945) OBE (Hon.) OQ (Hon.) served as Mexico's ambassador to the United Kingdom from 1995 to 1997. He was the Deputy Minister of Foreign Relations from 1988 to 1994, Ambassador to Sweden from 1983 to 1988 and the Permanent Representative of Mexico to the United Nations in Geneva from 1982 to 1983.",
       "wikidataId": "Q30223606"
     },
     {
@@ -7497,6 +7523,74 @@
       ],
       "summary": "Patricia Espinosa Cantellano (born October 21, 1958) is a Mexican diplomat who served as the executive secretary of the United Nations Framework Convention on Climate Change from 2016 to 2022. She was Secretary of Foreign Affairs in the cabinet of President Felipe Calderón; and served as Mexican Ambassador to Austria, Germany, Slovenia and Slovakia.",
       "wikidataId": "Q58082"
+    },
+    {
+      "aliases": [],
+      "countryCode": "MEX",
+      "fullName": "Rosario Robles",
+      "id": "rosario-robles",
+      "party": "Institutional Revolutionary Party",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosario-Robles.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "party_leader"
+          ],
+          "endDate": "2003-01-01",
+          "id": "rosario-robles-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2002-01-01",
+          "title": "President of the Democratic Revolution Party"
+        },
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": "2000-12-04",
+          "id": "rosario-robles-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1999-09-29",
+          "title": "Head of Mexico City government"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "rosario-robles-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the Chamber of Deputies of Mexico",
+          "undated": true
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "rosario-robles-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Secretary of Welfare",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q2737753"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Rosario_Robles"
+        }
+      ],
+      "summary": "María del Rosario Robles Berlanga is a Mexican politician who served as the Secretary of Social Development in the cabinet of President Enrique Peña Nieto. She also was substitute Head of Government of the Federal District (Mayor of Mexico City) when Cuauhtémoc Cárdenas resigned from the post to run in the 2000 presidential election.",
+      "wikidataId": "Q2737753"
     },
     {
       "aliases": [
@@ -7945,7 +8039,7 @@
           "url": "https://en.wikipedia.org/wiki/C%C3%A9sar_J%C3%A1uregui_Robles"
         }
       ],
-      "summary": "Sergio César Alejandro Jáuregui Robles (born 6 October 1961) is a Mexican lawyer and politician affiliated with the National Action Party. As of 2014 he served as Senator of the LVIII and LIX Legislatures of the Mexican Congress representing Coahuila and as Deputy of the LV and LVII Legislatures.",
+      "summary": "Sergio César Alejandro Jáuregui Robles (born 6 October 1961) is a Mexican lawyer and politician affiliated with the National Action Party (PAN). He has represented his party in both chambers of Congress, was a member of the Council of the Federal Judiciary and served in the government of the state of Chihuahua from 2016 to 2019.",
       "wikidataId": "Q5796267"
     },
     {
@@ -8692,7 +8786,7 @@
           "url": "https://en.wikipedia.org/wiki/Manuel_Cavazos_Lerma"
         }
       ],
-      "summary": "Manuel Cavazos Lerma (born 12 March 1946) is a Mexican politician and economist from the Institutional Revolutionary Party (PRI) who served as governor of Tamaulipas from 1993–1999.",
+      "summary": "Manuel Cavazos Lerma (born 12 March 1946) is a Mexican politician and economist from the Institutional Revolutionary Party (PRI) who served as governor of Tamaulipas from 1993 to 1999.",
       "wikidataId": "Q6752500"
     },
     {
@@ -8943,63 +9037,6 @@
       ],
       "summary": "Rodolfo Elizondo Torres (born July 18, 1946) is a Mexican politician affiliated with the PAN. Elizondo Torres was born in Durango, and holds a bachelor's degree in administration from the Monterrey Institute of Technology and Higher Education (ITESM).",
       "wikidataId": "Q2339245"
-    },
-    {
-      "aliases": [],
-      "countryCode": "MEX",
-      "fullName": "Rosario Robles",
-      "id": "rosario-robles",
-      "party": "Institutional Revolutionary Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosario-Robles.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "regional_leader"
-          ],
-          "endDate": "2000-12-04",
-          "id": "rosario-robles-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "1999-09-29",
-          "title": "Head of Mexico City government"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "rosario-robles-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Member of the Chamber of Deputies of Mexico",
-          "undated": true
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "rosario-robles-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Secretary of Welfare",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q2737753"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Rosario_Robles"
-        }
-      ],
-      "summary": "María del Rosario Robles Berlanga is a Mexican politician who served as the Secretary of Social Development in the cabinet of President Enrique Peña Nieto. She also was substitute Head of Government of the Federal District (Mayor of Mexico City) when Cuauhtémoc Cárdenas resigned from the post to run in the 2000 presidential election.",
-      "wikidataId": "Q2737753"
     },
     {
       "aliases": [
@@ -10622,34 +10659,6 @@
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Azerbaijan%E2%80%93Mexico_relations"
-        }
-      ],
-      "startDate": "2011-01-01",
-      "statusHint": null,
-      "type": "other"
-    },
-    {
-      "datePrecision": "year",
-      "destination": {
-        "city": "Ulaanbaatar",
-        "coordinates": [
-          106.905515,
-          47.921357
-        ],
-        "countryCode": "MNG",
-        "precision": "country",
-        "region": "Asia"
-      },
-      "endDate": "2011-12-31",
-      "engagements": [],
-      "eventName": null,
-      "id": "carlos-jimenez-macias--2011-01-01--MNG",
-      "officialId": "carlos-jimenez-macias",
-      "purpose": "Visit to Mongolia",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Mexico%E2%80%93Mongolia_relations"
         }
       ],
       "startDate": "2011-01-01",
@@ -13402,17 +13411,17 @@
       "endDate": "2026-11-19",
       "engagements": [],
       "eventName": "APEC China 2026",
-      "id": "claudia-sheinbaum--2026-11-18--CHN",
+      "id": "claudia-sheinbaum--2026-11-16--CHN",
       "officialId": "claudia-sheinbaum",
-      "purpose": "Attending the APEC summit",
+      "purpose": "Attended the APEC summit.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Claudia_Sheinbaum"
         }
       ],
-      "startDate": "2026-11-18",
-      "statusHint": "planned",
+      "startDate": "2026-11-16",
+      "statusHint": null,
       "type": "summit"
     },
     {
@@ -14517,6 +14526,34 @@
       "type": "other"
     },
     {
+      "datePrecision": "year",
+      "destination": {
+        "city": "Santo Domingo",
+        "coordinates": [
+          -69.936111111,
+          18.4625
+        ],
+        "countryCode": "DOM",
+        "precision": "country",
+        "region": "Americas"
+      },
+      "endDate": "2014-12-31",
+      "engagements": [],
+      "eventName": null,
+      "id": "enrique-pena-nieto--2014-01-01--DOM",
+      "officialId": "enrique-pena-nieto",
+      "purpose": "Visit to Dominican Republic",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dominican_Republic%E2%80%93Mexico_relations"
+        }
+      ],
+      "startDate": "2014-01-01",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
       "datePrecision": "day",
       "destination": {
         "city": "Davos",
@@ -14862,11 +14899,11 @@
       "eventName": null,
       "id": "enrique-pena-nieto--2014-06-07--VAT",
       "officialId": "enrique-pena-nieto",
-      "purpose": "State visit to the Holy See.",
+      "purpose": "Pope Francis met Mexico’s President Peña Nieto, discussing religious freedom reforms, migration, poverty, unemployment, combating violence…",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Enrique_Pe%C3%B1a_Nieto"
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_Holy_See_under_Pope_Francis"
         },
         {
           "label": "COLT dataset",
@@ -15680,8 +15717,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -22749,8 +22786,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -23876,8 +23913,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -24212,8 +24249,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -26022,8 +26059,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -26414,8 +26451,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -26718,8 +26755,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -28208,8 +28245,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",

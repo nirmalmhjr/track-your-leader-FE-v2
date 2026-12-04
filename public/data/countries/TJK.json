@@ -261,7 +261,7 @@
           "url": "https://en.wikipedia.org/wiki/Rahmon_Nabiyev"
         }
       ],
-      "summary": "Rahmon Nabiyevich Nabiyev (5 October 1930 – 11 April 1993) was a Tajikistani politician and engineer who served as the second president of Tajikistan from 1991 until his resignation in 1992. Having previously served in this role briefly for 13 days from September to October 1991, Nabiyev was the shortest-serving president in Tajikistani history and was also the first directly elected Tajikistani president.",
+      "summary": "Rahmon Nabiyevich Nabiyev (5 October 1930 – 11 April 1993) was a Tajik politician and engineer who served as the second president of Tajikistan from 1991 until his resignation in 1992. Having previously served in this role for 13 days from September to October 1991, Nabiyev was Tajikistan's shortest serving president and the first to be directly elected.",
       "wikidataId": "Q558515"
     },
     {
@@ -406,7 +406,7 @@
       "fullName": "Hokim Kholiqzoda",
       "id": "hokim-kholiqzoda-tjk",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hokim_Kholiqzoda.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -445,7 +445,7 @@
           "url": "https://en.wikipedia.org/wiki/Hokim_Kholiqzoda"
         }
       ],
-      "summary": "Hokim Hikmatullo Kholiqzoda (Tajik: Ҳоким Холиқзода) is a Tajik politician who has served as the First Deputy Prime Minister of Tajikistan since 16 January 2024. Kholiqzoda was born on 27 July 1973.",
+      "summary": "Hokim Hikmatullo Kholiqzoda is a Tajik politician who has served as the First Deputy Prime Minister of Tajikistan since 16 January 2024. Kholiqzoda was born on 27 July 1973.",
       "wikidataId": "Q97235178"
     },
     {
@@ -5107,8 +5107,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -6949,8 +6949,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -11250,8 +11250,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -11696,8 +11696,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -13528,8 +13528,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -13751,8 +13751,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -14493,8 +14493,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -15222,6 +15222,34 @@
         }
       ],
       "startDate": "2026-09-01",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Moscow",
+        "coordinates": [
+          37.6175,
+          55.750555555
+        ],
+        "countryCode": "RUS",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2026-11-12",
+      "engagements": [],
+      "eventName": "Meeting with President of Tajikistan Emomali Rahmon",
+      "id": "emomali-rahmon--2026-11-12--RUS",
+      "officialId": "emomali-rahmon",
+      "purpose": "Meeting with President of Tajikistan Emomali Rahmon",
+      "sources": [
+        {
+          "label": "Kremlin (CC BY 4.0)",
+          "url": "http://en.kremlin.ru/events/president/news/81245"
+        }
+      ],
+      "startDate": "2026-11-12",
       "statusHint": null,
       "type": "diplomatic_visit"
     },

@@ -477,7 +477,7 @@
       "countryCode": "SMR",
       "fullName": "Alice Mina",
       "id": "alice-mina",
-      "party": null,
+      "party": "Sammarinese Christian Democratic Party",
       "photoUrl": null,
       "positions": [
         {
@@ -2645,7 +2645,7 @@
       "countryCode": "SMR",
       "fullName": "Gerardo Giovagnoli",
       "id": "gerardo-giovagnoli",
-      "party": null,
+      "party": "Party of Socialists and Democrats",
       "photoUrl": null,
       "positions": [
         {
@@ -2671,7 +2671,7 @@
           "url": "https://en.wikipedia.org/wiki/Gerardo_Giovagnoli"
         }
       ],
-      "summary": "Gerardo Giovagnoli is a Sammarinese politician who is currently Captain Regent. He assumed office alongside William Casali on 1 October 2026.",
+      "summary": "Gerardo Giovagnoli (born 31 May 1976) is a Sammarinese politician who is currently Captain Regent. He assumed office alongside William Casali on 1 October 2026.",
       "wikidataId": "Q141538307"
     },
     {
@@ -4376,7 +4376,7 @@
           "categories": [
             "head_of_state"
           ],
-          "endDate": "2026-10-01",
+          "endDate": "2026-04-01",
           "id": "lorenzo-bugli-p1",
           "ministry": null,
           "portfolio": null,
@@ -5722,7 +5722,7 @@
           "categories": [
             "head_of_state"
           ],
-          "endDate": "2026-10-01",
+          "endDate": "2026-04-01",
           "id": "matteo-rossi-p1",
           "ministry": null,
           "portfolio": null,
@@ -7464,9 +7464,13 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q3480817"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Severiano_Tura"
         }
       ],
-      "summary": "",
+      "summary": "Severiano Tura (born 1934) is a Sammarinese politician who served as Captain Regent of San Marino from 1 April to 1 October 1985, alongside Enzo Colombini.",
       "wikidataId": "Q3480817"
     },
     {

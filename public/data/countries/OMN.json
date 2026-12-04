@@ -546,7 +546,7 @@
           "url": "https://en.wikipedia.org/wiki/Badr_bin_Hamad_Al_Busaidi"
         }
       ],
-      "summary": "Sayyid Badr bin Hamad bin Hamood Al Busaidi is a member of the Omani royal family, a diplomat and politician who has been serving as the foreign minister of Oman since 18 August 2020. He has represented Oman in regional and international meetings, which include the United Nations.",
+      "summary": "Sayyid Badr bin Hamad bin Hamood Al Busaidi, also spelled Albusaidi, is an Omani diplomat and a member of the Al Bu Said family who has served as minister of foreign affairs of Oman since 18 August 2020. A career diplomat, he was secretary-general of the foreign ministry from 2007 to 2020.",
       "wikidataId": "Q98456849"
     },
     {
@@ -1149,7 +1149,7 @@
           "url": "https://en.wikipedia.org/wiki/Mohammed_bin_Said_bin_Khalfan_Al_Mamari"
         }
       ],
-      "summary": "Mohammed bin Said bin Khalfan Al Mamari (Arabic: محمد بن سعيد بن خلفان المعمري) is the Omani Minister of Awqaf and Religious Affairs. He was appointed as minister on 16 June 2022.",
+      "summary": "Mohammed bin Said bin Khalfan Al Mamari (Arabic: محمد بن سعيد بن خلفان المعمري) is the Omani minister of awqaf and religious affairs. He was appointed as minister on 16 June 2022.",
       "wikidataId": "Q114587557"
     },
     {
@@ -1187,7 +1187,7 @@
       "fullName": "Qais Bin Abdul Munim Al Zawawi",
       "id": "qais-bin-abdul-munim-al-zawawi",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Qais_Bin_Abdul_Munim_Al_Zawawi.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Qais-bin-Abdulmunim-Al-Zawawi.png?width=160",
       "positions": [
         {
           "categories": [
@@ -1222,7 +1222,7 @@
           "url": "https://en.wikipedia.org/wiki/Qais_Bin_Abdul_Munim_Al_Zawawi"
         }
       ],
-      "summary": "Qais bin Abdul Munim Al Zawawi was an Omani politician and businessman who served as the second Minister Responsible for Foreign Affairs of Oman, and later served as Deputy Prime Minister for Economic and Financial Affairs under Sultan Qaboos bin Said from 1982 until he got into a car crash with Qaboos, resulting in his death.",
+      "summary": "Qais bin Abdul Munim Al Zawawi was an Omani politician and businessman who served as the second Minister Responsible for Foreign Affairs of Oman, and later served as Deputy Prime Minister for Economic and Financial Affairs under Sultan Qaboos bin Said from 1982 until his death in a car accident in 1995.",
       "wikidataId": "Q7265864"
     },
     {
@@ -1725,7 +1725,7 @@
           "url": "https://en.wikipedia.org/wiki/Shihab_bin_Tariq"
         }
       ],
-      "summary": "Sayyid Shihab bin Tariq bin Taimur Al Said is a member of the Omani royal family and the Deputy Prime Minister for Defense Affairs.",
+      "summary": "Sayyid Shihab bin Tariq bin Taimur Al Said is a member of the Omani royal family and the deputy prime minister for defense affairs.",
       "wikidataId": "Q81686943"
     },
     {
@@ -2492,8 +2492,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -3392,7 +3392,7 @@
         }
       ],
       "startDate": "2026-10-20",
-      "statusHint": "planned",
+      "statusHint": null,
       "type": "state_visit"
     },
     {
@@ -3628,8 +3628,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -3686,8 +3686,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -3774,8 +3774,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -3923,8 +3923,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -4009,8 +4009,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -4361,8 +4361,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -5042,8 +5042,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -5132,8 +5132,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -5188,8 +5188,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -5521,8 +5521,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -5701,8 +5701,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",

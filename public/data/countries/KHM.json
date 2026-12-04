@@ -523,7 +523,7 @@
           "url": "https://en.wikipedia.org/wiki/Hun_Sen"
         }
       ],
-      "summary": "Hun Sen (born 5 August 1952) is a Cambodian politician and former military officer who currently serves as the president of the Senate and acting head of state. He previously served as the prime minister of Cambodia (1985–1993), the second prime minister (1993–1998) and the prime minister again (1998–2023).",
+      "summary": "Hun Sen (born 5 August 1952) is a Cambodian politician and former military officer who currently serves as the president of the Senate. He previously served as the prime minister of Cambodia (1985–1993), the second prime minister (1993–1998) and the prime minister again (1998–2023).",
       "wikidataId": "Q57788"
     },
     {
@@ -589,7 +589,7 @@
           "url": "https://en.wikipedia.org/wiki/Ieu_Koeus"
         }
       ],
-      "summary": "Ieu Koeus was a Cambodian politician. He served as President of the National Assembly of Cambodia from 1946 to 1949, and as Prime Minister of Cambodia for nine days in September 1949.",
+      "summary": "Ieu Koeus (1905 – 14 January 1950) was a Cambodian politician. He served as President of the National Assembly of Cambodia from 1946 to 1949, and as Prime Minister of Cambodia for nine days in September 1949.",
       "wikidataId": "Q4073728"
     },
     {
@@ -765,7 +765,7 @@
           "url": "https://en.wikipedia.org/wiki/Lon_Nol"
         }
       ],
-      "summary": "Lon Nol was a Cambodian-Chinese military officer, politician who served as Prime Minister of Cambodia twice, as well as serving repeatedly as defence minister and provincial governor. As a right-wing nationalist, he led the military coup of 1970 against Prince Norodom Sihanouk, abolished the monarchy, and established the short-lived Khmer Republic.",
+      "summary": "Lon Nol was a Cambodian military officer, politician who served as Prime Minister of Cambodia twice, as well as serving repeatedly as defence minister and provincial governor. As a right-wing nationalist, he led the military coup of 1970 against Prince Norodom Sihanouk, abolished the monarchy, and established the short-lived Khmer Republic.",
       "wikidataId": "Q313400"
     },
     {
@@ -876,7 +876,7 @@
           "url": "https://en.wikipedia.org/wiki/Nhiek_Tioulong"
         }
       ],
-      "summary": "Nhiek Tioulong was a Cambodian army officer, politician, and actor who served as Acting Prime Minister of Cambodia from 13 February 1962 to 6 August 1962. He was a prominent politician during the tenure of Prince Norodom Sihanouk.",
+      "summary": "Nhiek Tioulong, (23 August 1908 – 9 June 1996), was a Cambodian army officer, politician, and actor who served as Acting Prime Minister of Cambodia from 13 February 1962 to 6 August 1962. He was a prominent politician during the tenure of Prince Norodom Sihanouk.",
       "wikidataId": "Q3339377"
     },
     {
@@ -1238,7 +1238,8 @@
     {
       "aliases": [
         "Brother Number One",
-        "Saloth Sar"
+        "Saloth Sar",
+        "Saloth Sâr"
       ],
       "countryCode": "KHM",
       "fullName": "Pol Pot",
@@ -1279,7 +1280,7 @@
           "url": "https://en.wikipedia.org/wiki/Pol_Pot"
         }
       ],
-      "summary": "Pol Pot was a Cambodian politician, revolutionary, and dictator who ruled Democratic Kampuchea from 1975 until his overthrow in 1979 during the Cambodian–Vietnamese War. Ideologically a Maoist and Khmer ethnonationalist, Pot led Cambodia's Communist movement, known as the Khmer Rouge, which seized power in 1975 and established a one-party state under the Communist Party of Kampuchea.",
+      "summary": "Pol Pot was a Cambodian politician, revolutionary, and dictator who ruled Democratic Kampuchea from 1975 until his overthrow in 1979 during the Cambodian–Vietnamese War. Ideologically a Maoist and Khmer ethnonationalist, Pot led Cambodia's Communist movement, known as the Khmer Rouge, which seized power in 1975 and established a totalitarian one-party state under the Communist Party of Kampuchea.",
       "wikidataId": "Q39464"
     },
     {
@@ -1436,7 +1437,7 @@
           "url": "https://en.wikipedia.org/wiki/Sisowath_Monireth"
         }
       ],
-      "summary": "Sisowath Monireth was a Cambodian politician who served as the Prime Minister of Cambodia, during the French protectorate period, from 17 October 1945 to 15 December 1946. One of the most prominent members of the Sisowath line of the royal family at the time, he had earlier been passed over for the throne by the French authorities in favor of his nephew Norodom Sihanouk, whom they considered to be more pliable.",
+      "summary": "Sisowath Monireth, (25 November 1909–September 1975) was a Cambodian politician who served as the Prime Minister of Cambodia, during the French protectorate period, from 17 October 1945 to 15 December 1946. One of the most prominent members of the Sisowath line of the royal family at the time, he had earlier been passed over for the throne by the French authorities in favor of his nephew Norodom Sihanouk, whom they considered to be more pliable.",
       "wikidataId": "Q388041"
     },
     {
@@ -1537,7 +1538,7 @@
           "url": "https://en.wikipedia.org/wiki/Sisowath_Youtevong"
         }
       ],
-      "summary": "Sisowath Youtevong was a Cambodian prince, politician and mathematician, credited as the \"Father of Cambodian Democracy\", and a member of the Democratic Party. He served as the fourth Prime Minister of Cambodia from December 1946 to July 1947.",
+      "summary": "Sisowath Youtevong (1913 – 17 July 1947) was a Cambodian prince, politician and mathematician, credited as the \"Father of Cambodian Democracy\", and a member of the Democratic Party. He served as the fourth Prime Minister of Cambodia from December 1946 to July 1947.",
       "wikidataId": "Q15997554"
     },
     {
@@ -1647,7 +1648,7 @@
           "url": "https://en.wikipedia.org/wiki/Ung_Huot"
         }
       ],
-      "summary": "Ung Huot is a Cambodian former politician who served as Prime Minister of Cambodia from 1997 to 1998, alongside Hun Sen. A member of the FUNCINPEC Party, he served as Minister of Education, and Minister of Foreign Affairs prior to his appointment as First Prime Minister.",
+      "summary": "Ung Huot (Khmer: អ៊ឹង ហួត) is a Cambodian politician who served as Prime Minister of Cambodia from 1997 to 1998, alongside Hun Sen. A member of the FUNCINPEC Party, he served as Minister of Education, and Minister of Foreign Affairs prior to his appointment as First Prime Minister.",
       "wikidataId": "Q7884430"
     },
     {
@@ -4852,6 +4853,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Lapu-Lapu City",
+        "coordinates": [
+          123.9488,
+          10.3127
+        ],
+        "countryCode": "PHL",
+        "region": "Asia"
+      },
+      "endDate": "2026-05-08",
+      "engagements": [],
+      "eventName": "2026 ASEAN Summits",
+      "id": "hang-chuon-naron--2026-05-06--PHL",
+      "officialId": "hang-chuon-naron",
+      "purpose": "Attended the 2026 ASEAN Summits",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_ASEAN_Summits"
+        }
+      ],
+      "startDate": "2026-05-06",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "New York City",
         "coordinates": [
           -74.006111111,
@@ -5869,28 +5897,27 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Manila",
+        "city": "Lapu-Lapu City",
         "coordinates": [
-          120.977222222,
-          14.595833333
+          123.9488,
+          10.3127
         ],
         "countryCode": "PHL",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2026-05-08",
       "engagements": [],
-      "eventName": null,
-      "id": "hun-manet--2026-05-07--PHL",
+      "eventName": "2026 ASEAN Summits",
+      "id": "hun-manet--2026-05-06--PHL",
       "officialId": "hun-manet",
-      "purpose": "Attended the 48th ASEAN Summit and related meetings in Lapu-Lapu City",
+      "purpose": "Attended the 2026 ASEAN Summits",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_the_Philippines"
+          "url": "https://en.wikipedia.org/wiki/2026_ASEAN_Summits"
         }
       ],
-      "startDate": "2026-05-07",
+      "startDate": "2026-05-06",
       "statusHint": null,
       "type": "summit"
     },
@@ -15256,7 +15283,7 @@
       "eventName": null,
       "id": "norodom-sihamoni--2023-05-29--IND",
       "officialId": "norodom-sihamoni",
-      "purpose": "State Visit",
+      "purpose": "State visit; to commemorate 70th anniversary of Indo-Cambodian diplomatic relations",
       "sources": [
         {
           "label": "Ministry of External Affairs, India",
@@ -15264,7 +15291,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_India"
+          "url": "https://en.wikipedia.org/wiki/List_of_official_overseas_trips_made_by_Norodom_Sihamoni"
         }
       ],
       "startDate": "2023-05-29",

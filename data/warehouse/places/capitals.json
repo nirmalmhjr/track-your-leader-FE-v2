@@ -20,8 +20,8 @@
   "AGO": {
     "city": "Luanda",
     "coordinates": [
-      13.234444444,
-      -8.838333333
+      13.23,
+      -8.815
     ],
     "countryCode": "AGO",
     "region": "Africa"
@@ -641,8 +641,8 @@
   "FJI": {
     "city": "Suva",
     "coordinates": [
-      178.433333333,
-      -18.133333333
+      178.44,
+      -18.126666666
     ],
     "countryCode": "FJI",
     "region": "Oceania"
@@ -1694,8 +1694,8 @@
   "SAU": {
     "city": "Riyadh",
     "coordinates": [
-      46.71,
-      24.65
+      46.715,
+      24.638333333
     ],
     "countryCode": "SAU",
     "region": "Asia"

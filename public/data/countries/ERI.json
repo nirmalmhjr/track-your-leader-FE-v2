@@ -6,7 +6,7 @@
       "fullName": "Isaias Afwerki",
       "id": "isaias-afwerki",
       "party": "People's Front for Democracy and Justice",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ambassador_Nura_Abba_Rimi_%26_President_Isaias_Afwerki_of_Eritrea_(cropped).jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaias_Afewerki_(2026-10-30).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -31,7 +31,7 @@
           "url": "https://en.wikipedia.org/wiki/Isaias_Afwerki"
         }
       ],
-      "summary": "Isaias Afwerki is an Eritrean politician who has served as the president of Eritrea since its independence in 1993 and the chairman of the People's Front for Democracy and Justice (PFDJ) since 1994. Isaias joined the pro-independence Eritrean Liberation Front in 1967 and quickly rose through the ranks to become its leader in 1970, before defecting to form the Eritrean People's Liberation Front (EPLF).",
+      "summary": "Isaias Afwerki is an Eritrean politician who has served as the president and dictator of Eritrea since its independence in 1993 and the chairman of the People's Front for Democracy and Justice (PFDJ) since 1994. Isaias joined the pro-independence Eritrean Liberation Front in 1967 and quickly rose through the ranks to become its leader in 1970, before defecting to form the Eritrean People's Liberation Front (EPLF).",
       "wikidataId": "Q57348"
     },
     {
@@ -2254,8 +2254,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -4541,8 +4541,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -4631,8 +4631,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -4836,8 +4836,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -5071,8 +5071,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -5281,8 +5281,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -5504,8 +5504,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -5713,8 +5713,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -5735,6 +5735,34 @@
       "startDate": "2025-12-09",
       "statusHint": null,
       "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Moscow",
+        "coordinates": [
+          37.6175,
+          55.750555555
+        ],
+        "countryCode": "RUS",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2026-10-30",
+      "engagements": [],
+      "eventName": "Meeting with President of Eritrea Isaias Afwerki",
+      "id": "isaias-afwerki--2026-10-30--RUS",
+      "officialId": "isaias-afwerki",
+      "purpose": "Meeting with President of Eritrea Isaias Afwerki",
+      "sources": [
+        {
+          "label": "Kremlin (CC BY 4.0)",
+          "url": "http://en.kremlin.ru/events/president/news/81131"
+        }
+      ],
+      "startDate": "2026-10-30",
+      "statusHint": null,
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",

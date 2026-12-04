@@ -106,6 +106,7 @@
           "categories": [
             "head_of_state"
           ],
+          "countryCode": "SSD",
           "endDate": null,
           "id": "abel-alier-p1",
           "ministry": null,
@@ -137,52 +138,8 @@
           "url": "https://en.wikipedia.org/wiki/Abel_Alier"
         }
       ],
-      "summary": "Abel Alier Kwai (born June 23, 1933) is a South Sudanese politician and judge who served as First Vice President of Sudan between 1971 and 1982 and as President of the High Executive Council of the Southern Sudan Autonomous Region between 1972 and 1978. Abel Alier was a politician who managed to complete his college education among many Southern Sudanese.",
+      "summary": "Abel Alier Kwai (born 23 June 1933) is a South Sudanese politician and former judge who served as First Vice President of Sudan between 1971 and 1982 and as President of the High Executive Council of the Southern Sudan Autonomous Region between 1972 and 1978. Abel Alier was a politician who managed to complete his college education among many Southern Sudanese.",
       "wikidataId": "Q3823906"
-    },
-    {
-      "aliases": [],
-      "countryCode": "SDN",
-      "fullName": "Ahmed Awad Ibn Auf",
-      "id": "ahmed-awad-ibn-auf",
-      "party": "independent politician",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sudanese_coup_2019.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "head_of_state"
-          ],
-          "endDate": "2019-04-12",
-          "id": "ahmed-awad-ibn-auf-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2019-04-11",
-          "title": "Chairman of the Transitional Military Council"
-        },
-        {
-          "categories": [
-            "deputy_leader"
-          ],
-          "endDate": "2019-04-11",
-          "id": "ahmed-awad-ibn-auf-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2019-02-23",
-          "title": "Vice President of Sudan"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q22949078"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Ahmed_Awad_Ibn_Auf"
-        }
-      ],
-      "summary": "Ahmed Awad Ibn Auf is a Sudanese military officer and politician who served as the head of state for one day from 11 April 2019 to 12 April 2019 after taking part in the 2019 Sudanese coup d'état. Auf previously served as the minister of defense in Sudan from 23 August 2015 to 14 April 2019, and the First Vice President of Sudan from February to April 2019.",
-      "wikidataId": "Q22949078"
     },
     {
       "aliases": [],
@@ -241,52 +198,6 @@
       ],
       "summary": "",
       "wikidataId": null
-    },
-    {
-      "aliases": [],
-      "countryCode": "SDN",
-      "fullName": "Joseph Lagu",
-      "id": "joseph-lagu",
-      "party": "Sudan People's Liberation Movement",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph_Lagu_(cropped).jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "head_of_state"
-          ],
-          "endDate": null,
-          "id": "joseph-lagu-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "President of South Sudan",
-          "undated": true
-        },
-        {
-          "categories": [
-            "deputy_leader"
-          ],
-          "endDate": null,
-          "id": "joseph-lagu-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Vice President of Sudan",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q1559200"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Joseph_Lagu"
-        }
-      ],
-      "summary": "Joseph Lagu (born 26 November 1929) is a South Sudanese military figure and politician. He belongs to the Madi ethnic group of Eastern Equatoria, South Sudan.",
-      "wikidataId": "Q1559200"
     },
     {
       "aliases": [
@@ -736,6 +647,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "SSD",
           "endDate": "2011-01-01",
           "id": "ali-osman-taha-p2",
           "ministry": "Ministry of Health of South Sudan",
@@ -925,6 +837,52 @@
       ],
       "summary": "Hassabu Mohamed Abdalrahman (also known as Hassabu Mohamed Abdul-Rahman) served as the Second Vice President of Sudan from 7 December 2013 to 10 September 2018. In the wake of the Sudanese revolution in 2019 Abdalrahman was imprisoned, together with his successor, Osman Kebir.",
       "wikidataId": "Q16127041"
+    },
+    {
+      "aliases": [],
+      "countryCode": "SDN",
+      "fullName": "Joseph Lagu",
+      "id": "joseph-lagu",
+      "party": "Sudan People's Liberation Movement",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph_Lagu_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "1985-01-01",
+          "id": "joseph-lagu-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1982-01-01",
+          "title": "Vice President of Sudan"
+        },
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "countryCode": "SSD",
+          "endDate": null,
+          "id": "joseph-lagu-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "President of South Sudan",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1559200"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Joseph_Lagu"
+        }
+      ],
+      "summary": "Joseph Lagu (21 November 1931 – 27 October 2026) (born in 1924 according to his daughter ) was a South Sudanese military officer and politician. He belonged to the Madi ethnic group of Eastern Equatoria, in present-day South Sudan.",
+      "wikidataId": "Q1559200"
     },
     {
       "aliases": [],
@@ -2641,6 +2599,61 @@
     {
       "aliases": [],
       "countryCode": "SDN",
+      "fullName": "Ahmed Awad Ibn Auf",
+      "id": "ahmed-awad-ibn-auf",
+      "party": "independent politician",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sudanese_coup_2019.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2019-04-14",
+          "id": "ahmed-awad-ibn-auf-p1",
+          "ministry": "Ministry of Defence of Sudan",
+          "portfolio": "defence",
+          "startDate": "2015-08-23",
+          "title": "Minister of Defence of Sudan"
+        },
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "endDate": "2019-04-12",
+          "id": "ahmed-awad-ibn-auf-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2019-04-11",
+          "title": "Chairman of the Transitional Military Council"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2019-04-11",
+          "id": "ahmed-awad-ibn-auf-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2019-02-23",
+          "title": "Vice President of Sudan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q22949078"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ahmed_Awad_Ibn_Auf"
+        }
+      ],
+      "summary": "Ahmed Awad Ibn Auf is a Sudanese military officer and politician who served as the head of state for one day from 11 April 2019 to 12 April 2019 after taking part in the 2019 Sudanese coup d'état. Auf previously served as the minister of defense in Sudan from 23 August 2015 to 14 April 2019, and the First Vice President of Sudan from February to April 2019.",
+      "wikidataId": "Q22949078"
+    },
+    {
+      "aliases": [],
+      "countryCode": "SDN",
       "fullName": "Ahmed Bilal Osman",
       "id": "ahmed-bilal-osman",
       "party": null,
@@ -3474,7 +3487,7 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
+          "endDate": "2025-04-30",
           "id": "ali-al-sadiq-ali-p2",
           "ministry": "Ministry of Foreign Affairs of Sudan",
           "portfolio": "foreign_affairs",
@@ -4618,19 +4631,9 @@
           "categories": [
             "minister"
           ],
-          "endDate": null,
-          "id": "deng-alor-kuol-p1",
-          "ministry": "Ministry of East African Affairs",
-          "portfolio": null,
-          "startDate": "2020-07-17",
-          "title": "Minister of East African Affairs"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
+          "countryCode": "SSD",
           "endDate": "2018-04-24",
-          "id": "deng-alor-kuol-p2",
+          "id": "deng-alor-kuol-p1",
           "ministry": "Ministry of Foreign Affairs and International Cooperation",
           "portfolio": "foreign_affairs",
           "startDate": "2016-01-01",
@@ -4640,8 +4643,9 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "SSD",
           "endDate": "2016-01-01",
-          "id": "deng-alor-kuol-p3",
+          "id": "deng-alor-kuol-p2",
           "ministry": "Ministry of Commerce, Industry and Investment",
           "portfolio": "trade",
           "startDate": "2016-01-01",
@@ -4652,7 +4656,7 @@
             "minister"
           ],
           "endDate": "2010-06-16",
-          "id": "deng-alor-kuol-p4",
+          "id": "deng-alor-kuol-p3",
           "ministry": "Ministry of Foreign Affairs of Sudan",
           "portfolio": "foreign_affairs",
           "startDate": "2007-12-26",
@@ -4663,7 +4667,7 @@
             "minister"
           ],
           "endDate": "2007-12-26",
-          "id": "deng-alor-kuol-p5",
+          "id": "deng-alor-kuol-p4",
           "ministry": "Ministry of Cabinet Affairs",
           "portfolio": null,
           "startDate": "2005-09-21",
@@ -4673,8 +4677,9 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "SSD",
           "endDate": null,
-          "id": "deng-alor-kuol-p6",
+          "id": "deng-alor-kuol-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": null,
@@ -4685,13 +4690,26 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "SSD",
           "endDate": null,
-          "id": "deng-alor-kuol-p7",
+          "id": "deng-alor-kuol-p6",
           "ministry": "Ministry of Cabinet Affairs",
           "portfolio": null,
           "startDate": null,
           "title": "Minister of Cabinet Affairs",
           "undated": true
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "countryCode": "SSD",
+          "endDate": null,
+          "id": "deng-alor-kuol-p7",
+          "ministry": "Ministry of East African Affairs",
+          "portfolio": null,
+          "startDate": "2020-07-17",
+          "title": "Minister of East African Affairs"
         }
       ],
       "sources": [
@@ -4704,7 +4722,7 @@
           "url": "https://en.wikipedia.org/wiki/Deng_Alor_Kuol"
         }
       ],
-      "summary": "Deng Alor Kuol (Arabic: دينق ألور) is a South Sudanese politician. He has served as the minister of East African Community Affairs in President Salva Kiir Mayardit's government.",
+      "summary": "Deng Alor Kuol (Arabic: دينق ألور) is a South Sudanese politician. He has served as the minister of East African Community Affairs in President Salva Kiir's government.",
       "wikidataId": "Q5256910"
     },
     {
@@ -8019,6 +8037,7 @@
           "categories": [
             "junior_minister"
           ],
+          "countryCode": "SSD",
           "endDate": null,
           "id": "lily-albino-akol-akol-p3",
           "ministry": null,
@@ -8031,6 +8050,7 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "SSD",
           "endDate": null,
           "id": "lily-albino-akol-akol-p4",
           "ministry": null,
@@ -9306,20 +9326,24 @@
           ],
           "endDate": null,
           "id": "mohi-el-din-salem-p1",
-          "ministry": null,
+          "ministry": "Ministry of Foreign Affairs of Sudan",
           "portfolio": "foreign_affairs",
-          "startDate": "2026-09-28",
-          "title": "Minister for Foreign Affairs"
+          "startDate": "2025-09-12",
+          "title": "Minister of Foreign Affairs of Sudan"
         }
       ],
       "sources": [
         {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140423090"
+        },
+        {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/General_debate_of_the_eighty-first_session_of_the_United_Nations_General_Assembly"
+          "url": "https://en.wikipedia.org/wiki/Mohi_El-Din_Salem"
         }
       ],
-      "summary": "",
-      "wikidataId": null
+      "summary": "Mohi El-Din Salem Ahmed Ibrahim, also transliterated as Mohieldin Salim Ahmed Ibrahim and Muhi al-Din Salem Ahmed Ibrahim, is a Sudanese diplomat and politician.",
+      "wikidataId": "Q140423090"
     },
     {
       "aliases": [],
@@ -10029,6 +10053,39 @@
     {
       "aliases": [],
       "countryCode": "SDN",
+      "fullName": "Omar Mohammed Ahmed Siddiq",
+      "id": "omar-mohammed-ahmed-siddiq",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2025-09-10",
+          "id": "omar-mohammed-ahmed-siddiq-p1",
+          "ministry": "Ministry of Foreign Affairs of Sudan",
+          "portfolio": "foreign_affairs",
+          "startDate": "2025-04-30",
+          "title": "Minister of Foreign Affairs of Sudan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q136309994"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Omar_Mohammed_Ahmed_Siddiq"
+        }
+      ],
+      "summary": "Omar Mohammed Ahmed Siddiq is a Sudanese politician who served as the Minister of Foreign Affairs between 30 April 2025 and 10 September 2025. He was previously ambassador to Switzerland, Germany and Britain.",
+      "wikidataId": "Q136309994"
+    },
+    {
+      "aliases": [],
+      "countryCode": "SDN",
       "fullName": "Omar Munis",
       "id": "omar-munis",
       "party": null,
@@ -10398,6 +10455,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "SSD",
           "endDate": "2013-01-01",
           "id": "riek-gai-kok-p1",
           "ministry": "Ministry of Health of South Sudan",
@@ -11874,9 +11932,11 @@
       "wikidataId": "Q319216"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Ibrahim Jaber Ibrahim"
+      ],
       "countryCode": "SDN",
-      "fullName": "Ibrahim Jaber Ibrahim",
+      "fullName": "Ibrahim Jaber",
       "id": "ibrahim-jaber-ibrahim",
       "party": null,
       "photoUrl": null,
@@ -11897,10 +11957,14 @@
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/sudan/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ibrahim_Jaber"
         }
       ],
-      "summary": "",
-      "wikidataId": null
+      "summary": "Ibrahim Jaber Karim (Arabic: إبراهيم جابر كريم) is the Assistant Commander-in-Chief of the Sudanese Armed Forces with the rank of Admiral since May 2023. He is also the Chairman of the Board of Directors of \"Sudatel Group for Communications\", and a member of the \"Sudanese Sovereignty Council\" since 21 August 2019.",
+      "wikidataId": "Q125919014"
     },
     {
       "aliases": [
@@ -11986,6 +12050,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "SSD",
           "endDate": "2005-01-01",
           "id": "john-garang-p3",
           "ministry": "Ministry of Health of South Sudan",
@@ -12094,12 +12159,18 @@
       "wikidataId": null
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Shams al-Din Kabbashi Ibrahim",
+        "Shams al-Din Kabbashi Ibrahim Shinto",
+        "Shams al-Dīn Kabāshī",
+        "Shamseddin Khabbashi",
+        "شمس الدين كباشي"
+      ],
       "countryCode": "SDN",
-      "fullName": "Shams al-Din Kabbashi Ibrahim",
+      "fullName": "Shams al-Din Khabbashi",
       "id": "shams-al-din-kabbashi-ibrahim",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Shams_Al-din_Kabbashi.png?width=160",
       "positions": [
         {
           "categories": [
@@ -12117,10 +12188,14 @@
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/sudan/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Shams_al-Din_Kabbashi"
         }
       ],
-      "summary": "",
-      "wikidataId": null
+      "summary": "Lieutenant General Shams al-Din Kabbashi, is a Sudanese military officer and academic. He holds the distinction of being the fifth military member of the Sudanese Sovereign Council, a significant political body formed following the ousting of President Omar al-Bashir in 2019.",
+      "wikidataId": "Q79467997"
     },
     {
       "aliases": [],
@@ -12531,6 +12606,7 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "SSD",
           "endDate": null,
           "id": "musa-mohamed-ahmed-p1",
           "ministry": null,
@@ -12715,8 +12791,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -12833,8 +12909,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -13704,8 +13780,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -14099,8 +14175,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -14540,8 +14616,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -14856,8 +14932,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -15652,8 +15728,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -19103,8 +19179,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -19639,8 +19715,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -20132,8 +20208,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -20491,8 +20567,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -20703,8 +20779,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -20976,8 +21052,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -21182,8 +21258,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -21687,8 +21763,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -22183,8 +22259,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -22659,8 +22735,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -22748,8 +22824,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -23069,8 +23145,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -23542,8 +23618,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -23749,8 +23825,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -23779,8 +23855,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -24354,8 +24430,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -24594,8 +24670,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -24655,8 +24731,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -24953,8 +25029,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -25166,8 +25242,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -25257,8 +25333,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -25675,8 +25751,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -26117,8 +26193,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -26355,8 +26431,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -26508,8 +26584,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -26660,8 +26736,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -26691,8 +26767,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -26749,8 +26825,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -27248,8 +27324,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -27682,8 +27758,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -27913,8 +27989,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -27973,8 +28049,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -28091,8 +28167,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -28268,8 +28344,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -28299,8 +28375,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -28417,8 +28493,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -28706,8 +28782,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -28916,8 +28992,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -29182,8 +29258,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",

@@ -903,7 +903,7 @@
       "fullName": "Nestor Ntahontuye",
       "id": "nestor-ntahontuye",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/COP31_-_Nestor_Ntahontuye_02_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -1073,7 +1073,7 @@
           "url": "https://en.wikipedia.org/wiki/Pi%C3%A9_Masumbuko"
         }
       ],
-      "summary": "Pié Masumbuko (29 September 1931 – 26 July 2026) was a Burundian politician and physician who was a member of the Union for National Progress and the acting Prime Minister of Burundi from 15 January to 26 January 1965. Masumbuko represented the nation of Burundi in signing the Partial Test Ban Treaty on 4 October 1963.",
+      "summary": "Pié Masumbuko (29 September 1931 – 26 July 2026) was a Burundian politician and physician who was a member of the Union for National Progress and the acting Prime Minister of Burundi from 15 to 26 January 1965. Masumbuko represented the nation of Burundi in signing the Partial Test Ban Treaty on 4 October 1963.",
       "wikidataId": "Q720180"
     },
     {
@@ -3446,21 +3446,22 @@
           ],
           "endDate": null,
           "id": "lydia-nsekera-p1",
-          "ministry": "Ministry of Sport",
-          "portfolio": "youth",
-          "startDate": "2025-08-01",
-          "title": "Minister of Sport"
+          "ministry": "Ministry of Youth, Sports and Culture",
+          "portfolio": "culture",
+          "startDate": null,
+          "title": "Minister of Youth, Sports and Culture"
         },
         {
           "categories": [
             "minister"
           ],
+          "countryCode": "LUX",
           "endDate": null,
           "id": "lydia-nsekera-p2",
-          "ministry": "Ministry of Youth, Sports and Culture",
-          "portfolio": "culture",
-          "startDate": null,
-          "title": "Minister of Youth, Sports and Culture"
+          "ministry": "Ministry of Sport",
+          "portfolio": "youth",
+          "startDate": "2025-08-01",
+          "title": "Minister of Sport"
         }
       ],
       "sources": [
@@ -6707,8 +6708,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -7065,8 +7066,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -7465,8 +7466,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -8575,6 +8576,34 @@
       "startDate": "2026-09-23",
       "statusHint": null,
       "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Moscow",
+        "coordinates": [
+          37.6175,
+          55.750555555
+        ],
+        "countryCode": "RUS",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2026-10-29",
+      "engagements": [],
+      "eventName": null,
+      "id": "evariste-ndayishimiye--2026-10-29--RUS",
+      "officialId": "evariste-ndayishimiye",
+      "purpose": "Conversation with President of Burundi Evariste Ndayishimiye",
+      "sources": [
+        {
+          "label": "Kremlin (CC BY 4.0)",
+          "url": "http://en.kremlin.ru/events/president/news/81117"
+        }
+      ],
+      "startDate": "2026-10-29",
+      "statusHint": null,
+      "type": "other"
     },
     {
       "datePrecision": "day",
@@ -14579,8 +14608,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",

@@ -426,7 +426,7 @@
       "fullName": "Frederick Pitcher",
       "id": "frederick-pitcher",
       "party": "Nauru First",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederick_William_Pitcher_2023_(cropped).jpg?width=160",
+      "photoUrl": null,
       "positions": [
         {
           "categories": [
@@ -482,7 +482,7 @@
       "fullName": "Hammer DeRoburt",
       "id": "hammer-deroburt",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hammer_DeRoburt.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/NRU-Gadabu-DeRoburt-1968-1_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -1276,7 +1276,7 @@
       "fullName": "Lionel Aingimea",
       "id": "lionel-aingimea",
       "party": "independent politician",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lionel_Aingimea.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Au%C3%9Fenminister_Schallenberg_empf%C3%A4ngt_den_Au%C3%9Fenminister_von_Nauru_in_Wien%2C_10.12.2024_04_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -2186,7 +2186,7 @@
           "url": "https://en.wikipedia.org/wiki/Isabella_Dageago"
         }
       ],
-      "summary": "Isabella Helen Dageago is a Nauruan nurse and politician who formally served as the Minister of Health and Home Affairs in the Parliament of Nauru.",
+      "summary": "Isabella Helen Dageago is a Nauruan nurse and politician who has served in the Parliament of Nauru for Yaren since 2022. She served as the Minister of Health from 2019 to 2022, during which she oversaw Nauru's response to the COVID-19 pandemic.",
       "wikidataId": "Q108884363"
     },
     {
@@ -2483,7 +2483,7 @@
       "fullName": "Marcus Stephen",
       "id": "marcus-stephen",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/President_Marcus_Stephen_of_Nauru.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Marcus_Stephen_with_Obamas_(cropped-2).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -2952,7 +2952,7 @@
       "fullName": "Russ J Kun",
       "id": "russ-j-kun",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Russ_Kun_2023.jpg?width=160",
+      "photoUrl": null,
       "positions": [
         {
           "categories": [
@@ -3425,16 +3425,19 @@
           35.897777777
         ],
         "countryCode": "MLT",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2015-11-29",
       "engagements": [],
-      "eventName": "Commonwealth Heads of Government Meeting (CHOGM)",
+      "eventName": "2015 Commonwealth Heads of Government Meeting",
       "id": "baron-waqa--2015-11-27--MLT",
       "officialId": "baron-waqa",
-      "purpose": "Attended Commonwealth Heads of Government Meeting (CHOGM)",
+      "purpose": "Attended the 2015 Commonwealth Heads of Government Meeting",
       "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2015_Commonwealth_Heads_of_Government_Meeting"
+        },
         {
           "label": "COLT dataset",
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
@@ -3659,8 +3662,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -4410,8 +4413,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -4652,8 +4655,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -4859,8 +4862,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -5006,8 +5009,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -5931,8 +5934,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -5986,8 +5989,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -6011,6 +6014,33 @@
       "startDate": "2022-06-07",
       "statusHint": null,
       "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Apia",
+        "coordinates": [
+          -171.833333333,
+          -13.833333333
+        ],
+        "countryCode": "WSM",
+        "region": "Oceania"
+      },
+      "endDate": "2024-10-26",
+      "engagements": [],
+      "eventName": "2024 Commonwealth Heads of Government Meeting",
+      "id": "lionel-aingimea--2024-10-25--WSM",
+      "officialId": "lionel-aingimea",
+      "purpose": "Attended the 2024 Commonwealth Heads of Government Meeting",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024_Commonwealth_Heads_of_Government_Meeting"
+        }
+      ],
+      "startDate": "2024-10-25",
+      "statusHint": null,
+      "type": "summit"
     },
     {
       "datePrecision": "day",
@@ -7272,8 +7302,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -7302,8 +7332,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",
@@ -7420,8 +7450,8 @@
       "destination": {
         "city": "Suva",
         "coordinates": [
-          178.433333333,
-          -18.133333333
+          178.44,
+          -18.126666666
         ],
         "countryCode": "FJI",
         "precision": "country",

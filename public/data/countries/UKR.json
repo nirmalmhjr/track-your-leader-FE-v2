@@ -20,7 +20,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "1954-01-15",
-          "title": "Head of state"
+          "title": "Chairman of the Presidium of the Supreme Soviet of the Ukrainian SSR"
         },
         {
           "categories": [
@@ -66,7 +66,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "1972-07-28",
-          "title": "Head of state"
+          "title": "Chairman of the Presidium of the Supreme Soviet of the Ukrainian SSR"
         }
       ],
       "sources": [
@@ -169,7 +169,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "1939-07-28",
-          "title": "Head of state"
+          "title": "Chairman of the Presidium of the Supreme Soviet of the Ukrainian SSR"
         }
       ],
       "sources": [
@@ -182,7 +182,7 @@
           "url": "https://en.wikipedia.org/wiki/Mykhailo_Hrechukha"
         }
       ],
-      "summary": "Mykhailo Serhiyovych Hrechukha was a Ukrainian and Soviet politician, who served as the Chairman of Presidium of the Supreme Council of the Ukrainian Soviet Socialist Republic from 1939 to 1954.",
+      "summary": "Mykhailo Serhiyovych Hrechukha was a Soviet Ukrainian politician, who served as the Chairman of Presidium of the Supreme Council of the Ukrainian Soviet Socialist Republic from 1939 to 1954.",
       "wikidataId": "Q4148813"
     },
     {
@@ -205,7 +205,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "1976-06-24",
-          "title": "Head of state"
+          "title": "Chairman of the Presidium of the Supreme Soviet of the Ukrainian SSR"
         }
       ],
       "sources": [
@@ -240,7 +240,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "1984-11-22",
-          "title": "Head of state"
+          "title": "Chairman of the Presidium of the Supreme Soviet of the Ukrainian SSR"
         }
       ],
       "sources": [
@@ -820,7 +820,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "1963-06-26",
-          "title": "Head of government"
+          "title": "Chairman of the Council of Ministers of the Ukrainian SSR"
         }
       ],
       "sources": [
@@ -1071,7 +1071,7 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "1954-01-15",
-          "title": "Head of government"
+          "title": "Chairman of the Council of Ministers of the Ukrainian SSR"
         }
       ],
       "sources": [
@@ -1124,7 +1124,7 @@
           "url": "https://en.wikipedia.org/wiki/Nikita_Khrushchev"
         }
       ],
-      "summary": "Nikita Sergeyevich Khrushchev (15 April [O.S. 3 April] 1894 – 11 September 1971) was the First Secretary of the Communist Party of the Soviet Union from 1953 to 1964 and the Chairman of the Council of Ministers from 1958 to 1964. As leader of the Soviet Union, he shocked the world by denouncing his predecessor Joseph Stalin, embarking on a campaign of de-Stalinization, and presiding over the Cuban Missile Crisis in 1962.",
+      "summary": "Nikita Sergeyevich Khrushchev (15 April [O.S. 3 April] 1894 – 11 September 1971) was the first secretary of the Communist Party of the Soviet Union from 1953 to 1964 and the chairman of the Council of Ministers from 1958 to 1964. As leader of the Soviet Union, he shocked the world by denouncing his predecessor Joseph Stalin, embarking on a campaign of de-Stalinization, and presiding over the Cuban Missile Crisis in 1962.",
       "wikidataId": "Q35314"
     },
     {
@@ -1149,18 +1149,18 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "1972-05-25",
-          "title": "Head of government"
+          "title": "Chairman of the Council of Ministers of the Ukrainian SSR"
         },
         {
           "categories": [
             "head_of_state"
           ],
-          "endDate": "1972-07-28",
+          "endDate": "1972-06-09",
           "id": "olexander-liashko-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1969-06-20",
-          "title": "Head of state"
+          "startDate": "1969-06-19",
+          "title": "Chairman of the Presidium of the Supreme Soviet of the Ukrainian SSR"
         }
       ],
       "sources": [
@@ -1220,7 +1220,8 @@
     },
     {
       "aliases": [
-        "Serhii Hennadiiovych Arbuzov"
+        "Serhii Hennadiiovych Arbuzov",
+        "Сергій Геннадійович Арбузов"
       ],
       "countryCode": "UKR",
       "fullName": "Serhii Arbuzov",
@@ -1272,7 +1273,7 @@
           "url": "https://en.wikipedia.org/wiki/Serhiy_Arbuzov"
         }
       ],
-      "summary": "Serhiy Hennadiyovych Arbuzov is a Ukrainian former banker and politician who briefly served as acting prime minister of Ukraine from 28 January to 22 February 2014, following the resignation of Mykola Azarov amidst the escalating Euromaidan movement. He previously served as First Vice Prime Minister of Ukraine from 24 December 2012 to 28 January 2014.",
+      "summary": "Serhiy Hennadiyovych Arbuzov is a Russian and former Ukrainian politician and banker, who briefly served as acting prime minister of Ukraine from 28 January to 22 February 2014, following the resignation of Mykola Azarov amidst the escalating Euromaidan movement. He previously served as First Vice Prime Minister of Ukraine from 24 December 2012 to 28 January 2014.",
       "wikidataId": "Q1711587"
     },
     {
@@ -1617,7 +1618,7 @@
           "url": "https://en.wikipedia.org/wiki/Volodymyr_Shcherbytsky"
         }
       ],
-      "summary": "Volodymyr Vasyliovych Shcherbytsky (17 February 1918 – 16 February 1990) was a Ukrainian politician in the Soviet Union who served as First Secretary of the Communist Party of Ukraine from 1972 to 1989. A close ally of Soviet leader Leonid Brezhnev, Shcherbytsky replaced the reformist leader, Petro Shelest, in 1972 as part of a crackdown on the Ukrainian intelligentsia.",
+      "summary": "Volodymyr Vasyliovych Shcherbytsky (17 February 1918 – 16 February 1990) was a Ukrainian politician in the Soviet Union, who served as First Secretary of the Communist Party of Ukraine from 1972 to 1989. A close ally of Soviet leader Leonid Brezhnev, Shcherbytsky replaced the reformist leader, Petro Shelest, in 1972 as part of a crackdown on the Ukrainian intelligentsia.",
       "wikidataId": "Q523723"
     },
     {
@@ -2800,7 +2801,7 @@
           "url": "https://en.wikipedia.org/wiki/Andrii_Sybiha"
         }
       ],
-      "summary": "Andrii Ivanovych Sybiha is a Ukrainian statesman, diplomat, and jurist who is currently serving as the Minister of Foreign Affairs of Ukraine since 5 September 2024. Before that, Sybiha was the Deputy Head of the Office of the President of Ukraine.",
+      "summary": "Andrii Ivanovych Sybiha is a Ukrainian statesman, diplomat, and jurist who is serving as the Minister of Foreign Affairs of Ukraine since 5 September 2024. Before that, Sybiha was the Deputy Head of the Office of the President of Ukraine.",
       "wikidataId": "Q28701441"
     },
     {
@@ -3149,7 +3150,7 @@
           "url": "https://en.wikipedia.org/wiki/Arsen_Avakov"
         }
       ],
-      "summary": "Arsen Borysovych Avakov is a Ukrainian politician of Armenian descent who served as the Minister of Internal Affairs of Ukraine from 2014 to 2021. He was the Chairman of the Kharkiv Regional State Administration from 2005 to 2010, a member of the National Security and Defense Council of Ukraine from 2007 to 2008 and from 2014 to 2021 and a member of the Verkhovna Rada from 2012 to 2014.",
+      "summary": "Arsen Borysovych Avakov is a Ukrainian politician who served as the Minister of Internal Affairs of Ukraine from 2014 to 2021. He was the Chairman of the Kharkiv Regional State Administration from 2005 to 2010, a member of the National Security and Defense Council of Ukraine from 2007 to 2008 and from 2014 to 2021 and a member of the Verkhovna Rada from 2012 to 2014.",
       "wikidataId": "Q704389"
     },
     {
@@ -3877,7 +3878,7 @@
           "url": "https://en.wikipedia.org/wiki/German_Galushchenko"
         }
       ],
-      "summary": "German Valeriiovych Galushchenko is a Ukrainian lawyer who most recently served as the Minister of Justice of Ukraine from 17 July to 19 November 2025. He previously served as the Minister of Energy of Ukraine from 29 April 2021 to 17 July 2025 in the government of Denys Shmyhal.",
+      "summary": "German Valeriiovych Galushchenko is a Ukrainian lawyer who served as the Minister of Justice of Ukraine from 17 July to 19 November 2025. He previously served as the Minister of Energy of Ukraine from 29 April 2021 to 17 July 2025 in the government of Denys Shmyhal.",
       "wikidataId": "Q106675676"
     },
     {
@@ -5334,7 +5335,7 @@
           "url": "https://en.wikipedia.org/wiki/Mykola_Kalashnyk"
         }
       ],
-      "summary": "Mykola Kalashnyk is a Ukrainian government official. Minister of Recovery, Infrastructure, and Transport of Ukraine since July 16, 2026; prior to that, he served as the Head of the Kyiv Regional State Administration from March 24, 2025.",
+      "summary": "Mykola Volodymyrovych Kalashnyk is a Ukrainian government official who has served as Minister for Recovery, Infrastructure and Transport since 16 July 2026. He was head of the Kyiv Oblast State Administration from 24 March 2025 to 16 July 2026.",
       "wikidataId": "Q131613163"
     },
     {
@@ -5994,7 +5995,7 @@
           "url": "https://en.wikipedia.org/wiki/Oleksandr_Kamyshin"
         }
       ],
-      "summary": "Oleksandr Mykolaiovych Kamyshin is a former Ukrainian politician who was the Minister of Strategic Industries from 21 March 2023 to 4 September 2024. He was the CEO of state-owned Ukrainian Railways from August 2021 to late February 2023.",
+      "summary": "Oleksandr Mykolaiovych Kamyshin is a former Ukrainian politician who was the minister of strategic industries from 21 March 2023 to 4 September 2024. He was the CEO of state-owned Ukrainian Railways from August 2021 to late February 2023.",
       "wikidataId": "Q111256064"
     },
     {
@@ -7924,7 +7925,9 @@
       "wikidataId": "Q18601637"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Vasilii Filippovich Gerasimenko"
+      ],
       "countryCode": "UKR",
       "fullName": "Vasyl Herasymenko",
       "id": "vasyl-herasymenko",
@@ -8966,7 +8969,7 @@
           "url": "https://en.wikipedia.org/wiki/Yevhenii_Khmara"
         }
       ],
-      "summary": "Evgeniy Leonidovych Khmara (Ukrainian: Євгеній Леонідович Хмара) is a Ukrainian major general who has been the Minister of Defence of Ukraine since 20 July 2026 in an acting capacity, and was formally appointed to the position on 19 August. He was appointed following the controversial dismissal of Mykhailo Fedorov.",
+      "summary": "Yevhenii Leonidovych Khmara (Ukrainian: Євгеній Леонідович Хмара) is a Ukrainian major general who has been the Minister of Defence of Ukraine since 20 July 2026 in an acting capacity, and was formally appointed to the position on 19 August. He was appointed following the controversial dismissal of Mykhailo Fedorov.",
       "wikidataId": "Q137700847"
     },
     {
@@ -9678,47 +9681,6 @@
     },
     {
       "aliases": [
-        "Elena Kiyashko",
-        "Elena Vladimirovna Kiyashko",
-        "Elena Vladimirovna Zelenskaya",
-        "Olena Kiyashko",
-        "Olena Kyiashko",
-        "Olena Volodymyrivna Kyiashko",
-        "Olena Volodymyrivna Zelenska"
-      ],
-      "countryCode": "UKR",
-      "fullName": "Olena Zelenska",
-      "id": "olena-zelenska",
-      "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Olena_Zelenska_2025_photo.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "senior_official"
-          ],
-          "endDate": null,
-          "id": "olena-zelenska-p1",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2025-12-01",
-          "title": "On – December , Zelenskyy and his wife made their first official state visit to Ireland."
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Ireland%E2%80%93Ukraine_relations"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Olena_Zelenska"
-        }
-      ],
-      "summary": "Olena Volodymyrivna Zelenska is a Ukrainian screenwriter who has been First Lady of Ukraine since 2019, as the wife of President Volodymyr Zelenskyy. Zelenska was named by Time as one of the 100 Most Influential People of 2023.",
-      "wikidataId": "Q59321885"
-    },
-    {
-      "aliases": [
         "Rustem Enverovych Umerov"
       ],
       "countryCode": "UKR",
@@ -9813,7 +9775,7 @@
           "url": "https://en.wikipedia.org/wiki/Andriy_Melnyk_(diplomat)"
         }
       ],
-      "summary": "Andriy Yaroslavovych Melnyk (Ukrainian: Андрій Ярославович Мельник, born 7 September 1975) is a Ukrainian diplomat who has served as the Ukrainian ambassador to the United Nations since May 2025. He previously was the Ukrainian ambassador to Brazil starting in June 2023 Before that, he held the position of deputy minister of foreign affairs from November 2022 to July 2023 and Ukrainian ambassador to Germany from December 2014 to October 2022.",
+      "summary": "Andriy Yaroslavovych Melnyk (Ukrainian: Андрій Ярославович Мельник, born 7 September 1975) is a Ukrainian diplomat who has served as the Ukrainian ambassador to the United Nations since May 2025. He previously was the Ukrainian ambassador to Brazil starting in June 2023.",
       "wikidataId": "Q16706784"
     },
     {
@@ -10860,25 +10822,25 @@
         },
         {
           "categories": [
-            "legislator"
+            "head_of_state"
           ],
           "endDate": "1991-12-05",
           "id": "leonid-kravchuk-p5",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1990-05-15",
-          "title": "People's Deputy of Ukraine"
+          "startDate": "1990-07-23",
+          "title": "Chairman of the Supreme Soviet of the Ukrainian SSR"
         },
         {
           "categories": [
-            "head_of_state"
+            "legislator"
           ],
-          "endDate": "1991-08-24",
+          "endDate": "1991-12-05",
           "id": "leonid-kravchuk-p6",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1990-07-23",
-          "title": "Head of state"
+          "startDate": "1990-05-15",
+          "title": "People's Deputy of Ukraine"
         }
       ],
       "sources": [
@@ -12561,7 +12523,7 @@
       "countryCode": "UKR",
       "fullName": "Vitalii Masol",
       "id": "vitalii-masol",
-      "party": "Communist Party of Ukrainian Soviet Socialist Republic",
+      "party": "Communist Party of Ukraine",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Masol.jpg?width=160",
       "positions": [
         {
@@ -12640,7 +12602,7 @@
       "countryCode": "UKR",
       "fullName": "Vitold Fokin",
       "id": "vitold-fokin",
-      "party": "Communist Party of Ukrainian Soviet Socialist Republic",
+      "party": "Communist Party of Ukraine",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A4%D0%BE%D0%BA%D0%B8%D0%BD_%D0%92.%D0%9F..JPG?width=160",
       "positions": [
         {
@@ -20457,8 +20419,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -22850,34 +22812,6 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Dublin",
-        "coordinates": [
-          -6.260277777,
-          53.349722222
-        ],
-        "countryCode": "IRL",
-        "precision": "country",
-        "region": "Europe"
-      },
-      "endDate": "2025-12-02",
-      "engagements": [],
-      "eventName": null,
-      "id": "olena-zelenska--2025-12-01--IRL",
-      "officialId": "olena-zelenska",
-      "purpose": "Visit to Ireland",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Ireland%E2%80%93Ukraine_relations"
-        }
-      ],
-      "startDate": "2025-12-01",
-      "statusHint": null,
-      "type": "state_visit"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
         "city": "New Delhi",
         "coordinates": [
           77.209,
@@ -23493,8 +23427,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -24180,11 +24114,11 @@
       "eventName": null,
       "id": "petro-poroshenko--2015-11-20--VAT",
       "officialId": "petro-poroshenko",
-      "purpose": "An audience with The Pope Francis.",
+      "purpose": "On 20 Nov 2015, Pope Francis met Ukraine’s President Poroshenko to discuss the conflict in Ukraine, urge implementation of the Minsk Accord…",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Petro_Poroshenko"
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_Holy_See_under_Pope_Francis"
         },
         {
           "label": "COLT dataset",
@@ -25937,8 +25871,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -27351,7 +27285,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_United_States%3A_Europe"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Viktor_Yanukovych"
         },
         {
           "label": "COLT dataset",
@@ -35697,8 +35631,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -36374,13 +36308,12 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "London",
+        "city": "Woodstock",
         "coordinates": [
-          -0.1276,
-          51.5072
+          -1.354,
+          51.845
         ],
         "countryCode": "GBR",
-        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2024-07-18",
@@ -37113,8 +37046,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -39057,7 +38990,7 @@
       "eventName": null,
       "id": "volodymyr-zelenskyy--2026-01-06--FRA",
       "officialId": "volodymyr-zelenskyy",
-      "purpose": "Attended a meeting of the Coalition of the Willing to discuss peace talks for the Ukraine War with US mediators Steve Witkoff and Jared Kus…",
+      "purpose": "Attended a meeting of the Coalition of the Willing to discuss peace talks for the Ukraine War with United States mediators Steve Witkoff an…",
       "sources": [
         {
           "label": "Wikipedia",
@@ -39851,7 +39784,7 @@
         "countryCode": "CHE",
         "region": "Europe"
       },
-      "endDate": "2026-06-16",
+      "endDate": "2026-06-15",
       "engagements": [],
       "eventName": null,
       "id": "volodymyr-zelenskyy--2026-06-15--CHE",
@@ -40161,7 +40094,7 @@
         "countryCode": "NOR",
         "region": "Europe"
       },
-      "endDate": "2026-09-08",
+      "endDate": "2026-09-09",
       "engagements": [
         "Participated in a joint meeting of companies involved in the Freyja anti-ballistic missile program.",
         "Attended the funeral of King Harald V."
@@ -40226,7 +40159,7 @@
       "eventName": null,
       "id": "volodymyr-zelenskyy--2026-09-10--CAN",
       "officialId": "volodymyr-zelenskyy",
-      "purpose": "Met with Prime Minister Mark Carney and addressed the Parliament of Canada.",
+      "purpose": "Met with Prime Minister Mark Carney and joined a meeting of the Canadian Cabinet.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -40296,29 +40229,223 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Budapest",
+        "city": "London",
         "coordinates": [
-          19.040833333,
-          47.498333333
+          -0.1275,
+          51.507222222
         ],
-        "countryCode": "HUN",
+        "countryCode": "GBR",
         "region": "Europe"
       },
-      "endDate": "2026-10-23",
+      "endDate": "2026-10-14",
       "engagements": [],
       "eventName": null,
-      "id": "volodymyr-zelenskyy--2026-10-22--HUN",
+      "id": "volodymyr-zelenskyy--2026-10-14--GBR",
       "officialId": "volodymyr-zelenskyy",
-      "purpose": "Plan to attend the 70th Anniversary Commemoration Ceremony of the Hungarian Revolution of 1956.",
+      "purpose": "Met with King Charles III and Prime Minister Andy Burnham.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Volodymyr_Zelenskyy"
         }
       ],
-      "startDate": "2026-10-22",
-      "statusHint": "planned",
+      "startDate": "2026-10-14",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2026-10-16",
+      "engagements": [],
+      "eventName": null,
+      "id": "volodymyr-zelenskyy--2026-10-15--BEL",
+      "officialId": "volodymyr-zelenskyy",
+      "purpose": "Attended the 260th European Council meeting.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Volodymyr_Zelenskyy"
+        }
+      ],
+      "startDate": "2026-10-15",
+      "statusHint": null,
       "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Oslo",
+        "coordinates": [
+          10.738888888,
+          59.913333333
+        ],
+        "countryCode": "NOR",
+        "region": "Europe"
+      },
+      "endDate": "2026-10-20",
+      "engagements": [
+        "Held talks with United States special envoys Steve Witkoff and Jared Kushner."
+      ],
+      "eventName": null,
+      "id": "volodymyr-zelenskyy--2026-10-20--NOR",
+      "officialId": "volodymyr-zelenskyy",
+      "purpose": "Met with Prime Minister Jonas Gahr Store and President of Finland Alexander Stubb.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Volodymyr_Zelenskyy"
+        }
+      ],
+      "startDate": "2026-10-20",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Amsterdam",
+        "coordinates": [
+          4.883333333,
+          52.366666666
+        ],
+        "countryCode": "NLD",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2026-10-28",
+      "engagements": [],
+      "eventName": null,
+      "id": "volodymyr-zelenskyy--2026-10-28--NLD",
+      "officialId": "volodymyr-zelenskyy",
+      "purpose": "Met with Prime Minister Rob Jetten, heads of Dutch and Ukrainian companies as well as King Willem-Alexander.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Volodymyr_Zelenskyy"
+        }
+      ],
+      "startDate": "2026-10-28",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Istanbul",
+        "coordinates": [
+          28.960277777,
+          41.01
+        ],
+        "countryCode": "TUR",
+        "region": "Asia"
+      },
+      "endDate": "2026-10-31",
+      "engagements": [],
+      "eventName": null,
+      "id": "volodymyr-zelenskyy--2026-10-31--TUR",
+      "officialId": "volodymyr-zelenskyy",
+      "purpose": "Met with President Recep Tayyip Erdoğan and Ecumenical Patriarch Bartholomew.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Volodymyr_Zelenskyy"
+        }
+      ],
+      "startDate": "2026-10-31",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Berlin",
+        "coordinates": [
+          13.383333333,
+          52.516666666
+        ],
+        "countryCode": "DEU",
+        "region": "Europe"
+      },
+      "endDate": "2026-11-03",
+      "engagements": [],
+      "eventName": null,
+      "id": "volodymyr-zelenskyy--2026-11-03--DEU",
+      "officialId": "volodymyr-zelenskyy",
+      "purpose": "Met with Chancellor Friedrich Merz.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Volodymyr_Zelenskyy"
+        }
+      ],
+      "startDate": "2026-11-03",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Madrid",
+        "coordinates": [
+          -3.703333333,
+          40.416944444
+        ],
+        "countryCode": "ESP",
+        "region": "Europe"
+      },
+      "endDate": "2026-11-05",
+      "engagements": [
+        "Met with Prime Minister Pedro Sánchez, King Felipe VI, Secretary-General of the United Nations António Guterres and President of the European Council António Costa."
+      ],
+      "eventName": null,
+      "id": "volodymyr-zelenskyy--2026-11-04--ESP",
+      "officialId": "volodymyr-zelenskyy",
+      "purpose": "Attended the 30th Ibero-American Summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Volodymyr_Zelenskyy"
+        }
+      ],
+      "startDate": "2026-11-04",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Copenhagen",
+        "coordinates": [
+          12.568888888,
+          55.676111111
+        ],
+        "countryCode": "DNK",
+        "region": "Europe"
+      },
+      "endDate": "2026-11-11",
+      "engagements": [],
+      "eventName": null,
+      "id": "volodymyr-zelenskyy--2026-11-10--DNK",
+      "officialId": "volodymyr-zelenskyy",
+      "purpose": "Met with Prime Minister Mette Frederiksen.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Volodymyr_Zelenskyy"
+        }
+      ],
+      "startDate": "2026-11-10",
+      "statusHint": null,
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
@@ -40331,12 +40458,15 @@
         "countryCode": "IRL",
         "region": "Europe"
       },
-      "endDate": "2026-11-12",
-      "engagements": [],
+      "endDate": "2026-11-13",
+      "engagements": [
+        "Met with Taoiseach Micheál Martin.",
+        "Held talks with United States special envoys Steve Witkoff and Jared Kushner following the United States–Ukraine–Russia meetings in Abu Dhabi."
+      ],
       "eventName": null,
       "id": "volodymyr-zelenskyy--2026-11-12--IRL",
       "officialId": "volodymyr-zelenskyy",
-      "purpose": "Plan to attend the 9th European Political Community Summit.",
+      "purpose": "Attended the 9th European Political Community Summit.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -40344,8 +40474,37 @@
         }
       ],
       "startDate": "2026-11-12",
-      "statusHint": "planned",
+      "statusHint": null,
       "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Berlin",
+        "coordinates": [
+          13.383333333,
+          52.516666666
+        ],
+        "countryCode": "DEU",
+        "region": "Europe"
+      },
+      "endDate": "2026-11-19",
+      "engagements": [
+        "Met with United States special envoys Steve Witkoff and Jared Kushner."
+      ],
+      "eventName": null,
+      "id": "volodymyr-zelenskyy--2026-11-19--DEU",
+      "officialId": "volodymyr-zelenskyy",
+      "purpose": "Attended a meeting of the Coalition of the willing.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Volodymyr_Zelenskyy"
+        }
+      ],
+      "startDate": "2026-11-19",
+      "statusHint": null,
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",

@@ -241,6 +241,37 @@
       "wikidataId": "Q1968767"
     },
     {
+      "aliases": [
+        "Miha Borštnik"
+      ],
+      "countryCode": "SVN",
+      "fullName": "Marijan Brecelj",
+      "id": "marijan-brecelj",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Marijan_Brecelj.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "endDate": "1974-01-01",
+          "id": "marijan-brecelj-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1974-01-01",
+          "title": "President of Slovenia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q30579"
+        }
+      ],
+      "summary": "Slovenian lawyer and politician (1910-1989).",
+      "wikidataId": "Q30579"
+    },
+    {
       "aliases": [],
       "countryCode": "SVN",
       "fullName": "Miha Marinko",
@@ -373,6 +404,35 @@
       ],
       "summary": "Sergej Kraigher (30 May 1914 – 17 January 2001) was a Yugoslav communist politician from Slovenia who served as the President of the Presidency of Yugoslavia from 1981 to 1982.",
       "wikidataId": "Q984291"
+    },
+    {
+      "aliases": [],
+      "countryCode": "SVN",
+      "fullName": "Tone Kropušek",
+      "id": "tone-kropusek",
+      "party": "League of Communists of Yugoslavia",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tone_Kropu%C5%A1ek_(1).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "head_of_state"
+          ],
+          "endDate": "1974-01-01",
+          "id": "tone-kropusek-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1973-01-01",
+          "title": "President of Slovenia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q12059383"
+        }
+      ],
+      "summary": "Slovenian politician.",
+      "wikidataId": "Q12059383"
     },
     {
       "aliases": [],
@@ -824,7 +884,7 @@
           "url": "https://en.wikipedia.org/wiki/Jernej_Vrtovec"
         }
       ],
-      "summary": "Jernej Vrtovec (born 24 May 1985) is a Slovenian right-wing politician. Currently a member of the National Assembly representing New Slovenia, he has served as the Minister for Infrastructure and Energy since June 2026.",
+      "summary": "Jernej Vrtovec (born 24 May 1985) is a Slovenian theologian and politician. Currently a member of the National Assembly representing New Slovenia, he has served as the Minister for Infrastructure and Energy since June 2026.",
       "wikidataId": "Q43389553"
     },
     {
@@ -883,10 +943,21 @@
         },
         {
           "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2013-02-22",
+          "id": "karl-erjavec-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2012-02-10",
+          "title": "Deputy Prime Minister of Slovenia"
+        },
+        {
+          "categories": [
             "minister"
           ],
           "endDate": "2010-01-01",
-          "id": "karl-erjavec-p5",
+          "id": "karl-erjavec-p6",
           "ministry": "Ministry of Natural Resources and Spatial Planning",
           "portfolio": null,
           "startDate": "2008-01-01",
@@ -897,7 +968,7 @@
             "minister"
           ],
           "endDate": "2008-11-21",
-          "id": "karl-erjavec-p6",
+          "id": "karl-erjavec-p7",
           "ministry": "Ministry of Defence",
           "portfolio": "defence",
           "startDate": "2004-12-03",
@@ -962,30 +1033,30 @@
           "id": "luka-mesec-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2022-06-01",
+          "startDate": null,
           "title": "Deputy Prime Minister and Minister of Labor, Family, Social Affairs and Equal Opportunity"
-        },
-        {
-          "categories": [
-            "deputy_leader"
-          ],
-          "endDate": null,
-          "id": "luka-mesec-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2022-06-01",
-          "title": "Deputy Prime Minister of Slovenia"
         },
         {
           "categories": [
             "minister"
           ],
           "endDate": null,
-          "id": "luka-mesec-p3",
+          "id": "luka-mesec-p2",
           "ministry": "Ministry of Labour, Family, Social Affairs and Equal Opportunities",
           "portfolio": "labour",
           "startDate": "2022-06-01",
           "title": "Minister of Labour, Family, Social Affairs and Equal Opportunities"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2026-06-04",
+          "id": "luka-mesec-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2022-06-01",
+          "title": "Deputy Prime Minister of Slovenia"
         },
         {
           "categories": [
@@ -1045,7 +1116,7 @@
           "id": "matej-arcon-svn-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2022-06-01",
+          "startDate": null,
           "title": "Deputy Prime Minister and Minister Without Portfolio for Slovenians Abroad"
         },
         {
@@ -1797,7 +1868,7 @@
           "url": "https://en.wikipedia.org/wiki/Andrej_Bajuk"
         }
       ],
-      "summary": "Andrej Bajuk (18 October 1943 – 16 August 2011) was a Slovene politician and economist. He served briefly as Prime Minister of Slovenia in the year 2000, and was Minister of Finance in the centre-right government of Janez Janša between 2004 and 2008.",
+      "summary": "Andrej Bajuk (18 October 1943 – 16 August 2011) was a Slovenian politician and economist. He served briefly as Prime Minister of Slovenia in the year 2000, and was Minister of Finance in the centre-right government of Janez Janša between 2004 and 2008.",
       "wikidataId": "Q434177"
     },
     {
@@ -2518,7 +2589,7 @@
           "url": "https://en.wikipedia.org/wiki/Bo%C5%A1tjan_Koritnik"
         }
       ],
-      "summary": "Boštjan Koritnik (born 15 June 1979) is a Slovenian politician. As of 13 March 2020, he is Minister of Public Administration in the 14th Government of Slovenia.",
+      "summary": "Boštjan Koritnik (born 15 June 1979) is a Slovenian politician. As of 13 March 2020, he was Minister of Public Administration in the 14th Government of Slovenia.",
       "wikidataId": "Q89252424"
     },
     {
@@ -3003,7 +3074,7 @@
           "id": "franc-props-p1",
           "ministry": "Ministry of Public Administration",
           "portfolio": null,
-          "startDate": "2023-01-01",
+          "startDate": null,
           "title": "Minister of Public Administration"
         },
         {
@@ -3256,9 +3327,13 @@
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/slovenia/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ignacija_Fridl_Jarc"
         }
       ],
-      "summary": "Slovenian philosopher.",
+      "summary": "Ignacija Fridl Jarc (born 2 April 1968) is a Slovenian philosopher, literary critic, translator and politician. She has been serving as Minister of Culture of Slovenia since 2026.",
       "wikidataId": "Q97624665"
     },
     {
@@ -3758,10 +3833,21 @@
         },
         {
           "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2020-01-01",
+          "id": "jernej-pikalo-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2018-01-01",
+          "title": "Deputy Prime Minister of Slovenia"
+        },
+        {
+          "categories": [
             "minister"
           ],
           "endDate": "2014-09-18",
-          "id": "jernej-pikalo-p2",
+          "id": "jernej-pikalo-p3",
           "ministry": "Ministry of Education, Science and Sport",
           "portfolio": "education",
           "startDate": "2013-03-20",
@@ -4337,7 +4423,7 @@
           "url": "https://en.wikipedia.org/wiki/Marjan_Dikau%C4%8Di%C4%8D"
         }
       ],
-      "summary": "Marjan Dikaučič is a Slovenian politician. From June 15, 2021 to June 1, 2022 he served as minister of justice in the cabinet of Prime Minister Janez Janša.",
+      "summary": "Marjan Dikaučič is a Slovenian politician. From June 15, 2021, to June 1, 2022, he served as minister of justice in the cabinet of Prime Minister Janez Janša.",
       "wikidataId": "Q107103371"
     },
     {
@@ -4569,9 +4655,13 @@
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/slovenia/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mateja_Ribi%C4%8D"
         }
       ],
-      "summary": "Slovene politician.",
+      "summary": "Mateja Ribič (born 6 September 1977) is a Slovenian jurist and politician. She has been serving as Minister of Demography, Family, and Social Affairs of Slovenia since 2026.",
       "wikidataId": "Q139977116"
     },
     {
@@ -4683,7 +4773,7 @@
           "url": "https://en.wikipedia.org/wiki/Matja%C5%BE_Han"
         }
       ],
-      "summary": "Matjaž Han (born 17 January 1971) is a Slovenian politician. He currently serves as the Minister of Economy, Tourism and Sport since 1 June 2022.",
+      "summary": "Matjaž Han (born 17 January 1971) is a Slovenian politician. He served as the Minister of Economy, Tourism and Sport between 1 June 2022 and 4 June 2026.",
       "wikidataId": "Q18644615"
     },
     {
@@ -5167,9 +5257,13 @@
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/slovenia/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Polona_Rifelj"
         }
       ],
-      "summary": "",
+      "summary": "Polona Rifelj (born 30 August 1973) is a Slovenian economist and politician. She has been serving as Minister of the Environment and Spatial Planning of Slovenia since 2026.",
       "wikidataId": "Q139987597"
     },
     {
@@ -6060,9 +6154,13 @@
         {
           "label": "CIA World Leaders",
           "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/slovenia/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Valentin_Hajdinjak"
         }
       ],
-      "summary": "Slovenian economist.",
+      "summary": "Valentin Hajdinjak (born 6 December 1973) is a Slovenian public relations executive and politician who is the current Minister of Defence of Slovenia.",
       "wikidataId": "Q60498325"
     },
     {
@@ -19108,8 +19206,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -22736,6 +22834,34 @@
       "type": "bilateral_meeting"
     },
     {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.351666666,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2026-10-16",
+      "engagements": [],
+      "eventName": null,
+      "id": "janez-jansa--2026-10-15--BEL",
+      "officialId": "janez-jansa",
+      "purpose": "Janša attended the European Council.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Janez_Jan%C5%A1a"
+        }
+      ],
+      "startDate": "2026-10-15",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
       "datePrecision": "year",
       "destination": {
         "city": "Tirana",
@@ -24878,7 +25004,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://sv.wikipedia.org/wiki/Lista_%C3%B6ver_statsbes%C3%B6k_av_Carl_XVI_Gustaf_av_Sverige"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Carl_XVI_Gustaf"
         }
       ],
       "startDate": "1999-10-05",
@@ -27007,6 +27133,34 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Vatican City",
+        "coordinates": [
+          12.453,
+          41.904
+        ],
+        "countryCode": "VAT",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2026-10-26",
+      "engagements": [],
+      "eventName": null,
+      "id": "natasa-pirc-musar--2026-10-26--VAT",
+      "officialId": "natasa-pirc-musar",
+      "purpose": "Visit to Vatican City",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_the_Holy_See_under_Pope_Leo_XIV"
+        }
+      ],
+      "startDate": "2026-10-26",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Brussels",
         "coordinates": [
           4.3525,
@@ -28436,12 +28590,13 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Frankfurt",
+        "city": "Berlin",
         "coordinates": [
-          8.682222222,
-          50.110555555
+          13.405,
+          52.52
         ],
         "countryCode": "DEU",
+        "precision": "country",
         "region": "Europe"
       },
       "endDate": "2024-07-01",

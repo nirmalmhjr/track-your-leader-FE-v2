@@ -246,7 +246,7 @@
       ],
       "countryCode": "GEO",
       "fullName": "Salome Zourabichvili",
-      "id": "salome-zourabichvili",
+      "id": "salome-zourabichvili-fra",
       "party": "Georgia's Way",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/President_of_Georgia_Salome_Zourabichvili_in_Brussels%2C_2019_(cropped).jpg?width=160",
       "positions": [
@@ -255,7 +255,7 @@
             "head_of_state"
           ],
           "endDate": "2024-12-29",
-          "id": "salome-zourabichvili-p1",
+          "id": "salome-zourabichvili-fra-p1",
           "ministry": null,
           "portfolio": null,
           "startDate": "2018-12-16",
@@ -265,11 +265,11 @@
           "categories": [
             "legislator"
           ],
-          "endDate": "2018-01-01",
-          "id": "salome-zourabichvili-p2",
+          "endDate": "2018-12-22",
+          "id": "salome-zourabichvili-fra-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2016-01-01",
+          "startDate": "2016-11-18",
           "title": "Member of the Parliament of Georgia"
         },
         {
@@ -277,22 +277,11 @@
             "minister"
           ],
           "endDate": "2005-10-20",
-          "id": "salome-zourabichvili-p3",
+          "id": "salome-zourabichvili-fra-p3",
           "ministry": "Ministry of Foreign Affairs of Georgia",
           "portfolio": "foreign_affairs",
           "startDate": "2004-03-18",
           "title": "Minister for Foreign Affairs of Georgia"
-        },
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": "2004-01-01",
-          "id": "salome-zourabichvili-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2003-01-01",
-          "title": "Ambassador of France to Georgia"
         }
       ],
       "sources": [
@@ -310,8 +299,10 @@
     },
     {
       "aliases": [
+        "Zviad",
         "Zviad Gamsakhourdia",
-        "Zviad Konstantines dze Gamsakhurdia"
+        "Zviad Konstantines dze Gamsakhurdia",
+        "Zviadi"
       ],
       "countryCode": "GEO",
       "fullName": "Zviad Gamsakhurdia",
@@ -341,7 +332,7 @@
           "url": "https://en.wikipedia.org/wiki/Zviad_Gamsakhurdia"
         }
       ],
-      "summary": "Zviad Konstantines dze Gamsakhurdia was a Georgian politician, human rights activist, dissident, professor of English language studies and American literature at Tbilisi State University, and writer who became the first democratically elected President of Georgia in May 1991. A prominent exponent of Georgian nationalism and pan-Caucasianism, Zviad Gamsakhurdia was involved in Soviet dissident movement from his youth.",
+      "summary": "Zviad Konstantines dze Gamsakhurdia was a Georgian politician, human rights activist, dissident, professor of English language studies and American literature at Tbilisi State University, and writer who became the first democratically elected President of Georgia in May 1991. He was posthumously awarded the title and Order of National Hero of Georgia in 2013.",
       "wikidataId": "Q218435"
     },
     {
@@ -1036,68 +1027,359 @@
     {
       "aliases": [],
       "countryCode": "GEO",
-      "fullName": "Mamuka Mdinaradze",
-      "id": "mamuka-mdinaradze",
+      "fullName": "Astamur Kecba",
+      "id": "astamur-kecba",
       "party": null,
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mdinaradzemamuka.png?width=160",
+      "photoUrl": null,
       "positions": [
         {
           "categories": [
             "deputy_leader"
           ],
-          "endDate": null,
-          "id": "mamuka-mdinaradze-p1",
+          "endDate": "2020-04-29",
+          "id": "astamur-kecba-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": null,
-          "title": "Deputy Prime Minister"
-        },
-        {
-          "categories": [
-            "legislator"
-          ],
-          "endDate": null,
-          "id": "mamuka-mdinaradze-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2020-12-13",
-          "title": "Member of the Parliament of Georgia"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2026-08-27",
-          "id": "mamuka-mdinaradze-p3",
-          "ministry": "Ministry of Regional Development of Georgia",
-          "portfolio": null,
-          "startDate": "2026-07-30",
-          "title": "Minister of Regional Development of Georgia"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2026-08-27",
-          "id": "mamuka-mdinaradze-p4",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2026-04-30",
-          "title": "Vice Prime Minister of Georgia"
+          "startDate": "2018-04-30",
+          "title": "Vice Premier of Abkhazia"
         }
       ],
       "sources": [
         {
-          "label": "CIA World Leaders",
-          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/georgia/"
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q110974776"
+        }
+      ],
+      "summary": "Politician in Abkhazia.",
+      "wikidataId": "Q110974776"
+    },
+    {
+      "aliases": [],
+      "countryCode": "GEO",
+      "fullName": "Beslan Eshba",
+      "id": "beslan-eshba",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2018-01-23",
+          "id": "beslan-eshba-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2016-08-12",
+          "title": "Vice Premier of Abkhazia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q26465311"
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Mamuka_Mdinaradze"
+          "url": "https://en.wikipedia.org/wiki/Beslan_Eshba"
         }
       ],
-      "summary": "Mamuka Mdinaradze is a Georgian lawyer and former politician. A leading figure and frequent spokesperson for the ruling Georgian Dream party, he was a member of the Parliament of Georgia from 2016 to 2025, chaired the party's parliamentary faction, led the parliamentary majority, and served as Georgian Dream's executive secretary from 2021 to 2025.",
-      "wikidataId": "Q97249491"
+      "summary": "Beslan Eshba is a vice premier of Abkhazia and the head of a sociopolitical organization Apsadgyl (Abkhaz: Апсадгьыл). Prior to his current position, he was a deputy commander in the Sukhumi battalion and an advisor to the President of Abkhazia.",
+      "wikidataId": "Q26465311"
+    },
+    {
+      "aliases": [],
+      "countryCode": "GEO",
+      "fullName": "Daur Arshba",
+      "id": "daur-arshba",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2020-01-20",
+          "id": "daur-arshba-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2018-04-24",
+          "title": "First Vice Premier of Abkhazia"
+        },
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": "2018-09-18",
+          "id": "daur-arshba-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2018-09-08",
+          "title": "Prime Minister of Abkhazia"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2018-04-24",
+          "id": "daur-arshba-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2016-10-10",
+          "title": "Head of the Presidential Administration"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q27829055"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Daur_Arshba"
+        }
+      ],
+      "summary": "Daur Arshba is an Abkhazian politician. He is the Head of the Presidential Administration, having been appointed by President Raul Khajimba on 10 October 2016, and Chairman of the pro-government Forum for the National Unity of Abkhazia.",
+      "wikidataId": "Q27829055"
+    },
+    {
+      "aliases": [],
+      "countryCode": "GEO",
+      "fullName": "Roman Šoua",
+      "id": "roman-soua",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2019-10-29",
+          "id": "roman-soua-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2018-04-30",
+          "title": "Vice Premier of Abkhazia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q110974755"
+        }
+      ],
+      "summary": "Politician in Abkhazia.",
+      "wikidataId": "Q110974755"
+    },
+    {
+      "aliases": [
+        "Shamil Adzinba"
+      ],
+      "countryCode": "GEO",
+      "fullName": "Shamil Adzynba",
+      "id": "shamil-adzynba",
+      "party": "Party for the Economic Development of Abkhazia",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2016-08-15",
+          "id": "shamil-adzynba-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2014-10-15",
+          "title": "First Vice Premier of Abkhazia"
+        },
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": "2016-08-05",
+          "id": "shamil-adzynba-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2016-07-26",
+          "title": "Prime Minister of Abkhazia"
+        },
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": "2015-03-20",
+          "id": "shamil-adzynba-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2015-03-17",
+          "title": "Prime Minister of Abkhazia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4057556"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Shamil_Adzynba"
+        }
+      ],
+      "summary": "Shamil Adzynba is the current First Vice Premier of Abkhazia in the Government of President Khajimba, and a two-time acting Prime Minister.",
+      "wikidataId": "Q4057556"
+    },
+    {
+      "aliases": [],
+      "countryCode": "GEO",
+      "fullName": "Viktor Khilchevski",
+      "id": "viktor-khilchevski",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2015-04-08",
+          "id": "viktor-khilchevski-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2014-10-15",
+          "title": "Vice Premier of Abkhazia"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2015-03-30",
+          "id": "viktor-khilchevski-p2",
+          "ministry": "Ministry of Energy of Abkhazia",
+          "portfolio": "energy",
+          "startDate": "2014-10-15",
+          "title": "Minister of Energy of Abkhazia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q21934045"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Viktor_Khilchevski"
+        }
+      ],
+      "summary": "Viktor Khilchevski is a former Vice Premier and Minister for Energy, Transport and Communications of Abkhazia. Khilchevski was appointed on 15 October 2014 by newly elected President Raul Khajimba.",
+      "wikidataId": "Q21934045"
+    },
+    {
+      "aliases": [],
+      "countryCode": "GEO",
+      "fullName": "Abesalom Beia",
+      "id": "abesalom-beia",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2005-02-25",
+          "id": "abesalom-beia-p1",
+          "ministry": "Ministry of Internal Affairs of Abkhazia",
+          "portfolio": "home_affairs",
+          "startDate": "2003-05-08",
+          "title": "Minister for Internal Affairs of Abkhazia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q110974847"
+        }
+      ],
+      "summary": "",
+      "wikidataId": "Q110974847"
+    },
+    {
+      "aliases": [
+        "Adgur Amiranovich Ardzinba"
+      ],
+      "countryCode": "GEO",
+      "fullName": "Adgur Ardzinba",
+      "id": "adgur-ardzinba",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Adgur_Ardzinba.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2020-05-04",
+          "id": "adgur-ardzinba-p1",
+          "ministry": "Ministry of Economy of Abkhazia",
+          "portfolio": "trade",
+          "startDate": "2015-04-08",
+          "title": "Minister for Economy of Abkhazia"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2020-05-04",
+          "id": "adgur-ardzinba-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2019-10-28",
+          "title": "Vice Premier of Abkhazia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q39082691"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Adgur_Ardzinba"
+        }
+      ],
+      "summary": "Adgur Amiranovich Ardzinba is an Abkhazian politician, formerly the Minister for Economy of Abkhazia from 2015 to 2020.",
+      "wikidataId": "Q39082691"
+    },
+    {
+      "aliases": [
+        "Adgur Paatovich Kakoba"
+      ],
+      "countryCode": "GEO",
+      "fullName": "Adgur Kakoba",
+      "id": "adgur-kakoba",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2020-06-19",
+          "id": "adgur-kakoba-p1",
+          "ministry": "Ministry of Education of Abkhazia",
+          "portfolio": "education",
+          "startDate": "2014-10-15",
+          "title": "Minister of Education of Abkhazia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q21933463"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Adgur_Kakoba"
+        }
+      ],
+      "summary": "Adgur Paatovich Kakoba is the current Minister for Education and Science of Abkhazia. Kakoba was appointed on 15 October 2014 by newly elected President Raul Khajimba as Minister for Education, Science, Sports and Youth Policy.",
+      "wikidataId": "Q21933463"
     },
     {
       "aliases": [],
@@ -1158,7 +1440,7 @@
           "url": "https://en.wikipedia.org/wiki/Alan_Margiev"
         }
       ],
-      "summary": "Alan Taimurazovich Margiev (Russian: Алан Таймуразович Маргиев, Iron Ossetic: Алан Таймуразы фырт Мæргъиты, Alan Tajmurazy fyrt Mærhity) is an Ossetian politician from the small, partially recognized Republic of South Ossetia who, since June 24, 2024, has been the Speaker of the Parliament of South Ossetia.",
+      "summary": "Alan Taimurazovich Margiev is an Ossetian politician from the small, partially recognized Republic of South Ossetia who, since June 24, 2024, has been the Speaker of the Parliament of South Ossetia.",
       "wikidataId": "Q114351351"
     },
     {
@@ -1306,6 +1588,7 @@
           "categories": [
             "minister"
           ],
+          "countryCode": "UKR",
           "endDate": "2016-04-14",
           "id": "alexander-kvitashvili-p1",
           "ministry": "Ministry of Healthcare",
@@ -1356,18 +1639,6 @@
           "portfolio": "education",
           "startDate": "2004-02-17",
           "title": "Minister of Education, Science and Youth of Georgia"
-        },
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": null,
-          "id": "alexander-lomaia-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": null,
-          "title": "Permanent Representative of Georgia to the United Nations",
-          "undated": true
         }
       ],
       "sources": [
@@ -1414,6 +1685,52 @@
     },
     {
       "aliases": [
+        "Almasbei Ivanovich Kchach"
+      ],
+      "countryCode": "GEO",
+      "fullName": "Almasbei Kchach",
+      "id": "almasbei-kchach",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2003-05-08",
+          "id": "almasbei-kchach-p1",
+          "ministry": "Ministry of Internal Affairs of Abkhazia",
+          "portfolio": "home_affairs",
+          "startDate": "2001-11-01",
+          "title": "Minister for Internal Affairs of Abkhazia"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2001-07-02",
+          "id": "almasbei-kchach-p2",
+          "ministry": "Ministry of Internal Affairs of Abkhazia",
+          "portfolio": "home_affairs",
+          "startDate": "1996-06-02",
+          "title": "Minister for Internal Affairs of Abkhazia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4250548"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Almasbei_Kchach"
+        }
+      ],
+      "summary": "Almasbei Ivanovich Kchach (Russian: Алмасбей Иванович Кчач) was a former government member and vice-presidential candidate from Abkhazia who committed suicide when investigators came to arrest him in connection with an assassination attempt on President Alexander Ankvab.",
+      "wikidataId": "Q4250548"
+    },
+    {
+      "aliases": [
         "Amiran Gamkrelidze"
       ],
       "countryCode": "GEO",
@@ -1442,6 +1759,39 @@
       ],
       "summary": "Georgian physician.",
       "wikidataId": "Q4133075"
+    },
+    {
+      "aliases": [],
+      "countryCode": "GEO",
+      "fullName": "Amra Kvarandzia",
+      "id": "amra-kvarandzia",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2016-08-12",
+          "id": "amra-kvarandzia-p1",
+          "ministry": "Ministry of Finance of Abkhazia",
+          "portfolio": "finance",
+          "startDate": "2014-10-17",
+          "title": "Minister of Finance of Abkhazia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q21099348"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Amra_Kvarandzia"
+        }
+      ],
+      "summary": "Amra Kvarandzia is the current Minister of Finance of Abkhazia. Kvarandzia was appointed on 17 October 2014 by newly elected President Raul Khajimba.",
+      "wikidataId": "Q21099348"
     },
     {
       "aliases": [],
@@ -1477,6 +1827,41 @@
       "wikidataId": "Q4759276"
     },
     {
+      "aliases": [
+        "Andzor Nazrunovich Goov"
+      ],
+      "countryCode": "GEO",
+      "fullName": "Andzor Goov",
+      "id": "andzor-goov",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2017-06-05",
+          "id": "andzor-goov-p1",
+          "ministry": "Ministry of Health of Abkhazia",
+          "portfolio": "health",
+          "startDate": "2014-10-28",
+          "title": "Minister of Health of Abkhazia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q19918209"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Andzor_Goov"
+        }
+      ],
+      "summary": "Andzor Nazrunovich Goov is the current Minister for Health of Abkhazia. Goov was appointed by newly elected President Raul Khajimba on 28 October 2014, after his original choice David Gunba resigned, confessing that he did not feel up to the task.",
+      "wikidataId": "Q19918209"
+    },
+    {
       "aliases": [],
       "countryCode": "GEO",
       "fullName": "Ariana Dzhioeva",
@@ -1504,6 +1889,118 @@
       ],
       "summary": "Politician in South Ossetia.",
       "wikidataId": "Q20610219"
+    },
+    {
+      "aliases": [],
+      "countryCode": "GEO",
+      "fullName": "Aslan Kobakhia",
+      "id": "aslan-kobakhia",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2017-10-12",
+          "id": "aslan-kobakhia-p1",
+          "ministry": "Ministry of Internal Affairs of Abkhazia",
+          "portfolio": "home_affairs",
+          "startDate": "2016-08-16",
+          "title": "Minister for Internal Affairs of Abkhazia"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2017-10-01",
+          "id": "aslan-kobakhia-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2016-08-16",
+          "title": "Vice Premier of Abkhazia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q26465386"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Aslan_Kobakhia"
+        }
+      ],
+      "summary": "Aslan Kobakhia is one of three current Vice Premiers and the current Minister for Internal Affairs of Abkhazia.",
+      "wikidataId": "Q26465386"
+    },
+    {
+      "aliases": [],
+      "countryCode": "GEO",
+      "fullName": "Astamur Tania",
+      "id": "astamur-tania",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2016-05-06",
+          "id": "astamur-tania-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2014-09-29",
+          "title": "Head of the Presidential Administration"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q21933830"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Astamur_Tania"
+        }
+      ],
+      "summary": "Astamur Tania is a former Head of the Presidential Administration of Abkhazia.",
+      "wikidataId": "Q21933830"
+    },
+    {
+      "aliases": [
+        "Avtandil Gartskia"
+      ],
+      "countryCode": "GEO",
+      "fullName": "Avtandil Gartskiya",
+      "id": "avtandil-gartskiya",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%90%D0%B2%D1%82%D0%B0%D0%BD%D0%B4%D0%B8%D0%BB_%D0%97%D0%B5%D1%84%D0%B8%D0%BA%D0%BE%D0%B2%D0%B8%D1%87.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2019-10-28",
+          "id": "avtandil-gartskiya-p1",
+          "ministry": "Ministry of Tourism of Abkhazia",
+          "portfolio": "tourism",
+          "startDate": "2015-03-15",
+          "title": "Minister of Tourism of Abkhazia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4133985"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Avtandil_Gartskia"
+        }
+      ],
+      "summary": "Avtandil Gartskia is the current Minister for Resorts and Tourism of Abkhazia.",
+      "wikidataId": "Q4133985"
     },
     {
       "aliases": [],
@@ -1642,6 +2139,150 @@
     },
     {
       "aliases": [
+        "Beslan Konstantinovich Bartsits"
+      ],
+      "countryCode": "GEO",
+      "fullName": "Beslan Bartsits",
+      "id": "beslan-bartsits",
+      "party": "independent politician",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%91%D0%B5%D1%81%D0%BB%D0%B0%D0%BD_%D0%91%D0%B0%D1%80%D1%86%D0%B8%D1%86_1.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2020-04-24",
+          "id": "beslan-bartsits-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2018-04-25",
+          "title": "Head of the Presidential Administration"
+        },
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": "2018-04-25",
+          "id": "beslan-bartsits-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2016-08-05",
+          "title": "Prime Minister of Abkhazia"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2016-08-05",
+          "id": "beslan-bartsits-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2016-05-16",
+          "title": "Head of the Presidential Administration"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "beslan-bartsits-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the People's Assembly of Abkhazia",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q26211009"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Beslan_Bartsits"
+        }
+      ],
+      "summary": "Beslan Konstantinovich Bartsits is a former Prime Minister of Abkhazia, having been appointed by President Raul Khajimba on 5 August 2016 with his term ending 25 April 2018. He previously served as head of the presidential administration, head of Gagra District and Member of Parliament.",
+      "wikidataId": "Q26211009"
+    },
+    {
+      "aliases": [
+        "Beslan Badrovich Khagba"
+      ],
+      "countryCode": "GEO",
+      "fullName": "Beslan Khagba",
+      "id": "beslan-khagba",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2015-10-09",
+          "id": "beslan-khagba-p1",
+          "ministry": "Ministry of Internal Affairs of Abkhazia",
+          "portfolio": "home_affairs",
+          "startDate": "2015-05-14",
+          "title": "Minister for Internal Affairs of Abkhazia"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2015-05-01",
+          "id": "beslan-khagba-p2",
+          "ministry": "Ministry of Internal Affairs of Abkhazia",
+          "portfolio": "home_affairs",
+          "startDate": null,
+          "title": "Minister for Internal Affairs of Abkhazia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q21141558"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Beslan_Khagba"
+        }
+      ],
+      "summary": "Beslan Badrovich Khagba is a former Minister for Internal Affairs of Abkhazia. He served from May 2015 to October 2015, when he was replaced by Leonid Dzapshba.",
+      "wikidataId": "Q21141558"
+    },
+    {
+      "aliases": [],
+      "countryCode": "GEO",
+      "fullName": "Beslan Kvicinija",
+      "id": "beslan-kvicinija",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2020-07-28",
+          "id": "beslan-kvicinija-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2020-01-22",
+          "title": "Secretary of the Security Council"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q110974746"
+        }
+      ],
+      "summary": "Politician in Abkhazia.",
+      "wikidataId": "Q110974746"
+    },
+    {
+      "aliases": [
         "Khatuna Gogaladze"
       ],
       "countryCode": "GEO",
@@ -1676,6 +2317,121 @@
       "wikidataId": "Q4950341"
     },
     {
+      "aliases": [
+        "Daur Vadimovich Kove"
+      ],
+      "countryCode": "GEO",
+      "fullName": "Daur Kove",
+      "id": "daur-kove",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2021-11-18",
+          "id": "daur-kove-p1",
+          "ministry": "Ministry of Foreign Affairs of Abkhazia",
+          "portfolio": "foreign_affairs",
+          "startDate": "2016-10-04",
+          "title": "Minister for Foreign Affairs of Abkhazia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q27881276"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Daur_Kove"
+        }
+      ],
+      "summary": "Daur Vadimovich Kove was the Minister for Foreign Affairs of Abkhazia from 2016 until 2021.",
+      "wikidataId": "Q27881276"
+    },
+    {
+      "aliases": [
+        "Daur Leontevich Kurmazia"
+      ],
+      "countryCode": "GEO",
+      "fullName": "Daur Kurmazia",
+      "id": "daur-kurmazia",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2020-04-30",
+          "id": "daur-kurmazia-p1",
+          "ministry": "Ministry of Taxes of Abkhazia",
+          "portfolio": null,
+          "startDate": "2016-11-01",
+          "title": "Minister of Taxes of Abkhazia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q27734978"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Daur_Kurmazia"
+        }
+      ],
+      "summary": "Daur Leontevich Kurmazia is the current Minister for Taxes and Fees of Abkhazia in the Government of President Khajimba. Kurmazia was appointed on 1 November 2016 in the new cabinet of Prime Minister Beslan Bartsits.",
+      "wikidataId": "Q27734978"
+    },
+    {
+      "aliases": [],
+      "countryCode": "GEO",
+      "fullName": "Daur Tarba",
+      "id": "daur-tarba",
+      "party": "United Abkhazia",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Daur_Tarba.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2018-09-21",
+          "id": "daur-tarba-p1",
+          "ministry": "Ministry of Agriculture of Abkhazia",
+          "portfolio": "agriculture",
+          "startDate": "2016-08-24",
+          "title": "Minister of Agriculture of Abkhazia"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "daur-tarba-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the People's Assembly of Abkhazia",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q3596046"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Daur_Tarba"
+        }
+      ],
+      "summary": "Daur Tarba (Abkhaz: Даур Ҭарба, Georgian: დაურ თარბა), born June 2, 1959, is the current Minister for Agriculture of Abkhazia. In the past, he has also been Chairman of United Abkhazia at a time when it was the ruling party, Vice Premier and head of the Ochamchira District.",
+      "wikidataId": "Q3596046"
+    },
+    {
       "aliases": [],
       "countryCode": "GEO",
       "fullName": "David Chantladze",
@@ -1703,6 +2459,39 @@
       ],
       "summary": "Georgian politician.",
       "wikidataId": "Q108377273"
+    },
+    {
+      "aliases": [],
+      "countryCode": "GEO",
+      "fullName": "David Gunba",
+      "id": "david-gunba",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2014-10-28",
+          "id": "david-gunba-p1",
+          "ministry": "Ministry of Health of Abkhazia",
+          "portfolio": "health",
+          "startDate": "2014-10-15",
+          "title": "Minister of Health of Abkhazia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q21934262"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/David_Gunba"
+        }
+      ],
+      "summary": "David Gunba is a former Minister for Health of Abkhazia. Gunba was appointed on 15 October 2014 by newly elected President Raul Khajimba.",
+      "wikidataId": "Q21934262"
     },
     {
       "aliases": [],
@@ -1779,6 +2568,38 @@
       ],
       "summary": "David \"Dato\" Magradze is a Georgian poet and politician. He is the author of the lyrics of the current national anthem of Georgia, in use since 2004.",
       "wikidataId": "Q1101130"
+    },
+    {
+      "aliases": [
+        "Давид Руслан-иԥа Сангәлиа",
+        "Давид Русланович Сангулия"
+      ],
+      "countryCode": "GEO",
+      "fullName": "David Sangulia",
+      "id": "david-sangulia",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "david-sangulia-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2017-09-04",
+          "title": "Chief of the Cabinet Staff"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q109065587"
+        }
+      ],
+      "summary": "",
+      "wikidataId": "Q109065587"
     },
     {
       "aliases": [],
@@ -2146,6 +2967,39 @@
     {
       "aliases": [],
       "countryCode": "GEO",
+      "fullName": "Diana Pilia",
+      "id": "diana-pilia",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2017-02-10",
+          "id": "diana-pilia-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2015-05-25",
+          "title": "Chief of the Cabinet Staff"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q21933571"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Diana_Pilia"
+        }
+      ],
+      "summary": "Diana Pilia is a judge of the Constitutional Court of Abkhazia and a former Head of the Cabinet Staff.",
+      "wikidataId": "Q21933571"
+    },
+    {
+      "aliases": [],
+      "countryCode": "GEO",
       "fullName": "Dimitri Gvindadze",
       "id": "dimitri-gvindadze",
       "party": null,
@@ -2276,6 +3130,94 @@
       "wikidataId": "Q2568687"
     },
     {
+      "aliases": [],
+      "countryCode": "GEO",
+      "fullName": "Dmitri Serikov",
+      "id": "dmitri-serikov",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2018-04-30",
+          "id": "dmitri-serikov-p1",
+          "ministry": "Ministry of Finance of Abkhazia",
+          "portfolio": "finance",
+          "startDate": "2016-08-12",
+          "title": "Minister of Finance of Abkhazia"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2018-04-30",
+          "id": "dmitri-serikov-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2015-04-08",
+          "title": "Vice Premier of Abkhazia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q21933967"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dmitri_Serikov"
+        }
+      ],
+      "summary": "Dmitri Serikov is a vice premier and a former minister of finance of Abkhazia.",
+      "wikidataId": "Q21933967"
+    },
+    {
+      "aliases": [],
+      "countryCode": "GEO",
+      "fullName": "Dmitri Shamba",
+      "id": "dmitri-shamba",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2016-10-10",
+          "id": "dmitri-shamba-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2016-08-05",
+          "title": "Head of the Presidential Administration"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2016-05-16",
+          "id": "dmitri-shamba-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2016-05-06",
+          "title": "Head of the Presidential Administration"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q26251609"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dmitri_Shamba"
+        }
+      ],
+      "summary": "Dmitri Shamba is the Plenipotentiary Representative of the President of Abkhazia to the People's Assembly of Abkhazia and the First Deputy Head of the Presidential Administration.",
+      "wikidataId": "Q26251609"
+    },
+    {
       "aliases": [
         "Dmitry Nikolayevich Medoyev"
       ],
@@ -2307,7 +3249,7 @@
           "url": "https://en.wikipedia.org/wiki/Dmitry_Medoyev"
         }
       ],
-      "summary": "Dmitry Nikolayevich Medoyev (Russian: Дмитрий Николаевич Медоев), born 15 May 1960, is the former foreign minister of South Ossetia. Previously, he was the Ambassador of South Ossetia to the Russian Federation.",
+      "summary": "Dmitry Nikolayevich Medoyev is a former foreign minister of South Ossetia. Previously, he was the Ambassador of South Ossetia to the Russian Federation.",
       "wikidataId": "Q4287911"
     },
     {
@@ -2770,6 +3712,48 @@
       ],
       "summary": "",
       "wikidataId": "Q135726398"
+    },
+    {
+      "aliases": [
+        "Papuašvili, Giorgi"
+      ],
+      "countryCode": "GEO",
+      "fullName": "George Papuashvili",
+      "id": "giorgi-papuaschwili",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2006-07-21",
+          "id": "giorgi-papuaschwili-p1",
+          "ministry": "Ministry of Environment and Natural Resources",
+          "portfolio": "environment",
+          "startDate": "2005-02-18",
+          "title": "Minister of Environment and Natural Resources"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2005-02-18",
+          "id": "giorgi-papuaschwili-p2",
+          "ministry": "Ministry of Justice of Georgia",
+          "portfolio": "justice",
+          "startDate": "2004-02-17",
+          "title": "Minister of Justice of Georgia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1525348"
+        }
+      ],
+      "summary": "Georgian lawyer.",
+      "wikidataId": "Q1525348"
     },
     {
       "aliases": [],
@@ -3237,46 +4221,6 @@
     {
       "aliases": [],
       "countryCode": "GEO",
-      "fullName": "Giorgi Papuaschwili",
-      "id": "giorgi-papuaschwili",
-      "party": null,
-      "photoUrl": null,
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2006-07-21",
-          "id": "giorgi-papuaschwili-p1",
-          "ministry": "Ministry of Environment and Natural Resources",
-          "portfolio": "environment",
-          "startDate": "2005-02-18",
-          "title": "Minister of Environment and Natural Resources"
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": "2005-02-18",
-          "id": "giorgi-papuaschwili-p2",
-          "ministry": "Ministry of Justice of Georgia",
-          "portfolio": "justice",
-          "startDate": "2004-02-17",
-          "title": "Minister of Justice of Georgia"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q1525348"
-        }
-      ],
-      "summary": "Georgian lawyer.",
-      "wikidataId": "Q1525348"
-    },
-    {
-      "aliases": [],
-      "countryCode": "GEO",
       "fullName": "Giorgi Tugushi",
       "id": "giorgi-tugushi",
       "party": null,
@@ -3331,6 +4275,52 @@
       ],
       "summary": "Politician in Georgia.",
       "wikidataId": "Q111738817"
+    },
+    {
+      "aliases": [
+        "Givi Kamugovich Agrba"
+      ],
+      "countryCode": "GEO",
+      "fullName": "Givi Agrba",
+      "id": "givi-agrba",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1996-06-02",
+          "id": "givi-agrba-p1",
+          "ministry": "Ministry of Internal Affairs of Abkhazia",
+          "portfolio": "home_affairs",
+          "startDate": "1994-11-26",
+          "title": "Minister for Internal Affairs of Abkhazia"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1994-11-26",
+          "id": "givi-agrba-p2",
+          "ministry": "Ministry of Internal Affairs of Abkhazia",
+          "portfolio": "home_affairs",
+          "startDate": "1993-01-01",
+          "title": "Minister for Internal Affairs of Abkhazia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4057057"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Givi_Agrba"
+        }
+      ],
+      "summary": "Givi Kamugovich Agrba was a politician from Abkhazia.",
+      "wikidataId": "Q4057057"
     },
     {
       "aliases": [],
@@ -3418,6 +4408,39 @@
       ],
       "summary": "Georgian film producer and actor.",
       "wikidataId": "Q338282"
+    },
+    {
+      "aliases": [],
+      "countryCode": "GEO",
+      "fullName": "Gueorgui Otyrba",
+      "id": "gueorgui-otyrba",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2004-07-28",
+          "id": "gueorgui-otyrba-p1",
+          "ministry": "Ministry of Foreign Affairs of Abkhazia",
+          "portfolio": "foreign_affairs",
+          "startDate": "2004-06-18",
+          "title": "Minister for Foreign Affairs of Abkhazia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4340240"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gueorgui_Otyrba"
+        }
+      ],
+      "summary": "Gueorgui Otyrba is an Abkhazian politician and academic. He was the first Human Rights Commissioner of Abkhazia between 2007 and 2016 and acting Foreign Affairs Minister between June and July 2004.",
+      "wikidataId": "Q4340240"
     },
     {
       "aliases": [],
@@ -3526,6 +4549,41 @@
       "wikidataId": "Q31803839"
     },
     {
+      "aliases": [
+        "Igor Muratovich Akhba"
+      ],
+      "countryCode": "GEO",
+      "fullName": "Igor Akhba",
+      "id": "igor-akhba",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Igor_Akhba_(cropped_3x4).jpeg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2004-12-14",
+          "id": "igor-akhba-p1",
+          "ministry": "Ministry of Foreign Affairs of Abkhazia",
+          "portfolio": "foreign_affairs",
+          "startDate": "2004-07-28",
+          "title": "Minister for Foreign Affairs of Abkhazia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q983327"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Igor_Akhba"
+        }
+      ],
+      "summary": "Igor Muratovich Akhba was an Abkhaz diplomat and politician. From 2008 until 2021, he was the first ambassador of the Republic of Abkhazia to the Russian Federation, and in 2004 he was for a short time the Minister for Foreign Affairs of his nation.",
+      "wikidataId": "Q983327"
+    },
+    {
       "aliases": [],
       "countryCode": "GEO",
       "fullName": "Ilia Darchiashvili",
@@ -3537,7 +4595,7 @@
           "categories": [
             "minister"
           ],
-          "endDate": "2024-11-01",
+          "endDate": "2024-11-28",
           "id": "ilia-darchiashvili-p1",
           "ministry": "Ministry of Foreign Affairs of Georgia",
           "portfolio": "foreign_affairs",
@@ -3570,6 +4628,41 @@
       "wikidataId": "Q111487495"
     },
     {
+      "aliases": [
+        "Inal Batuvych Ardzinba"
+      ],
+      "countryCode": "GEO",
+      "fullName": "Inal Ardzinba",
+      "id": "inal-ardzinba",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Inal_Ardzinba_(cropped).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "inal-ardzinba-p1",
+          "ministry": "Ministry of Foreign Affairs of Abkhazia",
+          "portfolio": "foreign_affairs",
+          "startDate": "2021-11-18",
+          "title": "Minister for Foreign Affairs of Abkhazia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q18043980"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Inal_Ardzinba"
+        }
+      ],
+      "summary": "Inal Batuvych Ardzinba is an Abkhazian politician who was Minister for Foreign Affairs of Abkhazia from November 2021 to May 2024.",
+      "wikidataId": "Q18043980"
+    },
+    {
       "aliases": [],
       "countryCode": "GEO",
       "fullName": "Irakli Alasania",
@@ -3587,17 +4680,6 @@
           "portfolio": "defence",
           "startDate": "2012-10-25",
           "title": "Minister of Defence of Georgia"
-        },
-        {
-          "categories": [
-            "diplomat"
-          ],
-          "endDate": "2008-05-12",
-          "id": "irakli-alasania-p2",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2006-09-11",
-          "title": "Permanent Representative of Georgia to the United Nations"
         }
       ],
       "sources": [
@@ -3640,10 +4722,10 @@
           ],
           "endDate": null,
           "id": "irakli-chikovani-p2",
-          "ministry": "Ministry of Defense",
+          "ministry": "Ministry of Defense and Deputy Prime Minister",
           "portfolio": "defence",
-          "startDate": null,
-          "title": "Minister of Defense"
+          "startDate": "2026-12-01",
+          "title": "Minister of Defense and Deputy Prime Minister"
         },
         {
           "categories": [
@@ -3666,6 +4748,17 @@
           "portfolio": null,
           "startDate": "2020-12-11",
           "title": "Member of the Parliament of Georgia"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-12-01",
+          "id": "irakli-chikovani-p5",
+          "ministry": "Ministry of Defense",
+          "portfolio": "defence",
+          "startDate": null,
+          "title": "Minister of Defense"
         }
       ],
       "sources": [
@@ -4016,6 +5109,46 @@
       "wikidataId": "Q20556691"
     },
     {
+      "aliases": [],
+      "countryCode": "GEO",
+      "fullName": "Jansuch Nanba",
+      "id": "jansuch-nanba",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2020-04-28",
+          "id": "jansuch-nanba-p1",
+          "ministry": "Ministry of Finance of Abkhazia",
+          "portfolio": "finance",
+          "startDate": "2018-04-30",
+          "title": "Minister of Finance of Abkhazia"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2020-04-28",
+          "id": "jansuch-nanba-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2018-04-30",
+          "title": "Vice Premier of Abkhazia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q110974753"
+        }
+      ],
+      "summary": "Politician in Abkhazia.",
+      "wikidataId": "Q110974753"
+    },
+    {
       "aliases": [
         "Joni Khetsuriani"
       ],
@@ -4308,6 +5441,51 @@
     {
       "aliases": [],
       "countryCode": "GEO",
+      "fullName": "Konstantin Ozgan",
+      "id": "konstantin-ozgan",
+      "party": "Communist Party of the Soviet Union",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9E%D0%B7%D0%B3%D0%B0%D0%BD_%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD_%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD%D0%BE%D0%B2%D0%B8%D1%87.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1997-04-30",
+          "id": "konstantin-ozgan-p1",
+          "ministry": "Ministry of Foreign Affairs of Abkhazia",
+          "portfolio": "foreign_affairs",
+          "startDate": "1996-07-31",
+          "title": "Minister for Foreign Affairs of Abkhazia"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "konstantin-ozgan-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the People's Assembly of Abkhazia",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4331932"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Konstantin_Ozgan"
+        }
+      ],
+      "summary": "Konstantin Ozgan (Abkhaz: Константин Озган, Georgian: კონსტანტინე ოზგანი, romanized: k'onst'ant'ine ozgani) was a leading politician in Abkhazia serving i.a. as Supreme Soviet Chairman, Foreign Minister, Economy Minister, First Vice Premier and as Chairman of the Council of Elders of Abkhazia.",
+      "wikidataId": "Q4331932"
+    },
+    {
+      "aliases": [],
+      "countryCode": "GEO",
       "fullName": "Konstantine Kemularia",
       "id": "konstantine-kemularia",
       "party": null,
@@ -4491,6 +5669,39 @@
       "wikidataId": "Q2899601"
     },
     {
+      "aliases": [],
+      "countryCode": "GEO",
+      "fullName": "Leila Dzyba",
+      "id": "leila-dzyba",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2015-01-01",
+          "id": "leila-dzyba-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2014-10-22",
+          "title": "Chief of the Cabinet Staff"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q21933618"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Leila_Dzyba"
+        }
+      ],
+      "summary": "Leila Dzyba is a former Chief of the Cabinet Staff of Abkhazia. Dzyba was appointed on 22 October 2014 by newly elected President Raul Khajimba.",
+      "wikidataId": "Q21933618"
+    },
+    {
       "aliases": [
         "Aleks Aleksischwili"
       ],
@@ -4535,6 +5746,96 @@
       ],
       "summary": "Alesko Aleksishvili is a Georgian politician and businessman.",
       "wikidataId": "Q3652302"
+    },
+    {
+      "aliases": [
+        "Leonid Yurivich Dzapshba"
+      ],
+      "countryCode": "GEO",
+      "fullName": "Leonid Dzapshba",
+      "id": "leonid-dzapshba",
+      "party": "independent politician",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2016-08-16",
+          "id": "leonid-dzapshba-p1",
+          "ministry": "Ministry of Internal Affairs of Abkhazia",
+          "portfolio": "home_affairs",
+          "startDate": "2015-10-09",
+          "title": "Minister for Internal Affairs of Abkhazia"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2011-10-20",
+          "id": "leonid-dzapshba-p2",
+          "ministry": "Ministry of Internal Affairs of Abkhazia",
+          "portfolio": "home_affairs",
+          "startDate": "2011-05-29",
+          "title": "Minister for Internal Affairs of Abkhazia"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2011-05-29",
+          "id": "leonid-dzapshba-p3",
+          "ministry": "Ministry of Internal Affairs of Abkhazia",
+          "portfolio": "home_affairs",
+          "startDate": "2010-09-22",
+          "title": "Minister for Internal Affairs of Abkhazia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4160952"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Leonid_Dzapshba"
+        }
+      ],
+      "summary": "Leonid Yurivich Dzapshba is a two-time Minister for Internal Affairs of Abkhazia, a former Presidential candidate and the former head of the Football Federation of Abkhazia.",
+      "wikidataId": "Q4160952"
+    },
+    {
+      "aliases": [],
+      "countryCode": "GEO",
+      "fullName": "Lev Kvitsinia",
+      "id": "lev-kvitsinia",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2020-04-29",
+          "id": "lev-kvitsinia-p1",
+          "ministry": "Ministry of Emergency Siutations of Abkhazia",
+          "portfolio": null,
+          "startDate": "2014-10-17",
+          "title": "Minister of Emergency Siutations of Abkhazia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q21933987"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Lev_Kvitsinia"
+        }
+      ],
+      "summary": "Lev Kvitsinia is the current Minister for Emergency Situations of Abkhazia. Kvitsinia was Head of the Office for Emergency Situations when on 21 July 2014, following the May 2014 Revolution, it was transformed into a full-fledged Ministry and Kvitsinia appointed as acting Minister by acting President Valeri Bganba.",
+      "wikidataId": "Q21933987"
     },
     {
       "aliases": [
@@ -4847,10 +6148,10 @@
           ],
           "endDate": null,
           "id": "maka-bochorishvili-p2",
-          "ministry": "Ministry of Foreign Affairs",
+          "ministry": "Ministry of Foreign Affairs and Deputy Prime Minister",
           "portfolio": "foreign_affairs",
-          "startDate": "2024-12-01",
-          "title": "Minister of Foreign Affairs"
+          "startDate": "2026-12-01",
+          "title": "Minister of Foreign Affairs and Deputy Prime Minister"
         },
         {
           "categories": [
@@ -4871,8 +6172,19 @@
           "id": "maka-bochorishvili-p4",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2020-12-13",
+          "startDate": "2020-12-11",
           "title": "Member of the Parliament of Georgia"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-12-01",
+          "id": "maka-bochorishvili-p5",
+          "ministry": "Ministry of Foreign Affairs",
+          "portfolio": "foreign_affairs",
+          "startDate": null,
+          "title": "Minister of Foreign Affairs"
         }
       ],
       "sources": [
@@ -4964,10 +6276,10 @@
           ],
           "endDate": null,
           "id": "mariam-kvrivishvili-p1",
-          "ministry": "Ministry of Economy and Sustainable Development",
+          "ministry": "Ministry of Economy and Sustainable Development and Deputy Prime Minister",
           "portfolio": "trade",
-          "startDate": "2025-06-24",
-          "title": "Minister of Economy and Sustainable Development"
+          "startDate": "2026-12-01",
+          "title": "Minister of Economy and Sustainable Development and Deputy Prime Minister"
         },
         {
           "categories": [
@@ -4982,14 +6294,14 @@
         },
         {
           "categories": [
-            "legislator"
+            "minister"
           ],
-          "endDate": "2021-05-25",
+          "endDate": "2026-12-01",
           "id": "mariam-kvrivishvili-p3",
-          "ministry": null,
-          "portfolio": null,
-          "startDate": "2020-12-13",
-          "title": "Member of the Parliament of Georgia"
+          "ministry": "Ministry of Economy and Sustainable Development",
+          "portfolio": "trade",
+          "startDate": null,
+          "title": "Minister of Economy and Sustainable Development"
         },
         {
           "categories": [
@@ -5000,6 +6312,17 @@
           "ministry": null,
           "portfolio": null,
           "startDate": "2020-12-11",
+          "title": "Member of the Parliament of Georgia"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2021-05-25",
+          "id": "mariam-kvrivishvili-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2020-12-13",
           "title": "Member of the Parliament of Georgia"
         }
       ],
@@ -5015,6 +6338,72 @@
       ],
       "summary": "Mariam Kvrivishvili (born 11 June 1990 in Tbilisi) is a Georgian politician and Minister of Economy and Sustainable Development of Georgia since 2025.",
       "wikidataId": "Q103864117"
+    },
+    {
+      "aliases": [],
+      "countryCode": "GEO",
+      "fullName": "Marina Pilia",
+      "id": "marina-pilia",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2020-07-06",
+          "id": "marina-pilia-p1",
+          "ministry": "Ministry of Justice of Abkhazia",
+          "portfolio": "justice",
+          "startDate": "2014-10-17",
+          "title": "Minister of Justice of Abkhazia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q21934112"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Marina_Pilia"
+        }
+      ],
+      "summary": "Marina Pilia is the current Minister for Justice of Abkhazia. Pilia was appointed on 17 October 2014 by newly elected President Raul Khajimba.",
+      "wikidataId": "Q21934112"
+    },
+    {
+      "aliases": [],
+      "countryCode": "GEO",
+      "fullName": "Maxim Gvinjia",
+      "id": "maxim-gvinjia",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2011-10-11",
+          "id": "maxim-gvinjia-p1",
+          "ministry": "Ministry of Foreign Affairs of Abkhazia",
+          "portfolio": "foreign_affairs",
+          "startDate": "2010-02-26",
+          "title": "Minister for Foreign Affairs of Abkhazia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q58314"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Maxim_Gvinjia"
+        }
+      ],
+      "summary": "Maxim Gvinjia (Abkhaz: Максим Ӷәынџьиа, Georgian: მაქსიმ ღვინჯია) is the former Minister of Foreign Affairs of Abkhazia. Before he was appointed on 26 February 2010 to replace Sergei Shamba, Gvinjia had served as Deputy Minister for Foreign Affairs since 1 March 2004.",
+      "wikidataId": "Q58314"
     },
     {
       "aliases": [
@@ -5247,7 +6636,7 @@
           "url": "https://www.wikidata.org/wiki/Q24007999"
         }
       ],
-      "summary": "Economist, Soviet Union.",
+      "summary": "",
       "wikidataId": "Q24007999"
     },
     {
@@ -5482,6 +6871,39 @@
     {
       "aliases": [],
       "countryCode": "GEO",
+      "fullName": "Mukhamed Kilba",
+      "id": "mukhamed-kilba",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2020-01-21",
+          "id": "mukhamed-kilba-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2014-10-28",
+          "title": "Secretary of the Security Council"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q21933968"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mukhamed_Kilba"
+        }
+      ],
+      "summary": "Mukhamed Setbievich Kilba is the current Secretary of the Security Council of Abkhazia. Kilba was appointed on 28 October 2014 by newly elected President Raul Khajimba.",
+      "wikidataId": "Q21933968"
+    },
+    {
+      "aliases": [],
+      "countryCode": "GEO",
       "fullName": "Murman Omanidze",
       "id": "murman-omanidze",
       "party": "independent politician",
@@ -5529,7 +6951,7 @@
       "countryCode": "GEO",
       "fullName": "Nika Gvaramia",
       "id": "nika-gvaramia",
-      "party": "Akhali",
+      "party": "Ahali",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nika_Gvaramia_2_(cropped).jpg?width=160",
       "positions": [
         {
@@ -5623,6 +7045,39 @@
       ],
       "summary": "Nikoloz \"Nika\" Rurua (Georgian: ნიკოლოზ (ნიკა) რურუა; 17 March 1968 – 4 December 2018) was a Georgian politician, and a member of the Cabinet of Georgia in the capacity of Minister of Culture and Monument Protection of Georgia, from 10 October 2008 until 25 October 2012. Rurua previously served as the Deputy Chairman of the Committee for Defence and Security of the Parliament of Georgia.",
       "wikidataId": "Q3646628"
+    },
+    {
+      "aliases": [],
+      "countryCode": "GEO",
+      "fullName": "Nikolai Achba",
+      "id": "nikolai-achba",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2015-04-08",
+          "id": "nikolai-achba-p1",
+          "ministry": "Ministry of Economy of Abkhazia",
+          "portfolio": "trade",
+          "startDate": "2014-10-15",
+          "title": "Minister for Economy of Abkhazia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q21933996"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nikolai_Achba"
+        }
+      ],
+      "summary": "Nikolai Vladimirovich Achba (Russian: Николай Владимирович Ачба) is a former Minister for Economy of Abkhazia. Achba was appointed on 15 October 2014 by newly elected President Raul Khajimba.",
+      "wikidataId": "Q21933996"
     },
     {
       "aliases": [],
@@ -5826,6 +7281,35 @@
     {
       "aliases": [],
       "countryCode": "GEO",
+      "fullName": "Oleg Arshba",
+      "id": "oleg-arshba",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2016-10-04",
+          "id": "oleg-arshba-p1",
+          "ministry": "Ministry of Foreign Affairs of Abkhazia",
+          "portfolio": "foreign_affairs",
+          "startDate": "2016-09-20",
+          "title": "Minister for Foreign Affairs of Abkhazia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q110969349"
+        }
+      ],
+      "summary": "Abkhaz politician.",
+      "wikidataId": "Q110969349"
+    },
+    {
+      "aliases": [],
+      "countryCode": "GEO",
       "fullName": "Oleg Gagloev",
       "id": "oleg-gagloev",
       "party": null,
@@ -5880,6 +7364,63 @@
       ],
       "summary": "Georgian politician.",
       "wikidataId": "Q20557354"
+    },
+    {
+      "aliases": [
+        "Otar Mikhailovich Khetsia"
+      ],
+      "countryCode": "GEO",
+      "fullName": "Otar Khetsia",
+      "id": "otar-khetsia",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2014-08-04",
+          "id": "otar-khetsia-p1",
+          "ministry": "Ministry of Internal Affairs of Abkhazia",
+          "portfolio": "home_affairs",
+          "startDate": "2014-06-01",
+          "title": "Minister for Internal Affairs of Abkhazia"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2014-06-01",
+          "id": "otar-khetsia-p2",
+          "ministry": "Ministry of Internal Affairs of Abkhazia",
+          "portfolio": "home_affairs",
+          "startDate": "2011-10-20",
+          "title": "Minister for Internal Affairs of Abkhazia"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2010-08-20",
+          "id": "otar-khetsia-p3",
+          "ministry": "Ministry of Internal Affairs of Abkhazia",
+          "portfolio": "home_affairs",
+          "startDate": "2005-02-25",
+          "title": "Minister for Internal Affairs of Abkhazia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4497422"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Otar_Khetsia"
+        }
+      ],
+      "summary": "Otar Mikhailovich Khetsia has twice been Minister of Internal Affairs of Abkhazia.",
+      "wikidataId": "Q4497422"
     },
     {
       "aliases": [],
@@ -6075,6 +7616,68 @@
     {
       "aliases": [],
       "countryCode": "GEO",
+      "fullName": "Rafik Otyrba",
+      "id": "rafik-otyrba",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2015-04-08",
+          "id": "rafik-otyrba-p1",
+          "ministry": "Ministry of Agriculture of Abkhazia",
+          "portfolio": "agriculture",
+          "startDate": "2014-10-15",
+          "title": "Minister of Agriculture of Abkhazia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q21933471"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Rafik_Otyrba"
+        }
+      ],
+      "summary": "Rafik Otyrba is a former Minister for Agriculture of Abkhazia. Otyrba was appointed on 15 October 2014 by newly elected President Raul Khajimba.",
+      "wikidataId": "Q21933471"
+    },
+    {
+      "aliases": [],
+      "countryCode": "GEO",
+      "fullName": "Ramin Gablaia",
+      "id": "ramin-gablaia",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2010-09-20",
+          "id": "ramin-gablaia-p1",
+          "ministry": "Ministry of Internal Affairs of Abkhazia",
+          "portfolio": "home_affairs",
+          "startDate": "2010-08-12",
+          "title": "Minister for Internal Affairs of Abkhazia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q110974834"
+        }
+      ],
+      "summary": "",
+      "wikidataId": "Q110974834"
+    },
+    {
+      "aliases": [],
+      "countryCode": "GEO",
       "fullName": "Rati Bregadze",
       "id": "rati-bregadze",
       "party": null,
@@ -6107,39 +7710,82 @@
     },
     {
       "aliases": [
-        "Raul Jumkovich Khajimba",
-        "Raul Khadzhimba"
+        "Rauf Aslanovich Tsimtsba"
       ],
       "countryCode": "GEO",
-      "fullName": "Raul Khadjimba",
-      "id": "raul-khadjimba",
-      "party": "Forum for the National Unity of Abkhazia",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Raul_Khajimba_2015.jpg?width=160",
+      "fullName": "Rauf Tsimtsba",
+      "id": "rauf-tsimtsba",
+      "party": null,
+      "photoUrl": null,
       "positions": [
         {
           "categories": [
             "minister"
           ],
-          "endDate": "2003-04-22",
-          "id": "raul-khadjimba-p1",
-          "ministry": "Ministry of Defence of Abkhazia",
-          "portfolio": "defence",
-          "startDate": "2002-12-19",
-          "title": "Minister for Defence of Abkhazia"
+          "endDate": "2016-11-01",
+          "id": "rauf-tsimtsba-p1",
+          "ministry": "Ministry of Taxes of Abkhazia",
+          "portfolio": null,
+          "startDate": "2015-04-08",
+          "title": "Minister of Taxes of Abkhazia"
         }
       ],
       "sources": [
         {
           "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q1359023"
+          "url": "https://www.wikidata.org/wiki/Q4505729"
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Raul_Khajimba"
+          "url": "https://en.wikipedia.org/wiki/Rauf_Tsimtsba"
         }
       ],
-      "summary": "Raul Jumkovich Khajimba is an Abkhazian politician who served as President of Abkhazia from 25 September 2014 until 12 January 2020. He was also Chairman of the Forum for the National Unity of Abkhazia from 2010 to 2015.",
-      "wikidataId": "Q1359023"
+      "summary": "Rauf Aslanovich Tsimtsba was the third Minister for Taxes and Fees of Abkhazia, serving between 2011 and 2016 in the Governments of President Bagapsh, President Ankvab and President Khajimba. Tsimtsba was originally appointed on 4 April 2011 by Sergei Bagapsh to succeed Vakhtang Pipia, who had been appointed Vice Premier on 30 March.",
+      "wikidataId": "Q4505729"
+    },
+    {
+      "aliases": [],
+      "countryCode": "GEO",
+      "fullName": "Raul Lolua",
+      "id": "raul-lolua",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2015-05-14",
+          "id": "raul-lolua-p1",
+          "ministry": "Ministry of Internal Affairs of Abkhazia",
+          "portfolio": "home_affairs",
+          "startDate": "2014-10-15",
+          "title": "Minister for Internal Affairs of Abkhazia"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2014-10-15",
+          "id": "raul-lolua-p2",
+          "ministry": "Ministry of Internal Affairs of Abkhazia",
+          "portfolio": "home_affairs",
+          "startDate": "2014-08-04",
+          "title": "Minister for Internal Affairs of Abkhazia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q21933592"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Raul_Lolua"
+        }
+      ],
+      "summary": "Raul Lolua (Russian: Рауль Валериевич Лолуа) is a former Minister for Internal Affairs of Abkhazia. Following the May 2014 Revolution, Lolua, previously Head of the State Security Service's Special Forces Centre, was appointed First Deputy Minister for Internal Affairs on 9 June 2014 and charged with carrying out the duties of Minister Otar Khetsia, who was (put) on paid leave.",
+      "wikidataId": "Q21933592"
     },
     {
       "aliases": [],
@@ -6209,6 +7855,39 @@
       ],
       "summary": "",
       "wikidataId": "Q20556997"
+    },
+    {
+      "aliases": [],
+      "countryCode": "GEO",
+      "fullName": "Ruslan Ajba",
+      "id": "ruslan-ajba",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2019-10-28",
+          "id": "ruslan-ajba-p1",
+          "ministry": "Ministry of Labour of Abkhazia",
+          "portfolio": "labour",
+          "startDate": "2016-08-23",
+          "title": "Minister of Labour of Abkhazia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q26704968"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ruslan_Ajba"
+        }
+      ],
+      "summary": "Ruslan Ajba is the current Minister for Labour, Employment and Social Security of Abkhazia.",
+      "wikidataId": "Q26704968"
     },
     {
       "aliases": [],
@@ -6355,6 +8034,53 @@
       "wikidataId": "Q24008066"
     },
     {
+      "aliases": [
+        "Sokrat Rachevich Jinjolia"
+      ],
+      "countryCode": "GEO",
+      "fullName": "Sokrat Jinjolia",
+      "id": "sokrat-jinjolia",
+      "party": "Communist Party of the Soviet Union",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1994-11-26",
+          "id": "sokrat-jinjolia-p1",
+          "ministry": "Ministry of Foreign Affairs of Abkhazia",
+          "portfolio": "foreign_affairs",
+          "startDate": "1993-09-23",
+          "title": "Minister for Foreign Affairs of Abkhazia"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "sokrat-jinjolia-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the People's Assembly of Abkhazia",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4160321"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sokrat_Jinjolia"
+        }
+      ],
+      "summary": "Sokrat Rachevich Jinjolia was the second prime minister and the second foreign minister of the internationally unrecognised Republic of Abkhazia from 12 December 1993 to 26 November 1994. He has also been the speaker of the People's Assembly of Abkhazia from 1996 until he lost his seat in the 2002 parliamentary elections to Anatoly Khashba, and was succeeded by Nugzar Ashuba.",
+      "wikidataId": "Q4160321"
+    },
+    {
       "aliases": [],
       "countryCode": "GEO",
       "fullName": "Sulkhan Tamazashvili",
@@ -6439,6 +8165,52 @@
       ],
       "summary": "Sultan Aslambekovich Sosnaliyev was a Soviet Army officer of Circassian ethnicity who served as a commander of Abkhaz and North Caucasian forces during the War in Abkhazia and as the defence minister of Abkhazia in 1993–1996 and 2005–2007.",
       "wikidataId": "Q4429490"
+    },
+    {
+      "aliases": [
+        "Սուրէն Քերսելեան"
+      ],
+      "countryCode": "GEO",
+      "fullName": "Suren Kerselyan",
+      "id": "suren-kerselyan",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2016-08-23",
+          "id": "suren-kerselyan-p1",
+          "ministry": "Ministry of Labour of Abkhazia",
+          "portfolio": "labour",
+          "startDate": "2014-10-15",
+          "title": "Minister of Labour of Abkhazia"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2015-04-08",
+          "id": "suren-kerselyan-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2014-10-15",
+          "title": "Vice Premier of Abkhazia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q21933959"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Suren_Kerselyan"
+        }
+      ],
+      "summary": "Suren Kerselyan is a former Vice Premier and Minister for Labour, Employment and Social Security of Abkhazia. Kerselyan was appointed as Vice Premier and Labour Minister on 15 October 2014 by newly elected president Raul Khajimba, in the cabinet of Prime Minister Beslan Butba.",
+      "wikidataId": "Q21933959"
     },
     {
       "aliases": [],
@@ -6565,6 +8337,35 @@
       ],
       "summary": "Politician.",
       "wikidataId": "Q20560828"
+    },
+    {
+      "aliases": [],
+      "countryCode": "GEO",
+      "fullName": "Tamaz Tsakhnakia",
+      "id": "tamaz-tsakhnakia",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2020-04-29",
+          "id": "tamaz-tsakhnakia-p1",
+          "ministry": "Ministry of Health of Abkhazia",
+          "portfolio": "health",
+          "startDate": "2017-06-05",
+          "title": "Minister of Health of Abkhazia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q110974999"
+        }
+      ],
+      "summary": "Politician in Abkhazia.",
+      "wikidataId": "Q110974999"
     },
     {
       "aliases": [],
@@ -6711,6 +8512,39 @@
       ],
       "summary": "Tengiz Kitovani was a Georgian politician and military officer who was a prominent military figure in the Georgian Civil War (1991–1993) when he commanded the Georgian National Guard. Kitovani also served as a minister of defense until being gradually sidelined by Eduard Shevardnadze who had earlier been invited to lead the nation after a successful coup d'etat launched by Kitovani and his allies against President Zviad Gamsakhurdia.",
       "wikidataId": "Q967713"
+    },
+    {
+      "aliases": [],
+      "countryCode": "GEO",
+      "fullName": "Timur Eshba",
+      "id": "timur-eshba",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2016-08-24",
+          "id": "timur-eshba-p1",
+          "ministry": "Ministry of Agriculture of Abkhazia",
+          "portfolio": "agriculture",
+          "startDate": "2015-04-08",
+          "title": "Minister of Agriculture of Abkhazia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q21934028"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Timur_Eshba"
+        }
+      ],
+      "summary": "Timur Eshba is a former Minister for Agriculture of Abkhazia. He was appointed by President Raul Khajimba on 8 April 2015 into the cabinet of new prime minister Artur Mikvabia, succeeding Rafik Otyrba.",
+      "wikidataId": "Q21934028"
     },
     {
       "aliases": [
@@ -6877,6 +8711,41 @@
       "wikidataId": "Q24008061"
     },
     {
+      "aliases": [
+        "Valeri Karlovich Chechelashvili"
+      ],
+      "countryCode": "GEO",
+      "fullName": "Valeriy Chechelashvili",
+      "id": "valeriy-chechelashvili",
+      "party": "Free Democrats",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2015-05-03-ValeriChechelashvili.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2005-06-29",
+          "id": "valeriy-chechelashvili-p1",
+          "ministry": "Ministry of Finance of Georgia",
+          "portfolio": "finance",
+          "startDate": "2005-02-17",
+          "title": "Minister of Finance of Georgia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1566136"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Valeriy_Chechelashvili"
+        }
+      ],
+      "summary": "Valeri Karlovich Chechelashvili is a Georgian diplomat and politician. Born in Tbilisi, in 1983, Chechelashvili received his master's degree from the faculty of International relations and law of Kyiv University.",
+      "wikidataId": "Q1566136"
+    },
+    {
       "aliases": [],
       "countryCode": "GEO",
       "fullName": "Valery Gazzaev",
@@ -7003,6 +8872,42 @@
       ],
       "summary": "Vera Kobalia (Georgian: ვერა ქობალია) (born 24 August 1981) is a Georgian politician who has served in the Cabinet of Georgia as the country's Minister of Economy and Sustainable Development from 2 July 2010 to 25 October 2012.",
       "wikidataId": "Q2428520"
+    },
+    {
+      "aliases": [
+        "Chirikba, Vi︠a︡cheslav Andreevich",
+        "Chrygba, Viacheslav"
+      ],
+      "countryCode": "GEO",
+      "fullName": "Viacheslav Chirikba",
+      "id": "viacheslav-chirikba",
+      "party": "independent politician",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2016-09-20",
+          "id": "viacheslav-chirikba-p1",
+          "ministry": "Ministry of Foreign Affairs of Abkhazia",
+          "portfolio": "foreign_affairs",
+          "startDate": "2011-10-11",
+          "title": "Minister for Foreign Affairs of Abkhazia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4516175"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Viacheslav_Chirikba"
+        }
+      ],
+      "summary": "Viacheslav Chirikba is a linguist and politician from Abkhazia. He was Minister for Foreign Affairs of Abkhazia between 2011 and 2016.",
+      "wikidataId": "Q4516175"
     },
     {
       "aliases": [
@@ -7137,9 +9042,13 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q110974709"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Vladimir_Anua"
         }
       ],
-      "summary": "",
+      "summary": "Vladimir Anua is an Abkhaz politician and army general who served as the Minister of Defence of the disputed Republic of Abkhazia from 2020 to 2026.",
       "wikidataId": "Q110974709"
     },
     {
@@ -7156,8 +9065,19 @@
           "categories": [
             "minister"
           ],
-          "endDate": "1993-04-25",
+          "endDate": "1993-09-23",
           "id": "vladimir-arshba-p1",
+          "ministry": "Ministry of Foreign Affairs of Abkhazia",
+          "portfolio": "foreign_affairs",
+          "startDate": "1993-05-17",
+          "title": "Minister for Foreign Affairs of Abkhazia"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1993-04-25",
+          "id": "vladimir-arshba-p2",
           "ministry": "Ministry of Defence of Abkhazia",
           "portfolio": "defence",
           "startDate": "1992-10-11",
@@ -7401,6 +9321,41 @@
       "wikidataId": "Q2899592"
     },
     {
+      "aliases": [
+        "Zurab Mikhailovich Agumava"
+      ],
+      "countryCode": "GEO",
+      "fullName": "Zurab Agumava",
+      "id": "zurab-agumava",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2001-11-01",
+          "id": "zurab-agumava-p1",
+          "ministry": "Ministry of Internal Affairs of Abkhazia",
+          "portfolio": "home_affairs",
+          "startDate": "2001-07-02",
+          "title": "Minister for Internal Affairs of Abkhazia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4057171"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Zurab_Agumava"
+        }
+      ],
+      "summary": "Zurab Mikhailovich Agumava is the head of the Supreme Court and a former politician from Abkhazia.",
+      "wikidataId": "Q4057171"
+    },
+    {
       "aliases": [],
       "countryCode": "GEO",
       "fullName": "Zurab Alavidze",
@@ -7457,6 +9412,68 @@
       ],
       "summary": "Georgian Politician.",
       "wikidataId": "Q110420479"
+    },
+    {
+      "aliases": [],
+      "countryCode": "GEO",
+      "fullName": "Zurab Margania",
+      "id": "zurab-margania",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2020-05-12",
+          "id": "zurab-margania-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2014-09-29",
+          "title": "Head of the State Security Service"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q21934050"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Zurab_Margania"
+        }
+      ],
+      "summary": "Zurab Margania is the current Chairman of the State Security Service of Abkhazia. He was appointed on 29 September 2014 by newly elected President Raul Khajimba.",
+      "wikidataId": "Q21934050"
+    },
+    {
+      "aliases": [],
+      "countryCode": "GEO",
+      "fullName": "Zurab Maršanija",
+      "id": "zurab-marsanija",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2017-09-04",
+          "id": "zurab-marsanija-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2017-02-10",
+          "title": "Chief of the Cabinet Staff"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q110974800"
+        }
+      ],
+      "summary": "Politician in Abkhazia.",
+      "wikidataId": "Q110974800"
     },
     {
       "aliases": [],
@@ -7723,7 +9740,7 @@
       "fullName": "Niko Lekishvili",
       "id": "niko-lekishvili",
       "party": "Union of Citizens of Georgia",
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Niko_Lekishvili_(2022).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -7924,6 +9941,75 @@
       "wikidataId": "Q63247681"
     },
     {
+      "aliases": [
+        "Raul Jumkovich Khajimba",
+        "Raul Khadzhimba"
+      ],
+      "countryCode": "GEO",
+      "fullName": "Raul Khadjimba",
+      "id": "raul-khadjimba",
+      "party": "Forum for the National Unity of Abkhazia",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Raul_Khajimba_2015.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2020-01-12",
+          "id": "raul-khadjimba-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2014-09-25",
+          "title": "President of Abkhazia"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": "2014-10-07",
+          "id": "raul-khadjimba-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2012-04-03",
+          "title": "Member of the People's Assembly of Abkhazia"
+        },
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": "2004-10-06",
+          "id": "raul-khadjimba-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2003-04-22",
+          "title": "Prime Minister of Abkhazia"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2003-04-22",
+          "id": "raul-khadjimba-p4",
+          "ministry": "Ministry of Defence of Abkhazia",
+          "portfolio": "defence",
+          "startDate": "2002-12-19",
+          "title": "Minister for Defence of Abkhazia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1359023"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Raul_Khajimba"
+        }
+      ],
+      "summary": "Raul Jumkovich Khajimba is an Abkhazian politician who served as President of Abkhazia from 25 September 2014 until 12 January 2020. He was also Chairman of the Forum for the National Unity of Abkhazia from 2010 to 2015.",
+      "wikidataId": "Q1359023"
+    },
+    {
       "aliases": [],
       "countryCode": "GEO",
       "fullName": "Tamaz Boroshvili",
@@ -8048,49 +10134,83 @@
     },
     {
       "aliases": [
-        "Valeri Karlovich Chechelashvili"
+        "Aleksandr Zolotinskovich Ankvab"
       ],
       "countryCode": "GEO",
-      "fullName": "Valeriy Chechelashvili",
-      "id": "valeriy-chechelashvili",
-      "party": "Free Democrats",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2015-05-03-ValeriChechelashvili.jpg?width=160",
+      "fullName": "Alexander Ankvab",
+      "id": "alexander-ankvab",
+      "party": "Aitaira",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%90%D0%BD%D0%BA%D0%B2%D0%B0%D0%B1_03_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
-            "diplomat"
+            "regional_leader"
           ],
-          "endDate": "2005-11-01",
-          "id": "valeriy-chechelashvili-p1",
+          "endDate": "2024-11-20",
+          "id": "alexander-ankvab-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "2005-07-01",
-          "title": "Permanent Representative of Georgia to the United Nations"
+          "startDate": "2020-04-23",
+          "title": "Prime Minister of Abkhazia"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2014-06-01",
+          "id": "alexander-ankvab-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2011-05-29",
+          "title": "President of Abkhazia"
+        },
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": "2010-02-13",
+          "id": "alexander-ankvab-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2005-02-14",
+          "title": "Prime Minister of Abkhazia"
         },
         {
           "categories": [
             "minister"
           ],
-          "endDate": "2005-06-29",
-          "id": "valeriy-chechelashvili-p2",
-          "ministry": "Ministry of Finance of Georgia",
-          "portfolio": "finance",
-          "startDate": "2005-02-17",
-          "title": "Minister of Finance of Georgia"
+          "endDate": "1993-01-01",
+          "id": "alexander-ankvab-p4",
+          "ministry": "Ministry of Internal Affairs of Abkhazia",
+          "portfolio": "home_affairs",
+          "startDate": "1992-06-24",
+          "title": "Minister for Internal Affairs of Abkhazia"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "alexander-ankvab-p5",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the People's Assembly of Abkhazia",
+          "undated": true
         }
       ],
       "sources": [
         {
           "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q1566136"
+          "url": "https://www.wikidata.org/wiki/Q313355"
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Valeriy_Chechelashvili"
+          "url": "https://en.wikipedia.org/wiki/Alexander_Ankvab"
         }
       ],
-      "summary": "Valeri Karlovich Chechelashvili is a Georgian diplomat and politician. Born in Tbilisi, in 1983, Chechelashvili received his master's degree from the faculty of International relations and law of Kyiv University.",
-      "wikidataId": "Q1566136"
+      "summary": "Aleksandr Zolotinskovich Ankvab is an Abkhaz politician and businessman who was the president of Abkhazia from 29 May 2011 until his resignation on 1 June 2014. He previously served as prime minister from 2005 to 2010 and as vice-president from 2010 to 2011 during the presidency of Sergei Bagapsh.",
+      "wikidataId": "Q313355"
     },
     {
       "aliases": [
@@ -8596,6 +10716,128 @@
       "wikidataId": "Q6400911"
     },
     {
+      "aliases": [],
+      "countryCode": "GEO",
+      "fullName": "Leonid Lakerbaia",
+      "id": "leonid-lakerbaia",
+      "party": "Aitaira",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": "2014-06-02",
+          "id": "leonid-lakerbaia-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2011-09-27",
+          "title": "Prime Minister of Abkhazia"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1996-07-31",
+          "id": "leonid-lakerbaia-p2",
+          "ministry": "Ministry of Foreign Affairs of Abkhazia",
+          "portfolio": "foreign_affairs",
+          "startDate": "1995-06-29",
+          "title": "Minister for Foreign Affairs of Abkhazia"
+        },
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "leonid-lakerbaia-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Member of the People's Assembly of Abkhazia",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q2996248"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Leonid_Lakerbaia"
+        }
+      ],
+      "summary": "Leonid Ivanovich Lakerbaia is an Abkhazian politician who was the prime minister of Abkhazia in the Government of President Ankvab from 27 September 2011 until his resignation on 2 June 2014 following the 2014 Abkhazian political crisis. Lakerbaia is also chairman of the socio-political movement Aitaira (since 2001).",
+      "wikidataId": "Q2996248"
+    },
+    {
+      "aliases": [],
+      "countryCode": "GEO",
+      "fullName": "Mamuka Mdinaradze",
+      "id": "mamuka-mdinaradze",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mdinaradzemamuka.png?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "mamuka-mdinaradze-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2020-12-13",
+          "title": "Member of the Parliament of Georgia"
+        },
+        {
+          "categories": [
+            "deputy_leader"
+          ],
+          "endDate": "2026-12-01",
+          "id": "mamuka-mdinaradze-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": null,
+          "title": "Deputy Prime Minister"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-08-27",
+          "id": "mamuka-mdinaradze-p3",
+          "ministry": "Ministry of Regional Development of Georgia",
+          "portfolio": null,
+          "startDate": "2026-07-30",
+          "title": "Minister of Regional Development of Georgia"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2026-08-27",
+          "id": "mamuka-mdinaradze-p4",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2026-04-30",
+          "title": "Vice Prime Minister of Georgia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CIA World Leaders",
+          "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/georgia/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mamuka_Mdinaradze"
+        }
+      ],
+      "summary": "Mamuka Mdinaradze is a Georgian lawyer and former politician. A leading figure and frequent spokesperson for the ruling Georgian Dream party, he was a member of the Parliament of Georgia from 2016 to 2025, chaired the party's parliamentary faction, led the parliamentary majority, and served as Georgian Dream's executive secretary from 2021 to 2025.",
+      "wikidataId": "Q97249491"
+    },
+    {
       "aliases": [
         "Mikhail Saakashvili",
         "Mixeil Saak'ashvili"
@@ -8610,6 +10852,7 @@
           "categories": [
             "regional_leader"
           ],
+          "countryCode": "UKR",
           "endDate": "2016-11-09",
           "id": "mikheil-saakashvili-p1",
           "ministry": null,
@@ -8732,6 +10975,72 @@
       ],
       "summary": "Ramaz Nikolaishvili is a Georgian politician who has served as Governor of Guria and Deputy Minister of Defense in 2008, Chairman of the Roads Department from 2008–2010, Minister of Infrastructure and Regional Development from 2010–2012, and Member of Parliament from 2012–2025. Starting his career in domestic intelligence through his work for the Financial Police where he led investigations into currency counterfeiting, he was appointed to serve a brief term in 2008 as Governor of Guria, before becoming Deputy Minister of Defense during the 2008 Russo-Georgian War.",
       "wikidataId": "Q7289143"
+    },
+    {
+      "aliases": [],
+      "countryCode": "GEO",
+      "fullName": "Sergei Shamba",
+      "id": "sergei-shamba",
+      "party": "United Abkhazia",
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "endDate": null,
+          "id": "sergei-shamba-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2014-12-28",
+          "title": "Member of the People's Assembly of Abkhazia"
+        },
+        {
+          "categories": [
+            "regional_leader"
+          ],
+          "endDate": "2011-09-27",
+          "id": "sergei-shamba-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2010-02-13",
+          "title": "Prime Minister of Abkhazia"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2010-02-26",
+          "id": "sergei-shamba-p3",
+          "ministry": "Ministry of Foreign Affairs of Abkhazia",
+          "portfolio": "foreign_affairs",
+          "startDate": "2004-12-14",
+          "title": "Minister for Foreign Affairs of Abkhazia"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2004-06-18",
+          "id": "sergei-shamba-p4",
+          "ministry": "Ministry of Foreign Affairs of Abkhazia",
+          "portfolio": "foreign_affairs",
+          "startDate": "1997-04-30",
+          "title": "Minister for Foreign Affairs of Abkhazia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q737435"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sergei_Shamba"
+        }
+      ],
+      "summary": "Sergei Miron-ipa Shamba is an Abkhaz politician. He is currently a member of the People's Assembly of Abkhazia and Chairman of United Abkhazia.",
+      "wikidataId": "Q737435"
     },
     {
       "aliases": [],
@@ -9026,8 +11335,19 @@
           "categories": [
             "minister"
           ],
-          "endDate": "2017-07-10",
+          "endDate": "2017-07-12",
           "id": "kakha-kaladze-p2",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2012-10-25",
+          "title": "Vice Prime Minister of Georgia"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "2017-07-10",
+          "id": "kakha-kaladze-p3",
           "ministry": "Ministry of Energy",
           "portfolio": "energy",
           "startDate": "2012-10-25",
@@ -9038,7 +11358,7 @@
             "legislator"
           ],
           "endDate": "2016-11-30",
-          "id": "kakha-kaladze-p3",
+          "id": "kakha-kaladze-p4",
           "ministry": null,
           "portfolio": null,
           "startDate": "2016-11-18",
@@ -9049,7 +11369,7 @@
             "legislator"
           ],
           "endDate": "2012-11-07",
-          "id": "kakha-kaladze-p4",
+          "id": "kakha-kaladze-p5",
           "ministry": null,
           "portfolio": null,
           "startDate": "2012-10-21",
@@ -14776,8 +17096,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -22200,8 +24520,8 @@
       "endDate": "2016-06-18",
       "engagements": [],
       "eventName": null,
-      "id": "salome-zourabichvili--2016-06-18--VAT",
-      "officialId": "salome-zourabichvili",
+      "id": "salome-zourabichvili-fra--2016-06-18--VAT",
+      "officialId": "salome-zourabichvili-fra",
       "purpose": "Pope Francis met Georgia’s President Salomé Zourabichvili to discuss bilateral ties, culture, science, education, the Church’s role, and re…",
       "sources": [
         {
@@ -22228,8 +24548,8 @@
       "endDate": "2019-01-21",
       "engagements": [],
       "eventName": null,
-      "id": "salome-zourabichvili--2019-01-21--BEL",
-      "officialId": "salome-zourabichvili",
+      "id": "salome-zourabichvili-fra--2019-01-21--BEL",
+      "officialId": "salome-zourabichvili-fra",
       "purpose": "Working visit to the European Union, European Parliament, and NATO",
       "sources": [
         {
@@ -22255,8 +24575,8 @@
       "endDate": "2019-02-08",
       "engagements": [],
       "eventName": null,
-      "id": "salome-zourabichvili--2019-02-08--AFG",
-      "officialId": "salome-zourabichvili",
+      "id": "salome-zourabichvili-fra--2019-02-08--AFG",
+      "officialId": "salome-zourabichvili-fra",
       "purpose": "Official Visit to President Ashraf Ghani, working visit to inspect Georgian troops at the Bagram Air Field",
       "sources": [
         {
@@ -22282,8 +24602,8 @@
       "endDate": "2019-02-20",
       "engagements": [],
       "eventName": null,
-      "id": "salome-zourabichvili--2019-02-19--FRA",
-      "officialId": "salome-zourabichvili",
+      "id": "salome-zourabichvili-fra--2019-02-19--FRA",
+      "officialId": "salome-zourabichvili-fra",
       "purpose": "State visit to sign the Dimitri Amilakhvari Structured Dialogue Declaration",
       "sources": [
         {
@@ -22310,8 +24630,8 @@
       "endDate": "2019-02-21",
       "engagements": [],
       "eventName": null,
-      "id": "salome-zourabichvili--2019-02-20--DEU",
-      "officialId": "salome-zourabichvili",
+      "id": "salome-zourabichvili-fra--2019-02-20--DEU",
+      "officialId": "salome-zourabichvili-fra",
       "purpose": "The meeting highlighted Germany’s special role in Georgia’s EU integration process.",
       "sources": [
         {
@@ -22337,8 +24657,8 @@
       "endDate": "2019-02-28",
       "engagements": [],
       "eventName": null,
-      "id": "salome-zourabichvili--2019-02-27--AZE",
-      "officialId": "salome-zourabichvili",
+      "id": "salome-zourabichvili-fra--2019-02-27--AZE",
+      "officialId": "salome-zourabichvili-fra",
       "purpose": "Zourabichvili stated that the two countries started a new, independent life together after the collapse of the Soviet Union.",
       "sources": [
         {
@@ -22364,8 +24684,8 @@
       "endDate": "2019-03-08",
       "engagements": [],
       "eventName": null,
-      "id": "salome-zourabichvili--2019-03-07--LTU",
-      "officialId": "salome-zourabichvili",
+      "id": "salome-zourabichvili-fra--2019-03-07--LTU",
+      "officialId": "salome-zourabichvili-fra",
       "purpose": "Georgian President says that Lithuania is a good example for Georgia on how to join NATO and the EU.",
       "sources": [
         {
@@ -22391,8 +24711,8 @@
       "endDate": "2019-03-14",
       "engagements": [],
       "eventName": null,
-      "id": "salome-zourabichvili--2019-03-13--ARM",
-      "officialId": "salome-zourabichvili",
+      "id": "salome-zourabichvili-fra--2019-03-13--ARM",
+      "officialId": "salome-zourabichvili-fra",
       "purpose": "President Salome Zurabishvili said that the level of her delegation testifies to a great interest towards cooperation with Armenia.",
       "sources": [
         {
@@ -22418,8 +24738,8 @@
       "endDate": "2019-05-07",
       "engagements": [],
       "eventName": null,
-      "id": "salome-zourabichvili--2019-05-07--POL",
-      "officialId": "salome-zourabichvili",
+      "id": "salome-zourabichvili-fra--2019-05-07--POL",
+      "officialId": "salome-zourabichvili-fra",
       "purpose": "The presidents spoke about the situation in Georgia’s occupied regions, the country’s EU and NATO aspirations, as well as on deepening Geor…",
       "sources": [
         {
@@ -22445,8 +24765,8 @@
       "endDate": "2019-05-14",
       "engagements": [],
       "eventName": null,
-      "id": "salome-zourabichvili--2019-05-14--FRA",
-      "officialId": "salome-zourabichvili",
+      "id": "salome-zourabichvili-fra--2019-05-14--FRA",
+      "officialId": "salome-zourabichvili-fra",
       "purpose": "Participation at the Euronews conference \"Popular Europe or Populist Europe?\"",
       "sources": [
         {
@@ -22472,8 +24792,8 @@
       "endDate": "2019-05-16",
       "engagements": [],
       "eventName": null,
-      "id": "salome-zourabichvili--2019-05-15--LVA",
-      "officialId": "salome-zourabichvili",
+      "id": "salome-zourabichvili-fra--2019-05-15--LVA",
+      "officialId": "salome-zourabichvili-fra",
       "purpose": "During the meeting, the President of Latvia announced support for Georgia’s European integration and its territorial integrity",
       "sources": [
         {
@@ -22499,8 +24819,8 @@
       "endDate": "2019-05-17",
       "engagements": [],
       "eventName": null,
-      "id": "salome-zourabichvili--2019-05-16--EST",
-      "officialId": "salome-zourabichvili",
+      "id": "salome-zourabichvili-fra--2019-05-16--EST",
+      "officialId": "salome-zourabichvili-fra",
       "purpose": "The Georgian President said the two countries “are following the same path to the same future”.",
       "sources": [
         {
@@ -22526,8 +24846,8 @@
       "endDate": "2019-05-20",
       "engagements": [],
       "eventName": null,
-      "id": "salome-zourabichvili--2019-05-20--UKR",
-      "officialId": "salome-zourabichvili",
+      "id": "salome-zourabichvili-fra--2019-05-20--UKR",
+      "officialId": "salome-zourabichvili-fra",
       "purpose": "Inauguration of President Volodymyr Zelenskyy as President of Ukraine.",
       "sources": [
         {
@@ -22553,8 +24873,8 @@
       "endDate": "2019-06-11",
       "engagements": [],
       "eventName": null,
-      "id": "salome-zourabichvili--2019-06-10--CHE",
-      "officialId": "salome-zourabichvili",
+      "id": "salome-zourabichvili-fra--2019-06-10--CHE",
+      "officialId": "salome-zourabichvili-fra",
       "purpose": "Keynote address at the centennial celebration of the International Labour Organization",
       "sources": [
         {
@@ -22582,8 +24902,8 @@
         "Meeting cut short following the beginning of the 2019 Georgian protests."
       ],
       "eventName": null,
-      "id": "salome-zourabichvili--2019-06-20--BLR",
-      "officialId": "salome-zourabichvili",
+      "id": "salome-zourabichvili-fra--2019-06-20--BLR",
+      "officialId": "salome-zourabichvili-fra",
       "purpose": "Opening ceremony of the 2019 European Games and meeting with President Alexander Lukashenko.",
       "sources": [
         {
@@ -22609,8 +24929,8 @@
       "endDate": "2019-09-30",
       "engagements": [],
       "eventName": "UN General Assembly general debate",
-      "id": "salome-zourabichvili--2019-09-24--USA",
-      "officialId": "salome-zourabichvili",
+      "id": "salome-zourabichvili-fra--2019-09-24--USA",
+      "officialId": "salome-zourabichvili-fra",
       "purpose": "Salome Zurabichvili is holding a number of meetings on the sidelines of the 74th session of the United Nations General Assembly (UNGA) in N…",
       "sources": [
         {
@@ -22637,8 +24957,8 @@
       "endDate": "2020-01-23",
       "engagements": [],
       "eventName": null,
-      "id": "salome-zourabichvili--2020-01-21--ISR",
-      "officialId": "salome-zourabichvili",
+      "id": "salome-zourabichvili-fra--2020-01-21--ISR",
+      "officialId": "salome-zourabichvili-fra",
       "purpose": "Travelled to Jerusalem for the World Holocaust Forum to commemorate the 75 years since the liberation of the Auschwitz-Birkenau death camp.",
       "sources": [
         {
@@ -22664,8 +24984,8 @@
       "endDate": "2020-01-28",
       "engagements": [],
       "eventName": null,
-      "id": "salome-zourabichvili--2020-01-28--FRA",
-      "officialId": "salome-zourabichvili",
+      "id": "salome-zourabichvili-fra--2020-01-28--FRA",
+      "officialId": "salome-zourabichvili-fra",
       "purpose": "Visit to France",
       "sources": [
         {
@@ -22691,8 +25011,8 @@
       "endDate": "2021-05-10",
       "engagements": [],
       "eventName": null,
-      "id": "salome-zourabichvili--2021-05-10--MKD",
-      "officialId": "salome-zourabichvili",
+      "id": "salome-zourabichvili-fra--2021-05-10--MKD",
+      "officialId": "salome-zourabichvili-fra",
       "purpose": "Visit to North Macedonia",
       "sources": [
         {
@@ -22718,8 +25038,8 @@
       "endDate": "2021-06-09",
       "engagements": [],
       "eventName": null,
-      "id": "salome-zourabichvili--2021-06-09--MCO",
-      "officialId": "salome-zourabichvili",
+      "id": "salome-zourabichvili-fra--2021-06-09--MCO",
+      "officialId": "salome-zourabichvili-fra",
       "purpose": "Georgian President Salome Zurabishvili promoted Georgian wine at a special event entitled 'Meeting with Vine Roots' which was attended by H…",
       "sources": [
         {
@@ -22748,8 +25068,8 @@
         "During the meeting they discussed a number of issues including the importance of global solidarity during the Covid-19 pandemic, the grave humanitarian situation in the Russian-oc…"
       ],
       "eventName": null,
-      "id": "salome-zourabichvili--2021-06-16--VAT",
-      "officialId": "salome-zourabichvili",
+      "id": "salome-zourabichvili-fra--2021-06-16--VAT",
+      "officialId": "salome-zourabichvili-fra",
       "purpose": "Salome Zurabishvili has met with Pope Francis.",
       "sources": [
         {
@@ -22775,8 +25095,8 @@
       "endDate": "2021-06-23",
       "engagements": [],
       "eventName": null,
-      "id": "salome-zourabichvili--2021-06-23--UKR",
-      "officialId": "salome-zourabichvili",
+      "id": "salome-zourabichvili-fra--2021-06-23--UKR",
+      "officialId": "salome-zourabichvili-fra",
       "purpose": "During the conversation, special attention was paid to the practical cooperation between Ukraine and Georgia in the context of deepening re…",
       "sources": [
         {
@@ -22802,8 +25122,8 @@
       "endDate": "2021-07-01",
       "engagements": [],
       "eventName": null,
-      "id": "salome-zourabichvili--2021-07-01--FRA",
-      "officialId": "salome-zourabichvili",
+      "id": "salome-zourabichvili-fra--2021-07-01--FRA",
+      "officialId": "salome-zourabichvili-fra",
       "purpose": "Presidents discussed intensification and further development of bilateral political and economic relations between the two countries, the o…",
       "sources": [
         {
@@ -22831,8 +25151,8 @@
         "She is the first Georgia president to visit the country in an official capacity for the first time in 100 years."
       ],
       "eventName": null,
-      "id": "salome-zourabichvili--2021-10-11--AUT",
-      "officialId": "salome-zourabichvili",
+      "id": "salome-zourabichvili-fra--2021-10-11--AUT",
+      "officialId": "salome-zourabichvili-fra",
       "purpose": "Georgian President Salome Zurabishvili has paid a historic official visit to Austria.",
       "sources": [
         {
@@ -22858,8 +25178,8 @@
       "endDate": "2021-10-15",
       "engagements": [],
       "eventName": null,
-      "id": "salome-zourabichvili--2021-10-13--CHE",
-      "officialId": "salome-zourabichvili",
+      "id": "salome-zourabichvili-fra--2021-10-13--CHE",
+      "officialId": "salome-zourabichvili-fra",
       "purpose": "President Salome Zourabichvili met with Swiss President Guy Parmelin in Bern to discuss bilateral relations, Swiss policy on peace, economi…",
       "sources": [
         {
@@ -22886,8 +25206,8 @@
       "endDate": "2022-04-27",
       "engagements": [],
       "eventName": null,
-      "id": "salome-zourabichvili--2022-04-27--USA",
-      "officialId": "salome-zourabichvili",
+      "id": "salome-zourabichvili-fra--2022-04-27--USA",
+      "officialId": "salome-zourabichvili-fra",
       "purpose": "Attended the Madeleine Albright Memorial Service",
       "sources": [
         {

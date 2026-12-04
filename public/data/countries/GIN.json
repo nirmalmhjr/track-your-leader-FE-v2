@@ -9,7 +9,7 @@
       ],
       "countryCode": "GIN",
       "fullName": "Ahmed Sékou Touré",
-      "id": "ahmed-sekou-toure",
+      "id": "ahmed-sekou-toure-fra",
       "party": "Democratic Party of Guinea – African Democratic Rally",
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ahmed_Seko%C3%BA_in_1962_at_White_House_cropped.jpg?width=160",
       "positions": [
@@ -18,7 +18,7 @@
             "head_of_state"
           ],
           "endDate": "1984-03-26",
-          "id": "ahmed-sekou-toure-p1",
+          "id": "ahmed-sekou-toure-fra-p1",
           "ministry": null,
           "portfolio": null,
           "startDate": "1958-01-01",
@@ -28,8 +28,9 @@
           "categories": [
             "legislator"
           ],
+          "countryCode": "FRA",
           "endDate": "1958-12-08",
-          "id": "ahmed-sekou-toure-p2",
+          "id": "ahmed-sekou-toure-fra-p2",
           "ministry": null,
           "portfolio": null,
           "startDate": "1956-01-02",
@@ -203,7 +204,7 @@
           "url": "https://en.wikipedia.org/wiki/Mamady_Doumbouya"
         }
       ],
-      "summary": "Mamadi Doumbouya (N'Ko: ߡߊ߬ߡߊߘߌ߫ ߘߎ߲ߓߎߦߊ߫, born 5 December 1984) is a Guinean general serving as the current fifth president of Guinea since 1 October 2021. He maintained his position after he won the 2025 Guinean presidential election in a landslide victory.",
+      "summary": "Mamady Doumbouya (N'Ko: ߡߊ߬ߡߊߘߌ߫ ߘߎ߲ߓߎߦߊ߫, born 5 December 1984) is a Guinean general serving as the current fifth president of Guinea since 1 October 2021. He maintained his position after he won the 2025 Guinean presidential election in a landslide victory.",
       "wikidataId": "Q108418519"
     },
     {
@@ -930,7 +931,7 @@
           "url": "https://www.wikidata.org/wiki/Q111533988"
         }
       ],
-      "summary": "Professor, Guinea.",
+      "summary": "",
       "wikidataId": "Q111533988"
     },
     {
@@ -1234,7 +1235,7 @@
       "aliases": [],
       "countryCode": "GIN",
       "fullName": "Aissatou Baldé",
-      "id": "aissatou-balde",
+      "id": "aissatou-balde-fra",
       "party": null,
       "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Aissatou_Bald%C3%A9_03.jpg?width=160",
       "positions": [
@@ -1243,7 +1244,7 @@
             "minister"
           ],
           "endDate": "2021-09-05",
-          "id": "aissatou-balde-p1",
+          "id": "aissatou-balde-fra-p1",
           "ministry": "Ministry of Youth of Guinea",
           "portfolio": "youth",
           "startDate": "2021-02-01",
@@ -1254,7 +1255,7 @@
             "minister"
           ],
           "endDate": "2018-05-01",
-          "id": "aissatou-balde-p2",
+          "id": "aissatou-balde-fra-p2",
           "ministry": "Ministry of the Environment and Sustainable Development",
           "portfolio": "environment",
           "startDate": "2017-02-01",
@@ -1264,8 +1265,9 @@
           "categories": [
             "military_leader"
           ],
+          "countryCode": "BEL",
           "endDate": "2018-02-01",
-          "id": "aissatou-balde-p3",
+          "id": "aissatou-balde-fra-p3",
           "ministry": null,
           "portfolio": null,
           "startDate": "2014-03-01",
@@ -1435,21 +1437,22 @@
           ],
           "endDate": null,
           "id": "alpha-bacar-barry-p2",
-          "ministry": "Ministry of National Education",
+          "ministry": "Ministry of Technical Education and Vocational Training of Guinea",
           "portfolio": "education",
-          "startDate": "2026-02-02",
-          "title": "Minister of National Education"
+          "startDate": "2021-10-27",
+          "title": "Minister of Technical Education and Vocational Training of Guinea"
         },
         {
           "categories": [
             "minister"
           ],
+          "countryCode": "GAB",
           "endDate": null,
           "id": "alpha-bacar-barry-p3",
-          "ministry": "Ministry of Technical Education and Vocational Training of Guinea",
+          "ministry": "Ministry of National Education",
           "portfolio": "education",
-          "startDate": "2021-10-27",
-          "title": "Minister of Technical Education and Vocational Training of Guinea"
+          "startDate": "2026-02-02",
+          "title": "Minister of National Education"
         }
       ],
       "sources": [
@@ -2169,7 +2172,7 @@
           "url": "https://www.wikidata.org/wiki/Q98602747"
         }
       ],
-      "summary": "Minister, Guinea.",
+      "summary": "",
       "wikidataId": "Q98602747"
     },
     {
@@ -3900,10 +3903,10 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Mamadou_Path%C3%A9_Diallo"
+          "url": "https://en.wikipedia.org/wiki/Mamadou_P%C3%A9th%C3%A9_Diallo"
         }
       ],
-      "summary": "Mamadou Pathé Diallo is a Guinean politician and diplomat, who is the current Minister for Public Health.",
+      "summary": "Mamadou Péthé Diallo is a Guinean politician and diplomat, who is the current Minister for Public Health.",
       "wikidataId": "Q109252097"
     },
     {
@@ -4995,7 +4998,7 @@
           "url": "https://en.wikipedia.org/wiki/Remy_Lamah"
         }
       ],
-      "summary": "Remy Lamah is a Guinean politician who has been Minister of Health in the Cabinet of Guinea since 2014. He was previously CEO of the health services of the Guinean armed forces.",
+      "summary": "Remy Lamah is a Guinean politician who served as Minister of Health from 2019 to 2021, previously serving from 2014 to 2015. He was previously CEO of the health services of the Guinean armed forces.",
       "wikidataId": "Q18394003"
     },
     {
@@ -5110,54 +5113,6 @@
       ],
       "summary": "Guinean politician.",
       "wikidataId": "Q96475179"
-    },
-    {
-      "aliases": [
-        "Saïfoulaye Diallo"
-      ],
-      "countryCode": "GIN",
-      "fullName": "Saifoulaye Diallo",
-      "id": "saifoulaye-diallo",
-      "party": "Democratic Party of Guinea – African Democratic Rally",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Saifoulaye_diallo.jpg?width=160",
-      "positions": [
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "saifoulaye-diallo-p1",
-          "ministry": "Ministry of Justice of Guinea",
-          "portfolio": "justice",
-          "startDate": null,
-          "title": "Minister of Justice of Guinea",
-          "undated": true
-        },
-        {
-          "categories": [
-            "minister"
-          ],
-          "endDate": null,
-          "id": "saifoulaye-diallo-p2",
-          "ministry": "Ministry of Social Affairs of Guinea",
-          "portfolio": "social_affairs",
-          "startDate": null,
-          "title": "Minister of Social Affairs of Guinea",
-          "undated": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q2228616"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Saifoulaye_Diallo"
-        }
-      ],
-      "summary": "Saifoulaye Diallo (1 July 1923 – 25 September 1981) was a Guinean politician, lawmaker and cabinet member.",
-      "wikidataId": "Q2228616"
     },
     {
       "aliases": [],
@@ -5700,6 +5655,66 @@
       ],
       "summary": "Guinean politician.",
       "wikidataId": "Q124395727"
+    },
+    {
+      "aliases": [
+        "Saïfoulaye Diallo"
+      ],
+      "countryCode": "GIN",
+      "fullName": "Saifoulaye Diallo",
+      "id": "saifoulaye-diallo",
+      "party": "Democratic Party of Guinea – African Democratic Rally",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Saifoulaye_diallo.jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "legislator"
+          ],
+          "countryCode": "FRA",
+          "endDate": "1958-12-08",
+          "id": "saifoulaye-diallo-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1956-01-02",
+          "title": "Member of the French National Assembly"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "saifoulaye-diallo-p2",
+          "ministry": "Ministry of Justice of Guinea",
+          "portfolio": "justice",
+          "startDate": null,
+          "title": "Minister of Justice of Guinea",
+          "undated": true
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": null,
+          "id": "saifoulaye-diallo-p3",
+          "ministry": "Ministry of Social Affairs of Guinea",
+          "portfolio": "social_affairs",
+          "startDate": null,
+          "title": "Minister of Social Affairs of Guinea",
+          "undated": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q2228616"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Saifoulaye_Diallo"
+        }
+      ],
+      "summary": "Saifoulaye Diallo (1 July 1923 – 25 September 1981) was a Guinean politician, lawmaker and cabinet member.",
+      "wikidataId": "Q2228616"
     }
   ],
   "trips": [
@@ -5799,8 +5814,8 @@
       "endDate": "1959-10-28",
       "engagements": [],
       "eventName": null,
-      "id": "ahmed-sekou-toure--1959-10-26--USA",
-      "officialId": "ahmed-sekou-toure",
+      "id": "ahmed-sekou-toure-fra--1959-10-26--USA",
+      "officialId": "ahmed-sekou-toure-fra",
       "purpose": "State visit.",
       "sources": [
         {
@@ -5831,8 +5846,8 @@
       "endDate": "1962-10-10",
       "engagements": [],
       "eventName": null,
-      "id": "ahmed-sekou-toure--1962-10-10--USA",
-      "officialId": "ahmed-sekou-toure",
+      "id": "ahmed-sekou-toure-fra--1962-10-10--USA",
+      "officialId": "ahmed-sekou-toure-fra",
       "purpose": "Informal visit. In U.S. October 9–12; visited New York City.",
       "sources": [
         {
@@ -5863,8 +5878,8 @@
       "endDate": "1979-08-08",
       "engagements": [],
       "eventName": null,
-      "id": "ahmed-sekou-toure--1979-08-08--USA",
-      "officialId": "ahmed-sekou-toure",
+      "id": "ahmed-sekou-toure-fra--1979-08-08--USA",
+      "officialId": "ahmed-sekou-toure-fra",
       "purpose": "Private visit. Met with President Carter August 8. Also visited Los Angeles, Denver, Pittsburgh, and New York City. Departed U.S. August 15.",
       "sources": [
         {
@@ -5895,8 +5910,8 @@
       "endDate": "1982-12-31",
       "engagements": [],
       "eventName": null,
-      "id": "ahmed-sekou-toure--1982-01-01--ESP",
-      "officialId": "ahmed-sekou-toure",
+      "id": "ahmed-sekou-toure-fra--1982-01-01--ESP",
+      "officialId": "ahmed-sekou-toure-fra",
       "purpose": "Visit to Spain",
       "sources": [
         {
@@ -5923,8 +5938,8 @@
       "endDate": "1982-07-03",
       "engagements": [],
       "eventName": null,
-      "id": "ahmed-sekou-toure--1982-06-26--USA",
-      "officialId": "ahmed-sekou-toure",
+      "id": "ahmed-sekou-toure-fra--1982-06-26--USA",
+      "officialId": "ahmed-sekou-toure-fra",
       "purpose": "Private visit. Met with President Reagan June 30.",
       "sources": [
         {
@@ -6059,8 +6074,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "precision": "country",
@@ -6868,8 +6883,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -7043,8 +7058,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -7099,8 +7114,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -8236,8 +8251,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -9870,8 +9885,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -9959,8 +9974,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -10914,8 +10929,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -11444,8 +11459,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -11893,8 +11908,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -14317,8 +14332,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",

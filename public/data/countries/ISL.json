@@ -1114,7 +1114,7 @@
           "url": "https://en.wikipedia.org/wiki/Alma_M%C3%B6ller"
         }
       ],
-      "summary": "Alma Dagbjört Möller (born 24 June 1961) is an Icelandic doctor and politician. On 1 April 2018 she became the first woman to serve as the Director of Health since the office was established in 1760.",
+      "summary": "Alma Dagbjört Möller (born 24 June 1961) is an Icelandic physician and politician. On 1 April 2018, she became the first woman to serve as the Director of Health since the office was established in 1760.",
       "wikidataId": "Q85970017"
     },
     {
@@ -3069,7 +3069,7 @@
           "id": "halldor-asgrimsson-p3",
           "ministry": "Ministry of Foreign Affairs",
           "portfolio": "foreign_affairs",
-          "startDate": "1995-05-16",
+          "startDate": "1995-04-23",
           "title": "Minister for Foreign Affairs"
         },
         {
@@ -3724,7 +3724,7 @@
           "url": "https://en.wikipedia.org/wiki/Ing%C3%B3lfur_J%C3%B3nsson"
         }
       ],
-      "summary": "Ingólfur Jónsson (15 May 1909 – 18 July 1984) was an Icelandic politician and former minister.",
+      "summary": "Ingólfur Jónsson (15 May 1909 – 18 July 1984) was an Icelandic politician and former minister. He was the minister of business and industry 1953-1956 and the minister of agriculture and transport 1959-1971.",
       "wikidataId": "Q6033595"
     },
     {
@@ -13829,7 +13829,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://sv.wikipedia.org/wiki/Lista_%C3%B6ver_statsbes%C3%B6k_av_Carl_XVI_Gustaf_av_Sverige"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Carl_XVI_Gustaf"
         }
       ],
       "startDate": "2018-01-17",
@@ -17514,87 +17514,6 @@
       "type": "summit"
     },
     {
-      "datePrecision": "day",
-      "destination": {
-        "city": "Budapest",
-        "coordinates": [
-          19.040833333,
-          47.498333333
-        ],
-        "countryCode": "HUN",
-        "region": "Europe"
-      },
-      "endDate": "2026-10-23",
-      "engagements": [],
-      "eventName": null,
-      "id": "kristrun-mjoll-frostadottir--2026-10-22--HUN",
-      "officialId": "kristrun-mjoll-frostadottir",
-      "purpose": "Frostadóttir is with President Halla Tómasdóttir expected to attend the 70th Anniversary Commemoration Ceremony Hungarian Revolution of 195…",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Kristr%C3%BAn_Frostad%C3%B3ttir"
-        }
-      ],
-      "startDate": "2026-10-22",
-      "statusHint": "planned",
-      "type": "other"
-    },
-    {
-      "datePrecision": "month",
-      "destination": {
-        "city": "Antalya",
-        "coordinates": [
-          30.69556,
-          36.90812
-        ],
-        "countryCode": "TUR",
-        "region": "Asia"
-      },
-      "endDate": "2026-11-30",
-      "engagements": [],
-      "eventName": null,
-      "id": "kristrun-mjoll-frostadottir--2026-11-01--TUR",
-      "officialId": "kristrun-mjoll-frostadottir",
-      "purpose": "Frostadóttir is scheduled to attend the 2026 United Nations Climate Change Conference.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Kristr%C3%BAn_Frostad%C3%B3ttir"
-        }
-      ],
-      "startDate": "2026-11-01",
-      "statusHint": "planned",
-      "type": "conference"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
-        "city": "Dublin",
-        "coordinates": [
-          -6.260277777,
-          53.349722222
-        ],
-        "countryCode": "IRL",
-        "region": "Europe"
-      },
-      "endDate": "2026-11-12",
-      "engagements": [],
-      "eventName": null,
-      "id": "kristrun-mjoll-frostadottir--2026-11-12--IRL",
-      "officialId": "kristrun-mjoll-frostadottir",
-      "purpose": "Frostadóttir is plan to attend the 9th European Political Community Summit.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Kristr%C3%BAn_Frostad%C3%B3ttir"
-        }
-      ],
-      "startDate": "2026-11-12",
-      "statusHint": "planned",
-      "type": "summit"
-    },
-    {
       "datePrecision": "year",
       "destination": {
         "city": "Tirana",
@@ -17618,6 +17537,87 @@
         }
       ],
       "startDate": "2027-01-01",
+      "statusHint": "planned",
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Budapest",
+        "coordinates": [
+          19.040833333,
+          47.498333333
+        ],
+        "countryCode": "HUN",
+        "region": "Europe"
+      },
+      "endDate": "2027-10-23",
+      "engagements": [],
+      "eventName": null,
+      "id": "kristrun-mjoll-frostadottir--2027-10-22--HUN",
+      "officialId": "kristrun-mjoll-frostadottir",
+      "purpose": "Frostadóttir is with President Halla Tómasdóttir expected to attend the 70th Anniversary Commemoration Ceremony Hungarian Revolution of 195…",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Kristr%C3%BAn_Frostad%C3%B3ttir"
+        }
+      ],
+      "startDate": "2027-10-22",
+      "statusHint": "planned",
+      "type": "other"
+    },
+    {
+      "datePrecision": "month",
+      "destination": {
+        "city": "Antalya",
+        "coordinates": [
+          30.69556,
+          36.90812
+        ],
+        "countryCode": "TUR",
+        "region": "Asia"
+      },
+      "endDate": "2027-11-30",
+      "engagements": [],
+      "eventName": null,
+      "id": "kristrun-mjoll-frostadottir--2027-11-01--TUR",
+      "officialId": "kristrun-mjoll-frostadottir",
+      "purpose": "Frostadóttir is scheduled to attend the 2026 United Nations Climate Change Conference.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Kristr%C3%BAn_Frostad%C3%B3ttir"
+        }
+      ],
+      "startDate": "2027-11-01",
+      "statusHint": "planned",
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Dublin",
+        "coordinates": [
+          -6.260277777,
+          53.349722222
+        ],
+        "countryCode": "IRL",
+        "region": "Europe"
+      },
+      "endDate": "2027-11-12",
+      "engagements": [],
+      "eventName": null,
+      "id": "kristrun-mjoll-frostadottir--2027-11-12--IRL",
+      "officialId": "kristrun-mjoll-frostadottir",
+      "purpose": "Frostadóttir is plan to attend the 9th European Political Community Summit.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Kristr%C3%BAn_Frostad%C3%B3ttir"
+        }
+      ],
+      "startDate": "2027-11-12",
       "statusHint": "planned",
       "type": "summit"
     },
@@ -19078,7 +19078,7 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://sv.wikipedia.org/wiki/Lista_%C3%B6ver_statsbes%C3%B6k_av_Carl_XVI_Gustaf_av_Sverige"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Carl_XVI_Gustaf"
         }
       ],
       "startDate": "1981-10-26",

@@ -77,7 +77,7 @@
           "url": "https://en.wikipedia.org/wiki/Barack_Obama"
         }
       ],
-      "summary": "Barack Hussein Obama II (born August 4, 1961) is an American retired politician who served as the 44th president of the United States from 2009 to 2017. A member of the Democratic Party, he was the first African American to serve as president.",
+      "summary": "Barack Hussein Obama II (born August 4, 1961) is an American retired politician who was the 44th president of the United States from 2009 to 2017. A member of the Democratic Party, he was the first African American to serve as president.",
       "wikidataId": "Q76"
     },
     {
@@ -202,7 +202,7 @@
       "fullName": "Donald Trump",
       "id": "donald-trump",
       "party": "Republican Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025)_(3x4).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -294,7 +294,7 @@
           "url": "https://en.wikipedia.org/wiki/Dwight_D._Eisenhower"
         }
       ],
-      "summary": "Dwight David \"Ike\" Eisenhower was the 34th president of the United States, serving from 1953 to 1961. In his previous military career, he commanded the Allied Expeditionary Force during World War II, including in Operation Torch in North Africa and Operation Overlord on D-Day in Normandy.",
+      "summary": "Dwight David Eisenhower (October 14, 1890 – March 28, 1969) was the 34th president of the United States, serving from 1953 to 1961, and a U.S. Army general who commanded the Allied Expeditionary Force in the invasions of Normandy and Nazi Germany in World War II. Eisenhower graduated from West Point in 1915. During World War I, he was denied a request to serve in Europe and instead commanded a unit that trained tank crews.",
       "wikidataId": "Q9916"
     },
     {
@@ -328,8 +328,9 @@
         },
         {
           "categories": [
-            "regional_leader"
+            "governor_general"
           ],
+          "countryCode": "ESP",
           "endDate": null,
           "id": "franklin-d-roosevelt-p2",
           "ministry": null,
@@ -377,7 +378,6 @@
         "George H. W.",
         "George H.W.",
         "George H.W. Bush",
-        "George H.W.Bush",
         "George Herbert Bush",
         "George Herbert Walker Bush",
         "George W. Bush Senior",
@@ -452,7 +452,7 @@
           "url": "https://en.wikipedia.org/wiki/George_H._W._Bush"
         }
       ],
-      "summary": "George Herbert Walker Bush (June 12, 1924 – November 30, 2018) was the 41st president of the United States, serving from 1989 to 1993. A member of the Republican Party, he also served as the 43rd vice president under President Ronald Reagan and previously in various other positions.",
+      "summary": "George Herbert Walker Bush (June 12, 1924 – November 30, 2018) was the 41st president of the United States from 1989 to 1993. A member of the Republican Party, he also served as the 43rd vice president under President Ronald Reagan from 1981 to 1989.",
       "wikidataId": "Q23505"
     },
     {
@@ -505,7 +505,7 @@
           "url": "https://en.wikipedia.org/wiki/George_W._Bush"
         }
       ],
-      "summary": "George Walker Bush (born July 6, 1946) is an American former politician, businessman, and Air Force veteran who served as the 43rd president of the United States from 2001 to 2009. A member of the Republican Party, he served as the 46th governor of Texas from 1995 to 2000.",
+      "summary": "George Walker Bush (born July 6, 1946) is an American retired politician and businessman who served as the 43rd president of the United States from 2001 to 2009. A member of the Republican Party, he previously served as the 46th governor of Texas from 1995 to 2000.",
       "wikidataId": "Q207"
     },
     {
@@ -785,8 +785,9 @@
         },
         {
           "categories": [
-            "regional_leader"
+            "governor_general"
           ],
+          "countryCode": "ESP",
           "endDate": null,
           "id": "harry-truman-p5",
           "ministry": null,
@@ -1365,7 +1366,7 @@
           "url": "https://en.wikipedia.org/wiki/Lyndon_B._Johnson"
         }
       ],
-      "summary": "Lyndon Baines Johnson (August 27, 1908 – January 22, 1973), also known as LBJ, was the 36th president of the United States, serving from 1963 to 1969. He served as the 37th vice president under John F. Kennedy from 1961 to 1963, before assuming the presidency upon Kennedy's assassination.",
+      "summary": "Lyndon Baines Johnson (August 27, 1908 – January 22, 1973), also known as LBJ, was the 36th president of the United States, serving from 1963 to 1969. The 37th vice president, he assumed the presidency following the assassination of John F. Kennedy.",
       "wikidataId": "Q9640"
     },
     {
@@ -1540,7 +1541,7 @@
       "aliases": [],
       "countryCode": "USA",
       "fullName": "Woodrow Wilson",
-      "id": "woodrow-wilson-usa",
+      "id": "woodrow-wilson",
       "party": null,
       "photoUrl": null,
       "positions": [
@@ -1550,7 +1551,7 @@
             "head_of_government"
           ],
           "endDate": "1919-06-28",
-          "id": "woodrow-wilson-usa-p1",
+          "id": "woodrow-wilson-p1",
           "ministry": null,
           "portfolio": null,
           "startDate": "1912-11-18",
@@ -1975,7 +1976,7 @@
           "url": "https://en.wikipedia.org/wiki/Dick_Cheney"
         }
       ],
-      "summary": "Richard Bruce Cheney (January 30, 1941 – November 3, 2025) was an American politician and businessman who served as the 46th vice president of the United States under President George W. Bush from 2001 to 2009. Considered the main architect of the Iraq War, Cheney has been called the most powerful vice president in American history.",
+      "summary": "Richard Bruce Cheney (January 30, 1941 – November 3, 2025) was an American politician and businessman who served as the 46th vice president of the United States under George W. Bush from 2001 to 2009. A member of the Republican Party, he played a central role in shaping U.S. foreign policy after the September 11 attacks.",
       "wikidataId": "Q48259"
     },
     {
@@ -2104,7 +2105,7 @@
           "url": "https://en.wikipedia.org/wiki/Jonathan_Nez"
         }
       ],
-      "summary": "Jonathan M. Nez (born May 26, 1975) is a Navajo politician who served as the 9th president of the Navajo Nation from 2019 to 2023. He previously served as vice president and as a Navajo Nation Council delegate.",
+      "summary": "Jonathan Michael Nez (born May 26, 1975) is a Navajo and American politician who served as the ninth president of the Navajo Nation from 2019 to 2023. He previously served as vice president and as a delegate to the Navajo Nation Council.",
       "wikidataId": "Q58494679"
     },
     {
@@ -3481,7 +3482,7 @@
       "fullName": "Anne E. Lopez",
       "id": "anne-e-lopez",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Attorney_General_Anne_Lopez_-_34th_International_Military_Law_and_Operations_Conference_Continues_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -4630,7 +4631,7 @@
           "url": "https://en.wikipedia.org/wiki/Bill_Baxley"
         }
       ],
-      "summary": "William Joseph Baxley II (born June 27, 1941), is an American Democratic politician and attorney from Dothan, Alabama. In 1964, Baxley graduated from the University of Alabama School of Law in Tuscaloosa.",
+      "summary": "William Joseph Baxley II (born June 27, 1941), is an American Democratic politician and attorney from Dothan, Alabama. Baxley reopened the cold case of the 1963 16th Street Baptist Church bombing.",
       "wikidataId": "Q861926"
     },
     {
@@ -4711,7 +4712,7 @@
       "fullName": "Blayne Arthur",
       "id": "blayne-arthur",
       "party": null,
-      "photoUrl": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/OPPE_Oklahoma_Agricultural_Leadership_Delegation_Roundtable_(55613618286)_(cropped)_--_Blayne_Arthur.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -4887,7 +4888,7 @@
           "url": "https://en.wikipedia.org/wiki/Brenna_Bird"
         }
       ],
-      "summary": "Brenna Bird is an American lawyer and politician who has served as Iowa Attorney General since 2023. She is a member of the Republican Party.",
+      "summary": "Sharon Brenna Bird is an American lawyer and politician who has served as Iowa Attorney General since 2023. She is a member of the Republican Party.",
       "wikidataId": "Q115193455"
     },
     {
@@ -5096,7 +5097,7 @@
           "url": "https://en.wikipedia.org/wiki/Brooke_Rollins"
         }
       ],
-      "summary": "Brooke Christine Leslie Rollins is an American political advisor and attorney who has served as the United States secretary of agriculture since 2025. Rollins served as the acting director of the Domestic Policy Council from 2020 to 2021 and as the director of the Office of American Innovation from 2018 to 2020.",
+      "summary": "Brooke Christine Leslie Rollins is an American political advisor and attorney who has served as the 33rd United States secretary of agriculture since 2025. Rollins served as the acting director of the Domestic Policy Council from 2020 to 2021 and as the director of the Office of American Innovation from 2018 to 2020.",
       "wikidataId": "Q4974474"
     },
     {
@@ -5108,7 +5109,7 @@
       "fullName": "Bruce Babbitt",
       "id": "bruce-babbitt",
       "party": "Democratic Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bruce_babbitt.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bruce_Babbitt_(46694742322).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -6448,7 +6449,7 @@
           "url": "https://en.wikipedia.org/wiki/Chris_Wright"
         }
       ],
-      "summary": "Christopher Allen Wright (born January 15, 1965) is an American businessman and government official serving as the 17th United States secretary of energy since February 2025. Before leading the U.S. Department of Energy, Wright served as the CEO of Liberty Energy, North America's second largest hydraulic fracturing company, and served on the boards of Oklo Inc., a nuclear technology company, and EMX Royalty Corp., a Canadian mineral rights and mining rights royalty payment company.",
+      "summary": "Christopher Allen Wright (born January 15, 1965) is an American businessman who has served as the United States secretary of energy since 2025. Wright graduated from the Massachusetts Institute of Technology with a degree in mechanical engineering in 1985.",
       "wikidataId": "Q131225840"
     },
     {
@@ -6775,7 +6776,7 @@
           "url": "https://en.wikipedia.org/wiki/Chuck_Hagel"
         }
       ],
-      "summary": "Charles Timothy Hagel is an American politician and Army veteran who served as the 24th United States secretary of defense from 2013 to 2015 in the administration of Barack Obama. He previously served as chairman of the president's Intelligence Advisory Board from 2009 to 2013 and as a United States senator representing Nebraska from 1997 to 2009.",
+      "summary": "Charles Timothy Hagel is an American politician, businessman and Army veteran who served as the 24th United States secretary of defense from 2013 to 2015 in the administration of Barack Obama. He previously served as chairman of the president's Intelligence Advisory Board from 2009 to 2013 and as a United States senator representing Nebraska from 1997 to 2009.",
       "wikidataId": "Q381670"
     },
     {
@@ -7072,7 +7073,7 @@
       "aliases": [],
       "countryCode": "USA",
       "fullName": "Cordell Hull",
-      "id": "cordell-hull-usa",
+      "id": "cordell-hull-q202979",
       "party": null,
       "photoUrl": null,
       "positions": [
@@ -7081,7 +7082,7 @@
             "minister"
           ],
           "endDate": "1943-10-17",
-          "id": "cordell-hull-usa-p1",
+          "id": "cordell-hull-q202979-p1",
           "ministry": null,
           "portfolio": "foreign_affairs",
           "startDate": "1933-06-08",
@@ -7230,7 +7231,7 @@
           "id": "dan-brouillette-p1",
           "ministry": null,
           "portfolio": "energy",
-          "startDate": "2019-12-04",
+          "startDate": "2019-12-01",
           "title": "United States Secretary of Energy"
         }
       ],
@@ -8236,7 +8237,7 @@
           "url": "https://en.wikipedia.org/wiki/Dean_Acheson"
         }
       ],
-      "summary": "Dean Gooderham Acheson was an American politician and lawyer. As the 51st U.S. secretary of state, he set the foreign policy of the Harry S. Truman administration from 1949 to 1953.",
+      "summary": "Dean Gooderham Acheson was an American politician and lawyer, who served as the 51st U.S. secretary of state. He set the foreign policy of the Harry S. Truman administration from 1949 to 1953, and also was Truman's main foreign policy advisor from 1945 to 1947 during early years of the Cold War.",
       "wikidataId": "Q214758"
     },
     {
@@ -8352,7 +8353,7 @@
           "url": "https://en.wikipedia.org/wiki/Deb_Haaland"
         }
       ],
-      "summary": "Debra Anne Haaland is an American politician who served as the 54th United States secretary of the interior from 2021 to 2025. A member of the Democratic Party, she served as the U.S. representative for New Mexico's 1st congressional district from 2019 to 2021 and was chair of the New Mexico Democratic Party from 2015 to 2017.",
+      "summary": "Debra Anne Haaland is an American politician who is the governor-elect of New Mexico. A member of the Democratic Party, Haaland previously served as the 54th United States secretary of the interior from 2021 to 2025 and as the U.S. representative for New Mexico's 1st congressional district from 2019 to 2021.",
       "wikidataId": "Q54860790"
     },
     {
@@ -8678,7 +8679,7 @@
           "url": "https://en.wikipedia.org/wiki/Dirk_Kempthorne"
         }
       ],
-      "summary": "Dirk Arthur Kempthorne (October 29, 1951 – April 24, 2026) was an American politician from the state of Idaho. A Republican, he served as a United States senator from Idaho from 1993 to 1999 and as the 30th governor of Idaho from 1999 to 2006.",
+      "summary": "Dirk Arthur Kempthorne (October 29, 1951 – April 24, 2026) was an American politician from the state of Idaho. A Republican, he served as a United States senator from Idaho from 1993 to 1999, as the 30th governor of Idaho from 1999 to 2006, and as the 49th U.S. secretary of the interior from 2006 to 2009 under President George W. Bush.",
       "wikidataId": "Q737493"
     },
     {
@@ -10285,7 +10286,7 @@
           "url": "https://en.wikipedia.org/wiki/Edwin_Meese"
         }
       ],
-      "summary": "Edwin Meese III (born December 2, 1931) is an American attorney, law professor, author who served as 75th United States attorney general from 1985 until 1988. A member of the Republican Party, Meese served in the Ronald Reagan administration including as counselor to the president (1981–1985), on his transition team (1980–81), and during Reagan's governorship of California (1967–1974).",
+      "summary": "Edwin Meese III (born December 2, 1931) is an American attorney, law professor, and author who served as 75th United States attorney general from 1985 until 1988. A member of the Republican Party, Meese served in the Ronald Reagan administration including as counselor to the president (1981–1985), on his transition team (1980–81), and during Reagan's governorship of California (1967–1974).",
       "wikidataId": "Q709641"
     },
     {
@@ -10366,7 +10367,7 @@
           "url": "https://en.wikipedia.org/wiki/Elaine_Chao"
         }
       ],
-      "summary": "Elaine Lan Chao (born March 26, 1953) is an American businesswoman and former government official who served as United States secretary of labor in the administration of George W. Bush from 2001 to 2009 and as United States secretary of transportation in the first administration of Donald Trump from 2017 to 2021. A member of the Republican Party and wife of U.S. senator Mitch McConnell, Chao was the first Asian-American woman to serve in a presidential cabinet.",
+      "summary": "Elaine Lan Chao (born March 26, 1953) is an American businesswoman and former government official who served as the United States secretary of labor during the administration of George W. Bush from 2001 to 2009, and as the U.S. secretary of transportation during the first administration of Donald Trump from 2017 to 2021. A member of the Republican Party and the wife of U.S. senator Mitch McConnell, Chao was the first Asian-American woman to serve in a presidential cabinet.",
       "wikidataId": "Q263322"
     },
     {
@@ -11490,7 +11491,7 @@
           "url": "https://en.wikipedia.org/wiki/Francis_Collins"
         }
       ],
-      "summary": "Francis Sellers Collins (born April 14, 1950) is an American physician-scientist who discovered the genes associated with a number of diseases and led the Human Genome Project. He served as director of the National Institutes of Health (NIH) in Bethesda, Maryland, from 17 August 2009 to 19 December 2021, serving under three presidents.",
+      "summary": "Francis Sellers Collins (born April 15, 1950) is an American physician-scientist who discovered the genes associated with a number of diseases and led the Human Genome Project. He served as director of the National Institutes of Health (NIH) in Bethesda, Maryland, from 17 August 2009 to 19 December 2021, serving under three presidents.",
       "wikidataId": "Q336658"
     },
     {
@@ -11703,6 +11704,7 @@
     },
     {
       "aliases": [
+        "Frank III Kendall",
         "Frank Kendall"
       ],
       "countryCode": "USA",
@@ -12393,7 +12395,7 @@
           "url": "https://en.wikipedia.org/wiki/George_C._Marshall"
         }
       ],
-      "summary": "General of the Army George Catlett Marshall Jr. (31 December 1880 – 16 October 1959) was an American military officer and diplomat.",
+      "summary": "George Catlett Marshall Jr. (31 December 1880 – 16 October 1959) was an American military officer and diplomat.",
       "wikidataId": "Q151414"
     },
     {
@@ -12496,7 +12498,7 @@
           "url": "https://en.wikipedia.org/wiki/George_Thompson_(Wisconsin_politician)"
         }
       ],
-      "summary": "George Thompson (July 6, 1918 – November 11, 1982) was an American politician who served as the 35th Attorney General of Wisconsin from 1963 to 1965. Thompson was born in Ellsworth, Wisconsin.",
+      "summary": "George Ellsworth Grinde Thompson (July 6, 1918 – November 11, 1982) was an American politician who served as the 35th Attorney General of Wisconsin from 1963 to 1965. Thompson was born on July 6, 1918 in Saint Paul, Minnesota, the son of George Thompson and Hilda Christine Grinde.",
       "wikidataId": "Q5545177"
     },
     {
@@ -13570,7 +13572,7 @@
           "url": "https://en.wikipedia.org/wiki/Heather_Wilson"
         }
       ],
-      "summary": "Heather Ann Wilson (born December 30, 1960) is the 11th President of the University of Texas at El Paso. She previously served as the 24th Secretary of the United States Air Force from 2017 through 2019, as the 12th president of the South Dakota School of Mines and Technology from 2013 to 2017, and as a Republican member of the U.S. House of Representatives for New Mexico's 1st congressional district from 1998 to 2009.",
+      "summary": "Heather Ann Wilson (born December 30, 1960) is the 11th president of the University of Texas at El Paso. She previously served as the 24th secretary of the United States Air Force from 2017 through 2019, as the 12th president of the South Dakota School of Mines and Technology from 2013 to 2017, and as a Republican member of the U.S. House of Representatives for New Mexico's 1st congressional district from 1998 to 2009.",
       "wikidataId": "Q459712"
     },
     {
@@ -13688,7 +13690,7 @@
           "url": "https://en.wikipedia.org/wiki/Henry_Cisneros"
         }
       ],
-      "summary": "Henry Gabriel Cisneros (born June 11, 1947) is an American politician and businessman. He served as the mayor of San Antonio, Texas, from 1981 to 1989.",
+      "summary": "Henry Gabriel Cisneros (born June 11, 1947) is an American politician and businessman. He served as the mayor of San Antonio, Texas, from 1981 to 1989, the second Latino mayor of a major American city and San Antonio's first since 1842.",
       "wikidataId": "Q1606601"
     },
     {
@@ -14386,7 +14388,6 @@
     },
     {
       "aliases": [
-        "Howard Nutlick",
         "Howard W. Lutnick",
         "Howard William Lutnick"
       ],
@@ -14418,7 +14419,7 @@
           "url": "https://en.wikipedia.org/wiki/Howard_Lutnick"
         }
       ],
-      "summary": "Howard William Lutnick (born July 14, 1961) is an American businessman and government official who has served as the 41st United States secretary of commerce since 2025. In 1983, Lutnick was hired at Cantor Fitzgerald under the mentorship of the firm's founder, B. Gerald Cantor.",
+      "summary": "Howard William Lutnick (born July 14, 1961) is an American businessman and government official who has, since 2025, served as the 41st United States secretary of commerce. In 1983, Lutnick was hired at Cantor Fitzgerald under the mentorship of the firm's founder, B. Gerald Cantor.",
       "wikidataId": "Q16194176"
     },
     {
@@ -15967,7 +15968,7 @@
           "url": "https://en.wikipedia.org/wiki/Jan_Graham"
         }
       ],
-      "summary": "Janet Ann Graham Hunt, best-known as Jan Graham, was an American lawyer from Utah who served as State Attorney General from 1993 to 2001. Other than candidates for Lieutenant Governor running on a ticket with a male candidate, she is the only woman ever elected to statewide office in the state of Utah.",
+      "summary": "Janet Ann Graham Hunt, best-known as Jan Graham, was an American lawyer from Utah who served as State Attorney General from 1993 to 2001. She is the only Democratic woman ever elected to statewide office in the state of Utah.",
       "wikidataId": "Q18206210"
     },
     {
@@ -16864,7 +16865,7 @@
           "url": "https://en.wikipedia.org/wiki/Jim_Mattis"
         }
       ],
-      "summary": "James Norman Mattis (born September 8, 1950) is an American military officer who served as the 26th United States secretary of defense from 2017 to 2019. A retired Marine Corps four-star general, he commanded forces in the Gulf War, the War in Afghanistan, and the Iraq War.",
+      "summary": "James Norman Mattis (born September 8, 1950) is an American military officer who served as the 26th United States secretary of defense from 2017 to 2019. A retired Marine Corps four-star general, he commanded forces in the Gulf War, the war in Afghanistan, and the Iraq War.",
       "wikidataId": "Q267902"
     },
     {
@@ -17197,6 +17198,8 @@
     {
       "aliases": [
         "John B. Connally",
+        "John Bowden Connally",
+        "John Bowden Connally Jr.",
         "John Bowden Connally, Jr."
       ],
       "countryCode": "USA",
@@ -17770,7 +17773,7 @@
           "url": "https://en.wikipedia.org/wiki/John_Kerry"
         }
       ],
-      "summary": "John Forbes Kerry (born December 11, 1943) is an American attorney, politician, diplomat, and former naval officer who served as the 68th United States secretary of state from 2013 to 2017 in the administration of President Barack Obama. A member of the Democratic Party, he previously represented Massachusetts in the United States Senate from 1985 to 2013 and later served as the first U.S. special presidential envoy for climate from 2021 to 2024.",
+      "summary": "John Forbes Kerry (born December 11, 1943) is an American attorney, politician, diplomat, and former naval officer who served as the 68th United States secretary of state from 2013 to 2017 in the administration of President Barack Obama. A member of the Democratic Party, he previously represented Massachusetts in the United States Senate from 1985 to 2013 and later served as the first and only U.S. special presidential envoy for climate from 2021 to 2024.",
       "wikidataId": "Q22316"
     },
     {
@@ -18854,8 +18857,8 @@
     {
       "aliases": [
         "Joseph A. Califano Jr.",
-        "Joseph Anthony Califano Jr.",
-        "Joseph Califano"
+        "Joseph Califano",
+        "Jr. Joseph Anthony Califano"
       ],
       "countryCode": "USA",
       "fullName": "Joseph A. Califano, Jr.",
@@ -19075,7 +19078,7 @@
           "url": "https://en.wikipedia.org/wiki/Joseph_W._Westphal"
         }
       ],
-      "summary": "Joseph William Westphal (born January 26, 1948) is an American government official and diplomat who was most recently the United States Ambassador to Saudi Arabia. He served as the 30th United States Under Secretary of the Army from 2009 to 2014.",
+      "summary": "Joseph William Westphal is an American government official and diplomat who was most recently the United States Ambassador to Saudi Arabia. He served as the 30th United States Under Secretary of the Army from 2009 to 2014.",
       "wikidataId": "Q1708182"
     },
     {
@@ -19251,7 +19254,7 @@
           "url": "https://en.wikipedia.org/wiki/Julian_Castro"
         }
       ],
-      "summary": "Julián Castro is an American lawyer and politician from San Antonio, Texas. A member of the Democratic Party, he was the youngest member of President Obama's cabinet, serving as the 16th United States secretary of housing and urban development from 2014 to 2017.",
+      "summary": "Julián Castro is an American lawyer and politician. A member of the Democratic Party, he was the youngest member of President Obama's cabinet, serving as the 16th United States secretary of housing and urban development from 2014 to 2017.",
       "wikidataId": "Q970720"
     },
     {
@@ -19563,7 +19566,7 @@
           "url": "https://en.wikipedia.org/wiki/Kathy_Jennings"
         }
       ],
-      "summary": "Kathleen Jennings (born April 4, 1953) is an American lawyer and politician serving as the Attorney General of Delaware. She is a member of the Democratic Party.",
+      "summary": "Kathleen M. Jennings (born April 4, 1953) is an American lawyer and politician serving as the Attorney General of Delaware. She is a member of the Democratic Party.",
       "wikidataId": "Q58494466"
     },
     {
@@ -19631,7 +19634,7 @@
           "url": "https://en.wikipedia.org/wiki/Keith_Sonderling"
         }
       ],
-      "summary": "Keith E. Sonderling (born November 25, 1982) is an American attorney who has served as the United States secretary of labor since 2026. He has additionally served as the acting director of the United States Office of Government Ethics since 2026.",
+      "summary": "Keith E. Sonderling (born November 25, 1982) is an American attorney who has served as the 31st United States secretary of labor since 2026. He has additionally served as the acting director of the United States Office of Government Ethics since 2026.",
       "wikidataId": "Q73030183"
     },
     {
@@ -19643,7 +19646,7 @@
       "fullName": "Kelly Loeffler",
       "id": "kelly-loeffler",
       "party": "Republican Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kelly_Loeffler.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kelly_Loeffler%2C_official_portrait_(2025).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -20235,7 +20238,7 @@
           "categories": [
             "minister"
           ],
-          "endDate": "2019-04-05",
+          "endDate": "2019-04-10",
           "id": "kirstjen-nielsen-p1",
           "ministry": null,
           "portfolio": "home_affairs",
@@ -20361,7 +20364,7 @@
           "url": "https://en.wikipedia.org/wiki/Kristi_Noem"
         }
       ],
-      "summary": "Kristi Lynn Arnold Noem is an American politician serving as the United States special envoy for the Shield of the Americas since 2026. From 2025 to 2026, she served as the eighth United States secretary of homeland security.",
+      "summary": "Kristi Lynn Noem is an American politician and diplomat serving as a senior advisor to the deputy secretary of state. She served as the United States special envoy for the Shield of the Americas in 2026.",
       "wikidataId": "Q465749"
     },
     {
@@ -21424,7 +21427,7 @@
           "url": "https://en.wikipedia.org/wiki/Linda_McMahon"
         }
       ],
-      "summary": "Linda Marie McMahon is an American administrator, business executive and former professional wrestling executive who has served as the 13th United States secretary of education since 2025. A member of the Republican Party, she previously served as the 25th administrator of the Small Business Administration from 2017 to 2019.",
+      "summary": "Linda Marie McMahon is an American politician, business executive and former professional wrestling promoter who has served as the 13th United States secretary of education since 2025. A member of the Republican Party, she previously served as the 25th administrator of the Small Business Administration from 2017 to 2019.",
       "wikidataId": "Q233905"
     },
     {
@@ -21933,6 +21936,7 @@
     {
       "aliases": [
         "Lori M. Chavez-DeRemer",
+        "Lori Michelle Chavez",
         "Lori Michelle Chavez-DeRemer"
       ],
       "countryCode": "USA",
@@ -23295,7 +23299,7 @@
           "url": "https://en.wikipedia.org/wiki/Mark_Filip"
         }
       ],
-      "summary": "Mark Robert Filip (born June 1, 1966) is an American lawyer specializing in class action and white collar criminal and regulatory defense. Formerly a partner at Skadden, Arps, he currently practices in the Washington, D.C. office of Kirkland and Ellis.",
+      "summary": "Mark Robert Filip (born June 1, 1966) is an American lawyer specializing in class action, white collar criminal and regulatory defense. Formerly a partner at Skadden, Arps, he currently practices in the Washington, D.C. office of Kirkland and Ellis.",
       "wikidataId": "Q1773127"
     },
     {
@@ -23435,7 +23439,7 @@
           "id": "markwayne-mullin-p1",
           "ministry": null,
           "portfolio": "home_affairs",
-          "startDate": "2026-03-31",
+          "startDate": "2026-03-24",
           "title": "United States Secretary of Homeland Security"
         },
         {
@@ -23515,7 +23519,7 @@
           "url": "https://en.wikipedia.org/wiki/Markwayne_Mullin"
         }
       ],
-      "summary": "Markwayne Mullin (born July 26, 1977) is an American politician and businessman who has served since 2026 as the ninth United States secretary of homeland security. A member of the Republican Party, Mullin served from 2023 to 2026 as the junior United States senator from Oklahoma and from 2013 to 2023 as the U.S. representative for Oklahoma's second congressional district.",
+      "summary": "Markwayne Mullin (born July 26, 1977) is an American politician and businessman who has served as the 9th United States secretary of homeland security since 2026. A member of the Republican Party, Mullin served from 2023 to 2026 as the junior United States senator from Oklahoma and from 2013 to 2023 as the U.S. representative for Oklahoma's second congressional district.",
       "wikidataId": "Q3448772"
     },
     {
@@ -26298,7 +26302,7 @@
       "fullName": "Pam Bondi",
       "id": "pam-bondi",
       "party": "Democratic Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pam_Bondi_official_portrait.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pam_Bondi_official_portrait_(cropped1).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -26333,12 +26337,13 @@
           "url": "https://en.wikipedia.org/wiki/Pam_Bondi"
         }
       ],
-      "summary": "Pamela Jo Bondi is an American attorney and politician who served as the 87th United States attorney general from 2025 to 2026. A member of the Republican Party, she served as the 37th attorney general of Florida from 2011 to 2019.",
+      "summary": "Pamela Jo Bondi is an American attorney and politician who served as the 87th United States attorney general from 2025 to 2026. A member of the Republican Party, she served as the 37th Florida attorney general from 2011 to 2019.",
       "wikidataId": "Q7128915"
     },
     {
       "aliases": [
-        "Patricia Hatsue Saiki"
+        "Patricia F. Saiki",
+        "Patricia Hatsue Fukuda"
       ],
       "countryCode": "USA",
       "fullName": "Pat Saiki",
@@ -27199,7 +27204,7 @@
       "fullName": "Pete Hegseth",
       "id": "pete-hegseth",
       "party": "Republican Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/U.S._Army_and_Air_National_Guardsmen_during_a_guard_senior_leader_conference_at_the_Temple_Army_National_Guard_Readiness_Center%2C_Arlington%2C_Virginia_on_February_25%2C_2026_-_24.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pete_Hegseth_Official_Portrait_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -27223,7 +27228,7 @@
           "url": "https://en.wikipedia.org/wiki/Pete_Hegseth"
         }
       ],
-      "summary": "Peter Brian Hegseth (born June 6, 1980) is an American government official, veteran, and former television personality who has been serving as the 29th United States secretary of defense since 2025. Hegseth studied politics at Princeton University, where he was the publisher of The Princeton Tory, a conservative student newspaper.",
+      "summary": "Peter Brian Hegseth (born June 6, 1980) is an American politician, U.S. Army veteran, and former television personality who has been serving as the 29th United States secretary of defense since 2025. Hegseth studied politics at Princeton University, where he was the publisher of The Princeton Tory, a conservative student newspaper.",
       "wikidataId": "Q7172014"
     },
     {
@@ -29562,7 +29567,7 @@
       "fullName": "Robert Reich",
       "id": "robert-reich",
       "party": "Democratic Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert_Reich.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert_Reich_Cropped_2026.jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -30724,7 +30729,7 @@
           "url": "https://en.wikipedia.org/wiki/Scott_Bessent"
         }
       ],
-      "summary": "Scott Kenneth Homer Bessent is an American businessman, financial commentator, and government official serving since 2025 as the 79th United States secretary of the treasury. Bessent was a partner at Soros Fund Management (SFM) and founded Key Square Group, a global macro investment firm.",
+      "summary": "Scott Kenneth Homer Bessent is an American businessman and government official serving as the 79th United States secretary of the treasury since 2025. Bessent was a partner at Soros Fund Management (SFM) and founded Key Square Group, a global macro trading firm.",
       "wikidataId": "Q7435987"
     },
     {
@@ -30846,7 +30851,7 @@
           "url": "https://en.wikipedia.org/wiki/Scott_Turner_(politician)"
         }
       ],
-      "summary": "Eric Scott Turner (born February 26, 1972) is an American politician and former professional football player who is serving as the 19th United States secretary of housing and urban development since February 2025. Prior to his political career, he played cornerback in the National Football League (NFL) for eight seasons, mostly for the Washington Redskins and San Diego Chargers.",
+      "summary": "Eric Scott Turner (born February 26, 1972) is an American politician and former professional football player who is serving as the 19th United States secretary of housing and urban development since February 2025. Prior to his political career, he played cornerback in the National Football League (NFL) for nine seasons, mostly for the Washington Redskins and San Diego Chargers.",
       "wikidataId": "Q7437419"
     },
     {
@@ -30937,7 +30942,7 @@
           "url": "https://en.wikipedia.org/wiki/Sean_Duffy"
         }
       ],
-      "summary": "Sean Patrick Duffy (born October 3, 1971) is an American politician, attorney, and former television personality who is serving as the 20th United States secretary of transportation since January 2025. Duffy previously served as the acting administrator of NASA from July to December 2025.",
+      "summary": "Sean Patrick Duffy (born October 3, 1971) is an American politician, attorney, and former television personality who is serving as the 20th United States secretary of transportation. Duffy previously served as the acting administrator of NASA from July to December 2025.",
       "wikidataId": "Q1729888"
     },
     {
@@ -30970,7 +30975,7 @@
           "url": "https://en.wikipedia.org/wiki/Sean_O'Keefe"
         }
       ],
-      "summary": "Sean Charles O'Keefe (born January 27, 1956) is a university professor at Syracuse University Maxwell School, former chairman of Airbus Group, Inc., former secretary of the Navy, former administrator of NASA, and former chancellor of Louisiana State University (LSU). He is a former member of the board of directors of DuPont.",
+      "summary": "Sean Charles O'Keefe (born January 27, 1956) is a retired university professor at Syracuse University Maxwell School, former chairman of Airbus Group, Inc., former secretary of the Navy, former administrator of NASA, and former chancellor of Louisiana State University (LSU). He is a former member of the board of directors of DuPont.",
       "wikidataId": "Q983423"
     },
     {
@@ -32544,7 +32549,7 @@
       "fullName": "Thurbert Baker",
       "id": "thurbert-baker",
       "party": "Democratic Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Zell_Miller_and_Thurbert_Baker.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Zell_Miller_and_Thurbert_Baker_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -32767,7 +32772,7 @@
           "url": "https://en.wikipedia.org/wiki/Todd_Blanche"
         }
       ],
-      "summary": "Todd Wallace Blanche is an American-Canadian attorney and former prosecutor who is the 88th United States attorney general, having served in an acting capacity from April 2026 until his confirmation in August. Blanche has also served as the 40th deputy U.S. attorney general from 2025 to 2026 and as the acting librarian of Congress since 2025, although the legality of the latter appointment has been disputed.",
+      "summary": "Todd Wallace Blanche is an American attorney and former prosecutor who is the 88th United States attorney general, having served in an acting capacity from April 2026 until his confirmation in August. Blanche has also served as the 40th deputy U.S. attorney general from 2025 to 2026 and as the acting librarian of Congress since 2025, although the legality of the latter appointment has been disputed.",
       "wikidataId": "Q125628262"
     },
     {
@@ -32952,7 +32957,7 @@
           "url": "https://en.wikipedia.org/wiki/Tom_Price_(American_politician)"
         }
       ],
-      "summary": "Thomas Edmunds Price (born October 8, 1954) is an American physician and Republican Party politician who served as the U.S. representative for Georgia's 6th congressional district, encompassing the northern suburbs of Atlanta, from 2005 to 2017. While in Congress, Price chaired the House Committee on the Budget, Republican Study Committee and Republican Policy Committee.",
+      "summary": "Thomas Edmunds Price (born October 8, 1954) is an American physician and Republican Party politician who served as the 23rd Secretary of Health and Human Services under President Donald Trump from February to September 2017. He previously served as the U.S. representative for Georgia's 6th congressional district, encompassing the northern suburbs of Atlanta, from 2005 to 2017.",
       "wikidataId": "Q1415243"
     },
     {
@@ -33168,7 +33173,7 @@
           "url": "https://en.wikipedia.org/wiki/Tomas_J._Philipson"
         }
       ],
-      "summary": "Tomas J. Philipson is a Swedish-born American economist who served as the Acting Chairman of the Council of Economic Advisers in the Trump administration. He departed from the position and the Council at the end of June, 2020, to return to the University of Chicago.",
+      "summary": "Tomas J. Philipson is a Swedish-born American economist who served as the acting chairman of the Council of Economic Advisers in the Trump administration. He departed from the position and the Council at the end of June, 2020, to return to the University of Chicago.",
       "wikidataId": "Q7818305"
     },
     {
@@ -33227,7 +33232,7 @@
           "url": "https://en.wikipedia.org/wiki/Tommy_Thompson"
         }
       ],
-      "summary": "Tommy George Thompson (born November 19, 1941) is an American politician who served as the 19th United States secretary of health and human services from 2001 to 2005 in the cabinet of President George W. Bush. A member of the Republican Party, he was the 42nd governor of Wisconsin from 1987 to 2001 and Republican floor leader in the Wisconsin State Assembly from 1981 to 1987.",
+      "summary": "Tommy George Thompson (born November 19, 1941) is an American politician who served as the 19th United States secretary of health and human services from 2001 to 2005 under President George W. Bush. A member of the Republican Party, he was the 42nd governor of Wisconsin from 1987 to 2001 and Republican floor leader in the Wisconsin State Assembly from 1981 to 1987.",
       "wikidataId": "Q732804"
     },
     {
@@ -33451,7 +33456,9 @@
     },
     {
       "aliases": [
-        "Victor Andrew Miller"
+        "Miller",
+        "Victor Andrew Miller",
+        "Victor Miller"
       ],
       "countryCode": "USA",
       "fullName": "Victor A. Miller",
@@ -33548,7 +33555,7 @@
           "url": "https://en.wikipedia.org/wiki/Vince_Micone"
         }
       ],
-      "summary": "Vince Micone is U.S. deputy assistant secretary of labor for operations. He served as the acting United States secretary of labor from January 20 to March 11, 2025.",
+      "summary": "Vince Micone is an American civil servant who acted as the United States secretary of labor from January to March in 2025, while he was the deputy assistant secretary for operations from 2023 to 2025. Micone is one of five openly gay men to have served in the Cabinet of the United States.",
       "wikidataId": "Q132143541"
     },
     {
@@ -33748,7 +33755,7 @@
           "url": "https://en.wikipedia.org/wiki/W._Willard_Wirtz"
         }
       ],
-      "summary": "William Willard Wirtz (March 14, 1912 – April 24, 2010) was a U.S. administrator, cabinet officer, attorney, and law professor. He served as the Secretary of Labor between 1962 and 1969 under the administrations of Presidents John F. Kennedy and Lyndon B. Johnson.",
+      "summary": "William Willard Wirtz (March 14, 1912 – April 24, 2010) was an American administrator, cabinet officer, attorney, and law professor. He served as the Secretary of Labor between 1962 and 1969 under the administrations of Presidents John F. Kennedy and Lyndon B. Johnson.",
       "wikidataId": "Q597813"
     },
     {
@@ -35145,7 +35152,7 @@
           "url": "https://en.wikipedia.org/wiki/Xavier_Becerra"
         }
       ],
-      "summary": "Xavier Becerra is an American attorney and politician who served as the 25th United States secretary of health and human services under President Joe Biden from 2021 to 2025. A member of the Democratic Party, Becerra previously served as the 33rd attorney general of California from 2017 to 2021 and as a U.S. representative from California from 1993 to 2017.",
+      "summary": "Xavier Becerra (born January 26, 1958) is an American attorney and politician who is the governor-elect of California. A member of the Democratic Party, Becerra served as the 25th United States secretary of health and human services under President Joe Biden from 2021 to 2025 and as the 33rd attorney general of California from 2017 to 2021.",
       "wikidataId": "Q1855840"
     },
     {
@@ -35944,15 +35951,15 @@
       "sources": [
         {
           "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_Iraq"
+        },
+        {
+          "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_Iran"
         },
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_Iran"
-        },
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_visits_to_Iraq"
         }
       ],
       "summary": "",
@@ -36164,7 +36171,7 @@
           "url": "https://en.wikipedia.org/wiki/Robert_Bork"
         }
       ],
-      "summary": "Robert Heron Bork (March 1, 1927 – December 19, 2012) was an American legal scholar who served as solicitor general of the United States from 1973 until 1977. A law professor by training, he was acting United States Attorney General from 1973 to 1974 and a judge on the U.S. Court of Appeals for the D.C. Circuit from 1982 to 1988.",
+      "summary": "Robert Heron Bork (March 1, 1927 – December 19, 2012) was an American legal scholar who served as solicitor general of the United States from 1973 until 1977. A law professor, he was acting United States Attorney General from 1973 to 1974 and a judge on the U.S. Court of Appeals for the D.C. Circuit from 1982 to 1988.",
       "wikidataId": "Q1365780"
     },
     {
@@ -36224,6 +36231,35 @@
       ],
       "summary": "Robert Hutchinson Finch (October 9, 1925 – October 10, 1995) was a Republican politician from La Canada Flintridge, California. From 1967 to 1969, he served as the 38th lieutenant governor of California.",
       "wikidataId": "Q1313779"
+    },
+    {
+      "aliases": [],
+      "countryCode": "USA",
+      "fullName": "Robert O. Blake Jr.",
+      "id": "robert-o-blake-jr",
+      "party": null,
+      "photoUrl": null,
+      "positions": [
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "endDate": "2010-04-29",
+          "id": "robert-o-blake-jr-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2010-04-28",
+          "title": "Assistant Secretary of State for South and Central Asian Affairs"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/16th_SAARC_summit"
+        }
+      ],
+      "summary": "",
+      "wikidataId": null
     },
     {
       "aliases": [
@@ -37722,7 +37758,7 @@
       "fullName": "Bob Ferguson",
       "id": "bob-ferguson",
       "party": "Democratic Party",
-      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bob_Ferguson_03_crop.jpg?width=160",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bob_Ferguson_at_his_2023_Shrimp_Feed_02_(cropped).jpg?width=160",
       "positions": [
         {
           "categories": [
@@ -39774,7 +39810,7 @@
           "url": "https://en.wikipedia.org/wiki/Jerry_Brown"
         }
       ],
-      "summary": "Edmund Gerald \"Jerry\" Brown Jr., (born April 7, 1938) is an American lawyer, author, and politician who served as the 34th and 39th governor of California from 1975 to 1983 and 2011 to 2019. A member of the Democratic Party, he was elected secretary of state of California in 1970; Brown later served as the mayor of Oakland from 1999 to 2007 and the attorney general of California from 2007 to 2011.",
+      "summary": "Edmund Gerald Brown Jr. (born April 7, 1938) is an American lawyer, author, and politician who served as the 34th and 39th governor of California from 1975 to 1983 and 2011 to 2019.",
       "wikidataId": "Q152451"
     },
     {
@@ -41283,7 +41319,7 @@
           "url": "https://en.wikipedia.org/wiki/Mel_Mart%C3%ADnez"
         }
       ],
-      "summary": "Melquíades Rafael Ruiz Martínez (born October 23, 1946) is a Cuban-American lobbyist and former politician who served as a United States senator from Florida from 2005 to 2009 and as general chairman of the Republican Party from November 2006 until October 19, 2007. Previously, Martínez served as the 12th secretary of housing and urban development from 2001 to 2004 under President George W. Bush.",
+      "summary": "Melquíades Rafael Ruiz Martínez (born October 23, 1946) is a Cuban-American attorney and former elected official who served as a United States senator from Florida from 2005 to 2009 and as general chairman of the Republican Party from November 2006 until October 19, 2007. Previously, Martínez served as the 12th secretary of housing and urban development from 2001 to 2004 under President George W. Bush.",
       "wikidataId": "Q435010"
     },
     {
@@ -41611,7 +41647,7 @@
           "url": "https://en.wikipedia.org/wiki/Nancy_Pelosi"
         }
       ],
-      "summary": "Nancy Patricia Pelosi is an American politician who was the 52nd speaker of the United States House of Representatives, serving from 2007 to 2011 and again from 2019 to 2023. A member of the Democratic Party, she was the first female elected speaker and the first woman to lead a major political party in either chamber of Congress, heading the House Democrats from 2003 to 2023.",
+      "summary": "Nancy Patricia Pelosi (née D'Alesandro, born March 26, 1940) is an American politician who was the 52nd speaker of the United States House of Representatives, serving from 2007 to 2011 and again from 2019 to 2023. A member of the Democratic Party, she was the first woman to lead a major political party in either chamber of Congress, leading the House Democrats from 2003 to 2023.",
       "wikidataId": "Q170581"
     },
     {
@@ -42103,7 +42139,7 @@
           "url": "https://en.wikipedia.org/wiki/Sheldon_Whitehouse"
         }
       ],
-      "summary": "Sheldon Whitehouse (born October 20, 1955) is an American politician and attorney serving as the junior United States senator from Rhode Island, a seat he has held since 2007. A member of the Democratic Party, he served as the United States Attorney for the District of Rhode Island from 1993 to 1998, and as the 71st attorney general of Rhode Island from 1999 to 2003.",
+      "summary": "Sheldon Whitehouse (born October 20, 1955) is an American politician and attorney serving as the junior United States senator from Rhode Island since 2007. A member of the Democratic Party, he served as the United States Attorney for the District of Rhode Island from 1993 to 1998, and as the 71st attorney general of Rhode Island from 1999 to 2003.",
       "wikidataId": "Q652066"
     },
     {
@@ -44852,6 +44888,34 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Copenhagen",
+        "coordinates": [
+          12.568888888,
+          55.676111111
+        ],
+        "countryCode": "DNK",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2021-05-20",
+      "engagements": [],
+      "eventName": null,
+      "id": "antony-blinken--2021-05-20--DNK",
+      "officialId": "antony-blinken",
+      "purpose": "Met with Premier Múte Bourup Egede and Minister Broberg, together with Foreign Minister Kofod.",
+      "sources": [
+        {
+          "label": "US Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/travels/secretary/blinken-antony-j"
+        }
+      ],
+      "startDate": "2021-05-20",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Kangerlussuaq",
         "coordinates": [
           -50.689166666,
@@ -47112,8 +47176,12 @@
       "eventName": null,
       "id": "antony-blinken--2022-08-09--COD",
       "officialId": "antony-blinken",
-      "purpose": "Met with President Félix Tshisekedi, Prime Minister Jean-Michel Sama Lukonde and Foreign Minister Christophe Lutundula.",
+      "purpose": "Met with senior DRC government officials and members of civil society.",
       "sources": [
+        {
+          "label": "US Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/travels/secretary/blinken-antony-j"
+        },
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_Antony_Blinken_as_United_States_Secretary_of_State"
@@ -47417,8 +47485,8 @@
       "destination": {
         "city": "Sharm El-Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -49897,35 +49965,6 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Abidjan",
-        "coordinates": [
-          -4.026666666,
-          5.336388888
-        ],
-        "countryCode": "CIV",
-        "region": "Africa"
-      },
-      "endDate": "2024-01-23",
-      "engagements": [
-        "Attended the 2023 Africa Cup of Nations match between Côte d’Ivoire and Equatorial Guinea at Alassane Ouattara Stadium."
-      ],
-      "eventName": null,
-      "id": "antony-blinken--2024-01-22--CIV",
-      "officialId": "antony-blinken",
-      "purpose": "Met with President Alassane Ouattara, Foreign Minister Kacou Houadja Léon Adom and African Development Bank President Akinwumi Adesina.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_Antony_Blinken_as_United_States_Secretary_of_State"
-        }
-      ],
-      "startDate": "2024-01-22",
-      "statusHint": null,
-      "type": "diplomatic_visit"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
         "city": "Praia",
         "coordinates": [
           -23.509155555,
@@ -49951,6 +49990,39 @@
         }
       ],
       "startDate": "2024-01-22",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Abidjan",
+        "coordinates": [
+          -4.026666666,
+          5.336388888
+        ],
+        "countryCode": "CIV",
+        "region": "Africa"
+      },
+      "endDate": "2024-01-23",
+      "engagements": [
+        "Attended the 2023 Africa Cup of Nations match between Côte d’Ivoire and Equatorial Guinea at Alassane Ouattara Stadium."
+      ],
+      "eventName": null,
+      "id": "antony-blinken--2024-01-23--CIV",
+      "officialId": "antony-blinken",
+      "purpose": "Met with President Alassane Ouattara.",
+      "sources": [
+        {
+          "label": "US Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/travels/secretary/blinken-antony-j"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_Antony_Blinken_as_United_States_Secretary_of_State"
+        }
+      ],
+      "startDate": "2024-01-23",
       "statusHint": null,
       "type": "diplomatic_visit"
     },
@@ -54815,11 +54887,15 @@
         "Also spoke to a group of students in Belfast about the legacy of the Northern Ireland peace process and the Good Friday Agreement.",
         "Met Prime Minister David Cameron"
       ],
-      "eventName": "39th G8 summit",
-      "id": "barack-obama--2013-06-17--GBR",
+      "eventName": "Attended the G-8 Economic Summit Meeting.",
+      "id": "barack-obama--2013-06-16--GBR",
       "officialId": "barack-obama",
-      "purpose": "Attended the 39th G8 summit in County Fermanagh, Northern Ireland, and held a held a bilateral meeting with Russian president Vladimir Puti…",
+      "purpose": "Attended the G-8 Economic Summit Meeting.",
       "sources": [
+        {
+          "label": "US Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/travels/president/obama-barack"
+        },
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Barack_Obama"
@@ -54829,7 +54905,7 @@
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2013-06-17",
+      "startDate": "2013-06-16",
       "statusHint": null,
       "type": "summit"
     },
@@ -55458,8 +55534,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -55662,7 +55738,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Barack_Obama"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_the_Philippines"
         },
         {
           "label": "COLT dataset",
@@ -55936,11 +56012,15 @@
       "engagements": [
         "Met Prime Minister David Cameron"
       ],
-      "eventName": "2014 Wales NATO summit",
+      "eventName": "Attended a NATO Summit Meeting. Also visited Stonehenge.",
       "id": "barack-obama--2014-09-03--GBR",
       "officialId": "barack-obama",
-      "purpose": "Attended the NATO summit.",
+      "purpose": "Attended a NATO Summit Meeting. Also visited Stonehenge.",
       "sources": [
+        {
+          "label": "US Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/travels/president/obama-barack"
+        },
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Barack_Obama"
@@ -56576,7 +56656,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Barack_Obama"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_the_Philippines"
         },
         {
           "label": "COLT dataset",
@@ -58520,7 +58600,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Bill_Clinton"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_the_Philippines"
         },
         {
           "label": "COLT dataset",
@@ -59166,8 +59246,8 @@
       "destination": {
         "city": "Sharm el-Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -59454,7 +59534,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Bill_Clinton"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_the_Philippines"
         },
         {
           "label": "COLT dataset",
@@ -61566,7 +61646,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Bill_Clinton"
+          "url": "https://no.wikipedia.org/wiki/Liste_over_statsbes%C3%B8k_under_Harald_V"
         },
         {
           "label": "COLT dataset",
@@ -61753,6 +61833,35 @@
       "startDate": "1999-11-23",
       "statusHint": null,
       "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Pristina",
+        "coordinates": [
+          21.166666666,
+          42.666666666
+        ],
+        "countryCode": "XKX",
+        "region": "Europe"
+      },
+      "endDate": "1999-11-23",
+      "engagements": [
+        "Addressed the Albanian community and U.S. military personnel."
+      ],
+      "eventName": null,
+      "id": "bill-clinton--1999-11-23--XKX",
+      "officialId": "bill-clinton",
+      "purpose": "Met with Kosovar Transitional Council.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Bill_Clinton"
+        }
+      ],
+      "startDate": "1999-11-23",
+      "statusHint": null,
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
@@ -67177,8 +67286,8 @@
       "destination": {
         "city": "Sharm el-Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -67825,8 +67934,8 @@
       "destination": {
         "city": "Sharm el-Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -69191,6 +69300,34 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Copenhagen",
+        "coordinates": [
+          12.568888888,
+          55.676111111
+        ],
+        "countryCode": "DNK",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2004-08-06",
+      "engagements": [],
+      "eventName": null,
+      "id": "colin-powell--2004-08-06--DNK",
+      "officialId": "colin-powell",
+      "purpose": "Signed an updated agreement for the defense of Greenland.",
+      "sources": [
+        {
+          "label": "US Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/travels/secretary/powell-colin-luther"
+        }
+      ],
+      "startDate": "2004-08-06",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Igaliku",
         "coordinates": [
           -45.420833333,
@@ -69495,8 +69632,8 @@
       "destination": {
         "city": "Sharm el-Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -71128,8 +71265,8 @@
       "destination": {
         "city": "Sharm el-Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -74793,8 +74930,8 @@
       "destination": {
         "city": "Sharm el-Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -75049,8 +75186,8 @@
       "destination": {
         "city": "Sharm el-Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -76989,8 +77126,8 @@
       "destination": {
         "city": "Sharm el-Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -78123,8 +78260,8 @@
       "destination": {
         "city": "Sharm el-Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -78380,8 +78517,8 @@
       "endDate": "1933-07-27",
       "engagements": [],
       "eventName": null,
-      "id": "cordell-hull-usa--1933-06-08--GBR",
-      "officialId": "cordell-hull-usa",
+      "id": "cordell-hull-q202979--1933-06-08--GBR",
+      "officialId": "cordell-hull-q202979",
       "purpose": "Chairman of U.S. Delegation to the Monetary and Economic Conference. Left U.S. May 31; returned August 1.",
       "sources": [
         {
@@ -78408,8 +78545,8 @@
       "endDate": "1933-11-25",
       "engagements": [],
       "eventName": null,
-      "id": "cordell-hull-usa--1933-11-24--BRA",
-      "officialId": "cordell-hull-usa",
+      "id": "cordell-hull-q202979--1933-11-24--BRA",
+      "officialId": "cordell-hull-q202979",
       "purpose": "Met with President Vargas and Foreign Minister de Mello Franco en route to Inter-American Conference in Montevideo.",
       "sources": [
         {
@@ -78435,8 +78572,8 @@
       "endDate": "1933-12-26",
       "engagements": [],
       "eventName": "Attended 7th International Conference of American States.",
-      "id": "cordell-hull-usa--1933-11-28--URY",
-      "officialId": "cordell-hull-usa",
+      "id": "cordell-hull-q202979--1933-11-28--URY",
+      "officialId": "cordell-hull-q202979",
       "purpose": "Attended 7th International Conference of American States.",
       "sources": [
         {
@@ -78462,8 +78599,8 @@
       "endDate": "1933-12-31",
       "engagements": [],
       "eventName": null,
-      "id": "cordell-hull-usa--1933-12-27--ARG",
-      "officialId": "cordell-hull-usa",
+      "id": "cordell-hull-q202979--1933-12-27--ARG",
+      "officialId": "cordell-hull-q202979",
       "purpose": "Met with President Justo and addressed the American Club. Toured Argentine Lakes District en route to Chile.",
       "sources": [
         {
@@ -78490,8 +78627,8 @@
       "endDate": "1934-01-08",
       "engagements": [],
       "eventName": null,
-      "id": "cordell-hull-usa--1934-01-01--CHL",
-      "officialId": "cordell-hull-usa",
+      "id": "cordell-hull-q202979--1934-01-01--CHL",
+      "officialId": "cordell-hull-q202979",
       "purpose": "Met with President Alessandri, addressed the Senate, and delivered several public addresses.",
       "sources": [
         {
@@ -78518,8 +78655,8 @@
       "endDate": "1934-01-13",
       "engagements": [],
       "eventName": null,
-      "id": "cordell-hull-usa--1934-01-09--PER",
-      "officialId": "cordell-hull-usa",
+      "id": "cordell-hull-q202979--1934-01-09--PER",
+      "officialId": "cordell-hull-q202979",
       "purpose": "Met with President Benvenidez and Foreign Minister Solon Polo and delivered several public addresses.",
       "sources": [
         {
@@ -78546,8 +78683,8 @@
       "endDate": "1934-01-14",
       "engagements": [],
       "eventName": null,
-      "id": "cordell-hull-usa--1934-01-13--ECU",
-      "officialId": "cordell-hull-usa",
+      "id": "cordell-hull-q202979--1934-01-13--ECU",
+      "officialId": "cordell-hull-q202979",
       "purpose": "Met with Ecuadorean officials and delivered public addresses.",
       "sources": [
         {
@@ -78573,8 +78710,8 @@
       "endDate": "1934-01-15",
       "engagements": [],
       "eventName": null,
-      "id": "cordell-hull-usa--1934-01-15--COL",
-      "officialId": "cordell-hull-usa",
+      "id": "cordell-hull-q202979--1934-01-15--COL",
+      "officialId": "cordell-hull-q202979",
       "purpose": "Met with Colombian officials and delivered public addresses.",
       "sources": [
         {
@@ -78600,8 +78737,8 @@
       "endDate": "1934-01-17",
       "engagements": [],
       "eventName": null,
-      "id": "cordell-hull-usa--1934-01-17--PAN",
-      "officialId": "cordell-hull-usa",
+      "id": "cordell-hull-q202979--1934-01-17--PAN",
+      "officialId": "cordell-hull-q202979",
       "purpose": "Met with President Arias and Foreign Minister Arosemena. Returned to U.S. January 19.",
       "sources": [
         {
@@ -78628,8 +78765,8 @@
       "endDate": "1936-11-21",
       "engagements": [],
       "eventName": null,
-      "id": "cordell-hull-usa--1936-11-19--BRA",
-      "officialId": "cordell-hull-usa",
+      "id": "cordell-hull-q202979--1936-11-19--BRA",
+      "officialId": "cordell-hull-q202979",
       "purpose": "Met with President Vargas and Foreign Minister Macedo Soares en route to Inter-American Conference for the Maintenance of Peace.",
       "sources": [
         {
@@ -78655,8 +78792,8 @@
       "endDate": "1936-11-24",
       "engagements": [],
       "eventName": null,
-      "id": "cordell-hull-usa--1936-11-24--URY",
-      "officialId": "cordell-hull-usa",
+      "id": "cordell-hull-q202979--1936-11-24--URY",
+      "officialId": "cordell-hull-q202979",
       "purpose": "Met with President Terra and delivered a public address.",
       "sources": [
         {
@@ -78682,8 +78819,8 @@
       "endDate": "1936-12-26",
       "engagements": [],
       "eventName": "Attended Inter-American Conference for the Maintenance of Peace.",
-      "id": "cordell-hull-usa--1936-11-25--ARG",
-      "officialId": "cordell-hull-usa",
+      "id": "cordell-hull-q202979--1936-11-25--ARG",
+      "officialId": "cordell-hull-q202979",
       "purpose": "Attended Inter-American Conference for the Maintenance of Peace.",
       "sources": [
         {
@@ -78710,8 +78847,8 @@
       "endDate": "1936-12-31",
       "engagements": [],
       "eventName": null,
-      "id": "cordell-hull-usa--1936-12-29--BRA",
-      "officialId": "cordell-hull-usa",
+      "id": "cordell-hull-q202979--1936-12-29--BRA",
+      "officialId": "cordell-hull-q202979",
       "purpose": "Met with President Vargas and delivered public addresses while returning to U.S.",
       "sources": [
         {
@@ -78738,8 +78875,8 @@
       "endDate": "1937-01-08",
       "engagements": [],
       "eventName": null,
-      "id": "cordell-hull-usa--1937-01-08--GBR",
-      "officialId": "cordell-hull-usa",
+      "id": "cordell-hull-q202979--1937-01-08--GBR",
+      "officialId": "cordell-hull-q202979",
       "purpose": "Stopped while returning to to U.S. Returned January 13, 1937.",
       "sources": [
         {
@@ -78765,8 +78902,8 @@
       "endDate": "1937-10-23",
       "engagements": [],
       "eventName": null,
-      "id": "cordell-hull-usa--1937-10-22--CAN",
-      "officialId": "cordell-hull-usa",
+      "id": "cordell-hull-q202979--1937-10-22--CAN",
+      "officialId": "cordell-hull-q202979",
       "purpose": "Returned visit by Prime Minister Mackenzie King.",
       "sources": [
         {
@@ -78792,8 +78929,8 @@
       "endDate": "1938-12-01",
       "engagements": [],
       "eventName": null,
-      "id": "cordell-hull-usa--1938-11-30--PAN",
-      "officialId": "cordell-hull-usa",
+      "id": "cordell-hull-q202979--1938-11-30--PAN",
+      "officialId": "cordell-hull-q202979",
       "purpose": "Met with President Arosemena and addressed a conference of Foreign Service officers while en route to conference in Lima.",
       "sources": [
         {
@@ -78819,8 +78956,8 @@
       "endDate": "1938-12-02",
       "engagements": [],
       "eventName": "Delivered a public address en route to conference in Lima.",
-      "id": "cordell-hull-usa--1938-12-02--COL",
-      "officialId": "cordell-hull-usa",
+      "id": "cordell-hull-q202979--1938-12-02--COL",
+      "officialId": "cordell-hull-q202979",
       "purpose": "Delivered a public address en route to conference in Lima.",
       "sources": [
         {
@@ -78846,8 +78983,8 @@
       "endDate": "1938-12-04",
       "engagements": [],
       "eventName": "Delivered a public address en route to conference in Lima.",
-      "id": "cordell-hull-usa--1938-12-04--ECU",
-      "officialId": "cordell-hull-usa",
+      "id": "cordell-hull-q202979--1938-12-04--ECU",
+      "officialId": "cordell-hull-q202979",
       "purpose": "Delivered a public address en route to conference in Lima.",
       "sources": [
         {
@@ -78874,8 +79011,8 @@
       "endDate": "1938-12-27",
       "engagements": [],
       "eventName": "Attended 8th International Conference of American States.",
-      "id": "cordell-hull-usa--1938-12-07--PER",
-      "officialId": "cordell-hull-usa",
+      "id": "cordell-hull-q202979--1938-12-07--PER",
+      "officialId": "cordell-hull-q202979",
       "purpose": "Attended 8th International Conference of American States.",
       "sources": [
         {
@@ -78901,8 +79038,8 @@
       "endDate": "1938-12-30",
       "engagements": [],
       "eventName": null,
-      "id": "cordell-hull-usa--1938-12-30--ECU",
-      "officialId": "cordell-hull-usa",
+      "id": "cordell-hull-q202979--1938-12-30--ECU",
+      "officialId": "cordell-hull-q202979",
       "purpose": "Delivered a public address while returning to U.S.",
       "sources": [
         {
@@ -78928,8 +79065,8 @@
       "endDate": "1939-01-01",
       "engagements": [],
       "eventName": null,
-      "id": "cordell-hull-usa--1939-01-01--COL",
-      "officialId": "cordell-hull-usa",
+      "id": "cordell-hull-q202979--1939-01-01--COL",
+      "officialId": "cordell-hull-q202979",
       "purpose": "Delivered a public address while returning to U.S.",
       "sources": [
         {
@@ -78955,8 +79092,8 @@
       "endDate": "1939-01-03",
       "engagements": [],
       "eventName": null,
-      "id": "cordell-hull-usa--1939-01-03--PAN",
-      "officialId": "cordell-hull-usa",
+      "id": "cordell-hull-q202979--1939-01-03--PAN",
+      "officialId": "cordell-hull-q202979",
       "purpose": "Met with President Arosemena. Returned to U.S. January 9, 1939.",
       "sources": [
         {
@@ -78982,8 +79119,8 @@
       "endDate": "1940-07-30",
       "engagements": [],
       "eventName": "Attended Conference of American States. Left U.S. July 19; returned August 1.",
-      "id": "cordell-hull-usa--1940-07-20--CUB",
-      "officialId": "cordell-hull-usa",
+      "id": "cordell-hull-q202979--1940-07-20--CUB",
+      "officialId": "cordell-hull-q202979",
       "purpose": "Attended Conference of American States. Left U.S. July 19; returned August 1.",
       "sources": [
         {
@@ -79009,8 +79146,8 @@
       "endDate": "1943-08-24",
       "engagements": [],
       "eventName": "Attended Quebec Conference with President Roosevelt.",
-      "id": "cordell-hull-usa--1943-08-20--CAN",
-      "officialId": "cordell-hull-usa",
+      "id": "cordell-hull-q202979--1943-08-20--CAN",
+      "officialId": "cordell-hull-q202979",
       "purpose": "Attended Quebec Conference with President Roosevelt.",
       "sources": [
         {
@@ -79037,8 +79174,8 @@
       "endDate": "1943-10-15",
       "engagements": [],
       "eventName": null,
-      "id": "cordell-hull-usa--1943-10-15--FRA",
-      "officialId": "cordell-hull-usa",
+      "id": "cordell-hull-q202979--1943-10-15--FRA",
+      "officialId": "cordell-hull-q202979",
       "purpose": "Met with Generals Eisenhower and De Gaulle.",
       "sources": [
         {
@@ -79064,8 +79201,8 @@
       "endDate": "1943-10-15",
       "engagements": [],
       "eventName": "Disembarked en route to Moscow Conference. Left U.S. October 7.",
-      "id": "cordell-hull-usa--1943-10-15--MAR",
-      "officialId": "cordell-hull-usa",
+      "id": "cordell-hull-q202979--1943-10-15--MAR",
+      "officialId": "cordell-hull-q202979",
       "purpose": "Disembarked en route to Moscow Conference. Left U.S. October 7.",
       "sources": [
         {
@@ -79091,8 +79228,8 @@
       "endDate": "1943-10-16",
       "engagements": [],
       "eventName": null,
-      "id": "cordell-hull-usa--1943-10-16--EGY",
-      "officialId": "cordell-hull-usa",
+      "id": "cordell-hull-q202979--1943-10-16--EGY",
+      "officialId": "cordell-hull-q202979",
       "purpose": "Met with King Farouk, King George of Greece and King Peter of Yugoslavia.",
       "sources": [
         {
@@ -79118,8 +79255,8 @@
       "endDate": "1943-10-17",
       "engagements": [],
       "eventName": null,
-      "id": "cordell-hull-usa--1943-10-17--IRN",
-      "officialId": "cordell-hull-usa",
+      "id": "cordell-hull-q202979--1943-10-17--IRN",
+      "officialId": "cordell-hull-q202979",
       "purpose": "Met with Shah Mohammed Reza Pahlavi and with British Foreign Secretary Eden.",
       "sources": [
         {
@@ -86076,7 +86213,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Donald_Trump"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_the_Philippines"
         },
         {
           "label": "COLT dataset",
@@ -86532,8 +86669,8 @@
       "destination": {
         "city": "Al Asad Airbase",
         "coordinates": [
-          42.4411,
-          33.7856
+          42.43333333,
+          33.8
         ],
         "countryCode": "IRQ",
         "region": "Asia"
@@ -87214,6 +87351,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Davos",
+        "coordinates": [
+          9.839833333,
+          46.809055555
+        ],
+        "countryCode": "CHE",
+        "region": "Europe"
+      },
+      "endDate": "2025-01-22",
+      "engagements": [],
+      "eventName": null,
+      "id": "donald-trump--2025-01-21--CHE",
+      "officialId": "donald-trump",
+      "purpose": "Visit to Switzerland",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Anexo%3AVisitas_oficiales_al_exterior_del_presidente_Donald_Trump"
+        }
+      ],
+      "startDate": "2025-01-21",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Rome",
         "coordinates": [
           12.482777777,
@@ -87247,10 +87411,10 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Vatican City",
+        "city": "Saint Peter's Square",
         "coordinates": [
-          12.453,
-          41.904
+          12.457238888,
+          41.902183055
         ],
         "countryCode": "VAT",
         "region": "Europe"
@@ -87260,7 +87424,7 @@
         "Peter's Square."
       ],
       "eventName": null,
-      "id": "donald-trump--2025-04-25--VAT",
+      "id": "donald-trump--2025-04-26--VAT",
       "officialId": "donald-trump",
       "purpose": "Attended the funeral of Pope Francis at St.",
       "sources": [
@@ -87273,7 +87437,34 @@
           "url": "https://doi.org/10.7910/DVN/HJK7DN"
         }
       ],
-      "startDate": "2025-04-25",
+      "startDate": "2025-04-26",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Beijing",
+        "coordinates": [
+          116.407526,
+          39.90403
+        ],
+        "countryCode": "CHN",
+        "region": "Asia"
+      },
+      "endDate": "2025-05-15",
+      "engagements": [],
+      "eventName": null,
+      "id": "donald-trump--2025-05-13--CHN",
+      "officialId": "donald-trump",
+      "purpose": "Visit to China",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Anexo%3AVisitas_oficiales_al_exterior_del_presidente_Donald_Trump"
+        }
+      ],
+      "startDate": "2025-05-13",
       "statusHint": null,
       "type": "other"
     },
@@ -87282,8 +87473,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -87443,6 +87634,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Évian-les-Bains",
+        "coordinates": [
+          6.59,
+          46.400555555
+        ],
+        "countryCode": "FRA",
+        "region": "Europe"
+      },
+      "endDate": "2025-06-17",
+      "engagements": [],
+      "eventName": null,
+      "id": "donald-trump--2025-06-15--FRA",
+      "officialId": "donald-trump",
+      "purpose": "Visit to France",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Anexo%3AVisitas_oficiales_al_exterior_del_presidente_Donald_Trump"
+        }
+      ],
+      "startDate": "2025-06-15",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Colombo",
         "coordinates": [
           79.8612,
@@ -87504,6 +87722,33 @@
       "startDate": "2025-06-24",
       "statusHint": null,
       "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Ankara",
+        "coordinates": [
+          32.83869,
+          39.93576
+        ],
+        "countryCode": "TUR",
+        "region": "Asia"
+      },
+      "endDate": "2025-07-08",
+      "engagements": [],
+      "eventName": null,
+      "id": "donald-trump--2025-07-07--TUR",
+      "officialId": "donald-trump",
+      "purpose": "Visit to Türkiye",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Anexo%3AVisitas_oficiales_al_exterior_del_presidente_Donald_Trump"
+        }
+      ],
+      "startDate": "2025-07-07",
+      "statusHint": null,
+      "type": "other"
     },
     {
       "datePrecision": "day",
@@ -87592,6 +87837,33 @@
         }
       ],
       "startDate": "2025-09-05",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Dublin",
+        "coordinates": [
+          -6.260277777,
+          53.349722222
+        ],
+        "countryCode": "IRL",
+        "region": "Europe"
+      },
+      "endDate": "2025-09-13",
+      "engagements": [],
+      "eventName": null,
+      "id": "donald-trump--2025-09-12--IRL",
+      "officialId": "donald-trump",
+      "purpose": "Visit to Ireland",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Anexo%3AVisitas_oficiales_al_exterior_del_presidente_Donald_Trump"
+        }
+      ],
+      "startDate": "2025-09-12",
       "statusHint": null,
       "type": "other"
     },
@@ -87718,8 +87990,8 @@
       "destination": {
         "city": "Sharm El Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -87913,6 +88185,60 @@
         }
       ],
       "startDate": "2025-10-29",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Manila",
+        "coordinates": [
+          120.977222222,
+          14.595833333
+        ],
+        "countryCode": "PHL",
+        "region": "Asia"
+      },
+      "endDate": "2025-11-18",
+      "engagements": [],
+      "eventName": null,
+      "id": "donald-trump--2025-11-17--PHL",
+      "officialId": "donald-trump",
+      "purpose": "Visit to Philippines",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Anexo%3AVisitas_oficiales_al_exterior_del_presidente_Donald_Trump"
+        }
+      ],
+      "startDate": "2025-11-17",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Shenzhen",
+        "coordinates": [
+          114.054444444,
+          22.546666666
+        ],
+        "countryCode": "CHN",
+        "region": "Asia"
+      },
+      "endDate": "2025-11-19",
+      "engagements": [],
+      "eventName": null,
+      "id": "donald-trump--2025-11-18--CHN",
+      "officialId": "donald-trump",
+      "purpose": "Visit to China",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Anexo%3AVisitas_oficiales_al_exterior_del_presidente_Donald_Trump"
+        }
+      ],
+      "startDate": "2025-11-18",
       "statusHint": null,
       "type": "summit"
     },
@@ -88204,6 +88530,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Lapu-Lapu City",
+        "coordinates": [
+          123.9488,
+          10.3127
+        ],
+        "countryCode": "PHL",
+        "region": "Asia"
+      },
+      "endDate": "2026-05-08",
+      "engagements": [],
+      "eventName": "2026 ASEAN Summits",
+      "id": "donald-trump--2026-05-06--PHL",
+      "officialId": "donald-trump",
+      "purpose": "Attended the 2026 ASEAN Summits",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_ASEAN_Summits"
+        }
+      ],
+      "startDate": "2026-05-06",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Beijing",
         "coordinates": [
           116.407526,
@@ -88303,12 +88656,12 @@
       },
       "endDate": "2026-09-13",
       "engagements": [
-        "He also met with business leaders and embassy workers at Deerfield Residence and visited his golf resort near Doonbeg for the 2026 Irish Open."
+        "Also met with business leaders and embassy workers at Deerfield Residence and visited his golf resort near Doonbeg for the 2026 Irish Open."
       ],
       "eventName": null,
       "id": "donald-trump--2026-09-12--IRL",
       "officialId": "donald-trump",
-      "purpose": "President Trump participated in a courtesy call with President Catherine Connolly at Áras an Uachtaráin, held a bilateral meeting with Taoi…",
+      "purpose": "Participated in a courtesy call with President Catherine Connolly at Áras an Uachtaráin and met with Taoiseach Micheál Martin at Farmleigh.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -88317,7 +88670,7 @@
       ],
       "startDate": "2026-09-12",
       "statusHint": null,
-      "type": "bilateral_meeting"
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
@@ -88331,20 +88684,23 @@
         "region": "Asia"
       },
       "endDate": "2026-11-18",
-      "engagements": [],
+      "engagements": [
+        "Attended the 49th ASEAN Summit and a Quadrilateral Security Dialogue (Quad) leaders' meeting at Solaire Resort.",
+        "Met with President Bongbong Marcos at Malacañang Palace and signed a trade deal with Thailand."
+      ],
       "eventName": null,
-      "id": "donald-trump--2026-11-16--PHL",
+      "id": "donald-trump--2026-11-17--PHL",
       "officialId": "donald-trump",
-      "purpose": "President Trump plans to attend the 49th ASEAN Summit as well as the 21st East Asia Summit.",
+      "purpose": "State visit.",
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Donald_Trump"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_the_Philippines"
         }
       ],
-      "startDate": "2026-11-16",
-      "statusHint": "planned",
-      "type": "summit"
+      "startDate": "2026-11-17",
+      "statusHint": null,
+      "type": "state_visit"
     },
     {
       "datePrecision": "day",
@@ -88358,11 +88714,13 @@
         "region": "Asia"
       },
       "endDate": "2026-11-19",
-      "engagements": [],
+      "engagements": [
+        "Held a working lunch with President Xi Jinping, a bilateral meeting with Russian President Vladimir Putin, and a trilateral meeting with both leaders."
+      ],
       "eventName": "APEC China 2026",
       "id": "donald-trump--2026-11-18--CHN",
       "officialId": "donald-trump",
-      "purpose": "President Trump plans to attend APEC China 2026",
+      "purpose": "Attended the APEC China 2026.",
       "sources": [
         {
           "label": "Wikipedia",
@@ -88370,7 +88728,7 @@
         }
       ],
       "startDate": "2026-11-18",
-      "statusHint": "planned",
+      "statusHint": null,
       "type": "summit"
     },
     {
@@ -88403,7 +88761,7 @@
     {
       "datePrecision": "year",
       "destination": {
-        "city": "Delhi",
+        "city": "Sydney",
         "coordinates": [
           77.216666666,
           28.666666666
@@ -88416,7 +88774,7 @@
       "eventName": null,
       "id": "donald-trump--2027-01-01--IND",
       "officialId": "donald-trump",
-      "purpose": "President Trump plans to make a state visit to India.",
+      "purpose": "President Trump plans to make a state visit to Australia",
       "sources": [
         {
           "label": "Wikipedia",
@@ -94309,7 +94667,7 @@
       "endDate": "1991-08-01",
       "engagements": [
         "Signed the first Strategic Arms Reduction Treaty.",
-        "Addressed the Ukrainian Parliament."
+        "Addressed the Supreme Soviet of the Ukrainian Soviet Socialist Republic."
       ],
       "eventName": null,
       "id": "george-h-w-bush--1991-07-29--RUS",
@@ -99076,6 +99434,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Abidjan",
+        "coordinates": [
+          -4.026666666,
+          5.336388888
+        ],
+        "countryCode": "CIV",
+        "region": "Africa"
+      },
+      "endDate": "1987-01-14",
+      "engagements": [],
+      "eventName": null,
+      "id": "george-shultz--1987-01-12--CIV",
+      "officialId": "george-shultz",
+      "purpose": "Met with President Houphouet-Boigny.",
+      "sources": [
+        {
+          "label": "US Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/travels/secretary/shultz-george-pratt"
+        }
+      ],
+      "startDate": "1987-01-12",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Lagos",
         "coordinates": [
           3.393611111,
@@ -100407,8 +100792,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -101966,6 +102351,61 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Belgrade",
+        "coordinates": [
+          20.456944444,
+          44.817777777
+        ],
+        "countryCode": "SRB",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2001-07-24",
+      "engagements": [],
+      "eventName": null,
+      "id": "george-w-bush--2001-07-24--SRB",
+      "officialId": "george-w-bush",
+      "purpose": "Addressed U.S. military personnel.",
+      "sources": [
+        {
+          "label": "US Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/travels/president/bush-george-w"
+        }
+      ],
+      "startDate": "2001-07-24",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Camp Bondsteel",
+        "coordinates": [
+          21.25,
+          42.36666667
+        ],
+        "countryCode": "XKX",
+        "region": "Europe"
+      },
+      "endDate": "2001-07-24",
+      "engagements": [],
+      "eventName": null,
+      "id": "george-w-bush--2001-07-24--XKX",
+      "officialId": "george-w-bush",
+      "purpose": "Addressed U.S. military personnel.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_George_W._Bush"
+        }
+      ],
+      "startDate": "2001-07-24",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Shanghai",
         "coordinates": [
           121.469166666,
@@ -102265,7 +102705,7 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "St. Petersburg",
+        "city": "Saint Petersburg",
         "coordinates": [
           30.316666666,
           59.95
@@ -102829,10 +103269,10 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Sharm el-Sheikh",
+        "city": "Sharm El Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -103248,7 +103688,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_George_W._Bush"
+          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_the_Philippines"
         },
         {
           "label": "COLT dataset",
@@ -104605,7 +105045,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_to_India"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_George_W._Bush"
         },
         {
           "label": "COLT dataset",
@@ -105652,8 +106092,8 @@
       "destination": {
         "city": "Al Asad Airbase",
         "coordinates": [
-          42.4411,
-          33.7856
+          42.43333333,
+          33.8
         ],
         "countryCode": "IRQ",
         "region": "Asia"
@@ -105875,8 +106315,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -105948,7 +106388,7 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Porto Novo",
+        "city": "Porto-Novo",
         "coordinates": [
           2.616666666,
           6.483333333
@@ -106329,8 +106769,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -107377,7 +107817,7 @@
         "Met President Valery Giscard",
         "Signed agreements"
       ],
-      "eventName": "G6 Summit",
+      "eventName": "1st G6 summit",
       "id": "gerald-r-ford-usa--1975-11-15--FRA",
       "officialId": "gerald-r-ford-usa",
       "purpose": "Attended Economic Summit meeting of the Heads of State and Government of France, the Federal Republic of Germany, Italy, Japan, and the Uni…",
@@ -107385,6 +107825,10 @@
         {
           "label": "US Office of the Historian",
           "url": "https://history.state.gov/departmenthistory/travels/president/ford-gerald-r"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1st_G6_summit"
         },
         {
           "label": "COLT dataset",
@@ -112106,6 +112550,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Kinshasa",
+        "coordinates": [
+          15.311944444,
+          -4.321944444
+        ],
+        "countryCode": "COD",
+        "region": "Africa"
+      },
+      "endDate": "1976-04-29",
+      "engagements": [],
+      "eventName": null,
+      "id": "henry-kissinger--1976-04-27--COD",
+      "officialId": "henry-kissinger",
+      "purpose": "Met with President Mobutu and Commissioner Nguza.",
+      "sources": [
+        {
+          "label": "US Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/travels/secretary/kissinger-henry-a"
+        }
+      ],
+      "startDate": "1976-04-27",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Monrovia",
         "coordinates": [
           -10.804722222,
@@ -112810,6 +113281,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Kinshasa",
+        "coordinates": [
+          15.311944444,
+          -4.321944444
+        ],
+        "countryCode": "COD",
+        "region": "Africa"
+      },
+      "endDate": "1976-09-22",
+      "engagements": [],
+      "eventName": null,
+      "id": "henry-kissinger--1976-09-21--COD",
+      "officialId": "henry-kissinger",
+      "purpose": "Discussed regional and bilateral issues with President Mobutu.",
+      "sources": [
+        {
+          "label": "US Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/travels/secretary/kissinger-henry-a"
+        }
+      ],
+      "startDate": "1976-09-21",
+      "statusHint": null,
+      "type": "bilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Dar es Salaam",
         "coordinates": [
           39.280277777,
@@ -113340,8 +113838,8 @@
       "destination": {
         "city": "Sharm el-Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -114195,8 +114693,12 @@
       "eventName": null,
       "id": "hillary-clinton--2009-08-10--COD",
       "officialId": "hillary-clinton",
-      "purpose": "Met with Prime Minister Muzito and President Kabila.",
+      "purpose": "Met with Prime Minister Muzito and President Kabila. Attended a round-table on gender-based violence issues.",
       "sources": [
+        {
+          "label": "US Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/travels/secretary/clinton-hillary-rodham"
+        },
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_Hillary_Clinton_as_United_States_Secretary_of_State"
@@ -114971,8 +115473,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -115862,8 +116364,8 @@
       "destination": {
         "city": "Sharm el-Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -116065,6 +116567,37 @@
       "startDate": "2010-10-13",
       "statusHint": null,
       "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Pristina",
+        "coordinates": [
+          21.166666666,
+          42.666666666
+        ],
+        "countryCode": "XKX",
+        "region": "Europe"
+      },
+      "endDate": "2010-10-13",
+      "engagements": [],
+      "eventName": null,
+      "id": "hillary-clinton--2010-10-13--XKX",
+      "officialId": "hillary-clinton",
+      "purpose": "Met with Prime Minister Faci and with civil society representatives.",
+      "sources": [
+        {
+          "label": "US Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/travels/secretary/clinton-hillary-rodham"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_Hillary_Clinton_as_United_States_Secretary_of_State"
+        }
+      ],
+      "startDate": "2010-10-13",
+      "statusHint": null,
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
@@ -116366,6 +116899,10 @@
       "officialId": "hillary-clinton",
       "purpose": "Met with President Otunbayeva and addressed U.S. military personnel at the Manas Transit Center.",
       "sources": [
+        {
+          "label": "US Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/travels/secretary/clinton-hillary-rodham"
+        },
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_Hillary_Clinton_as_United_States_Secretary_of_State"
@@ -117033,6 +117570,34 @@
       "startDate": "2011-05-05",
       "statusHint": null,
       "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Copenhagen",
+        "coordinates": [
+          12.568888888,
+          55.676111111
+        ],
+        "countryCode": "DNK",
+        "precision": "country",
+        "region": "Europe"
+      },
+      "endDate": "2011-05-12",
+      "engagements": [],
+      "eventName": null,
+      "id": "hillary-clinton--2011-05-11--DNK",
+      "officialId": "hillary-clinton",
+      "purpose": "Attended the Seventh Ministerial Meeting of the Arctic Council. Signed Arctic Search and Rescue Agreement.",
+      "sources": [
+        {
+          "label": "US Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/travels/secretary/clinton-hillary-rodham"
+        }
+      ],
+      "startDate": "2011-05-11",
+      "statusHint": null,
+      "type": "multilateral_meeting"
     },
     {
       "datePrecision": "day",
@@ -118259,8 +118824,12 @@
       "eventName": null,
       "id": "hillary-clinton--2012-01-17--CIV",
       "officialId": "hillary-clinton",
-      "purpose": "Met with President Alassane Ouattara and Foreign Minister Daniel Kablan Duncan.",
+      "purpose": "Met with President Alassane Ouattara and Foreign Minister Daniel Kablan Duncan. Addressed the Center for Research and Action for Peace.",
       "sources": [
+        {
+          "label": "US Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/travels/secretary/clinton-hillary-rodham"
+        },
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_Hillary_Clinton_as_United_States_Secretary_of_State"
@@ -120291,6 +120860,37 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Pristina",
+        "coordinates": [
+          21.166666666,
+          42.666666666
+        ],
+        "countryCode": "XKX",
+        "region": "Europe"
+      },
+      "endDate": "2012-10-31",
+      "engagements": [],
+      "eventName": null,
+      "id": "hillary-clinton--2012-10-31--XKX",
+      "officialId": "hillary-clinton",
+      "purpose": "Met with EU High Representative Ashton and President Atifete Jahjaga and Prime Minister Hashim Thaci.",
+      "sources": [
+        {
+          "label": "US Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/travels/secretary/clinton-hillary-rodham"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_Hillary_Clinton_as_United_States_Secretary_of_State"
+        }
+      ],
+      "startDate": "2012-10-31",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Tirana",
         "coordinates": [
           19.818055555,
@@ -120453,13 +121053,12 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Naypyidaw",
+        "city": "Rangoon",
         "coordinates": [
-          96.115,
-          19.7475
+          96.166666666,
+          16.766666666
         ],
         "countryCode": "MMR",
-        "precision": "country",
         "region": "Asia"
       },
       "endDate": "2012-11-19",
@@ -120469,8 +121068,12 @@
       "eventName": null,
       "id": "hillary-clinton--2012-11-19--MMR",
       "officialId": "hillary-clinton",
-      "purpose": "Accompanied President Obama.",
+      "purpose": "Accompanied President Obama. Met with President Thein Sein and opposition leader Aung San Suu Kyi.",
       "sources": [
+        {
+          "label": "US Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/travels/secretary/clinton-hillary-rodham"
+        },
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_Hillary_Clinton_as_United_States_Secretary_of_State"
@@ -120680,6 +121283,10 @@
       "officialId": "hillary-clinton",
       "purpose": "Met with First Minister Peter Robinson and Deputy First Minister Martin McGuinness.",
       "sources": [
+        {
+          "label": "US Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/travels/secretary/clinton-hillary-rodham"
+        },
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_Hillary_Clinton_as_United_States_Secretary_of_State"
@@ -121971,6 +122578,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Kinshasa",
+        "coordinates": [
+          15.311944444,
+          -4.321944444
+        ],
+        "countryCode": "COD",
+        "region": "Africa"
+      },
+      "endDate": "1990-03-24",
+      "engagements": [],
+      "eventName": null,
+      "id": "james-baker--1990-03-23--COD",
+      "officialId": "james-baker",
+      "purpose": "Met with President Mobutu and with UNITA leader Savimbi.",
+      "sources": [
+        {
+          "label": "US Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/travels/secretary/baker-james-addison"
+        }
+      ],
+      "startDate": "1990-03-23",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Bermuda",
         "coordinates": [
           -64.74,
@@ -122408,8 +123042,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -122626,8 +123260,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -123330,8 +123964,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -128550,8 +129184,8 @@
       "destination": {
         "city": "Sharm el-Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -130560,8 +131194,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -137777,21 +138411,25 @@
     {
       "datePrecision": "day",
       "destination": {
-        "city": "Newport",
+        "city": "Newtown, Cardiff",
         "coordinates": [
-          -2.997777777,
-          51.588611111
+          -3.169,
+          51.4772
         ],
         "countryCode": "GBR",
         "region": "Europe"
       },
       "endDate": "2014-09-05",
       "engagements": [],
-      "eventName": "2014 Wales NATO summit",
+      "eventName": "Accompanied President Obama to the NATO Summit Meeting.",
       "id": "john-kerry--2014-09-04--GBR",
       "officialId": "john-kerry",
       "purpose": "Accompanied President Obama to the NATO Summit Meeting.",
       "sources": [
+        {
+          "label": "US Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/travels/secretary/kerry-john-forbes"
+        },
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_John_Kerry_as_United_States_Secretary_of_State"
@@ -139284,8 +139922,8 @@
       "destination": {
         "city": "Sharm El Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -140965,6 +141603,37 @@
       "startDate": "2015-12-02",
       "statusHint": null,
       "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Pristina",
+        "coordinates": [
+          21.166666666,
+          42.666666666
+        ],
+        "countryCode": "XKX",
+        "region": "Europe"
+      },
+      "endDate": "2015-12-02",
+      "engagements": [],
+      "eventName": null,
+      "id": "john-kerry--2015-12-02--XKX",
+      "officialId": "john-kerry",
+      "purpose": "Met with President Isa Mustafa.",
+      "sources": [
+        {
+          "label": "US Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/travels/secretary/kerry-john-forbes"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_John_Kerry_as_United_States_Secretary_of_State"
+        }
+      ],
+      "startDate": "2015-12-02",
+      "statusHint": null,
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
@@ -144699,7 +145368,7 @@
       "destination": {
         "city": "Bali Island",
         "coordinates": [
-          115.071941666,
+          115.071944444,
           -8.356388888
         ],
         "countryCode": "IDN",
@@ -147957,6 +148626,10 @@
       "purpose": "Met with President Kabila.",
       "sources": [
         {
+          "label": "US Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/travels/secretary/albright-madeleine-korbel"
+        },
+        {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_Madeleine_Albright_as_United_States_Secretary_of_State"
         }
@@ -150144,8 +150817,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -151095,6 +151768,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Pristina",
+        "coordinates": [
+          21.166666666,
+          42.666666666
+        ],
+        "countryCode": "XKX",
+        "region": "Europe"
+      },
+      "endDate": "1999-07-29",
+      "engagements": [],
+      "eventName": null,
+      "id": "madeleine-albright--1999-07-29--XKX",
+      "officialId": "madeleine-albright",
+      "purpose": "Met with UN and NATO officials, U.S. military personnel, and representatives of the people of Kosovo.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_Madeleine_Albright_as_United_States_Secretary_of_State"
+        }
+      ],
+      "startDate": "1999-07-29",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Sarajevo",
         "coordinates": [
           18.413055555,
@@ -151247,8 +151947,8 @@
       "destination": {
         "city": "Sharm el-Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -151840,6 +152540,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Pristina",
+        "coordinates": [
+          21.166666666,
+          42.666666666
+        ],
+        "countryCode": "XKX",
+        "region": "Europe"
+      },
+      "endDate": "1999-11-23",
+      "engagements": [],
+      "eventName": null,
+      "id": "madeleine-albright--1999-11-23--XKX",
+      "officialId": "madeleine-albright",
+      "purpose": "Accompanied President Clinton; visited Refugee camps.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_Madeleine_Albright_as_United_States_Secretary_of_State"
+        }
+      ],
+      "startDate": "1999-11-23",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Riyadh",
         "coordinates": [
           46.71,
@@ -151962,8 +152689,8 @@
       "destination": {
         "city": "Sharm el-Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -153760,8 +154487,8 @@
       "destination": {
         "city": "Sharm el-Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -153791,8 +154518,8 @@
       "destination": {
         "city": "Sharm el-Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -154724,8 +155451,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -155084,8 +155811,8 @@
       "destination": {
         "city": "Sharm El Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -155904,58 +156631,31 @@
       "type": "diplomatic_visit"
     },
     {
-      "datePrecision": "month",
+      "datePrecision": "day",
       "destination": {
-        "city": "Delhi",
+        "city": "Reykjavík",
         "coordinates": [
-          77.216666666,
-          28.666666666
+          -21.935,
+          64.1475
         ],
-        "countryCode": "IND",
-        "region": "Asia"
+        "countryCode": "ISL",
+        "region": "Europe"
       },
-      "endDate": "2026-10-31",
+      "endDate": "2026-10-06",
       "engagements": [],
       "eventName": null,
-      "id": "marco-rubio--2026-10-01--IND",
+      "id": "marco-rubio--2026-10-05--ISL",
       "officialId": "marco-rubio",
-      "purpose": "Secretary Rubio plans to visit India.",
+      "purpose": "Met with Icelandic officials, including Prime Minister Kristrún Frostadóttir, to discuss economic and security collaboration.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_Marco_Rubio_as_United_States_Secretary_of_State"
         }
       ],
-      "startDate": "2026-10-01",
-      "statusHint": "planned",
-      "type": "other"
-    },
-    {
-      "datePrecision": "month",
-      "destination": {
-        "city": "Samarkand",
-        "coordinates": [
-          66.975833333,
-          39.654722222
-        ],
-        "countryCode": "UZB",
-        "region": "Asia"
-      },
-      "endDate": "2026-10-31",
-      "engagements": [],
-      "eventName": null,
-      "id": "marco-rubio--2026-10-01--UZB",
-      "officialId": "marco-rubio",
-      "purpose": "Secretary Rubio to visit Uzebekistan.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_Marco_Rubio_as_United_States_Secretary_of_State"
-        }
-      ],
-      "startDate": "2026-10-01",
-      "statusHint": "planned",
-      "type": "other"
+      "startDate": "2026-10-05",
+      "statusHint": null,
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
@@ -155968,48 +156668,23 @@
         "countryCode": "GRC",
         "region": "Europe"
       },
-      "endDate": "2026-10-08",
-      "engagements": [],
+      "endDate": "2026-10-07",
+      "engagements": [
+        "Delivered remarks from the Pnyx."
+      ],
       "eventName": null,
-      "id": "marco-rubio--2026-10-05--GRC",
+      "id": "marco-rubio--2026-10-07--GRC",
       "officialId": "marco-rubio",
-      "purpose": "Rubio to visit Iceland, Greece and Portugal next week.",
+      "purpose": "Met with Prime Minister Kyriakos Mitsotakis.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_Marco_Rubio_as_United_States_Secretary_of_State"
         }
       ],
-      "startDate": "2026-10-05",
-      "statusHint": "planned",
-      "type": "other"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
-        "city": "Reykjavík",
-        "coordinates": [
-          -21.935,
-          64.1475
-        ],
-        "countryCode": "ISL",
-        "region": "Europe"
-      },
-      "endDate": "2026-10-08",
-      "engagements": [],
-      "eventName": null,
-      "id": "marco-rubio--2026-10-05--ISL",
-      "officialId": "marco-rubio",
-      "purpose": "Rubio to visit Iceland, Greece and Portugal next week.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_Marco_Rubio_as_United_States_Secretary_of_State"
-        }
-      ],
-      "startDate": "2026-10-05",
-      "statusHint": "planned",
-      "type": "other"
+      "startDate": "2026-10-07",
+      "statusHint": null,
+      "type": "diplomatic_visit"
     },
     {
       "datePrecision": "day",
@@ -156025,16 +156700,158 @@
       "endDate": "2026-10-08",
       "engagements": [],
       "eventName": null,
-      "id": "marco-rubio--2026-10-05--PRT",
+      "id": "marco-rubio--2026-10-08--PRT",
       "officialId": "marco-rubio",
-      "purpose": "Rubio to visit Iceland, Greece and Portugal next week.",
+      "purpose": "Met with Prime Minister Luís Montenegro.",
       "sources": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_Marco_Rubio_as_United_States_Secretary_of_State"
         }
       ],
-      "startDate": "2026-10-05",
+      "startDate": "2026-10-08",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Samarkand",
+        "coordinates": [
+          66.975833333,
+          39.654722222
+        ],
+        "countryCode": "UZB",
+        "region": "Asia"
+      },
+      "endDate": "2026-10-19",
+      "engagements": [],
+      "eventName": null,
+      "id": "marco-rubio--2026-10-18--UZB",
+      "officialId": "marco-rubio",
+      "purpose": "Participated in C5+1 Ministerial and led a delegation of business leaders.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_Marco_Rubio_as_United_States_Secretary_of_State"
+        }
+      ],
+      "startDate": "2026-10-18",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Mumbai",
+        "coordinates": [
+          72.8775,
+          19.075833333
+        ],
+        "countryCode": "IND",
+        "region": "Asia"
+      },
+      "endDate": "2026-10-22",
+      "engagements": [],
+      "eventName": null,
+      "id": "marco-rubio--2026-10-20--IND",
+      "officialId": "marco-rubio",
+      "purpose": "Met with Indian officials, including External Affairs Minister Subrahmanyam Jaishankar.",
+      "sources": [
+        {
+          "label": "Ministry of External Affairs, India",
+          "url": "https://www.mea.gov.in/incoming-visit-info?1/1615/Visit_of_HE_Mr_Marco_Rubio_Secretary_of_State_of_the_United_States_of_America_to_India_October_2022_2026"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_Marco_Rubio_as_United_States_Secretary_of_State"
+        }
+      ],
+      "startDate": "2026-10-20",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Prague",
+        "coordinates": [
+          14.421388888,
+          50.0875
+        ],
+        "countryCode": "CZE",
+        "region": "Europe"
+      },
+      "endDate": "2026-10-22",
+      "engagements": [
+        "Met with U.S.",
+        "Ambassador Nicholas Merrick."
+      ],
+      "eventName": null,
+      "id": "marco-rubio--2026-10-22--CZE",
+      "officialId": "marco-rubio",
+      "purpose": "Brief stopover in Prague as aircraft refuelled.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_Marco_Rubio_as_United_States_Secretary_of_State"
+        }
+      ],
+      "startDate": "2026-10-22",
+      "statusHint": null,
+      "type": "diplomatic_visit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Paris",
+        "coordinates": [
+          2.352222222,
+          48.856666666
+        ],
+        "countryCode": "FRA",
+        "region": "Europe"
+      },
+      "endDate": "2026-11-10",
+      "engagements": [],
+      "eventName": null,
+      "id": "marco-rubio--2026-11-08--FRA",
+      "officialId": "marco-rubio",
+      "purpose": "Attended the G7 Foreign Ministers meeting.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_Marco_Rubio_as_United_States_Secretary_of_State"
+        }
+      ],
+      "startDate": "2026-11-08",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
+        "city": "Brussels",
+        "coordinates": [
+          4.3525,
+          50.846666666
+        ],
+        "countryCode": "BEL",
+        "region": "Europe"
+      },
+      "endDate": "2026-12-02",
+      "engagements": [],
+      "eventName": null,
+      "id": "marco-rubio--2026-12-02--BEL",
+      "officialId": "marco-rubio",
+      "purpose": "Expected to attend the NATO Foreign Minister's meeting.",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_international_trips_made_by_Marco_Rubio_as_United_States_Secretary_of_State"
+        }
+      ],
+      "startDate": "2026-12-02",
       "statusHint": "planned",
       "type": "other"
     },
@@ -157408,8 +158225,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -164704,6 +165521,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Thimphu",
+        "coordinates": [
+          89.63367,
+          27.47135
+        ],
+        "countryCode": "BTN",
+        "region": "Asia"
+      },
+      "endDate": "2010-04-29",
+      "engagements": [],
+      "eventName": "16th SAARC summit",
+      "id": "robert-o-blake-jr--2010-04-28--BTN",
+      "officialId": "robert-o-blake-jr",
+      "purpose": "Attended the 16th SAARC summit",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/16th_SAARC_summit"
+        }
+      ],
+      "startDate": "2010-04-28",
+      "statusHint": null,
+      "type": "summit"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Ciudad Juarez",
         "coordinates": [
           -106.42,
@@ -165353,7 +166197,7 @@
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Hirohito"
+          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Ronald_Reagan"
         },
         {
           "label": "COLT dataset",
@@ -165602,7 +166446,7 @@
       "endDate": "1985-05-04",
       "engagements": [
         "Attended ceremonies commemorating 40th anniversary of the end of World War II in Europe.",
-        "Met Chancellor Helmut Kohl"
+        "Reagan's brief visit to the Kolmeshöhe Military Cemetery in Bitburg was the subject of the Bitburg controversy."
       ],
       "eventName": "11th G7 summit",
       "id": "ronald-reagan--1985-05-02--DEU",
@@ -171815,8 +172659,8 @@
       "destination": {
         "city": "Sharm el-Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -174088,6 +174932,33 @@
     {
       "datePrecision": "day",
       "destination": {
+        "city": "Kinshasa",
+        "coordinates": [
+          15.311944444,
+          -4.321944444
+        ],
+        "countryCode": "COD",
+        "region": "Africa"
+      },
+      "endDate": "1970-02-18",
+      "engagements": [],
+      "eventName": null,
+      "id": "william-pierce-rogers--1970-02-16--COD",
+      "officialId": "william-pierce-rogers",
+      "purpose": "Met with President Mobutu and senior Congolese officials. Attended a conference of U.S. Chiefs of Mission to African countries.",
+      "sources": [
+        {
+          "label": "US Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/travels/secretary/rogers-william-pierce"
+        }
+      ],
+      "startDate": "1970-02-16",
+      "statusHint": null,
+      "type": "conference"
+    },
+    {
+      "datePrecision": "day",
+      "destination": {
         "city": "Yaoundé",
         "coordinates": [
           11.518055555,
@@ -176245,8 +177116,8 @@
       "endDate": "1912-12-13",
       "engagements": [],
       "eventName": null,
-      "id": "woodrow-wilson-usa--1912-11-18--GBR",
-      "officialId": "woodrow-wilson-usa",
+      "id": "woodrow-wilson--1912-11-18--GBR",
+      "officialId": "woodrow-wilson",
       "purpose": "Vacation. [Visit made as President-elect.]",
       "sources": [
         {
@@ -176273,8 +177144,8 @@
       "endDate": "1918-12-25",
       "engagements": [],
       "eventName": "Attended Preliminary to the Paris Peace Conference. Departed the U.S. December 4.",
-      "id": "woodrow-wilson-usa--1918-12-14--FRA",
-      "officialId": "woodrow-wilson-usa",
+      "id": "woodrow-wilson--1918-12-14--FRA",
+      "officialId": "woodrow-wilson",
       "purpose": "Attended Preliminary to the Paris Peace Conference. Departed the U.S. December 4.",
       "sources": [
         {
@@ -176301,8 +177172,8 @@
       "endDate": "1918-12-31",
       "engagements": [],
       "eventName": null,
-      "id": "woodrow-wilson-usa--1918-12-26--GBR",
-      "officialId": "woodrow-wilson-usa",
+      "id": "woodrow-wilson--1918-12-26--GBR",
+      "officialId": "woodrow-wilson",
       "purpose": "Met with Prime Minister Lloyd George and King George V.",
       "sources": [
         {
@@ -176328,8 +177199,8 @@
       "endDate": "1919-01-01",
       "engagements": [],
       "eventName": null,
-      "id": "woodrow-wilson-usa--1918-12-31--FRA",
-      "officialId": "woodrow-wilson-usa",
+      "id": "woodrow-wilson--1918-12-31--FRA",
+      "officialId": "woodrow-wilson",
       "purpose": "Stopover en route to Italy.",
       "sources": [
         {
@@ -176355,8 +177226,8 @@
       "endDate": "1919-01-06",
       "engagements": [],
       "eventName": null,
-      "id": "woodrow-wilson-usa--1919-01-04--ITA",
-      "officialId": "woodrow-wilson-usa",
+      "id": "woodrow-wilson--1919-01-04--ITA",
+      "officialId": "woodrow-wilson",
       "purpose": "Audience with Pope Benedict XV",
       "sources": [
         {
@@ -176382,8 +177253,8 @@
       "endDate": "1919-02-14",
       "engagements": [],
       "eventName": "Attended Paris Peace Conference. Arrived In the U.S. February 24.",
-      "id": "woodrow-wilson-usa--1919-01-07--FRA",
-      "officialId": "woodrow-wilson-usa",
+      "id": "woodrow-wilson--1919-01-07--FRA",
+      "officialId": "woodrow-wilson",
       "purpose": "Attended Paris Peace Conference. Arrived In the U.S. February 24.",
       "sources": [
         {
@@ -176409,8 +177280,8 @@
       "endDate": "1919-06-18",
       "engagements": [],
       "eventName": "Attended Paris Peace Conference. Departed the U.S. March 5.",
-      "id": "woodrow-wilson-usa--1919-03-14--FRA",
-      "officialId": "woodrow-wilson-usa",
+      "id": "woodrow-wilson--1919-03-14--FRA",
+      "officialId": "woodrow-wilson",
       "purpose": "Attended Paris Peace Conference. Departed the U.S. March 5.",
       "sources": [
         {
@@ -176437,8 +177308,8 @@
       "endDate": "1919-06-19",
       "engagements": [],
       "eventName": null,
-      "id": "woodrow-wilson-usa--1919-06-18--BEL",
-      "officialId": "woodrow-wilson-usa",
+      "id": "woodrow-wilson--1919-06-18--BEL",
+      "officialId": "woodrow-wilson",
       "purpose": "Met with King Albert, addressed Parliament.",
       "sources": [
         {
@@ -176464,8 +177335,8 @@
       "endDate": "1919-06-28",
       "engagements": [],
       "eventName": "Attended Paris Peace Conference. Returned to U.S. July 8.",
-      "id": "woodrow-wilson-usa--1919-06-20--FRA",
-      "officialId": "woodrow-wilson-usa",
+      "id": "woodrow-wilson--1919-06-20--FRA",
+      "officialId": "woodrow-wilson",
       "purpose": "Attended Paris Peace Conference. Returned to U.S. July 8.",
       "sources": [
         {

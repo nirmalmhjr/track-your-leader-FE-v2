@@ -476,7 +476,9 @@
       "wikidataId": "Q22687591"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "Hamdan bin Zayid bin Sultan Al Nahyan"
+      ],
       "countryCode": "ARE",
       "fullName": "Hamdan bin Zayed bin Sultan Al Nahyan",
       "id": "hamdan-bin-zayed-bin-sultan-al-nahyan",
@@ -2520,6 +2522,55 @@
       "wikidataId": "Q4695256"
     },
     {
+      "aliases": [
+        "Ahmad bin Sultan Al Qasimi",
+        "Ahmed bin Sultan bin Saqr Al Qasimi",
+        "Ahmed bin Sultan bin Saqr bin Khalid bin Sultan Al Qasimi",
+        "Sheikh Ahmed bin Sultan Al Qasimi"
+      ],
+      "countryCode": "ARE",
+      "fullName": "Ahmed bin Sultan Al Qasimi",
+      "id": "ahmed-bin-sultan-al-qasimi",
+      "party": null,
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ahmed_bin_Sultan_Al_Qasimi_(Sharjah_Media_Council).jpg?width=160",
+      "positions": [
+        {
+          "categories": [
+            "junior_minister"
+          ],
+          "endDate": "1990-11-20",
+          "id": "ahmed-bin-sultan-al-qasimi-p1",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "1977-01-01",
+          "title": "Minister of State of the United Arab Emirates"
+        },
+        {
+          "categories": [
+            "minister"
+          ],
+          "endDate": "1977-01-01",
+          "id": "ahmed-bin-sultan-al-qasimi-p2",
+          "ministry": "Ministry of Justice",
+          "portfolio": "justice",
+          "startDate": "1972-02-19",
+          "title": "Minister of Justice"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q12178745"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ahmed_bin_Sultan_Al_Qasimi"
+        }
+      ],
+      "summary": "Sheikh Ahmed bin Sultan bin Saqr Al Qasimi was an Emirati royal and politician who served as Deputy Ruler of the Emirate of Sharjah from 1990 until his death. A member of the ruling Al Qasimi family of Sharjah, he was a son of Sheikh Sultan bin Saqr Al Qasimi II, who ruled Sharjah from 1924 to 1951, and a half-brother of Sheikh Saqr bin Sultan Al Qasimi.",
+      "wikidataId": "Q12178745"
+    },
+    {
       "aliases": [],
       "countryCode": "ARE",
       "fullName": "Alia bint Abdullah al-Mazrouei",
@@ -2887,7 +2938,7 @@
           "url": "https://en.wikipedia.org/wiki/Lana_Nusseibeh"
         }
       ],
-      "summary": "Lana Zaki Nusseibeh (Arabic: لانا زكي نسيبه) is an Emirati diplomat who serves as Assistant Minister for Political Affairs and Envoy of the Minister of Foreign Affairs of the United Arab Emirates. She previously served as the United Arab Emirates Permanent Representative to the United Nations from September 2013 to April 2024.",
+      "summary": "Lana Zaki Nusseibeh is an Emirati diplomat who most recently served as Minister of State at the Ministry of Foreign Affairs and Envoy of the Minister of Foreign Affairs of the United Arab Emirates. She previously served as the United Arab Emirates Permanent Representative to the United Nations from September 2013 to April 2024.",
       "wikidataId": "Q36988899"
     },
     {
@@ -3824,7 +3875,7 @@
           "categories": [
             "senior_official"
           ],
-          "endDate": null,
+          "endDate": "2025-11-23",
           "id": "khaled-bin-mohamed-al-nahyan-p1",
           "ministry": null,
           "portfolio": null,
@@ -3846,19 +3897,19 @@
       "sources": [
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/2024_G20_Rio_de_Janeiro_summit"
-        },
-        {
-          "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/17th_BRICS_summit"
         },
         {
           "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/APEC_South_Korea_2025"
+          "url": "https://en.wikipedia.org/wiki/2024_G20_Rio_de_Janeiro_summit"
         },
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/2025_G20_Johannesburg_summit"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/APEC_South_Korea_2025"
         }
       ],
       "summary": "",
@@ -3982,18 +4033,18 @@
           "id": "sultan-bin-mohamed-al-qasimi-p1",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1987-06-23",
+          "startDate": "1972-01-25",
           "title": "Ruler of Sharjah"
         },
         {
           "categories": [
             "senior_official"
           ],
-          "endDate": "1987-06-17",
+          "endDate": null,
           "id": "sultan-bin-mohamed-al-qasimi-p2",
           "ministry": null,
           "portfolio": null,
-          "startDate": "1972-01-25",
+          "startDate": "1987-06-23",
           "title": "Ruler of Sharjah"
         },
         {
@@ -4875,6 +4926,34 @@
       "type": "summit"
     },
     {
+      "datePrecision": "day",
+      "destination": {
+        "city": "New Delhi",
+        "coordinates": [
+          77.209,
+          28.6139
+        ],
+        "countryCode": "IND",
+        "precision": "country",
+        "region": "Asia"
+      },
+      "endDate": "2026-10-20",
+      "engagements": [],
+      "eventName": null,
+      "id": "abdullah-bin-zayed-al-nahyan--2026-10-19--IND",
+      "officialId": "abdullah-bin-zayed-al-nahyan",
+      "purpose": "Visit to India",
+      "sources": [
+        {
+          "label": "Ministry of External Affairs, India",
+          "url": "https://www.mea.gov.in/incoming-visit-info?1/1614/Visit_of_HH_Sheikh_Abdullah_Bin_Zayed_Al_Nahyan_Deputy_Prime_Minister_and_Minister_of_Foreign_Affairs_of_United_Arab_Emirates_to_India_October_1920_2026"
+        }
+      ],
+      "startDate": "2026-10-19",
+      "statusHint": null,
+      "type": "other"
+    },
+    {
       "datePrecision": "month",
       "destination": {
         "city": "Geneva",
@@ -5068,8 +5147,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -5249,8 +5328,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -5305,8 +5384,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -5421,8 +5500,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -5599,8 +5678,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -5657,8 +5736,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -5687,8 +5766,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -5867,8 +5946,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -6043,8 +6122,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -6133,8 +6212,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -6669,8 +6748,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -7029,8 +7108,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -7257,8 +7336,8 @@
       "destination": {
         "city": "Sharm El Sheikh",
         "coordinates": [
-          34.305,
-          27.851944444
+          34.32995,
+          27.91582
         ],
         "countryCode": "EGY",
         "region": "Africa"
@@ -7806,8 +7885,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -8847,8 +8926,8 @@
       "destination": {
         "city": "Luanda",
         "coordinates": [
-          13.234444444,
-          -8.838333333
+          13.23,
+          -8.815
         ],
         "countryCode": "AGO",
         "region": "Africa"
@@ -8914,8 +8993,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "region": "Asia"
@@ -9533,60 +9612,6 @@
       "type": "summit"
     },
     {
-      "datePrecision": "month",
-      "destination": {
-        "city": "Antalya",
-        "coordinates": [
-          30.69556,
-          36.90812
-        ],
-        "countryCode": "TUR",
-        "region": "Asia"
-      },
-      "endDate": "2026-11-30",
-      "engagements": [],
-      "eventName": null,
-      "id": "mohammed-bin-zayed-al-nahyan--2026-11-01--TUR",
-      "officialId": "mohammed-bin-zayed-al-nahyan",
-      "purpose": "Mohammed bin Zayed Al Nahyan is scheduled to attend the 2026 United Nations Climate Change Conference.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Mohamed_bin_Zayed_Al_Nahyan"
-        }
-      ],
-      "startDate": "2026-11-01",
-      "statusHint": "planned",
-      "type": "conference"
-    },
-    {
-      "datePrecision": "day",
-      "destination": {
-        "city": "Shenzhen",
-        "coordinates": [
-          114.054444444,
-          22.546666666
-        ],
-        "countryCode": "CHN",
-        "region": "Asia"
-      },
-      "endDate": "2026-11-19",
-      "engagements": [],
-      "eventName": null,
-      "id": "mohammed-bin-zayed-al-nahyan--2026-11-18--CHN",
-      "officialId": "mohammed-bin-zayed-al-nahyan",
-      "purpose": "Mohammed bin Zayed Al Nahyan is expected to attend the APEC China 2026.",
-      "sources": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Mohamed_bin_Zayed_Al_Nahyan"
-        }
-      ],
-      "startDate": "2026-11-18",
-      "statusHint": "planned",
-      "type": "summit"
-    },
-    {
       "datePrecision": "day",
       "destination": {
         "city": "Miami",
@@ -9721,6 +9746,34 @@
       "startDate": "2023-09-23",
       "statusHint": null,
       "type": "multilateral_meeting"
+    },
+    {
+      "datePrecision": "year",
+      "destination": {
+        "city": "Lima",
+        "coordinates": [
+          -77.0375,
+          -12.06
+        ],
+        "countryCode": "PER",
+        "precision": "country",
+        "region": "Americas"
+      },
+      "endDate": "2026-12-31",
+      "engagements": [],
+      "eventName": null,
+      "id": "reem-al-hashimy--2026-01-01--PER",
+      "officialId": "reem-al-hashimy",
+      "purpose": "Visit to Peru",
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Peru%E2%80%93United_Arab_Emirates_relations"
+        }
+      ],
+      "startDate": "2026-01-01",
+      "statusHint": null,
+      "type": "other"
     },
     {
       "datePrecision": "day",
@@ -10133,8 +10186,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",
@@ -10664,8 +10717,8 @@
       "destination": {
         "city": "Riyadh",
         "coordinates": [
-          46.71,
-          24.65
+          46.715,
+          24.638333333
         ],
         "countryCode": "SAU",
         "precision": "country",

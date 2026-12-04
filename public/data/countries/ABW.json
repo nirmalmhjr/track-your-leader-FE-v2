@@ -238,6 +238,18 @@
           "portfolio": null,
           "startDate": "2005-01-01",
           "title": "Member of the Estates of Aruba"
+        },
+        {
+          "categories": [
+            "senior_official"
+          ],
+          "countryCode": "NLD",
+          "endDate": null,
+          "id": "andy-lee-p3",
+          "ministry": null,
+          "portfolio": null,
+          "startDate": "2024-01-01",
+          "title": "Member of the Council of State"
         }
       ],
       "sources": [
