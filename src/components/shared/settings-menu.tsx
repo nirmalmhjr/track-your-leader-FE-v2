@@ -61,7 +61,14 @@ export function SettingsMenu() {
     return (
         <DropdownMenu>
             <DropdownMenuTrigger
-                render={<Button aria-label={t("label")} size="icon-sm" variant="ghost" />}
+                render={
+                    <Button
+                        aria-label={t("label")}
+                        className="size-11"
+                        size="icon"
+                        variant="ghost"
+                    />
+                }
             >
                 <IconSettings />
             </DropdownMenuTrigger>

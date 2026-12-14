@@ -145,9 +145,13 @@ export async function ProfileHero({ official, summary }: ProfileHeroProps) {
                                     ? position.title
                                     : tExplorer("official.formerTitle", { title: position.title })}
                             </p>
-                            <p className="flex min-w-0 items-center gap-1.5 text-muted-foreground text-sm">
-                                <CountryFlag alpha2={reference?.alpha2} size="sm" />
-                                <span className="truncate">
+                            <p className="flex min-w-0 items-start gap-1.5 text-muted-foreground text-sm">
+                                <CountryFlag
+                                    alpha2={reference?.alpha2}
+                                    className="mt-0.5"
+                                    size="sm"
+                                />
+                                <span className="text-pretty">
                                     {[format.countryName(official.countryCode), official.party]
                                         .filter(Boolean)
                                         .join(" · ")}

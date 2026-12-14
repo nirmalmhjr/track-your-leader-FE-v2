@@ -14,8 +14,11 @@ import type { DirectoryContext, OfficialProfile } from "@/features/leaders/types
 import { countTripsByYear, rankDestinations } from "@/features/leaders/utils/leaders.utils";
 import { getPrimaryPosition } from "@/lib/travel/officials.utils";
 import { summarizeTravel } from "@/lib/travel/travel-summary.utils";
+import { cn } from "@/lib/utils";
 
 const TOP_DESTINATION_LIMIT = 8;
+/** One or two trips are clearer as a list than as a chart with a single bar. */
+const MIN_TRIPS_FOR_CHARTS = 3;
 
 interface ProfileViewProps {
     context: DirectoryContext;
@@ -29,14 +32,21 @@ export async function ProfileView({ profile, context }: ProfileViewProps) {
     const summary = summarizeTravel(records);
     const years = countTripsByYear(records);
     const destinations = rankDestinations(records, TOP_DESTINATION_LIMIT);
+    const showCharts =
+        records.length >= MIN_TRIPS_FOR_CHARTS && (years.length > 0 || destinations.length > 0);
 
     return (
         <>
             <ProfileHero official={official} summary={summary} />
 
-            <section aria-labelledby="about" className="flex max-w-3xl flex-col gap-3">
+            <section aria-labelledby="about" className="flex max-w-[65ch] flex-col gap-3">
                 <SectionHeading id="about" title={t("about")} />
-                <p className="text-pretty text-muted-foreground leading-relaxed">
+                <p
+                    className={cn(
+                        "text-pretty leading-relaxed",
+                        official.summary ? "text-foreground" : "text-muted-foreground"
+                    )}
+                >
                     {official.summary || t("noSummary")}
                 </p>
                 {official.sources.length > 0 ? (
@@ -67,24 +77,28 @@ export async function ProfileView({ profile, context }: ProfileViewProps) {
                 </div>
 
                 <div className="flex min-w-0 flex-col gap-8">
-                    <section aria-labelledby="travel" className="flex flex-col gap-4">
-                        <SectionHeading id="travel" title={t("travel")} />
-                        {records.length === 0 ? (
+                    {records.length === 0 ? (
+                        <section aria-labelledby="travel" className="flex flex-col gap-4">
+                            <SectionHeading id="travel" title={t("travel")} />
                             <div className="flex flex-col gap-1 rounded-xl border border-dashed p-6 text-center">
                                 <p className="font-medium">{t("noTripsTitle")}</p>
                                 <p className="text-muted-foreground text-sm">
                                     {t("noTripsDescription", { name: official.fullName })}
                                 </p>
                             </div>
-                        ) : (
+                        </section>
+                    ) : null}
+                    {showCharts ? (
+                        <section aria-labelledby="travel" className="flex flex-col gap-4">
+                            <SectionHeading id="travel" title={t("travel")} />
                             <div className="grid gap-3 xl:grid-cols-2">
                                 {years.length > 0 ? <TripsPerYearChart years={years} /> : null}
                                 {destinations.length > 0 ? (
                                     <TopDestinationsChart destinations={destinations} />
                                 ) : null}
                             </div>
-                        )}
-                    </section>
+                        </section>
+                    ) : null}
                     {records.length > 0 ? (
                         <TripLog
                             currentTitle={getPrimaryPosition(official).title}

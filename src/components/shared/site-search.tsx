@@ -255,13 +255,12 @@ export function SiteSearch({
                 render={
                     <Button
                         aria-label={t("open")}
-                        className="w-9 justify-start text-muted-foreground sm:w-64"
-                        size="sm"
+                        className="h-11 w-11 shrink-0 justify-center px-0 text-muted-foreground sm:w-64 sm:justify-start sm:px-2.5"
                         variant="outline"
                     />
                 }
             >
-                <IconSearch data-icon="inline-start" />
+                <IconSearch />
                 <span className="hidden flex-1 text-left sm:inline">{t("placeholderShort")}</span>
                 <Kbd className="hidden sm:inline-flex">⌘K</Kbd>
             </DialogTrigger>

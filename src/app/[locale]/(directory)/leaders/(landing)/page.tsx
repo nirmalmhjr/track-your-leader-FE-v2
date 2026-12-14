@@ -34,7 +34,10 @@ export default async function LeadersPage() {
     ]);
 
     return (
-        <DirectoryColumns rail={<CountryRail countries={countries} />}>
+        <DirectoryColumns
+            contentFirstOnMobile
+            rail={<CountryRail countries={countries} mobilePlacement="below" />}
+        >
             <LandingView context={context} overview={overview} />
         </DirectoryColumns>
     );

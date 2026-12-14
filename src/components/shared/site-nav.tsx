@@ -33,14 +33,14 @@ export function SiteNav() {
                     <Link
                         aria-current={active ? "page" : undefined}
                         className={cn(
-                            "flex h-8 items-center gap-1.5 rounded-md px-2 font-medium text-muted-foreground text-sm outline-none transition-colors hover:bg-muted hover:text-foreground focus-visible:ring-3 focus-visible:ring-ring/50 sm:px-2.5",
+                            "flex h-11 items-center gap-1.5 rounded-md px-2 font-medium text-muted-foreground text-sm outline-none transition-colors hover:bg-muted hover:text-foreground focus-visible:ring-3 focus-visible:ring-ring/50 sm:px-2.5",
                             active && "bg-muted text-foreground"
                         )}
                         href={href}
                         key={key}
                     >
-                        <Icon aria-hidden className="size-4" />
-                        <span className="sr-only sm:not-sr-only">{t(key)}</span>
+                        <Icon aria-hidden className="hidden size-4 sm:block" />
+                        <span>{t(key)}</span>
                     </Link>
                 );
             })}

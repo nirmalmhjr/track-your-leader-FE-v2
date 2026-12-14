@@ -15,7 +15,8 @@ export function OfficialAvatar({ official, size = "default", className }: Offici
     return (
         <Avatar
             className={cn(isExtraLarge && "size-14", className)}
-            size={isExtraLarge ? "lg" : size}
+            // `lg` adds a `data-size` rule that beats a later size class. The explicit size wins.
+            size={isExtraLarge ? "default" : size}
         >
             {official.photoUrl ? <AvatarImage alt="" src={official.photoUrl} /> : null}
             <AvatarFallback className={cn("font-medium", isExtraLarge && "text-base")}>

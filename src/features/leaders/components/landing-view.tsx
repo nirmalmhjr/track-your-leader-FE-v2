@@ -15,6 +15,11 @@ interface LandingViewProps {
 /** The directory's front page: what it holds and who has been travelling most. */
 export async function LandingView({ overview, context }: LandingViewProps) {
     const [t, format] = await Promise.all([getTranslations("Leaders.landing"), getTravelFormat()]);
+    const [featured, ...others] = overview.topTravellers;
+    const recentTrips = (count: number) => ({
+        label: t("recentTripsUnit", { count }),
+        value: count,
+    });
 
     return (
         <>
@@ -62,27 +67,33 @@ export async function LandingView({ overview, context }: LandingViewProps) {
                     id="top-travellers"
                     title={t("topTitle")}
                 />
-                {overview.topTravellers.length === 0 ? (
+                {featured ? (
+                    <div className="flex flex-col gap-2">
+                        <LeaderCard
+                            entry={featured}
+                            figure={recentTrips(featured.recentTripCount)}
+                            showCountry
+                            variant="feature"
+                        />
+                        {others.length > 0 ? (
+                            <ul className="divide-y border-y">
+                                {others.map((entry) => (
+                                    <li key={entry.official.id}>
+                                        <LeaderCard
+                                            entry={entry}
+                                            figure={recentTrips(entry.recentTripCount)}
+                                            showCountry
+                                            variant="row"
+                                        />
+                                    </li>
+                                ))}
+                            </ul>
+                        ) : null}
+                    </div>
+                ) : (
                     <p className="rounded-xl border border-dashed p-6 text-center text-muted-foreground text-sm">
                         {t("noTopTravellers")}
                     </p>
-                ) : (
-                    <ul className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
-                        {overview.topTravellers.map((entry) => (
-                            <li key={entry.official.id}>
-                                <LeaderCard
-                                    entry={entry}
-                                    figure={{
-                                        label: t("recentTripsUnit", {
-                                            count: entry.recentTripCount,
-                                        }),
-                                        value: entry.recentTripCount,
-                                    }}
-                                    showCountry
-                                />
-                            </li>
-                        ))}
-                    </ul>
                 )}
             </section>
 

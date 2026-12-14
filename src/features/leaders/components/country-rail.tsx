@@ -32,13 +32,22 @@ interface CountryRailProps {
     activeCode?: CountryCode;
     /** Countries in alphabetical order, sorted on the server so hydration sees the same list. */
     countries: readonly CountryListItem[];
+    /**
+     * Where the rail sits on a phone. `below` follows the page, so the landing headline
+     * comes first. Desktop always keeps the rail on the left.
+     */
+    mobilePlacement?: "above" | "below";
 }
 
 /**
  * Every tracked country, searchable and sortable, linking to its directory page. It sits beside
- * the content on larger screens and folds into a "change country" toggle on phones.
+ * the content on larger screens and folds behind a toggle on phones.
  */
-export function CountryRail({ countries, activeCode }: CountryRailProps) {
+export function CountryRail({
+    countries,
+    activeCode,
+    mobilePlacement = "above",
+}: CountryRailProps) {
     const t = useTranslations("Leaders.rail");
     const format = useTravelFormat();
     const [query, setQuery] = useState("");
@@ -99,44 +108,48 @@ export function CountryRail({ countries, activeCode }: CountryRailProps) {
     const togglePhoneList = useCallback(() => setOpenOnPhone((isOpen) => !isOpen), []);
 
     const activeReference = activeCode ? getCountryReference(activeCode) : undefined;
-    const isListHiddenOnPhone = Boolean(activeCode) && !isOpenOnPhone;
+    const isListHiddenOnPhone = !isOpenOnPhone;
 
     return (
         <aside
             aria-label={t("label")}
-            className="flex flex-col border-b bg-sidebar/60 md:sticky md:top-0 md:h-[calc(100dvh-3.5rem)] md:w-72 md:shrink-0 md:border-r md:border-b-0 lg:w-80"
+            className={cn(
+                "flex flex-col bg-sidebar/60 md:sticky md:top-0 md:h-[calc(100dvh-3.5rem)] md:w-72 md:shrink-0 md:border-r lg:w-80",
+                mobilePlacement === "below" ? "border-t md:border-t-0" : "border-b md:border-b-0"
+            )}
         >
-            {activeCode ? (
-                <div className="p-3 md:hidden">
-                    <Button
-                        aria-expanded={isOpenOnPhone}
-                        className="w-full justify-between"
-                        onClick={togglePhoneList}
-                        variant="outline"
-                    >
+            <div className="p-3 md:hidden">
+                <Button
+                    aria-controls="country-rail-list"
+                    aria-expanded={isOpenOnPhone}
+                    className="h-11 w-full justify-between"
+                    onClick={togglePhoneList}
+                    variant="outline"
+                >
+                    {activeCode ? (
                         <span className="flex min-w-0 items-center gap-2">
                             <CountryFlag alpha2={activeReference?.alpha2} size="sm" />
                             <span className="truncate">{format.countryName(activeCode)}</span>
                         </span>
-                        <span className="flex items-center gap-1 text-muted-foreground text-xs">
-                            {t("change")}
-                            <IconChevronDown
-                                aria-hidden
-                                className={cn(
-                                    "transition-transform",
-                                    isOpenOnPhone && "rotate-180"
-                                )}
-                            />
-                        </span>
-                    </Button>
-                </div>
-            ) : null}
+                    ) : (
+                        <span className="truncate">{t("choose")}</span>
+                    )}
+                    <span className="flex shrink-0 items-center gap-1 text-muted-foreground text-xs">
+                        {activeCode ? t("change") : null}
+                        <IconChevronDown
+                            aria-hidden
+                            className={cn("transition-transform", isOpenOnPhone && "rotate-180")}
+                        />
+                    </span>
+                </Button>
+            </div>
 
             <div
                 className={cn(
                     "flex min-h-0 flex-1 flex-col",
                     isListHiddenOnPhone && "hidden md:flex"
                 )}
+                id="country-rail-list"
             >
                 <div className="flex flex-col gap-2 border-b p-3">
                     <div className="relative">

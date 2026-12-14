@@ -20,6 +20,8 @@ import {
 import { cn } from "@/lib/utils";
 import type { Official, Position, TravelRecord } from "@/types/travel.types";
 
+type LeaderCardVariant = "card" | "feature" | "row";
+
 interface LeaderCardProps {
     entry: LeaderEntry;
     /** Headline figure; defaults to the official's trip count. */
@@ -30,6 +32,11 @@ interface LeaderCardProps {
     showCountry?: boolean;
     /** Say "In office" or "Former" before the years; redundant under an "In office" heading. */
     showStatus?: boolean;
+    /**
+     * `card` is a person in a grid. `feature` leads the most-travelled list.
+     * `row` is a compact line under that leader.
+     */
+    variant?: LeaderCardVariant;
 }
 
 function TripLine({
@@ -106,7 +113,7 @@ function TenureLine({ position, showStatus }: { position: Position; showStatus: 
             />
             <span
                 className={cn(
-                    "truncate tabular-nums",
+                    "text-pretty tabular-nums",
                     isInOffice ? "font-medium text-primary" : "text-muted-foreground"
                 )}
             >
@@ -152,84 +159,177 @@ function OtherCountriesLine({ countries }: { countries: readonly string[] | unde
     );
 }
 
-/** A leader as a card linking to their profile, with their travel at a glance. */
+const LINK_CLASS = "group outline-none focus-visible:ring-3 focus-visible:ring-ring/50";
+
+function TravelFigure({
+    label,
+    size,
+    value,
+}: {
+    label: string;
+    size: "card" | "feature" | "row";
+    value: string;
+}) {
+    return (
+        <div
+            className={cn(
+                "shrink-0 text-right",
+                size === "feature" && "max-sm:text-left",
+                size === "card" && "w-16",
+                size === "row" && "w-24"
+            )}
+        >
+            <span
+                className={cn(
+                    "block font-semibold tabular-nums leading-none",
+                    size === "feature" && "text-4xl sm:text-5xl",
+                    size === "row" && "text-xl",
+                    size === "card" && "text-2xl"
+                )}
+            >
+                {value}
+            </span>
+            <span className="mt-1 block text-muted-foreground text-xs leading-tight">{label}</span>
+        </div>
+    );
+}
+
+function TripSummary({ summary }: { summary: LeaderEntry["summary"] }) {
+    const t = useTranslations("Leaders.card");
+
+    return (
+        <dl className="mt-auto flex flex-col gap-1 border-t pt-3 text-xs">
+            {summary.lastTrip ? (
+                <TripLine label={t("last")} record={summary.lastTrip} tone="past" />
+            ) : null}
+            {summary.nextTrip ? (
+                <TripLine label={t("next")} record={summary.nextTrip} tone="future" />
+            ) : null}
+            {summary.lastTrip || summary.nextTrip ? null : (
+                <div className="text-muted-foreground">
+                    <dt className="sr-only">{t("last")}</dt>
+                    <dd>{t("noTrips")}</dd>
+                </div>
+            )}
+        </dl>
+    );
+}
+
+/** A leader linking to their profile, with their travel at a glance. */
 export function LeaderCard({
     entry,
     figure,
     partyColors,
     showCountry = false,
     showStatus = true,
+    variant = "card",
 }: LeaderCardProps) {
     const t = useTranslations("Leaders.card");
     const format = useTravelFormat();
     const { official, summary } = entry;
     const position = getPrimaryPosition(official);
     const reference = getCountryReference(official.countryCode);
+    const href = ROUTES.leadersProfile(official.countryCode, official.id);
+    const figureValue = format.number(figure?.value ?? summary.tripCount);
+    const figureLabel = figure?.label ?? t("trips", { count: summary.tripCount });
+    const place = [
+        showCountry ? format.countryName(official.countryCode) : null,
+        partyColors ? null : official.party,
+    ]
+        .filter(Boolean)
+        .join(" · ");
 
-    return (
-        <Link
-            className="group flex h-full flex-col gap-4 rounded-xl border bg-card p-4 outline-none transition-colors hover:border-foreground/20 hover:bg-accent/30 focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50"
-            href={ROUTES.leadersProfile(official.countryCode, official.id)}
-        >
-            <div className="flex items-start gap-3">
-                <OfficialAvatar official={official} size="xl" />
-                <div className="flex min-w-0 flex-1 flex-col gap-0.5">
-                    <span className="truncate font-semibold leading-snug group-hover:underline group-hover:underline-offset-2">
+    if (variant === "row") {
+        return (
+            <Link
+                className={cn(
+                    LINK_CLASS,
+                    "flex min-h-11 items-center gap-3 rounded-md px-1 py-3 focus-visible:bg-accent/40"
+                )}
+                href={href}
+            >
+                <OfficialAvatar official={official} size="lg" />
+                <span className="flex min-w-0 flex-1 flex-col gap-0.5">
+                    <span className="line-clamp-2 font-semibold leading-snug group-hover:underline group-hover:underline-offset-2">
                         {official.fullName}
                     </span>
                     <span className="line-clamp-2 text-muted-foreground text-sm leading-snug">
                         {position.title}
                     </span>
-                    <TenureLine position={position} showStatus={showStatus} />
-                    <OtherOfficesLine official={official} />
-                    <OtherCountriesLine countries={entry.otherCountries} />
-                    {partyColors ? (
-                        <PartyChip
-                            className="mt-1 self-start"
-                            colors={partyColors}
-                            party={official.party}
-                        />
-                    ) : null}
-                    {showCountry || (official.party && !partyColors) ? (
-                        <span className="mt-1 flex min-w-0 items-center gap-1.5 text-muted-foreground text-xs">
-                            {showCountry ? (
-                                <CountryFlag alpha2={reference?.alpha2} size="sm" />
-                            ) : null}
+                    {showCountry ? (
+                        <span className="flex min-w-0 items-center gap-1.5 text-muted-foreground text-xs">
+                            <CountryFlag alpha2={reference?.alpha2} size="sm" />
                             <span className="truncate">
-                                {[
-                                    showCountry ? format.countryName(official.countryCode) : null,
-                                    partyColors ? null : official.party,
-                                ]
-                                    .filter(Boolean)
-                                    .join(" · ")}
+                                {format.countryName(official.countryCode)}
                             </span>
                         </span>
                     ) : null}
-                </div>
-                <div className="w-20 shrink-0 text-right">
-                    <span className="block font-semibold text-2xl leading-none">
-                        {format.number(figure?.value ?? summary.tripCount)}
-                    </span>
-                    <span className="mt-1 block text-[11px] text-muted-foreground leading-tight">
-                        {figure?.label ?? t("trips", { count: summary.tripCount })}
-                    </span>
-                </div>
-            </div>
+                </span>
+                <TravelFigure label={figureLabel} size="row" value={figureValue} />
+            </Link>
+        );
+    }
 
-            <dl className="mt-auto flex flex-col gap-1 border-t pt-3 text-xs">
-                {summary.lastTrip ? (
-                    <TripLine label={t("last")} record={summary.lastTrip} tone="past" />
-                ) : null}
-                {summary.nextTrip ? (
-                    <TripLine label={t("next")} record={summary.nextTrip} tone="future" />
-                ) : null}
-                {summary.lastTrip || summary.nextTrip ? null : (
-                    <div className="text-muted-foreground">
-                        <dt className="sr-only">{t("last")}</dt>
-                        <dd>{t("noTrips")}</dd>
-                    </div>
+    return (
+        <Link
+            className={cn(
+                LINK_CLASS,
+                "flex h-full flex-col gap-4 rounded-xl border bg-card p-4 transition-colors hover:border-foreground/20 hover:bg-accent/30 focus-visible:border-ring",
+                variant === "feature" && "p-5 sm:p-6"
+            )}
+            href={href}
+        >
+            <div
+                className={cn(
+                    "flex items-start gap-3",
+                    variant === "feature" && "flex-col sm:flex-row sm:items-center sm:gap-5"
                 )}
-            </dl>
+            >
+                <div className="flex min-w-0 flex-1 items-start gap-3">
+                    <OfficialAvatar
+                        className={variant === "feature" ? "size-16 sm:size-20" : undefined}
+                        official={official}
+                        size="xl"
+                    />
+                    <div className="flex min-w-0 flex-1 flex-col gap-0.5">
+                        <span
+                            className={cn(
+                                "line-clamp-2 font-semibold leading-snug group-hover:underline group-hover:underline-offset-2",
+                                variant === "feature" && "text-xl tracking-tight sm:text-3xl"
+                            )}
+                        >
+                            {official.fullName}
+                        </span>
+                        <span className="line-clamp-2 text-muted-foreground text-sm leading-snug">
+                            {position.title}
+                        </span>
+                        <TenureLine position={position} showStatus={showStatus} />
+                        <OtherOfficesLine official={official} />
+                        <OtherCountriesLine countries={entry.otherCountries} />
+                        {partyColors ? (
+                            <PartyChip
+                                className="mt-1 self-start"
+                                colors={partyColors}
+                                party={official.party}
+                            />
+                        ) : null}
+                        {place ? (
+                            <span className="mt-1 flex min-w-0 items-start gap-1.5 text-muted-foreground text-xs">
+                                {showCountry ? (
+                                    <CountryFlag
+                                        alpha2={reference?.alpha2}
+                                        className="mt-0.5"
+                                        size="sm"
+                                    />
+                                ) : null}
+                                <span className="text-pretty">{place}</span>
+                            </span>
+                        ) : null}
+                    </div>
+                </div>
+                <TravelFigure label={figureLabel} size={variant} value={figureValue} />
+            </div>
+            <TripSummary summary={summary} />
         </Link>
     );
 }

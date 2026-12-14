@@ -2,6 +2,7 @@
 
 import { useTranslations } from "next-intl";
 
+import { DataCredit } from "@/components/shared/data-credit";
 import { useExplorerData } from "@/features/travel-explorer/hooks/use-explorer-data";
 import { useTravelFormat } from "@/hooks/use-travel-format";
 
@@ -10,16 +11,18 @@ export function DataAttribution() {
     const t = useTranslations("Explorer.panel");
     const format = useTravelFormat();
     const { dataSource, updatedOn } = useExplorerData();
+    const isSample = dataSource === "sample";
 
-    if (dataSource === "sample") {
-        return (
-            <p className="px-4 pt-2 pb-4 text-[11px] text-muted-foreground/80">{t("sampleData")}</p>
-        );
-    }
     return (
-        <p className="px-4 pt-2 pb-4 text-[11px] text-muted-foreground/80">
-            {t("attribution")}
-            {updatedOn ? ` · ${t("updatedOn", { date: format.date(updatedOn) })}` : null}
-        </p>
+        <div className="px-4 pt-2 pb-4">
+            <DataCredit
+                attribution={t("attribution")}
+                sampleLabel={isSample ? t("sampleData") : null}
+                sourcesLabel={t("sources")}
+                updatedLabel={
+                    !isSample && updatedOn ? t("updatedOn", { date: format.date(updatedOn) }) : null
+                }
+            />
+        </div>
     );
 }
